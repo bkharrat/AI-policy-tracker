@@ -1,23 +1,19 @@
 ---
 import Layout from "../components/Layout.astro";
 import BillRow from "../components/BillRow.astro";
-import { federalBills, actions, byImportance, fmtDate } from "../lib/data";
+import { federalBills, actions, byImportance, fmtDate, plural } from "../lib/data";
 const fed = federalBills().sort(byImportance);
 const acts = actions();
 const eos = acts.filter((a) => a.type === "Presidential Document");
 const rules = acts.filter((a) => a.type !== "Presidential Document");
 ---
 <Layout title="Federal" description="AI bills in Congress and federal executive actions on AI.">
-  <h1>Federal</h1>
-  <p class="lede">AI bills in the 119th Congress, which ends January 3, 2027, and executive orders, rules and notices from the Federal Register.</p>
-  <section>
-    <h2>Bills in Congress <span class="count">{fed.length}</span></h2>
-    <div class="list">{fed.map((b) => <BillRow bill={b} showState={false} />)}</div>
+  <header class="page-head"><h1>Federal</h1><p class="lede">{plural(fed.length, "AI bill")} in the 119th Congress, which ends January 3, 2027, and {plural(acts.length, "executive action")} published in the Federal Register since January 2025.</p></header>
+  <section class="section"><h2>Executive orders<span class="count">{eos.length}</span></h2>
+    <ol class="ledger">{eos.map((a) => <li><time datetime={a.published}>{fmtDate(a.published)}</time><a href={a.url}>{a.title}</a></li>)}</ol>
   </section>
-  <section id="actions">
-    <h2>Executive orders <span class="count">{eos.length}</span></h2>
-    <ul class="actions">{eos.map((a) => <li><span class="date">{fmtDate(a.published)}</span><a href={a.url}>{a.title}</a>{a.executive_order_number && <span class="muted small">Executive Order {a.executive_order_number}</span>}</li>)}</ul>
-    <h2>Rules and notices <span class="count">{rules.length}</span></h2>
-    <ul class="actions">{rules.map((a) => <li><span class="date">{fmtDate(a.published)}</span><a href={a.url}>{a.title}</a><span class="muted small">{a.type}{a.agencies?.[0] ? ` · ${a.agencies[0]}` : ""}{a.comments_count ? ` · ${a.comments_count} public comments` : ""}</span></li>)}</ul>
+  <section class="section"><h2>Bills in Congress<span class="count">{fed.length}</span></h2><ul class="rows">{fed.map((b) => <BillRow bill={b} />)}</ul></section>
+  <section class="section"><h2>Agency rules and notices<span class="count">{rules.length}</span></h2>
+    <ol class="ledger">{rules.map((a) => <li><time datetime={a.published}>{fmtDate(a.published)}</time><a href={a.url}>{a.title}</a><span class="stage">{a.type}{a.agencies?.[0] ? `, ${a.agencies[0]}` : ""}{a.comments_count ? `, ${a.comments_count} public comments` : ""}</span></li>)}</ol>
   </section>
 </Layout>

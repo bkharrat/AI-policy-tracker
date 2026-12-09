@@ -4,18 +4,15 @@ import { url, fmtDate, TOPICS, type Bill } from "../lib/data";
 interface Props { bill: Bill; showState?: boolean }
 const { bill, showState = true } = Astro.props;
 ---
-<a class="bill-row" href={url(`/bills/${bill.id}`)}>
-  <div class="bill-id">
-    {showState && <span class="state-code">{bill.jurisdiction.code}</span>}
-    <span>{bill.identifier}</span>
-  </div>
-  <div class="bill-main">
-    <div class="bill-title">{bill.title}</div>
-    <div class="bill-meta">
-      {bill.tier === 2 && <span class="tier2">Contains AI provisions</span>}
-      {bill.topics.slice(0, 3).map((t) => <span class="topic">{TOPICS[t]?.label ?? t}</span>)}
-      <span class="muted">Last action {fmtDate(bill.dates.last_action)}</span>
-    </div>
-  </div>
-  <StageBadge stage={bill.stage} />
-</a>
+<li class="row">
+  <a href={url(`/bills/${bill.id}`)}>
+    <span class="row-id">{showState && bill.jurisdiction.level === "state" ? `${bill.jurisdiction.code} ` : ""}{bill.identifier}</span>
+    <span class="row-title">{bill.title}</span>
+    <span class="row-meta">
+      {bill.tier === 2 && <span class="t2">Contains AI provisions</span>}
+      {bill.topics.slice(0, 2).map((t) => <span>{TOPICS[t]?.label ?? t}</span>)}
+      <span class="row-date">{fmtDate(bill.dates.last_action)}</span>
+    </span>
+    <StageBadge stage={bill.stage} bill={bill} />
+  </a>
+</li>

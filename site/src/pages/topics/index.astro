@@ -1,31 +1,26 @@
 ---
 import Layout from "../../components/Layout.astro";
-import { stateBills, isMoving, isPending, TOPICS, STATES, url } from "../../lib/data";
+import { stateBills, bucket, TOPICS, STATES, url } from "../../lib/data";
 const sb = stateBills();
 const topics = Object.entries(TOPICS);
+const rank = ["enacted", "passed", "advancing", "pending"];
 const cell = (code: string, slug: string) => {
-  const b = sb.filter((x) => x.jurisdiction.code === code && x.topics.includes(slug));
-  if (b.some((x) => x.stage === "enacted")) return "enacted";
-  if (b.some((x) => isPending(x) && isMoving(x))) return "moving";
-  if (b.some((x) => isPending(x))) return "introduced";
-  return "";
+  const ks = sb.filter((x) => x.jurisdiction.code === code && x.topics.includes(slug)).map(bucket);
+  return rank.find((r) => ks.includes(r as any)) ?? "";
 };
 ---
 <Layout title="Topics" description="Which states have enacted or are moving AI laws on each topic.">
-  <h1>Topics</h1>
-  <p class="lede">Each cell shows the furthest any bill on that topic has gone in that state this session.</p>
-  <p class="legend-inline"><span><i class="cell enacted"></i>Enacted</span><span><i class="cell moving"></i>Moving</span><span><i class="cell introduced"></i>Introduced</span></p>
-  <div class="grid-scroll">
+  <header class="page-head"><h1>Topics</h1><p class="lede">How far any bill on each topic has gone in each state since 2025. Select a topic or a state to see the bills.</p>
+    <p class="key"><span><i class="sq enacted"></i>Enacted</span><span><i class="sq passed"></i>Passed the legislature</span><span><i class="sq advancing"></i>Advancing</span><span><i class="sq pending"></i>Pending</span></p>
+  </header>
+  <div class="grid-wrap">
     <table class="topic-grid">
-      <thead><tr><th>State</th>{topics.map(([slug, t]) => <th><a href={url(`/topics/${slug}`)}>{t.label}</a></th>)}</tr></thead>
-      <tbody>
-        {Object.entries(STATES).map(([code, name]) => (
-          <tr>
-            <th><a href={url(`/states/${code.toLowerCase()}`)}>{name}</a></th>
-            {topics.map(([slug]) => { const c = cell(code, slug); return <td><i class={`cell ${c}`} title={c || "none"}></i></td>; })}
-          </tr>
-        ))}
-      </tbody>
+      <thead><tr><th></th>{topics.map(([slug, t]) => <th scope="col"><a href={url(`/topics/${slug}`)}>{t.label}</a></th>)}</tr></thead>
+      <tbody>{Object.entries(STATES).map(([code, name]) => (
+        <tr><th scope="row"><a href={url(`/states/${code.toLowerCase()}`)}>{name}</a></th>
+          {topics.map(([slug]) => { const c = cell(code, slug); return <td><i class={`cell ${c}`} title={`${name}, ${TOPICS[slug].label}: ${c || "no bills"}`}></i></td>; })}
+        </tr>
+      ))}</tbody>
     </table>
   </div>
 </Layout>

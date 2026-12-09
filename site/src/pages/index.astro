@@ -1,85 +1,133 @@
 ---
 import Layout from "../components/Layout.astro";
-import USMap from "../components/USMap.astro";
+import Squares from "../components/Squares.astro";
+import TileMap from "../components/TileMap.astro";
 import BillRow from "../components/BillRow.astro";
 import StageBadge from "../components/StageBadge.astro";
-import { stateBills, federalBills, actions, recentChanges, isMoving, isPending, url, fmtDate, plural, TOPICS, STATES } from "../lib/data";
+import { stateBills, federalBills, actions, recentChanges, bucket, url, fmtDate, fmtNum, plural, TOPICS, STATES } from "../lib/data";
 
 const sb = stateBills();
 const enacted = sb.filter((b) => b.stage === "enacted");
-const enactedByState: Record<string, number> = {};
-for (const b of enacted) enactedByState[b.jurisdiction.code] = (enactedByState[b.jurisdiction.code] ?? 0) + 1;
-const moving = sb.filter((b) => isMoving(b) && isPending(b));
+const alive = (b: any) => ["pending", "advancing", "passed"].includes(bucket(b));
+
+const enactedBy: Record<string, number> = {};
+const pendingBy: Record<string, number> = {};
+for (const b of sb) {
+  if (b.stage === "enacted") enactedBy[b.jurisdiction.code] = (enactedBy[b.jurisdiction.code] ?? 0) + 1;
+  if (alive(b)) pendingBy[b.jurisdiction.code] = (pendingBy[b.jurisdiction.code] ?? 0) + 1;
+}
+const statesWithLaws = Object.keys(enactedBy).length;
+const leaders = Object.keys(STATES)
+  .map((c) => ({ code: c, name: STATES[c], enacted: enactedBy[c] ?? 0, pending: pendingBy[c] ?? 0 }))
+  .sort((a, b) => b.enacted - a.enacted || b.pending - a.pending)
+  .slice(0, 10);
+
+const topics = Object.entries(TOPICS)
+  .map(([slug, t]) => {
+    const inT = sb.filter((b) => b.topics.includes(slug));
+    return { slug, label: t.label, enacted: inT.filter((b) => b.stage === "enacted").length, pending: inT.filter(alive).length,
+             states: new Set(inT.filter((b) => b.stage === "enacted").map((b) => b.jurisdiction.code)).size };
+  })
+  .sort((a, b) => b.enacted - a.enacted || b.pending - a.pending);
+const topMax = Math.max(1, ...topics.map((t) => t.enacted + t.pending));
+
+const changes = recentChanges(30).slice(0, 8);
+const prefiled = sb.filter((b) => b.id.split("-")[1] === "2027");
 const fed = federalBills();
-const fedMoving = fed.filter((b) => isPending(b)).sort((a, b) => b.signals.momentum - a.signals.momentum).slice(0, 5);
-const fedActions = actions().slice(0, 5);
-const changes = recentChanges(30).slice(0, 12);
-const topicRows = Object.entries(TOPICS).map(([slug, t]) => {
-  const inTopic = sb.filter((b) => b.topics.includes(slug));
-  return { slug, ...t, enacted: inTopic.filter((b) => b.stage === "enacted").length, states: new Set(inTopic.filter((b) => b.stage === "enacted").map((b) => b.jurisdiction.code)).size, moving: inTopic.filter((b) => isMoving(b) && isPending(b)).length, total: inTopic.length };
-}).sort((a, b) => b.enacted - a.enacted);
-const topStates = Object.entries(enactedByState).sort((a, b) => b[1] - a[1]).slice(0, 6);
+const fedLaws = fed.filter((b) => b.stage === "enacted");
+const fedTop = [...fed].filter((b) => b.stage !== "dead").sort((a, b) => b.signals.momentum - a.signals.momentum).slice(0, 4);
+const eos = actions().filter((a) => a.type === "Presidential Document");
+const rules = actions().filter((a) => a.type !== "Presidential Document");
 ---
 <Layout>
   <section class="hero">
-    <h1>Where US AI regulation stands</h1>
-    <p class="lede">Every AI bill in Congress and all 50 states, tracked from official records and updated every night.</p>
-  </section>
-
-  <section class="stats">
-    <a class="stat" href={url("/states")}><strong>{enacted.length}</strong><span>state AI laws enacted since 2025, in {plural(Object.keys(enactedByState).length, "state")}</span></a>
-    <a class="stat" href={url("/states")}><strong>{moving.length}</strong><span>state bills moving now (out of committee or past a chamber)</span></a>
-    <a class="stat" href={url("/federal")}><strong>{fed.length}</strong><span>AI bills in the 119th Congress, {fed.filter((b) => b.stage === "enacted").length} enacted</span></a>
-    <a class="stat" href={url("/federal#actions")}><strong>{actions().length}</strong><span>federal executive orders, rules and notices on AI</span></a>
-  </section>
-
-  <section class="grid-2">
-    <div>
-      <h2>Enacted AI laws by state</h2>
-      <USMap counts={enactedByState} label="Enacted AI laws, 2025–2026 sessions. Select a state." />
-      {topStates.length > 0 && <p class="muted small">Most so far: {topStates.map(([c, n], i) => <>{i > 0 && ", "}<a href={url(`/states/${c.toLowerCase()}`)}>{STATES[c]}</a> ({n})</>)}.</p>}
+    <div class="hero-head">
+    <h1 class="statement">
+      States have introduced {fmtNum(sb.length)} AI bills since January 2025.
+      {fmtNum(enacted.length)} are law.
+    </h1>
+    <p class="lede">
+      {statesWithLaws > 0 ? `${statesWithLaws} states have passed at least one. ` : ""}Congress has {plural(fed.length, "AI bill")} this session and {fedLaws.length === 0 ? "has passed none" : `has passed ${fedLaws.length}`}.
+      Updated every night from official legislative records.
+    </p>
     </div>
-    <div>
-      <h2>Latest changes</h2>
-      <ul class="changes">
-        {changes.length === 0 && <li class="muted">No bills advanced in the last 30 days.</li>}
-        {changes.map((c) => (
-          <li>
-            <span class="date">{fmtDate(c.date)}</span>
-            <a href={url(`/bills/${c.bill.id}`)}><b>{c.bill.jurisdiction.code} {c.bill.identifier}</b> {c.bill.title}</a>
-            <StageBadge stage={c.stage as any} />
-          </li>
-        ))}
-      </ul>
+    <Squares />
+  </section>
+
+  <section class="band">
+    <div class="band-head">
+      <h2>Where AI laws have passed</h2>
+      <p>{leaders[0] && leaders[0].enacted > 0 ? `${leaders[0].name} has passed the most, with ${leaders[0].enacted}.` : ""} Select a state to see every bill.</p>
+    </div>
+    <div class="where">
+      <TileMap counts={enactedBy} pending={pendingBy} />
+      <table class="leaders">
+        <caption>Most AI laws enacted since 2025</caption>
+        <thead><tr><th scope="col">State</th><th scope="col" class="num">Enacted</th><th scope="col" class="num">Still pending</th></tr></thead>
+        <tbody>
+          {leaders.map((l) => (
+            <tr><th scope="row"><a href={url(`/states/${l.code.toLowerCase()}`)}>{l.name}</a></th><td class="num">{l.enacted}</td><td class="num">{l.pending}</td></tr>
+          ))}
+        </tbody>
+      </table>
     </div>
   </section>
 
-  <section>
-    <h2>By topic</h2>
-    <div class="topic-cards">
-      {topicRows.map((t) => (
-        <a class="topic-card" href={url(`/topics/${t.slug}`)}>
-          <h3>{t.label}</h3>
-          <p>{t.blurb}</p>
-          <div class="topic-nums"><span><b>{t.enacted}</b> enacted{t.states > 0 && ` in ${plural(t.states, "state")}`}</span><span><b>{t.moving}</b> moving</span></div>
-        </a>
+  <section class="band">
+    <div class="band-head">
+      <h2>What the laws cover</h2>
+      <p>Bills are sorted into topics by published rules. A bill can cover more than one.</p>
+    </div>
+    <ul class="bars">
+      {topics.map((t) => (
+        <li>
+          <a href={url(`/topics/${t.slug}`)}>
+            <span class="bar-label">{t.label}</span>
+            <span class="bar" aria-hidden="true">
+              <i class="sq-fill enacted" style={`width:${(t.enacted / topMax) * 100}%`}></i>
+              <i class="sq-fill pending" style={`width:${(t.pending / topMax) * 100}%`}></i>
+            </span>
+            <span class="bar-nums"><b>{t.enacted}</b> enacted{t.states > 0 && ` in ${plural(t.states, "state")}`}, <b>{t.pending}</b> pending</span>
+          </a>
+        </li>
       ))}
-    </div>
+    </ul>
   </section>
 
-  <section class="grid-2">
+  <section class="band two">
     <div>
-      <h2>In Congress</h2>
-      <div class="list">{fedMoving.map((b) => <BillRow bill={b} />)}</div>
-      <p><a href={url("/federal")}>All federal bills and actions →</a></p>
+      <div class="band-head">
+        <h2>Moving now</h2>
+        <p>Bills that advanced in the last 30 days.</p>
+      </div>
+      {changes.length > 0 ? (
+        <ol class="ledger">
+          {changes.map((c) => (
+            <li>
+              <time datetime={c.date}>{fmtDate(c.date)}</time>
+              <a href={url(`/bills/${c.bill.id}`)}><b>{c.bill.jurisdiction.code} {c.bill.identifier}</b> {c.bill.title}</a>
+              <StageBadge stage={c.stage as any} />
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <p class="quiet">Most legislatures are out of session until January.</p>
+      )}
+      {prefiled.length > 0 && <p class="prefiled"><a href={url("/states")}>{fmtNum(prefiled.length)} AI bills are already pre-filed for 2027 sessions.</a></p>}
     </div>
-    <div id="actions">
-      <h2>Latest federal actions</h2>
-      <ul class="actions">
-        {fedActions.map((a) => (
-          <li><span class="date">{fmtDate(a.published)}</span><a href={a.url}>{a.title}</a><span class="muted small">{a.type}{a.agencies?.[0] ? ` · ${a.agencies[0]}` : ""}</span></li>
+    <div>
+      <div class="band-head">
+        <h2>In Washington</h2>
+        <p>{plural(eos.length, "executive order")} and {plural(rules.length, "agency rule or notice", "agency rules and notices")} on AI since January 2025.</p>
+      </div>
+      <ol class="ledger">
+        {eos.slice(0, 5).map((a) => (
+          <li><time datetime={a.published}>{fmtDate(a.published)}</time><a href={a.url}>{a.title}</a><span class="stage"><i class="sq exec"></i>Executive order</span></li>
         ))}
-      </ul>
+      </ol>
+      <h3 class="sub">Furthest along in Congress</h3>
+      <ul class="rows compact">{fedTop.map((b) => <BillRow bill={b} />)}</ul>
+      <p class="more"><a href={url("/federal")}>All federal bills and actions</a></p>
     </div>
   </section>
 </Layout>

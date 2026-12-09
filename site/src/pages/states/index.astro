@@ -1,24 +1,24 @@
 ---
 import Layout from "../../components/Layout.astro";
-import USMap from "../../components/USMap.astro";
-import { stateBills, isMoving, isPending, url, STATES } from "../../lib/data";
+import TileMap from "../../components/TileMap.astro";
+import { stateBills, bucket, url, STATES } from "../../lib/data";
 const sb = stateBills();
 const rows = Object.entries(STATES).map(([code, name]) => {
   const b = sb.filter((x) => x.jurisdiction.code === code);
-  return { code, name, enacted: b.filter((x) => x.stage === "enacted").length, moving: b.filter((x) => isMoving(x) && isPending(x)).length, total: b.length };
+  return { code, name, enacted: b.filter((x) => x.stage === "enacted").length, pending: b.filter((x) => ["pending", "advancing", "passed"].includes(bucket(x))).length, total: b.length };
 });
 const counts = Object.fromEntries(rows.map((r) => [r.code, r.enacted]));
+const pending = Object.fromEntries(rows.map((r) => [r.code, r.pending]));
 ---
 <Layout title="States" description="AI bills and enacted AI laws in all 50 states.">
-  <h1>States</h1>
-  <p class="lede">Enacted AI laws and AI bills in each state's 2025–2026 sessions.</p>
-  <USMap counts={counts} label="Enacted AI laws, 2025–2026 sessions. Select a state." />
-  <table class="table">
-    <thead><tr><th>State</th><th class="num">Enacted</th><th class="num">Moving</th><th class="num">All AI bills</th></tr></thead>
-    <tbody>
-      {rows.sort((a, b) => b.enacted - a.enacted || b.total - a.total).map((r) => (
-        <tr><td><a href={url(`/states/${r.code.toLowerCase()}`)}>{r.name}</a></td><td class="num">{r.enacted}</td><td class="num">{r.moving}</td><td class="num">{r.total}</td></tr>
-      ))}
-    </tbody>
-  </table>
+  <header class="page-head"><h1>States</h1><p class="lede">AI laws enacted and AI bills pending in each state since January 2025.</p></header>
+  <div class="where">
+    <TileMap counts={counts} pending={pending} />
+    <table class="table">
+      <thead><tr><th>State</th><th class="num">Enacted</th><th class="num">Pending</th><th class="num">All AI bills</th></tr></thead>
+      <tbody>{rows.sort((a, b) => b.enacted - a.enacted || b.total - a.total).map((r) => (
+        <tr><td><a href={url(`/states/${r.code.toLowerCase()}`)}>{r.name}</a></td><td class="num">{r.enacted}</td><td class="num">{r.pending}</td><td class="num">{r.total}</td></tr>
+      ))}</tbody>
+    </table>
+  </div>
 </Layout>

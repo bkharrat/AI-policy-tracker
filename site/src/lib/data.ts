@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const DATA = path.resolve(process.cwd(), "../data");
+const DATA = process.env.TRACKER_DATA || path.resolve(process.cwd(), "../data");
 
 export type Bill = {
   id: string;
@@ -118,3 +118,23 @@ export const fmtDate = (d: string | null | undefined) =>
   d ? new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }) : "";
 
 export const plural = (n: number, one: string, many = one + "s") => `${n} ${n === 1 ? one : many}`;
+
+/** The six groups used everywhere a bill's progress is shown (hero squares, legends, badges). */
+export type Bucket = "enacted" | "passed" | "advancing" | "pending" | "vetoed" | "dead";
+export const BUCKETS: { key: Bucket; label: string; note: string }[] = [
+  { key: "enacted", label: "Enacted", note: "signed or otherwise became law" },
+  { key: "passed", label: "Passed the legislature", note: "awaiting the governor" },
+  { key: "advancing", label: "Advancing", note: "out of committee or past one chamber" },
+  { key: "pending", label: "Pending", note: "introduced, not yet out of committee" },
+  { key: "vetoed", label: "Vetoed", note: "" },
+  { key: "dead", label: "Died", note: "session ended without passage" },
+];
+export function bucket(b: Bill): Bucket {
+  if (b.stage === "enacted") return "enacted";
+  if (b.stage === "passed_both") return "passed";
+  if (b.stage === "vetoed") return "vetoed";
+  if (b.stage === "dead") return "dead";
+  if (b.stage === "passed_one_chamber" || b.cleared_committee) return "advancing";
+  return "pending";
+}
+export const fmtNum = (n: number) => n.toLocaleString("en-US");

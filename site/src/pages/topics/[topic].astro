@@ -1,22 +1,23 @@
 ---
 import Layout from "../../components/Layout.astro";
 import BillRow from "../../components/BillRow.astro";
-import { bills, isMoving, isPending, byImportance, TOPICS, url } from "../../lib/data";
+import { bills, bucket, byImportance, BUCKETS, TOPICS, url, plural } from "../../lib/data";
 export function getStaticPaths() {
   return Object.keys(TOPICS).map((topic) => ({ params: { topic } }));
 }
 const slug = Astro.params.topic!;
 const t = TOPICS[slug];
 const b = bills().filter((x) => x.topics.includes(slug)).sort(byImportance);
-const enacted = b.filter((x) => x.stage === "enacted");
-const moving = b.filter((x) => isPending(x) && isMoving(x));
-const other = b.filter((x) => isPending(x) && !isMoving(x));
+const groups = BUCKETS.filter((k) => k.key !== "dead").map((k) => ({ ...k, list: b.filter((x) => bucket(x) === k.key) }));
+const enacted = groups[0].list;
 ---
 <Layout title={t.label} description={t.blurb}>
-  <p class="crumbs"><a href={url("/topics")}>Topics</a></p>
-  <h1>{t.label}</h1>
-  <p class="lede">{t.blurb} {enacted.length} enacted in {new Set(enacted.map((x) => x.jurisdiction.code)).size} jurisdictions; {moving.length} moving.</p>
-  {[["Enacted", enacted], ["Moving", moving], ["Introduced", other]].map(([label, list]: any) => list.length > 0 && (
-    <section><h2>{label} <span class="count">{list.length}</span></h2><div class="list">{list.map((x: any) => <BillRow bill={x} />)}</div></section>
+  <header class="page-head">
+    <p class="crumbs"><a href={url("/topics")}>Topics</a></p>
+    <h1>{t.label}</h1>
+    <p class="lede">{t.blurb} {plural(enacted.length, "law")} enacted in {plural(new Set(enacted.map((x) => x.jurisdiction.code)).size, "jurisdiction")}.</p>
+  </header>
+  {groups.map((g) => g.list.length > 0 && (
+    <section class="section"><h2><i class={`sq ${g.key}`}></i> {g.label}<span class="count">{g.list.length}</span></h2><ul class="rows">{g.list.map((x) => <BillRow bill={x} />)}</ul></section>
   ))}
 </Layout>

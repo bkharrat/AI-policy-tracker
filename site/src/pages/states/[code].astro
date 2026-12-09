@@ -1,35 +1,32 @@
 ---
 import Layout from "../../components/Layout.astro";
 import BillRow from "../../components/BillRow.astro";
-import { stateBills, isMoving, isPending, byImportance, STATES, TOPICS, url } from "../../lib/data";
+import { stateBills, bucket, byImportance, BUCKETS, STATES, TOPICS, url, plural } from "../../lib/data";
 export function getStaticPaths() {
   return Object.keys(STATES).map((code) => ({ params: { code: code.toLowerCase() } }));
 }
 const code = Astro.params.code!.toUpperCase();
 const name = STATES[code];
 const b = stateBills().filter((x) => x.jurisdiction.code === code).sort(byImportance);
-const groups = [
-  ["Enacted", b.filter((x) => x.stage === "enacted")],
-  ["Moving", b.filter((x) => isPending(x) && isMoving(x))],
-  ["Introduced", b.filter((x) => isPending(x) && !isMoving(x))],
-  ["Vetoed", b.filter((x) => x.stage === "vetoed")],
-  ["Died", b.filter((x) => x.stage === "dead")],
-] as const;
-const topicCounts = Object.entries(TOPICS).map(([slug, t]) => [t.label, b.filter((x) => x.topics.includes(slug) && x.stage === "enacted").length, slug] as const).filter(([, n]) => n > 0);
+const groups = BUCKETS.map((k) => ({ ...k, list: b.filter((x) => bucket(x) === k.key) }));
+const enacted = groups[0].list.length;
+const alive = groups.filter((g) => ["passed", "advancing", "pending"].includes(g.key)).reduce((n, g) => n + g.list.length, 0);
+const topicCounts = Object.entries(TOPICS).map(([slug, t]) => ({ slug, label: t.label, n: b.filter((x) => x.topics.includes(slug) && x.stage === "enacted").length })).filter((t) => t.n > 0);
 ---
 <Layout title={name} description={`AI bills and enacted AI laws in ${name}.`}>
-  <p class="crumbs"><a href={url("/states")}>States</a></p>
-  <h1>{name}</h1>
-  <p class="lede">{b.filter((x) => x.stage === "enacted").length} AI laws enacted and {b.filter((x) => isPending(x)).length} AI bills pending in the 2025–2026 sessions.</p>
-  {topicCounts.length > 0 && <p class="chips">{topicCounts.map(([label, n, slug]) => <a class="topic" href={url(`/topics/${slug}`)}>{label}: {n}</a>)}</p>}
-  {b.length === 0 && <p class="muted">No AI bills found in this state's 2025–2026 sessions.</p>}
-  {groups.map(([label, list]) => list.length > 0 && (
-    <section>
-      <h2>{label} <span class="count">{list.length}</span></h2>
-      {label === "Died" ? (
-        <details><summary>Show {list.length} bills that died</summary><div class="list">{list.map((x) => <BillRow bill={x} showState={false} />)}</div></details>
+  <header class="page-head">
+    <p class="crumbs"><a href={url("/states")}>States</a></p>
+    <h1>{name}</h1>
+    <p class="lede">{b.length === 0 ? `No AI bills found in ${name}'s 2025–2027 sessions.` : `${plural(enacted, "AI law")} enacted and ${plural(alive, "bill")} still pending, out of ${plural(b.length, "AI bill")} since 2025.`}</p>
+    {topicCounts.length > 0 && <p class="chips">{topicCounts.map((t) => <a href={url(`/topics/${t.slug}`)}>{t.label}: {t.n}</a>)}</p>}
+  </header>
+  {groups.map((g) => g.list.length > 0 && (
+    <section class="section">
+      <h2><i class={`sq ${g.key}`}></i> {g.label}<span class="count">{g.list.length}</span></h2>
+      {g.key === "dead" ? (
+        <details><summary>Show {plural(g.list.length, "bill")} that died</summary><ul class="rows">{g.list.map((x) => <BillRow bill={x} showState={false} />)}</ul></details>
       ) : (
-        <div class="list">{list.map((x) => <BillRow bill={x} showState={false} />)}</div>
+        <ul class="rows">{g.list.map((x) => <BillRow bill={x} showState={false} />)}</ul>
       )}
     </section>
   ))}
