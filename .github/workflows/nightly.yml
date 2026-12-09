@@ -15,6 +15,7 @@ jobs:
       CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
       LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
       LDA_API_KEY: ${{ secrets.LDA_API_KEY }}
+      CA_ANALYSIS_CACHE: raw/ca_analyses.json
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
