@@ -32,3 +32,10 @@ def test_legislators_are_not_lobbying_organizations():
         assert not is_org(n), n
     for n in ["Maryland Tech Council", "AARP Maryland", "Senate Democrats Policy Group of Something" if False else "TechNet"]:
         assert is_org(n), n
+
+
+def test_firms_named_for_clients_and_aka_names():
+    assert org_key("Aquia Group on behalf of Anthropic") == org_key("Anthropic PBC")
+    assert org_key("Consumer Technology Association c/o Multistate Associates") == org_key("Consumer Technology Association")
+    assert org_key("TechNet - Technology Network") == org_key("TechNet")
+    assert org_key("Applied Intuition") != org_key("Intuit Inc.")

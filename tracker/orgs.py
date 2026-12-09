@@ -26,7 +26,7 @@ OUT = DATA / "orgs.json"
 NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 _SUFFIX = re.compile(
-    r"\b(AND (ITS )?(VARIOUS )?(AFFILIATES|SUBSIDIARIES)|INCORPORATED|INC|LLC|L L C|LLP|LP|L P|CORPORATION|CORP|"
+    r"\b(AND (ITS )?(VARIOUS )?(AFFILIATES|SUBSIDIARIES|ENTERPRISE MEMBERS|MEMBERS)|AFL CIO|INCORPORATED|INC|LLC|L L C|LLP|LP|L P|CORPORATION|CORP|"
     r"CO|COMPANY|LTD|LIMITED|PLC|PBC|HOLDINGS)$"
 )
 # Organizations that report under names that don't reduce to the same key. Keys on the left are the
@@ -48,7 +48,12 @@ ALIASES = {
     "UNITED STATES CHAMBER OF COMMERCE": "U S CHAMBER OF COMMERCE",
     "BSA THE SOFTWARE ALLIANCE": "BSA THE SOFTWARE ALLIANCE", "BSA": "BSA THE SOFTWARE ALLIANCE",
     "THE SOFTWARE ALLIANCE": "BSA THE SOFTWARE ALLIANCE",
-    "TECHNET": "TECHNET", "TECH NET": "TECHNET",
+    "TECHNET": "TECHNET", "TECH NET": "TECHNET", "TECHNET TECHNOLOGY NETWORK": "TECHNET", "TECHNOLOGY NETWORK": "TECHNET",
+    "AMAZON CORPORATE": "AMAZON", "SALESFORCE COM": "SALESFORCE",
+    "BSA BUSINESS SOFTWARE ALLIANCE": "BSA THE SOFTWARE ALLIANCE", "BUSINESS SOFTWARE ALLIANCE": "BSA THE SOFTWARE ALLIANCE",
+    "ACLU CAL ACTION": "ACLU CALIFORNIA ACTION", "ACLU MD": "ACLU OF MARYLAND", "SEIU CALIFONIA": "SEIU CALIFORNIA",
+    "COMPUTER AND COMMUNICATIONS INDUSTRY ASSOCIATION": "CCIA", "COMPUTER COMMUNICATIONS INDUSTRY ASSOCIATION": "CCIA",
+    "SOFTWARE AND INFORMATION INDUSTRY ASSOCIATION": "SIIA", "CONSUMER TECHNOLOGY ASSOCIATION": "CONSUMER TECHNOLOGY ASSOCIATION",
 }
 
 
@@ -72,6 +77,11 @@ def org_key(name: str) -> str:
     s = re.sub(r"\bD/?B/?A\b.*$", " ", s)  # "X dba Y": keep X
     s = re.sub(r"[^A-Z0-9 ]", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
+    # "Firm on behalf of Client" and "Client c/o Firm" name the client; "X aka Y" and "Y fka X" the current name.
+    s = re.sub(r"^.*\b(ON BEHALF OF|OBO)\s+", "", s)
+    s = re.sub(r"\s+(C O|CARE OF)\s+.*$", "", s)
+    s = re.sub(r"\s+FKA\s+.*$", "", s)
+    s = re.sub(r"^.*\s+AKA\s+", "", s)
     s = re.sub(r"^THE ", "", s)
     prev = None
     while prev != s:  # drop stacked suffixes: "Holdings, Inc." -> ""
