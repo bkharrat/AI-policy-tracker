@@ -1,0 +1,140 @@
+---
+import Layout from "../../components/Layout.astro";
+import StageBadge from "../../components/StageBadge.astro";
+import { orgs, orgData, bills, url, fmtMoney, fmtNum, fmtDate, plural, STATE_NAME, type Bill } from "../../lib/data";
+
+const all = orgs();
+const data = orgData();
+const byId = new Map(bills().map((b) => [b.id, b] as const));
+const fedOrgs = all.filter((o) => o.federal && o.federal.ai_reports > 0);
+const stateOrgs = all.filter((o) => o.state_count > 0);
+const stateCodes = Object.keys(data.states).sort();
+
+// The ranked list: everyone with money or positions, biggest spenders first.
+const ranked = all.filter((o) => o.rank_spend > 0 || o.state_count > 0).slice(0, 300);
+const max = Math.max(...ranked.map((o) => o.rank_spend), 1);
+
+// Taking sides in the states: most positions recorded.
+const sides = [...stateOrgs]
+  .map((o) => {
+    const rows = Object.values(o.states).flatMap((s) => s.bills);
+    return { o, support: rows.filter((r) => r.position === "support").length, oppose: rows.filter((r) => r.position === "oppose").length,
+      amend: rows.filter((r) => r.position === "amend").length, total: rows.length };
+  })
+  .sort((a, b) => b.total - a.total || b.oppose - a.oppose)
+  .slice(0, 20);
+
+// Most-lobbied AI bills: distinct organizations per bill, federal reports and state records counted alike.
+const perBill = new Map<string, Set<string>>();
+for (const o of all) {
+  for (const b of o.federal?.bills ?? []) (perBill.get(b.id) ?? perBill.set(b.id, new Set()).get(b.id)!).add(o.key);
+  for (const s of Object.values(o.states)) for (const b of s.bills) (perBill.get(b.id) ?? perBill.set(b.id, new Set()).get(b.id)!).add(o.key);
+}
+const mostLobbied = (fed: boolean) =>
+  [...perBill.entries()]
+    .map(([id, set]) => ({ bill: byId.get(id), n: set.size }))
+    .filter((x): x is { bill: Bill; n: number } => !!x.bill && (x.bill.jurisdiction.level === "federal") === fed && (!fed || x.bill.tier === 1))
+    .sort((a, b) => b.n - a.n)
+    .slice(0, 12);
+const fedTop = mostLobbied(true);
+const stateTop = mostLobbied(false);
+const fedFresh = data.federal.retrieved_at ? fmtDate(data.federal.retrieved_at.slice(0, 10)) : null;
+---
+<Layout title="Lobbying" description="Who is lobbying on AI bills in Congress and the states, what they spent, and which bills they lobbied on.">
+  <header class="page-head">
+    <h1>Who is lobbying on AI</h1>
+    <p class="lede">{fmtNum(fedOrgs.length)} organizations reported lobbying Congress on AI since January 2025, and {fmtNum(stateOrgs.length)} went on record about AI bills in {plural(stateCodes.length, "state")}. Select one to see every AI bill it lobbied on.</p>
+  </header>
+
+  <section class="section lobby-rank" id="spending">
+    <div class="lobby-head">
+      <h2>Biggest spenders</h2>
+      <label class="lobby-find">Find an organization <input type="search" id="find" placeholder="e.g. Google, AARP" autocomplete="off" /></label>
+    </div>
+    <p class="quiet small">What each organization reported spending on federal lobbying in the quarters it lobbied on AI, plus state lobbying spending where a state reports it. Federal reports give one figure per quarter for every issue, so this is not money spent on AI alone. <a href="#how">How the numbers work</a></p>
+    <ol class="spend" id="spend-list">
+      {ranked.map((o, i) => (
+        <li data-name={`${o.name} ${o.aka.join(" ")}`.toLowerCase()} class={i >= 40 ? "more" : ""}>
+          <span class="rank tabular">{i + 1}</span>
+          <a class="who" href={url(`/lobbying/${o.slug}`)}>
+            <span class="name">{o.name}</span>
+            <span class="meta">{[
+              o.bill_count ? plural(o.bill_count, "AI bill") : o.federal?.ai_reports ? plural(o.federal.ai_reports, "report") + " on AI" : null,
+              o.state_count ? `${o.federal?.ai_reports ? "Congress and " : ""}${o.state_count === 1 ? STATE_NAME(Object.keys(o.states)[0]) : plural(o.state_count, "state")}` : o.federal?.ai_reports ? "Congress" : null,
+            ].filter(Boolean).join(", ")}</span>
+          </a>
+          <span class="amt">
+            <i style={`width:${Math.max(0.6, (o.rank_spend / max) * 100)}%`}></i>
+            <b class="tabular">{o.rank_spend > 0 ? fmtMoney(o.rank_spend) : "No amount"}</b>
+          </span>
+        </li>
+      ))}
+    </ol>
+    <p class="none" id="find-none" hidden>No organization in the top 300 matches. <a href={url("/search")}>Search the whole site</a> to find any organization.</p>
+    <button type="button" class="show-more" id="show-more">Show all 300</button>
+  </section>
+
+  {sides.length > 0 && (
+    <section class="section" id="states">
+      <h2>Taking sides in the states</h2>
+      <p class="quiet small">Organizations with the most recorded positions on AI bills, from states that publish them by bill: {stateCodes.map(STATE_NAME).join(", ")}.</p>
+      <table class="table sides">
+        <thead><tr><th>Organization</th><th class="num">Supported</th><th class="num">Opposed</th><th class="num">Sought changes</th><th>States</th></tr></thead>
+        <tbody>{sides.map(({ o, support, oppose, amend }) => (
+          <tr><td><a href={url(`/lobbying/${o.slug}`)}>{o.name}</a></td><td class="num">{support || ""}</td><td class="num">{oppose || ""}</td><td class="num">{amend || ""}</td><td>{Object.keys(o.states).join(", ")}</td></tr>
+        ))}</tbody>
+      </table>
+    </section>
+  )}
+
+  <section class="section" id="bills">
+    <h2>The most-lobbied AI bills</h2>
+    <p class="quiet small">Counted by the number of organizations that named a bill in a lobbying report or went on record about it.</p>
+    <div class="two-col">
+      <div>
+        <h3 class="col-h">In Congress</h3>
+        <ol class="lobbied">{fedTop.map(({ bill, n }) => (
+          <li><a href={url(`/bills/${bill.id}`)}><span class="id">{bill.identifier}</span> {bill.title}</a><span class="sub"><StageBadge stage={bill.stage} bill={bill} /> <span class="tabular">{plural(n, "organization")}</span></span></li>
+        ))}</ol>
+      </div>
+      <div>
+        <h3 class="col-h">In the states</h3>
+        <ol class="lobbied">{stateTop.map(({ bill, n }) => (
+          <li><a href={url(`/bills/${bill.id}`)}><span class="id">{bill.jurisdiction.code} {bill.identifier}</span> {bill.title}</a><span class="sub"><StageBadge stage={bill.stage} bill={bill} /> <span class="tabular">{plural(n, "organization")}</span></span></li>
+        ))}</ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section how" id="how">
+    <h2>How the numbers work</h2>
+    <p>Congress: every quarterly report filed under the Lobbying Disclosure Act for 2025 and 2026 is read{fedFresh ? `, most recently on ${fedFresh}` : ""}. An organization counts as lobbying on AI when its report describes AI work or names a bill whose main subject is AI. Each report gives one amount for all issues. When an organization lobbies with its own staff, its report covers what it paid outside firms too, so those firms' fees are not added again. Amounts under $5,000 are reported as a range and counted as zero.</p>
+    <p>States: there is no national database. {stateCodes.length ? `${stateCodes.map(STATE_NAME).join(", ")} ${stateCodes.length === 1 ? "publishes" : "publish"} lobbying records by bill, and they are read every night.` : ""} Most other states publish lobbying only as totals, as scanned forms, or behind sites that forbid automated reading, so their bills show no lobbying records here.</p>
+    <ul class="sources">
+      <li><a href="https://lda.gov/">Senate Lobbying Disclosure Act database</a>{data.federal.disclaimer ? ` ${data.federal.disclaimer}` : ""}</li>
+      {stateCodes.map((c) => <li><a href={data.states[c].source_url}>{data.states[c].source}</a>{data.states[c].note ? ` ${data.states[c].note}` : ""}</li>)}
+    </ul>
+  </section>
+</Layout>
+
+<script>
+  const input = document.getElementById("find") as HTMLInputElement | null;
+  const list = document.getElementById("spend-list");
+  const more = document.getElementById("show-more");
+  const none = document.getElementById("find-none");
+  let expanded = false;
+  function apply() {
+    const q = (input?.value || "").trim().toLowerCase();
+    let shown = 0;
+    list?.querySelectorAll("li").forEach((li, i) => {
+      const hit = q ? (li as HTMLElement).dataset.name!.includes(q) : expanded || i < 40;
+      (li as HTMLElement).hidden = !hit;
+      if (hit) shown++;
+    });
+    if (none) none.hidden = !q || shown > 0;
+    if (more) more.hidden = !!q || expanded;
+  }
+  input?.addEventListener("input", apply);
+  more?.addEventListener("click", () => { expanded = true; apply(); });
+  apply();
+</script>

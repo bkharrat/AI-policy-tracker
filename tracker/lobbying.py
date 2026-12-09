@@ -325,7 +325,9 @@ def org_summaries(current: list[tuple[str, dict]], state: dict) -> dict:
             for snip in r["ai"][:1]:
                 o["activities"].append({"period": r["period"], "registrant": r["registrant"], "text": snip, "url": r["url"]})
         for b in r["bills"]:
-            if b in fed_bills:
+            # A broad bill with an AI section (H.R. 1, the defense bills) counts only when the same report
+            # describes AI work; otherwise the report is most likely about the bill's other provisions.
+            if b in tier1 or (b in fed_bills and r["ai"]):
                 o["bills"][b] = o["bills"].get(b, 0) + 1
     # Total spending on all issues, from every quarterly report read (the totals file).
     totals: dict[str, dict[str, list]] = {}

@@ -10,7 +10,7 @@ const fullTitle = title ? `${title} · AI Policy Tracker` : "AI Policy Tracker";
 const s = summary();
 const updated = typeof s.generated === "string" ? new Date(s.generated).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : "";
 const path = Astro.url.pathname;
-const nav = [["/states", "States"], ["/topics", "Topics"], ["/federal", "Federal"], ["/about", "Method"], ["/search", "Search"]];
+const nav = [["/states", "States"], ["/topics", "Topics"], ["/federal", "Federal"], ["/lobbying", "Lobbying"], ["/about", "Method"], ["/search", "Search"]];
 ---
 <!doctype html>
 <html lang="en">

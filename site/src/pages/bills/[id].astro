@@ -1,7 +1,7 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
-import { bills, url, fmtDate, fmtNum, TOPICS, STAGE_LABEL, lobbying, statePositions, type Bill } from "../../lib/data";
+import { bills, url, fmtDate, fmtNum, TOPICS, STAGE_LABEL, lobbying, statePositions, orgHref, type Bill } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
@@ -82,7 +82,7 @@ const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.positio
             : `${lobOrgs === 1 ? "One organization" : `${lobOrgs} organizations`} named this bill in federal lobbying reports.`}
             {bill.tier === 2 && " This is a broad bill, so most of these reports likely concern its other provisions."} Each row is one quarterly report; the client is who paid, the firm is who lobbied for them.</p>
           <table class="table"><thead><tr><th>Client</th><th>Lobbying firm</th><th>Quarter</th><th></th></tr></thead>
-            <tbody>{lob.map((l) => <tr><td>{l.client}</td><td>{l.registrant === l.client ? "In-house" : l.registrant}</td><td class="tabular">{l.period}</td><td><a href={l.url}>Report</a></td></tr>)}</tbody>
+            <tbody>{lob.map((l) => <tr><td>{orgHref(l.client) ? <a href={orgHref(l.client)!}>{l.client}</a> : l.client}</td><td>{l.registrant === l.client ? "In-house" : l.registrant}</td><td class="tabular">{l.period}</td><td><a href={l.url}>Report</a></td></tr>)}</tbody>
           </table>
         </>
       ) : (
@@ -100,7 +100,7 @@ const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.positio
           {byPos.map((g) => (
             <div class="positions">
               <h3>{POS_LABEL[g.p]}<span class="count">{g.orgs.length}</span></h3>
-              <p>{g.orgs.map((x) => x.organization).join(", ")}</p>
+              <p>{g.orgs.map((x, i) => <>{i > 0 && ", "}{orgHref(x.organization) ? <a href={orgHref(x.organization)!}>{x.organization}</a> : x.organization}</>)}</p>
             </div>
           ))}
           <p class="quiet small">Source: <a href={positions[0].source_url}>{bill.jurisdiction.name} lobbyist bill positions</a>, retrieved {fmtDate(posData.retrieved_at.slice(0, 10))}.</p>

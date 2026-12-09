@@ -74,7 +74,8 @@ def slug(key: str) -> str:
 
 _SMALL = {"AND", "THE", "FOR", "OF", "IN", "ON", "TO", "AT", "BY"}
 _WORDS = {"INC", "CO", "ACT", "NEW", "ONE", "OUR", "ALL", "AIR", "ART", "CAR", "LAW", "OIL", "GAS", "TAX", "SEA", "SKY",
-          "SUN", "BIG", "BAY", "RED", "WAY", "CAN", "HOME", "NET", "WEB", "BOX", "KEY", "USE"}
+          "SUN", "BIG", "BAY", "RED", "WAY", "CAN", "HOME", "NET", "WEB", "BOX", "KEY", "USE", "ELI", "DOW", "JOE", "ANN",
+          "BAR", "FAN", "FUN", "INN", "LAB", "MAP", "PET", "TOP", "TEA", "ICE"}
 _KNOWN = {"AARP": "AARP", "CTIA": "CTIA", "FEDEX": "FedEx", "PHRMA": "PhRMA", "NCTA": "NCTA", "SIIA": "SIIA", "CCIA": "CCIA",
           "AHIP": "AHIP", "USTELECOM": "USTelecom", "TECHNET": "TechNet", "OPENAI": "OpenAI", "NVIDIA": "NVIDIA",
           "PAYPAL": "PayPal", "LINKEDIN": "LinkedIn", "YOUTUBE": "YouTube", "TIKTOK": "TikTok", "SPACEX": "SpaceX",
@@ -191,7 +192,11 @@ def build() -> dict:
             r["slug"] = f"{r['slug']}-{zlib.crc32(r['key'].encode()) % 10000}"
         seen.add(r["slug"])
     out.sort(key=lambda r: (-r["rank_spend"], -r["bill_count"], r["name"]))
-    return {"generated": NOW, "federal": {k: fed.get(k) for k in ("retrieved_at", "complete", "totals_complete", "disclaimer", "spend_note")},
+    names = {n: r["slug"] for r in out for n in r["aka"]}
+    for r in out:
+        for n in orgs[r["key"]]["names"]:
+            names.setdefault(n, r["slug"])
+    return {"generated": NOW, "slugs": names, "federal": {k: fed.get(k) for k in ("retrieved_at", "complete", "totals_complete", "disclaimer", "spend_note")},
             "states": sources, "orgs": out}
 
 

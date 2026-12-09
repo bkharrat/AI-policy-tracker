@@ -101,6 +101,44 @@ export function statePositions(code: string) {
   return _statePos[k];
 }
 
+export type OrgBill = { id: string; reports?: number; position?: string; date?: string | null };
+export type Org = {
+  key: string; slug: string; name: string; aka: string[];
+  federal: null | {
+    ai_reports: number; ai_spend: number; ai_spend_by_period: Record<string, number>;
+    total_by_year: Record<string, number> | null; bills: OrgBill[]; firms: string[];
+    activities: { period: string; registrant: string; text: string; url: string }[]; latest: string | null;
+  };
+  states: Record<string, { bills: OrgBill[]; spend: { amount: number; period?: string; basis?: string } | null }>;
+  bill_count: number; state_count: number; supports: number; opposes: number;
+  state_spend: number; federal_total: number | null; federal_ai_spend: number | null; rank_spend: number;
+};
+type OrgFile = {
+  generated: string; slugs: Record<string, string>;
+  federal: { retrieved_at?: string; complete?: boolean; totals_complete?: boolean; disclaimer?: string; spend_note?: string };
+  states: Record<string, { source: string; source_url: string; retrieved_at: string; kinds: string[]; note?: string }>;
+  orgs: Org[];
+};
+let _orgs: OrgFile | null = null;
+export function orgData(): OrgFile {
+  if (!_orgs) _orgs = readJSON<OrgFile>("orgs.json", { generated: "", slugs: {}, federal: {}, states: {}, orgs: [] });
+  return _orgs;
+}
+export const orgs = () => orgData().orgs;
+/** The organization page for a name as a source spelled it, if there is one. */
+export const orgHref = (name: string) => (orgData().slugs[name] ? url(`/lobbying/${orgData().slugs[name]}`) : null);
+export const fmtMoney = (n: number | null | undefined) => {
+  if (n == null) return "–";
+  if (n >= 1e9) return `$${(n / 1e9).toFixed(1)}B`;
+  if (n >= 1e6) return `$${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1)}M`;
+  if (n >= 1e3) return `$${Math.round(n / 1e3)}K`;
+  return `$${Math.round(n)}`;
+};
+export const POSITION_LABEL: Record<string, string> = {
+  support: "Supported", oppose: "Opposed", amend: "Sought changes", neutral: "Neutral", monitor: "Monitored", lobbied: "Lobbied on",
+};
+export const STATE_NAME = (code: string) => STATES[code] ?? code;
+
 export const summary = () => readJSON<Record<string, number | string | boolean>>("summary.json", {});
 
 export const STAGE_LABEL: Record<Stage, string> = {
