@@ -82,3 +82,17 @@ def test_whole_bill_about_ai_without_summary_is_tier_1():
         "The label shall state that the content was created with artificial intelligence."
     )
     assert classify("Elections; disclosures", text=text).tier == 1
+
+
+def test_intimate_digital_depiction_counts():
+    text = '"Intimate digital depiction" means a realistic digitally fabricated image. A person commits an offense by disclosing an intimate digital depiction.'
+    assert classify("Creates the offense of disclosure of intimate digital depictions", text=text).tier == 1
+
+
+def test_federal_register_routine_notice_is_dropped():
+    from tracker.federal_register import is_ai_action
+
+    meeting = {"type": "Notice", "title": "Notice of Public Meetings of the Maryland Advisory Committee", "abstract": "The committee will discuss artificial intelligence and machine learning in civil rights."}
+    rfi = {"type": "Notice", "title": "Request for Information on Security Considerations for Artificial Intelligence Agents", "abstract": ""}
+    export = {"type": "Rule", "title": "Enhanced Favorable Treatment for the United Arab Emirates", "abstract": "Revises controls on advanced computing items used to train artificial intelligence models, including frontier models."}
+    assert not is_ai_action(meeting) and is_ai_action(rfi) and is_ai_action(export)

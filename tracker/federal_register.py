@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -18,6 +19,7 @@ from .terms import clean, load_terms
 
 API = "https://www.federalregister.gov/api/v1/documents.json"
 OUT = Path(__file__).resolve().parent.parent / "data" / "actions.json"
+REVIEW_OUT = OUT.with_name("actions_review.json")
 TYPES = ["PRESDOCU", "RULE", "PRORULE", "NOTICE"]
 # One query per term; results are deduplicated by document number.
 SEARCH_TERMS = ['"artificial intelligence"', '"machine learning"', "deepfake", '"automated decision"']
@@ -59,10 +61,31 @@ def fetch(since: date, until: date) -> list[dict]:
     return docs
 
 
-def is_ai_action(doc: dict) -> bool:
+# Routine paperwork that mentions AI in passing: meetings, nominations, filings.
+ROUTINE = re.compile(
+    r"meeting|sunshine act|advisory committee|nominations?|self-regulatory organizations|"
+    r"information collection|cooperative research and development agreement|privacy act of 1974|"
+    r"submission for omb review|termination of",
+    re.I,
+)
+
+
+def decide(doc: dict) -> str:
+    """'publish' if the title names AI or the abstract is substantially about AI (2+ mentions);
+    'review' for a single abstract mention (kept off the site, listed for review); else 'drop'."""
     terms = load_terms()
-    head = clean(f"{doc.get('title') or ''}. {doc.get('abstract') or ''}", terms)
-    return bool(terms.core.search(head))
+    title = clean(doc.get("title"), terms)
+    abstract = clean(doc.get("abstract"), terms)
+    if terms.core.search(title) or terms.standalone_ai.search(title):
+        return "publish"
+    if doc.get("type") == "Notice" and ROUTINE.search(title):
+        return "drop"
+    mentions = len(terms.core.findall(abstract))
+    return "publish" if mentions >= 2 else "review" if mentions == 1 else "drop"
+
+
+def is_ai_action(doc: dict) -> bool:
+    return decide(doc) == "publish"
 
 
 def to_record(doc: dict) -> dict:
@@ -89,16 +112,21 @@ def main() -> None:
     ap.add_argument("--since", default="2025-01-20")
     args = ap.parse_args()
     docs = fetch(date.fromisoformat(args.since), date.today())
-    seen, records = set(), []
+    seen, records, review = set(), [], []
     for d in docs:
-        if d["document_number"] in seen or not is_ai_action(d):
+        if d["document_number"] in seen:
             continue
         seen.add(d["document_number"])
-        records.append(to_record(d))
-    records.sort(key=lambda r: r["published"] or "", reverse=True)
-    OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text(json.dumps(records, indent=1, ensure_ascii=False) + "\n")
-    print(f"{len(docs)} documents matched the search; {len(records)} kept as AI actions")
+        verdict = decide(d)
+        if verdict == "publish":
+            records.append(to_record(d))
+        elif verdict == "review":
+            review.append(to_record(d))
+    for rows, path in ((records, OUT), (review, REVIEW_OUT)):
+        rows.sort(key=lambda r: r["published"] or "", reverse=True)
+        path.parent.mkdir(exist_ok=True)
+        path.write_text(json.dumps(rows, indent=1, ensure_ascii=False) + "\n")
+    print(f"{len(seen)} documents matched the search; {len(records)} published, {len(review)} held for review")
 
 
 if __name__ == "__main__":

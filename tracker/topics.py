@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import re
 
-_AI_MEDIA = r"(deep[\s-]?fakes?|synthetic media|synthetic content|digitally (altered|manipulated)|digital replicas?|(ai|artificially)[\s-]generated|materially deceptive)"
+_AI_MEDIA = r"(deep[\s-]?fakes?|synthetic media|synthetic content|digitally (altered|manipulated|fabricated)|digital (replicas?|depictions?|likeness)|(ai|artificially|computer)[\s-]generated|materially deceptive|fabricated depictions?|altered sexual depictions?|artificial sexual material)"
 
 # topic -> (pattern, extra pattern that must also match or None)
 RULES: dict[str, tuple[str, str | None]] = {
@@ -15,7 +15,7 @@ RULES: dict[str, tuple[str, str | None]] = {
     "chatbots-minors": (r"chatbots?|(ai|artificial intelligence) compan(ion|ions)|companion (chatbots?|ai)|conversational ai", None),
     "disclosure-labeling": (r"watermarks?|provenance|content credentials?|\blabel(s|ed|ing)?\b|disclos(e|ure) that", None),
     "government-use": (r"state agenc(y|ies)|government(al)? (use|entit(y|ies))|public entit(y|ies)|procurement|agency use", None),
-    "health-care": (r"\b(health care|healthcare|medical|patients?|clinical|utilization review|prior authorization)\b", None),
+    "health-care": (r"\b(health care|healthcare|medical|patients?|clinical|utilization review|prior authorization|mental health|therap(y|ist|ists)|health services)\b", None),
     "insurance": (r"\binsur(er|ers|ance)\b", None),
     "algorithmic-pricing": (r"algorithmic pricing|pricing algorithms?|surveillance pricing|rent[\s-]setting|rental pricing", None),
     "facial-recognition": (r"facial recognition|face recognition|biometric surveillance", None),

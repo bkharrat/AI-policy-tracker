@@ -19,6 +19,7 @@ from jsonschema import Draft202012Validator
 
 from . import topics as topic_rules
 from .classify import classify
+from .openstates import in_scope
 from .stage import RANK, confirm_enacted, guard_regression, state_stage
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -170,6 +171,10 @@ def main() -> None:
     for path in sorted(RAW_BILLS.glob("*.json")):
         bill = json.loads(path.read_text())
         slug = path.stem
+        if not in_scope(bill):
+            (BILLS / f"{slug}.json").unlink(missing_ok=True)
+            candidates.pop(slug, None)
+            continue
         text_path = TEXT / f"{slug}.txt"
         text = text_path.read_text() if text_path.exists() else None
         out = BILLS / f"{slug}.json"

@@ -79,8 +79,13 @@ def slug(bill: dict) -> str:
     return re.sub(r"[^a-z0-9]+", "-", raw).strip("-")
 
 
+def in_scope(bill: dict) -> bool:
+    """50 states only, and no Montana-style draft requests ("LC 1234"), which duplicate real bills."""
+    return bool(state_code(bill)) and not re.match(r"^LC\b", bill.get("identifier", "").upper())
+
+
 def save_bill(bill: dict) -> bool:
-    if not state_code(bill):
+    if not in_scope(bill):
         return False
     RAW.mkdir(parents=True, exist_ok=True)
     (RAW / f"{slug(bill)}.json").write_text(json.dumps(bill, ensure_ascii=False))
