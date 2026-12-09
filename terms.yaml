@@ -108,6 +108,11 @@ excluded_phrases:
 
 # Excluded topics: if one of these is in the title and no core term is, the bill is out.
 excluded_title_topics:
+  - geoengineering
+  - geo-engineering
+  - atmospheric protection
+  - weather modification
+  - license plate
   - autonomous vehicle
   - automated driving system
   - self-driving
