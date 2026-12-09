@@ -1,0 +1,30 @@
+name: probe-tx
+# One-off: list the Texas Legislature's FTP site (its sanctioned bulk channel) to find witness lists.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - run: |
+          mkdir out
+          base=ftp://ftp.legis.state.tx.us/bills/89R
+          for p in "" "witlistbill/" "witlistbill/html/" "witlistbill/html/house_bills/" "witlistbill/html/senate_bills/" "witlistmtg/" "witlistmtg/html/"; do
+            echo "== $base/$p" >> out/listing.txt
+            curl -s --max-time 60 --list-only "$base/$p" | head -200 >> out/listing.txt || echo "failed $p" >> out/listing.txt
+          done
+          d=$(curl -s --max-time 60 --list-only "$base/witlistbill/html/house_bills/" | head -2 | tail -1)
+          echo "first house dir: $d" >> out/listing.txt
+          curl -s --max-time 60 --list-only "$base/witlistbill/html/house_bills/$d/" | head -50 >> out/listing.txt
+          f=$(curl -s --max-time 60 --list-only "$base/witlistbill/html/house_bills/$d/" | head -1)
+          curl -s --max-time 60 "$base/witlistbill/html/house_bills/$d/$f" -o "out/sample_$f" || true
+          curl -s --max-time 60 --list-only "$base/witlistbill/html/house_bills/HB00100_HB00199/" | head -120 >> out/listing.txt || true
+          for f in HB00149H.htm HB00149S.htm; do curl -s --max-time 60 "$base/witlistbill/html/house_bills/HB00100_HB00199/$f" -o "out/$f" || true; done
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tx-probe
+          path: out
