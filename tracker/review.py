@@ -23,8 +23,23 @@ def load(name: str):
     return json.loads((DATA / name).read_text())
 
 
-def sample(n_published: int = 120, n_excluded: int = 80) -> None:
+def all_candidates() -> dict:
+    """State candidates plus Congress candidates, in one shape."""
     cands = load("candidates.json")
+    fed = load("state/congress.json").get("candidates", {}) if (DATA / "state/congress.json").exists() else {}
+    for rid, c in fed.items():
+        rec = DATA / "bills" / f"{rid}.json"
+        r = json.loads(rec.read_text()) if rec.exists() else {}
+        kind, num = rid.split("-")[2:4]
+        cands[rid] = {"tier": c["tier"], "reason": c["reason"], "title": c["title"], "state": "US",
+                      "identifier": f"{kind.upper()} {num}", "description": (r.get("summary") or "")[:600], "snippet": "",
+                      "url": f"https://www.congress.gov/bill/119th-congress/{'house' if kind.startswith('h') else 'senate'}-bill/{num}" if kind in ("hr", "s") else None,
+                      "has_text": r.get("has_text")}
+    return cands
+
+
+def sample(n_published: int = 160, n_excluded: int = 100) -> None:
+    cands = all_candidates()
     rng = random.Random(2026)
     published = sorted(k for k, c in cands.items() if c["tier"] in (1, 2))
     excluded = sorted(k for k, c in cands.items() if c["tier"] == 0)
@@ -47,7 +62,7 @@ def sample(n_published: int = 120, n_excluded: int = 80) -> None:
 
 
 def score() -> None:
-    cands = load("candidates.json")
+    cands = all_candidates()
     labels = json.loads((OUT / "labels.json").read_text())
     rows = [(cands[k]["tier"], v) for k, v in labels.items() if k in cands and k in {r["id"] for r in json.loads((OUT / "sample.json").read_text()) if r["group"] != "review"}]
     tp = sum(1 for rule, lab in rows if rule in (1, 2) and lab in (1, 2))
