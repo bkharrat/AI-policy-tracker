@@ -40,6 +40,11 @@ SEARCHES = [
     '"digital replica"', "chatbot", '"automated decision"', '"algorithmic discrimination"',
     '"generative"', '"facial recognition"', '"digitally altered" OR "digitally fabricated" OR "digital depiction"',
     '"algorithmic pricing" OR "pricing algorithm"', '"neural network" OR "large language model" OR "frontier model"',
+    # Deepfake and AI child-abuse-image laws often avoid the words "artificial intelligence".
+    '"computer-generated"', '"synthetically created" OR "synthetically generated" OR "synthetic intimate"',
+    '"morphed image" OR "digitally forged" OR "forged digital" OR "digital forgery"',
+    '"intimate digital depiction" OR "altered sexual depiction" OR "realistic depiction"',
+    '"surveillance pricing" OR "algorithmic device" OR "rent-setting"',
 ]
 
 
@@ -208,7 +213,10 @@ def main() -> None:
     try:
         by_title, total = scan(c, state)
         state["archived_bills"] = total
-        full = os.environ.get("LEGISCAN_FULL_SEARCH") == "1" or datetime.now(timezone.utc).weekday() == 6 or not state.get("search_hits")
+        queries_changed = state.get("search_queries") != SEARCHES
+        full = (os.environ.get("LEGISCAN_FULL_SEARCH") == "1" or datetime.now(timezone.utc).weekday() == 6
+                or not state.get("search_hits") or queries_changed)
+        state["search_queries"] = SEARCHES
         hits = search_candidates(c, full)
         if not full:
             hits = {**state.get("search_hits", {}), **hits}
