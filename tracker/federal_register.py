@@ -135,6 +135,8 @@ def main() -> None:
     docs = fetch(date.fromisoformat(args.since), date.today())
     seen, records, review, session = set(), [], [], requests.Session()
     terms = load_terms()
+    ov_path = OUT.parent / "overrides.json"
+    overrides = json.loads(ov_path.read_text()) if ov_path.exists() else {}
     for d in docs:
         if d["document_number"] in seen:
             continue
@@ -142,6 +144,9 @@ def main() -> None:
         title = clean(d.get("title"), terms)
         needs_text = not (terms.core.search(title) or terms.standalone_ai.search(title))
         verdict = decide(d, full_text(d, session) if needs_text else None)
+        o = overrides.get(f"fr-{d['document_number']}")
+        if o and "tier" in o:
+            verdict = "publish" if o["tier"] in (1, 2) else "drop"
         if verdict == "publish":
             records.append(to_record(d))
         elif verdict == "review":

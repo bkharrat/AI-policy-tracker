@@ -32,7 +32,7 @@ def all_candidates() -> dict:
         r = json.loads(rec.read_text()) if rec.exists() else {}
         kind, num = rid.split("-")[2:4]
         cands[rid] = {"tier": c["tier"], "reason": c["reason"], "title": c["title"], "state": "US",
-                      "identifier": f"{kind.upper()} {num}", "description": (r.get("summary") or "")[:600], "snippet": "",
+                      "identifier": f"{kind.upper()} {num}", "description": ((r.get("summary") or {}).get("text") or "")[:600], "snippet": "",
                       "url": f"https://www.congress.gov/bill/119th-congress/{'house' if kind.startswith('h') else 'senate'}-bill/{num}" if kind in ("hr", "s") else None,
                       "has_text": r.get("has_text")}
     return cands
