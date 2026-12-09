@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ["site/**", ".github/workflows/deploy.yml"]
   workflow_run:
-    workflows: ["nightly"]
+    workflows: ["nightly", "federal"]
     types: [completed]
   workflow_dispatch:
 permissions:
