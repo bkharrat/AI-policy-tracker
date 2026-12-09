@@ -15,6 +15,7 @@ from pathlib import Path
 
 import requests
 
+from .classify import classify
 from .terms import clean, load_terms
 
 API = "https://www.federalregister.gov/api/v1/documents.json"
@@ -26,7 +27,7 @@ SEARCH_TERMS = ['"artificial intelligence"', '"machine learning"', "deepfake", '
 FIELDS = [
     "document_number", "title", "abstract", "type", "subtype", "publication_date",
     "html_url", "agencies", "executive_order_number", "signing_date",
-    "regulations_dot_gov_info",
+    "regulations_dot_gov_info", "raw_text_url",
 ]
 
 
@@ -70,18 +71,34 @@ ROUTINE = re.compile(
 )
 
 
-def decide(doc: dict) -> str:
+def decide(doc: dict, text: str | None = None) -> str:
     """'publish' if the title names AI or the abstract is substantially about AI (2+ mentions);
-    'review' for a single abstract mention (kept off the site, listed for review); else 'drop'."""
+    'review' for a single abstract mention (kept off the site, listed for review); else 'drop'.
+    Routine notices (meetings, paperwork, filings) are dropped even when their title says AI.
+    Presidential documents have no abstract, so their full text goes through the bill classifier."""
     terms = load_terms()
     title = clean(doc.get("title"), terms)
     abstract = clean(doc.get("abstract"), terms)
-    if terms.core.search(title) or terms.standalone_ai.search(title):
-        return "publish"
     if doc.get("type") == "Notice" and ROUTINE.search(title):
         return "drop"
+    if terms.core.search(title) or terms.standalone_ai.search(title):
+        return "publish"
+    if text:
+        tier = classify(doc.get("title"), None, text, None).tier
+        return "publish" if tier in (1, 2) else "review" if tier == "review" else "drop"
     mentions = len(terms.core.findall(abstract))
     return "publish" if mentions >= 2 else "review" if mentions == 1 else "drop"
+
+
+def full_text(doc: dict, session: requests.Session) -> str | None:
+    url = doc.get("raw_text_url")
+    if doc.get("type") != "Presidential Document" or not url:
+        return None
+    try:
+        r = session.get(url, timeout=60)
+        return r.text if r.ok else None
+    except requests.RequestException:
+        return None
 
 
 def is_ai_action(doc: dict) -> bool:
@@ -112,12 +129,15 @@ def main() -> None:
     ap.add_argument("--since", default="2025-01-20")
     args = ap.parse_args()
     docs = fetch(date.fromisoformat(args.since), date.today())
-    seen, records, review = set(), [], []
+    seen, records, review, session = set(), [], [], requests.Session()
+    terms = load_terms()
     for d in docs:
         if d["document_number"] in seen:
             continue
         seen.add(d["document_number"])
-        verdict = decide(d)
+        title = clean(d.get("title"), terms)
+        needs_text = not (terms.core.search(title) or terms.standalone_ai.search(title))
+        verdict = decide(d, full_text(d, session) if needs_text else None)
         if verdict == "publish":
             records.append(to_record(d))
         elif verdict == "review":
