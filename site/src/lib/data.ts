@@ -52,21 +52,42 @@ export const federalBills = () => bills().filter((b) => b.jurisdiction.level ===
 export const actions = () => readJSON<Action[]>("actions.json", []);
 export type LobbyEntry = { client: string; registrant: string; period: string; url: string; amount: number | null; filing_uuid: string };
 export type Lobbying = {
-  retrieved_at: string; complete: boolean; disclaimer: string;
+  retrieved_at: string; complete: boolean; disclaimer: string; amount_note?: string;
   by_bill: Record<string, LobbyEntry[]>;
+  by_bill_counts?: Record<string, number>;
   ai_general: (LobbyEntry & { snippet: string })[];
   by_client: Record<string, { filings: number; periods: string[]; bills: string[] }>;
 };
 export const lobbying = () => readJSON<Lobbying | null>("lobbying.json", null);
 
-/** Organizations that lobbied Congress on AI: named an AI bill we track, or described AI work. */
+/** "Microsoft Corporation" and "MICROSOFT CORP." are one organization in the ranking. */
+const orgKey = (s: string) =>
+  s.toUpperCase().replace(/\(.*?\)/g, " ").replace(/[.,]/g, " ")
+    .replace(/\b(AND (ITS )?AFFILIATES|INCORPORATED|INC|LLC|L L C|CORPORATION|CORP|CO|COMPANY|LTD|LP|PLC|USA)\b/g, " ")
+    .replace(/\s+/g, " ").trim();
+
+/** Organizations lobbying Congress on AI, counted by reports that describe AI work or name a bill whose
+ *  main subject is AI. Broad bills with an AI section (budget and defense bills) are left out of the count,
+ *  since most reports on them concern other provisions. */
 export function aiLobbyists(limit = 15) {
   const l = lobbying();
   if (!l) return [];
-  const name: Record<string, string> = {};
-  for (const e of [...Object.values(l.by_bill).flat(), ...l.ai_general]) name[e.client.toUpperCase()] ??= e.client;
-  return Object.entries(l.by_client)
-    .map(([k, v]) => ({ client: name[k] ?? k, filings: v.filings, bills: v.bills.length, latest: v.periods[0] }))
+  const tier1 = new Set(federalBills().filter((b) => b.tier === 1).map((b) => b.id));
+  const orgs = new Map<string, { client: string; reports: Set<string>; bills: Set<string>; latest: string }>();
+  const add = (e: LobbyEntry, bill?: string) => {
+    const k = orgKey(e.client);
+    const o = orgs.get(k) ?? { client: e.client, reports: new Set<string>(), bills: new Set<string>(), latest: e.period };
+    o.reports.add(e.filing_uuid);
+    if (bill) o.bills.add(bill);
+    if (e.period > o.latest) o.latest = e.period;
+    if (e.client.length < o.client.length) o.client = e.client;
+    orgs.set(k, o);
+  };
+  l.ai_general.forEach((e) => add(e));
+  for (const [bill, entries] of Object.entries(l.by_bill)) if (tier1.has(bill)) entries.forEach((e) => add(e, bill));
+  const title = (s: string) => (s === s.toUpperCase() ? s.toLowerCase().replace(/\b([a-z])/g, (m) => m.toUpperCase()).replace(/\b(Llc|Usa|Pbc|Ai|Ibm|Amd|Ieee|Aarp|Aflac)\b/g, (m) => m.toUpperCase()) : s);
+  return [...orgs.values()]
+    .map((o) => ({ client: title(o.client), filings: o.reports.size, bills: o.bills.size, latest: o.latest }))
     .sort((a, b) => b.filings - a.filings || b.bills - a.bills)
     .slice(0, limit);
 }

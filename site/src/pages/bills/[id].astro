@@ -1,7 +1,7 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
-import { bills, url, fmtDate, TOPICS, STAGE_LABEL, lobbying, statePositions, type Bill } from "../../lib/data";
+import { bills, url, fmtDate, fmtNum, TOPICS, STAGE_LABEL, lobbying, statePositions, type Bill } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
@@ -28,6 +28,7 @@ const lob = bill.lobbying ?? [];
 const decode = (s: string) => s.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
 const who = (s: { name: string; party: string | null }) => (s.party && !/\[[A-Z]+-/.test(s.name) ? `${s.name} (${s.party})` : s.name);
 const lobOrgs = new Set(lob.map((l) => l.client.toUpperCase())).size;
+const lobTotal = bill.signals.lobbying_filings ?? lob.length;
 const lobData = bill.jurisdiction.level === "federal" ? lobbying() : null;
 const posData = bill.jurisdiction.level === "state" ? statePositions(bill.jurisdiction.code) : null;
 const positions = posData?.by_bill[bill.id] ?? [];
@@ -76,7 +77,10 @@ const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.positio
       <h2>Who lobbied on it</h2>
       {lob.length > 0 ? (
         <>
-          <p class="quiet">{lobOrgs === 1 ? "One organization" : `${lobOrgs} organizations`} named this bill in federal lobbying reports. Each row is one quarterly report; the client is who paid, the firm is who lobbied for them.</p>
+          <p class="quiet">{lobTotal > lob.length
+            ? `${fmtNum(lobTotal)} federal lobbying reports name this bill; the ${lob.length} most recent are listed.`
+            : `${lobOrgs === 1 ? "One organization" : `${lobOrgs} organizations`} named this bill in federal lobbying reports.`}
+            {bill.tier === 2 && " This is a broad bill, so most of these reports likely concern its other provisions."} Each row is one quarterly report; the client is who paid, the firm is who lobbied for them.</p>
           <table class="table"><thead><tr><th>Client</th><th>Lobbying firm</th><th>Quarter</th><th></th></tr></thead>
             <tbody>{lob.map((l) => <tr><td>{l.client}</td><td>{l.registrant === l.client ? "In-house" : l.registrant}</td><td class="tabular">{l.period}</td><td><a href={l.url}>Report</a></td></tr>)}</tbody>
           </table>

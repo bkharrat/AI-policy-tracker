@@ -45,6 +45,7 @@ SAVE_EVERY = 100  # pages
 SNIPPET = 200
 QUARTERS = {"first_quarter": "Q1", "second_quarter": "Q2", "third_quarter": "Q3", "fourth_quarter": "Q4"}
 AMOUNT_NOTE = "reported for the whole filing, across all issues"
+PER_BILL = 150
 # Wording the API's terms of service require (https://lda.gov/api/tos/), with the retrieval date.
 DISCLAIMER = ("Senate Office of Public Records cannot vouch for the data or analyses derived from these data "
               "after the data have been retrieved from LDA.gov.")
@@ -257,7 +258,7 @@ def build_output(state: dict) -> dict:
         if not r["bills"] and not r["ai"]:
             continue  # an amendment that dropped the AI text or bills it replaced
         entry = {"client": r["client"], "registrant": r["registrant"], "period": r["period"], "filing_uuid": uuid,
-                 "url": r["url"], "amount": r["amount"], "amount_note": AMOUNT_NOTE}
+                 "url": r["url"], "amount": r["amount"]}
         for b in r["bills"]:
             by_bill.setdefault(b, []).append(entry)
         ai_general += [{**entry, "snippet": s} for s in r["ai"]]
@@ -265,12 +266,18 @@ def build_output(state: dict) -> dict:
         c["filings"] += 1
         c["periods"].add(r["period"])
         c["bills"].update(r["bills"])
+    # Only bills the tracker publishes, and at most PER_BILL of the newest reports each, with the full
+    # count kept separately: omnibus bills such as H.R. 1 are named in thousands of reports.
+    tracked = {p.stem for p in BILLS.glob("us-119-*.json")}
+    counts = {b: len({e["filing_uuid"] for e in v}) for b, v in by_bill.items() if b in tracked}
     return {
         "retrieved_at": NOW,
         "source": "Lobbying Disclosure Act LD-2 reports, https://lda.gov/api/v1/filings/",
         "disclaimer": DISCLAIMER,
+        "amount_note": AMOUNT_NOTE,
         "complete": all(state["backfilled"].get(str(y)) for y in YEARS),
-        "by_bill": dict(sorted(by_bill.items())),
+        "by_bill_counts": dict(sorted(counts.items())),
+        "by_bill": {b: v[:PER_BILL] for b, v in sorted(by_bill.items()) if b in tracked},
         "ai_general": ai_general,
         "by_client": {k: {"filings": v["filings"], "periods": sorted(v["periods"], reverse=True), "bills": sorted(v["bills"])}
                       for k, v in sorted(clients.items())},
@@ -280,14 +287,16 @@ def build_output(state: dict) -> dict:
 def attach(records_dir: Path, by_bill: dict | None = None) -> int:
     """Write the lobbying array and signals.lobbying_filings into each us-119-*.json that exists. Nothing
     else in the record changes. by_bill defaults to the one in data/lobbying.json. Returns files changed."""
+    counts = {}
     if by_bill is None:
-        by_bill = json.loads(OUT.read_text()).get("by_bill", {}) if OUT.exists() else {}
+        data = json.loads(OUT.read_text()) if OUT.exists() else {}
+        by_bill, counts = data.get("by_bill", {}), data.get("by_bill_counts", {})
     changed = 0
     for p in sorted(Path(records_dir).glob("us-119-*.json")):
         rec = json.loads(p.read_text())
         entries = by_bill.get(p.stem, [])
         lobbying = [{k: e[k] for k in ("client", "registrant", "period", "url")} for e in entries]
-        filings = len({e["filing_uuid"] for e in entries})
+        filings = counts.get(p.stem, len({e["filing_uuid"] for e in entries}))
         if rec.get("lobbying") == lobbying and (rec.get("signals") or {}).get("lobbying_filings") == filings:
             continue
         rec["lobbying"] = lobbying
@@ -341,7 +350,7 @@ def main() -> None:
         save_state(state)
     out = build_output(state)
     OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False))
-    changed = 0 if args.no_attach else attach(BILLS, out["by_bill"])
+    changed = 0 if args.no_attach else attach(BILLS)
     print(f"Lobbying: {read} filings read, {len(state['tracked']) - before} new bills searched, {c.calls} API calls; "
           f"{len(out['by_bill'])} bills named, {len(out['ai_general'])} AI activities, {len(out['by_client'])} clients; "
           f"{changed} bill records updated{'' if out['complete'] else '; backfill not finished'}{stopped}")

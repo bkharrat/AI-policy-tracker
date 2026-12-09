@@ -17,7 +17,7 @@ const top = aiLobbyists(20);
   <section class="section"><h2>Bills in Congress<span class="count">{fed.length}</span></h2><ul class="rows">{fed.map((b) => <BillRow bill={b} />)}</ul></section>
   {lob && top.length > 0 && (
     <section class="section"><h2>Who is lobbying Congress on AI</h2>
-      <p class="quiet">Organizations whose federal lobbying reports name an AI bill tracked here or describe lobbying on AI, ranked by number of reports since January 2025{lob.complete ? "" : ". Older 2025 reports are still being read in, so counts will rise"}. From the Senate's Lobbying Disclosure Act database, retrieved {fmtDate(lob.retrieved_at.slice(0, 10))}.</p>
+      <p class="quiet">Organizations whose federal lobbying reports describe lobbying on AI or name a bill whose main subject is AI, ranked by number of quarterly reports since January 2025{lob.complete ? "" : ". Older 2025 reports are still being read in, so counts will rise"}. From the Senate's Lobbying Disclosure Act database, retrieved {fmtDate(lob.retrieved_at.slice(0, 10))}.</p>
       <table class="table"><thead><tr><th>Organization</th><th class="num">Reports</th><th class="num">AI bills named</th><th>Latest quarter</th></tr></thead>
         <tbody>{top.map((c) => <tr><td>{c.client}</td><td class="num">{fmtNum(c.filings)}</td><td class="num">{c.bills}</td><td class="tabular">{c.latest}</td></tr>)}</tbody>
       </table>
