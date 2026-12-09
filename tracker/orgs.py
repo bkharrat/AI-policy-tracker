@@ -112,7 +112,9 @@ def display_name(names: list[str]) -> str:
             return part.capitalize()
         best = " ".join("-".join(fmt(p, i > 0 and j == 0) for j, p in enumerate(w.split("-")))
                         for i, w in enumerate(best.split()))
-    return best
+    # Title-cased acronyms in some sources ("Anthropic Pbc", "Ai Futures Project", "Seiu California").
+    return re.sub(r"\b(Pbc|Llc|Llp|Ai|Usa|Ibm|Aarp|Ctia|Seiu|Aclu|Afl-Cio|Afscme|Naacp|Ccia|Siia|Bsa|Iti|Cta|Nfib|Hr)\b",
+                  lambda m: m.group(0).upper(), best)
 
 
 def _bills_index() -> dict[str, dict]:
