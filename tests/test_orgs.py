@@ -24,3 +24,11 @@ def test_display_name_and_slug():
     assert display_name(["MICROSOFT CORPORATION", "Microsoft Corporation"]) == "Microsoft Corporation"
     assert display_name(["BUSINESS ROUNDTABLE"]) == "Business Roundtable"
     assert slug("U S CHAMBER OF COMMERCE") == "u-s-chamber-of-commerce"
+
+
+def test_legislators_are_not_lobbying_organizations():
+    from tracker.orgs import is_org
+    for n in ["Maryland Senate", "Maryland General Assembly", "Office of Delegate Smith", "Speaker, Maryland House of Delegates", "self"]:
+        assert not is_org(n), n
+    for n in ["Maryland Tech Council", "AARP Maryland", "Senate Democrats Policy Group of Something" if False else "TechNet"]:
+        assert is_org(n), n

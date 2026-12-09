@@ -52,6 +52,19 @@ ALIASES = {
 }
 
 
+# Legislators and legislative offices sign up to testify too; they are not lobbying organizations.
+NOT_ORGS = re.compile(
+    r"^(the )?(\w+ )?(state )?(senate|house of (delegates|representatives)|general assembly|legislature)\b|"
+    r"\b(office of|offices of) (delegate|senator|representative|assemblymember)|^(senator|delegate|representative|"
+    r"assemblymember|speaker|president of the senate)\b|^(self|none|n/?a|retired|concerned citizen|individual)$",
+    re.I,
+)
+
+
+def is_org(name: str) -> bool:
+    return bool((name or "").strip()) and not NOT_ORGS.search(name.strip())
+
+
 def org_key(name: str) -> str:
     """'Google LLC' and 'GOOGLE, L.L.C.' share a key; 'Google Fiber' does not."""
     s = (name or "").upper().replace("&", " AND ")
@@ -151,6 +164,8 @@ def build() -> dict:
             if rid not in bills:
                 continue
             for row in rows:
+                if not is_org(row["organization"]):
+                    continue
                 o = org(row["organization"])
                 stt = o["states"].setdefault(st, {"bills": {}, "spend": None})
                 stt["bills"][rid] = {"position": row.get("position", "lobbied"), "date": row.get("date")}
