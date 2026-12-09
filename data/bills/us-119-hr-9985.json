@@ -60,10 +60,23 @@
  "signals": {
   "days_since_action": 132,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.127
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "COMMON CAUSE",
+   "registrant": "COMMON CAUSE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/fb948efd-d4eb-4a26-bd30-4ceb728e66da/print/"
+  },
+  {
+   "client": "AMERICAN INVESTMENT COUNCIL F/K/A PEGCC",
+   "registrant": "AMERICAN INVESTMENT COUNCIL F/K/A PEGCC",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/673f20c6-9e7b-4587-aa3b-d1d17969a865/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9985/text",
@@ -73,8 +86,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9985",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

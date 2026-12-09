@@ -1,0 +1,374 @@
+{
+ "id": "in-2025-sb-0005",
+ "jurisdiction": {
+  "code": "IN",
+  "name": "Indiana",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB0005",
+ "title": "State fiscal and contracting matters.",
+ "summary": {
+  "text": "State fiscal and contracting matters. Allows a state agency to use artificial intelligence software to prepare information and projections for the state budget. Requires a state agency to provide a quarterly report to the budget committee that details the requests submitted by the state agency for new federal funds or to participate in a new federal program. Provides that, in addition to the quarterly reports, a state agency may not immediately accept an award of new federal funds in certain circumstances or participate in a new federal program before a report has been reviewed by the budget committee. Specifies the contents of the report that must be submitted for budget committee review. Requires a state agency to provide the state comptroller with a contract for inclusion in the Indiana transparency website not later than 30 days after the contract is fully executed. Requires that permanent full-time positions which have been vacant for 90 days or more be reviewed and either reauthorized or eliminated by the budget director. Requires the budget director to provide a quarterly report to the governor's office regarding those positions that were reauthorized or eliminated by the budget director in the preceding three months. Requires a state agency to provide quarterly reports to the budget committee regarding the state agency's active contracts. Provides for the reversion of funds appropriated to a state agency for expenses related to a contract that are unused after the end of the contract term. Requires the department of administration (department) to develop certain contract language to be included in state contracts of $500,000 or more. Requires a state agency to provide a report to the budget committee concerning amendments to a contract that: (1) increase the maximum contract amount by not less than $500,000; or (2) for a contract with an initial maximum contract amount of not less than $500,000, extend the term of the contract by not less than six months. Prohibits a state agency from entering into a nonpublic contract. Requires all contract opportunities of state agencies to be posted in the form of a request for proposals or a request for quotations on the department's website at least 30 days prior to the contract being awarded. Requires the office of the secretary of family and social services and the office of Medicaid policy and planning to do the following: (1) Review monthly reports on the Medicaid program service utilization to identify trends and risks within the state Medicaid program. (2) Post publicly on the office of the secretary of family and social services's website monthly financial reports or expenditures and revenues for each state Medicaid program and commentary providing context for each monthly financial report. (3) Submit a quarterly report to the budget committee.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Expressly authorizes state agencies to use AI software to prepare budget statements and projections",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-14"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-09"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-14",
+  "last_action": "2025-05-06",
+  "enacted": "2025-05-06",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Law 182",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Scott Baldwin",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-020"
+  },
+  {
+   "name": "Chris Garten",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-045"
+  },
+  {
+   "name": "Ryan Mishler",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Daryl Schmitt",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-048"
+  },
+  {
+   "name": "Blake Doriot",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Andy Zay",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Spencer Deery",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-023"
+  },
+  {
+   "name": "Lonnie Randolph",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Travis Holdman",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "Eric Bassler",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-039"
+  },
+  {
+   "name": "Aaron Freeman",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-032"
+  },
+  {
+   "name": "Brett Clark",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-024"
+  },
+  {
+   "name": "Susan Glick",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Scott Alexander",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-026"
+  },
+  {
+   "name": "Brian Buchanan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-007"
+  },
+  {
+   "name": "Justin Busch",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Jean Leising",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-042"
+  },
+  {
+   "name": "Stacey Donato",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "James Buck",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-021"
+  },
+  {
+   "name": "Greg Walker",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-041"
+  },
+  {
+   "name": "Gary Byrne",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-047"
+  },
+  {
+   "name": "Mike Bohacek",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-008"
+  },
+  {
+   "name": "Randy Maxwell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-043"
+  },
+  {
+   "name": "Eric Koch",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-044"
+  },
+  {
+   "name": "Mike Gaskill",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "Ronnie Alting",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "David Niezgodski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Jeff Raatz",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Cyndi Carrasco",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-036"
+  },
+  {
+   "name": "Dan Dernulc",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "Tyler Johnson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "James Tomes",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-049"
+  },
+  {
+   "name": "Kyle Walker",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Greg Goode",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-038"
+  },
+  {
+   "name": "Michael Young",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-035"
+  },
+  {
+   "name": "Matthew Lehman",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-079"
+  },
+  {
+   "name": "Craig Snow",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Danny Lopez",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-039"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-28",
+   "chamber": "upper",
+   "motion": "Senate - Third reading",
+   "yes": 49,
+   "no": 0,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0005/rollcalls/SB0005.27_S.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "lower",
+   "motion": "House - Amendment #5 (Lehman) prevailed",
+   "yes": 68,
+   "no": 27,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0005/rollcalls/SB0005.383_H.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "lower",
+   "motion": "House - ",
+   "yes": 63,
+   "no": 28,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0005/rollcalls/SB0005.384_H.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "lower",
+   "motion": "House - Amendment #2 (Lopez) prevailed",
+   "yes": 65,
+   "no": 30,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0005/rollcalls/SB0005.385_H.pdf"
+  },
+  {
+   "date": "2025-04-08",
+   "chamber": "lower",
+   "motion": "House - Third reading",
+   "yes": 92,
+   "no": 1,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0005/rollcalls/SB0005.388_H.pdf"
+  },
+  {
+   "date": "2025-04-23",
+   "chamber": "upper",
+   "motion": "Senate - Conference Committee Report 1",
+   "yes": 48,
+   "no": 0,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0005/rollcalls/SB0005.488_S.pdf"
+  },
+  {
+   "date": "2025-04-23",
+   "chamber": "lower",
+   "motion": "House - Rules Suspended. Conference Committee Report 1",
+   "yes": 90,
+   "no": 1,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0005/rollcalls/SB0005.524_H.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 582,
+  "bipartisan_share": 0.053,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0005/SB0005.05.ENRH.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IN/bill/SB0005/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

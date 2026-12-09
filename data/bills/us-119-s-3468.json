@@ -54,10 +54,23 @@
  "signals": {
   "days_since_action": 149,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.059
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "CARNEGIE MELLON UNIVERSITY",
+   "registrant": "CARNEGIE MELLON UNIVERSITY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ec2da679-05e2-4216-903a-4d15c3a19e49/print/"
+  },
+  {
+   "client": "CARNEGIE MELLON UNIVERSITY",
+   "registrant": "CARNEGIE MELLON UNIVERSITY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9e85c51c-25e1-4d7c-9456-79264c565109/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3468/text",
@@ -67,8 +80,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3468",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

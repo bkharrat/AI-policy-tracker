@@ -66,10 +66,17 @@
  "signals": {
   "days_since_action": 386,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN ASSOCIATION OF COLLEGES OF OSTEOPATHIC MEDICINE",
+   "registrant": "AMERICAN ASSOCIATION OF COLLEGES OF OSTEOPATHIC MEDICINE",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/c8ba90c5-7f4d-4abe-a7a7-0795e0b6e14c/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/6077/text",
@@ -79,8 +86,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6077",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

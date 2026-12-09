@@ -13,8 +13,8 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "AI term in official summary and a definition that relies on AI",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: AI only appears as an example of how a fake document could be made ('created by any means, including AI'); the bill regulates police deception",
  "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
@@ -173,14 +173,15 @@
  "text_url": "https://lis.virginia.gov/bill-details/20251/HB2692/text/CHAP0669",
  "has_text": true,
  "flags": [
-  "enacted on one source only; second source never carried the bill"
+  "enacted on one source only; second source never carried the bill",
+  "AI provisions removed in a later version"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/VA/bill/HB2692/2025",
-   "retrieved_at": "2026-12-09T10:59:18Z"
+   "retrieved_at": "2026-12-09T19:19:39Z"
   }
  ],
- "updated_at": "2026-12-09T10:59:18Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }

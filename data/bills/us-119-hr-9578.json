@@ -90,10 +90,17 @@
  "signals": {
   "days_since_action": 160,
   "bipartisan_share": 0.286,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.111
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "JEWISH FEDERATIONS OF NORTH AMERICA",
+   "registrant": "THE JEWISH FEDERATIONS OF NORTH AMERICA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/20308b46-f178-4029-b842-af74577c7fe5/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9578/text",
@@ -103,8 +110,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9578",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

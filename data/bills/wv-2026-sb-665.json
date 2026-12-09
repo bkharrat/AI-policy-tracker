@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: Geoengineering bill; AI appears only in definitions",
  "topics": [],
  "topics_overridden": false,
  "stage": "dead",
@@ -70,13 +70,15 @@
  "headlines": [],
  "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb665%20intr.htm&yr=2026&sesstype=RS&i=665",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/WV/bill/SB665/2026",
-   "retrieved_at": "2026-12-09T10:59:18Z"
+   "retrieved_at": "2026-12-09T19:19:39Z"
   }
  ],
- "updated_at": "2026-12-09T10:59:18Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }

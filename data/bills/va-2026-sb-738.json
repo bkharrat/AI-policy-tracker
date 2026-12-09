@@ -13,8 +13,8 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: Reprints the existing 'intelligent personal assistant' clause of Code 32.1-127; the bill adds nothing on AI",
  "topics": [
   "health-care"
  ],
@@ -121,14 +121,15 @@
  "text_url": "https://lis.virginia.gov/bill-details/20261/SB738/text/CHAP0297",
  "has_text": true,
  "flags": [
-  "enacted on one source only; second source never carried the bill"
+  "enacted on one source only; second source never carried the bill",
+  "AI provisions removed in a later version"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/VA/bill/SB738/2026",
-   "retrieved_at": "2026-12-09T10:59:18Z"
+   "retrieved_at": "2026-12-09T19:19:39Z"
   }
  ],
- "updated_at": "2026-12-09T10:59:18Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }

@@ -14,7 +14,7 @@
   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2/summary"
  },
  "tier": 2,
- "inclusion_reason": "AI term in official summary and a dense AI section",
+ "inclusion_reason": "Reviewed individually: Enacted DHS reconciliation act; Sec. 103(b)-(c) bars funding surveillance towers unless tested to deliver AI/ML-based autonomous capabilities, a specific government-AI procurement provision",
  "topics": [
   "employment",
   "government-use"
@@ -59,10 +59,467 @@
  "signals": {
   "days_since_action": 182,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 76,
   "momentum": 0.5
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN ASSOCIATION OF AIRPORT EXECUTIVES",
+   "registrant": "AMERICAN ASSOCIATION OF AIRPORT EXECUTIVES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f2055e73-ee43-4c57-b28f-eb0b314a79e0/print/"
+  },
+  {
+   "client": "AMERICAN CIVIL LIBERTIES UNION",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/a4f315e5-448a-4ade-9b7e-e1fb129eafcd/print/"
+  },
+  {
+   "client": "AMGEN INC",
+   "registrant": "AMGEN, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/57575736-484a-471b-916b-2b2bf41eb4fe/print/"
+  },
+  {
+   "client": "AMGEN INC.",
+   "registrant": "TODD STRATEGY GROUP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2954da79-59bf-4258-8118-4fe12189c8d8/print/"
+  },
+  {
+   "client": "ANDURIL INDUSTRIES, INC",
+   "registrant": "MEHLMAN CONSULTING, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/33990b17-6b9b-42c7-8ea8-e4efc2db2529/print/"
+  },
+  {
+   "client": "ANDURIL INDUSTRIES, INC.",
+   "registrant": "ANDURIL INDUSTRIES, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/02c70cbc-8414-40c2-8d7b-ef76aa9b44af/print/"
+  },
+  {
+   "client": "CALIFORNIA AGRICULTURAL COMMISSIONERS AND SEALERS ASSOCIATION",
+   "registrant": "CANSLER CONSULTING, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2b5cbfbd-9def-4c6c-9157-3d449f784c10/print/"
+  },
+  {
+   "client": "CORECIVIC",
+   "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/845b793e-e32d-4c2b-949f-f37c2b801b61/print/"
+  },
+  {
+   "client": "DUKE ENERGY CORPORATION",
+   "registrant": "DUKE ENERGY CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2e19e49c-48f0-4e0e-82dd-cc037f7eb19c/print/"
+  },
+  {
+   "client": "ECONOMIC SECURITY PROJECT ACTION, INC. AND ITS AFFILIATES",
+   "registrant": "ECONOMIC SECURITY PROJECT ACTION, INC. AND ITS AFFILIATES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/210a053e-f9bd-43ab-9b72-587c76941351/print/"
+  },
+  {
+   "client": "ELBIT SYSTEMS OF AMERICA, LLC",
+   "registrant": "ELBIT SYSTEMS OF AMERICA, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/74c5588d-1246-43b6-ad05-20e2c707eb2d/print/"
+  },
+  {
+   "client": "FRIENDS COMMITTEE ON NATIONAL LEGISLATION",
+   "registrant": "FRIENDS COMMITTEE ON NATIONAL LEGISLATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/6f41c689-cee8-4cef-8b0f-114a76564b1b/print/"
+  },
+  {
+   "client": "FWD.US",
+   "registrant": "FWD.US",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7e389fff-2f66-45bd-9da9-558937a5e41a/print/"
+  },
+  {
+   "client": "FWD.US",
+   "registrant": "RESOLUTION PUBLIC AFFAIRS, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d4b28604-5961-434d-975a-5a248de5844d/print/"
+  },
+  {
+   "client": "JAPAN TOBACCO INTERNATIONAL U.S.A., INC.",
+   "registrant": "JAPAN TOBACCO INTERNATIONAL U.S.A., INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7f36f96a-2510-422a-b35f-6397a4049ac4/print/"
+  },
+  {
+   "client": "L3HARRIS TECHNOLOGIES",
+   "registrant": "MCALLISTER & QUINN, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1e967e1f-d602-480f-b794-f7ba3b405b73/print/"
+  },
+  {
+   "client": "LEADERSHIP CONFERENCE ON CIVIL AND HUMAN RIGHTS",
+   "registrant": "LEADERSHIP CONFERENCE ON CIVIL AND HUMAN RIGHTS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ee434323-6963-420d-bd97-56bdb83d937f/print/"
+  },
+  {
+   "client": "NATIONAL BORDER PATROL COUNCIL",
+   "registrant": "MCALLISTER & QUINN, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/73c83229-9fdd-4deb-aca3-686b78475353/print/"
+  },
+  {
+   "client": "NATIONAL FRATERNAL ORDER OF POLICE",
+   "registrant": "NATIONAL FRATERNAL ORDER OF POLICE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f899db61-def8-472a-a060-46dbddb0c728/print/"
+  },
+  {
+   "client": "NETWORK",
+   "registrant": "NETWORK LOBBY FOR CATHOLIC SOCIAL JUSTICE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/9ab99972-5369-4c0d-b6bc-10a760663bdf/print/"
+  },
+  {
+   "client": "NEW VENTURE FUND",
+   "registrant": "NEW VENTURE FUND",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d1081608-1d0e-41ad-99c9-cb09af842960/print/"
+  },
+  {
+   "client": "SOUTHERN POVERTY LAW CENTER",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1d04f344-13d4-4fb9-b95c-00815fdf7423/print/"
+  },
+  {
+   "client": "THE GEO GROUP, INC.",
+   "registrant": "THE GEO GROUP, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4b1649e1-c878-4870-bc6d-fd27f6ebcebc/print/"
+  },
+  {
+   "client": "VANTEO FKA BDV SOLUTIONS LLC",
+   "registrant": "VANTEO FKA BDV SOLUTIONS LCC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d68de131-2e79-409f-a009-7c6dd1958cf0/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/98ca4ae4-cbcd-4332-89aa-4d7e0964c5fc/print/"
+  },
+  {
+   "client": "AIRLINES FOR AMERICA",
+   "registrant": "LAW OFFICES OF KEVIN G. CURTIN",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/5a178d7e-89c2-4349-a8ee-7af7874ec7e1/print/"
+  },
+  {
+   "client": "AIRPORTS COUNCIL INTERNATIONAL -- NORTH AMERICA",
+   "registrant": "AIRPORTS COUNCIL INTERNATIONAL -- NORTH AMERICA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/c9c4dea0-70a3-426f-9b0a-06e4477731b1/print/"
+  },
+  {
+   "client": "AMERICAN ASSOCIATION OF AIRPORT EXECUTIVES",
+   "registrant": "AMERICAN ASSOCIATION OF AIRPORT EXECUTIVES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9f7a2194-2acd-49fd-a5d4-6c4f3ea99946/print/"
+  },
+  {
+   "client": "AMERICAN CIVIL LIBERTIES UNION",
+   "registrant": "AMERICAN CIVIL LIBERTIES UNION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f87b3a79-e43d-4eca-93a5-fcd50d994e18/print/"
+  },
+  {
+   "client": "AMERICAN CIVIL LIBERTIES UNION",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0894c07a-bbd8-4b0d-bc9b-fcb1bb5d3815/print/"
+  },
+  {
+   "client": "AMGEN INC",
+   "registrant": "AMGEN, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/e2da4764-9942-4a58-bb71-5df6a3fc754f/print/"
+  },
+  {
+   "client": "ANDURIL INDUSTRIES, INC",
+   "registrant": "MEHLMAN CONSULTING, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/5b94275f-e54f-4276-9788-2096fde0e805/print/"
+  },
+  {
+   "client": "AXADVOCACY OBO EL PASO CHAMBER OF COMMERCE",
+   "registrant": "B2G ADVISORY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/1f437545-04ea-4c0c-a2ab-a83547611ba4/print/"
+  },
+  {
+   "client": "BUSINESS ROUNDTABLE",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/61c96360-03e2-44f1-b6b1-49bb009e886a/print/"
+  },
+  {
+   "client": "CALIFORNIA AGRICULTURAL COMMISSIONERS AND SEALERS ASSOCIATION",
+   "registrant": "CANSLER CONSULTING, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/69712ce4-11ad-427c-a1b0-ae7a2bacc976/print/"
+  },
+  {
+   "client": "CLEARVIEW AI",
+   "registrant": "AXADVOCACY GOVERNMENT RELATIONS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4328e324-ef1b-4d65-87c1-0a7befcdeb09/print/"
+  },
+  {
+   "client": "CORECIVIC",
+   "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0fc56a78-3d83-455a-a3df-321ace9b1787/print/"
+  },
+  {
+   "client": "COUNCIL OF THE GREAT CITY SCHOOLS",
+   "registrant": "COUNCIL OF THE GREAT CITY SCHOOLS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/8e59e828-4b68-45bb-a411-b28b07f83b87/print/"
+  },
+  {
+   "client": "D-FEND SOLUTIONS, INC.",
+   "registrant": "ATRIO CONSULTING GROUP, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9fe1e338-f5f2-4d23-808c-451300f3040c/print/"
+  },
+  {
+   "client": "DEFENDERS OF WILDLIFE",
+   "registrant": "DEFENDERS OF WILDLIFE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b70a9884-c9c4-46c3-8b03-8c3d2ac4fb65/print/"
+  },
+  {
+   "client": "DELTA AIRLINES, INC.",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/5ff6420c-22d5-49d9-8039-58f621410339/print/"
+  },
+  {
+   "client": "DUKE ENERGY CORPORATION",
+   "registrant": "DUKE ENERGY CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/719578e7-c5ab-4171-86b4-116e13cb907b/print/"
+  },
+  {
+   "client": "EARTHJUSTICE ACTION",
+   "registrant": "EARTHJUSTICE ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9edbf988-e021-4da2-8edd-f0af45e05379/print/"
+  },
+  {
+   "client": "ECONOMIC SECURITY PROJECT ACTION, INC. AND ITS AFFILIATES",
+   "registrant": "ECONOMIC SECURITY PROJECT ACTION, INC. AND ITS AFFILIATES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0cab811b-0b1b-430f-89ff-05edcba8e8c7/print/"
+  },
+  {
+   "client": "EL PASO CHAMBER OF COMMERCE",
+   "registrant": "AXADVOCACY GOVERNMENT RELATIONS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2deb236c-a829-4db2-88c4-d5d1dd6a128f/print/"
+  },
+  {
+   "client": "ELBIT SYSTEMS OF AMERICA, LLC",
+   "registrant": "ELBIT SYSTEMS OF AMERICA, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/77c7d4c1-4e55-4b9c-a0d6-b8b1b571d6d7/print/"
+  },
+  {
+   "client": "FEDERAL LAW ENFORCEMENT OFFICERS ASSOCIATION",
+   "registrant": "LONGBOW PUBLIC POLICY GROUP, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/7431fe03-0254-4e0a-917d-d860607d67b0/print/"
+  },
+  {
+   "client": "FEDERATION FOR AMERICAN IMMIGRATION REFORM",
+   "registrant": "FEDERATION FOR AMERICAN IMMIGRATION REFORM",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b5c4901c-2249-45b3-86f3-2f5cfa930f99/print/"
+  },
+  {
+   "client": "FRIENDS COMMITTEE ON NATIONAL LEGISLATION",
+   "registrant": "FRIENDS COMMITTEE ON NATIONAL LEGISLATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3fab6cea-8d98-4d11-889c-5c6b9dc18500/print/"
+  },
+  {
+   "client": "FWD.US",
+   "registrant": "FWD.US",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/e1243e2d-4943-4e1b-9fa7-d390ab8f6a5f/print/"
+  },
+  {
+   "client": "FWD.US",
+   "registrant": "RESOLUTION PUBLIC AFFAIRS, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/681567cf-160e-4412-9d66-e6c6c2a17dd8/print/"
+  },
+  {
+   "client": "GLOBAL REFUGE",
+   "registrant": "GLOBAL REFUGE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b6a98ab5-b119-436d-b7e6-cbb39b9667ff/print/"
+  },
+  {
+   "client": "GSK (FKA GLAXOSMITHKLINE INC.)",
+   "registrant": "GSK (FKA GLAXOSMITHKLINE INC.)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/67b5714f-7362-43a2-86fd-22759280fe17/print/"
+  },
+  {
+   "client": "HERITAGE ACTION FOR AMERICA",
+   "registrant": "HERITAGE ACTION FOR AMERICA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/a1d2bda7-de74-428c-ba4b-e58ee3e56ba1/print/"
+  },
+  {
+   "client": "JAPAN TOBACCO INTERNATIONAL U.S.A., INC.",
+   "registrant": "JAPAN TOBACCO INTERNATIONAL U.S.A., INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2a039fe0-7183-4431-a825-a19305cdfd41/print/"
+  },
+  {
+   "client": "KIDS IN NEED OF DEFENSE",
+   "registrant": "KIDS IN NEED OF DEFENSE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/24836cfa-e98e-48bd-a68a-367ae9469530/print/"
+  },
+  {
+   "client": "L3HARRIS TECHNOLOGIES",
+   "registrant": "MCALLISTER & QUINN, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/01d52248-0fef-4ba1-a50a-bdd0da4575fd/print/"
+  },
+  {
+   "client": "LEADERSHIP CONFERENCE ON CIVIL AND HUMAN RIGHTS",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2478f0b8-6804-408a-a24d-95bc157f786b/print/"
+  },
+  {
+   "client": "LEADERSHIP CONFERENCE ON CIVIL AND HUMAN RIGHTS",
+   "registrant": "LEADERSHIP CONFERENCE ON CIVIL AND HUMAN RIGHTS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/1ddfdcc1-bfaa-4df4-800d-3ee04e0f6e45/print/"
+  },
+  {
+   "client": "LEAGUE OF CONSERVATION VOTERS",
+   "registrant": "LEAGUE OF CONSERVATION VOTERS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/969ab3f3-e91d-4aa6-ad79-fa233d7a0bef/print/"
+  },
+  {
+   "client": "MOVEON.ORG CIVIC ACTION",
+   "registrant": "PORT SIDE STRATEGIES, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/40c149f6-c159-469f-8514-488317cf8486/print/"
+  },
+  {
+   "client": "NATIONAL BORDER PATROL COUNCIL",
+   "registrant": "ATRIO CONSULTING GROUP, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/99a8722a-37b1-48db-8827-bb7ec8a3a723/print/"
+  },
+  {
+   "client": "NATIONAL BORDER PATROL COUNCIL",
+   "registrant": "MCALLISTER & QUINN, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/e2a3ff6a-cd8e-4c81-bbcf-41af7f886799/print/"
+  },
+  {
+   "client": "NATIONAL FRATERNAL ORDER OF POLICE",
+   "registrant": "NATIONAL FRATERNAL ORDER OF POLICE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/7f0c2dfd-0211-4db6-ad20-73736599e58a/print/"
+  },
+  {
+   "client": "NATIONAL IMMIGRATION LAW CENTER (NILC)",
+   "registrant": "NATIONAL IMMIGRATION LAW CENTER (NILC)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/d3c17d87-2d13-4b71-8079-b260ae136d8f/print/"
+  },
+  {
+   "client": "NATIONAL TREASURY EMPLOYEES UNION",
+   "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/e96722f1-6d28-49ab-ad04-160376d554ec/print/"
+  },
+  {
+   "client": "NETWORK",
+   "registrant": "NETWORK LOBBY FOR CATHOLIC SOCIAL JUSTICE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/fdd854e3-be40-4df9-9063-a24c0b56d7b5/print/"
+  },
+  {
+   "client": "NEW VENTURE FUND",
+   "registrant": "NEW VENTURE FUND",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/fc83ede9-1da3-4555-af2d-e800a399188f/print/"
+  },
+  {
+   "client": "PHARMACEUTICAL RESEARCH AND MANUFACTURERS OF AMERICA",
+   "registrant": "PHARMACEUTICAL RESEARCH AND MANUFACTURERS OF AMERICA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/956076c6-86a3-42ed-bf18-8375d3295b7b/print/"
+  },
+  {
+   "client": "PLANNED PARENTHOOD ACTION FUND INC",
+   "registrant": "PLANNED PARENTHOOD ACTION FUND, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f0243bf2-52ca-4e5c-9b21-a6fb2fa3c728/print/"
+  },
+  {
+   "client": "PLANNED PARENTHOOD FEDERATION OF AMERICA INC",
+   "registrant": "PLANNED PARENTHOOD FEDERATION OF AMERICA, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/662738f9-a840-4880-9f04-a4b2fa66af2b/print/"
+  },
+  {
+   "client": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/58684dd1-db31-4b1c-ad7f-b5fcfe382bb2/print/"
+  },
+  {
+   "client": "SERVICE EMPLOYEES INTERNATIONAL UNION CTW-CLC",
+   "registrant": "SERVICE EMPLOYEES INTERNATIONAL UNION CTW-CLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/24ba8cd0-b72a-4814-b503-fc90d7fb611e/print/"
+  },
+  {
+   "client": "SOUTHERN POVERTY LAW CENTER",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/542ad2ad-b518-4143-9f42-ca25bf40ba9f/print/"
+  },
+  {
+   "client": "THE GEO GROUP, INC.",
+   "registrant": "THE GEO GROUP, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/93e994f3-4b89-4390-8f15-1460da1e883a/print/"
+  },
+  {
+   "client": "VANTEO FKA BDV SOLUTIONS LLC",
+   "registrant": "VANTEO FKA BDV SOLUTIONS LCC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b27edef0-3a19-4371-9367-a48f8a754eeb/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2/text",
@@ -72,8 +529,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

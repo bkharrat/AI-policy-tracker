@@ -1,0 +1,147 @@
+{
+ "id": "mi-2025-hb-5630",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "HB5630",
+ "title": "Appropriations: school aid omnibus; fiscal year 2026-2027 appropriations for K-12 school aid, higher education, and community colleges; provide for. Amends, adds & repeals (See bill).",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: School aid act directs Michigan Virtual to operate a funded statewide lab on responsible use of AI in schools",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-22"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-07-03"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-07-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-26",
+  "last_action": "2026-07-29",
+  "enacted": "2026-07-29",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Assigned Pa 25'26 With Immediate Effect",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Ann Bollin",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-049"
+  },
+  {
+   "name": "Tim Kelly",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-093"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-22",
+   "chamber": "lower",
+   "motion": "Reported With Recommendation With Substitute H-1",
+   "yes": 16,
+   "no": 12,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2026-HJ-04-22-030.htm"
+  },
+  {
+   "date": "2026-04-22",
+   "chamber": "lower",
+   "motion": "House Third Reading: Given Immediate Effect Roll Call #123",
+   "yes": 56,
+   "no": 49,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2026-HJ-04-22-030.htm"
+  },
+  {
+   "date": "2026-07-01",
+   "chamber": "lower",
+   "motion": "House Third Reading: Roll Call #287",
+   "yes": 1,
+   "no": 105,
+   "result": "fail",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2026-HJ-07-01-054.htm"
+  },
+  {
+   "date": "2026-07-01",
+   "chamber": "upper",
+   "motion": "Senate Third Reading: Passed Roll Call # 166",
+   "yes": 34,
+   "no": 0,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/Senate/htm/2026-SJ-07-01-060.htm"
+  },
+  {
+   "date": "2026-07-03",
+   "chamber": "upper",
+   "motion": "Senate Third Reading: Senate Adopted Conference Report With Immediate Effect Roll Call # 228",
+   "yes": 25,
+   "no": 11,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/Senate/htm/2026-SJ-07-03-062.htm"
+  },
+  {
+   "date": "2026-07-03",
+   "chamber": "lower",
+   "motion": "House Third Reading: Conference Report Adopted Roll Call #330",
+   "yes": 99,
+   "no": 5,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2026-HJ-07-03-056.htm"
+  }
+ ],
+ "signals": {
+  "days_since_action": 133,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.631
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/publicact/htm/2026-PA-0025.htm",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/HB5630/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

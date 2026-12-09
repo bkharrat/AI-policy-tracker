@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
   "employment"
  ],
@@ -29,13 +29,13 @@
  ],
  "dates": {
   "introduced": "2026-12-07",
-  "last_action": "2026-12-07",
+  "last_action": "2026-12-08",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "Read first time. To print.",
+  "text": "From printer. May be heard in committee January 7.",
   "chamber": "lower"
  },
  "sponsors": [
@@ -78,23 +78,23 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 2,
+  "days_since_action": 1,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.099
+  "momentum": 0.1
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
- "text_url": null,
- "has_text": false,
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB25#99INT",
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/AB25/2027",
-   "retrieved_at": "2026-12-09T10:59:18Z"
+   "retrieved_at": "2026-12-09T19:19:39Z"
   }
  ],
- "updated_at": "2026-12-09T10:59:18Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }

@@ -68,10 +68,101 @@
  "signals": {
   "days_since_action": 280,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 15,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/de1c1bae-7ae1-4902-8168-8c6c78696409/print/"
+  },
+  {
+   "client": "MICROSOFT",
+   "registrant": "TRACTION STRATEGIC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c673d99a-4331-4702-8118-00118af7001c/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e764845a-1601-496b-88f4-0606ff8b5298/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/056ba8b4-4a73-48af-8dab-5d230acc3bd2/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ad3bb2ee-1374-49e2-b90c-be6f247cfad8/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ca90d94a-2bb1-46ae-9d89-13a2278cc80e/print/"
+  },
+  {
+   "client": "MICROSOFT",
+   "registrant": "TRACTION STRATEGIC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/1066dcce-34fe-4d92-87dd-839be0ceb287/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/dd88e1d9-200e-4b31-a56c-7034b57672ec/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/abb434bd-62fc-4fdf-a1ec-f1995508fd6e/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0c02bfae-fbda-4455-965b-7c0733b643ca/print/"
+  },
+  {
+   "client": "AARP",
+   "registrant": "AARP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/5e947cad-7bb7-4291-bb48-85856b0c8c27/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/2796fa63-8416-4e28-ab64-a242a084b2a3/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/0be8d8b8-e686-4829-aa8a-477803c232d2/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/454ab303-ec4c-4e85-b027-2c747e5c6886/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/1281e273-1138-4c3c-8621-ecb6a5cb181e/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3982/text",
@@ -81,8 +172,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3982",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

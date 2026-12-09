@@ -54,10 +54,17 @@
  "signals": {
   "days_since_action": 146,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.119
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9757/text",
@@ -67,8 +74,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9757",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

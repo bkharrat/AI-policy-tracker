@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Requires Labor/Commerce/Education reports on AI's impact on jobs and funds workforce training for AI-affected industries",
  "topics": [
   "employment",
   "government-use"
@@ -63,10 +63,47 @@
  "signals": {
   "days_since_action": 371,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 6,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/98ca4ae4-cbcd-4332-89aa-4d7e0964c5fc/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0676fd59-1d30-4323-aad2-83e03d2ff407/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/fbcc38e6-a62b-4dbb-8581-2445c004d5a0/print/"
+  },
+  {
+   "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "registrant": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/69313fd9-d81f-4f95-8124-aba23fd1d084/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3319/text",
@@ -76,8 +113,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3319",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

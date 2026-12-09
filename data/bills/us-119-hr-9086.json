@@ -14,7 +14,7 @@
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9086/summary"
  },
  "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "inclusion_reason": "Reviewed individually: Foreign Service reform bill with a dedicated section (Sec. 615) requiring AI responsible-use and AI-oversight training and assigning AI governance duties",
  "topics": [
   "employment"
  ],
@@ -76,10 +76,23 @@
  "signals": {
   "days_since_action": 83,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.462
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN FOREIGN SERVICE ASSOCIATION",
+   "registrant": "AMERICAN FOREIGN SERVICE ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/3fc2e462-2b94-457c-904c-5b7170baf626/print/"
+  },
+  {
+   "client": "AMERICAN FOREIGN SERVICE ASSOCIATION",
+   "registrant": "AMERICAN FOREIGN SERVICE ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/57825049-2019-4d6c-8405-90e89d51c6a9/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9086/text",
@@ -89,8 +102,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9086",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

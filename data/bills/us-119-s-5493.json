@@ -51,10 +51,29 @@
  "signals": {
   "days_since_action": 77,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 3,
   "momentum": 0.079
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "CONTROL AI US, INC.",
+   "registrant": "CONTROL AI US, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/6596dda6-fa1c-448a-9967-688ee49e3b6b/print/"
+  },
+  {
+   "client": "DEMAND PROGRESS ACTION, INC",
+   "registrant": "DEMAND PROGRESS ACTION, INC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/10b81524-adfa-4399-8a98-7c514879d8dd/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/23b0531b-ce6b-47b4-8ae8-45961674d97e/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5493/text",
@@ -64,8 +83,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5493",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

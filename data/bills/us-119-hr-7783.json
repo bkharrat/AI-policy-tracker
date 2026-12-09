@@ -58,10 +58,35 @@
  "signals": {
   "days_since_action": 280,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 4,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
+   "registrant": "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/05597db2-eab3-4dec-870d-3524bd219ed6/print/"
+  },
+  {
+   "client": "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
+   "registrant": "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b7faad89-f645-40af-82bb-fd2591dee247/print/"
+  },
+  {
+   "client": "NATIONAL TAXPAYERS UNION",
+   "registrant": "NATIONAL TAXPAYERS UNION",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/a7afdce7-7ca6-4f71-9864-1adc10c62061/print/"
+  },
+  {
+   "client": "NATIONAL TAXPAYERS UNION",
+   "registrant": "NATIONAL TAXPAYERS UNION",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/3ce0637e-2d97-4eb0-af2f-46a4149cd811/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/7783/text",
@@ -71,8 +96,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7783",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

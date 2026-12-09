@@ -67,10 +67,41 @@
  "signals": {
   "days_since_action": 329,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 5,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN ACADEMY OF FAMILY PHYSICIANS",
+   "registrant": "AMERICAN ACADEMY OF FAMILY PHYSICIANS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/52ae4b1e-c5f2-43e5-978d-891798411d4d/print/"
+  },
+  {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "registrant": "AMERICA'S HEALTH INSURANCE PLANS, INC. (AHIP)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/15c2ccfe-8aee-48d8-a7de-a06628474bbe/print/"
+  },
+  {
+   "client": "AMERICAN ACADEMY OF FAMILY PHYSICIANS",
+   "registrant": "AMERICAN ACADEMY OF FAMILY PHYSICIANS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0b9a0db6-a786-4c5a-8f88-13b2b22cc685/print/"
+  },
+  {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "registrant": "AMERICA'S HEALTH INSURANCE PLANS, INC. (AHIP)",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/2c1e2648-d1da-4d3b-8f42-38a6c89632e2/print/"
+  },
+  {
+   "client": "AMERICAN ACADEMY OF FAMILY PHYSICIANS",
+   "registrant": "AMERICAN ACADEMY OF FAMILY PHYSICIANS",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/808d8e28-5cf8-4819-91b8-da7f7e3cc070/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/7064/text",
@@ -80,8 +111,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7064",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

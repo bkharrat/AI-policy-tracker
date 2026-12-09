@@ -1,0 +1,136 @@
+{
+ "id": "fl-2026s5-h-5001",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Fifth Special Session",
+ "identifier": "H5001",
+ "title": "General Appropriations Act",
+ "summary": {
+  "text": "Provides moneys for annual period beginning July 1, 2026, & ending June 30, 2027, & supplemental appropriations for period ending June 30, 2026, to pay salaries & other expenses, capital outlay--buildings & other improvements, & for other specified purposes of various agencies of state government.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "government-use",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-05-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-05"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-12"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-29"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-06-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-05",
+  "last_action": "2026-07-01",
+  "enacted": "2026-06-29",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chapter No. 2026-232; Companion bill(s) passed, see HB 5003E (Ch. 2026-233), HB 5201E (Ch. 2026-234), HB 5205E (Ch. 2026-235), HB 5301E (Ch. 2026-236), HB 5601E (Ch. 2026-237), HB 5701E (Ch. 2026-238), SB 2506-E (Ch. 2026-230), SB 2508-E (Ch. 2026-231)",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Lawrence McClure",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-068"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-12",
+   "chamber": "lower",
+   "motion": "House: Third Reading RCS#871",
+   "yes": 98,
+   "no": 8,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026E/5001E/Vote/HouseVote_h05001E__871.PDF"
+  },
+  {
+   "date": "2026-05-12",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading RCS#12",
+   "yes": 32,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026E/5001E/Vote/SenateVote_h05001E__012.PDF"
+  },
+  {
+   "date": "2026-05-29",
+   "chamber": "lower",
+   "motion": "House: Third Reading RCS#884",
+   "yes": 99,
+   "no": 6,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026E/5001E/Vote/HouseVote_h05001E__884.PDF"
+  },
+  {
+   "date": "2026-05-29",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading RCS#6",
+   "yes": 35,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026E/5001E/Vote/SenateVote_h05001E__006.PDF"
+  },
+  {
+   "date": "2026-05-29",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading RCS#6",
+   "yes": 35,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026E/5001E/Vote/SenateVote_h05001E__006.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 161,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.553
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026E/5001E/BillText/er/HTML",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/H5001/2026/X5",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

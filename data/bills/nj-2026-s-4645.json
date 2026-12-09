@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: Regulates automated license plate readers, a topic scope.md excludes; AI appears only in the ALPR definition",
  "topics": [
   "government-use"
  ],
@@ -74,13 +74,15 @@
  "headlines": [],
  "text_url": "https://pub.njleg.gov/Bills/2026/S5000/4645_I1.HTM",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NJ/bill/S4645/2026",
-   "retrieved_at": "2026-12-09T10:59:18Z"
+   "retrieved_at": "2026-12-09T19:19:39Z"
   }
  ],
- "updated_at": "2026-12-09T10:59:18Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }

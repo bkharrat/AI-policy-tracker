@@ -67,10 +67,59 @@
  "signals": {
   "days_since_action": 237,
   "bipartisan_share": 0.333,
-  "lobbying_filings": 0,
+  "lobbying_filings": 8,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/412a1026-23d7-4a50-8abe-71de4595666c/print/"
+  },
+  {
+   "client": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION, INC.",
+   "registrant": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b533e8cc-f54c-4733-ab6e-444b39835d2a/print/"
+  },
+  {
+   "client": "WORKDAY, INC.",
+   "registrant": "INVARIANT LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2f07d685-fba0-448c-9dc0-96258d434a97/print/"
+  },
+  {
+   "client": "WORKDAY, INC.",
+   "registrant": "WORKDAY, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/be681663-d2f3-4454-b5fc-2880f3255e85/print/"
+  },
+  {
+   "client": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION, INC.",
+   "registrant": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/92019357-088f-4923-9696-35181b116b0d/print/"
+  },
+  {
+   "client": "WORKDAY, INC.",
+   "registrant": "INVARIANT LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f2694765-4f4e-46a9-b5b2-2b72417d9a72/print/"
+  },
+  {
+   "client": "WORKDAY, INC.",
+   "registrant": "WORKDAY, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4fe7c17a-e7bf-420f-af79-292876519e9e/print/"
+  },
+  {
+   "client": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION, INC.",
+   "registrant": "NATIONAL ELECTRICAL CONTRACTORS ASSOCIATION, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/e4f54b27-1f78-47fc-9026-ecf24954014f/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8345/text",
@@ -80,8 +129,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8345",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

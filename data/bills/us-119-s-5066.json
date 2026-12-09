@@ -77,10 +77,71 @@
  "signals": {
   "days_since_action": 140,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 10,
   "momentum": 0.061
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN CANCER SOCIETY CANCER ACTION NETWORK INC",
+   "registrant": "AMERICAN CANCER SOCIETY CANCER ACTION NETWORK, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/fe224026-752b-4216-882e-88cc8518f2ee/print/"
+  },
+  {
+   "client": "AMERICAN FEDERATION OF TEACHERS",
+   "registrant": "AMERICAN FEDERATION OF TEACHERS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/9a9cd742-e8b2-436a-bfcb-83cdfbadd4cd/print/"
+  },
+  {
+   "client": "AMERICAN PUBLIC HEALTH ASSOCIATION",
+   "registrant": "AMERICAN PUBLIC HEALTH ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b6019170-6478-4f4d-a6d3-2d7f0f888276/print/"
+  },
+  {
+   "client": "CAMPAIGN FOR TOBACCO-FREE KIDS",
+   "registrant": "CAMPAIGN FOR TOBACCO-FREE KIDS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/26993768-16a9-46c4-bb05-6b132461f107/print/"
+  },
+  {
+   "client": "POWER TO DECIDE",
+   "registrant": "POWER TO DECIDE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/bd1c7da2-d503-42af-a0d2-6e478944c222/print/"
+  },
+  {
+   "client": "TOBACCO-FREE KIDS ACTION FUND",
+   "registrant": "TOBACCO-FREE KIDS ACTION FUND",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/feaf1aae-b08e-4d0c-963e-f7d9f15eae80/print/"
+  },
+  {
+   "client": "NATIONAL TAXPAYERS UNION",
+   "registrant": "NATIONAL TAXPAYERS UNION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/58648d7d-4d29-4876-9583-db68eb6fd8cf/print/"
+  },
+  {
+   "client": "NATIONAL TAXPAYERS UNION",
+   "registrant": "NATIONAL TAXPAYERS UNION",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/bfb1f19d-2dc2-45d1-9a64-f50cacce00a7/print/"
+  },
+  {
+   "client": "NATIONAL TAXPAYERS UNION",
+   "registrant": "NATIONAL TAXPAYERS UNION",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/a7afdce7-7ca6-4f71-9864-1adc10c62061/print/"
+  },
+  {
+   "client": "NATIONAL TAXPAYERS UNION",
+   "registrant": "NATIONAL TAXPAYERS UNION",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/3ce0637e-2d97-4eb0-af2f-46a4149cd811/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5066/text",
@@ -90,8 +151,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5066",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

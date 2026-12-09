@@ -60,10 +60,53 @@
  "signals": {
   "days_since_action": 268,
   "bipartisan_share": 0.333,
-  "lobbying_filings": 0,
+  "lobbying_filings": 7,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ad3bb2ee-1374-49e2-b90c-be6f247cfad8/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/98ca4ae4-cbcd-4332-89aa-4d7e0964c5fc/print/"
+  },
+  {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0c02bfae-fbda-4455-965b-7c0733b643ca/print/"
+  },
+  {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/ccb8f0b2-7803-4e16-b48a-399d4429f7a1/print/"
+  },
+  {
+   "client": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA INC",
+   "registrant": "COVINGTON & BURLING LLP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/cf6cd7a5-d6ee-4ed0-b861-047a616e7182/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4098/text",
@@ -73,8 +116,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4098",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

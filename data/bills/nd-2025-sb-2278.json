@@ -1,0 +1,135 @@
+{
+ "id": "nd-2025-sb-2278",
+ "jurisdiction": {
+  "code": "ND",
+  "name": "North Dakota",
+  "level": "state"
+ },
+ "session": "69th Legislative Assembly",
+ "identifier": "SB2278",
+ "title": "AN ACT to provide a legislative management study relating to the retention of library materials.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Library materials study must analyze how AI affects retention and how materials are altered using AI",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-01-31"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-27"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-03-31"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-20",
+  "last_action": "2025-04-01",
+  "enacted": "2025-03-31",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Filed with Secretary Of State 03/31",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Keith Boehm",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-033"
+  },
+  {
+   "name": "Jose Castaneda",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-040"
+  },
+  {
+   "name": "Mike Wobbema",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-024"
+  },
+  {
+   "name": "Kathy Frelich",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Donna Henderson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Dawson Holle",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-031"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-30",
+   "chamber": "upper",
+   "motion": "Senate Second reading",
+   "yes": 44,
+   "no": 1,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/sr-dailyjnl-16.pdf#Page306"
+  },
+  {
+   "date": "2025-03-24",
+   "chamber": "lower",
+   "motion": "House Second reading",
+   "yes": 77,
+   "no": 14,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/hr-dailyjnl-46.pdf#Page1045"
+  }
+ ],
+ "signals": {
+  "days_since_action": 617,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://ndlegis.gov/assembly/69-2025/regular/documents/25-0846-04000.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ND/bill/SB2278/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

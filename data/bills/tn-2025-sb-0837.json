@@ -1,0 +1,122 @@
+{
+ "id": "tn-2025-sb-0837",
+ "jurisdiction": {
+  "code": "TN",
+  "name": "Tennessee",
+  "level": "state"
+ },
+ "session": "114th General Assembly",
+ "identifier": "SB0837",
+ "title": "AN ACT to amend Tennessee Code Annotated, Title 1, relative to certain conditions of personhood.",
+ "summary": {
+  "text": "As enacted, clarifies that a \"person,\" as used in Tennessee Code Annotated, does not include artificial intelligence, a computer algorithm, a software program, computer hardware, or any type of machine. - Amends TCA Title 1.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Whole bill excludes AI and algorithms from the statutory definition of 'person'",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-06"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-04-08"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-04",
+  "last_action": "2026-04-28",
+  "enacted": "2026-04-23",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date(s) 04/23/2026",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Mark Pody",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-017"
+  },
+  {
+   "name": "Todd Gardenhire",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Janince Bowling",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-016"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-24",
+   "chamber": "upper",
+   "motion": "SENATE JUDICIARY COMMITTEE: Recommended for passage with amendment/s, refer to Senate Calendar Committee Ayes 8, Nays 1 PNV 0",
+   "yes": 8,
+   "no": 1,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB0837&ga=114"
+  },
+  {
+   "date": "2026-04-06",
+   "chamber": "upper",
+   "motion": "FLOOR VOTE: as Amended Third Consideration",
+   "yes": 26,
+   "no": 6,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB0837&ga=114"
+  },
+  {
+   "date": "2026-04-08",
+   "chamber": "lower",
+   "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+   "yes": 93,
+   "no": 2,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB0837&ga=114"
+  }
+ ],
+ "signals": {
+  "days_since_action": 225,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://publications.tnsosfiles.com/acts/114/pub/pc0781.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TN/bill/SB0837/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

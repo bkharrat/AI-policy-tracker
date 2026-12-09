@@ -60,10 +60,23 @@
  "signals": {
   "days_since_action": 133,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.126
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN HOSPITAL ASSOCIATION",
+   "registrant": "AMERICAN HOSPITAL ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/5f715aae-6fa2-41fd-b465-39e61cd8a3f2/print/"
+  },
+  {
+   "client": "AMERICAN MEDICAL ASSOCIATION",
+   "registrant": "AMERICAN MEDICAL ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9862/text",
@@ -73,8 +86,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9862",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

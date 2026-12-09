@@ -70,10 +70,65 @@
  "signals": {
   "days_since_action": 168,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 9,
   "momentum": 0.053
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN MEDICAL ASSOCIATION",
+   "registrant": "AMERICAN MEDICAL ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242/print/"
+  },
+  {
+   "client": "AMERICAN PSYCHIATRIC ASSOCIATION",
+   "registrant": "AMERICAN PSYCHIATRIC ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/52559e55-9e65-41c4-a0d5-27a8bc820749/print/"
+  },
+  {
+   "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "registrant": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/6336a8b2-47cd-4f59-a4ef-bb5dd0484c68/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/35cb5334-ad28-411a-91a1-577b50731f4f/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/23b0531b-ce6b-47b4-8ae8-45961674d97e/print/"
+  },
+  {
+   "client": "AMERICAN MEDICAL ASSOCIATION",
+   "registrant": "AMERICAN MEDICAL ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4d6fdd91-60c5-4f87-9306-5835acfe09bf/print/"
+  },
+  {
+   "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "registrant": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/fe14a043-e538-415f-9e08-9dd655a0cc7c/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3ac54708-9c1e-49f5-83ff-a1581fc98e13/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2816115c-eedd-49e7-90fa-0feb9f31b6c7/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4916/text",
@@ -83,8 +138,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4916",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

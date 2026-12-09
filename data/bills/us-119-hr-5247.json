@@ -54,10 +54,29 @@
  "signals": {
   "days_since_action": 447,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 3,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "A NEW POLICY INC.",
+   "registrant": "A NEW POLICY INC.",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/4171e1ec-b0de-46db-b5ff-dfb25df09711/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/77acb206-e3df-4e87-9d44-415d6bde9a0c/print/"
+  },
+  {
+   "client": "PLANNED PARENTHOOD FEDERATION OF AMERICA INC",
+   "registrant": "PLANNED PARENTHOOD FEDERATION OF AMERICA, INC.",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/57578e1d-7487-4f73-863b-53b664744105/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/5247/text",
@@ -67,8 +86,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5247",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

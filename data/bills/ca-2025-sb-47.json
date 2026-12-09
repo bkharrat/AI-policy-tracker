@@ -1,0 +1,147 @@
+{
+ "id": "ca-2025-sb-47",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB47",
+ "title": "February 2025 bar exam: audit.",
+ "summary": {
+  "text": "An act to amend Section 6145 of the Business and Professions Code, relating to the State Bar, and declaring the urgency thereof, to take effect immediately.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Requires the bar exam audit to evaluate how and why the State Bar used AI to draft exam questions",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-12-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-28"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-06-27"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-10-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-12-12",
+  "last_action": "2025-10-01",
+  "enacted": "2025-10-01",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State. Chapter 209, Statutes of 2025.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Tom Umberg",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-034"
+  },
+  {
+   "name": "Blanca Pacheco",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-064"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-06",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB47"
+  },
+  {
+   "date": "2025-05-28",
+   "chamber": "upper",
+   "motion": "Senate 3rd Reading SB47 Umberg",
+   "yes": 38,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB47"
+  },
+  {
+   "date": "2025-06-24",
+   "chamber": "lower",
+   "motion": "Do pass. To Consent Calendar",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB47"
+  },
+  {
+   "date": "2025-06-27",
+   "chamber": "lower",
+   "motion": "SB 47 Umberg Consent Calendar Second Day Regular Session",
+   "yes": 75,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB47"
+  },
+  {
+   "date": "2025-09-11",
+   "chamber": "upper",
+   "motion": "Unfinished Business SB47 Umberg et al. Urgency Clause Concurrence",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB47"
+  },
+  {
+   "date": "2025-09-10",
+   "chamber": "lower",
+   "motion": "SB 47 Umberg Third Reading Urgency By Kalra",
+   "yes": 79,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB47"
+  }
+ ],
+ "signals": {
+  "days_since_action": 434,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB47#94CHP",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/SB47/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

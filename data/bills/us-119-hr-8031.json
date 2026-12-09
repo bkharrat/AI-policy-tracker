@@ -262,10 +262,71 @@
  "signals": {
   "days_since_action": 264,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 10,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN MEDICAL ASSOCIATION",
+   "registrant": "AMERICAN MEDICAL ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242/print/"
+  },
+  {
+   "client": "COMPETITIVE CARRIERS ASSOCIATION",
+   "registrant": "COMPETITIVE CARRIERS ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0b8efeda-47a0-4274-a489-f5edb3189edb/print/"
+  },
+  {
+   "client": "DEMAND PROGRESS ACTION, INC",
+   "registrant": "DEMAND PROGRESS ACTION, INC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/10b81524-adfa-4399-8a98-7c514879d8dd/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d75299ce-124f-430e-ade8-52130d1af3b8/print/"
+  },
+  {
+   "client": "AMERICAN MEDICAL ASSOCIATION",
+   "registrant": "AMERICAN MEDICAL ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4d6fdd91-60c5-4f87-9306-5835acfe09bf/print/"
+  },
+  {
+   "client": "COMPETITIVE CARRIERS ASSOCIATION",
+   "registrant": "COMPETITIVE CARRIERS ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3421d00f-8a38-4e4a-85fc-60466004c281/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/76bb729f-35cd-407f-afc0-3ef66042ad78/print/"
+  },
+  {
+   "client": "COMPETITIVE CARRIERS ASSOCIATION",
+   "registrant": "COMPETITIVE CARRIERS ASSOCIATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/9a39b4a0-142e-46e3-9e3a-24bb8b9698d8/print/"
+  },
+  {
+   "client": "DEMAND PROGRESS ACTION, INC",
+   "registrant": "DEMAND PROGRESS ACTION, INC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/2d3eaa94-6dd8-48aa-a304-abc71e2f7bd6/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/fe22724d-d447-49b6-8338-95d977475e87/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8031/text",
@@ -275,8 +336,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8031",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

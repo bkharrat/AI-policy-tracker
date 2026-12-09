@@ -220,10 +220,257 @@
  "signals": {
   "days_since_action": 671,
   "bipartisan_share": 0.172,
-  "lobbying_filings": 0,
+  "lobbying_filings": 41,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "COMPETITIVE CARRIERS ASSOCIATION",
+   "registrant": "COMPETITIVE CARRIERS ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0b8efeda-47a0-4274-a489-f5edb3189edb/print/"
+  },
+  {
+   "client": "CTIA-THE WIRELESS ASSOCIATION",
+   "registrant": "CTIA-THE WIRELESS ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/662503fa-2213-44f8-b6ea-bc601173a85a/print/"
+  },
+  {
+   "client": "CTIA: THE WIRELESS ASSOCIATION",
+   "registrant": "MERCURY STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ade0a80c-82ec-452d-844c-c34cd5b00f62/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ad3bb2ee-1374-49e2-b90c-be6f247cfad8/print/"
+  },
+  {
+   "client": "TWILIO",
+   "registrant": "HANBURY STRATEGY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/51b9efc9-80a0-483b-ae07-d8df524e533c/print/"
+  },
+  {
+   "client": "UNITED STATES TELECOM ASSN",
+   "registrant": "UNITED STATES TELECOM ASSN",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b2d41fc3-f2b3-4d10-8062-d2516bb8b3cf/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND ITS SUBSIDIARIES",
+   "registrant": "MERCURY STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e9d83447-02b3-4081-bb29-ce85edb6629d/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND VARIOUS SUBSIDIARIES",
+   "registrant": "VERIZON COMMUNICATIONS INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e53ba9d1-33c2-46f4-a0dd-bc8af036ae57/print/"
+  },
+  {
+   "client": "AARP",
+   "registrant": "PACESETTER STRATEGIES FORMERLY KNOWN AS K. BLACK STRATEGIES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0d1e1923-32bb-431e-a1ec-8f5327e85f27/print/"
+  },
+  {
+   "client": "CLOUDFACTORS LLC",
+   "registrant": "CLOUDFACTORS LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2dbc48fe-3e1f-4734-bc69-7627415467bc/print/"
+  },
+  {
+   "client": "COMPETITIVE CARRIERS ASSOCIATION",
+   "registrant": "COMPETITIVE CARRIERS ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3421d00f-8a38-4e4a-85fc-60466004c281/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0c02bfae-fbda-4455-965b-7c0733b643ca/print/"
+  },
+  {
+   "client": "TWILIO",
+   "registrant": "HANBURY STRATEGY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/e3ba8c73-04e9-44d4-9fcd-9b933ac462e9/print/"
+  },
+  {
+   "client": "UNITED STATES TELECOM ASSN",
+   "registrant": "UNITED STATES TELECOM ASSN",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/7c469c2a-3cae-4a48-80c2-e971c555a26d/print/"
+  },
+  {
+   "client": "AARP",
+   "registrant": "PACESETTER STRATEGIES FORMERLY KNOWN AS K. BLACK STRATEGIES LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/dee2907f-0353-4ee1-9c17-86836abf20a2/print/"
+  },
+  {
+   "client": "AARP",
+   "registrant": "AARP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/5e947cad-7bb7-4291-bb48-85856b0c8c27/print/"
+  },
+  {
+   "client": "CLOUDFACTORS LLC",
+   "registrant": "CLOUDFACTORS LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/b72437d3-0061-45b2-bdbf-ce9660b9aa76/print/"
+  },
+  {
+   "client": "COMPETITIVE CARRIERS ASSOCIATION",
+   "registrant": "COMPETITIVE CARRIERS ASSOCIATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/9a39b4a0-142e-46e3-9e3a-24bb8b9698d8/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/1281e273-1138-4c3c-8621-ecb6a5cb181e/print/"
+  },
+  {
+   "client": "TWILIO",
+   "registrant": "HANBURY STRATEGY",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/5d31f519-5bf9-4409-ae3d-e8f407baccca/print/"
+  },
+  {
+   "client": "AARP",
+   "registrant": "PACESETTER STRATEGIES FORMERLY KNOWN AS K. BLACK STRATEGIES LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/d51002e1-5c52-4265-95aa-787453aecaca/print/"
+  },
+  {
+   "client": "AARP",
+   "registrant": "AARP",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/1d87877b-79da-42ac-9cc3-dc5036fdcc57/print/"
+  },
+  {
+   "client": "CLOUDFACTORS LLC",
+   "registrant": "CLOUDFACTORS LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/974e614d-8eac-4367-b549-4897b30b2e49/print/"
+  },
+  {
+   "client": "COMPETITIVE CARRIERS ASSOCIATION",
+   "registrant": "COMPETITIVE CARRIERS ASSOCIATION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/487dfed6-69ed-4f62-8202-fac8080840f5/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/9d83af86-eb8b-4eb0-b43e-22f1aa9aff25/print/"
+  },
+  {
+   "client": "AARP",
+   "registrant": "PACESETTER STRATEGIES FORMERLY KNOWN AS K. BLACK STRATEGIES LLC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/d81855d8-3db7-4b57-8641-6bc7266cf753/print/"
+  },
+  {
+   "client": "AARP",
+   "registrant": "AARP",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/97250792-ba63-41d9-aa3c-ce0fd2d17286/print/"
+  },
+  {
+   "client": "CLOUDFACTORS LLC",
+   "registrant": "CLOUDFACTORS LLC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/8018596a-4afb-4fd2-be87-6aece9f61f89/print/"
+  },
+  {
+   "client": "COMPETITIVE CARRIERS ASSOCIATION",
+   "registrant": "COMPETITIVE CARRIERS ASSOCIATION",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/842f2a1c-d587-4d49-b9f6-29b5015b1be5/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/38aab9ec-4c60-42a8-a44c-69f20c65b0b4/print/"
+  },
+  {
+   "client": "AARP",
+   "registrant": "PACESETTER STRATEGIES FORMERLY KNOWN AS K. BLACK STRATEGIES LLC",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/9ac6babe-1085-4657-b803-2b1b1f65b195/print/"
+  },
+  {
+   "client": "AARP",
+   "registrant": "AARP",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/a116fa97-8cdf-4dfd-8d04-dda85d35d830/print/"
+  },
+  {
+   "client": "CLOUDFACTORS LLC",
+   "registrant": "CLOUDFACTORS LLC",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/e75b3b73-94c3-4d61-95d3-292040830764/print/"
+  },
+  {
+   "client": "COMPETITIVE CARRIERS ASSOCIATION",
+   "registrant": "COMPETITIVE CARRIERS ASSOCIATION",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/e00c04ec-b742-455c-acf0-a8b7bcc19fba/print/"
+  },
+  {
+   "client": "CTIA-THE WIRELESS ASSOCIATION",
+   "registrant": "MINTZ LEVIN COHN FERRIS GLOVSKY AND POPEO, P.C.",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/76b3fc49-109e-40bd-b065-4edcb8a1eef3/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/764c6eb7-7a39-4f4c-ab48-d78b83bea5ed/print/"
+  },
+  {
+   "client": "AARP",
+   "registrant": "PACESETTER STRATEGIES FORMERLY KNOWN AS K. BLACK STRATEGIES LLC",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/b8860e00-d188-41be-98fb-6eb947dac835/print/"
+  },
+  {
+   "client": "AARP",
+   "registrant": "AARP",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/582e5004-9c8d-44cd-bc6e-54e424dcea86/print/"
+  },
+  {
+   "client": "CLOUDFACTORS LLC",
+   "registrant": "CLOUDFACTORS LLC",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/c85d3cba-ea4d-4c37-a012-f8f44729dfb8/print/"
+  },
+  {
+   "client": "COMPETITIVE CARRIERS ASSOCIATION",
+   "registrant": "COMPETITIVE CARRIERS ASSOCIATION",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/d531bccc-1898-4d97-ae5f-d9a95c64951d/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/a4185da2-1bf1-4f6e-a76c-33054cbceca9/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/1027/text",
@@ -233,8 +480,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1027",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

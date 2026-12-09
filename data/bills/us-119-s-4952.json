@@ -225,10 +225,23 @@
  "signals": {
   "days_since_action": 148,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.059
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "NATIONAL TREASURY EMPLOYEES UNION",
+   "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1ab054cb-b2d5-4ddd-b677-5d926e6b99fc/print/"
+  },
+  {
+   "client": "NATIONAL WOMEN'S LAW CENTER ACTION FUND",
+   "registrant": "NATIONAL WOMEN'S LAW CENTER ACTION FUND",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c8982414-1f43-488e-a599-fd5feccbefa6/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4952/text",
@@ -238,8 +251,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4952",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

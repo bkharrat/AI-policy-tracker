@@ -54,10 +54,23 @@
  "signals": {
   "days_since_action": 589,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "CENTER FOR RESPONSIBLE LENDING A SUPPORTING CORP OF CTR FOR COMMUNITY SELF-HELP",
+   "registrant": "CENTER FOR RESPONSIBLE LENDING, A SUPPORTING CORP OF CTR FOR COMMUNITY SELF-HELP",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/de6e1940-e023-44f6-b2e4-8f643a7f8229/print/"
+  },
+  {
+   "client": "CENTER FOR RESPONSIBLE LENDING A SUPPORTING CORP OF CTR FOR COMMUNITY SELF-HELP",
+   "registrant": "CENTER FOR RESPONSIBLE LENDING, A SUPPORTING CORP OF CTR FOR COMMUNITY SELF-HELP",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/11477d45-fba1-4dc8-b94d-4a8de79d1c56/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/3086/text",
@@ -67,8 +80,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3086",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

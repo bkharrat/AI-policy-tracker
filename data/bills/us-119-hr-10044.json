@@ -88,10 +88,35 @@
  "signals": {
   "days_since_action": 125,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 4,
   "momentum": 0.131
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN FEDERATION OF STATE COUNTY AND MUNICIPAL EMPLOYEES",
+   "registrant": "AMERICAN FEDERATION OF STATE, COUNTY AND MUNICIPAL EMPLOYEES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/88653fa4-d87c-4e9e-be6b-638090c666f3/print/"
+  },
+  {
+   "client": "BLUE GREEN ALLIANCE",
+   "registrant": "BLUE GREEN ALLIANCE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/df273992-6263-486e-bc7a-496882d629f2/print/"
+  },
+  {
+   "client": "DEMAND PROGRESS ACTION, INC",
+   "registrant": "DEMAND PROGRESS ACTION, INC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/10b81524-adfa-4399-8a98-7c514879d8dd/print/"
+  },
+  {
+   "client": "NATIONAL NURSES UNITED",
+   "registrant": "NATIONAL NURSES UNITED",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c630311d-3372-4f7f-9cda-cc1df44b86ea/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/10044/text",
@@ -101,8 +126,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10044",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

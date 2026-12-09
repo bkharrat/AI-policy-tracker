@@ -13,8 +13,8 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: The synthetic media section (ORS 260.268) is reprinted with only cross-reference deletions; its AI rules are unchanged",
  "topics": [
   "employment"
  ],
@@ -114,14 +114,15 @@
  "text_url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/HB4018/Enrolled",
  "has_text": true,
  "flags": [
-  "enacted on one source only; second source never carried the bill"
+  "enacted on one source only; second source never carried the bill",
+  "AI provisions removed in a later version"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/OR/bill/HB4018/2026",
-   "retrieved_at": "2026-12-09T10:59:18Z"
+   "retrieved_at": "2026-12-09T19:19:39Z"
   }
  ],
- "updated_at": "2026-12-09T10:59:18Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }

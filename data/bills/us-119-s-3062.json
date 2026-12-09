@@ -172,10 +172,473 @@
  "signals": {
   "days_since_action": 212,
   "bipartisan_share": 0.333,
-  "lobbying_filings": 0,
+  "lobbying_filings": 77,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AI INTEGRATORS COUNCIL",
+   "registrant": "FRANKLIN SQUARE GROUP, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/62c99b5d-020c-4219-93bb-5faa8431d74c/print/"
+  },
+  {
+   "client": "AMERICAN ASSOCIATION FOR JUSTICE",
+   "registrant": "AMERICAN ASSOCIATION FOR JUSTICE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/3d207ca1-0d36-4dea-a158-ec7ef9193754/print/"
+  },
+  {
+   "client": "AMERICAN PSYCHIATRIC ASSOCIATION",
+   "registrant": "AMERICAN PSYCHIATRIC ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/52559e55-9e65-41c4-a0d5-27a8bc820749/print/"
+  },
+  {
+   "client": "ANTHROPIC",
+   "registrant": "ANTHROPIC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/"
+  },
+  {
+   "client": "BRIA ARTIFICIAL INTELLIGENCE INC.",
+   "registrant": "RADIUS ADVOCACY, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4c0145e7-852a-454d-91b5-f6e10d7b5ad1/print/"
+  },
+  {
+   "client": "COMPUTER & COMMUNICATIONS INDUSTRY ASSOCIATION",
+   "registrant": "KELSAY STRATEGIES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4da2d55f-395f-4aab-b58e-9210219b8c32/print/"
+  },
+  {
+   "client": "COMPUTER & COMMUNICATIONS INDUSTRY ASSOCIATION",
+   "registrant": "ARENTFOX SCHIFF LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/524e30fc-7947-4537-b3c7-58695932054d/print/"
+  },
+  {
+   "client": "CTIA: THE WIRELESS ASSOCIATION",
+   "registrant": "MERCURY STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ade0a80c-82ec-452d-844c-c34cd5b00f62/print/"
+  },
+  {
+   "client": "ELECTRONIC FRONTIER FOUNDATION",
+   "registrant": "ELECTRONIC FRONTIER FOUNDATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/415c820d-1af1-40e1-b2a8-95857e53b5df/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d75299ce-124f-430e-ade8-52130d1af3b8/print/"
+  },
+  {
+   "client": "FOUNDATION FOR INDIVIDUAL RIGHTS AND EXPRESSION (FIRE)",
+   "registrant": "FOUNDATION FOR INDIVIDUAL RIGHTS AND EXPRESSION (FIRE)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ef43d6e5-82ee-4da6-a44f-a9eb67ddf9e8/print/"
+  },
+  {
+   "client": "GENERAL FEDERATION OF WOMEN'S CLUBS",
+   "registrant": "UNIFIED SOLUTIONS, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/a3e9e011-86f0-4c02-877c-e2f92a87541e/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/"
+  },
+  {
+   "client": "IBM CORPORATION",
+   "registrant": "MEHLMAN CONSULTING, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/cf282131-a7ac-423c-9625-2eaded95717a/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/de1c1bae-7ae1-4902-8168-8c6c78696409/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ad3bb2ee-1374-49e2-b90c-be6f247cfad8/print/"
+  },
+  {
+   "client": "MOTION PICTURE ASSOCIATION INC",
+   "registrant": "MOTION PICTURE ASSOCIATION, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0056ec7a-d1e3-4164-a541-10752b40cbd9/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF PEDIATRIC NURSE PRACTITIONERS",
+   "registrant": "MASON CONSULTING, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/351cec0d-b090-485a-85a2-80145230904d/print/"
+  },
+  {
+   "client": "NINTENDO OF AMERICA INC.",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/6ba188d4-f6e6-41c3-921f-f3edb6668bfa/print/"
+  },
+  {
+   "client": "PEACE OFFICERS RESEARCH ASSOCIATION OF CALIFORNIA",
+   "registrant": "STEPTOE LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7270f2a4-a6bc-4da0-99b0-6e2a9b6c90d5/print/"
+  },
+  {
+   "client": "REGO PAYMENT ARCHITECTURES, INC.",
+   "registrant": "IGGY VENTURES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/a3042923-a1bb-4151-8e01-579b62962f4d/print/"
+  },
+  {
+   "client": "SNAP INC.",
+   "registrant": "SNAP INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e583f713-b587-4664-8ca2-a72e613322e6/print/"
+  },
+  {
+   "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
+   "registrant": "SIIA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "SKYLINE CAPITOL LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/9b15d16f-ede2-4b89-b7e2-61bd5ccaf8e6/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/23b0531b-ce6b-47b4-8ae8-45961674d97e/print/"
+  },
+  {
+   "client": "TWILIO",
+   "registrant": "HANBURY STRATEGY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/51b9efc9-80a0-483b-ae07-d8df524e533c/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND ITS SUBSIDIARIES",
+   "registrant": "MERCURY STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e9d83447-02b3-4081-bb29-ce85edb6629d/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND VARIOUS SUBSIDIARIES",
+   "registrant": "VERIZON COMMUNICATIONS INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e53ba9d1-33c2-46f4-a0dd-bc8af036ae57/print/"
+  },
+  {
+   "client": "AI INTEGRATORS COUNCIL",
+   "registrant": "FRANKLIN SQUARE GROUP, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/cb0280c7-6d52-4a54-b32f-30cbe8f826e8/print/"
+  },
+  {
+   "client": "ALLIANCE DEFENDING FREEDOM",
+   "registrant": "ALLIANCE DEFENDING FREEDOM",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/01a963a0-61d7-4d99-9f3b-cb98c5cec913/print/"
+  },
+  {
+   "client": "AMERICAN ASSOCIATION FOR JUSTICE",
+   "registrant": "AMERICAN ASSOCIATION FOR JUSTICE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/dde35be7-3c36-4789-bb68-1a726433b537/print/"
+  },
+  {
+   "client": "ANTHROPIC",
+   "registrant": "ANTHROPIC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/"
+  },
+  {
+   "client": "BRIA ARTIFICIAL INTELLIGENCE INC.",
+   "registrant": "RADIUS ADVOCACY, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ce9be41c-8342-44e9-9640-77789667f07c/print/"
+  },
+  {
+   "client": "COMPUTER & COMMUNICATIONS INDUSTRY ASSOCIATION",
+   "registrant": "ARENTFOX SCHIFF LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/76049a4b-ea79-43ca-96a0-67470c18f570/print/"
+  },
+  {
+   "client": "CTIA-THE WIRELESS ASSOCIATION",
+   "registrant": "CTIA-THE WIRELESS ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0c6dc24c-732c-4ff7-a357-a6df5c619e4f/print/"
+  },
+  {
+   "client": "CTIA: THE WIRELESS ASSOCIATION",
+   "registrant": "MERCURY STRATEGIES, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/5dc56dec-ad0e-4325-88a5-3ed6ae20b00e/print/"
+  },
+  {
+   "client": "ELECTRONIC FRONTIER FOUNDATION",
+   "registrant": "ELECTRONIC FRONTIER FOUNDATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/09abcb64-1667-4847-848e-4e3e18d485f0/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/76bb729f-35cd-407f-afc0-3ef66042ad78/print/"
+  },
+  {
+   "client": "FOUNDATION FOR INDIVIDUAL RIGHTS AND EXPRESSION (FIRE)",
+   "registrant": "FOUNDATION FOR INDIVIDUAL RIGHTS AND EXPRESSION (FIRE)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/7e36f483-2d75-418f-8e1a-4f02db571045/print/"
+  },
+  {
+   "client": "GENERAL FEDERATION OF WOMEN'S CLUBS",
+   "registrant": "UNIFIED SOLUTIONS, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/adf7cf04-82a6-416b-b3ab-b2ac1f8bfd51/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0676fd59-1d30-4323-aad2-83e03d2ff407/print/"
+  },
+  {
+   "client": "IBM CORPORATION",
+   "registrant": "MEHLMAN CONSULTING, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9154821b-f1e3-4dcf-b388-b7d84e146e11/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ca90d94a-2bb1-46ae-9d89-13a2278cc80e/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0c02bfae-fbda-4455-965b-7c0733b643ca/print/"
+  },
+  {
+   "client": "MOTION PICTURE ASSOCIATION INC",
+   "registrant": "MOTION PICTURE ASSOCIATION, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/614e0317-68b3-4c15-9f68-1d9d64dc0629/print/"
+  },
+  {
+   "client": "NATIONAL DOMESTIC VIOLENCE HOTLINE",
+   "registrant": "ELLEN FERN",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b5da5f5b-a7e8-4adf-a86d-f8717f7ab735/print/"
+  },
+  {
+   "client": "PEACE OFFICERS RESEARCH ASSOCIATION OF CALIFORNIA",
+   "registrant": "STEPTOE LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/c22659e4-6d26-40ed-b8dd-efd453cdc8aa/print/"
+  },
+  {
+   "client": "REGO PAYMENT ARCHITECTURES, INC.",
+   "registrant": "IGGY VENTURES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/5b632519-649f-4011-81c3-b108e9644d50/print/"
+  },
+  {
+   "client": "SNAP INC.",
+   "registrant": "SNAP INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f6805270-a7b9-486c-a249-39b8e4556ec4/print/"
+  },
+  {
+   "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
+   "registrant": "SIIA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/604dd2bd-b28c-4f46-a1a1-306b6c97ea79/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "SKYLINE CAPITOL LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/1f26f976-b0d8-4c00-b145-fe85448b144d/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2816115c-eedd-49e7-90fa-0feb9f31b6c7/print/"
+  },
+  {
+   "client": "TWILIO",
+   "registrant": "HANBURY STRATEGY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/e3ba8c73-04e9-44d4-9fcd-9b933ac462e9/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND ITS SUBSIDIARIES",
+   "registrant": "MERCURY STRATEGIES, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/d9a76260-5295-4395-8e41-908a36fb10b7/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND VARIOUS SUBSIDIARIES",
+   "registrant": "VERIZON COMMUNICATIONS INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/5892e365-0bf8-43f8-ab50-e215ddbdadc7/print/"
+  },
+  {
+   "client": "AMERICAN ASSOCIATION FOR JUSTICE",
+   "registrant": "AMERICAN ASSOCIATION FOR JUSTICE",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/2853d596-6f96-411d-ba3e-8d652b8d46a4/print/"
+  },
+  {
+   "client": "AMERICAN PRINCIPLES PROJECT",
+   "registrant": "AMERICAN PRINCIPLES PROJECT",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/99429c05-73cd-4426-8020-9732f9818d68/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/fe22724d-d447-49b6-8338-95d977475e87/print/"
+  },
+  {
+   "client": "GENERAL FEDERATION OF WOMEN'S CLUBS",
+   "registrant": "UNIFIED SOLUTIONS, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/4070d942-1813-4a9a-a29e-c8ea5f313a92/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/534610dc-d423-47a6-819e-26409b01ea6c/print/"
+  },
+  {
+   "client": "IBM CORPORATION",
+   "registrant": "MEHLMAN CONSULTING, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/b6881215-84bb-4886-8efc-17449373e808/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/1281e273-1138-4c3c-8621-ecb6a5cb181e/print/"
+  },
+  {
+   "client": "NATIONAL DOMESTIC VIOLENCE HOTLINE",
+   "registrant": "ELLEN FERN",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/a97af369-ca61-4ccf-a65e-7ba9c95e00f7/print/"
+  },
+  {
+   "client": "PEACE OFFICERS RESEARCH ASSOCIATION OF CALIFORNIA",
+   "registrant": "STEPTOE LLP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/6b6a90d2-29fc-4e3d-b8e2-3824dfb370fe/print/"
+  },
+  {
+   "client": "PINTEREST, INC.",
+   "registrant": "PINTEREST, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/d8384bc8-8737-4cab-8f6f-86c4b914e3f1/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "SKYLINE CAPITOL LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/7c2d3b55-65c6-458c-870b-36ec667bc7ce/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/59145146-9408-4b0f-95de-b83ec495f856/print/"
+  },
+  {
+   "client": "TWILIO",
+   "registrant": "HANBURY STRATEGY",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/5d31f519-5bf9-4409-ae3d-e8f407baccca/print/"
+  },
+  {
+   "client": "AMERICAN ASSOCIATION FOR JUSTICE",
+   "registrant": "AMERICAN ASSOCIATION FOR JUSTICE",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/30d5029e-9413-413a-93f8-4db5252cf69d/print/"
+  },
+  {
+   "client": "AMERICAN PRINCIPLES PROJECT",
+   "registrant": "AMERICAN PRINCIPLES PROJECT",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/f856e9fd-6ed3-4d06-bbdc-9eee289b9683/print/"
+  },
+  {
+   "client": "ELECTRONIC FRONTIER FOUNDATION",
+   "registrant": "ELECTRONIC FRONTIER FOUNDATION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/30e7d831-de51-4657-8299-54208b06d277/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/83e097e4-4ba2-4c65-b644-114236b5ed95/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/25432e67-591b-4e9f-85ae-4437532f7e7e/print/"
+  },
+  {
+   "client": "HERITAGE ACTION FOR AMERICA",
+   "registrant": "HERITAGE ACTION FOR AMERICA",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/9a36bbee-2697-4845-b4d1-1ce5228ed359/print/"
+  },
+  {
+   "client": "IBM CORPORATION",
+   "registrant": "MEHLMAN CONSULTING, INC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/0a3796cb-a40f-439e-b4c7-329ce5d00bb0/print/"
+  },
+  {
+   "client": "NATIONAL DOMESTIC VIOLENCE HOTLINE",
+   "registrant": "ELLEN FERN",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/81d3a033-1618-4372-afd6-3eaa9917a103/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/8bf838ae-f273-46ed-aafc-1b5a0043bd8e/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3062/text",
@@ -185,8 +648,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3062",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

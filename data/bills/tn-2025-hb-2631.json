@@ -1,0 +1,138 @@
+{
+ "id": "tn-2025-hb-2631",
+ "jurisdiction": {
+  "code": "TN",
+  "name": "Tennessee",
+  "level": "state"
+ },
+ "session": "114th General Assembly",
+ "identifier": "HB2631",
+ "title": "AN ACT to make appropriations for the purpose of defraying the expenses of the state government for the fiscal years beginning July 1, 2025, and July 1, 2026, in the administration, operation and maintenance of the legislative, executive and judicial branches of the various departments, institutions, offices and agencies of the state; for certain state aid and obligations; for capital outlay, for the service of the public debt, for emergency and contingency; to repeal certain appropriations and any acts inconsistent herewith; to provide provisional continuing appropriations; and to establish certain provisions, limitations and restrictions under which appropriations may be obligated and expended. This act makes appropriations for the purposes described above for the fiscal years beginning July 1, 2025, and July 1, 2026.",
+ "summary": {
+  "text": "As enacted, makes appropriations for the fiscal years beginning July 1, 2025, and July 1, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Appropriations include an AI Enablement Program and reappropriate funds for AI implementation",
+ "topics": [
+  "employment",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_both",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-09"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-19"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-09",
+  "last_action": "2026-05-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Comp. became Pub. Ch. 1142",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "William Lamberth",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-044"
+  },
+  {
+   "name": "Mark Cochran",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Gary Hicks",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Ryan Williams",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Bud Hulsey",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "John Crawford",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-001"
+  },
+  {
+   "name": "Rush Bricken",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-047"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-15",
+   "chamber": "lower",
+   "motion": "HOUSE FINANCE, WAYS, AND MEANS SUBCOMMITTEE: Rec for pass if am by s/c ref. to Finance, Ways, and Means Committee",
+   "yes": 11,
+   "no": 1,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2631&ga=114"
+  },
+  {
+   "date": "2026-04-15",
+   "chamber": "lower",
+   "motion": "HOUSE FINANCE, WAYS, AND MEANS COMMITTEE: Rec. for pass. if am., ref. to Calendar & Rules Committee",
+   "yes": 28,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB2631&ga=114"
+  }
+ ],
+ "signals": {
+  "days_since_action": 196,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.4
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://publications.tnsosfiles.com/acts/114/pub/pc1142.pdf",
+ "has_text": true,
+ "flags": [
+  "enactment pending second-source confirmation"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TN/bill/HB2631/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

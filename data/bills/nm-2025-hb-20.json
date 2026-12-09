@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: AI only appears in lists of target sectors ('advanced computing, including AI') for economic-development funds",
  "topics": [
   "employment",
   "government-use",
@@ -127,13 +127,15 @@
  "headlines": [],
  "text_url": "https://www.nmlegis.gov/Sessions/25%20Regular/final/HB0020.pdf",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NM/bill/HB20/2025",
-   "retrieved_at": "2026-12-09T10:59:18Z"
+   "retrieved_at": "2026-12-09T19:19:39Z"
   }
  ],
- "updated_at": "2026-12-09T10:59:18Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }

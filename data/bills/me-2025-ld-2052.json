@@ -1,0 +1,88 @@
+{
+ "id": "me-2025-ld-2052",
+ "jurisdiction": {
+  "code": "ME",
+  "name": "Maine",
+  "level": "state"
+ },
+ "session": "132nd Legislature",
+ "identifier": "LD2052",
+ "title": "Resolve, to Study the Use of Technology in Classrooms and Study Safeguards Related to Its Use",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Required school-technology survey must cover generative AI policies and policies prohibiting AI in grading and evaluations",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-09"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-12-09"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-17"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-19"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-09",
+  "last_action": "2026-03-25",
+  "enacted": "2026-03-25",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "FINALLY PASSED - Emergency - 2/3 Elected Required, in concurrence.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Holly Sargent",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-147"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 259,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP1376&item=3&snum=132",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ME/bill/LD2052/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

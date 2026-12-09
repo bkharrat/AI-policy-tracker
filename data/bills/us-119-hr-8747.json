@@ -52,10 +52,23 @@
  "signals": {
   "days_since_action": 141,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.122
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "NATIONAL EDUCATION ASSOCIATION",
+   "registrant": "NATIONAL EDUCATION ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/78cc9692-dbe4-4465-9848-7c94ddc1d439/print/"
+  },
+  {
+   "client": "ACTE",
+   "registrant": "ACTE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/a02bc722-7bac-47f7-a20f-1b4f10cd3124/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8747/text",
@@ -65,8 +78,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8747",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

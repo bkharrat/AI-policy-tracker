@@ -52,10 +52,29 @@
  "signals": {
   "days_since_action": 84,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 3,
   "momentum": 0.153
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AI INTEGRATORS COUNCIL",
+   "registrant": "FRANKLIN SQUARE GROUP, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/62c99b5d-020c-4219-93bb-5faa8431d74c/print/"
+  },
+  {
+   "client": "CONSUMER TECHNOLOGY ASSOCIATION",
+   "registrant": "CONSUMER TECHNOLOGY ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/87c748c2-e5c6-4bd1-8710-8c814049d4ce/print/"
+  },
+  {
+   "client": "INTERNET WORKS",
+   "registrant": "INTERNET WORKS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0c47cd5e-6765-4475-95eb-cdfe346e0e2a/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/10152/text",
@@ -65,8 +84,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10152",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

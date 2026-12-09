@@ -103,10 +103,71 @@
  "signals": {
   "days_since_action": 79,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 10,
   "momentum": 0.156
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN COUNCIL ON EDUCATION",
+   "registrant": "AMERICAN COUNCIL ON EDUCATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0a294be7-6a66-4c5d-ad10-b18119c450d1/print/"
+  },
+  {
+   "client": "WORKDAY, INC.",
+   "registrant": "WORKDAY, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/be681663-d2f3-4454-b5fc-2880f3255e85/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
+   "registrant": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/e5375445-1fc8-4d71-9f8f-ed5e66270052/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
+   "registrant": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/9a69fc3c-6717-48f9-8f92-49bb5a03416a/print/"
+  },
+  {
+   "client": "MIDWEST COUNCIL ON AGRICULTURE",
+   "registrant": "THE PETERSON GROUP INC",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/031e91f6-2fd2-4e31-85e1-4059124352dc/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
+   "registrant": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/a5e6eca2-a566-46c1-92e1-e579dbb7c097/print/"
+  },
+  {
+   "client": "INTERNATIONAL DAIRY FOODS ASSOCIATION",
+   "registrant": "INTERNATIONAL DAIRY FOODS ASSOCIATION",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/2098e192-8380-4e4f-902f-7b9b1e335b38/print/"
+  },
+  {
+   "client": "INTERNATIONAL DAIRY FOODS ASSOCIATION",
+   "registrant": "THE PETERSON GROUP INC",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/1a222830-f78d-4a6a-938f-fa407e5bf634/print/"
+  },
+  {
+   "client": "MIDWEST COUNCIL ON AGRICULTURE",
+   "registrant": "THE PETERSON GROUP INC",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/a81a7aa8-2f14-4449-b834-2ec62714b4aa/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
+   "registrant": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/c1959eef-5ac4-43d1-905c-a2c8592952fe/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/10515/text",
@@ -116,8 +177,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10515",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

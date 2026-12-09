@@ -80,10 +80,341 @@
  "signals": {
   "days_since_action": 386,
   "bipartisan_share": 0.4,
-  "lobbying_filings": 0,
+  "lobbying_filings": 55,
   "momentum": 0.3
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "CISCO SYSTEMS INC",
+   "registrant": "CISCO SYSTEMS, INC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c9d7a1e1-2a13-4c72-876a-172262b07802/print/"
+  },
+  {
+   "client": "ENTERGY SERVICES LLC",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ab22b738-a3ed-44e7-9ff3-7cd1e578abe7/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/412a1026-23d7-4a50-8abe-71de4595666c/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2b5282d7-88c8-4a34-ba00-febfa0f5ec89/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e764845a-1601-496b-88f4-0606ff8b5298/print/"
+  },
+  {
+   "client": "SENTINELONE, INC.",
+   "registrant": "HILL EAST GROUP, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/224aaaee-4749-439a-be6c-e92515dfa500/print/"
+  },
+  {
+   "client": "TENABLE",
+   "registrant": "METANOIC STRATEGIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/a9f1cd97-55ff-4929-990d-f2f669f20f79/print/"
+  },
+  {
+   "client": "TENABLE INC",
+   "registrant": "TENABLE, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2695851c-2cc8-4089-99d3-001d22759fd2/print/"
+  },
+  {
+   "client": "TENABLE, INC.",
+   "registrant": "ALPINE GROUP PARTNERS, LLC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/9b9b5a56-7caf-40d4-91f1-d210e74be43c/print/"
+  },
+  {
+   "client": "CISCO SYSTEMS INC",
+   "registrant": "CISCO SYSTEMS, INC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ffaed28d-600a-42fd-9ab2-4f56dfb11dea/print/"
+  },
+  {
+   "client": "ENTERGY SERVICES LLC",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/5b790116-c1bd-4348-8146-a49ff4e2805d/print/"
+  },
+  {
+   "client": "HALCYON TECH, INC.",
+   "registrant": "HILL EAST GROUP, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/be43111f-949a-4d06-8451-19c62dd36601/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b876a416-206e-4a6e-a122-f6af0b55269b/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/27b3f49b-b001-48b5-8a1e-b5a28bbc6e58/print/"
+  },
+  {
+   "client": "MERLIN INTERNATIONAL, INC.",
+   "registrant": "HILL EAST GROUP, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ba436600-80c2-443d-bb7e-9ca06d7b3540/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/dd88e1d9-200e-4b31-a56c-7034b57672ec/print/"
+  },
+  {
+   "client": "SENTINELONE, INC.",
+   "registrant": "HILL EAST GROUP, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9078874e-b76a-4215-880f-f338708bb226/print/"
+  },
+  {
+   "client": "TENABLE",
+   "registrant": "METANOIC STRATEGIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/8d29dd0d-9483-431b-9635-0aa7faa71705/print/"
+  },
+  {
+   "client": "TENABLE INC",
+   "registrant": "TENABLE, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/86a8e878-d3de-4b77-af44-c022a087e407/print/"
+  },
+  {
+   "client": "TENABLE, INC.",
+   "registrant": "ALPINE GROUP PARTNERS, LLC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/62828b92-e9ae-4073-a41c-9015edfbc9f1/print/"
+  },
+  {
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/cc142ea5-444a-49e4-8320-391978ffab6a/print/"
+  },
+  {
+   "client": "CISCO SYSTEMS INC",
+   "registrant": "CISCO SYSTEMS, INC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/37bb707d-ad13-456b-adc1-69d95d513d15/print/"
+  },
+  {
+   "client": "ENTERGY SERVICES LLC",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/5417185c-556d-4704-aaa0-15297855fc16/print/"
+  },
+  {
+   "client": "HALCYON TECH, INC.",
+   "registrant": "HILL EAST GROUP, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/945cdeb7-0a5f-42ae-b263-846634b3e834/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/a88ee5e2-2177-4f06-9bac-ead54bf369e2/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/7dc5389a-b899-4d78-ae94-48515e50541f/print/"
+  },
+  {
+   "client": "MERLIN INTERNATIONAL, INC.",
+   "registrant": "HILL EAST GROUP, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/a3b1429d-fe53-4dfc-aec9-3bcff7964483/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/0be8d8b8-e686-4829-aa8a-477803c232d2/print/"
+  },
+  {
+   "client": "SENTINELONE, INC.",
+   "registrant": "HILL EAST GROUP, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/ba284220-ec88-4a32-8d2e-0f514b017004/print/"
+  },
+  {
+   "client": "TENABLE",
+   "registrant": "METANOIC STRATEGIES",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/ce09a13f-31c1-450e-8c5a-6dd2339bb391/print/"
+  },
+  {
+   "client": "TENABLE INC",
+   "registrant": "TENABLE, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/aba50d47-9262-4842-a5ca-6d52f32cb261/print/"
+  },
+  {
+   "client": "TENABLE, INC.",
+   "registrant": "ALPINE GROUP PARTNERS, LLC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/54042205-c1dc-4f01-ab1e-b69ae687bf6f/print/"
+  },
+  {
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/d06a4759-6a3d-4516-9a3e-1d42cb877fcb/print/"
+  },
+  {
+   "client": "AMERICAN PUBLIC WORKS ASSOCIATION",
+   "registrant": "AMERICAN PUBLIC WORKS ASSOCIATION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/6dd7fb4b-d6fb-470f-a2d9-55d1a12cbf5c/print/"
+  },
+  {
+   "client": "CISCO SYSTEMS INC",
+   "registrant": "CISCO SYSTEMS, INC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/ffcd5b49-659a-41ef-8c6f-12dafe5b7450/print/"
+  },
+  {
+   "client": "CISCO SYSTEMS, INC",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/b5ae390f-8eac-4f4d-8c10-7da53c6daeb9/print/"
+  },
+  {
+   "client": "CROWDSTRIKE, INC.",
+   "registrant": "VAN SCOYOC ASSOCIATES",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/5b96fe79-9b2a-497f-ad28-3f5e31db2283/print/"
+  },
+  {
+   "client": "CROWDSTRIKE, INC.",
+   "registrant": "CROWDSTRIKE, INC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/5938245b-fc58-4e4a-bccf-30d0a7bb1234/print/"
+  },
+  {
+   "client": "ENTERGY SERVICES LLC",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/d08b87cd-38a6-4bc0-bd3d-d54b37a8ccc1/print/"
+  },
+  {
+   "client": "HALCYON TECH, INC.",
+   "registrant": "HILL EAST GROUP, LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/160a9de6-434c-447b-bc7f-7f32bf80d2ca/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/0d88ed5e-2dee-4840-965d-ed17b4cda6d1/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/92385ee3-d37b-45d3-adc9-1bad221d6629/print/"
+  },
+  {
+   "client": "LENOVO (UNITED STATES) INC.",
+   "registrant": "LENOVO (UNITED STATES) INC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/4e337054-4657-48fb-9f45-38340b575f4a/print/"
+  },
+  {
+   "client": "MERLIN INTERNATIONAL, INC.",
+   "registrant": "HILL EAST GROUP, LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/99fa09d5-4955-4a02-bb45-43b434b413b0/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/9f436145-9344-423d-88a9-9724cbbc086a/print/"
+  },
+  {
+   "client": "SENTINELONE, INC.",
+   "registrant": "HILL EAST GROUP, LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/33980342-f273-4a52-b640-295a6e31825a/print/"
+  },
+  {
+   "client": "TENABLE",
+   "registrant": "METANOIC STRATEGIES",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/2d401803-9751-40ae-8ca9-a8f58832fe7c/print/"
+  },
+  {
+   "client": "TENABLE INC",
+   "registrant": "TENABLE, INC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/7a400bef-75e8-4b0a-bea9-5979062f6f41/print/"
+  },
+  {
+   "client": "TENABLE, INC.",
+   "registrant": "ALPINE GROUP PARTNERS, LLC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/3ed28a25-0d3f-4f6a-a810-0ce3b86731c8/print/"
+  },
+  {
+   "client": "AMERICAN TRANSACTION PROCESSORS COALITION",
+   "registrant": "VAN SCOYOC ASSOCIATES",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/8fecbd8b-a50d-4575-bf72-a88c344501bd/print/"
+  },
+  {
+   "client": "CROWDSTRIKE, INC.",
+   "registrant": "VAN SCOYOC ASSOCIATES",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/f7e0dcc7-42f7-4e6a-8d26-a5cd3760b0b3/print/"
+  },
+  {
+   "client": "CROWDSTRIKE, INC.",
+   "registrant": "CROWDSTRIKE, INC.",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/d93366e7-3f5b-4fcf-8ee0-a82b2cd93012/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/320df092-66de-4f60-9824-ecf504db3baf/print/"
+  },
+  {
+   "client": "SENTINELONE, INC.",
+   "registrant": "HILL EAST GROUP, LLC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/d8d9d3cf-8a6a-4220-94e9-a98a232d75e3/print/"
+  },
+  {
+   "client": "TENABLE INC",
+   "registrant": "TENABLE, INC.",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/01fa7437-489b-4a34-9de8-483cc71fc513/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/5078/text",
@@ -93,8 +424,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5078",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

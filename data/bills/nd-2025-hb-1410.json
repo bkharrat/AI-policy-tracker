@@ -1,0 +1,171 @@
+{
+ "id": "nd-2025-hb-1410",
+ "jurisdiction": {
+  "code": "ND",
+  "name": "North Dakota",
+  "level": "state"
+ },
+ "session": "69th Legislative Assembly",
+ "identifier": "HB1410",
+ "title": "AN ACT to provide for a legislative management study regarding a review of state laws relating to criminal conduct against children.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Legislative management study must review state laws on the use of AI in child sexual exploitation crimes",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-14"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-13",
+  "last_action": "2025-04-21",
+  "enacted": "2025-04-18",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Filed with Secretary Of State 04/16",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Mary Schneider",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Liz Conmy",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Jayme Davis",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-009"
+  },
+  {
+   "name": "Gretchen Dobervich",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Lauriebeth Hager",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Karla Hanson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-044"
+  },
+  {
+   "name": "Emily O'Brien",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-042"
+  },
+  {
+   "name": "Matthew Ruby",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-040"
+  },
+  {
+   "name": "Bernie Satrom",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-012"
+  },
+  {
+   "name": "David Clemens",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Diane Larson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-030"
+  },
+  {
+   "name": "Judy Lee",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-013"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-24",
+   "chamber": "lower",
+   "motion": "House Second reading",
+   "yes": 85,
+   "no": 3,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/hr-dailyjnl-12.pdf#Page355"
+  },
+  {
+   "date": "2025-04-09",
+   "chamber": "upper",
+   "motion": "Senate Second reading",
+   "yes": 46,
+   "no": 0,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/sr-dailyjnl-58.pdf#Page1033"
+  }
+ ],
+ "signals": {
+  "days_since_action": 597,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://ndlegis.gov/assembly/69-2025/regular/documents/25-0619-05000.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ND/bill/HB1410/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

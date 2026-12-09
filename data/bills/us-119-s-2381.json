@@ -54,16 +54,107 @@
    "party": "R",
    "role": "cosponsor",
    "district": "NC"
+  },
+  {
+   "name": "Sen. McCormick, David [R-PA]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "PA"
   }
  ],
  "votes": [],
  "signals": {
   "days_since_action": 505,
-  "bipartisan_share": 0.333,
-  "lobbying_filings": 0,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 14,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "registrant": "CITIGROUP WASHINGTON, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ddd67174-7b65-4550-bd52-cc47357ae443/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/"
+  },
+  {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "registrant": "CITIGROUP WASHINGTON, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4e0e8fcb-6b94-48fb-bd95-80abcb0dcab3/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0676fd59-1d30-4323-aad2-83e03d2ff407/print/"
+  },
+  {
+   "client": "CITIGROUP WASHINGTON INC.",
+   "registrant": "HARBINGER STRATEGIES, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/19e9ff1f-4849-4228-8918-0a2552c62d17/print/"
+  },
+  {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "registrant": "CITIGROUP WASHINGTON, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/b744606b-d91e-49b6-8654-03ebd5ba4cc0/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/534610dc-d423-47a6-819e-26409b01ea6c/print/"
+  },
+  {
+   "client": "CITIGROUP WASHINGTON INC.",
+   "registrant": "HARBINGER STRATEGIES, LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/41e70456-5991-49e5-9ede-e7b16943ee13/print/"
+  },
+  {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "registrant": "CITIGROUP WASHINGTON, INC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/1ab57d94-bc10-4254-8c19-010130b2db6c/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/25432e67-591b-4e9f-85ae-4437532f7e7e/print/"
+  },
+  {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "registrant": "CITIGROUP WASHINGTON, INC.",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/e76398fc-fba0-440f-9579-77cc45ab39fb/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/289972fc-977b-4357-a330-f3589a1cb786/print/"
+  },
+  {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "registrant": "CITIGROUP WASHINGTON, INC.",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/d4c6a1f6-ad2b-4519-bbb4-6da01cc30cd8/print/"
+  },
+  {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "registrant": "CITIGROUP WASHINGTON, INC.",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/3a7abc53-8035-4d37-8971-7b9756f1862f/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2381/text",
@@ -73,8 +164,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2381",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

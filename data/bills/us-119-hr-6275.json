@@ -103,10 +103,29 @@
  "signals": {
   "days_since_action": 322,
   "bipartisan_share": 0.444,
-  "lobbying_filings": 0,
+  "lobbying_filings": 3,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/51b9daea-c905-4765-80af-535f7f41d935/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/eeeb76a7-d363-4481-84a9-ca14cf8f6996/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/e3c014ee-2e76-4411-9cfc-f730573b9daa/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/6275/text",
@@ -116,8 +135,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6275",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

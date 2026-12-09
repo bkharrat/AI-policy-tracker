@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: Kids' social media bill; AI appears only in a technology-neutral list ('algorithm, AI, ML, or other technology') in a feed-personalization ban, so the AI mention adds no AI-specific rule",
  "topics": [],
  "topics_overridden": false,
  "stage": "dead",
@@ -80,13 +80,15 @@
  "headlines": [],
  "text_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20FLR/SFLR/SB885%20SFLR.PDF",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/OK/bill/SB885/2025",
-   "retrieved_at": "2026-12-09T10:59:18Z"
+   "retrieved_at": "2026-12-09T19:19:39Z"
   }
  ],
- "updated_at": "2026-12-09T10:59:18Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }

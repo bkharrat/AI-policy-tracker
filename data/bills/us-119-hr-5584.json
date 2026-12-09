@@ -100,10 +100,113 @@
  "signals": {
   "days_since_action": 167,
   "bipartisan_share": 0.111,
-  "lobbying_filings": 0,
+  "lobbying_filings": 17,
   "momentum": 0.107
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "registrant": "AMERICA'S HEALTH INSURANCE PLANS, INC. (AHIP)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ed91bb74-25b1-404e-a4ac-a9b346523193/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/412a1026-23d7-4a50-8abe-71de4595666c/print/"
+  },
+  {
+   "client": "LENOVO (UNITED STATES) INC.",
+   "registrant": "LENOVO (UNITED STATES) INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/8f56103a-84b5-4467-b77c-7b176bca726c/print/"
+  },
+  {
+   "client": "MAGICSCHOOL AI",
+   "registrant": "ARNOLD & PORTER KAYE SCHOLER LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/197a55d5-a8d0-4f52-9648-096ffe338c3b/print/"
+  },
+  {
+   "client": "MCGRAW-HILL EDUCATION",
+   "registrant": "ARNOLD & PORTER KAYE SCHOLER LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/5ddd0b17-183b-47fa-a12f-9a596a7f859c/print/"
+  },
+  {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "registrant": "AMERICA'S HEALTH INSURANCE PLANS, INC. (AHIP)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/15c2ccfe-8aee-48d8-a7de-a06628474bbe/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b876a416-206e-4a6e-a122-f6af0b55269b/print/"
+  },
+  {
+   "client": "MAGICSCHOOL AI",
+   "registrant": "ARNOLD & PORTER KAYE SCHOLER LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/53eb1d15-95db-4d7f-bfc9-4f749c52ec84/print/"
+  },
+  {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "registrant": "AMERICA'S HEALTH INSURANCE PLANS, INC. (AHIP)",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/2c1e2648-d1da-4d3b-8f42-38a6c89632e2/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/a88ee5e2-2177-4f06-9bac-ead54bf369e2/print/"
+  },
+  {
+   "client": "MAGICSCHOOL AI",
+   "registrant": "ARNOLD & PORTER KAYE SCHOLER LLP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/cdf3c440-f1fd-4a24-915a-4d4f477ff873/print/"
+  },
+  {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "registrant": "AMERICA'S HEALTH INSURANCE PLANS, INC. (AHIP)",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/0ec21133-8c61-407e-872d-dc08a2915e7d/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/0d88ed5e-2dee-4840-965d-ed17b4cda6d1/print/"
+  },
+  {
+   "client": "MAGICSCHOOL AI",
+   "registrant": "ARNOLD & PORTER KAYE SCHOLER LLP",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/a275bd34-c478-464a-ad54-b2ed3da8097b/print/"
+  },
+  {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "registrant": "AMERICA'S HEALTH INSURANCE PLANS, INC. (AHIP)",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/d2d41f8d-4727-4f32-95ce-f09344e548a0/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/320df092-66de-4f60-9824-ecf504db3baf/print/"
+  },
+  {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "registrant": "AMERICA'S HEALTH INSURANCE PLANS, INC. (AHIP)",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/9a192528-753d-45f7-b75f-4a3492edfd0d/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/5584/text",
@@ -113,8 +216,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

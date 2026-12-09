@@ -52,10 +52,23 @@
  "signals": {
   "days_since_action": 128,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.129
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN INTELLECTUAL PROPERTY LAW ASSOCIATION (AIPLA)",
+   "registrant": "AMERICAN INTELLECTUAL PROPERTY LAW ASSOCIATION (AIPLA)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2383bcaa-60cb-49e6-ab54-7804ad877adb/print/"
+  },
+  {
+   "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
+   "registrant": "SIIA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/10025/text",
@@ -65,8 +78,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10025",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

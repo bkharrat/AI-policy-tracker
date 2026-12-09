@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
+ "inclusion_reason": "Reviewed individually: CBP pilot program using an AI anomaly-detection algorithm at Arizona ports of entry",
  "topics": [],
  "topics_overridden": false,
  "stage": "in_committee",
@@ -52,10 +52,23 @@
  "signals": {
   "days_since_action": 155,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.114
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "NATIONAL TREASURY EMPLOYEES UNION",
+   "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1ab054cb-b2d5-4ddd-b677-5d926e6b99fc/print/"
+  },
+  {
+   "client": "NATIONAL TREASURY EMPLOYEES UNION",
+   "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/e96722f1-6d28-49ab-ad04-160376d554ec/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9566/text",
@@ -65,8 +78,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9566",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

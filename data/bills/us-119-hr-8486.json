@@ -60,10 +60,41 @@
  "signals": {
   "days_since_action": 230,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 5,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "registrant": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/6336a8b2-47cd-4f59-a4ef-bb5dd0484c68/print/"
+  },
+  {
+   "client": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
+   "registrant": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c70bdacd-22f2-4b52-a008-662b5485e0ba/print/"
+  },
+  {
+   "client": "PARALYZED VETERANS OF AMERICA",
+   "registrant": "PARALYZED VETERANS OF AMERICA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/443f761b-3cc2-40f0-8e23-f7e2f97f2b28/print/"
+  },
+  {
+   "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "registrant": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/fe14a043-e538-415f-9e08-9dd655a0cc7c/print/"
+  },
+  {
+   "client": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
+   "registrant": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b6bf93d2-122a-48cc-b764-5a08244af46a/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8486/text",
@@ -73,8 +104,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8486",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

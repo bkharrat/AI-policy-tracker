@@ -1,0 +1,132 @@
+{
+ "id": "ca-2025-sb-241",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB241",
+ "title": "Community colleges: personnel: qualifications.",
+ "summary": {
+  "text": "An act to amend Section 87359.2 of the Education Code, relating to community colleges.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Requires community college positions to be held by a qualified person and expressly limits AI tools to assisting staff, an operative AI-use provision",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-30"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-14"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-01"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-09-10"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-10-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-30",
+  "last_action": "2025-10-01",
+  "enacted": "2025-10-01",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State. Chapter 214, Statutes of 2025.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sabrina Cervantes",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-031"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-26",
+   "chamber": "upper",
+   "motion": "Do pass and be ordered to the Consent Calendar",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB241"
+  },
+  {
+   "date": "2025-04-01",
+   "chamber": "upper",
+   "motion": "Consent Calendar 2nd SB241 Cervantes",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB241"
+  },
+  {
+   "date": "2025-06-24",
+   "chamber": "lower",
+   "motion": "Do pass as amended",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB241"
+  },
+  {
+   "date": "2025-09-08",
+   "chamber": "lower",
+   "motion": "SB 241 Cervantes Senate Third Reading By Fong",
+   "yes": 78,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB241"
+  },
+  {
+   "date": "2025-09-10",
+   "chamber": "upper",
+   "motion": "Unfinished Business SB241 Cervantes Concurrence",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB241"
+  }
+ ],
+ "signals": {
+  "days_since_action": 434,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB241#96CHP",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/SB241/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

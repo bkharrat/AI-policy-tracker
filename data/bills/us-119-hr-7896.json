@@ -64,10 +64,41 @@
  "signals": {
   "days_since_action": 272,
   "bipartisan_share": 0.333,
-  "lobbying_filings": 0,
+  "lobbying_filings": 5,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/35cb5334-ad28-411a-91a1-577b50731f4f/print/"
+  },
+  {
+   "client": "UNIVERSITY OF CALIFORNIA",
+   "registrant": "UNIVERSITY OF CALIFORNIA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7a5dcf15-5f76-455a-babb-d1da8d447d7b/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3ac54708-9c1e-49f5-83ff-a1581fc98e13/print/"
+  },
+  {
+   "client": "UNIVERSITY OF CALIFORNIA",
+   "registrant": "UNIVERSITY OF CALIFORNIA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/bca01ac5-363d-4df8-adab-921bbb603763/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/8bd79731-b675-454d-bcef-8738b546af35/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/7896/text",
@@ -77,8 +108,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7896",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

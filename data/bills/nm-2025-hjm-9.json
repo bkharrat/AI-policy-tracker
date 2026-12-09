@@ -1,0 +1,149 @@
+{
+ "id": "nm-2025-hjm-9",
+ "jurisdiction": {
+  "code": "NM",
+  "name": "New Mexico",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HJM9",
+ "title": "Artificial Intelligence Interim Committee",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Joint memorial requesting a special interim committee to study AI and draft AI legislation; joint (not simple) and creates an AI study body",
+ "topics": [
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-19"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-27",
+  "last_action": "2025-03-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Sent to SRC - Referrals: SRC",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Janelle Anyanonu",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-019"
+  },
+  {
+   "name": "Gail Armstrong",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-049"
+  },
+  {
+   "name": "Art De La Cruz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Doreen Gallegos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Joshua Hernandez",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Derrick Lente",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-065"
+  },
+  {
+   "name": "Jimmy Mason",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Marian Matthews",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Mark Murphy",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-059"
+  },
+  {
+   "name": "Cristina Parajon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Linda Serrato",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-19",
+   "chamber": "lower",
+   "motion": "House Final Passage",
+   "yes": 63,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nmlegis.gov/Sessions/25%20Regular/votes/HJM009HVOTE.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 629,
+  "bipartisan_share": 0.364,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.nmlegis.gov/Sessions/25%20Regular/memorials/house/HJM009.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NM/bill/HJM9/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

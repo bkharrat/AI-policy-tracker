@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "inclusion_reason": "Reviewed individually: Privacy agency bill that makes automated decision system use a regulated high-risk data practice requiring risk assessments and impact evaluations",
  "topics": [
   "employment",
   "consequential-decisions",
@@ -54,10 +54,17 @@
  "signals": {
   "days_since_action": 71,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.08
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "COMPETITIVE CARRIERS ASSOCIATION",
+   "registrant": "COMPETITIVE CARRIERS ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0b8efeda-47a0-4274-a489-f5edb3189edb/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5594/text",
@@ -67,8 +74,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5594",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

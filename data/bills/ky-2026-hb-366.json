@@ -1,0 +1,128 @@
+{
+ "id": "ky-2026-hb-366",
+ "jurisdiction": {
+  "code": "KY",
+  "name": "Kentucky",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB366",
+ "title": "AN ACT relating to possession or viewing of matter portraying a sexual performance by a minor.",
+ "summary": {
+  "text": "Amend KRS 531.335, relating to possession or viewing of matter portraying a sexual performance by a minor, to provide that the sexual performance may be by a computer-generated image of a minor; provide that any person convicted of possession or viewing of matter portraying a sexual performance by a minor shall not be released on probation or parole without serving 85% of the sentence imposed.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Extends possession/viewing of child sexual performance matter to computer-generated images of minors; synthetic CSAM is the core change",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-04-01"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-14",
+  "last_action": "2026-04-13",
+  "enacted": "2026-04-13",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "signed by Governor (Acts Ch. 109)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "DJ Johnson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Daniel Grossberg",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Kimberly Moser",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-064"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-28",
+   "chamber": "lower",
+   "motion": "House: Third Reading RCS# 28",
+   "yes": 95,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.legislature.ky.gov/record/26RS/hb366/vote_history.pdf"
+  },
+  {
+   "date": "2026-01-28",
+   "chamber": "lower",
+   "motion": "House: Veto Override RCS# 28",
+   "yes": 95,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.legislature.ky.gov/record/26RS/hb366/vote_history.pdf"
+  },
+  {
+   "date": "2026-03-31",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading RSN# 4092",
+   "yes": 38,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.legislature.ky.gov/record/26RS/hb366/vote_history.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 240,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://apps.legislature.ky.gov/law/acts/26RS/documents/0109.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/KY/bill/HB366/2026",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

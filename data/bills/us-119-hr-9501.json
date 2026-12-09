@@ -70,10 +70,29 @@
  "signals": {
   "days_since_action": 92,
   "bipartisan_share": 0.25,
-  "lobbying_filings": 0,
+  "lobbying_filings": 3,
   "momentum": 0.149
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "SMALL BUSINESS & ENTREPRENEURSHIP COUNCIL (SBE COUNCIL)",
+   "registrant": "SMALL BUSINESS & ENTREPRENEURSHIP COUNCIL (SBE COUNCIL)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/96a5d78f-3989-4e18-818a-6fe0ab809603/print/"
+  },
+  {
+   "client": "NATIONAL TAXPAYERS UNION",
+   "registrant": "NATIONAL TAXPAYERS UNION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/286d9333-5618-4e69-878e-3a65068e12fb/print/"
+  },
+  {
+   "client": "SMALL BUSINESS & ENTREPRENEURSHIP COUNCIL (SBE COUNCIL)",
+   "registrant": "SMALL BUSINESS & ENTREPRENEURSHIP COUNCIL (SBE COUNCIL)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/d7c45bae-3ef1-4a39-b77b-6192d65049d9/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9501/text",
@@ -83,8 +102,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9501",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

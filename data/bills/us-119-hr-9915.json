@@ -82,10 +82,77 @@
  "signals": {
   "days_since_action": 139,
   "bipartisan_share": 0.333,
-  "lobbying_filings": 0,
+  "lobbying_filings": 11,
   "momentum": 0.123
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "ADVANCE PUBLICATIONS",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e5e8ecea-48f7-4f62-a106-fb16f651c182/print/"
+  },
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/5ba3c793-d597-45e1-896b-4f44b0e904db/print/"
+  },
+  {
+   "client": "NEWS CORPORATION",
+   "registrant": "BL PARTNERS GROUP, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/09c18cc6-856e-4a37-8be9-9bcaf859b330/print/"
+  },
+  {
+   "client": "NEWS CORPORATION",
+   "registrant": "NEWS CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/34e65ce7-144f-4bdb-b806-50c5807e2905/print/"
+  },
+  {
+   "client": "NEWS MEDIA ALLIANCE",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/00912fa5-596b-4e5e-9158-c2f38e3975d0/print/"
+  },
+  {
+   "client": "NEWS MEDIA ALLIANCE",
+   "registrant": "WILLIAMS AND JENSEN, PLLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/13e4d96a-b0f3-4f63-bca0-012854afd2f9/print/"
+  },
+  {
+   "client": "NEWS MEDIA ALLIANCE",
+   "registrant": "NEWS MEDIA ALLIANCE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/896d9ca9-9e22-47b9-9ede-7a228a3b6545/print/"
+  },
+  {
+   "client": "NEWS/MEDIA ALLIANCE",
+   "registrant": "INVARIANT LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/8c931037-1475-4518-bb5f-5c3f41dee61e/print/"
+  },
+  {
+   "client": "PEOPLE INC.",
+   "registrant": "SQUIRE PATTON BOGGS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b7fb4825-2417-4d66-9dc9-f2b9ca2ea3fe/print/"
+  },
+  {
+   "client": "RECORDING INDUSTRY ASSOCIATION OF AMERICA",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ccc7a942-f4cc-4c42-869b-fbf1eb103000/print/"
+  },
+  {
+   "client": "REDDIT, INC.",
+   "registrant": "FRANKLIN SQUARE GROUP, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/54a56a09-05c3-40dd-91b1-0cc8bac6bcb8/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9915/text",
@@ -95,8 +162,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9915",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

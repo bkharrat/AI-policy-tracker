@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: Consumer-protection reorganization; changes to the AI chapters (72a, 77) are only renumbered cross-references, enforcement-list placement and removal of AG-counsel boilerplate applied to all chapters",
  "topics": [
   "employment",
   "health-care"
@@ -128,14 +128,15 @@
  "text_url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0038.pdf",
  "has_text": true,
  "flags": [
-  "enacted on one source only; second source never carried the bill"
+  "enacted on one source only; second source never carried the bill",
+  "AI provisions removed in a later version"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/UT/bill/SB0038/2026",
-   "retrieved_at": "2026-12-09T10:59:18Z"
+   "retrieved_at": "2026-12-09T19:19:39Z"
   }
  ],
- "updated_at": "2026-12-09T10:59:18Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }

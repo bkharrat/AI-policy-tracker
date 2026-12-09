@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: The enacted 2026 version was gutted into a bill on agency deference; the AI-CSAM text was in the 2025 introduced version only (it passed in SB186)",
  "topics": [
   "employment",
   "sexual-deepfakes"
@@ -105,13 +105,15 @@
  "headlines": [],
  "text_url": "https://kslegislature.gov/li/b2025_26/measures/documents/hb2183_00_0000.pdf",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/KS/bill/HB2183/2025",
-   "retrieved_at": "2026-12-09T10:59:18Z"
+   "retrieved_at": "2026-12-09T19:19:39Z"
   }
  ],
- "updated_at": "2026-12-09T10:59:18Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }

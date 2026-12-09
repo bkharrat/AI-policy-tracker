@@ -1,0 +1,109 @@
+{
+ "id": "ut-2026-hb-0008",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2026 General Session",
+ "identifier": "HB0008",
+ "title": "State Agency Fees and Internal Service Fund Authorization and Appropriations",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Fee bill sets a $400 application/renewal fee for mental health chatbots, an AI-specific regulatory fee",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-20"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-03"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-13"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-19",
+  "last_action": "2026-03-26",
+  "enacted": "2026-03-26",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Governor Signed in Lieutenant Governor's office for filing",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Walt Brooks",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-075"
+  },
+  {
+   "name": "Scott Sandall",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-001"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-03",
+   "chamber": "lower",
+   "motion": "House/ passed 3rd reading",
+   "yes": 71,
+   "no": 1,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=1090&house=H"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "upper",
+   "motion": "Senate/ passed 2nd & 3rd readings/ suspension",
+   "yes": 24,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=1644&house=S"
+  }
+ ],
+ "signals": {
+  "days_since_action": 258,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0008.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/HB0008/2026",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

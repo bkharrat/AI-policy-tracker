@@ -66,10 +66,59 @@
  "signals": {
   "days_since_action": 456,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 8,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "MAGICSCHOOL AI",
+   "registrant": "ARNOLD & PORTER KAYE SCHOLER LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/197a55d5-a8d0-4f52-9648-096ffe338c3b/print/"
+  },
+  {
+   "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "registrant": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4adcb69f-1318-4585-9ef5-b82cf002e03d/print/"
+  },
+  {
+   "client": "MAGICSCHOOL AI",
+   "registrant": "ARNOLD & PORTER KAYE SCHOLER LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/53eb1d15-95db-4d7f-bfc9-4f749c52ec84/print/"
+  },
+  {
+   "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "registrant": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/53b47c5e-0edf-4a79-a9b8-4a6c9cf87d2a/print/"
+  },
+  {
+   "client": "MAGICSCHOOL AI",
+   "registrant": "ARNOLD & PORTER KAYE SCHOLER LLP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/cdf3c440-f1fd-4a24-915a-4d4f477ff873/print/"
+  },
+  {
+   "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "registrant": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/897f6594-502a-4116-8f0c-ac8223c41bc6/print/"
+  },
+  {
+   "client": "MAGICSCHOOL AI",
+   "registrant": "ARNOLD & PORTER KAYE SCHOLER LLP",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/a275bd34-c478-464a-ad54-b2ed3da8097b/print/"
+  },
+  {
+   "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "registrant": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/69313fd9-d81f-4f95-8124-aba23fd1d084/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2740/text",
@@ -79,8 +128,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2740",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

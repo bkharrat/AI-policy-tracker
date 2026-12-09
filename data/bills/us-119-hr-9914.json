@@ -210,10 +210,23 @@
  "signals": {
   "days_since_action": 139,
   "bipartisan_share": 0.407,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.123
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
+   "registrant": "SIIA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/23b0531b-ce6b-47b4-8ae8-45961674d97e/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9914/text",
@@ -223,8 +236,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9914",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

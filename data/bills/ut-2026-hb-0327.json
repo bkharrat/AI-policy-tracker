@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "tier": 0,
+ "inclusion_reason": "excluded topic in title (scope.md)",
  "topics": [
   "employment",
   "government-use",
@@ -70,14 +70,15 @@
  "text_url": "https://le.utah.gov/Session/2026/bills/introduced/HB0327S01.pdf",
  "has_text": true,
  "flags": [
-  "failed a recorded step on 2026-03-06"
+  "failed a recorded step on 2026-03-06",
+  "AI provisions removed in a later version"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/UT/bill/HB0327/2026",
-   "retrieved_at": "2026-12-09T10:59:18Z"
+   "retrieved_at": "2026-12-09T19:19:39Z"
   }
  ],
- "updated_at": "2026-12-09T10:59:18Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }

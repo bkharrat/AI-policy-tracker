@@ -1,0 +1,110 @@
+{
+ "id": "nm-2026-sb-240",
+ "jurisdiction": {
+  "code": "NM",
+  "name": "New Mexico",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB240",
+ "title": "Capital Outlay Projects",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Capital outlay bill appropriates $500,000 for a New Mexico Tech lab on AI-enabled threats and AI security research",
+ "topics": [
+  "government-use",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-18"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-02-18"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-03",
+  "last_action": "2026-03-11",
+  "enacted": "2026-03-11",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor - Chapter 71 - Mar. 11",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Benny Shendo",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-022"
+  },
+  {
+   "name": "Pete Campos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-008"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-18",
+   "chamber": "upper",
+   "motion": "Senate Final Passage",
+   "yes": 37,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/SB0240SVOTE.pdf"
+  },
+  {
+   "date": "2026-02-18",
+   "chamber": "lower",
+   "motion": "House Final Passage",
+   "yes": 48,
+   "no": 8,
+   "result": "pass",
+   "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/SB0240HVOTE.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 273,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.nmlegis.gov/Sessions/26%20Regular/final/SB0240.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NM/bill/SB240/2026",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

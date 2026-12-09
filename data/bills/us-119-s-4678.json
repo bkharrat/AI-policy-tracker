@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: SIMS Act criminalizes chatbots that simulate minors in sexually explicit conversation",
  "topics": [
   "chatbots-minors"
  ],
@@ -68,10 +68,23 @@
  "signals": {
   "days_since_action": 189,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "DUKE ENERGY CORPORATION",
+   "registrant": "DUKE ENERGY CORPORATION",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/f3cce25b-5acc-4ddd-a524-05b4ad98cb12/print/"
+  },
+  {
+   "client": "UNITED STATES CAPITOL POLICE LABOR COMMITTEE",
+   "registrant": "MCALLISTER & QUINN, LLC",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/937a5b11-e28e-4a6a-a932-b6fe3dc7dcb1/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4678/text",
@@ -81,8 +94,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4678",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

@@ -100,10 +100,41 @@
  "signals": {
   "days_since_action": 685,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 5,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN MEDICAL ASSOCIATION",
+   "registrant": "AMERICAN MEDICAL ASSOCIATION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/fa43da19-c39f-46bb-93a5-859c4345151d/print/"
+  },
+  {
+   "client": "AMERICAN MEDICAL ASSOCIATION",
+   "registrant": "AMERICAN MEDICAL ASSOCIATION",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/4fd55979-d38c-4415-b28a-366cc4c858a6/print/"
+  },
+  {
+   "client": "AMERICAN MEDICAL ASSOCIATION",
+   "registrant": "AMERICAN MEDICAL ASSOCIATION",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/eaa1a0c1-f163-4c7b-9e52-afe45ef1db90/print/"
+  },
+  {
+   "client": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
+   "registrant": "NATIONAL MULTIFAMILY HOUSING COUNCIL, INC.",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/05e8b618-a2b6-4c40-8fc7-e911fbae1183/print/"
+  },
+  {
+   "client": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
+   "registrant": "NATIONAL MULTIFAMILY HOUSING COUNCIL, INC.",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/f1b0dad4-b4e9-4d5f-a6fe-dac90c0649f0/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/232/text",
@@ -113,8 +144,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/232",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

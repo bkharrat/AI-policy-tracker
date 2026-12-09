@@ -142,10 +142,47 @@
  "signals": {
   "days_since_action": 138,
   "bipartisan_share": 0.125,
-  "lobbying_filings": 0,
+  "lobbying_filings": 6,
   "momentum": 0.123
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AI INTEGRATORS COUNCIL",
+   "registrant": "FRANKLIN SQUARE GROUP, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/62c99b5d-020c-4219-93bb-5faa8431d74c/print/"
+  },
+  {
+   "client": "CONTROL AI US, INC.",
+   "registrant": "CONTROL AI US, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/6596dda6-fa1c-448a-9967-688ee49e3b6b/print/"
+  },
+  {
+   "client": "THE AI POLICY NETWORK INC.",
+   "registrant": "THE AI POLICY NETWORK INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/23b0531b-ce6b-47b4-8ae8-45961674d97e/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND ITS SUBSIDIARIES",
+   "registrant": "MERCURY STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e9d83447-02b3-4081-bb29-ce85edb6629d/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND VARIOUS SUBSIDIARIES",
+   "registrant": "VERIZON COMMUNICATIONS INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e53ba9d1-33c2-46f4-a0dd-bc8af036ae57/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9917/text",
@@ -155,8 +192,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9917",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

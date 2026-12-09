@@ -57,10 +57,47 @@
  "signals": {
   "days_since_action": 223,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 6,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/412a1026-23d7-4a50-8abe-71de4595666c/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/98ca4ae4-cbcd-4332-89aa-4d7e0964c5fc/print/"
+  },
+  {
+   "client": "ANTHROPIC",
+   "registrant": "ANTHROPIC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "PENN HILL GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/578a34cb-03e6-4e96-8c52-7229f13f0016/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2816115c-eedd-49e7-90fa-0feb9f31b6c7/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4476/text",
@@ -70,8 +107,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4476",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

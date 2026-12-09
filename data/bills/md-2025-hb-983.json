@@ -1,0 +1,120 @@
+{
+ "id": "md-2025-hb-983",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB983",
+ "title": "Election Law - Local Boards of Elections - Language Assistance Program",
+ "summary": {
+  "text": "Establishing the Language Assistance Program; requiring a local board of elections to participate in the Program if the State Board determines that there is a significant need for language assistance to voters in the county in a language other than English; requiring the State Board to designate, not later than February 1 of the year of the election, certain languages other than English in which a local board that is required to participate in the Program must provide assistance to voters; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Election translations may not rely solely on machine translation or other AI applications",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-31"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-31"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-17"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-05"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-31",
+  "last_action": "2025-05-06",
+  "enacted": "2025-05-06",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by the Governor - Chapter 278",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bernice Mireku-North",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-014"
+  },
+  {
+   "name": "Jheanelle Wilkins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-17",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 105,
+   "no": 34,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/0687.pdf"
+  },
+  {
+   "date": "2025-04-05",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 97,
+   "no": 30,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/1241.pdf"
+  },
+  {
+   "date": "2025-04-04",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 32,
+   "no": 12,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/Senate/1037.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 582,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_278_hb0983e.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB983/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

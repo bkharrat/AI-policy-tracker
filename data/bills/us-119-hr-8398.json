@@ -90,10 +90,329 @@
  "signals": {
   "days_since_action": 232,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 53,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN COUNCIL OF LIFE INSURERS",
+   "registrant": "AMERICAN COUNCIL OF LIFE INSURERS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/cf8e7370-fbf8-496c-b9c9-560a4b18fcb4/print/"
+  },
+  {
+   "client": "AMERICAN EXPRESS COMPANY",
+   "registrant": "AMERICAN EXPRESS COMPANY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e6c1370f-1047-4d5b-b236-08ed98b3afa3/print/"
+  },
+  {
+   "client": "AMERICAN FINTECH COUNCIL",
+   "registrant": "AMERICAN FINTECH COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7547e6f3-4731-4c66-ac8a-79ce2b144314/print/"
+  },
+  {
+   "client": "AMERICAN LAND TITLE ASSOCIATION",
+   "registrant": "AMERICAN LAND TITLE ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f8b0442d-8909-4782-b643-9223ad610581/print/"
+  },
+  {
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "registrant": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION FKA PROPERTY CASUALTY INSURERS ASSOC. OF AMERICA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1088fa3d-35e8-4a51-8f8c-9c4e25516574/print/"
+  },
+  {
+   "client": "AMERIPRISE FINANCIAL, INC.",
+   "registrant": "AMERIPRISE FINANCIAL, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/9b22a19b-a62c-4dd8-81a8-2a17e12e9635/print/"
+  },
+  {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/3754d07c-7ecc-4531-85c0-e4c3de7642a6/print/"
+  },
+  {
+   "client": "CHUBB INA HOLDINGS INC.",
+   "registrant": "CHUBB INA HOLDINGS INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ff3670c0-6826-42f1-9e7c-414412930b10/print/"
+  },
+  {
+   "client": "CMFG LIFE INSURANCE COMPANY",
+   "registrant": "CMFG LIFE INSURANCE COMPANY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7aca671b-6de1-4cb8-9eee-ce2c53caafe2/print/"
+  },
+  {
+   "client": "CONSUMER BANKERS ASSOCIATION",
+   "registrant": "CONSUMER BANKERS ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d6dd92a1-f29d-49ab-ac5d-c945e23aa35f/print/"
+  },
+  {
+   "client": "EARLY WARNING SERVICES, LLC",
+   "registrant": "EARLY WARNING SERVICES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c0146f18-03d9-4c2a-80d2-37a16531b476/print/"
+  },
+  {
+   "client": "EXPERIAN INC",
+   "registrant": "VENABLE LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/024d0cef-8494-4f0c-b390-1a93825b5417/print/"
+  },
+  {
+   "client": "FOOD MARKETPLACE INC",
+   "registrant": "FOOD MARKETPLACE INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d25bd8bb-6d28-4276-a788-4f439608c188/print/"
+  },
+  {
+   "client": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA",
+   "registrant": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4656e8fa-7ebe-46b5-ab19-0d695d604335/print/"
+  },
+  {
+   "client": "LEXISNEXIS RISK SOLUTIONS FL INC.",
+   "registrant": "LEXISNEXIS RISK SOLUTIONS FL INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/5b3b702b-9070-4685-9c0f-a987de5cfd93/print/"
+  },
+  {
+   "client": "MAIN STREET PRIVACY COALITION",
+   "registrant": "HUNTON ANDREWS KURTH LLP (FORMERLY HUNTON & WILLIAMS LLP)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/fa9a3dce-6c10-45df-b99e-e873431e4cda/print/"
+  },
+  {
+   "client": "MCDONALD'S CORPORATION",
+   "registrant": "MCDONALD'S CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1567ce52-55fe-46e4-8078-154e23d0728e/print/"
+  },
+  {
+   "client": "NATIONAL BUSINESS COALITION ON E-COMMERCE AND PRIVACY",
+   "registrant": "VENABLE LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/492c5f3e-5d7b-4199-8b1c-4243f66cd97e/print/"
+  },
+  {
+   "client": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
+   "registrant": "NATIONAL MULTIFAMILY HOUSING COUNCIL, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/aeecf5c3-5c6b-4b12-b718-4ee4295c511f/print/"
+  },
+  {
+   "client": "PLAID INC.",
+   "registrant": "PLAID INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/66bb310d-5c15-499d-9a3b-249b66a7b44e/print/"
+  },
+  {
+   "client": "REINSURANCE ASSN OF AMERICA",
+   "registrant": "REINSURANCE ASSN OF AMERICA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/61606784-07b2-4e39-bda8-58b67e9a6a49/print/"
+  },
+  {
+   "client": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
+   "registrant": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/00e58446-14c9-45d8-b2ac-2d67372de126/print/"
+  },
+  {
+   "client": "TARGET CORPORATION",
+   "registrant": "TARGET CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c442bf48-3847-41f8-8948-8928092f8d8f/print/"
+  },
+  {
+   "client": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/3ce28019-6b88-4f40-95ae-02f826ebde55/print/"
+  },
+  {
+   "client": "TRANS UNION LLC",
+   "registrant": "TRANS UNION LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7e725fce-f119-4b7b-b8db-fe34e0eab82e/print/"
+  },
+  {
+   "client": "AMERICAN COUNCIL OF LIFE INSURERS",
+   "registrant": "AMERICAN COUNCIL OF LIFE INSURERS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/49b72d85-b0c7-4dae-b54b-7afde4c1ff5f/print/"
+  },
+  {
+   "client": "AMERICAN EXPRESS COMPANY",
+   "registrant": "AMERICAN EXPRESS COMPANY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f76ea2b7-0481-4635-a53f-ed6c8cbdf510/print/"
+  },
+  {
+   "client": "AMERICAN FINTECH COUNCIL",
+   "registrant": "AMERICAN FINTECH COUNCIL",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/bd9527e7-f8ce-4264-b41f-5676004e8450/print/"
+  },
+  {
+   "client": "AMERICAN LAND TITLE ASSOCIATION",
+   "registrant": "AMERICAN LAND TITLE ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ebc45cc5-2c4e-435f-9ef3-e3a4a7722eae/print/"
+  },
+  {
+   "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+   "registrant": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION FKA PROPERTY CASUALTY INSURERS ASSOC. OF AMERICA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/36a1e3a6-08a6-4bb2-a388-7f5f6a8bcbe7/print/"
+  },
+  {
+   "client": "AMERIPRISE FINANCIAL, INC.",
+   "registrant": "AMERIPRISE FINANCIAL, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0f0bd4c5-0af2-4554-a0e5-d6e8e978f73f/print/"
+  },
+  {
+   "client": "CHUBB INA HOLDINGS INC.",
+   "registrant": "CHUBB INA HOLDINGS INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/77206d49-4a5a-49b8-818b-93ece35ab387/print/"
+  },
+  {
+   "client": "CMFG LIFE INSURANCE COMPANY",
+   "registrant": "CMFG LIFE INSURANCE COMPANY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f8db96c8-f9c7-4275-8295-6a4bcdd58f5b/print/"
+  },
+  {
+   "client": "COREBRIDGE FINANCIAL, INC. AND AFFILIATES",
+   "registrant": "COREBRIDGE FINANCIAL, INC. AND AFFILIATES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ebcca894-eaf8-48a1-aa7f-01951e3a282a/print/"
+  },
+  {
+   "client": "EARLY WARNING SERVICES, LLC",
+   "registrant": "EARLY WARNING SERVICES, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/1d5c77d2-8158-426b-bbf9-ea06e964f3e3/print/"
+  },
+  {
+   "client": "EXPERIAN INC",
+   "registrant": "VENABLE LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4177da9e-94a0-41a2-ba49-39c84ba44d2f/print/"
+  },
+  {
+   "client": "FOOD MARKETPLACE INC",
+   "registrant": "FOOD MARKETPLACE INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9cd1e3f3-c815-40c0-9fca-2828503fc9f1/print/"
+  },
+  {
+   "client": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA",
+   "registrant": "INDEPENDENT INSURANCE AGENTS & BROKERS OF AMERICA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0ac6836b-6e4c-46f5-b013-01dc2d2a939e/print/"
+  },
+  {
+   "client": "INVESTMENT COMPANY INSTITUTE",
+   "registrant": "INVESTMENT COMPANY INSTITUTE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/c5be3b5f-3fb0-46fb-8ebf-9d4d9bba45f4/print/"
+  },
+  {
+   "client": "LEXISNEXIS RISK SOLUTIONS FL INC.",
+   "registrant": "LEXISNEXIS RISK SOLUTIONS FL INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/adbc9036-01ae-4141-81bb-5081930a0ed1/print/"
+  },
+  {
+   "client": "MAIN STREET PRIVACY COALITION",
+   "registrant": "HUNTON ANDREWS KURTH LLP (FORMERLY HUNTON & WILLIAMS LLP)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b69b2f97-417c-43c9-a8ff-9150b4eaefbc/print/"
+  },
+  {
+   "client": "MCDONALD'S CORPORATION",
+   "registrant": "MCDONALD'S CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/a97899b7-fd45-4ff5-bf51-d81acca2697f/print/"
+  },
+  {
+   "client": "MOTOROLA SOLUTIONS INC",
+   "registrant": "MOTOROLA SOLUTIONS, INC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2b2f4c38-2eb6-4991-affd-a3f35cb335b1/print/"
+  },
+  {
+   "client": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
+   "registrant": "NATIONAL MULTIFAMILY HOUSING COUNCIL, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/00f47b8f-3478-4127-bd61-1cb7c0df522d/print/"
+  },
+  {
+   "client": "PLAID INC.",
+   "registrant": "PLAID INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/44542345-d57b-4847-9e92-0412bb1df33b/print/"
+  },
+  {
+   "client": "REINSURANCE ASSN OF AMERICA",
+   "registrant": "REINSURANCE ASSN OF AMERICA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b0bf4977-7344-4ba9-be69-f402ef2943c7/print/"
+  },
+  {
+   "client": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
+   "registrant": "SECURITIES INDUSTRY AND FINANCIAL MARKETS ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/be578b5a-7bfd-4392-b746-84c40490acdc/print/"
+  },
+  {
+   "client": "SOCURE, INC.",
+   "registrant": "SOCURE, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/5daa0b6a-750c-4433-ad1d-6df69ec9e8ba/print/"
+  },
+  {
+   "client": "TARGET CORPORATION",
+   "registrant": "TARGET CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/072ca8e9-231b-4c42-b0e9-1a5e4aeb5dcb/print/"
+  },
+  {
+   "client": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/8fa5e7c3-b38d-4039-83e4-e9b703d91392/print/"
+  },
+  {
+   "client": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY",
+   "registrant": "THE NORTHWESTERN MUTUAL LIFE INSURANCE COMPANY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0a7a5990-1575-43ff-9a2b-0f53e776c50d/print/"
+  },
+  {
+   "client": "TRANS UNION LLC",
+   "registrant": "TRANS UNION LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/5c7abc8b-d25c-4a90-bad1-c91770b1858f/print/"
+  },
+  {
+   "client": "BASF CORPORATION",
+   "registrant": "BASF CORPORATION",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/b87c293c-60f8-4310-8067-749c4aa99e96/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8398/text",
@@ -103,8 +422,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8398",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

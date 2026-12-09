@@ -1,0 +1,131 @@
+{
+ "id": "nv-2025-sb-213",
+ "jurisdiction": {
+  "code": "NV",
+  "name": "Nevada",
+  "level": "state"
+ },
+ "session": "83rd Legislature (2025)",
+ "identifier": "SB213",
+ "title": "Revises provisions relating to the crime of unlawful dissemination of an intimate image. (BDR 15-776)",
+ "summary": {
+  "text": "AN ACT relating to crimes; expanding the crime of unlawful dissemination of an intimate image to include certain acts relating to the distribution of certain photorealistic images, digital images, computer images and computer-generated images; providing an exception to the crime of unlawful dissemination of an intimate image for persons who are less than 18 years of age; revising the definition of intimate image; providing penalties; and providing other matters properly relating thereto.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Main purpose is expanding the intimate-image crime to photorealistic and computer-generated images",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-24"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-29"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-18",
+  "last_action": "2025-06-06",
+  "enacted": "2025-06-06",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chapter 299. (Effective October 1, 2025)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jeff Stone",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-020"
+  },
+  {
+   "name": "Lisa Krasner",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-016"
+  },
+  {
+   "name": "John Steinbeck",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Carrie Ann Buck",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-005"
+  },
+  {
+   "name": "John Ellison",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-22",
+   "chamber": "upper",
+   "motion": "Senate Final Passage",
+   "yes": 21,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/GetBillVoteMembers?voteKey=12647&voteResultPanel=All"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Assembly Final Passage",
+   "yes": 42,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/GetBillVoteMembers?voteKey=12900&voteResultPanel=All"
+  }
+ ],
+ "signals": {
+  "days_since_action": 551,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.leg.state.nv.us/Session/83rd2025/Bills/SB/SB213_EN.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NV/bill/SB213/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

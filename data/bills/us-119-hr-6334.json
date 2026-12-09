@@ -60,10 +60,71 @@
  "signals": {
   "days_since_action": 373,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 10,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d75299ce-124f-430e-ade8-52130d1af3b8/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/76bb729f-35cd-407f-afc0-3ef66042ad78/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0676fd59-1d30-4323-aad2-83e03d2ff407/print/"
+  },
+  {
+   "client": "NATIONAL WOMEN'S LAW CENTER ACTION FUND",
+   "registrant": "NATIONAL WOMEN'S LAW CENTER ACTION FUND",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/910b00c0-3e34-4b49-8e99-45e7d6b8536e/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/fe22724d-d447-49b6-8338-95d977475e87/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/534610dc-d423-47a6-819e-26409b01ea6c/print/"
+  },
+  {
+   "client": "PINTEREST, INC.",
+   "registrant": "PINTEREST, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/d8384bc8-8737-4cab-8f6f-86c4b914e3f1/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/83e097e4-4ba2-4c65-b644-114236b5ed95/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/25432e67-591b-4e9f-85ae-4437532f7e7e/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/6334/text",
@@ -73,8 +134,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6334",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

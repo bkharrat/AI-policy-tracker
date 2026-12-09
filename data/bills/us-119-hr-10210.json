@@ -99,10 +99,41 @@
  "signals": {
   "days_since_action": 99,
   "bipartisan_share": 0.25,
-  "lobbying_filings": 0,
+  "lobbying_filings": 5,
   "momentum": 0.145
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN ACADEMY OF FAMILY PHYSICIANS",
+   "registrant": "AMERICAN ACADEMY OF FAMILY PHYSICIANS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/52ae4b1e-c5f2-43e5-978d-891798411d4d/print/"
+  },
+  {
+   "client": "AMERICAN COLLEGE OF RHEUMATOLOGY",
+   "registrant": "AMERICAN COLLEGE OF RHEUMATOLOGY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f5fb0bbe-616c-47fc-b1f7-203ae90fa292/print/"
+  },
+  {
+   "client": "AMERICAN PSYCHIATRIC ASSOCIATION",
+   "registrant": "AMERICAN PSYCHIATRIC ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/52559e55-9e65-41c4-a0d5-27a8bc820749/print/"
+  },
+  {
+   "client": "INSEPARABLE ACTION INC.",
+   "registrant": "INSEPARABLE ACTION INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b3adfc26-c4b4-4ed4-8550-0123a38c6285/print/"
+  },
+  {
+   "client": "TOURETTE ASSOCIATION OF AMERICA",
+   "registrant": "TOURETTE ASSOCIATION OF AMERICA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2e310fec-c1a1-4cba-aa71-943bc62b7fff/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/10210/text",
@@ -112,8 +143,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10210",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

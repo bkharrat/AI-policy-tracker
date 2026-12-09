@@ -52,10 +52,17 @@
  "signals": {
   "days_since_action": 695,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "CTIA-THE WIRELESS ASSOCIATION",
+   "registrant": "MINTZ LEVIN COHN FERRIS GLOVSKY AND POPEO, P.C.",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/76b3fc49-109e-40bd-b065-4edcb8a1eef3/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/334/text",
@@ -65,8 +72,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/334",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

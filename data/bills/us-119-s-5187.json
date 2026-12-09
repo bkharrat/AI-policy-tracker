@@ -57,10 +57,23 @@
  "signals": {
   "days_since_action": 132,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.063
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "ASSOCIATION OF AMERICAN UNIVERSITIES",
+   "registrant": "ASSOCIATION OF AMERICAN UNIVERSITIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/58055e4c-5327-452f-bdfc-882d2c07f9c4/print/"
+  },
+  {
+   "client": "VIRGINIA POLYTECHNIC INSTITUTE AND STATE UNIVERSITY (VIRGINIA TECH)",
+   "registrant": "VIRGINIA POLYTECHNIC INSTITUTE AND STATE UNIVERSITY (VIRGINIA TECH)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/305da7a9-0afe-4f39-8815-c22a378f0119/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5187/text",
@@ -70,8 +83,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5187",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

@@ -66,10 +66,35 @@
  "signals": {
   "days_since_action": 153,
   "bipartisan_share": 0.333,
-  "lobbying_filings": 0,
+  "lobbying_filings": 4,
   "momentum": 0.115
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "BLOOD CANCER UNITED (FKA THE LEUKEMIA & LYMPHOMA SOCIETY)",
+   "registrant": "BLOOD CANCER UNITED (FKA THE LEUKEMIA & LYMPHOMA SOCIETY)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/485fbeb7-221b-4799-bfe5-a2592c7e22d1/print/"
+  },
+  {
+   "client": "BLOOD CANCER UNITED (FKA THE LEUKEMIA & LYMPHOMA SOCIETY)",
+   "registrant": "BLOOD CANCER UNITED (FKA THE LEUKEMIA & LYMPHOMA SOCIETY)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/065276cd-2fca-46bc-b95d-c23d2220e290/print/"
+  },
+  {
+   "client": "AMERICAN FACTORING ASSOCIATION",
+   "registrant": "HOLLAND & KNIGHT LLP",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/0dcc4fab-13e6-4d0f-aabe-626d4e59ba47/print/"
+  },
+  {
+   "client": "AMERICAN FACTORING ASSOCIATION",
+   "registrant": "JONES WALKER, LLP",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/68531b99-2d1f-4449-b0c7-e490d9b0accd/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9632/text",
@@ -79,8 +104,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9632",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

@@ -74,10 +74,71 @@
  "signals": {
   "days_since_action": 230,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 10,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "ADOBE INC",
+   "registrant": "ADOBE INC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b51d2b88-53e9-48d5-87c9-188613f995fc/print/"
+  },
+  {
+   "client": "ADVANCE PUBLICATIONS",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e5e8ecea-48f7-4f62-a106-fb16f651c182/print/"
+  },
+  {
+   "client": "BRIA ARTIFICIAL INTELLIGENCE INC.",
+   "registrant": "RADIUS ADVOCACY, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4c0145e7-852a-454d-91b5-f6e10d7b5ad1/print/"
+  },
+  {
+   "client": "GETTY IMAGES INC.",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/58d59fef-9148-4154-8eae-529ca0c9be45/print/"
+  },
+  {
+   "client": "JEWISH FEDERATIONS OF NORTH AMERICA",
+   "registrant": "THE JEWISH FEDERATIONS OF NORTH AMERICA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/20308b46-f178-4029-b842-af74577c7fe5/print/"
+  },
+  {
+   "client": "ADOBE INC",
+   "registrant": "ADOBE INC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/36910437-a834-4e63-a66e-9807c9c9aef4/print/"
+  },
+  {
+   "client": "ADVANCE PUBLICATIONS",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/97dbb4fc-4c0e-4829-95c9-26e032cc3375/print/"
+  },
+  {
+   "client": "BRIA ARTIFICIAL INTELLIGENCE INC.",
+   "registrant": "RADIUS ADVOCACY, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ce9be41c-8342-44e9-9640-77789667f07c/print/"
+  },
+  {
+   "client": "GETTY IMAGES INC.",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/10d843cb-34fc-4605-9b05-4a52a4d2bc8d/print/"
+  },
+  {
+   "client": "JEWISH FEDERATIONS OF NORTH AMERICA",
+   "registrant": "THE JEWISH FEDERATIONS OF NORTH AMERICA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/18400804-b743-453b-9db2-20fcb65261a6/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8479/text",
@@ -87,8 +148,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8479",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

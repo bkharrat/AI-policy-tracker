@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
+ "inclusion_reason": "Reviewed individually: Sets DoD procurement and data-use rules for foundation model, AI and cloud providers",
  "topics": [
   "frontier-models",
   "government-use"
@@ -73,10 +73,257 @@
  "signals": {
   "days_since_action": 573,
   "bipartisan_share": 0.25,
-  "lobbying_filings": 0,
+  "lobbying_filings": 41,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f57759bc-7305-428e-83b4-7c4ce6195bbf/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/35cb5334-ad28-411a-91a1-577b50731f4f/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/10119e1b-77e7-4537-ab88-f4ecb8439048/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3ac54708-9c1e-49f5-83ff-a1581fc98e13/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/eb88d053-1e97-4089-8e38-d2234c9bb80e/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/8bd79731-b675-454d-bcef-8738b546af35/print/"
+  },
+  {
+   "client": "AMAZON CORPORATE",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/a31e3725-2bdf-4ee3-b25a-9bb18334a5f6/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/ea7b9ed1-5e08-4c31-a04b-fe04480d73d2/print/"
+  },
+  {
+   "client": "BAE SYSTEMS, INC.",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/f03cc96f-d411-4ace-9901-2ba93fc5d944/print/"
+  },
+  {
+   "client": "BEEHIVE INDUSTRIES, LLC",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/9d06aa51-0a6b-4295-a0ef-0539cfb4fd49/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/e3c014ee-2e76-4411-9cfc-f730573b9daa/print/"
+  },
+  {
+   "client": "KUWAIT & GULF LINK HOLDING",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/50496578-4fc4-42f4-b018-46a6bfee3083/print/"
+  },
+  {
+   "client": "LOCKHEED MARTIN CORPORATION",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/834d0cd1-76c9-4f21-a901-7b3715f4e123/print/"
+  },
+  {
+   "client": "MICHELIN NORTH AMERICA, INC.",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/1407cc02-5554-49ff-ba35-475dcc27d847/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/891fbdd3-e179-4572-86c6-04574b49a686/print/"
+  },
+  {
+   "client": "PRIVORO",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/5704bafe-2011-49db-9b4b-78402d404bc8/print/"
+  },
+  {
+   "client": "SYNMAX INTELLIGENCE",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/4554e06d-b85c-4060-9bbf-a4a47d7ff445/print/"
+  },
+  {
+   "client": "UNITED LAUNCH ALLIANCE",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/bcc7baf7-49c5-4c52-8287-78fecbc06b3d/print/"
+  },
+  {
+   "client": "AMAZON CORPORATE",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/73a54927-d02b-4a12-9e12-5fb9decdf240/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/f6449d57-3dc3-459c-93f0-e93210053421/print/"
+  },
+  {
+   "client": "BAE SYSTEMS, INC.",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/f668f506-e213-4e78-8b4f-5dea71a35436/print/"
+  },
+  {
+   "client": "BEEHIVE INDUSTRIES, LLC",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/c5086809-a13e-4e49-814b-cf75f03ee645/print/"
+  },
+  {
+   "client": "KUWAIT & GULF LINK HOLDING",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/e441d916-cf10-4400-bcf7-b6728601a16a/print/"
+  },
+  {
+   "client": "LOCKHEED MARTIN CORPORATION",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/44894ab4-80a1-4489-b131-7a72f8b7f2df/print/"
+  },
+  {
+   "client": "MICHELIN NORTH AMERICA, INC.",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/141ee53c-a101-4bc3-b214-16f635dc9cc2/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/e682f8a8-2a49-4d2f-b223-d103be253d80/print/"
+  },
+  {
+   "client": "PRIVORO",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/2340c1fe-fc37-4dc1-9abb-36f4efc2cdfa/print/"
+  },
+  {
+   "client": "SYNMAX INTELLIGENCE",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/a302039b-7fe2-4d60-b8a5-a701b9c56b9a/print/"
+  },
+  {
+   "client": "UNITED LAUNCH ALLIANCE",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/95ca9488-ed8d-4193-988f-b5ec1063048a/print/"
+  },
+  {
+   "client": "WHOOP, INC.",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/c9142a15-4d8b-4ff0-a30c-33ab55e67014/print/"
+  },
+  {
+   "client": "AMAZON CORPORATE",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/5e4102f8-825b-4512-b8c1-486b1c6cc142/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f/print/"
+  },
+  {
+   "client": "BAE SYSTEMS, INC.",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/e19e61b0-c95f-4a2a-8de4-a4a4f5f5680e/print/"
+  },
+  {
+   "client": "BEEHIVE INDUSTRIES, LLC",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/4fe459ab-c0d2-4282-828a-4b879aa203c2/print/"
+  },
+  {
+   "client": "KUWAIT & GULF LINK HOLDING",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/9ade456d-63ac-46ea-8d4a-4280b9b48118/print/"
+  },
+  {
+   "client": "LOCKHEED MARTIN CORPORATION",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/1d5b0a99-9418-4c3d-8288-9db0021a7d90/print/"
+  },
+  {
+   "client": "MICHELIN NORTH AMERICA, INC.",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/4941daff-6249-423e-ad3f-1f2eeac7210c/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/7e010a24-3485-4d36-878d-1070705030b8/print/"
+  },
+  {
+   "client": "PRIVORO",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/fc872656-3c12-45e0-98b3-ee5605cc148d/print/"
+  },
+  {
+   "client": "UNITED LAUNCH ALLIANCE",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/1a6a033a-4caf-441f-b920-06f37c62b24b/print/"
+  },
+  {
+   "client": "WHOOP, INC.",
+   "registrant": "HOLLY STRATEGIES INCORPORATED",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/1c83f5ce-88e5-4417-8d35-214f8b17538d/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/3434/text",
@@ -86,8 +333,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3434",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

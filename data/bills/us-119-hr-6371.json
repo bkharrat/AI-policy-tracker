@@ -136,10 +136,149 @@
  "signals": {
   "days_since_action": 371,
   "bipartisan_share": 0.071,
-  "lobbying_filings": 0,
+  "lobbying_filings": 23,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/"
+  },
+  {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2a706610-6e55-44f1-b32b-a99c7de9aeeb/print/"
+  },
+  {
+   "client": "COMMUNICATIONS WORKERS OF AMERICA",
+   "registrant": "COMMUNICATIONS WORKERS OF AMERICA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e88429e0-fb53-41b9-8555-f3da047c2bfb/print/"
+  },
+  {
+   "client": "NATIONAL TREASURY EMPLOYEES UNION",
+   "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1ab054cb-b2d5-4ddd-b677-5d926e6b99fc/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/98ca4ae4-cbcd-4332-89aa-4d7e0964c5fc/print/"
+  },
+  {
+   "client": "AMERICAN CIVIL LIBERTIES UNION",
+   "registrant": "AMERICAN CIVIL LIBERTIES UNION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f87b3a79-e43d-4eca-93a5-fcd50d994e18/print/"
+  },
+  {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f4dfdec3-d802-4136-a2c9-2ea8d016205f/print/"
+  },
+  {
+   "client": "COMMUNICATIONS WORKERS OF AMERICA",
+   "registrant": "COMMUNICATIONS WORKERS OF AMERICA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/cb392bbc-64e5-4583-8644-588597f196ba/print/"
+  },
+  {
+   "client": "NATIONAL TREASURY EMPLOYEES UNION",
+   "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/e96722f1-6d28-49ab-ad04-160376d554ec/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/fbcc38e6-a62b-4dbb-8581-2445c004d5a0/print/"
+  },
+  {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/a0fcd8f8-93af-46d5-ba01-f882cea34f78/print/"
+  },
+  {
+   "client": "NATIONAL TREASURY EMPLOYEES UNION",
+   "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/e00c4483-52f0-44d5-abb7-5c8ace4762a2/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/dd83832a-ce15-4ebe-9521-cd8d2e6f3538/print/"
+  },
+  {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/e6531fc9-dfca-4aef-8cb8-0d813eb53736/print/"
+  },
+  {
+   "client": "NATIONAL TREASURY EMPLOYEES UNION",
+   "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/39a02ece-ba4f-4845-90b7-f23d26261777/print/"
+  },
+  {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/a58f8386-f1d3-41d6-9289-d7d75edb92e6/print/"
+  },
+  {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/eeafab51-76a5-4161-84ca-a1d9a4b03505/print/"
+  },
+  {
+   "client": "MASSACHUSETTS MEDICAL SOCIETY",
+   "registrant": "MASSACHUSETTS MEDICAL SOCIETY",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/79d611f3-05a8-418b-8fde-33cee4d53d9c/print/"
+  },
+  {
+   "client": "MINNESOTA SOCIETY OF ANESTHESIOLOGISTS",
+   "registrant": "PRIMACY STRATEGY GROUP",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/727af6ab-93be-4a74-89cf-6dfb07fa1e22/print/"
+  },
+  {
+   "client": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION",
+   "registrant": "FORBES-TATE",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/6eeda123-db9e-418d-9ec0-332738387cd4/print/"
+  },
+  {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/832ae8da-b7ff-48b8-85ae-ac3c3c593cfb/print/"
+  },
+  {
+   "client": "MASSACHUSETTS MEDICAL SOCIETY",
+   "registrant": "MASSACHUSETTS MEDICAL SOCIETY",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/eab10a25-427e-4845-88a2-e4a198249c98/print/"
+  },
+  {
+   "client": "MINNESOTA SOCIETY OF ANESTHESIOLOGISTS",
+   "registrant": "PRIMACY STRATEGY GROUP",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/64c4d384-028e-4493-bc4d-74c1477be9ad/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/6371/text",
@@ -149,8 +288,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6371",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

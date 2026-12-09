@@ -64,10 +64,17 @@
  "signals": {
   "days_since_action": 83,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.154
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "THE ESCAL INSTITUTE OF ADVANCED TECHNOLOGIES, INC. D/B/A SANS INSTITUTE",
+   "registrant": "VAN SCOYOC ASSOCIATES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b5f1814b-e80d-49e4-a6aa-5421fda38367/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/10474/text",
@@ -77,8 +84,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10474",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

@@ -1,0 +1,159 @@
+{
+ "id": "va-2026-sb-583",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB583",
+ "title": "Bus obstruction monitoring systems; parking, stopping, and standing enforcement, civil penalties.",
+ "summary": {
+  "text": "Parking, stopping, and standing enforcement; bus obstruction monitoring systems. Allows localities to authorize the use of bus obstruction monitoring systems by a public transit agency operating within the locality for the purpose of enforcing local ordinances related to parking, stopping, or standing in bus stop zones or in lanes reserved for transit buses during posted times. This bill is identical to HB 564.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Bus obstruction cameras may not use biometric identification including facial recognition, an operative facial recognition limit",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-04"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-14",
+  "last_action": "2026-04-13",
+  "enacted": "2026-04-13",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Acts of Assembly Chapter text (CHAP0632)",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Saddam Salim",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-037"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-29",
+   "chamber": "upper",
+   "motion": "Reported from Transportation with amendment (8-Y 7-N)",
+   "yes": 8,
+   "no": 7,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB583/20261/S11V822"
+  },
+  {
+   "date": "2026-02-02",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed Block Vote (on 1st reading) (40-Y 0-N 0-A)",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB583/20261/SV177"
+  },
+  {
+   "date": "2026-02-04",
+   "chamber": "upper",
+   "motion": "Read third time and defeated by Senate (18-Y 21-N 0-A)",
+   "yes": 18,
+   "no": 21,
+   "result": "fail",
+   "url": "https://lis.virginia.gov/vote-details/SB583/20261/SV216"
+  },
+  {
+   "date": "2026-02-04",
+   "chamber": "upper",
+   "motion": "Reconsideration of defeated action agreed to by Senate",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB583/20261/SV219"
+  },
+  {
+   "date": "2026-02-05",
+   "chamber": "upper",
+   "motion": "Engrossment reconsidered by Senate",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB583/20261/SV227"
+  },
+  {
+   "date": "2026-02-06",
+   "chamber": "upper",
+   "motion": "Read third time and passed Senate (21-Y 18-N 0-A)",
+   "yes": 21,
+   "no": 18,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB583/20261/SV245"
+  },
+  {
+   "date": "2026-02-24",
+   "chamber": "lower",
+   "motion": "Reported from Transportation (20-Y 1-N)",
+   "yes": 20,
+   "no": 1,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB583/20261/H19V2613553"
+  },
+  {
+   "date": "2026-02-27",
+   "chamber": "lower",
+   "motion": "Passed House (84-Y 11-N 0-A)",
+   "yes": 84,
+   "no": 11,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB583/20261/26110631"
+  }
+ ],
+ "signals": {
+  "days_since_action": 240,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/SB583/text/CHAP0632",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/SB583/2026",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

@@ -64,10 +64,35 @@
  "signals": {
   "days_since_action": 426,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 4,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "NATIONAL RIGHT TO WORK COMMITTEE",
+   "registrant": "THE NATIONAL RIGHT TO WORK COMMITTEE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/6fcda7a5-983b-4a2d-b655-923f335b5812/print/"
+  },
+  {
+   "client": "NATIONAL RIGHT TO WORK COMMITTEE",
+   "registrant": "THE NATIONAL RIGHT TO WORK COMMITTEE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ca6ff5ad-128a-4013-946b-e80c0c348a30/print/"
+  },
+  {
+   "client": "NATIONAL RIGHT TO WORK COMMITTEE",
+   "registrant": "THE NATIONAL RIGHT TO WORK COMMITTEE",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/9f1140e1-1943-402c-8bc2-886cdee7730c/print/"
+  },
+  {
+   "client": "NATIONAL NURSES UNITED",
+   "registrant": "NATIONAL NURSES UNITED",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/248dd1f0-9eb4-4efa-85ea-20df3bfab58e/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2997/text",
@@ -77,8 +102,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2997",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

@@ -1,0 +1,176 @@
+{
+ "id": "ca-2025-ab-1837",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB1837",
+ "title": "Video imaging of parking violations.",
+ "summary": {
+  "text": "An act to amend Sections 40240, 40240.5, and 40241 of the Vehicle Code, relating to parking violations.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Newly bars transit-lane camera records from using biometric identification, including facial recognition (current VC 40240 has no such ban)",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-11"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-02"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-21"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-08-20"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-09-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-11",
+  "last_action": "2026-09-30",
+  "enacted": "2026-09-30",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State - Chapter 900, Statutes of 2026.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Mark Gonzalez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-054"
+  },
+  {
+   "name": "Jesse Arreguin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-007"
+  },
+  {
+   "name": "Josh Hoover",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Tina McKinnor",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Stephanie Nguyen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-23",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]",
+   "yes": 14,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1837"
+  },
+  {
+   "date": "2026-04-21",
+   "chamber": "lower",
+   "motion": "Do pass as amended",
+   "yes": 13,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1837"
+  },
+  {
+   "date": "2026-05-21",
+   "chamber": "lower",
+   "motion": "AB 1837 Mark González Assembly Third Reading",
+   "yes": 61,
+   "no": 6,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1837"
+  },
+  {
+   "date": "2026-06-23",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Privacy, Digital Technologies, and Consumer Protection]",
+   "yes": 9,
+   "no": 4,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1837"
+  },
+  {
+   "date": "2026-06-29",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 7,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1837"
+  },
+  {
+   "date": "2026-08-19",
+   "chamber": "upper",
+   "motion": "Assembly 3rd Reading AB1837 Mark González et al. By Arreguín",
+   "yes": 28,
+   "no": 9,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1837"
+  },
+  {
+   "date": "2026-08-20",
+   "chamber": "lower",
+   "motion": "AB 1837 Mark González Concurrence in Senate Amendments",
+   "yes": 64,
+   "no": 8,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1837"
+  }
+ ],
+ "signals": {
+  "days_since_action": 70,
+  "bipartisan_share": 0.2,
+  "lobbying_filings": 0,
+  "momentum": 0.806
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1837#94CHP",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB1837/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

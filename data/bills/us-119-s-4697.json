@@ -50,10 +50,17 @@
  "signals": {
   "days_since_action": 184,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/51b9daea-c905-4765-80af-535f7f41d935/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4697/text",
@@ -63,8 +70,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4697",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

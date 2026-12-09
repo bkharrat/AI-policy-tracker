@@ -64,10 +64,35 @@
  "signals": {
   "days_since_action": 258,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 4,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "SATOSHI ACTION FUND",
+   "registrant": "COGENT STRATEGIES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/944de2f7-e6a2-4f46-9c2c-d98d8ee41cec/print/"
+  },
+  {
+   "client": "SANA HEALTH",
+   "registrant": "TERRAPIN STRATEGY, INC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/6e0b25fa-d6fa-4d21-90fa-879991f36f7a/print/"
+  },
+  {
+   "client": "SATOSHI ACTION FUND",
+   "registrant": "COGENT STRATEGIES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/dd7f2b13-8ef0-4852-845b-b6516feec998/print/"
+  },
+  {
+   "client": "SATOSHI ACTION FUND",
+   "registrant": "COGENT STRATEGIES LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/4ca73fd0-c426-4517-b3c3-7b10721f31c3/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4251/text",
@@ -77,8 +102,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4251",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

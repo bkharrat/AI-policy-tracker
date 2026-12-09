@@ -217,10 +217,47 @@
  "signals": {
   "days_since_action": 533,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 6,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "PARADIGM OPERATIONS LP",
+   "registrant": "SQUIRE PATTON BOGGS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/6cffc528-ae83-49e1-905b-03a143638845/print/"
+  },
+  {
+   "client": "PARADIGM OPERATIONS LP",
+   "registrant": "SQUIRE PATTON BOGGS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3d085660-7516-4098-9477-37d912e59c92/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/eeeb76a7-d363-4481-84a9-ca14cf8f6996/print/"
+  },
+  {
+   "client": "HERMEUS CORP.",
+   "registrant": "HERMEUS CORP.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/eb8678ac-d168-4d5a-9c2d-01fc761382d1/print/"
+  },
+  {
+   "client": "HERMEUS CORP.",
+   "registrant": "HERMEUS CORP.",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/f792fb7a-05ad-4f78-9d97-39cc40dc73ed/print/"
+  },
+  {
+   "client": "HERMEUS CORP.",
+   "registrant": "HERMEUS CORP.",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/834d68ea-b510-47f9-8068-98836bc250e5/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/4107/text",
@@ -230,8 +267,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4107",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

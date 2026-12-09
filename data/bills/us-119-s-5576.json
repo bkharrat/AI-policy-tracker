@@ -64,10 +64,17 @@
  "signals": {
   "days_since_action": 71,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.08
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "WORKDAY, INC.",
+   "registrant": "WORKDAY, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/be681663-d2f3-4454-b5fc-2880f3255e85/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5576/text",
@@ -77,8 +84,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5576",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

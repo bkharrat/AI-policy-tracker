@@ -1,0 +1,184 @@
+{
+ "id": "md-2025-hb-504",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB504",
+ "title": "Excellence in Maryland Public Schools Act",
+ "summary": {
+  "text": "Authorizing local governing bodies to exceed certain tax and revenue limitations for a certain purpose; altering the source of funds for the Blueprint for Maryland's Future Fund to include the interest earnings of the Academic Excellence Fund; authorizing the Department to establish a national teacher recruitment campaign; establishing the Academic Excellence Program in the Department to address critical academic needs in public schools; requiring local school systems to develop certain countywide community school implementation plans; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Exempts procurement and use of AI digital learning tools from the Ed. 7-910 accessibility requirement through 2027-28",
+ "topics": [
+  "employment",
+  "government-use",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-11"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-07"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-22",
+  "last_action": "2025-05-06",
+  "enacted": "2025-05-06",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by the Governor - Chapter 237",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Kevin Hornberger",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-035"
+  },
+  {
+   "name": "Susan McComas",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Chris Tomlinson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-05",
+   "chamber": "lower",
+   "motion": "Floor Amendment 123026/1 (Delegate Adams) Rejected",
+   "yes": 37,
+   "no": 98,
+   "result": "fail",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/0270.pdf"
+  },
+  {
+   "date": "2025-03-05",
+   "chamber": "lower",
+   "motion": "Floor Amendment 793326/1 (Delegate Nkongolo) Rejected",
+   "yes": 40,
+   "no": 95,
+   "result": "fail",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/0271.pdf"
+  },
+  {
+   "date": "2025-03-05",
+   "chamber": "lower",
+   "motion": "Motion Vote Previous Question (Delegate J. Lewis) Adopted",
+   "yes": 109,
+   "no": 22,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/0272.pdf"
+  },
+  {
+   "date": "2025-03-05",
+   "chamber": "lower",
+   "motion": "Floor Amendment (Delegate Fisher) Rejected",
+   "yes": 39,
+   "no": 97,
+   "result": "fail",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/0273.pdf"
+  },
+  {
+   "date": "2025-03-11",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 100,
+   "no": 39,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/0343.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 101,
+   "no": 38,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/1397.pdf"
+  },
+  {
+   "date": "2025-04-01",
+   "chamber": "upper",
+   "motion": "Floor Amendment 773521/1 (Senator Ready) Rejected",
+   "yes": 17,
+   "no": 27,
+   "result": "fail",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/Senate/0786.pdf"
+  },
+  {
+   "date": "2025-04-01",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 33,
+   "no": 13,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/Senate/0787.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 34,
+   "no": 13,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/Senate/1178.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 582,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_237_hb0504e.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB504/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

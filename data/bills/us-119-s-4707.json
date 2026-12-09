@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
+ "inclusion_reason": "Reviewed individually: Sets DoD policy and review requirements for AI capabilities and AI-enabled autonomous weapons",
  "topics": [
   "employment",
   "task-forces-studies"
@@ -57,10 +57,17 @@
  "signals": {
   "days_since_action": 184,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "ANTHROPIC",
+   "registrant": "ANTHROPIC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4707/text",
@@ -70,8 +77,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4707",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

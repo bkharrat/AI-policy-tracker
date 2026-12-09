@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: AI chatbot youth mental health task force, research grants, and ban on AI chatbots with addictive design for youth",
  "topics": [
   "employment",
   "chatbots-minors",
@@ -81,10 +81,23 @@
  "signals": {
   "days_since_action": 135,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.125
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN PSYCHIATRIC ASSOCIATION",
+   "registrant": "AMERICAN PSYCHIATRIC ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/52559e55-9e65-41c4-a0d5-27a8bc820749/print/"
+  },
+  {
+   "client": "CENTER FOR HEALTH AND DEMOCRACY",
+   "registrant": "PORT SIDE STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2ac4798f-d757-4ef4-a941-e8e6e9244d39/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9948/text",
@@ -94,8 +107,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9948",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

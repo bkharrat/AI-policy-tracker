@@ -48,10 +48,113 @@
  "signals": {
   "days_since_action": 545,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 17,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/5ba3c793-d597-45e1-896b-4f44b0e904db/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/de1c1bae-7ae1-4902-8168-8c6c78696409/print/"
+  },
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/d8ca7ec3-fb33-4e4a-af45-068cb33d1ee3/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ca90d94a-2bb1-46ae-9d89-13a2278cc80e/print/"
+  },
+  {
+   "client": "BSA THE SOFTWARE ALLIANCE (FORMERLY BSA BUSINESS SOFTWARE ALLIANCE INC)",
+   "registrant": "CGCN GROUP, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/fae3d903-9159-4426-9f44-1985a2a7b186/print/"
+  },
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/391b60b5-fbc2-4269-b86a-fdcc6853578e/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/2796fa63-8416-4e28-ab64-a242a084b2a3/print/"
+  },
+  {
+   "client": "BSA THE SOFTWARE ALLIANCE (FORMERLY BSA BUSINESS SOFTWARE ALLIANCE INC)",
+   "registrant": "CGCN GROUP, LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/4ef7044e-36f9-47bb-96a2-d6e9185b6e74/print/"
+  },
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/df0109c3-5f8c-49cb-a2b6-5e0fe3633e6a/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/d2731b37-be9a-4cff-9b43-e1c213bca777/print/"
+  },
+  {
+   "client": "BSA THE SOFTWARE ALLIANCE (FORMERLY BSA BUSINESS SOFTWARE ALLIANCE INC)",
+   "registrant": "CGCN GROUP, LLC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/a2c413be-7d33-4014-86a9-6c623b3e7d0b/print/"
+  },
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/0b108665-be18-4f9f-949e-ec05df4267e0/print/"
+  },
+  {
+   "client": "CENTER FOR AI SAFETY ACTION FUND, INC.",
+   "registrant": "CENTER FOR AI SAFETY ACTION FUND, INC.",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/6e9f0c72-7bfc-4dd8-b8bd-ebb5f0f614d8/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/b73445ed-15e5-42e7-a1e8-aeb224755267/print/"
+  },
+  {
+   "client": "BSA THE SOFTWARE ALLIANCE (FORMERLY BSA BUSINESS SOFTWARE ALLIANCE INC)",
+   "registrant": "CGCN GROUP, LLC",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/240decb4-cfa8-445a-8969-c91b4e3b9409/print/"
+  },
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/159905af-9418-4d0d-a546-7d31ddc62730/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/da892c16-3566-4439-bf39-83d02e4926e0/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2081/text",
@@ -61,8 +164,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2081",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

@@ -82,10 +82,41 @@
  "signals": {
   "days_since_action": 447,
   "bipartisan_share": 0.167,
-  "lobbying_filings": 0,
+  "lobbying_filings": 5,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "TEXAS A&M UNIVERSITY SYSTEM",
+   "registrant": "VAN SCOYOC ASSOCIATES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/407ba0e5-0483-46a0-b0b6-7ee0fef0b036/print/"
+  },
+  {
+   "client": "TEXAS A&M UNIVERSITY SYSTEM",
+   "registrant": "VAN SCOYOC ASSOCIATES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4e42f211-7a84-44eb-84b7-39b1382ae1a0/print/"
+  },
+  {
+   "client": "TEXAS A&M UNIVERSITY SYSTEM",
+   "registrant": "VAN SCOYOC ASSOCIATES",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/ced1d1e8-1dfc-4d2f-95b0-108a1cdbd828/print/"
+  },
+  {
+   "client": "TEXAS A&M UNIVERSITY SYSTEM",
+   "registrant": "VAN SCOYOC ASSOCIATES",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/48f2b2e9-38f3-45d2-adb3-4d63b1638672/print/"
+  },
+  {
+   "client": "TEXAS A&M UNIVERSITY SYSTEM",
+   "registrant": "VAN SCOYOC ASSOCIATES",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/a21d6bec-f6a6-4a0f-86c1-b417d06359f8/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/5466/text",
@@ -95,8 +126,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5466",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

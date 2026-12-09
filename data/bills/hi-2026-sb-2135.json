@@ -1,0 +1,153 @@
+{
+ "id": "hi-2026-sb-2135",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB2135",
+ "title": "Relating To Privacy.",
+ "summary": {
+  "text": "Establishes the nonconsensual disclosure of intimate or private images as a criminal offense. Amends the criteria for an extended term of imprisonment to include defendants whose act of attempting to commit or committing the offense of nonconsensual disclosure of intimate or private images against a minor or vulnerable adult was the proximate cause of the victim's death. (CD1)",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: New sextortion/NCII felony defines intimate images to include computer-generated images, covering synthetic depictions",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-10"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-04-30"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-07-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-14",
+  "last_action": "2026-07-07",
+  "enacted": "2026-07-07",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Act 196, on 07/07/2026 (Gov. Msg. No. 1298).",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Brandon Elefante",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-016"
+  },
+  {
+   "name": "Stanley Chang",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Angus McKelvey",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Tim Richards",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-004"
+  },
+  {
+   "name": "Joy San Buenaventura",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-002"
+  },
+  {
+   "name": "Troy Hashimoto",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "upper",
+   "motion": "Senate Labor and Technology: Passed, With Amendments",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2135&year=2026"
+  },
+  {
+   "date": "2026-02-27",
+   "chamber": "upper",
+   "motion": "Senate Judiciary: Passed, With Amendments",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2135&year=2026"
+  },
+  {
+   "date": "2026-04-24",
+   "chamber": "lower",
+   "motion": "House Conference: Passed, With Amendments",
+   "yes": 3,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2135&year=2026"
+  },
+  {
+   "date": "2026-04-24",
+   "chamber": "upper",
+   "motion": "Senate Conference: Passed, With Amendments",
+   "yes": 3,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2135&year=2026"
+  }
+ ],
+ "signals": {
+  "days_since_action": 155,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.569
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB2135_CD1_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/SB2135/2026",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

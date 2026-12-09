@@ -69,10 +69,17 @@
  "signals": {
   "days_since_action": 86,
   "bipartisan_share": 0.333,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.152
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "BLOOD CANCER UNITED (FKA THE LEUKEMIA & LYMPHOMA SOCIETY)",
+   "registrant": "BLOOD CANCER UNITED (FKA THE LEUKEMIA & LYMPHOMA SOCIETY)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/485fbeb7-221b-4799-bfe5-a2592c7e22d1/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/10370/text",
@@ -82,8 +89,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10370",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

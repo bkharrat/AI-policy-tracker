@@ -50,10 +50,41 @@
  "signals": {
   "days_since_action": 141,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 5,
   "momentum": 0.061
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN FINTECH COUNCIL",
+   "registrant": "AMERICAN FINTECH COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7547e6f3-4731-4c66-ac8a-79ce2b144314/print/"
+  },
+  {
+   "client": "ANTHROPIC",
+   "registrant": "ANTHROPIC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/"
+  },
+  {
+   "client": "ELECTRONIC TRANSACTIONS ASSOCIATION",
+   "registrant": "ELECTRONIC TRANSACTIONS ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/351847dd-ee2f-4078-a544-23f7519bfaad/print/"
+  },
+  {
+   "client": "GLOBAL PAYMENTS, INC.",
+   "registrant": "GLOBAL PAYMENTS, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/db408e0c-944b-41db-bbc0-37997acd6405/print/"
+  },
+  {
+   "client": "GODADDY INC.",
+   "registrant": "GODADDY INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0fa26cbf-79c4-462d-90b0-a848b04abca3/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5051/text",
@@ -63,8 +94,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5051",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

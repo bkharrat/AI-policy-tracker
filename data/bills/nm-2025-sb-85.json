@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "defines an AI term inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: Campaign finance reporting changes; the AI and deceptive-media definitions are restated existing law (2024) in an amended definitions section, with no change to them",
  "topics": [
   "employment",
   "election-deepfakes"
@@ -95,13 +95,15 @@
  "headlines": [],
  "text_url": "https://www.nmlegis.gov/Sessions/25%20Regular/bills/senate/SB0085.pdf",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NM/bill/SB85/2025",
-   "retrieved_at": "2026-12-09T10:59:18Z"
+   "retrieved_at": "2026-12-09T19:19:39Z"
   }
  ],
- "updated_at": "2026-12-09T10:59:18Z"
+ "updated_at": "2026-12-09T19:19:39Z"
 }

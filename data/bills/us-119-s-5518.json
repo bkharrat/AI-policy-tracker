@@ -52,10 +52,35 @@
  "signals": {
   "days_since_action": 76,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 4,
   "momentum": 0.079
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICA'S SERVICE COMMISSIONS",
+   "registrant": "CAPITOL VIEW PARTNERS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/acd857b5-a906-4c8c-87ff-a22e1a9797a0/print/"
+  },
+  {
+   "client": "CITY OF TUCSON",
+   "registrant": "BRACY TUCKER BROWN & VALANZANO, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/a80c938d-6cc1-43d1-a67e-ebf73e8ffc2e/print/"
+  },
+  {
+   "client": "NISKANEN CENTER FOR PUBLIC POLICY",
+   "registrant": "NISKANEN CENTER FOR PUBLIC POLICY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c35e8917-c424-4431-b712-1638974bacc0/print/"
+  },
+  {
+   "client": "SEMI",
+   "registrant": "SEMI",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2934a3d8-3ba0-4172-894b-55c8b0342c67/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5518/text",
@@ -65,8 +90,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5518",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

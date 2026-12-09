@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Directs BLS to collect statistics on AI use in the workplace",
  "topics": [
   "employment"
  ],
@@ -54,10 +54,47 @@
  "signals": {
   "days_since_action": 21,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 6,
   "momentum": 0.188
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/"
+  },
+  {
+   "client": "LINKEDIN CORPORATION",
+   "registrant": "LINKEDIN CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/cb5d3272-d127-4c50-885d-3867c8bcfd94/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/98ca4ae4-cbcd-4332-89aa-4d7e0964c5fc/print/"
+  },
+  {
+   "client": "BUSINESS ROUNDTABLE",
+   "registrant": "PENN HILL GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/cf14368e-13a4-4654-9fc6-b897b2b4789b/print/"
+  },
+  {
+   "client": "LINKEDIN CORPORATION",
+   "registrant": "LINKEDIN CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2e6af2de-88d5-4077-9b11-34ec566ce451/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "PENN HILL GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/578a34cb-03e6-4e96-8c52-7229f13f0016/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9381/text",
@@ -67,8 +104,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9381",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

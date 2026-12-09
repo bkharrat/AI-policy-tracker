@@ -1,0 +1,178 @@
+{
+ "id": "nd-2025-hb-1448",
+ "jurisdiction": {
+  "code": "ND",
+  "name": "North Dakota",
+  "level": "state"
+ },
+ "session": "69th Legislative Assembly",
+ "identifier": "HB1448",
+ "title": "The advanced technology review committee, advanced technology grant program, and advanced technology grant fund.",
+ "summary": {
+  "text": "AN ACT to create and enact a new chapter to title 54 of the North Dakota Century Code, relating to the advanced technology review committee, advanced technology grant program, and advanced technology grant fund.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: New advanced technology grant program must give priority to AI and machine learning R&D proposals",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-15"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-15"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-25"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-29"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-15",
+  "last_action": "2025-06-11",
+  "enacted": "2025-05-02",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Filed with Secretary Of State 05/02",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Josh Christy",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-027"
+  },
+  {
+   "name": "Landon Bahl",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-017"
+  },
+  {
+   "name": "Jason Dockter",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-007"
+  },
+  {
+   "name": "Jared Hagert",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Zachary Ista",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-043"
+  },
+  {
+   "name": "Mike Nathe",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-030"
+  },
+  {
+   "name": "Emily O'Brien",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-042"
+  },
+  {
+   "name": "Nathan Toman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-034"
+  },
+  {
+   "name": "Jonathan Warrey",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-022"
+  },
+  {
+   "name": "Joshua Boschee",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-044"
+  },
+  {
+   "name": "Kyle Davison",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-041"
+  },
+  {
+   "name": "Scott Meyer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-018"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-25",
+   "chamber": "lower",
+   "motion": "House Second reading",
+   "yes": 88,
+   "no": 0,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/hr-dailyjnl-34.pdf#Page829"
+  },
+  {
+   "date": "2025-04-11",
+   "chamber": "upper",
+   "motion": "Senate Second reading",
+   "yes": 46,
+   "no": 0,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/sr-dailyjnl-60.pdf#Page1061"
+  },
+  {
+   "date": "2025-04-29",
+   "chamber": "upper",
+   "motion": "Senate Second reading",
+   "yes": 47,
+   "no": 0,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/sr-dailyjnl-72.pdf#Page1229"
+  }
+ ],
+ "signals": {
+  "days_since_action": 546,
+  "bipartisan_share": 0.167,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://ndlegis.gov/assembly/69-2025/regular/documents/25-0883-05000.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ND/bill/HB1448/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

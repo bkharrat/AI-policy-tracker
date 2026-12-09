@@ -64,10 +64,29 @@
  "signals": {
   "days_since_action": 279,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 3,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "LEADERSHIP CONFERENCE ON CIVIL AND HUMAN RIGHTS",
+   "registrant": "LEADERSHIP CONFERENCE ON CIVIL AND HUMAN RIGHTS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ee434323-6963-420d-bd97-56bdb83d937f/print/"
+  },
+  {
+   "client": "LEADERSHIP CONFERENCE ON CIVIL AND HUMAN RIGHTS",
+   "registrant": "LEADERSHIP CONFERENCE ON CIVIL AND HUMAN RIGHTS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/1ddfdcc1-bfaa-4df4-800d-3ee04e0f6e45/print/"
+  },
+  {
+   "client": "LEADERSHIP CONFERENCE ON CIVIL AND HUMAN RIGHTS",
+   "registrant": "LEADERSHIP CONFERENCE ON CIVIL AND HUMAN RIGHTS",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/4841bbb6-a2dc-4bb1-a1fd-3a3579a9172d/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/7826/text",
@@ -77,8 +96,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7826",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

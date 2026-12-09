@@ -1,0 +1,206 @@
+{
+ "id": "md-2025-hb-782",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB782",
+ "title": "Study on Detecting Deadly Weapons in Public Middle and High Schools",
+ "summary": {
+  "text": "Requiring the Maryland Center for School Safety to study how best to detect deadly weapons in public middle and high schools and how best to rapidly report the detection of weapons to a law enforcement agency; requiring the Center to request any available assessment technologies evaluated under the Act; and requiring the Center to issue an interim report by December 1, 2025, and a final report on the findings of the study, in a manner that does not jeopardize school safety, by December 1, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: School weapons-detection study must examine AI weapon-identification software and steps to ensure it works effectively",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-17"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-07"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-29",
+  "last_action": "2025-05-06",
+  "enacted": "2025-05-06",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by the Governor - Chapter 244",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Vanessa Atterbeary",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Eric Ebersole",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Kris Fair",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "Michael Griffith",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Kevin Hornberger",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Bob Long",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "April Fleming Miller",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Bernice Mireku-North",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Edith Patterson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Denise Roberts",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Joe Vogel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Melissa Wells",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Jheanelle Wilkins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Greg Wims",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Chao Wu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Caylin Young",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-17",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 136,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/0623.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 139,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/1513.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 47,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/Senate/1228.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 582,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_244_hb0782e.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB782/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

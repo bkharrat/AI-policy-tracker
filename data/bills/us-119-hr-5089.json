@@ -210,10 +210,377 @@
  "signals": {
   "days_since_action": 455,
   "bipartisan_share": 0.481,
-  "lobbying_filings": 0,
+  "lobbying_filings": 61,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "SORCERER CORPORATION",
+   "registrant": "LOCKE",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/54bfff94-4ee9-4e6f-84b8-ed0ed46ca0a6/print/"
+  },
+  {
+   "client": "ADVANCED ENVIRONMENTAL MONITORING HOLDINGS (AEMH)",
+   "registrant": "ACTUM I, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/036a776c-bc75-4dc5-983a-bb0498ef4b6f/print/"
+  },
+  {
+   "client": "AMERICAN GEOPHYSICAL UNION",
+   "registrant": "AMERICAN GEOPHYSICAL UNION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/67fe4b7c-6b6a-4ae1-b70b-47f448a138c8/print/"
+  },
+  {
+   "client": "AMERICAN WEATHER ENTERPRISE ASSOCIATION",
+   "registrant": "BECKER & POLIAKOFF, P.A.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/76bef260-b854-4706-ad3f-4084ab77fca9/print/"
+  },
+  {
+   "client": "BAE SYSTEMS INC",
+   "registrant": "BAE SYSTEMS, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ae59b75c-cf9c-4ffd-9a8b-f49b9b8c9e64/print/"
+  },
+  {
+   "client": "ENVIRONMENTAL DEFENSE ACTION FUND",
+   "registrant": "ESP ADVISORS, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e11de6b6-5864-4906-a71b-586668645950/print/"
+  },
+  {
+   "client": "KBR, INC. F/K/A SGT, INC.",
+   "registrant": "ACTUM I, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2514e0cc-67ca-4bce-9162-22d75a33538d/print/"
+  },
+  {
+   "client": "LIBERTY MUTUAL GROUP",
+   "registrant": "LIBERTY MUTUAL GROUP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/572cf495-1a49-4d6e-9aaf-2ee799cbeb50/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/35cb5334-ad28-411a-91a1-577b50731f4f/print/"
+  },
+  {
+   "client": "OCEAN CONSERVANCY",
+   "registrant": "OCEAN CONSERVANCY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/a0f0f335-54e7-41dc-85b2-090332cc3f20/print/"
+  },
+  {
+   "client": "SYNOPTIC DATA",
+   "registrant": "ACTUM I, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/bf99a3a4-fa8e-4035-ae3c-196cf955b827/print/"
+  },
+  {
+   "client": "THE TOMORROW COMPANIES INC.",
+   "registrant": "INVARIANT LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/50045506-524b-47eb-ac21-dfd5620aed74/print/"
+  },
+  {
+   "client": "THE UNIVERSITY OF FLORIDA BOARD OF TRUSTEES",
+   "registrant": "THE UNIVERSITY OF FLORIDA BOARD OF TRUSTEES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ec324ecd-4f71-4c9d-b936-7899fb8ba3a7/print/"
+  },
+  {
+   "client": "UNIVERSITY CORPORATION FOR ATMOSPHERIC RESEARCH",
+   "registrant": "THE WAYFINDER GROUP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/8dee3656-b8c9-424d-abcd-4623716ff7fc/print/"
+  },
+  {
+   "client": "UNIVERSITY OF CALIFORNIA",
+   "registrant": "UNIVERSITY OF CALIFORNIA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7a5dcf15-5f76-455a-babb-d1da8d447d7b/print/"
+  },
+  {
+   "client": "ADVANCED ENVIRONMENTAL MONITORING HOLDINGS (AEMH)",
+   "registrant": "ACTUM I, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2d40b8ca-a986-4bfe-94c4-fed1635e08d4/print/"
+  },
+  {
+   "client": "AMERICAN GEOPHYSICAL UNION",
+   "registrant": "AMERICAN GEOPHYSICAL UNION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ed8a367c-5536-47e8-949c-72e0f16b8f50/print/"
+  },
+  {
+   "client": "AMERICAN WEATHER ENTERPRISE ASSOCIATION",
+   "registrant": "BECKER & POLIAKOFF, P.A.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/70bcab28-0ae4-425a-82bb-31ed28cf1e6e/print/"
+  },
+  {
+   "client": "BAE SYSTEMS INC",
+   "registrant": "BAE SYSTEMS, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/32467520-49ed-44eb-98d8-f267a342cd9c/print/"
+  },
+  {
+   "client": "ENVIRONMENTAL DEFENSE ACTION FUND",
+   "registrant": "ESP ADVISORS, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/d741b35d-bd1b-44b4-b697-c4d18b93800b/print/"
+  },
+  {
+   "client": "KBR, INC. F/K/A SGT, INC.",
+   "registrant": "ACTUM I, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/c6fc0317-87df-4ff9-b943-18703a946e61/print/"
+  },
+  {
+   "client": "LIBERTY MUTUAL GROUP",
+   "registrant": "LIBERTY MUTUAL GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/67c70966-08e1-4276-8abc-04fc5bcf1b3c/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3ac54708-9c1e-49f5-83ff-a1581fc98e13/print/"
+  },
+  {
+   "client": "OCEAN CONSERVANCY",
+   "registrant": "OCEAN CONSERVANCY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/47544e46-7f1a-4dc7-90f1-f0e1fcc405f7/print/"
+  },
+  {
+   "client": "SYNOPTIC DATA",
+   "registrant": "ACTUM I, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4f98bf63-9d20-4913-af07-3b20cb800548/print/"
+  },
+  {
+   "client": "TOMORROW.IO",
+   "registrant": "GREEN CAPITOL LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9631c8be-1701-4745-a6d9-43356e2b76b2/print/"
+  },
+  {
+   "client": "UNIVERSITY CORPORATION FOR ATMOSPHERIC RESEARCH",
+   "registrant": "THE WAYFINDER GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3ca57e73-e05f-4102-ba60-688f961144b1/print/"
+  },
+  {
+   "client": "UNIVERSITY OF CALIFORNIA",
+   "registrant": "UNIVERSITY OF CALIFORNIA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/bca01ac5-363d-4df8-adab-921bbb603763/print/"
+  },
+  {
+   "client": "ADVANCED ENVIRONMENTAL MONITORING HOLDINGS (AEMH)",
+   "registrant": "ACTUM I, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/69a5c839-33bf-4d6d-8e87-968ee42fc094/print/"
+  },
+  {
+   "client": "AMERICAN GEOPHYSICAL UNION",
+   "registrant": "AMERICAN GEOPHYSICAL UNION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/64275462-f76f-4792-bf0b-6936cf9917de/print/"
+  },
+  {
+   "client": "BAE SYSTEMS INC",
+   "registrant": "BAE SYSTEMS, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/82b97e10-b18b-4a28-a09c-ea49dfff8026/print/"
+  },
+  {
+   "client": "ENVIRONMENTAL DEFENSE ACTION FUND",
+   "registrant": "ESP ADVISORS, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/8102127d-5af6-4292-842a-91321a4fa121/print/"
+  },
+  {
+   "client": "KBR, INC. F/K/A SGT, INC.",
+   "registrant": "ACTUM I, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/59544f94-2d00-4de9-8cda-4f6062cfbc0f/print/"
+  },
+  {
+   "client": "LIBERTY MUTUAL GROUP",
+   "registrant": "LIBERTY MUTUAL GROUP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/62aa8927-9cb2-4fbb-a01b-3927a2512723/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/8bd79731-b675-454d-bcef-8738b546af35/print/"
+  },
+  {
+   "client": "OCEAN CONSERVANCY",
+   "registrant": "OCEAN CONSERVANCY",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/f135e717-86b8-4b59-9cad-4c3a7d5112a0/print/"
+  },
+  {
+   "client": "SYNOPTIC DATA",
+   "registrant": "ACTUM I, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/b24062f6-fd19-4a40-8c8d-9ecb511ec202/print/"
+  },
+  {
+   "client": "UNIVERSITY OF CALIFORNIA",
+   "registrant": "UNIVERSITY OF CALIFORNIA",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/1a845765-37c2-4edf-b973-1fa19ff1daaf/print/"
+  },
+  {
+   "client": "ADVANCED ENVIRONMENTAL MONITORING HOLDINGS (AEMH)",
+   "registrant": "ACTUM I, LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/94573ef9-d5a3-4a0a-b213-90bcb98b326d/print/"
+  },
+  {
+   "client": "AMERICAN GEOPHYSICAL UNION",
+   "registrant": "AMERICAN GEOPHYSICAL UNION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/73cafdbc-eb53-47e7-87ea-4a8f9be30959/print/"
+  },
+  {
+   "client": "ENVIRONMENTAL DEFENSE ACTION FUND",
+   "registrant": "ESP ADVISORS, LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/2d36a254-a921-4463-8050-c5ce74c809c3/print/"
+  },
+  {
+   "client": "KBR, INC. F/K/A SGT, INC.",
+   "registrant": "ACTUM I, LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/f6924c44-6dba-4a27-b38b-c292a2801104/print/"
+  },
+  {
+   "client": "LIBERTY MUTUAL GROUP",
+   "registrant": "LIBERTY MUTUAL GROUP",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/fb1b7010-10df-4505-b83d-82e13f569287/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/891fbdd3-e179-4572-86c6-04574b49a686/print/"
+  },
+  {
+   "client": "OCEAN CONSERVANCY",
+   "registrant": "OCEAN CONSERVANCY",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/8995e9b2-eca4-4dfc-939b-c7c70bbd8536/print/"
+  },
+  {
+   "client": "REINSURANCE ASSN OF AMERICA",
+   "registrant": "REINSURANCE ASSN OF AMERICA",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/3c719a76-cd68-4bf2-915b-13991cc38a92/print/"
+  },
+  {
+   "client": "SYNOPTIC DATA",
+   "registrant": "ACTUM I, LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/09f99a9e-ecb1-4753-83a0-a717d5b058c5/print/"
+  },
+  {
+   "client": "UNIVERSITY OF CALIFORNIA",
+   "registrant": "UNIVERSITY OF CALIFORNIA",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/8653f44c-d5a2-4f17-9941-ccb40b69bb5c/print/"
+  },
+  {
+   "client": "ADVANCED ENVIRONMENTAL MONITORING HOLDINGS (AEMH)",
+   "registrant": "ACTUM I, LLC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/27950648-2eda-42f9-a97f-c4e2b2f15fdb/print/"
+  },
+  {
+   "client": "AGRICULTURAL RETAILERS ASSOCIATION",
+   "registrant": "AGRICULTURAL RETAILERS ASSOCIATION",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/3b40a8cc-f459-4c1c-becd-143fd030267e/print/"
+  },
+  {
+   "client": "AMERICAN GEOPHYSICAL UNION",
+   "registrant": "AMERICAN GEOPHYSICAL UNION",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/628dd7bf-a801-4d09-a1f8-62ecedf73b42/print/"
+  },
+  {
+   "client": "ENVIRONMENTAL DEFENSE ACTION FUND",
+   "registrant": "ESP ADVISORS, LLC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/308f2e10-1aee-40f0-8881-ede64777691d/print/"
+  },
+  {
+   "client": "KBR, INC. F/K/A SGT, INC.",
+   "registrant": "ACTUM I, LLC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/f82d4153-8438-4a65-ae51-b567dfaffabf/print/"
+  },
+  {
+   "client": "MARINE TECHNOLOGY SOCIETY",
+   "registrant": "ESP ADVISORS, LLC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/2c31468f-f367-4cd9-ac68-36e914ce74bb/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/e682f8a8-2a49-4d2f-b223-d103be253d80/print/"
+  },
+  {
+   "client": "SYNOPTIC DATA",
+   "registrant": "ACTUM I, LLC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/e6ee4d0b-5c05-4815-93ef-73571b527b46/print/"
+  },
+  {
+   "client": "UNITED AERIAL FIREFIGHTERS ASSOCIATION",
+   "registrant": "UNITED AERIAL FIREFIGHTERS ASSOCIATION",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/acae3f0d-2409-46ee-9f75-dc08a6f42898/print/"
+  },
+  {
+   "client": "UNIVERSITY OF CALIFORNIA",
+   "registrant": "UNIVERSITY OF CALIFORNIA",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/a4825224-cf09-4357-8feb-727708c2811a/print/"
+  },
+  {
+   "client": "AGRICULTURAL RETAILERS ASSOCIATION",
+   "registrant": "AGRICULTURAL RETAILERS ASSOCIATION",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/a61d68d8-3aae-4a00-b760-7786113fe471/print/"
+  },
+  {
+   "client": "NATIONAL CORN GROWERS ASSN",
+   "registrant": "NATIONAL CORN GROWERS ASSN",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/dacf6ec1-69c1-493f-ad72-3934bcc1e5bd/print/"
+  },
+  {
+   "client": "NATIONAL CORN GROWERS ASSN",
+   "registrant": "NATIONAL CORN GROWERS ASSN",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/ae0b2c4c-52de-4e1c-8f35-72d7291db28d/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/5089/text",
@@ -223,8 +590,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5089",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

@@ -1,0 +1,125 @@
+{
+ "id": "la-2025-hb-1",
+ "jurisdiction": {
+  "code": "LA",
+  "name": "Louisiana",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB1",
+ "title": "Provides for the ordinary operating expenses of state government for Fiscal Year 2025-2026",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Specific $1M appropriation for a DA partnership to enhance investigative capabilities using AI",
+ "topics": [
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-04-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-19"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-06-12"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-04-04",
+  "last_action": "2025-06-20",
+  "enacted": "2025-06-20",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by the Governor. Becomes Act No. 1.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jack McFarland",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-013"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-15",
+   "chamber": "lower",
+   "motion": "House Vote on HB 1 FINAL PASSAGE (#421)",
+   "yes": 99,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1415454"
+  },
+  {
+   "date": "2025-06-09",
+   "chamber": "upper",
+   "motion": "Senate Vote on HB 1 FINAL PASSAGE (#820)",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1423543"
+  },
+  {
+   "date": "2025-06-12",
+   "chamber": "lower",
+   "motion": "House Vote on HB 1 CONCUR IN SENATE AMENDMENTS (#1230)",
+   "yes": 98,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1424886"
+  },
+  {
+   "date": "2025-06-12",
+   "chamber": "lower",
+   "motion": "House Vote on HB 1 CONCUR IN SENATE AMENDMENTS (#1230)",
+   "yes": 100,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1425289"
+  }
+ ],
+ "signals": {
+  "days_since_action": 537,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1426046",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/LA/bill/HB1/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

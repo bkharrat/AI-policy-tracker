@@ -120,10 +120,125 @@
  "signals": {
   "days_since_action": 223,
   "bipartisan_share": 0.462,
-  "lobbying_filings": 0,
+  "lobbying_filings": 19,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f57759bc-7305-428e-83b4-7c4ce6195bbf/print/"
+  },
+  {
+   "client": "AMERICAN SECURITY FUND",
+   "registrant": "ALLEGIANCE STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c3c85631-d04b-4aff-be88-b6cb9451cae1/print/"
+  },
+  {
+   "client": "ANTHROPIC",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2cc797fa-e091-4272-96a3-bc0f11dc1c3e/print/"
+  },
+  {
+   "client": "ARM INC",
+   "registrant": "ARM INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/df914869-beaa-40dc-815c-b77c82a27f28/print/"
+  },
+  {
+   "client": "CONSUMER TECHNOLOGY ASSOCIATION",
+   "registrant": "CONSUMER TECHNOLOGY ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/87c748c2-e5c6-4bd1-8710-8c814049d4ce/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/51b9daea-c905-4765-80af-535f7f41d935/print/"
+  },
+  {
+   "client": "HERITAGE ACTION FOR AMERICA",
+   "registrant": "HERITAGE ACTION FOR AMERICA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/83c0c048-7b06-4f36-815c-ff0d8ff56681/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/412a1026-23d7-4a50-8abe-71de4595666c/print/"
+  },
+  {
+   "client": "NVIDIA CORPORATION",
+   "registrant": "NVIDIA CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/017c32c9-d63b-43f1-bf16-8e1e70da4b7d/print/"
+  },
+  {
+   "client": "SEMI",
+   "registrant": "SEMI",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2934a3d8-3ba0-4172-894b-55c8b0342c67/print/"
+  },
+  {
+   "client": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+   "registrant": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/9642dd6e-ba4e-4067-922c-e316dd3fd27f/print/"
+  },
+  {
+   "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
+   "registrant": "SIIA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/"
+  },
+  {
+   "client": "THE AI POLICY NETWORK INC.",
+   "registrant": "THE AI POLICY NETWORK INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/"
+  },
+  {
+   "client": "ANTHROPIC",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9389667a-a5ea-4572-bf77-a71207627990/print/"
+  },
+  {
+   "client": "ARM INC",
+   "registrant": "ARM INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ef7194c9-f971-4052-98d2-f0f074d80802/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/7f892462-d586-4f79-a9fa-8025deea583d/print/"
+  },
+  {
+   "client": "HERITAGE ACTION FOR AMERICA",
+   "registrant": "HERITAGE ACTION FOR AMERICA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/a1d2bda7-de74-428c-ba4b-e58ee3e56ba1/print/"
+  },
+  {
+   "client": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+   "registrant": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4c672149-926c-4ee7-8577-ce569ca8113b/print/"
+  },
+  {
+   "client": "THE AI POLICY NETWORK INC.",
+   "registrant": "THE AI POLICY NETWORK INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/706c7878-74ba-415d-8e05-9b2dcf2668e7/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4456/text",
@@ -133,8 +248,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4456",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

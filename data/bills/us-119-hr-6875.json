@@ -328,10 +328,605 @@
  "signals": {
   "days_since_action": 322,
   "bipartisan_share": 0.106,
-  "lobbying_filings": 0,
+  "lobbying_filings": 99,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "ADVANCED MICRO DEVICES, INC.",
+   "registrant": "MEHLMAN CONSULTING, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1bb27f6d-306f-4e85-9366-5a3fc2a6732b/print/"
+  },
+  {
+   "client": "ADVANCED MICRO DEVICES, INC.",
+   "registrant": "ADVANCED MICRO DEVICES, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c692bbed-7197-4810-96fd-9287baccf557/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f57759bc-7305-428e-83b4-7c4ce6195bbf/print/"
+  },
+  {
+   "client": "AMERICAN SECURITY FUND",
+   "registrant": "ALLEGIANCE STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c3c85631-d04b-4aff-be88-b6cb9451cae1/print/"
+  },
+  {
+   "client": "ANTHROPIC",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2cc797fa-e091-4272-96a3-bc0f11dc1c3e/print/"
+  },
+  {
+   "client": "ANTHROPIC",
+   "registrant": "ANTHROPIC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/"
+  },
+  {
+   "client": "ANTHROPIC, PBC",
+   "registrant": "AQUIA GROUP INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7c921e66-2c9a-4838-afc6-82fc4633c673/print/"
+  },
+  {
+   "client": "ARM INC",
+   "registrant": "ARM INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/df914869-beaa-40dc-815c-b77c82a27f28/print/"
+  },
+  {
+   "client": "BROADCOM INC",
+   "registrant": "BROADCOM INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/807765b1-87d1-44e6-a58b-86938dd1116b/print/"
+  },
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/5ba3c793-d597-45e1-896b-4f44b0e904db/print/"
+  },
+  {
+   "client": "COMPUTER & COMMUNICATIONS INDUSTRY ASSOCIATION",
+   "registrant": "ARENTFOX SCHIFF LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/524e30fc-7947-4537-b3c7-58695932054d/print/"
+  },
+  {
+   "client": "CONSUMER TECHNOLOGY ASSOCIATION",
+   "registrant": "CONSUMER TECHNOLOGY ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/87c748c2-e5c6-4bd1-8710-8c814049d4ce/print/"
+  },
+  {
+   "client": "DELL TECHNOLOGIES, INC.",
+   "registrant": "GREENBERG TRAURIG, LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ff93026a-4aad-4918-beb7-00af700e99e8/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/51b9daea-c905-4765-80af-535f7f41d935/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/"
+  },
+  {
+   "client": "HERITAGE ACTION FOR AMERICA",
+   "registrant": "HERITAGE ACTION FOR AMERICA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/83c0c048-7b06-4f36-815c-ff0d8ff56681/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/412a1026-23d7-4a50-8abe-71de4595666c/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "SIGHTLINE ADVOCACY, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7c0bf110-57a9-46ba-8bc7-88fea9ab2293/print/"
+  },
+  {
+   "client": "INTEL CORP",
+   "registrant": "H&M STRATEGIES LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ddbac6fa-0637-416c-aee6-cb7367b39f8c/print/"
+  },
+  {
+   "client": "INTEL CORPORATION",
+   "registrant": "INTEL CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/19c908a4-64e9-4eda-a3d9-f4aa5dcb8726/print/"
+  },
+  {
+   "client": "LENOVO (UNITED STATES) INC.",
+   "registrant": "LENOVO (UNITED STATES) INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/8f56103a-84b5-4467-b77c-7b176bca726c/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/35cb5334-ad28-411a-91a1-577b50731f4f/print/"
+  },
+  {
+   "client": "NVIDIA CORPORATION",
+   "registrant": "THE NICKLES GROUP, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f0e5f186-6c4a-4ae7-9fe8-355bd2fe93db/print/"
+  },
+  {
+   "client": "NVIDIA CORPORATION",
+   "registrant": "NVIDIA CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/017c32c9-d63b-43f1-bf16-8e1e70da4b7d/print/"
+  },
+  {
+   "client": "ORACLE CORPORATION",
+   "registrant": "ORACLE CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/a2ea0747-61b3-4459-94aa-4c80380c8dcc/print/"
+  },
+  {
+   "client": "SEMI",
+   "registrant": "SEMI",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2934a3d8-3ba0-4172-894b-55c8b0342c67/print/"
+  },
+  {
+   "client": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+   "registrant": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/9642dd6e-ba4e-4067-922c-e316dd3fd27f/print/"
+  },
+  {
+   "client": "SK AMERICAS, INC.",
+   "registrant": "SK AMERICAS, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/086e617f-ac32-41be-83d4-aa9aac4ca228/print/"
+  },
+  {
+   "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
+   "registrant": "SIIA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/"
+  },
+  {
+   "client": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
+   "registrant": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e44c90b4-208d-431b-8b2e-e54c3ac1a25c/print/"
+  },
+  {
+   "client": "TEXAS INSTRUMENTS INCORPORATED",
+   "registrant": "TEXAS INSTRUMENTS INCORPORATED",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c23fe9f0-4d92-47ae-9825-2f89069c3f5f/print/"
+  },
+  {
+   "client": "THE AI POLICY NETWORK INC.",
+   "registrant": "THE AI POLICY NETWORK INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/23b0531b-ce6b-47b4-8ae8-45961674d97e/print/"
+  },
+  {
+   "client": "ADVANCED MICRO DEVICES, INC.",
+   "registrant": "MEHLMAN CONSULTING, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/d84c1d37-0cf3-44df-a346-c78e27e17216/print/"
+  },
+  {
+   "client": "ADVANCED MICRO DEVICES, INC.",
+   "registrant": "ADVANCED MICRO DEVICES, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/a4917840-6c3b-4bdc-abf8-63a88f704f96/print/"
+  },
+  {
+   "client": "ANTHROPIC",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9389667a-a5ea-4572-bf77-a71207627990/print/"
+  },
+  {
+   "client": "ANTHROPIC",
+   "registrant": "ANTHROPIC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/"
+  },
+  {
+   "client": "ANTHROPIC, PBC",
+   "registrant": "AQUIA GROUP INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/eae91755-71b5-4876-89fa-b65a1e0fb75a/print/"
+  },
+  {
+   "client": "ARM INC",
+   "registrant": "ARM INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ef7194c9-f971-4052-98d2-f0f074d80802/print/"
+  },
+  {
+   "client": "BROADCOM INC",
+   "registrant": "BROADCOM INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/362cc44f-d745-44f8-84a2-59dcfdc7eda2/print/"
+  },
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/d8ca7ec3-fb33-4e4a-af45-068cb33d1ee3/print/"
+  },
+  {
+   "client": "COMPUTER & COMMUNICATIONS INDUSTRY ASSOCIATION",
+   "registrant": "ARENTFOX SCHIFF LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/76049a4b-ea79-43ca-96a0-67470c18f570/print/"
+  },
+  {
+   "client": "DELL TECHNOLOGIES, INC.",
+   "registrant": "GREENBERG TRAURIG, LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/d5107e6d-b6da-472f-9cc3-8781954742e7/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/7f892462-d586-4f79-a9fa-8025deea583d/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0676fd59-1d30-4323-aad2-83e03d2ff407/print/"
+  },
+  {
+   "client": "HERITAGE ACTION FOR AMERICA",
+   "registrant": "HERITAGE ACTION FOR AMERICA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/a1d2bda7-de74-428c-ba4b-e58ee3e56ba1/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b876a416-206e-4a6e-a122-f6af0b55269b/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "SIGHTLINE ADVOCACY, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/cbb00e7c-dfc4-4252-90c8-8f21237c840c/print/"
+  },
+  {
+   "client": "INTEL CORP",
+   "registrant": "H&M STRATEGIES LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f46a79ca-6086-434d-9a90-c97d3ab79674/print/"
+  },
+  {
+   "client": "INTEL CORPORATION",
+   "registrant": "INTEL CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/d3c5f124-cbb7-4a36-879f-44c5b0d64634/print/"
+  },
+  {
+   "client": "LENOVO (UNITED STATES) INC.",
+   "registrant": "LENOVO (UNITED STATES) INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3ee3b05d-e0cf-467e-91c8-8b02ac39d273/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3ac54708-9c1e-49f5-83ff-a1581fc98e13/print/"
+  },
+  {
+   "client": "NVIDIA CORPORATION",
+   "registrant": "NVIDIA CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4caec807-4163-44a7-9fbb-2001daedab24/print/"
+  },
+  {
+   "client": "NVIDIA CORPORATION",
+   "registrant": "THE NICKLES GROUP, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/6228b1d5-726a-466e-bc48-266a7f678bf8/print/"
+  },
+  {
+   "client": "ORACLE AMERICA, INC.",
+   "registrant": "SIGHTLINE ADVOCACY, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9c65762b-a6b4-42bf-8ee1-5d80aa273dd7/print/"
+  },
+  {
+   "client": "ORACLE CORPORATION",
+   "registrant": "ORACLE CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2ae5a225-62f5-4d47-98c2-df701b39737b/print/"
+  },
+  {
+   "client": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+   "registrant": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4c672149-926c-4ee7-8577-ce569ca8113b/print/"
+  },
+  {
+   "client": "SK AMERICAS, INC.",
+   "registrant": "SK AMERICAS, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3f2cdde0-6b21-4c88-afff-e4e8e20fd778/print/"
+  },
+  {
+   "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
+   "registrant": "SIIA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/604dd2bd-b28c-4f46-a1a1-306b6c97ea79/print/"
+  },
+  {
+   "client": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
+   "registrant": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/68453749-ac5c-493f-80b3-926ade1f492f/print/"
+  },
+  {
+   "client": "TEXAS INSTRUMENTS INCORPORATED",
+   "registrant": "TEXAS INSTRUMENTS INCORPORATED",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/77a51421-18a8-43a9-83bc-5f2d04e3f362/print/"
+  },
+  {
+   "client": "THE AI POLICY NETWORK INC.",
+   "registrant": "THE AI POLICY NETWORK INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/706c7878-74ba-415d-8e05-9b2dcf2668e7/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2816115c-eedd-49e7-90fa-0feb9f31b6c7/print/"
+  },
+  {
+   "client": "ADVANCED MICRO DEVICES, INC.",
+   "registrant": "MEHLMAN CONSULTING, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/07d9c7f3-03cc-4d31-9e5a-1c2d2a293d72/print/"
+  },
+  {
+   "client": "ADVANCED MICRO DEVICES, INC.",
+   "registrant": "ADVANCED MICRO DEVICES, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/33abfafb-636d-433a-98e9-d1422abc147e/print/"
+  },
+  {
+   "client": "ANTHROPIC",
+   "registrant": "ANTHROPIC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/90cc74f3-1bd5-40c1-bba0-8d6e00fbb200/print/"
+  },
+  {
+   "client": "ANTHROPIC, PBC",
+   "registrant": "AQUIA GROUP INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/342832c2-08e4-49cf-99d3-8c0a79549a6c/print/"
+  },
+  {
+   "client": "ARM INC",
+   "registrant": "ARM INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/9d69e5fc-f7b3-4df0-ae35-5e6895ba21c0/print/"
+  },
+  {
+   "client": "BROADCOM INC",
+   "registrant": "BROADCOM INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/de29d89e-fd07-4bee-9a26-86da847d815d/print/"
+  },
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/391b60b5-fbc2-4269-b86a-fdcc6853578e/print/"
+  },
+  {
+   "client": "COMPUTER & COMMUNICATIONS INDUSTRY ASSOCIATION",
+   "registrant": "ARENTFOX SCHIFF LLP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/8bd1297d-11fa-44b1-9a75-109f6c855ef8/print/"
+  },
+  {
+   "client": "DELL TECHNOLOGIES, INC.",
+   "registrant": "GREENBERG TRAURIG, LLP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/37aa6a3d-da5c-43a4-879b-69f83294ac4d/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/eeeb76a7-d363-4481-84a9-ca14cf8f6996/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/534610dc-d423-47a6-819e-26409b01ea6c/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/a88ee5e2-2177-4f06-9bac-ead54bf369e2/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "SIGHTLINE ADVOCACY, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/363d643e-5ead-473a-810a-9e68bf7d1dac/print/"
+  },
+  {
+   "client": "INTEL CORP",
+   "registrant": "H&M STRATEGIES LLP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/21064724-1f42-426c-80ae-50f8a122ddb7/print/"
+  },
+  {
+   "client": "INTEL CORPORATION",
+   "registrant": "INTEL CORPORATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/092af594-e26d-4c20-a7c0-28d0aa36c191/print/"
+  },
+  {
+   "client": "LENOVO (UNITED STATES) INC.",
+   "registrant": "LENOVO (UNITED STATES) INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/13e0d234-8fb9-49cf-b3d9-ebc082436494/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/8bd79731-b675-454d-bcef-8738b546af35/print/"
+  },
+  {
+   "client": "NVIDIA CORPORATION",
+   "registrant": "NVIDIA CORPORATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/e3bcdce8-77ad-4bfc-8d23-d52f9603efb3/print/"
+  },
+  {
+   "client": "NVIDIA CORPORATION",
+   "registrant": "THE NICKLES GROUP, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/00bbd66f-2f3d-4533-a94f-558565e73cea/print/"
+  },
+  {
+   "client": "ORACLE AMERICA, INC.",
+   "registrant": "SIGHTLINE ADVOCACY, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/d3107d1c-af26-4145-b75c-533d755d88b1/print/"
+  },
+  {
+   "client": "ORACLE CORPORATION",
+   "registrant": "ORACLE CORPORATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/69ae1a3c-b5f0-45e3-b2a1-c638c5e3aaab/print/"
+  },
+  {
+   "client": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+   "registrant": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/4e52e206-5863-4f3a-b472-0c3140fd5051/print/"
+  },
+  {
+   "client": "SK AMERICAS, INC.",
+   "registrant": "SK AMERICAS, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/f2208fd6-f415-42ad-bef6-be9da5b0f0e3/print/"
+  },
+  {
+   "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
+   "registrant": "SIIA",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/683fddf2-cac3-4a8c-85e0-b440fa893bf5/print/"
+  },
+  {
+   "client": "SYNOPSYS, INC.",
+   "registrant": "SYNOPSYS, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/effd1422-8ccd-43e7-a505-23735b1556c0/print/"
+  },
+  {
+   "client": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
+   "registrant": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/553593e2-c275-4f94-9eb1-5d54338e0b98/print/"
+  },
+  {
+   "client": "TEXAS INSTRUMENTS INCORPORATED",
+   "registrant": "TEXAS INSTRUMENTS INCORPORATED",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/085448c8-3d49-4ca7-a928-44fa117a0e74/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/59145146-9408-4b0f-95de-b83ec495f856/print/"
+  },
+  {
+   "client": "ARM INC",
+   "registrant": "ARM INC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/2690317a-d826-4d21-b6d6-3d62a4a6a631/print/"
+  },
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/df0109c3-5f8c-49cb-a2b6-5e0fe3633e6a/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/e3c014ee-2e76-4411-9cfc-f730573b9daa/print/"
+  },
+  {
+   "client": "INTEL CORP",
+   "registrant": "H&M STRATEGIES LLP",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/47ef01fc-a690-43f3-8571-2cda61acba27/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/891fbdd3-e179-4572-86c6-04574b49a686/print/"
+  },
+  {
+   "client": "ORACLE CORPORATION",
+   "registrant": "ORACLE CORPORATION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/fca4ccfa-6e73-4166-b994-ae9cc40c5f96/print/"
+  },
+  {
+   "client": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+   "registrant": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/14a79acc-e24f-4751-bf0e-7383cd773166/print/"
+  },
+  {
+   "client": "SYNOPSYS, INC.",
+   "registrant": "SYNOPSYS, INC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/20dc5199-9d11-4307-8c5d-5ce5043cec00/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/6875/text",
@@ -341,8 +936,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6875",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

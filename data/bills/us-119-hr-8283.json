@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
+ "inclusion_reason": "Reviewed individually: Targets model-extraction attacks on closed-source US AI models via assessments, an attackers list and export-control measures",
  "topics": [],
  "topics_overridden": false,
  "stage": "in_committee",
@@ -178,10 +178,77 @@
  "signals": {
   "days_since_action": 231,
   "bipartisan_share": 0.091,
-  "lobbying_filings": 0,
+  "lobbying_filings": 11,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN SECURITY FUND",
+   "registrant": "ALLEGIANCE STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c3c85631-d04b-4aff-be88-b6cb9451cae1/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/51b9daea-c905-4765-80af-535f7f41d935/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/412a1026-23d7-4a50-8abe-71de4595666c/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/de1c1bae-7ae1-4902-8168-8c6c78696409/print/"
+  },
+  {
+   "client": "DEMAND PROGRESS ACTION, INC",
+   "registrant": "DEMAND PROGRESS ACTION, INC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/8fcd04f0-e8e4-45de-b908-c30487fc3bc2/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/7f892462-d586-4f79-a9fa-8025deea583d/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b876a416-206e-4a6e-a122-f6af0b55269b/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "SIGHTLINE ADVOCACY, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/cbb00e7c-dfc4-4252-90c8-8f21237c840c/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ca90d94a-2bb1-46ae-9d89-13a2278cc80e/print/"
+  },
+  {
+   "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
+   "registrant": "SIIA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/604dd2bd-b28c-4f46-a1a1-306b6c97ea79/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/eeeb76a7-d363-4481-84a9-ca14cf8f6996/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8283/text",
@@ -191,8 +258,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8283",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

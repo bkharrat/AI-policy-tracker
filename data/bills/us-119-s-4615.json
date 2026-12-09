@@ -46,10 +46,413 @@
  "signals": {
   "days_since_action": 126,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 67,
   "momentum": 0.065
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMAZON WEB SERVICES, INC.",
+   "registrant": "PRASAM",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c8dfcb77-173f-47cb-87bd-6b8761f7e816/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f57759bc-7305-428e-83b4-7c4ce6195bbf/print/"
+  },
+  {
+   "client": "AMENTUM HOLDINGS, INC",
+   "registrant": "PRASAM",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/00823897-43f9-4d21-86ad-fa2f0922e1ec/print/"
+  },
+  {
+   "client": "AMERICAN CIVIL LIBERTIES UNION",
+   "registrant": "AMERICAN CIVIL LIBERTIES UNION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/37c0b26b-2987-4420-8d92-b9c395b8f811/print/"
+  },
+  {
+   "client": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
+   "registrant": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/9c850b97-ad90-4709-bc6e-f48c3227723c/print/"
+  },
+  {
+   "client": "ANDURIL INDUSTRIES, INC.",
+   "registrant": "ANDURIL INDUSTRIES, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/02c70cbc-8414-40c2-8d7b-ef76aa9b44af/print/"
+  },
+  {
+   "client": "BAE SYSTEMS INC",
+   "registrant": "PRASAM",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/dbad6a81-88b7-49ce-9434-3a60917cd32b/print/"
+  },
+  {
+   "client": "BLACKVE, INC.",
+   "registrant": "BLACKVE, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0725ed8e-b3e9-4f32-b10b-fde4a81ef349/print/"
+  },
+  {
+   "client": "BLUE ORIGIN, LLC",
+   "registrant": "BLUE ORIGIN, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/8f5f22c4-0af9-4921-b145-14b5a9a8ffb1/print/"
+  },
+  {
+   "client": "CAPELLA SPACE",
+   "registrant": "PRASAM",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/cce22a69-06a9-4ed9-b680-8a4aefcc8a78/print/"
+  },
+  {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/3754d07c-7ecc-4531-85c0-e4c3de7642a6/print/"
+  },
+  {
+   "client": "CTIA-THE WIRELESS ASSOCIATION",
+   "registrant": "CTIA-THE WIRELESS ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/662503fa-2213-44f8-b6ea-bc601173a85a/print/"
+  },
+  {
+   "client": "DEMAND PROGRESS ACTION, INC",
+   "registrant": "DEMAND PROGRESS ACTION, INC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/10b81524-adfa-4399-8a98-7c514879d8dd/print/"
+  },
+  {
+   "client": "GENERAL DYNAMICS",
+   "registrant": "PRASAM",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b8eed4d0-75db-4241-a9a3-b113cd9c26c1/print/"
+  },
+  {
+   "client": "GXO, INC.",
+   "registrant": "MRC GOVERNMENT STRATEGIES AND ADVOCACY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/9ecb45a9-0526-40ff-b3f1-d57b1ec929bf/print/"
+  },
+  {
+   "client": "HAWKEYE 360",
+   "registrant": "PRASAM",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/8e99987c-7c30-4859-acbf-42292895a0cc/print/"
+  },
+  {
+   "client": "HAWKEYE 360 INC.",
+   "registrant": "HAWKEYE 360 INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/8b37f232-63b1-4760-8ceb-e952a4f7c43d/print/"
+  },
+  {
+   "client": "HEWLETT PACKARD ENTERPRISE COMPANY & AFFILIATES",
+   "registrant": "HEWLETT PACKARD ENTERPRISE COMPANY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/09f5f290-319e-4e3f-b21b-cd3ff5e57893/print/"
+  },
+  {
+   "client": "INTELLISENSE SYSTEMS, INC.",
+   "registrant": "POTOMAC CAPITOL ASSOCIATES, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/9b44714b-782e-4115-9544-cb184e0b329f/print/"
+  },
+  {
+   "client": "INTUITIVE MACHINES",
+   "registrant": "PRASAM",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/115f4431-11ed-48f7-bd83-4979feeeb414/print/"
+  },
+  {
+   "client": "L3HARRIS TECHNOLOGIES INC",
+   "registrant": "PRASAM",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/563d3c28-3469-47f0-a613-642cd6a5689b/print/"
+  },
+  {
+   "client": "L3HARRIS TECHNOLOGIES INC",
+   "registrant": "L3HARRIS TECHNOLOGIES, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b1f6b188-8426-466b-9791-06e149a2808e/print/"
+  },
+  {
+   "client": "LEIDOS INC",
+   "registrant": "LEIDOS, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/41374a32-cadc-4ad5-8b34-b96202d2d500/print/"
+  },
+  {
+   "client": "LOCKHEED MARTIN CORPORATION",
+   "registrant": "LOCKHEED MARTIN CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/84308a7a-de6f-4ea1-8f02-90a8966d4f98/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ad3bb2ee-1374-49e2-b90c-be6f247cfad8/print/"
+  },
+  {
+   "client": "NORTHROP GRUMMAN CORPORATION",
+   "registrant": "POTOMAC CAPITOL ASSOCIATES, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/5590499f-e61d-49b0-8411-07825465f00d/print/"
+  },
+  {
+   "client": "PERATON CORP.",
+   "registrant": "PERATON CORP.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/164cc443-d378-471b-8c0b-b6f7c78baf29/print/"
+  },
+  {
+   "client": "PLANET LABS PBC",
+   "registrant": "PLANET LABS PBC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b3139ec7-7a6c-40cf-933a-fa2ff20e731c/print/"
+  },
+  {
+   "client": "RTX CORPORATION AND AFFILIATES",
+   "registrant": "RTX CORPORATION AND AFFILIATES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/9d994fb0-80fc-4148-8b88-a4a089370409/print/"
+  },
+  {
+   "client": "SHIFT5",
+   "registrant": "SHIFT5",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b09e8763-ee5f-4f14-8090-85526b3ca24d/print/"
+  },
+  {
+   "client": "SIERRA SPACE CORPORATION",
+   "registrant": "PRASAM",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/78c1fa91-0556-410d-b4e5-6de473e02979/print/"
+  },
+  {
+   "client": "TORCH.AI",
+   "registrant": "INNOVATIVE FEDERAL STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/3752e6c5-9eb9-4838-b460-ac98e2665a41/print/"
+  },
+  {
+   "client": "TRELLIX (FORMERLY MUSARUBA US LLC)",
+   "registrant": "TRELLIX (FORMERLY MUSARUBA US LLC)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/fdb84019-8337-4e7d-9eea-64b8d5bb9b0b/print/"
+  },
+  {
+   "client": "TWENTY TECHNOLOGIES, INC.",
+   "registrant": "TWENTY TECHNOLOGIES, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e2b6789b-17ce-4ec7-b6d1-51562d31e9cc/print/"
+  },
+  {
+   "client": "VANTOR HOLDINGS",
+   "registrant": "PRASAM",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/fc35048d-9705-4835-ab1b-cb4771641c02/print/"
+  },
+  {
+   "client": "VANTOR PARENT INC",
+   "registrant": "VANTOR PARENT INC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/63ec14f1-8952-401f-90fa-74601eb864fa/print/"
+  },
+  {
+   "client": "A NEW POLICY INC.",
+   "registrant": "A NEW POLICY INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f9eac3a0-58cf-4898-baee-33d9c22e8dc0/print/"
+  },
+  {
+   "client": "AMAZON WEB SERVICES, INC.",
+   "registrant": "PRASAM",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/cae6a37b-598d-4913-bb0e-65b3494fbb96/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/10119e1b-77e7-4537-ab88-f4ecb8439048/print/"
+  },
+  {
+   "client": "AMENTUM HOLDINGS, INC",
+   "registrant": "PRASAM",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/6fc906f6-0af5-4f7e-8d24-ae4814a7fd5c/print/"
+  },
+  {
+   "client": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
+   "registrant": "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/af43001f-9acf-4ea4-a5c2-4caf2b85814a/print/"
+  },
+  {
+   "client": "ANTHROPIC",
+   "registrant": "ANTHROPIC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/"
+  },
+  {
+   "client": "BAE SYSTEMS INC",
+   "registrant": "PRASAM",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/78ec5e06-5425-4608-9fcd-452adf4d9e85/print/"
+  },
+  {
+   "client": "BLUE ORIGIN, LLC",
+   "registrant": "BLUE ORIGIN, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0cf805d2-8296-45ba-b7fb-0c48fdeecd95/print/"
+  },
+  {
+   "client": "CAPELLA SPACE",
+   "registrant": "PRASAM",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/70449b88-12b6-489a-ae4b-6fdc2093fc55/print/"
+  },
+  {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/"
+  },
+  {
+   "client": "CTIA-THE WIRELESS ASSOCIATION",
+   "registrant": "CTIA-THE WIRELESS ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0c6dc24c-732c-4ff7-a357-a6df5c619e4f/print/"
+  },
+  {
+   "client": "GENERAL DYNAMICS",
+   "registrant": "PRASAM",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b5d48c7b-f456-4021-8d1b-06e805ba2b1f/print/"
+  },
+  {
+   "client": "GXO, INC.",
+   "registrant": "MRC GOVERNMENT STRATEGIES AND ADVOCACY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/a4e50ff5-f709-45db-a69f-4dd815432722/print/"
+  },
+  {
+   "client": "HAWKEYE 360",
+   "registrant": "PRASAM",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3c0e230e-75be-4fd1-9b41-a3f12dd9711f/print/"
+  },
+  {
+   "client": "HEWLETT PACKARD ENTERPRISE COMPANY & AFFILIATES",
+   "registrant": "HEWLETT PACKARD ENTERPRISE COMPANY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/db0bdc2e-7831-466b-83de-989e23b23000/print/"
+  },
+  {
+   "client": "INTUITIVE MACHINES",
+   "registrant": "PRASAM",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3be08837-b035-4766-8511-e88b2ca10797/print/"
+  },
+  {
+   "client": "L3HARRIS TECHNOLOGIES INC",
+   "registrant": "PRASAM",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/104f0da6-c1d6-4cd3-8b94-eb220393a7f0/print/"
+  },
+  {
+   "client": "L3HARRIS TECHNOLOGIES INC",
+   "registrant": "L3HARRIS TECHNOLOGIES, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/08e510b3-c300-422d-b04b-018f6df9f182/print/"
+  },
+  {
+   "client": "LEIDOS INC",
+   "registrant": "LEIDOS, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/dd5f50c8-b8e8-4b87-acf9-a3aab8401443/print/"
+  },
+  {
+   "client": "LOCKHEED MARTIN CORPORATION",
+   "registrant": "LOCKHEED MARTIN CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/1f41499b-1d77-4e18-aea8-4d5149fc70fc/print/"
+  },
+  {
+   "client": "MICROSOFT CORPORATION",
+   "registrant": "MICROSOFT CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0c02bfae-fbda-4455-965b-7c0733b643ca/print/"
+  },
+  {
+   "client": "ORACLE AMERICA, INC.",
+   "registrant": "SIGHTLINE ADVOCACY, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9c65762b-a6b4-42bf-8ee1-5d80aa273dd7/print/"
+  },
+  {
+   "client": "PALO ALTO NETWORKS, INC.",
+   "registrant": "PALO ALTO NETWORKS, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/6413aad7-deb4-4801-b953-b110504fa6f4/print/"
+  },
+  {
+   "client": "PERATON CORP.",
+   "registrant": "PERATON CORP.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/7d75f33c-605f-4701-bc7b-7f65de39ad51/print/"
+  },
+  {
+   "client": "PLANET LABS PBC",
+   "registrant": "PLANET LABS PBC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4bfbc66f-9c30-4955-8004-8456453b60b8/print/"
+  },
+  {
+   "client": "RTX CORPORATION AND AFFILIATES",
+   "registrant": "RTX CORPORATION AND AFFILIATES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/96806e1a-c94e-472e-8fce-02431cadb201/print/"
+  },
+  {
+   "client": "SHIFT5",
+   "registrant": "SHIFT5",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/90026a34-6154-45b4-ba76-ca9213367404/print/"
+  },
+  {
+   "client": "TORCH.AI",
+   "registrant": "INNOVATIVE FEDERAL STRATEGIES, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4e2b0fa9-e035-48b8-926b-ef1cfa54e3cf/print/"
+  },
+  {
+   "client": "TRELLIX (FORMERLY MUSARUBA US LLC)",
+   "registrant": "TRELLIX (FORMERLY MUSARUBA US LLC)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/02bee337-28e4-46a9-aa9e-7af4876cd7cc/print/"
+  },
+  {
+   "client": "VANTOR HOLDINGS",
+   "registrant": "PRASAM",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ec0102ec-2a2c-4ee1-988e-f741275e1f88/print/"
+  },
+  {
+   "client": "VANTOR PARENT INC",
+   "registrant": "VANTOR PARENT INC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3a0756ee-508e-4865-a002-1d2e3ef79ca0/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4615/text",
@@ -59,8 +462,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4615",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

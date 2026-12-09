@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
+ "inclusion_reason": "Reviewed individually: Requires designated frontier AI model developers to report AI incidents to Commerce",
  "topics": [
   "frontier-models"
  ],
@@ -72,10 +72,35 @@
  "signals": {
   "days_since_action": 167,
   "bipartisan_share": 0.25,
-  "lobbying_filings": 0,
+  "lobbying_filings": 4,
   "momentum": 0.107
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "THE AI POLICY NETWORK INC.",
+   "registrant": "THE AI POLICY NETWORK INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/23b0531b-ce6b-47b4-8ae8-45961674d97e/print/"
+  },
+  {
+   "client": "THE AI POLICY NETWORK INC.",
+   "registrant": "THE AI POLICY NETWORK INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/706c7878-74ba-415d-8e05-9b2dcf2668e7/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2816115c-eedd-49e7-90fa-0feb9f31b6c7/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9477/text",
@@ -85,8 +110,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9477",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

@@ -177,10 +177,53 @@
  "signals": {
   "days_since_action": 226,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 7,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/"
+  },
+  {
+   "client": "CENTER ON BUDGET AND POLICY PRIORITIES",
+   "registrant": "CENTER ON BUDGET AND POLICY PRIORITIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0e6820a9-1ada-4e53-989e-0a26b846c07d/print/"
+  },
+  {
+   "client": "NATIONAL TREASURY EMPLOYEES UNION",
+   "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1ab054cb-b2d5-4ddd-b677-5d926e6b99fc/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/98ca4ae4-cbcd-4332-89aa-4d7e0964c5fc/print/"
+  },
+  {
+   "client": "NATIONAL TAXPAYERS UNION",
+   "registrant": "NATIONAL TAXPAYERS UNION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/286d9333-5618-4e69-878e-3a65068e12fb/print/"
+  },
+  {
+   "client": "NATIONAL TREASURY EMPLOYEES UNION",
+   "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/e96722f1-6d28-49ab-ad04-160376d554ec/print/"
+  },
+  {
+   "client": "SAVE THE CHILDREN FEDERATION INC",
+   "registrant": "SAVE THE CHILDREN FEDERATION, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/d45ab023-ced9-44ba-a608-a2fcdb0136d2/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4378/text",
@@ -190,8 +233,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4378",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

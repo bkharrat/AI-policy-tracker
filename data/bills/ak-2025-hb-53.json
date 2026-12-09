@@ -1,0 +1,769 @@
+{
+ "id": "ak-2025-hb-53",
+ "jurisdiction": {
+  "code": "AK",
+  "name": "Alaska",
+  "level": "state"
+ },
+ "session": "34th Legislature",
+ "identifier": "HB53",
+ "title": "Approp: Operating Budget; Cap; Supp",
+ "summary": {
+  "text": "An Act making appropriations for the operating and loan program expenses of state government and for certain programs; capitalizing funds; amending appropriations; making supplemental appropriations; and providing for an effective date.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Budget intent language directs the Office of Information Technology to deliver a prioritized plan on the uses, costs and benefits of state AI projects",
+ "topics": [
+  "employment",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-23"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-07-30"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-07-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-22",
+  "last_action": "2026-01-20",
+  "enacted": "2025-07-30",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "DPS INTENT LANGUAGE REPORT",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2025-04-11",
+   "chamber": "lower",
+   "motion": "House: Adjourn to 10:30 a.m., April 14",
+   "yes": 16,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00673#0673"
+  },
+  {
+   "date": "2025-04-11",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 1",
+   "yes": 20,
+   "no": 17,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00674#AM1"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 4",
+   "yes": 36,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00720#AM4"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 4",
+   "yes": 36,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00721#AM5"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 5",
+   "yes": 34,
+   "no": 6,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00722#AM6"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 7/Table",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00724#AM7"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 7",
+   "yes": 21,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00725#AM7"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Rescind Previous Action in Adopting Amendment No. 1",
+   "yes": 20,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00727#0727"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 9",
+   "yes": 14,
+   "no": 26,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00728#AM9"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 10",
+   "yes": 20,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00729#AM10"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Rescind Previous Action in Failing to Adopt Amendment No. 10",
+   "yes": 20,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00730#0730"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 11",
+   "yes": 26,
+   "no": 14,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00730#AM11"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 12",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00732#AM12"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 13",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00733#AM13"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 14",
+   "yes": 13,
+   "no": 27,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00734#AM14"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 15",
+   "yes": 16,
+   "no": 24,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00735#AM15"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 17",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00735#AM17"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 20 as amended",
+   "yes": 21,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00738#AM20"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 22",
+   "yes": 19,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00739#AM22"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 23",
+   "yes": 24,
+   "no": 16,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00740#AM23"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 25",
+   "yes": 17,
+   "no": 23,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00741#AM25"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 25",
+   "yes": 17,
+   "no": 23,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00742#AM26"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 26",
+   "yes": 17,
+   "no": 23,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00743#AM27"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 27",
+   "yes": 11,
+   "no": 29,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00744#AM28"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 30",
+   "yes": 26,
+   "no": 12,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00746#AM30"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 32",
+   "yes": 10,
+   "no": 30,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00746#AM32"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 33 as amended/Table",
+   "yes": 36,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00748#AM33"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 35",
+   "yes": 17,
+   "no": 23,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00758#AM35"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 1 to Amendment No. 36",
+   "yes": 32,
+   "no": 8,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00760#0760"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 36 as amended",
+   "yes": 25,
+   "no": 15,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00761#AM36"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 37",
+   "yes": 18,
+   "no": 22,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00761#AM37"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 37",
+   "yes": 18,
+   "no": 22,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00762#AM38"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 40",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00765#AM40"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 40",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00766#AM42"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 42",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00767#AM43"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 43",
+   "yes": 20,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00768#AM44"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 47",
+   "yes": 37,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00770#AM47"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 47",
+   "yes": 37,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00771#AM49"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 1 to Amendment No. 50/Out of Order",
+   "yes": 20,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00773#0773"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 1 to Amendment No. 50",
+   "yes": 16,
+   "no": 24,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00773#0773"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 50 as amended",
+   "yes": 20,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00775#AM50"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 51/Withdraw",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00775#0775"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 51/Withdraw",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00776#AM51"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 51/Table",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00776#AM51"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 57",
+   "yes": 38,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00778#AM57"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 57",
+   "yes": 38,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00779#AM58"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 58",
+   "yes": 32,
+   "no": 8,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00780#AM59"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 59",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00781#AM60"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 61",
+   "yes": 17,
+   "no": 23,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00782#AM61"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 61",
+   "yes": 17,
+   "no": 23,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00783#AM62"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 62",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00784#AM63"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 63",
+   "yes": 18,
+   "no": 22,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00785#AM64"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 64",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00786#AM65"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 65",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00787#AM67"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Rescind Previous Action in Failing to Adopt Amendment No. 67",
+   "yes": 20,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00791#0791"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Rescind Previous Action in Failing to Adopt Amendment No. 67",
+   "yes": 20,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00792#0792"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 51",
+   "yes": 15,
+   "no": 25,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00793#AM51"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 72",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00793#AM72"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 73",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00795#AM73"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 74 as amended",
+   "yes": 17,
+   "no": 23,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00796#AM74"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 76",
+   "yes": 20,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00796#AM76"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House: Second Reading Amendment No. 78 as amended",
+   "yes": 19,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00801#AM78"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "lower",
+   "motion": "House: Third Reading Final Passage",
+   "yes": 21,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00816#0816"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "lower",
+   "motion": "House: Third Reading Constitutional Budget Reserve Appropriations",
+   "yes": 21,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00816#0816"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "lower",
+   "motion": "House: Third Reading Effective Date",
+   "yes": 25,
+   "no": 15,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=00817#0817"
+  },
+  {
+   "date": "2025-05-07",
+   "chamber": "upper",
+   "motion": "Senate: Second Reading Amendment No. 2",
+   "yes": 6,
+   "no": 14,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=S&Bill=HB53&Page=01155#AM2"
+  },
+  {
+   "date": "2025-05-07",
+   "chamber": "upper",
+   "motion": "Senate: Second Reading Amendment No. 5",
+   "yes": 6,
+   "no": 14,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=S&Bill=HB53&Page=01155#AM5"
+  },
+  {
+   "date": "2025-05-07",
+   "chamber": "upper",
+   "motion": "Senate: Second Reading Amendment No. 6",
+   "yes": 19,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=S&Bill=HB53&Page=01155#AM6"
+  },
+  {
+   "date": "2025-05-07",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading - Final Passage Effective Date(s)",
+   "yes": 16,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=S&Bill=HB53&Page=01155#1155"
+  },
+  {
+   "date": "2025-05-09",
+   "chamber": "lower",
+   "motion": "House: Concur",
+   "yes": 11,
+   "no": 27,
+   "result": "fail",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=01080#1080"
+  },
+  {
+   "date": "2025-05-20",
+   "chamber": "upper",
+   "motion": "Senate: Shall the Senate Adopt the Conference Committee Report Effective Date(s)",
+   "yes": 17,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=S&Bill=HB53&Page=01364#1364"
+  },
+  {
+   "date": "2025-05-20",
+   "chamber": "upper",
+   "motion": "Senate: Adopt Constitutional Budget Reserve Fund Section(s)",
+   "yes": 18,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=S&Bill=HB53&Page=01364#1364"
+  },
+  {
+   "date": "2025-05-20",
+   "chamber": "lower",
+   "motion": "House: Adopt",
+   "yes": 23,
+   "no": 17,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=01352#1352"
+  },
+  {
+   "date": "2025-05-20",
+   "chamber": "lower",
+   "motion": "House: Adopt Constitutional Budget Reserve Appropriations",
+   "yes": 22,
+   "no": 18,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=01353#1353"
+  },
+  {
+   "date": "2025-05-20",
+   "chamber": "lower",
+   "motion": "House: Adopt Effective Date",
+   "yes": 27,
+   "no": 13,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=H&Bill=HB53&Page=01353#1353"
+  },
+  {
+   "date": "2025-05-07",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading - Final Passage Effective Date(s)",
+   "yes": 16,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.akleg.gov/basis/Journal/Pages/34?Chamber=S&Bill=HB53&Page=01159#1159"
+  }
+ ],
+ "signals": {
+  "days_since_action": 323,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.akleg.gov/PDF/34/Bills/HB0053Z.PDF",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AK/bill/HB53/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

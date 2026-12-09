@@ -1,0 +1,112 @@
+{
+ "id": "nm-2025-hb-2",
+ "jurisdiction": {
+  "code": "NM",
+  "name": "New Mexico",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB2",
+ "title": "General Appropriation Act Of 2025",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Appropriates $2M for an institute of artificial intelligence and machine learning",
+ "topics": [
+  "employment",
+  "government-use",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-24"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-19"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-21",
+  "last_action": "2025-04-11",
+  "enacted": "2025-04-11",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor - Chapter 160 - Apr. 11",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Meredith Dixon",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Nathan Small",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-036"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-24",
+   "chamber": "lower",
+   "motion": "House Final Passage",
+   "yes": 50,
+   "no": 18,
+   "result": "pass",
+   "url": "https://www.nmlegis.gov/Sessions/25%20Regular/votes/HB0002HVOTE.pdf"
+  },
+  {
+   "date": "2025-03-19",
+   "chamber": "upper",
+   "motion": "Senate Final Passage",
+   "yes": 24,
+   "no": 16,
+   "result": "pass",
+   "url": "https://www.nmlegis.gov/Sessions/25%20Regular/votes/HB0002SVOTE.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 607,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.nmlegis.gov/Sessions/25%20Regular/final/HB0002.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NM/bill/HB2/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

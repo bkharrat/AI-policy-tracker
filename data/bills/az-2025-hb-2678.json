@@ -1,0 +1,192 @@
+{
+ "id": "az-2025-hb-2678",
+ "jurisdiction": {
+  "code": "AZ",
+  "name": "Arizona",
+  "level": "state"
+ },
+ "session": "Fifty-seventh Legislature - First Regular Session (2025)",
+ "identifier": "HB2678",
+ "title": "Indistinguishable; visual depiction; definition.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Whole bill redefines CSAM terms so depictions 'indistinguishable' from a minor and images created by AI or software are covered",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-20"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-06"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-27",
+  "last_action": "2025-05-12",
+  "enacted": "2025-05-12",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chapter 174",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Julie Willoughby",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Quang Nguyen",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-001"
+  },
+  {
+   "name": "Hildy Angius",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-030"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-12",
+   "chamber": "lower",
+   "motion": "House Judiciary Committee Action (DPA)",
+   "yes": 6,
+   "no": 3,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=82569&includeVotes=true&officialOnly=true#0"
+  },
+  {
+   "date": "2025-02-12",
+   "chamber": "lower",
+   "motion": "House Judiciary Committee Action (DP)",
+   "yes": 6,
+   "no": 3,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=82569&includeVotes=true&officialOnly=true#0"
+  },
+  {
+   "date": "2025-02-17",
+   "chamber": "lower",
+   "motion": "House Rules Committee Action (C&P)",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=82569&includeVotes=true&officialOnly=true#1"
+  },
+  {
+   "date": "2025-02-20",
+   "chamber": "lower",
+   "motion": "House - Third Reading",
+   "yes": 41,
+   "no": 17,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=82569&billStatusActionId=231857&includeVotes=true"
+  },
+  {
+   "date": "2025-03-05",
+   "chamber": "upper",
+   "motion": "Senate Judiciary and Elections Committee Action (DP)",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=82569&includeVotes=true&officialOnly=true#2"
+  },
+  {
+   "date": "2025-03-17",
+   "chamber": "upper",
+   "motion": "Senate Rules Committee Action (PFC)",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=82569&includeVotes=true&officialOnly=true#3"
+  },
+  {
+   "date": "2025-03-31",
+   "chamber": "upper",
+   "motion": "Senate - Committee of the Whole (DPA)",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=82569&billStatusActionId=234965&includeVotes=true"
+  },
+  {
+   "date": "2025-04-30",
+   "chamber": "upper",
+   "motion": "Senate - Committee of the Whole (DPA)",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=82569&billStatusActionId=235669&includeVotes=true"
+  },
+  {
+   "date": "2025-04-30",
+   "chamber": "upper",
+   "motion": "Senate - Third Reading",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=82569&billStatusActionId=235673&includeVotes=true"
+  },
+  {
+   "date": "2025-05-06",
+   "chamber": "lower",
+   "motion": "House - Concurrence",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=82569&billStatusActionId=235764&includeVotes=true"
+  },
+  {
+   "date": "2025-05-06",
+   "chamber": "lower",
+   "motion": "House - Third Reading",
+   "yes": 44,
+   "no": 11,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=82569&billStatusActionId=235823&includeVotes=true"
+  }
+ ],
+ "signals": {
+  "days_since_action": 576,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.azleg.gov/legtext/57leg/1r/laws/0174.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AZ/bill/HB2678/2025",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

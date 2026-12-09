@@ -88,10 +88,71 @@
  "signals": {
   "days_since_action": 190,
   "bipartisan_share": 0.286,
-  "lobbying_filings": 0,
+  "lobbying_filings": 10,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "ADOBE INC",
+   "registrant": "ADOBE INC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b51d2b88-53e9-48d5-87c9-188613f995fc/print/"
+  },
+  {
+   "client": "ADOBE INC.",
+   "registrant": "FEDERAL STREET STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4cc0b83d-b716-4831-8edc-1a73c6f27df7/print/"
+  },
+  {
+   "client": "ADOBE SYSTEMS INC.",
+   "registrant": "MEHLMAN CONSULTING, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/78dafd98-d106-4cc5-82ab-4290e8062da1/print/"
+  },
+  {
+   "client": "BRIA ARTIFICIAL INTELLIGENCE INC.",
+   "registrant": "RADIUS ADVOCACY, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4c0145e7-852a-454d-91b5-f6e10d7b5ad1/print/"
+  },
+  {
+   "client": "WRITERS GUILD OF AMERICA WEST",
+   "registrant": "CUNEO GILBERT & LADUCA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b23b5dfb-2554-483d-8fb1-e85c2bb34662/print/"
+  },
+  {
+   "client": "ADOBE INC",
+   "registrant": "ADOBE INC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/36910437-a834-4e63-a66e-9807c9c9aef4/print/"
+  },
+  {
+   "client": "ADOBE INC.",
+   "registrant": "FEDERAL STREET STRATEGIES, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/263e02db-23f5-4bdf-9f40-864b3db6d75c/print/"
+  },
+  {
+   "client": "ADOBE SYSTEMS INC.",
+   "registrant": "MEHLMAN CONSULTING, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/8779a09f-83bd-416c-858b-acafd3927488/print/"
+  },
+  {
+   "client": "BRIA ARTIFICIAL INTELLIGENCE INC.",
+   "registrant": "RADIUS ADVOCACY, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ce9be41c-8342-44e9-9640-77789667f07c/print/"
+  },
+  {
+   "client": "WRITERS GUILD OF AMERICA WEST",
+   "registrant": "CUNEO GILBERT & LADUCA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f3c0baef-205a-438a-867e-b76fcc22fb1c/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9112/text",
@@ -101,8 +162,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9112",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

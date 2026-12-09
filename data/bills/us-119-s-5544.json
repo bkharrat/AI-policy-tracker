@@ -68,10 +68,23 @@
  "signals": {
   "days_since_action": 76,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.079
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN CIVIL LIBERTIES UNION",
+   "registrant": "AMERICAN CIVIL LIBERTIES UNION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/37c0b26b-2987-4420-8d92-b9c395b8f811/print/"
+  },
+  {
+   "client": "ELECTRONIC FRONTIER FOUNDATION",
+   "registrant": "ELECTRONIC FRONTIER FOUNDATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/415c820d-1af1-40e1-b2a8-95857e53b5df/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5544/text",
@@ -81,8 +94,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5544",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

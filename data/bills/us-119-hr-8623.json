@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: GUARD Act: age verification and disclosures for AI chatbots, ban on minors using AI companions, new chatbot crimes",
  "topics": [
   "chatbots-minors",
   "health-care"
@@ -97,10 +97,77 @@
  "signals": {
   "days_since_action": 223,
   "bipartisan_share": 0.375,
-  "lobbying_filings": 0,
+  "lobbying_filings": 11,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "BRIA ARTIFICIAL INTELLIGENCE INC.",
+   "registrant": "RADIUS ADVOCACY, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4c0145e7-852a-454d-91b5-f6e10d7b5ad1/print/"
+  },
+  {
+   "client": "COMPUTER & COMMUNICATIONS INDUSTRY ASSOCIATION",
+   "registrant": "KELSAY STRATEGIES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4da2d55f-395f-4aab-b58e-9210219b8c32/print/"
+  },
+  {
+   "client": "COMPUTER & COMMUNICATIONS INDUSTRY ASSOCIATION",
+   "registrant": "ARENTFOX SCHIFF LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/524e30fc-7947-4537-b3c7-58695932054d/print/"
+  },
+  {
+   "client": "FOUNDATION FOR INDIVIDUAL RIGHTS AND EXPRESSION (FIRE)",
+   "registrant": "FOUNDATION FOR INDIVIDUAL RIGHTS AND EXPRESSION (FIRE)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ef43d6e5-82ee-4da6-a44f-a9eb67ddf9e8/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/35cb5334-ad28-411a-91a1-577b50731f4f/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF PEDIATRIC NURSE PRACTITIONERS",
+   "registrant": "MASON CONSULTING, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/351cec0d-b090-485a-85a2-80145230904d/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/23b0531b-ce6b-47b4-8ae8-45961674d97e/print/"
+  },
+  {
+   "client": "BRIA ARTIFICIAL INTELLIGENCE INC.",
+   "registrant": "RADIUS ADVOCACY, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ce9be41c-8342-44e9-9640-77789667f07c/print/"
+  },
+  {
+   "client": "COMPUTER & COMMUNICATIONS INDUSTRY ASSOCIATION",
+   "registrant": "ARENTFOX SCHIFF LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/76049a4b-ea79-43ca-96a0-67470c18f570/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3ac54708-9c1e-49f5-83ff-a1581fc98e13/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2816115c-eedd-49e7-90fa-0feb9f31b6c7/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8623/text",
@@ -110,8 +177,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8623",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

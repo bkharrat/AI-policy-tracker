@@ -114,10 +114,23 @@
  "signals": {
   "days_since_action": 167,
   "bipartisan_share": 0.182,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.107
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "FREE PRESS ACTION FUND",
+   "registrant": "FREE PRESS ACTION FUND",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/cfb0aa5c-5ffb-4c86-a17f-2ca91d967d39/print/"
+  },
+  {
+   "client": "SANTA CLARA VALLEY WATER DISTRICT",
+   "registrant": "SANTA CLARA VALLEY WATER DISTRICT",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/3af195ac-7b3e-486d-ae7e-76e367de2875/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9372/text",
@@ -127,8 +140,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9372",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

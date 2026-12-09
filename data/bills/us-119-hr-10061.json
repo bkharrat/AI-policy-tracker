@@ -127,10 +127,35 @@
  "signals": {
   "days_since_action": 77,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 4,
   "momentum": 0.157
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "DEFENDERS OF WILDLIFE",
+   "registrant": "DEFENDERS OF WILDLIFE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/19a676e8-7a29-4301-8bb0-c7328f620f46/print/"
+  },
+  {
+   "client": "EARTHJUSTICE ACTION",
+   "registrant": "EARTHJUSTICE ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/6b2a8238-a12d-4cce-bc5f-27d434297b98/print/"
+  },
+  {
+   "client": "NATIONAL TREASURY EMPLOYEES UNION",
+   "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1ab054cb-b2d5-4ddd-b677-5d926e6b99fc/print/"
+  },
+  {
+   "client": "SIERRA CLUB",
+   "registrant": "SIERRA CLUB",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/cc6aefbe-0224-4438-857c-70548d850740/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/10061/text",
@@ -140,8 +165,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10061",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

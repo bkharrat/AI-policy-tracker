@@ -75,10 +75,119 @@
  "signals": {
   "days_since_action": 371,
   "bipartisan_share": 0.4,
-  "lobbying_filings": 0,
+  "lobbying_filings": 18,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/412a1026-23d7-4a50-8abe-71de4595666c/print/"
+  },
+  {
+   "client": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "registrant": "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/de1c1bae-7ae1-4902-8168-8c6c78696409/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/35cb5334-ad28-411a-91a1-577b50731f4f/print/"
+  },
+  {
+   "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "registrant": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4adcb69f-1318-4585-9ef5-b82cf002e03d/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/98ca4ae4-cbcd-4332-89aa-4d7e0964c5fc/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0676fd59-1d30-4323-aad2-83e03d2ff407/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3ac54708-9c1e-49f5-83ff-a1581fc98e13/print/"
+  },
+  {
+   "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "registrant": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/53b47c5e-0edf-4a79-a9b8-4a6c9cf87d2a/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/fbcc38e6-a62b-4dbb-8581-2445c004d5a0/print/"
+  },
+  {
+   "client": "CALIFORNIA BAPTIST UNIVERSITY",
+   "registrant": "CAPITOL CORE GROUP, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/8e768db9-1087-48fa-af90-4bec6d4719e3/print/"
+  },
+  {
+   "client": "GOOGLE CLIENT SERVICES LLC",
+   "registrant": "GOOGLE CLIENT SERVICES LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/534610dc-d423-47a6-819e-26409b01ea6c/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/8bd79731-b675-454d-bcef-8738b546af35/print/"
+  },
+  {
+   "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "registrant": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/897f6594-502a-4116-8f0c-ac8223c41bc6/print/"
+  },
+  {
+   "client": "CALIFORNIA BAPTIST UNIVERSITY",
+   "registrant": "CAPITOL CORE GROUP, INC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/5aec62e8-de1a-493f-aae0-c964edf91186/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "registrant": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/891fbdd3-e179-4572-86c6-04574b49a686/print/"
+  },
+  {
+   "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "registrant": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/69313fd9-d81f-4f95-8124-aba23fd1d084/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3339/text",
@@ -88,8 +197,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3339",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

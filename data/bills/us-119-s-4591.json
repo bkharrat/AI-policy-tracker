@@ -141,10 +141,377 @@
  "signals": {
   "days_since_action": 168,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 61,
   "momentum": 0.053
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/"
+  },
+  {
+   "client": "ALLIANCE DEFENDING FREEDOM",
+   "registrant": "ALLIANCE DEFENDING FREEDOM",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/397b3d46-5866-4493-9f29-69e84f694e73/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES, INC.",
+   "registrant": "AVOQ, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b8715e7d-7d1d-4e25-9985-5fe2731cc319/print/"
+  },
+  {
+   "client": "AMERICAN ASSOCIATION OF INDEPENDENT MUSIC",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b8131c77-bcc2-4cfa-a698-7d4758de9cf7/print/"
+  },
+  {
+   "client": "AMERICAN BAR ASSOCIATION",
+   "registrant": "CHRIS KATOPIS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c1d80780-d8df-4154-a37e-5d766962fe1a/print/"
+  },
+  {
+   "client": "AMERICAN MEDICAL ASSOCIATION",
+   "registrant": "AMERICAN MEDICAL ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242/print/"
+  },
+  {
+   "client": "COMCAST CORPORATION",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d227e9fc-a6f0-4e11-86b0-87930d73dfdb/print/"
+  },
+  {
+   "client": "COMPUTER & COMMUNICATIONS INDUSTRY ASSOCIATION",
+   "registrant": "ARENTFOX SCHIFF LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/524e30fc-7947-4537-b3c7-58695932054d/print/"
+  },
+  {
+   "client": "DIGITAL MEDIA ASSN",
+   "registrant": "DIGITAL MEDIA ASSN",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/825403e9-c554-49e2-9b05-bdf587743f65/print/"
+  },
+  {
+   "client": "DISNEY WORLDWIDE SERVICES INC",
+   "registrant": "DISNEY WORLDWIDE SERVICES, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1c7cf009-b24f-497f-8c78-cc7076594bef/print/"
+  },
+  {
+   "client": "EBAY INC.",
+   "registrant": "AVOQ, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/89ba4e59-8f9a-460a-a64b-c5b994b50fed/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d75299ce-124f-430e-ade8-52130d1af3b8/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "AVOQ, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/81839156-840c-4101-8ac9-da780a10fd9d/print/"
+  },
+  {
+   "client": "FOUNDATION FOR INDIVIDUAL RIGHTS AND EXPRESSION (FIRE)",
+   "registrant": "FOUNDATION FOR INDIVIDUAL RIGHTS AND EXPRESSION (FIRE)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ef43d6e5-82ee-4da6-a44f-a9eb67ddf9e8/print/"
+  },
+  {
+   "client": "GETTY IMAGES INC.",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/58d59fef-9148-4154-8eae-529ca0c9be45/print/"
+  },
+  {
+   "client": "MOTION PICTURE ASSOCIATION INC",
+   "registrant": "MOTION PICTURE ASSOCIATION, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0056ec7a-d1e3-4164-a541-10752b40cbd9/print/"
+  },
+  {
+   "client": "NATIONAL FOOTBALL LEAGUE PLAYERS ASSOCIATION",
+   "registrant": "THOLOS GOVERNMENT RELATIONS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/021ef2f5-5bf6-49f7-b504-d0ffd82bd9b1/print/"
+  },
+  {
+   "client": "RECORDING ACADEMY",
+   "registrant": "RECORDING ACADEMY (FKA NATIONAL ACADEMY OF RECORDING ARTS AND SCIENCES)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/26fd2ba2-88b1-4e98-974b-e43b3d1195be/print/"
+  },
+  {
+   "client": "RECORDING INDUSTRY ASSOCIATION OF AMERICA",
+   "registrant": "ALPINE GROUP PARTNERS, LLC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/6ee2af9e-577a-4cf5-8354-ac86a9871fa7/print/"
+  },
+  {
+   "client": "RECORDING INDUSTRY ASSOCIATION OF AMERICA",
+   "registrant": "RECORDING INDUSTRY ASSOCIATION OF AMERICA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/dbdb8917-d0cd-42b6-95c0-477c1b27ed59/print/"
+  },
+  {
+   "client": "RECORDING INDUSTRY ASSOCIATION OF AMERICA",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ccc7a942-f4cc-4c42-869b-fbf1eb103000/print/"
+  },
+  {
+   "client": "SALEM MEDIA",
+   "registrant": "SALEM MEDIA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/a326312b-3ebf-4969-8f65-594d2ed083f8/print/"
+  },
+  {
+   "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
+   "registrant": "SIIA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/"
+  },
+  {
+   "client": "SPOTIFY USA INC.",
+   "registrant": "KEELEY LAW AND POLICY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e76dce8c-1a33-4ac6-98da-830caea8aa4f/print/"
+  },
+  {
+   "client": "UNIVERSAL MUSIC GROUP",
+   "registrant": "UNIVERSAL MUSIC GROUP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/70fd35bc-f62a-4757-9c08-1c3e0e249d9e/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND ITS SUBSIDIARIES",
+   "registrant": "MERCURY STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e9d83447-02b3-4081-bb29-ce85edb6629d/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND VARIOUS SUBSIDIARIES",
+   "registrant": "VERIZON COMMUNICATIONS INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e53ba9d1-33c2-46f4-a0dd-bc8af036ae57/print/"
+  },
+  {
+   "client": "VULT SECURITY",
+   "registrant": "GRIMES GALVANO, PL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/8a810d66-f993-4cb4-829a-edd2090dbf06/print/"
+  },
+  {
+   "client": "WIKIMEDIA FOUNDATION, INC.",
+   "registrant": "HOLLAND & KNIGHT LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f0ef58ec-1519-4297-aff0-df4f56e29509/print/"
+  },
+  {
+   "client": "WRITERS GUILD OF AMERICA WEST",
+   "registrant": "CUNEO GILBERT & LADUCA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b23b5dfb-2554-483d-8fb1-e85c2bb34662/print/"
+  },
+  {
+   "client": "AFL-CIO",
+   "registrant": "AFL-CIO",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/98ca4ae4-cbcd-4332-89aa-4d7e0964c5fc/print/"
+  },
+  {
+   "client": "ALLIANCE DEFENDING FREEDOM",
+   "registrant": "ALLIANCE DEFENDING FREEDOM",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/01a963a0-61d7-4d99-9f3b-cb98c5cec913/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES, INC.",
+   "registrant": "AVOQ, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3804b860-2bf8-413c-84b7-795db76608e2/print/"
+  },
+  {
+   "client": "AMERICAN ASSOCIATION OF INDEPENDENT MUSIC",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b71d4bd3-832a-4063-ac07-470c05d3c2c7/print/"
+  },
+  {
+   "client": "AMERICAN BAR ASSOCIATION",
+   "registrant": "CHRIS KATOPIS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/fb3dcb4a-17f9-4f69-8d6d-d8d19a7aae4c/print/"
+  },
+  {
+   "client": "AMERICAN MEDICAL ASSOCIATION",
+   "registrant": "AMERICAN MEDICAL ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4d6fdd91-60c5-4f87-9306-5835acfe09bf/print/"
+  },
+  {
+   "client": "AWESOME, INC.",
+   "registrant": "HIGH STREET STRATEGIES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/55dc5cfa-4f34-4bbb-b039-f34390fe2a12/print/"
+  },
+  {
+   "client": "COMCAST CORPORATION",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/5e199a82-08fa-4678-839e-de598bf3a301/print/"
+  },
+  {
+   "client": "COMPUTER & COMMUNICATIONS INDUSTRY ASSOCIATION",
+   "registrant": "ARENTFOX SCHIFF LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/76049a4b-ea79-43ca-96a0-67470c18f570/print/"
+  },
+  {
+   "client": "DIGITAL MEDIA ASSN",
+   "registrant": "DIGITAL MEDIA ASSN",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/8d730842-7e9e-463b-a662-48f2ffbda15a/print/"
+  },
+  {
+   "client": "EBAY INC.",
+   "registrant": "AVOQ, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/c5f283e8-48a0-4d7c-8553-e07e23cfceb5/print/"
+  },
+  {
+   "client": "ELECTRONIC FRONTIER FOUNDATION",
+   "registrant": "ELECTRONIC FRONTIER FOUNDATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/09abcb64-1667-4847-848e-4e3e18d485f0/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/76bb729f-35cd-407f-afc0-3ef66042ad78/print/"
+  },
+  {
+   "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
+   "registrant": "AVOQ, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3be0fc68-1745-46d9-a0ea-9becfce17061/print/"
+  },
+  {
+   "client": "FOUNDATION FOR INDIVIDUAL RIGHTS AND EXPRESSION (FIRE)",
+   "registrant": "FOUNDATION FOR INDIVIDUAL RIGHTS AND EXPRESSION (FIRE)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/7e36f483-2d75-418f-8e1a-4f02db571045/print/"
+  },
+  {
+   "client": "GETTY IMAGES INC.",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/10d843cb-34fc-4605-9b05-4a52a4d2bc8d/print/"
+  },
+  {
+   "client": "INDEPENDENT FILM & TELEVISION ALLIANCE",
+   "registrant": "COGENT STRATEGIES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/53fb41ba-5a6a-440f-9e26-bdf87cd3add2/print/"
+  },
+  {
+   "client": "MOTION PICTURE ASSOCIATION INC",
+   "registrant": "MOTION PICTURE ASSOCIATION, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/614e0317-68b3-4c15-9f68-1d9d64dc0629/print/"
+  },
+  {
+   "client": "NATIONAL FOOTBALL LEAGUE PLAYERS ASSOCIATION",
+   "registrant": "THOLOS GOVERNMENT RELATIONS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/cedaafd7-068c-459a-8ab3-4dfa36ed1862/print/"
+  },
+  {
+   "client": "NINTENDO OF AMERICA INC.",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/740b63d8-6e05-4e7a-84ef-e9e2f367c6ad/print/"
+  },
+  {
+   "client": "RECORDING ACADEMY",
+   "registrant": "RECORDING ACADEMY (FKA NATIONAL ACADEMY OF RECORDING ARTS AND SCIENCES)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/29ac5d79-c0c4-4da4-aea2-7a11526e7500/print/"
+  },
+  {
+   "client": "RECORDING INDUSTRY ASSOCIATION OF AMERICA",
+   "registrant": "ALPINE GROUP PARTNERS, LLC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/a44eca08-36ce-4eb2-aec2-d7f05455d433/print/"
+  },
+  {
+   "client": "RECORDING INDUSTRY ASSOCIATION OF AMERICA",
+   "registrant": "RECORDING INDUSTRY ASSOCIATION OF AMERICA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/03b3f6c1-f8d3-4e9b-85db-75864311aa76/print/"
+  },
+  {
+   "client": "RECORDING INDUSTRY ASSOCIATION OF AMERICA",
+   "registrant": "FIERCE GOVERNMENT RELATIONS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/8537e686-3d0d-4620-98cb-f84fa732c471/print/"
+  },
+  {
+   "client": "SALEM MEDIA",
+   "registrant": "SALEM MEDIA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/8b4a84fc-7900-4c54-ba89-7680a0a620ee/print/"
+  },
+  {
+   "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
+   "registrant": "SIIA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/604dd2bd-b28c-4f46-a1a1-306b6c97ea79/print/"
+  },
+  {
+   "client": "SPOTIFY USA INC.",
+   "registrant": "KEELEY LAW AND POLICY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/163a01de-45fb-41d3-9a6d-ad584484556a/print/"
+  },
+  {
+   "client": "UNIVERSAL MUSIC GROUP",
+   "registrant": "UNIVERSAL MUSIC GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/38703e27-54f8-4655-9d6c-5576ccb444f3/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND VARIOUS SUBSIDIARIES",
+   "registrant": "VERIZON COMMUNICATIONS INC. AND VARIOUS SUBSIDIARIES",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/5892e365-0bf8-43f8-ab50-e215ddbdadc7/print/"
+  },
+  {
+   "client": "VULT SECURITY",
+   "registrant": "GRIMES GALVANO, PL",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/26ce942a-b54e-4baa-b237-ad1780649b06/print/"
+  },
+  {
+   "client": "WRITERS GUILD OF AMERICA WEST",
+   "registrant": "CUNEO GILBERT & LADUCA",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f3c0baef-205a-438a-867e-b76fcc22fb1c/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4591/text",
@@ -154,8 +521,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4591",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

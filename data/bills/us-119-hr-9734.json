@@ -66,10 +66,29 @@
  "signals": {
   "days_since_action": 146,
   "bipartisan_share": 0.333,
-  "lobbying_filings": 0,
+  "lobbying_filings": 3,
   "momentum": 0.119
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN COLLEGE OF CARDIOLOGY",
+   "registrant": "AMERICAN COLLEGE OF CARDIOLOGY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/13b083b5-68e9-443f-9c50-76b4f16fdb5a/print/"
+  },
+  {
+   "client": "AMERICAN COLLEGE OF RHEUMATOLOGY",
+   "registrant": "AMERICAN COLLEGE OF RHEUMATOLOGY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f5fb0bbe-616c-47fc-b1f7-203ae90fa292/print/"
+  },
+  {
+   "client": "AMERICAN MEDICAL ASSOCIATION",
+   "registrant": "AMERICAN MEDICAL ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9734/text",
@@ -79,8 +98,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9734",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

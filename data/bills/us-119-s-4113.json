@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
+ "inclusion_reason": "Reviewed individually: Prohibits certain DoD uses of AI (nuclear launch, domestic surveillance, lethal autonomy without human judgment)",
  "topics": [],
  "topics_overridden": false,
  "stage": "introduced",
@@ -48,10 +48,71 @@
  "signals": {
   "days_since_action": 267,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 10,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "DEMAND PROGRESS ACTION, INC",
+   "registrant": "DEMAND PROGRESS ACTION, INC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/10b81524-adfa-4399-8a98-7c514879d8dd/print/"
+  },
+  {
+   "client": "FRIENDS COMMITTEE ON NATIONAL LEGISLATION",
+   "registrant": "FRIENDS COMMITTEE ON NATIONAL LEGISLATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/6f41c689-cee8-4cef-8b0f-114a76564b1b/print/"
+  },
+  {
+   "client": "THE AI POLICY NETWORK INC.",
+   "registrant": "THE AI POLICY NETWORK INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/23b0531b-ce6b-47b4-8ae8-45961674d97e/print/"
+  },
+  {
+   "client": "FRIENDS COMMITTEE ON NATIONAL LEGISLATION",
+   "registrant": "FRIENDS COMMITTEE ON NATIONAL LEGISLATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/3fab6cea-8d98-4d11-889c-5c6b9dc18500/print/"
+  },
+  {
+   "client": "THE AI POLICY NETWORK INC.",
+   "registrant": "THE AI POLICY NETWORK INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/706c7878-74ba-415d-8e05-9b2dcf2668e7/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2816115c-eedd-49e7-90fa-0feb9f31b6c7/print/"
+  },
+  {
+   "client": "DEMAND PROGRESS ACTION, INC",
+   "registrant": "DEMAND PROGRESS ACTION, INC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/2d3eaa94-6dd8-48aa-a304-abc71e2f7bd6/print/"
+  },
+  {
+   "client": "THE AI POLICY NETWORK INC.",
+   "registrant": "THE AI POLICY NETWORK INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/e4a3ee49-e8ca-48cc-b58f-90872aea4959/print/"
+  },
+  {
+   "client": "THE ALLIANCE FOR SECURE AI ACTION",
+   "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/59145146-9408-4b0f-95de-b83ec495f856/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4113/text",
@@ -61,8 +122,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4113",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

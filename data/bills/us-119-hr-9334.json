@@ -64,10 +64,29 @@
  "signals": {
   "days_since_action": 167,
   "bipartisan_share": 0.333,
-  "lobbying_filings": 0,
+  "lobbying_filings": 3,
   "momentum": 0.107
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "LINKEDIN CORPORATION",
+   "registrant": "LINKEDIN CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/cb5d3272-d127-4c50-885d-3867c8bcfd94/print/"
+  },
+  {
+   "client": "LINKEDIN CORPORATION",
+   "registrant": "LINKEDIN CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2e6af2de-88d5-4077-9b11-34ec566ce451/print/"
+  },
+  {
+   "client": "BLUE GREEN ALLIANCE",
+   "registrant": "BLUE GREEN ALLIANCE",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/886d7601-4240-4731-8c47-79a1ef9e997a/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9334/text",
@@ -77,8 +96,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9334",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

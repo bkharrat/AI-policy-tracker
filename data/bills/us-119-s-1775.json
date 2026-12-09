@@ -57,10 +57,83 @@
  "signals": {
   "days_since_action": 573,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 12,
   "momentum": 0.05
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f57759bc-7305-428e-83b4-7c4ce6195bbf/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/10119e1b-77e7-4537-ab88-f4ecb8439048/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/eb88d053-1e97-4089-8e38-d2234c9bb80e/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/eeeb76a7-d363-4481-84a9-ca14cf8f6996/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/ea7b9ed1-5e08-4c31-a04b-fe04480d73d2/print/"
+  },
+  {
+   "client": "RED HAT INC",
+   "registrant": "RED HAT INC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/d6f47e25-a2cf-4b01-ad2e-2bc0919c7ce0/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/f6449d57-3dc3-459c-93f0-e93210053421/print/"
+  },
+  {
+   "client": "RED HAT INC",
+   "registrant": "RED HAT INC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/959b0fd4-3638-44f5-a405-d848296ad720/print/"
+  },
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f/print/"
+  },
+  {
+   "client": "ECONOMIC SECURITY PROJECT ACTION, INC. AND ITS AFFILIATES",
+   "registrant": "ECONOMIC SECURITY PROJECT ACTION, INC. AND ITS AFFILIATES",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/2bac9388-94e8-4c8f-b334-ede175d047a1/print/"
+  },
+  {
+   "client": "RED HAT INC",
+   "registrant": "RED HAT INC",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/180f5517-37b9-4d3b-a7fe-eae65fbb7982/print/"
+  },
+  {
+   "client": "SAP AMERICA, INC.",
+   "registrant": "SAP AMERICA, INC.",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/3e8ac8ae-6118-4076-8ddf-d30e3302d6e6/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1775/text",
@@ -70,8 +143,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1775",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

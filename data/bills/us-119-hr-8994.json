@@ -72,10 +72,23 @@
  "signals": {
   "days_since_action": 202,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "DIGITAL MEDIA ASSN",
+   "registrant": "DIGITAL MEDIA ASSN",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/825403e9-c554-49e2-9b05-bdf587743f65/print/"
+  },
+  {
+   "client": "DIGITAL MEDIA ASSN",
+   "registrant": "DIGITAL MEDIA ASSN",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/8d730842-7e9e-463b-a662-48f2ffbda15a/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8994/text",
@@ -85,8 +98,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8994",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

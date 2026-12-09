@@ -289,10 +289,29 @@
  "signals": {
   "days_since_action": 210,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 3,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN HONDA MOTOR CO., INC.",
+   "registrant": "AMERICAN HONDA MOTOR CO., INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/41cb4fbb-a764-424c-a35c-58d808a25076/print/"
+  },
+  {
+   "client": "MEHARRY MEDICAL COLLEGE",
+   "registrant": "KING & SPALDING LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d9f513bb-09bf-4c4c-8ba5-2f6e24f7ddc5/print/"
+  },
+  {
+   "client": "AMERICAN HONDA MOTOR CO., INC.",
+   "registrant": "AMERICAN HONDA MOTOR CO., INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/e48d77f0-e0fb-458d-9dc5-66452d7ca728/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8791/text",
@@ -302,8 +321,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8791",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }

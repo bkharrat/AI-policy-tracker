@@ -1,0 +1,112 @@
+{
+ "id": "nm-2026-hb-2",
+ "jurisdiction": {
+  "code": "NM",
+  "name": "New Mexico",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB2",
+ "title": "General Appropriation Act Of 2026",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Appropriates funds for an AI-enabled wildfire detection camera network and AI research, and extends AI institute funds",
+ "topics": [
+  "employment",
+  "government-use",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-20"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-02-16"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-20",
+  "last_action": "2026-03-11",
+  "enacted": "2026-03-11",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor - Chapter 67 - Mar. 11",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Nathan Small",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-036"
+  },
+  {
+   "name": "Meredith Dixon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "lower",
+   "motion": "House Final Passage",
+   "yes": 55,
+   "no": 15,
+   "result": "pass",
+   "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0002HVOTE.pdf"
+  },
+  {
+   "date": "2026-02-16",
+   "chamber": "upper",
+   "motion": "Senate Final Passage",
+   "yes": 23,
+   "no": 16,
+   "result": "pass",
+   "url": "https://www.nmlegis.gov/Sessions/26%20Regular/votes/HB0002SVOTE.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 273,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.nmlegis.gov/Sessions/26%20Regular/final/HB0002.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NM/bill/HB2/2026",
+   "retrieved_at": "2026-12-09T19:19:39Z"
+  }
+ ],
+ "updated_at": "2026-12-09T19:19:39Z"
+}

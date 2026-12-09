@@ -63,10 +63,35 @@
  "signals": {
   "days_since_action": 135,
   "bipartisan_share": 0.333,
-  "lobbying_filings": 0,
+  "lobbying_filings": 4,
   "momentum": 0.062
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/5ba3c793-d597-45e1-896b-4f44b0e904db/print/"
+  },
+  {
+   "client": "BUSINESS SOFTWARE ALLIANCE",
+   "registrant": "BUSINESS SOFTWARE ALLIANCE",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/d8ca7ec3-fb33-4e4a-af45-068cb33d1ee3/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/7f892462-d586-4f79-a9fa-8025deea583d/print/"
+  },
+  {
+   "client": "CONSUMER BANKERS ASSOCIATION",
+   "registrant": "CONSUMER BANKERS ASSOCIATION",
+   "period": "2025 Q1",
+   "url": "https://lda.gov/filings/public/filing/ba7237eb-ea0b-4384-92b2-2eff69518428/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4570/text",
@@ -76,8 +101,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4570",
-   "retrieved_at": "2026-12-09T10:56:40Z"
+   "retrieved_at": "2026-12-09T19:18:21Z"
   }
  ],
- "updated_at": "2026-12-09T10:56:40Z"
+ "updated_at": "2026-12-09T19:18:21Z"
 }
