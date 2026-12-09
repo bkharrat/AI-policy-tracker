@@ -33,7 +33,7 @@ BILLS = RAW / "bills"
 ZIPS = RAW / "zips"
 STATE_FILE = ROOT / "data" / "state" / "legiscan.json"
 API = "https://api.legiscan.com/"
-YEARS = (2025, 2026)
+YEARS = (2025, 2026, 2027)  # 2027 = bills pre-filed for next year's sessions
 MAX_CALLS = int(os.environ.get("LEGISCAN_MAX_CALLS", "1500"))
 STATES = set(
     "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ "
@@ -152,9 +152,9 @@ def _write_if_newer(bill: dict) -> None:
 
 def search_candidates(c: Client, full: bool) -> dict[str, str]:
     """Full sweep (every page, both years) weekly; on other nights only the top 2,000 hits per
-    query for the current year, which keeps a normal night to about 15 queries."""
+    query for the two most recent years, which keeps a normal night to about 30 queries."""
     found = {}
-    years = YEARS if full else (max(YEARS),)
+    years = YEARS if full else YEARS[-2:]
     for year in years:
         for q in SEARCHES:
             page, total = 1, 1

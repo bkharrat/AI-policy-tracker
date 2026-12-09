@@ -25,7 +25,7 @@ jobs:
       - name: Tests must pass before any data changes
         run: python -m pytest -q
       # Raw API responses and bill text are a cache, kept between runs but not committed.
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with:
           path: raw
           key: raw-${{ github.run_id }}
@@ -64,7 +64,19 @@ jobs:
           git config user.name "ai-policy-tracker-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
-          git diff --cached --quiet || (git commit -q -m "Nightly data update $(date -u +%F)" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Nightly data update $(date -u +%F)"
+            for i in 1 2 3 4; do
+              git pull -q --rebase -X theirs origin main && git push -q && break
+              sleep 10
+            done
+          fi
+      # Save the raw cache even if a later step failed, so a rerun doesn't redownload everything.
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: raw
+          key: raw-${{ github.run_id }}
       - name: Report any failed source (sends GitHub's failure email)
         if: steps.fr.outcome == 'failure' || steps.ls.outcome == 'failure' || steps.os.outcome == 'failure' || steps.text.outcome == 'failure' || steps.congress.outcome == 'failure'
         run: |
