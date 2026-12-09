@@ -97,15 +97,25 @@ def bill_text(c: Client, btype: str, num: str) -> str | None:
     versions = [v for v in versions if v.get("formats")]
     if not versions:
         return None
-    latest = sorted(versions, key=lambda v: v.get("date") or "")[-1]
-    for f in latest["formats"]:
-        m = re.search(r"(BILLS-[0-9a-z]+)\.htm", f.get("url", ""))
-        if m:
-            pkg = m.group(1)
-            r = requests.get(f"https://www.govinfo.gov/content/pkg/{pkg}/html/{pkg}.htm", timeout=60)
-            if r.ok:
-                return extract_text(r.content, "text/html")
+    # Newest version first. Enacted bills list the public law (PLAW-...) as their newest text.
+    for v in sorted(versions, key=lambda v: v.get("date") or "", reverse=True):
+        for f in v["formats"]:
+            m = re.search(r"((?:BILLS|PLAW)-[0-9a-z]+)\.htm", f.get("url", ""))
+            if m:
+                pkg = m.group(1)
+                r = requests.get(f"https://www.govinfo.gov/content/pkg/{pkg}/html/{pkg}.htm", timeout=90)
+                if r.ok:
+                    return extract_text(r.content, "text/html")
     return None
+
+
+def rules_hash() -> str:
+    """Changes whenever the terms, the classifier or this file change, so every candidate is re-checked."""
+    import hashlib
+    h = hashlib.sha256()
+    for f in (ROOT / "terms.yaml", ROOT / "tracker" / "classify.py", ROOT / "tracker" / "terms.py", Path(__file__)):
+        h.update(f.read_bytes())
+    return h.hexdigest()[:12]
 
 
 def build(c: Client, item: dict, previous: dict | None, today: date) -> tuple[dict | None, int | str, str]:
@@ -173,7 +183,9 @@ def main() -> None:
     except Exception as exc:  # search outage: title matches still run
         print(f"GovInfo search failed: {exc}")
         text_hits = set()
-    seen_update = state.get("seen_update", {})
+    rules = rules_hash()
+    seen_update = state.get("seen_update", {}) if state.get("rules") == rules else {}
+    state["rules"] = rules
     cands = []
     for b in listed:
         head = clean(b.get("title"), terms)
