@@ -176,18 +176,29 @@ def build_record(bill: dict, text: str | None, previous: dict | None, os_idx: di
     return record, decision.tier, decision.reason
 
 
-def snippet(text: str | None, width: int = 220) -> str:
-    """The first passage where a core AI term appears, for review and labeling."""
+def snippet(text: str | None, width: int = 220, most: int = 3) -> str:
+    """Up to three passages where AI or deepfake terms appear, for review and labeling.
+    Passages are joined with ' ... ', and the count of mentions is noted at the end."""
     if not text:
         return ""
     from .terms import clean, load_terms
 
-    t = clean(text, load_terms())
-    m = load_terms().core.search(t)
-    if not m:
+    terms = load_terms()
+    t = clean(text, terms)
+    hits = sorted([m.start() for m in terms.core.finditer(t)] + [m.start() for m in terms.strong.finditer(t)])
+    if not hits:
         return ""
-    lo = max(0, m.start() - width)
-    return re.sub(r"\s+", " ", t[lo:m.end() + width]).strip()
+    parts, last_end = [], -1
+    for h in hits:
+        lo = max(0, h - width)
+        if lo <= last_end:
+            continue
+        hi = min(len(t), h + width)
+        parts.append(re.sub(r"\s+", " ", t[lo:hi]).strip())
+        last_end = hi
+        if len(parts) == most:
+            break
+    return " ... ".join(parts) + f" [{len(hits)} AI-related mentions in {len(t):,} characters]"
 
 
 def main() -> None:
