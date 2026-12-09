@@ -138,3 +138,12 @@ export function bucket(b: Bill): Bucket {
   return "pending";
 }
 export const fmtNum = (n: number) => n.toLocaleString("en-US");
+
+/** Topics batched into the broader questions people ask. */
+export const TOPIC_GROUPS: { title: string; topics: string[] }[] = [
+  { title: "AI-generated content", topics: ["election-deepfakes", "sexual-deepfakes", "disclosure-labeling"] },
+  { title: "Decisions about people", topics: ["employment", "consequential-decisions", "health-care", "insurance", "algorithmic-pricing", "facial-recognition"] },
+  { title: "Kids and chatbots", topics: ["chatbots-minors"] },
+  { title: "Frontier AI safety", topics: ["frontier-models"] },
+  { title: "Government and oversight", topics: ["government-use", "task-forces-studies"] },
+];

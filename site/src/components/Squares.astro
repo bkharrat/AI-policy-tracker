@@ -1,65 +1,80 @@
 ---
-// Every state AI bill as one square, grouped by how far it got. Cells carry only a class;
-// titles and links load from squares.json on first hover, so the page stays light.
+// Every state AI bill as one square, in three blocks: became law, still in play, stopped.
+// Block widths follow their counts, so the blocks themselves show the proportions.
+// Titles and links load from squares.json on first hover, so the page stays light.
 import { stateBills, bucket, BUCKETS, fmtNum, url, type Bucket } from "../lib/data";
 const all = stateBills();
 const order = BUCKETS.map((b) => b.key);
 const sorted = [...all].sort((a, b) => order.indexOf(bucket(a)) - order.indexOf(bucket(b)) || a.dates.introduced.localeCompare(b.dates.introduced));
 const counts = Object.fromEntries(order.map((k) => [k, 0])) as Record<Bucket, number>;
 for (const b of sorted) counts[bucket(b)]++;
+const GROUPS: { title: string; keys: Bucket[] }[] = [
+  { title: "Became law", keys: ["enacted"] },
+  { title: "Still in play", keys: ["passed", "advancing", "pending"] },
+  { title: "Stopped", keys: ["vetoed", "dead"] },
+];
+const groups = GROUPS.map((g) => ({ ...g, n: g.keys.reduce((s, k) => s + counts[k], 0), bills: sorted.filter((b) => g.keys.includes(bucket(b))) }));
+const label = (k: Bucket) => BUCKETS.find((b) => b.key === k)!.label;
 ---
 <figure class="squares" id="squares" data-src={url("/squares.json")} data-base={url("/bills/")}>
-  <div class="squares-legend" role="group" aria-label="Highlight bills by status">
-    {BUCKETS.map((b) => (
-      <button type="button" data-k={b.key} aria-pressed="false">
-        <i class={`sq ${b.key}`}></i>
-        <span class="lg-n">{fmtNum(counts[b.key])}</span>
-        <span class="lg-l">{b.label}</span>
-      </button>
+  <div class="blocks">
+    {groups.map((g) => (
+      <div class="block" style={`flex: ${Math.max(g.n, 1)} 1 0`}>
+        <div class="block-head">
+          <span class="block-n">{fmtNum(g.n)}</span>
+          <span class="block-t">{g.title}</span>
+        </div>
+        <div class="block-keys">
+          {g.keys.map((k) => (
+            <button type="button" data-k={k} aria-pressed="false" title={BUCKETS.find((b) => b.key === k)!.note}>
+              <i class={`sq ${k}`}></i>{label(k)} <span class="tabular">{fmtNum(counts[k])}</span>
+            </button>
+          ))}
+        </div>
+        <div class="squares-grid" role="img" aria-label={`${g.title}: ${g.keys.map((k) => `${counts[k]} ${label(k).toLowerCase()}`).join(", ")}`}>
+          {g.bills.map((b) => <i class={bucket(b)}></i>)}
+        </div>
+      </div>
     ))}
   </div>
-  <div class="squares-grid" role="img" aria-label={`${fmtNum(all.length)} state AI bills: ${BUCKETS.map((b) => `${counts[b.key]} ${b.label.toLowerCase()}`).join(", ")}.`}>
-    {sorted.map((b) => <i class={bucket(b)}></i>)}
-  </div>
-  <figcaption>Each square is one bill. Point at a square to see it, select it to open it.</figcaption>
+  <figcaption>Each square is one state bill since January 2025. Point at a square to see it, select it to open it, or select a status to pick out those bills.</figcaption>
   <div class="squares-tip" hidden></div>
 </figure>
 <script is:inline>
 (() => {
   const fig = document.getElementById("squares");
   if (!fig) return;
-  const grid = fig.querySelector(".squares-grid"), tip = fig.querySelector(".squares-tip");
-  const cells = Array.from(grid.children);
+  const tip = fig.querySelector(".squares-tip");
+  const cells = Array.from(fig.querySelectorAll(".squares-grid i"));
+  const index = new Map(cells.map((c, i) => [c, i]));
   let data = null, loading = null;
   const load = () => loading || (loading = fetch(fig.dataset.src).then((r) => r.json()).then((d) => (data = d)));
-  grid.addEventListener("pointerover", load, { once: true });
-  grid.addEventListener("pointermove", (e) => {
-    const i = cells.indexOf(e.target);
-    if (i < 0 || !data) { tip.hidden = true; return; }
-    const [, label, title] = data[i];
-    tip.innerHTML = "";
-    const b = document.createElement("b"); b.textContent = label;
-    const s = document.createElement("span"); s.textContent = title;
+  fig.addEventListener("pointerover", load, { once: true });
+  fig.addEventListener("pointermove", (e) => {
+    const i = index.get(e.target);
+    if (i === undefined || !data) { tip.hidden = true; return; }
+    tip.replaceChildren();
+    const b = document.createElement("b"); b.textContent = data[i][1];
+    const s = document.createElement("span"); s.textContent = data[i][2];
     tip.append(b, s);
     const r = fig.getBoundingClientRect();
-    tip.style.left = Math.min(e.clientX - r.left + 14, r.width - 300) + "px";
-    tip.style.top = e.clientY - r.top + 16 + "px";
+    tip.style.left = Math.max(0, Math.min(e.clientX - r.left + 14, r.width - 300)) + "px";
+    tip.style.top = e.clientY - r.top + 18 + "px";
     tip.hidden = false;
   });
-  grid.addEventListener("pointerleave", () => (tip.hidden = true));
-  grid.addEventListener("click", async (e) => {
-    const i = cells.indexOf(e.target);
-    if (i < 0) return;
+  fig.addEventListener("pointerleave", () => (tip.hidden = true));
+  fig.addEventListener("click", async (e) => {
+    const i = index.get(e.target);
+    if (i === undefined) return;
     await load();
-    location.href = fig.dataset.base + data[i][0];
+    location.href = fig.dataset.base + data[i][0] + "/";
   });
-  fig.querySelectorAll(".squares-legend button").forEach((btn) =>
-    btn.addEventListener("click", () => {
-      const on = btn.getAttribute("aria-pressed") !== "true";
-      fig.querySelectorAll(".squares-legend button").forEach((b) => b.setAttribute("aria-pressed", "false"));
-      btn.setAttribute("aria-pressed", String(on));
-      if (on) grid.dataset.focus = btn.dataset.k; else delete grid.dataset.focus;
-    })
-  );
+  const buttons = fig.querySelectorAll(".block-keys button");
+  buttons.forEach((btn) => btn.addEventListener("click", () => {
+    const on = btn.getAttribute("aria-pressed") !== "true";
+    buttons.forEach((b) => b.setAttribute("aria-pressed", "false"));
+    btn.setAttribute("aria-pressed", String(on));
+    if (on) fig.dataset.focus = btn.dataset.k; else delete fig.dataset.focus;
+  }));
 })();
 </script>
