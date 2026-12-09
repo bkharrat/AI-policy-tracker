@@ -285,3 +285,4 @@ details > summary { cursor: pointer; color: var(--ink-2); padding: 10px 0; }
   .t-code { font-size: 0.6rem; }
   .tile { padding: 2px 3px; }
 }
+.small { font-size: 0.85rem; }

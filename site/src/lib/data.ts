@@ -23,6 +23,7 @@ export type Bill = {
   votes: { date: string; chamber: string; motion: string; yes: number; no: number; result: string; url: string | null }[];
   signals: { days_since_action: number; bipartisan_share: number | null; lobbying_filings: number; momentum: number };
   text_url: string | null;
+  lobbying?: { client: string; registrant: string; period: string; url: string }[];
   has_text?: boolean;
   flags?: string[];
   sources: { name: string; url: string; retrieved_at: string }[];
@@ -49,6 +50,27 @@ export function bills(): Bill[] {
 export const stateBills = () => bills().filter((b) => b.jurisdiction.level === "state");
 export const federalBills = () => bills().filter((b) => b.jurisdiction.level === "federal");
 export const actions = () => readJSON<Action[]>("actions.json", []);
+export type LobbyEntry = { client: string; registrant: string; period: string; url: string; amount: number | null; filing_uuid: string };
+export type Lobbying = {
+  retrieved_at: string; complete: boolean; disclaimer: string;
+  by_bill: Record<string, LobbyEntry[]>;
+  ai_general: (LobbyEntry & { snippet: string })[];
+  by_client: Record<string, { filings: number; periods: string[]; bills: string[] }>;
+};
+export const lobbying = () => readJSON<Lobbying | null>("lobbying.json", null);
+
+/** Organizations that lobbied Congress on AI: named an AI bill we track, or described AI work. */
+export function aiLobbyists(limit = 15) {
+  const l = lobbying();
+  if (!l) return [];
+  const name: Record<string, string> = {};
+  for (const e of [...Object.values(l.by_bill).flat(), ...l.ai_general]) name[e.client.toUpperCase()] ??= e.client;
+  return Object.entries(l.by_client)
+    .map(([k, v]) => ({ client: name[k] ?? k, filings: v.filings, bills: v.bills.length, latest: v.periods[0] }))
+    .sort((a, b) => b.filings - a.filings || b.bills - a.bills)
+    .slice(0, limit);
+}
+
 export const summary = () => readJSON<Record<string, number | string | boolean>>("summary.json", {});
 
 export const STAGE_LABEL: Record<Stage, string> = {

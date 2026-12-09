@@ -1,11 +1,13 @@
 ---
 import Layout from "../components/Layout.astro";
 import BillRow from "../components/BillRow.astro";
-import { federalBills, actions, byImportance, fmtDate, plural } from "../lib/data";
+import { federalBills, actions, byImportance, fmtDate, plural, lobbying, aiLobbyists, fmtNum } from "../lib/data";
 const fed = federalBills().sort(byImportance);
 const acts = actions();
 const eos = acts.filter((a) => a.type === "Presidential Document");
 const rules = acts.filter((a) => a.type !== "Presidential Document");
+const lob = lobbying();
+const top = aiLobbyists(20);
 ---
 <Layout title="Federal" description="AI bills in Congress and federal executive actions on AI.">
   <header class="page-head"><h1>Federal</h1><p class="lede">{plural(fed.length, "AI bill")} in the 119th Congress, which ends January 3, 2027, and {plural(acts.length, "executive action")} published in the Federal Register since January 2025.</p></header>
@@ -13,6 +15,15 @@ const rules = acts.filter((a) => a.type !== "Presidential Document");
     <ol class="ledger">{eos.map((a) => <li><time datetime={a.published}>{fmtDate(a.published)}</time><a href={a.url}>{a.title}</a></li>)}</ol>
   </section>
   <section class="section"><h2>Bills in Congress<span class="count">{fed.length}</span></h2><ul class="rows">{fed.map((b) => <BillRow bill={b} />)}</ul></section>
+  {lob && top.length > 0 && (
+    <section class="section"><h2>Who is lobbying Congress on AI</h2>
+      <p class="quiet">Organizations whose federal lobbying reports name an AI bill tracked here or describe lobbying on AI, ranked by number of reports since January 2025{lob.complete ? "" : ". Older 2025 reports are still being read in, so counts will rise"}. From the Senate's Lobbying Disclosure Act database, retrieved {fmtDate(lob.retrieved_at.slice(0, 10))}.</p>
+      <table class="table"><thead><tr><th>Organization</th><th class="num">Reports</th><th class="num">AI bills named</th><th>Latest quarter</th></tr></thead>
+        <tbody>{top.map((c) => <tr><td>{c.client}</td><td class="num">{fmtNum(c.filings)}</td><td class="num">{c.bills}</td><td class="tabular">{c.latest}</td></tr>)}</tbody>
+      </table>
+      <p class="quiet small">{lob.disclaimer}</p>
+    </section>
+  )}
   <section class="section"><h2>Agency rules and notices<span class="count">{rules.length}</span></h2>
     <ol class="ledger">{rules.map((a) => <li><time datetime={a.published}>{fmtDate(a.published)}</time><a href={a.url}>{a.title}</a><span class="stage">{a.type}{a.agencies?.[0] ? `, ${a.agencies[0]}` : ""}{a.comments_count ? `, ${a.comments_count} public comments` : ""}</span></li>)}</ol>
   </section>

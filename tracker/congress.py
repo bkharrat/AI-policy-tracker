@@ -9,6 +9,7 @@ Usage: CONGRESS_API_KEY=... python -m tracker.congress
 """
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
@@ -171,7 +172,7 @@ def build(c: Client, item: dict, previous: dict | None, today: date) -> tuple[di
     btype, num = item["type"].upper(), str(item["number"])
     b = fetch_bundle(c, item)
     detail, summaries, text = b["detail"], b["summaries"], b["text"]
-    crs = re.sub(r"<[^>]+>", " ", sorted(summaries, key=lambda s: s.get("updateDate") or "")[-1]["text"]).strip() if summaries else None
+    crs = html.unescape(re.sub(r"<[^>]+>", " ", sorted(summaries, key=lambda s: s.get("updateDate") or "")[-1]["text"])).strip() if summaries else None
     decision = classify(detail.get("title") or item.get("title"), crs, text, "resolution" if btype in EXCLUDED_TYPES else None)
     if decision.tier not in (1, 2):
         return None, decision.tier, decision.reason

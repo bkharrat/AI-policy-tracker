@@ -1,7 +1,7 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
-import { bills, url, fmtDate, TOPICS, STAGE_LABEL, type Bill } from "../../lib/data";
+import { bills, url, fmtDate, TOPICS, STAGE_LABEL, lobbying, type Bill } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
@@ -23,6 +23,12 @@ const summaryHeading = { crs: "Summary from the Congressional Research Service",
 const issue = `https://github.com/bkharrat/AI-policy-tracker/issues/new?title=${encodeURIComponent(`Correction: ${bill.id}`)}&body=${encodeURIComponent(`Bill: ${bill.jurisdiction.code} ${bill.identifier}\nPage: https://bkharrat.github.io/AI-policy-tracker/bills/${bill.id}/\n\nWhat's wrong:\n`)}`;
 const primary = bill.sponsors.filter((s) => s.role === "primary");
 const co = bill.sponsors.filter((s) => s.role === "cosponsor");
+const lob = bill.lobbying ?? [];
+// Official summaries sometimes carry HTML entities; sponsor names from Congress already include party.
+const decode = (s: string) => s.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
+const who = (s: { name: string; party: string | null }) => (s.party && !/\[[A-Z]+-/.test(s.name) ? `${s.name} (${s.party})` : s.name);
+const lobOrgs = new Set(lob.map((l) => l.client.toUpperCase())).size;
+const lobData = bill.jurisdiction.level === "federal" ? lobbying() : null;
 ---
 <Layout title={`${bill.jurisdiction.code} ${bill.identifier}: ${bill.title}`} description={`${STAGE_LABEL[bill.stage]}. ${bill.title}`}>
   <header class="page-head">
@@ -49,14 +55,30 @@ const co = bill.sponsors.filter((s) => s.role === "cosponsor");
   </dl>
 
   {bill.summary.text && (
-    <section class="section"><h2>{summaryHeading}</h2><p class="summary-text">{bill.summary.text}</p></section>
+    <section class="section"><h2>{summaryHeading}</h2><p class="summary-text">{decode(bill.summary.text)}</p></section>
   )}
 
   {bill.sponsors.length > 0 && (
     <section class="section">
       <h2>Sponsors</h2>
-      <p>{primary.map((s) => `${s.name}${s.party ? ` (${s.party})` : ""}`).join(", ")}</p>
-      {co.length > 0 && <p class="quiet">Cosponsors: {co.slice(0, 20).map((s) => `${s.name}${s.party ? ` (${s.party})` : ""}`).join(", ")}{co.length > 20 ? `, and ${co.length - 20} more` : ""}.</p>}
+      <p>{primary.map(who).join(", ")}</p>
+      {co.length > 0 && <p class="quiet">Cosponsors: {co.slice(0, 20).map(who).join(", ")}{co.length > 20 ? `, and ${co.length - 20} more` : ""}.</p>}
+    </section>
+  )}
+
+  {bill.jurisdiction.level === "federal" && lobData && (
+    <section class="section">
+      <h2>Who lobbied on it</h2>
+      {lob.length > 0 ? (
+        <>
+          <p class="quiet">{lobOrgs === 1 ? "One organization" : `${lobOrgs} organizations`} named this bill in federal lobbying reports. Each row is one quarterly report; the client is who paid, the firm is who lobbied for them.</p>
+          <table class="table"><thead><tr><th>Client</th><th>Lobbying firm</th><th>Quarter</th><th></th></tr></thead>
+            <tbody>{lob.map((l) => <tr><td>{l.client}</td><td>{l.registrant === l.client ? "In-house" : l.registrant}</td><td class="tabular">{l.period}</td><td><a href={l.url}>Report</a></td></tr>)}</tbody>
+          </table>
+        </>
+      ) : (
+        <p class="quiet">No federal lobbying report names this bill{lobData.complete ? "" : " so far (older 2025 reports are still being read in)"}. Reports are filed every quarter under the Lobbying Disclosure Act.</p>
+      )}
     </section>
   )}
 
