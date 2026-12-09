@@ -1,0 +1,100 @@
+{
+ "id": "nc-2025-s-514",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "S514",
+ "title": "Social Media Control in IT Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-25"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-25",
+  "last_action": "2025-04-01",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Re-ref Com On Appropriations/Base Budget",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Bobby Hanig",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-001"
+  },
+  {
+   "name": "Woodson Bradley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-042"
+  },
+  {
+   "name": "Jim Burgin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Paul Lowe",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-032"
+  },
+  {
+   "name": "Norman Sanderson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 617,
+  "bipartisan_share": 0.4,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S514v1.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/S514/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

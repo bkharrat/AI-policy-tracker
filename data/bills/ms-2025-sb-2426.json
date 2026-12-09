@@ -1,0 +1,105 @@
+{
+ "id": "ms-2025-sb-2426",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB2426",
+ "title": "Artificial Intelligence Task Force; create and prescribe responsibilities of.",
+ "summary": {
+  "text": "An Act To Establish The Artificial Intelligence Regulation (air) Task Force; To Provide For The Appointment Of Members Of The Task Force, Including Ex-officio Members; To Specify The Task Force's Purpose And Duties; To Direct The Task Force To Study And Evaluate Artificial Intelligence Applications, Risks And Policy Recommendations; To Require That The Task Force Will Report Its Findings And Any Recommendations To The Legislature Annually; To Authorize Funds And Support For The Task Force's Work; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-11"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-13"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-03-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-20",
+  "last_action": "2025-03-18",
+  "enacted": "2025-03-18",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by Governor",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Bart Williams",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-015"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-11",
+   "chamber": "upper",
+   "motion": "Senate Passed",
+   "yes": 51,
+   "no": 0,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2025/pdf/votes/senate/0360029.pdf"
+  },
+  {
+   "date": "2025-03-10",
+   "chamber": "lower",
+   "motion": "House Passed",
+   "yes": 119,
+   "no": 0,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2025/pdf/votes/house/0630006.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 631,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2025/html/SB/2400-2499/SB2426SG.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/SB2426/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,167 @@
+{
+ "id": "nj-2024-a-5004",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "A5004",
+ "title": "Creates separate crime for items depicting sexual exploitation or abuse of children; concerns computer generated or manipulated sexually explicit images.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-10-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2024-10-28"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-30"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-10-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-10-28",
+  "last_action": "2025-10-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Received in the Senate, Referred to Senate Judiciary Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Luanne Peterpaul",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Christopher Tully",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Andrea Katz",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-008"
+  },
+  {
+   "name": "Sterley Stanley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Jessica Ramirez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Tennille McCoy",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Shanique Speight",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-029"
+  },
+  {
+   "name": "Margie Donlon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Lisa Swain",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-10",
+   "chamber": "lower",
+   "motion": "Assembly Science, Innovation and Technology Committee: Reported with Amendments",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A5004"
+  },
+  {
+   "date": "2025-05-08",
+   "chamber": "lower",
+   "motion": "Assembly Judiciary Committee: Reported with Amendments",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A5004"
+  },
+  {
+   "date": "2025-06-19",
+   "chamber": "lower",
+   "motion": "Assembly Appropriations Committee: Reported with Amendments",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A5004"
+  },
+  {
+   "date": "2025-06-30",
+   "chamber": "lower",
+   "motion": "Assembly Floor: Third Reading - Final Passage",
+   "yes": 80,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A5004"
+  }
+ ],
+ "signals": {
+  "days_since_action": 415,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/A5500/5004_R3.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5004/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

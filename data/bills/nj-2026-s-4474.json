@@ -1,0 +1,80 @@
+{
+ "id": "nj-2026-s-4474",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "S4474",
+ "title": "Establishes safety requirements for artificial intelligence companion operators.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-06-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-06-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-06-18",
+  "last_action": "2026-06-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced in the Senate, Referred to Senate Commerce Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Paul Moriarty",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-004"
+  },
+  {
+   "name": "Angela Mcknight",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-031"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 174,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.103
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/S4500/4474_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S4474/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

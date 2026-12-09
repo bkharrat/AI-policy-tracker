@@ -1,0 +1,245 @@
+{
+ "id": "ca-2025-sb-503",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB503",
+ "title": "Health care services: artificial intelligence.",
+ "summary": {
+  "text": "An act to add Chapter 25.3 (commencing with Section 22758) to Division 8 of the Business and Professions Code, relating to health care services.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-26"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-29"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-08-25"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-09-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-19",
+  "last_action": "2026-09-30",
+  "enacted": "2026-09-30",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State. Chapter 857, Statutes of 2026.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Akilah Weber Pierson",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-039"
+  },
+  {
+   "name": "Mia Bonta",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Isaac Bryan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-055"
+  },
+  {
+   "name": "Sade Elhawary",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Mike Gipson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-065"
+  },
+  {
+   "name": "Corey Jackson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Tina McKinnor",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Rhodesia Ransom",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Laura Richardson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-035"
+  },
+  {
+   "name": "LaShae Sharp-Collins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-079"
+  },
+  {
+   "name": "Lola Smallwood-Cuevas",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-028"
+  },
+  {
+   "name": "Lori Wilson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-09",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Governmental Organization]",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB503"
+  },
+  {
+   "date": "2025-04-29",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB503"
+  },
+  {
+   "date": "2025-05-12",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB503"
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB503"
+  },
+  {
+   "date": "2025-05-29",
+   "chamber": "upper",
+   "motion": "Special Consent SB503 Weber Pierson et al",
+   "yes": 38,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB503"
+  },
+  {
+   "date": "2025-07-08",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Privacy and Consumer Protection]",
+   "yes": 16,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB503"
+  },
+  {
+   "date": "2025-07-16",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB503"
+  },
+  {
+   "date": "2025-08-29",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB503"
+  },
+  {
+   "date": "2026-08-24",
+   "chamber": "lower",
+   "motion": "SB 503 Weber Pierson Senate Third Reading By Wilson",
+   "yes": 70,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB503"
+  },
+  {
+   "date": "2026-08-25",
+   "chamber": "upper",
+   "motion": "Unfinished Business SB503 Weber Pierson et al. Concurrence",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB503"
+  }
+ ],
+ "signals": {
+  "days_since_action": 70,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.806
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB503#90CHP",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/SB503/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

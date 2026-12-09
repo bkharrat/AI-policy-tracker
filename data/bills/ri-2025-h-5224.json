@@ -1,0 +1,90 @@
+{
+ "id": "ri-2025-h-5224",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "H5224",
+ "title": "Provides a civil cause of action for individuals injured by artificial intelligence.",
+ "summary": {
+  "text": "COURTS AND CIVIL PROCEDURE -- PROCEDURE GENERALLY -- CAUSES OF ACTION - Provides a civil cause of action for individuals injured by artificial intelligence.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-29",
+  "last_action": "2025-02-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Committee recommended measure be held for further study",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Lauren Carson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-075"
+  },
+  {
+   "name": "Tina Spears",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036"
+  },
+  {
+   "name": "Megan Cotter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 666,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText25/HouseText25/H5224.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/H5224/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

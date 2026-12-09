@@ -1,0 +1,76 @@
+{
+ "id": "il-2025-hjr-0050",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HJR0050",
+ "title": "PRP & ISBE AI ANALYSIS",
+ "summary": {
+  "text": "Directs the Professional Review Panel (PRP) and the Illinois State Board of Education (ISBE) to conduct the analysis and financial modeling required to evaluate the current, likely, and potential impacts of artificial intelligence and related technologies on the cost factors within the evidence-based funding model. Directs PRP and the ISBE to submit their findings in a written report to the General Assembly and Governor by December 31, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-07-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-14",
+  "last_action": "2026-07-01",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 19(b) / Re-referred to Rules Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Laura Faver Dias",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-062"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 161,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206441&DocName=10400HJ0050&DocNum=50&DocTypeID=HJR&LegID=165093&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HJR0050/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

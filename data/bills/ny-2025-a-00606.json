@@ -1,0 +1,137 @@
+{
+ "id": "ny-2025-a-00606",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A00606",
+ "title": "Requires advertisements to disclose the use of a synthetic performer; imposes a $1,000 civil penalty for a first violation and a $5,000 penalty for any subsequent violation.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-08",
+  "last_action": "2026-01-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "enacting clause stricken",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Linda Rosenthal",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-067"
+  },
+  {
+   "name": "Deborah Glick",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Dana Levenberg",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Maryjane Shimsky",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Jo Simon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "John Zaccaro",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-080"
+  },
+  {
+   "name": "Angelo Santabarbara",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-111"
+  },
+  {
+   "name": "Harry Bronson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-138"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-28",
+   "chamber": "lower",
+   "motion": "Assembly Consumer Affairs And Protection Committee: Favorable refer to committee Codes",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A00606&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  },
+  {
+   "date": "2025-05-06",
+   "chamber": "lower",
+   "motion": "Assembly Codes Committee: Favorable",
+   "yes": 22,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A00606&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC2"
+  }
+ ],
+ "signals": {
+  "days_since_action": 331,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A00606&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A00606B",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A00606/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

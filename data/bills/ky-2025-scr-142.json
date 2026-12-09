@@ -1,0 +1,78 @@
+{
+ "id": "ky-2025-scr-142",
+ "jurisdiction": {
+  "code": "KY",
+  "name": "Kentucky",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SCR142",
+ "title": "A CONCURRENT RESOLUTION directing the establishment of the Commonwealth Artificial Intelligence Consortium Task Force.",
+ "summary": {
+  "text": "Establish the Commonwealth Artificial Intelligence Consortium Task Force to design the needs, collect data, develop artificial intelligence solutions, foster innovation and competitiveness, promote artificial intelligence literacy, and ensure trusted artificial intelligence development and governance; establish task force membership; require the task force to meet as needed; require the task force to submit its findings and recommendations to the Legislative Research Commission by November 21, 2025.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-06",
+  "last_action": "2025-03-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "to Senate Floor",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Amanda Mays Bledsoe",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-012"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 638,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://apps.legislature.ky.gov/recorddocuments/bill/25RS/scr142/orig_bill.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/KY/bill/SCR142/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,84 @@
+{
+ "id": "tx-2025-hb-1092",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB1092",
+ "title": "Relating to the unlawful production or distribution of sexually explicit images or videos using deep fake technology; increasing a criminal penalty.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-11-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-11-12",
+  "last_action": "2025-03-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred directly to subcommittee by chair",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Matthew Shaheen",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-066"
+  },
+  {
+   "name": "Claudia Ordaz Perez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-079"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 624,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB01092I.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB1092/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

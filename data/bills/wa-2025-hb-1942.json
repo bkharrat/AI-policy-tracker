@@ -1,0 +1,99 @@
+{
+ "id": "wa-2025-hb-1942",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB1942",
+ "title": "Promoting the economic development of innovative uses of artificial intelligence.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-11"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-11"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-11",
+  "last_action": "2026-01-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "By resolution, reintroduced and retained in present status.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Michael Keaton",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-025A"
+  },
+  {
+   "name": "Stephanie Barnard",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-008A"
+  },
+  {
+   "name": "Osman Salahuddin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-048A"
+  },
+  {
+   "name": "Mike Volz",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-006A"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 331,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/1942.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/HB1942/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

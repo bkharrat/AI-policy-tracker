@@ -1,0 +1,86 @@
+{
+ "id": "nm-2026-hb-22",
+ "jurisdiction": {
+  "code": "NM",
+  "name": "New Mexico",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB22",
+ "title": "Distribution Of Sensitive And Deepfake Images",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-20",
+  "last_action": "2026-01-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Action Postponed Indefinitely",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Christine Chandler",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-043"
+  },
+  {
+   "name": "Michelle Paulene Abeyta",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-069"
+  },
+  {
+   "name": "Cynthia Borrego",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 322,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/house/HB0022.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NM/bill/HB22/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,348 @@
+{
+ "id": "wv-2025-hcr-99",
+ "jurisdiction": {
+  "code": "WV",
+  "name": "West Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HCR99",
+ "title": "Resolution to study policies aimed at preventing financial fraud and scams",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-04-09"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-09"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-04-09",
+  "last_action": "2025-04-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "To House Rules",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "David Kelly",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-008"
+  },
+  {
+   "name": "James Akers",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-055"
+  },
+  {
+   "name": "Michael Amos",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Chris Anders",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-097"
+  },
+  {
+   "name": "Trenton Barnhart",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Jeff Campbell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-046"
+  },
+  {
+   "name": "David Cannon",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-089"
+  },
+  {
+   "name": "Denny Canterbury",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Roy Cooper",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Vernon Criss",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Mike DeVault",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-074"
+  },
+  {
+   "name": "Lori Dittman",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-063"
+  },
+  {
+   "name": "Sarah Drennan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Jeff Eldridge",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Joe Ellington",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Bob Fehrenbacher",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Dana Ferrell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Marty Gearheart",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Walter Hall",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-058"
+  },
+  {
+   "name": "Michael Hite",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Chuck Horst",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "John Paul Hott",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-085"
+  },
+  {
+   "name": "Tresa Howell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Dean Jeffries",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Roland Jennings",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-084"
+  },
+  {
+   "name": "Laura Kimble",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-071"
+  },
+  {
+   "name": "Jonathan Kyle",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Tristan Leavitt",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-053"
+  },
+  {
+   "name": "Phil Mallow",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-075"
+  },
+  {
+   "name": "Jordan Maynor",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-041"
+  },
+  {
+   "name": "Margitta Mazzocchi",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Pat McGeehan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-001"
+  },
+  {
+   "name": "Erica Moore",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Joe Parsons",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Mickey Petitto",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Chris Phillips",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-068"
+  },
+  {
+   "name": "Jonathan Pinson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Bill Ridenour",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-100"
+  },
+  {
+   "name": "Clay Riley",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-072"
+  },
+  {
+   "name": "Matthew Rohrbach",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Andy Shamblin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-059"
+  },
+  {
+   "name": "Charles Sheedy",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Doug Smith",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Joseph Statler",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-077"
+  },
+  {
+   "name": "Adam Vance",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Evan Worrell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-023"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 609,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hcr99%20intr.htm&yr=2025&sesstype=RS&i=99&houseorig=H&billtype=CR",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WV/bill/HCR99/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

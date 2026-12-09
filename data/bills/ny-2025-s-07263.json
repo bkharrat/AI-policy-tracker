@@ -1,0 +1,96 @@
+{
+ "id": "ny-2025-s-07263",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S07263",
+ "title": "Imposes liability for damages caused by a chatbot impersonating certain licensed professionals.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-04-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-06-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-04-07",
+  "last_action": "2026-06-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "COMMITTED TO RULES",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Kristen Gonzalez",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-059"
+  },
+  {
+   "name": "Michelle Hinchey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-041"
+  },
+  {
+   "name": "John Liu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Julia Salazar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 187,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S07263&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S07263A",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S07263/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

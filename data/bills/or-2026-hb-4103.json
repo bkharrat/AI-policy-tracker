@@ -1,0 +1,126 @@
+{
+ "id": "or-2026-hb-4103",
+ "jurisdiction": {
+  "code": "OR",
+  "name": "Oregon",
+  "level": "state"
+ },
+ "session": "2026 Legislative Measures",
+ "identifier": "HB4103",
+ "title": "Relating to artificial intelligence.",
+ "summary": {
+  "text": "The Act makes a commission on AI to look at the state's use of AI. The Act also tells DAS to hire a person to make a privacy, data protection and AI plan for the state. (Flesch Readability Score: 80.4). [Digest: The Act makes a commission on AI to be a central resource on using AI in this state. The Act also tells DAS to hire a Chief Artificial Intelligence Officer. (Flesch Readability Score: 67.5).] Establishes the Senator Aaron Woods Commission on Artificial Intelligence within the office of Enterprise Information Services. [Establishes the commission's purpose to serve as a central resource to monitor the use of artificial intelligence technologies and systems in this state and report on long-term policy implications.] Directs the commission to identify and report on long-term policy implications in the use of artificial intelligence technologies by the state. Directs the commission to [provide] submit an annual report to the Legislative Assembly. Allows the commission to make recommendations for legislation, regulations or policy to the Legislative Assembly. Directs the Oregon Department of Administrative Services to hire [a Chief Artificial Intelligence Officer to assist the commission in carrying out the commission's duties.] an individual responsible for developing the state's strategic vision related to privacy, data protection and artificial intelligence. Allows the department to charge a state [or local agency or public body] agency, officer, board or commission for [the commission's] services provided by the department or the Senator Aaron Woods Commission on Artificial Intelligence.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-02",
+  "last_action": "2026-03-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "In committee upon adjournment.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Sue Rieke Smith",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-026"
+  },
+  {
+   "name": "Lisa Reynolds",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-017"
+  },
+  {
+   "name": "Daniel Nguyen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Tom Andersen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-019"
+  },
+  {
+   "name": "Ben Bowman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Bobby Levy",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-058"
+  },
+  {
+   "name": "Janeen Sollman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-20",
+   "chamber": "lower",
+   "motion": "House Committee Do pass with amendments and be referred to Ways and Means by prior reference. (Printed A-Eng.)",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2026R1/CommitteeReports/MajorityReport/40259"
+  }
+ ],
+ "signals": {
+  "days_since_action": 278,
+  "bipartisan_share": 0.143,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/HB4103/A-Engrossed",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-06"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OR/bill/HB4103/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

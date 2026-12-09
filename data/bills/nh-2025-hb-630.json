@@ -1,0 +1,133 @@
+{
+ "id": "nh-2025-hb-630",
+ "jurisdiction": {
+  "code": "NH",
+  "name": "New Hampshire",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB630",
+ "title": "Preventing the dissemination of deepfake materials of political candidates before an election.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-16",
+  "last_action": "2025-03-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Inexpedient to Legislate: Motion Adopted Regular Calendar 201-169 03/20/2025 House Journal  9 P. 45",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Thomas Cormen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-15-GRA"
+  },
+  {
+   "name": "Connie Lane",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-16-MER"
+  },
+  {
+   "name": "Zoe Manos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-12-ROC"
+  },
+  {
+   "name": "Kat McGhee",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-35-HIL"
+  },
+  {
+   "name": "Dan McGuire",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-14-MER"
+  },
+  {
+   "name": "Chris Muns",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-29-ROC"
+  },
+  {
+   "name": "David Preece",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-17-HIL"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-20",
+   "chamber": "lower",
+   "motion": "ITL",
+   "yes": 201,
+   "no": 169,
+   "result": "pass",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/Roll_Calls/billstatus_rcdetails.aspx?vs=83&sy=2025&lb=H&eb=HB0630&sortoption=&txtsessionyear=2025&txtbillnumber=HB630&ddlsponsors=&lsr=638"
+  },
+  {
+   "date": "2025-03-20",
+   "chamber": "lower",
+   "motion": "ITL",
+   "yes": 201,
+   "no": 169,
+   "result": "pass",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/Roll_Calls/billstatus_rcdetails.aspx?vs=83&sy=2025&lb=H&eb=HB0630&sortoption=&txtsessionyear=2025&txtbillnumber=HB630&ddlsponsors=&lsr=0638"
+  }
+ ],
+ "signals": {
+  "days_since_action": 629,
+  "bipartisan_share": 0.143,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2025&id=645&txtFormat=html",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NH/bill/HB630/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

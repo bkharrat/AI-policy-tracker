@@ -1,0 +1,106 @@
+{
+ "id": "hi-2026-scr-184",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SCR184",
+ "title": "Requesting The Hawaii Civil Rights Commission To Examine The Applicability Of Existing State Anti-discrimination Laws To Algorithmic And Automated Decision Systems.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_both",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-19"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-09"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-16",
+  "last_action": "2026-05-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Certified copies of resolutions sent, 05-12-26.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Karl Rhoads",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-013"
+  },
+  {
+   "name": "Stanley Chang",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Tim Richards",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-004"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-02",
+   "chamber": "upper",
+   "motion": "Senate Judiciary: Passed, Unamended",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=184&year=2026"
+  }
+ ],
+ "signals": {
+  "days_since_action": 211,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.4
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SCR184_.HTM",
+ "has_text": true,
+ "flags": [
+  "enactment pending second-source confirmation"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/SCR184/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

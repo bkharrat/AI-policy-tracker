@@ -1,0 +1,215 @@
+{
+ "id": "ca-2025-ab-1331",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB1331",
+ "title": "Workplace surveillance.",
+ "summary": {
+  "text": "An act to add Part 5.8 (commencing with Section 1560) to Division 2 of the Labor Code, relating to employment.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-28"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-05"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-08-31"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-09-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-21",
+  "last_action": "2026-09-30",
+  "enacted": "2026-09-30",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State - Chapter 851, Statutes of 2026.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sade Elhawary",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-057"
+  },
+  {
+   "name": "Josh Becker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Isaac Bryan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-055"
+  },
+  {
+   "name": "Dave Cortese",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Mark Gonzalez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Jerry McNerney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Chris Ward",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-078"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-02",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1331"
+  },
+  {
+   "date": "2025-04-22",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Judiciary]",
+   "yes": 10,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1331"
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "lower",
+   "motion": "Do pass as amended",
+   "yes": 11,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1331"
+  },
+  {
+   "date": "2025-06-05",
+   "chamber": "lower",
+   "motion": "AB 1331 Elhawary Assembly Third Reading",
+   "yes": 55,
+   "no": 15,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1331"
+  },
+  {
+   "date": "2025-06-25",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Judiciary]",
+   "yes": 4,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1331"
+  },
+  {
+   "date": "2025-07-15",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+   "yes": 9,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1331"
+  },
+  {
+   "date": "2025-08-18",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1331"
+  },
+  {
+   "date": "2025-08-29",
+   "chamber": "upper",
+   "motion": "Do pass as amended",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1331"
+  },
+  {
+   "date": "2026-08-31",
+   "chamber": "upper",
+   "motion": "Assembly 3rd Reading AB1331 Elhawary et al. By Durazo",
+   "yes": 29,
+   "no": 5,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1331"
+  },
+  {
+   "date": "2026-08-31",
+   "chamber": "lower",
+   "motion": "AB 1331 Elhawary Concurrence in Senate Amendments",
+   "yes": 61,
+   "no": 7,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1331"
+  }
+ ],
+ "signals": {
+  "days_since_action": 70,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.806
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1331#88CHP",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB1331/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

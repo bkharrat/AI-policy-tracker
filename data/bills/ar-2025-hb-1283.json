@@ -1,0 +1,106 @@
+{
+ "id": "ar-2025-hb-1283",
+ "jurisdiction": {
+  "code": "AR",
+  "name": "Arkansas",
+  "level": "state"
+ },
+ "session": "95th General Assembly (2025 Regular)",
+ "identifier": "HB1283",
+ "title": "To Require The Division Of Elementary And Secondary Education To Include Digital Media Standards In Kindergarten Through Grade Twelve Library Media Standards.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-28"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-28",
+  "last_action": "2025-05-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Senate Committee at Sine Die adjournment.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Julie Mayberry",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-092"
+  },
+  {
+   "name": "Jane English",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-013"
+  },
+  {
+   "name": "Stephen Meeks",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-042"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-07",
+   "chamber": "lower",
+   "motion": "Third Reading",
+   "yes": 65,
+   "no": 15,
+   "result": "pass",
+   "url": "https://arkleg.state.ar.us/Bills/Votes?id=HB1283&rcs=988&chamber=House&ddBienniumSession=2025%2F2025R"
+  }
+ ],
+ "signals": {
+  "days_since_action": 583,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2025R%2FPublic%2FHB1283.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-05-05"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AR/bill/HB1283/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

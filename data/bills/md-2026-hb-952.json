@@ -1,0 +1,202 @@
+{
+ "id": "md-2026-hb-952",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB952",
+ "title": "Consumer Protection - Companion Chatbots - Regulation",
+ "summary": {
+  "text": "Requiring certain operators of companion chatbots to establish, maintain, and publish certain protocols and provide certain information to users of the companion chatbot; requiring operators to establish enhanced measures for minor users of companion chatbots; limiting the amount and type of data an operator may collect; requiring an operator to establish and maintain a complaint system; requiring the Office of Suicide Prevention to annually publish certain data compiled from operators; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-05",
+  "last_action": "2026-03-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 3/26 at 1:00 p.m.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jason Buckel",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-001"
+  },
+  {
+   "name": "Lily Qi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Christopher Adams",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Marlon Amprey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Steven Arentz",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-036"
+  },
+  {
+   "name": "Harry Bhandari",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Adrian Boafo",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Lorig Charkoudian",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Diana Fennell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Seth Howard",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Steve Johnson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Jesse Pippy",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Andrew Pruski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Pamela Queen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Denise Roberts",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Mike Rogers",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "April Rose",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Veronica Turner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Kriselda Valderrama",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "William Wivell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-002"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-21",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 123,
+   "no": 4,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/0722.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 261,
+  "bipartisan_share": 0.35,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0952t.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB952/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

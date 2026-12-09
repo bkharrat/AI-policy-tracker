@@ -1,0 +1,164 @@
+{
+ "id": "il-2025-sb-3502",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB3502",
+ "title": "AI PRODUCT LIABILITY ACT",
+ "summary": {
+  "text": "Creates the Artificial Intelligence Design Requirements Act. Sets forth provisions concerning product liability actions brought against a developer of an artificial intelligence system for defective design, failure to contain adequate instructions or warnings, and failure to conform to an express warranty. Provides that a deployer of an artificial intelligence system shall be deemed to be liable as a developer for harm caused by a product if: (1) the deployer makes material and substantial change to the product or (2) the deployer intentionally misuses the product contrary to the express warranty and that use was the proximate cause of harm to the plaintiff. Sets forth provisions concerning applicability and enforcement.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-05",
+  "last_action": "2026-05-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 3-9(a) / Re-referred to Assignments",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Rachel Ventura",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-043"
+  },
+  {
+   "name": "Mary Edly-Allen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Christopher Belt",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-057"
+  },
+  {
+   "name": "Michael Halpin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-036"
+  },
+  {
+   "name": "Mike Simmons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-007"
+  },
+  {
+   "name": "Karina Villa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "Graciela Guzman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Emil Jones",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "David Koehler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-046"
+  },
+  {
+   "name": "Mattie Hunter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Lakesia Collins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Celina Villanueva",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Mark Walker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Mike Porfirio",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Willie Preston",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 201,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207853&DocName=10400SB3502&DocNum=3502&DocTypeID=SB&LegID=166507&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB3502/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

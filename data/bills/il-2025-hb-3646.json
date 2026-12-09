@@ -1,0 +1,119 @@
+{
+ "id": "il-2025-hb-3646",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB3646",
+ "title": "DOIT-AI TASK FORCE",
+ "summary": {
+  "text": "Amends the Department of Innovation and Technology Act. Provides that the Generative AI and Natural Language Processing Task Force may hold public meetings in a hybrid format, with both virtual and in-person options to attend, as frequently as necessary to carry out its duties and shall convene and meet at the call of the co-chairpersons. Provides that the Task Force shall file periodic reports with the Governor and the General Assembly covering the Task Force's investigation into generative artificial intelligence software and natural language processing software and the Task Force's responsibilities.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-11"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-07",
+  "last_action": "2025-06-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 3-9(a) / Re-referred to Assignments",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Norma Hernandez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-077"
+  },
+  {
+   "name": "Abdelnasser Rashid",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Hoan Huynh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Robert Peters",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-013"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-11",
+   "chamber": "lower",
+   "motion": "Third Reading in House",
+   "yes": 111,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400HB3646_04112025_006000T.pdf"
+  },
+  {
+   "date": "2025-03-20",
+   "chamber": "lower",
+   "motion": "House Cybersecurity, Data Analytics, &amp; IT Committee",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB3646_42872.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 555,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202184&DocName=10400HB3646eng&DocNum=3646&DocTypeID=HB&LegID=162396&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB3646/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,84 @@
+{
+ "id": "mn-2025-sf-4576",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "SF4576",
+ "title": "Notice and a transitional employment period required for employees displaced by artificial intelligence, and penalties imposed",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-18"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-18",
+  "last_action": "2026-04-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Comm report: To pass as amended and re-refer to State and Local Government",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Erin Maye Quade",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-056"
+  },
+  {
+   "name": "Jen McEwen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-008"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 246,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4576/versions/1/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/SF4576/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

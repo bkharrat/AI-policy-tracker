@@ -1,0 +1,107 @@
+{
+ "id": "wy-2026-hb-0091",
+ "jurisdiction": {
+  "code": "WY",
+  "name": "Wyoming",
+  "level": "state"
+ },
+ "session": "2026 Budget Session",
+ "identifier": "HB0091",
+ "title": "Ban on government social scoring with AI.",
+ "summary": {
+  "text": "AN ACT relating to administration of the government; prohibiting government entities from using artificial intelligence to calculate and assign social scores; prohibiting government entities from using artificial intelligence to identify persons using biometric data or gathering of images; providing exceptions; providing definitions; and providing for an effective date.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-03",
+  "last_action": "2026-02-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "COW:H Did not consider for COW",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Mike Yin",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-016"
+  },
+  {
+   "name": "Karlee Provenza",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045"
+  },
+  {
+   "name": "Chris Rothfuss",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-10",
+   "chamber": "lower",
+   "motion": "Introduced and Referred to H01 - Judiciary 44-17-1-0-0",
+   "yes": 44,
+   "no": 17,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2026/HB0091#5104"
+  },
+  {
+   "date": "2026-02-19",
+   "chamber": "lower",
+   "motion": "H01 - Judiciary:Recommend Amend and Do Pass 7-1-1-0-0",
+   "yes": 7,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2026/HB0091#-181"
+  }
+ ],
+ "signals": {
+  "days_since_action": 289,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.wyoleg.gov/2026/Introduced/HB0091.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-02-23"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WY/bill/HB0091/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

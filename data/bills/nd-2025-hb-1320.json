@@ -1,0 +1,152 @@
+{
+ "id": "nd-2025-hb-1320",
+ "jurisdiction": {
+  "code": "ND",
+  "name": "North Dakota",
+  "level": "state"
+ },
+ "session": "69th Legislative Assembly",
+ "identifier": "HB1320",
+ "title": "Prohibiting deepfake videos and images; and to provide a penalty.",
+ "summary": {
+  "text": "A BILL for an Act to create and enact a new section to chapter 12.1-31 of the North Dakota Century Code, relating to prohibiting deepfake videos and images; and to provide a penalty.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-13",
+  "last_action": "2025-01-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Second reading, failed to pass, yeas 17 nays 69",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Josh Christy",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-027"
+  },
+  {
+   "name": "Liz Conmy",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "James Kasper",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Ben Koppelman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-016"
+  },
+  {
+   "name": "Scott Louser",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-005"
+  },
+  {
+   "name": "Alisa Mitskog",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-025"
+  },
+  {
+   "name": "Brandy Pyle",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-022"
+  },
+  {
+   "name": "Bernie Satrom",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-012"
+  },
+  {
+   "name": "Austen Schauer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Keith Boehm",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-033"
+  },
+  {
+   "name": "Jeffery Magrum",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-008"
+  },
+  {
+   "name": "Janne Myrdal",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-21",
+   "chamber": "lower",
+   "motion": "House Second reading",
+   "yes": 17,
+   "no": 69,
+   "result": "fail",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/hr-dailyjnl-09.pdf#Page330"
+  }
+ ],
+ "signals": {
+  "days_since_action": 687,
+  "bipartisan_share": 0.167,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://ndlegis.gov/assembly/69-2025/regular/documents/25-0912-01000.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ND/bill/HB1320/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

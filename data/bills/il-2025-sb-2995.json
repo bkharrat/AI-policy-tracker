@@ -1,0 +1,82 @@
+{
+ "id": "il-2025-sb-2995",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB2995",
+ "title": "CONSUMER FRAUD-AI DISCLOSURE",
+ "summary": {
+  "text": "Amends the Consumer Fraud and Deceptive Business Practices Act. Provides that a person shall not use artificial intelligence while engaging in trade and commerce to communicate with a consumer in a manner that may mislead or deceive a reasonable consumer into believing that the consumer is engaging with a human, unless the consumer is notified in a clear and conspicuous manner that the consumer is not engaging with a human. Provides that a person shall not use artificial intelligence to sell or offer to sell goods or services unless the consumer is notified in a clear and conspicuous manner that artificial intelligence is being used to sell or offer to sell goods or services and the consumer is given an option to request more information regarding the specific use of the artificial intelligence. Provides that a business entity that uses artificial intelligence while engaging in trade and commerce to communicate with a consumer shall give the consumer the option to communicate with a human during the business entity's ordinary business hours. Provides that a violation of the provisions constitutes an unlawful practice within the meaning of the Act.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-29",
+  "last_action": "2026-05-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 3-9(a) / Re-referred to Assignments",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Rachel Ventura",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-043"
+  },
+  {
+   "name": "David Koehler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-046"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 201,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206839&DocName=10400SB2995&DocNum=2995&DocTypeID=SB&LegID=165492&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB2995/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "az-2026-hb-2737",
+ "jurisdiction": {
+  "code": "AZ",
+  "name": "Arizona",
+  "level": "state"
+ },
+ "session": "Fifty-seventh Legislature - Second Regular Session (2026)",
+ "identifier": "HB2737",
+ "title": "Chatbot regulations; personal data; requirements",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-20",
+  "last_action": "2026-01-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House read second time",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Quanta Crews",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-026"
+  },
+  {
+   "name": "Cesar Aguilar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Sarah Liguori",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Christopher Mathis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Mariana Sandoval",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Stephanie Simacek",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Anastasia Travers",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Betty Villegas",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 322,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.azleg.gov/legtext/57leg/2r/bills/hb2737p.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AZ/bill/HB2737/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

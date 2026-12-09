@@ -1,0 +1,88 @@
+{
+ "id": "il-2025-sb-0150",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB0150",
+ "title": "ELEC CD-AI ADVERT DISCLOSURE",
+ "summary": {
+  "text": "Amends the Election Code. Provides that, if a person, committee, or other entity creates, originally publishes, or originally distributes a qualified political advertisement, the qualified political advertisement shall include, in a clear and conspicuous manner, a statement that the qualified political advertisement was generated in whole or substantially by artificial intelligence that satisfies specified requirements. Provides for civil penalties and exceptions to the provision.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-17"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-17",
+  "last_action": "2025-04-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 3-9(a) / Re-referred to Assignments",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Steve Stadelman",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-034"
+  },
+  {
+   "name": "Sally Turner",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-044"
+  },
+  {
+   "name": "Mary Edly-Allen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 607,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197157&DocName=10400SB0150&DocNum=150&DocTypeID=SB&LegID=157367&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB0150/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,155 @@
+{
+ "id": "nh-2026-sb-640",
+ "jurisdiction": {
+  "code": "NH",
+  "name": "New Hampshire",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB640",
+ "title": "Relative to the use of artificial intelligence to provide services requiring a professional license.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-11-25"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-11-25"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-11-25",
+  "last_action": "2026-05-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Inexpedient to Legislate: Motion Adopted Voice Vote 05/14/2026 House Journal  13 P. 24",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Howard Pearl",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-017"
+  },
+  {
+   "name": "Timothy Lang",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "William Gannon",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-023"
+  },
+  {
+   "name": "David Watters",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Kevin Avard",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Cindy Rosenwald",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Tim McGough",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Rebecca Perkins Kwoka",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-021"
+  },
+  {
+   "name": "Keith Murphy",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Daniel Innis",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-007"
+  },
+  {
+   "name": "Regina Birdsell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "Michael Moffett",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-04-MER"
+  },
+  {
+   "name": "Peter Schmidt",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-14-STR"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 209,
+  "bipartisan_share": 0.308,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2026&txtFormat=html&v=SA&id=1277",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NH/bill/SB640/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

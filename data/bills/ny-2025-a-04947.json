@@ -1,0 +1,105 @@
+{
+ "id": "ny-2025-a-04947",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A04947",
+ "title": "Enacts the NY privacy act to require companies to disclose their methods of de-identifying personal information, to place special safeguards around data sharing and to allow consumers to obtain the names of all entities with whom their information is shared.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-10",
+  "last_action": "2026-01-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to consumer affairs and protection",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Linda Rosenthal",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-067"
+  },
+  {
+   "name": "David Weprin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Jo Simon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Jeffrey Dinowitz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-081"
+  },
+  {
+   "name": "Amy Paulin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-088"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 336,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A04947&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A04947",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A04947/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

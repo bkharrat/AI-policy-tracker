@@ -1,0 +1,94 @@
+{
+ "id": "wv-2025-sb-699",
+ "jurisdiction": {
+  "code": "WV",
+  "name": "West Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB699",
+ "title": "Protecting environment and humans from geo-engineering experiments",
+ "summary": {
+  "text": "The purpose of this bill is to protect the environment and humans from geoengineering experiments.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-05",
+  "last_action": "2025-03-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "To Energy, Industry, and Mining",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jack Woodrum",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-010"
+  },
+  {
+   "name": "Darren Thorne",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Patricia Rucker",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Chris Rose",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 644,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb699%20intr.htm&yr=2025&sesstype=RS&i=699",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WV/bill/SB699/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

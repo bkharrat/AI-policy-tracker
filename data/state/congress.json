@@ -11,8 +11,8 @@
 "title": "Resolution Act."
 },
 "us-119-hr-1": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "AI term in official summary and a dense AI section",
+"tier": 2,
 "title": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14."
 },
 "us-119-hr-1000": {
@@ -601,8 +601,8 @@
 "title": "CORE Act of 2025"
 },
 "us-119-hr-2564": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "Protect Victims of Digital Exploitation and Manipulation Act of 2025"
 },
 "us-119-hr-2613": {
@@ -716,8 +716,8 @@
 "title": "Leadership in CET Act"
 },
 "us-119-hr-3562": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "AI term in official summary and a dense AI section",
+"tier": 2,
 "title": "DEFIANCE Act of 2025"
 },
 "us-119-hr-3571": {
@@ -956,7 +956,7 @@
 "title": "U.S.-Taiwan Defense Innovation Partnership Act"
 },
 "us-119-hr-4873": {
-"reason": "AI term in title but the text barely mentions AI",
+"reason": "AI term in title but the text never mentions AI",
 "tier": "review",
 "title": "To codify Executive Order 14319 (relating to preventing woke AI in the Federal Government)."
 },
@@ -1021,8 +1021,8 @@
 "title": "Weather Act Reauthorization Act of 2025"
 },
 "us-119-hr-5090": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "HONOR Act"
 },
 "us-119-hr-5166": {
@@ -1236,8 +1236,8 @@
 "title": "TAKE IT DOWN Act"
 },
 "us-119-hr-6334": {
-"reason": "AI term in title but the text barely mentions AI",
-"tier": "review",
+"reason": "AI term in title, confirmed by the text",
+"tier": 1,
 "title": "Deepfake Liability Act"
 },
 "us-119-hr-6337": {
@@ -1396,8 +1396,8 @@
 "title": "Eliminating Bias in Algorithmic Systems Act of 2026"
 },
 "us-119-hr-7148": {
-"reason": "no core AI terms (weak terms only, or none)",
-"tier": 0,
+"reason": "scattered AI terms only",
+"tier": "review",
 "title": "Consolidated Appropriations Act, 2026"
 },
 "us-119-hr-7151": {
@@ -1626,12 +1626,12 @@
 "title": "Interagency Coordination in Export Controls Act of 2026"
 },
 "us-119-hr-8037": {
-"reason": "AI term in title but the text barely mentions AI",
+"reason": "AI term in title but the text never mentions AI",
 "tier": "review",
 "title": "Protect American AI Act of 2026"
 },
 "us-119-hr-8048": {
-"reason": "AI term in title but the text barely mentions AI",
+"reason": "AI term in title but the text never mentions AI",
 "tier": "review",
 "title": "AI/AN CAPTA"
 },
@@ -1951,8 +1951,8 @@
 "title": "Small Business Technological Advancement Act"
 },
 "us-119-hr-9155": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "CONSENT Act"
 },
 "us-119-hr-9169": {
@@ -2531,8 +2531,8 @@
 "title": "FIGHT China Act of 2025"
 },
 "us-119-s-1071": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "AI term in official summary and a dense AI section",
+"tier": 2,
 "title": "National Defense Authorization Act for Fiscal Year 2026"
 },
 "us-119-s-1085": {
@@ -2601,8 +2601,8 @@
 "title": "Wildfire Prevention Act of 2026"
 },
 "us-119-s-146": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "AI term in official summary and a dense AI section",
+"tier": 2,
 "title": "TAKE IT DOWN Act"
 },
 "us-119-s-1462": {
@@ -2641,8 +2641,8 @@
 "title": "PREVAIL Act"
 },
 "us-119-s-1582": {
-"reason": "no core AI terms (weak terms only, or none)",
-"tier": 0,
+"reason": "scattered AI terms only",
+"tier": "review",
 "title": "GENIUS Act"
 },
 "us-119-s-1602": {
@@ -2716,8 +2716,8 @@
 "title": "Leadership in CET Act"
 },
 "us-119-s-1837": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "AI term in official summary and a dense AI section",
+"tier": 2,
 "title": "DEFIANCE Act of 2025"
 },
 "us-119-s-1871": {
@@ -2736,8 +2736,8 @@
 "title": "Veterans Appeals Efficiency Act of 2025"
 },
 "us-119-s-2": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "AI term in official summary and a dense AI section",
+"tier": 2,
 "title": "Secure America Act"
 },
 "us-119-s-2066": {
@@ -3276,7 +3276,7 @@
 "title": "Research and Oversight of AI in Courts Act of 2026"
 },
 "us-119-s-4179": {
-"reason": "AI term in title but the text barely mentions AI",
+"reason": "AI term in title but the text never mentions AI",
 "tier": "review",
 "title": "AI/AN CAPTA"
 },
@@ -3476,8 +3476,8 @@
 "title": "Ending Double Dealing Act of 2026"
 },
 "us-119-s-4695": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "CONSENT Act"
 },
 "us-119-s-4697": {
@@ -4077,6 +4077,7 @@
 }
 },
 "listed": 20417,
+"rules": "7ec9e07cee50",
 "seen_update": {
 "us-119-hconres-37": "2026-11-12",
 "us-119-hjres-143": "2026-09-08",
@@ -4158,7 +4159,7 @@
 "us-119-hr-11076": "2026-11-24",
 "us-119-hr-11090": "2026-12-07",
 "us-119-hr-1111": "2026-10-16",
-"us-119-hr-11157": "2026-12-07",
+"us-119-hr-11157": "2026-12-09",
 "us-119-hr-11159": "2026-11-25",
 "us-119-hr-11193": "2026-12-04",
 "us-119-hr-11216": "2026-12-08",
@@ -4201,7 +4202,7 @@
 "us-119-hr-2564": "2025-04-06",
 "us-119-hr-2613": "2026-11-17",
 "us-119-hr-2756": "2026-09-19",
-"us-119-hr-2767": "2026-10-14",
+"us-119-hr-2767": "2026-12-09",
 "us-119-hr-2770": "2026-08-17",
 "us-119-hr-2794": "2026-07-22",
 "us-119-hr-2971": "2025-06-24",
@@ -4445,7 +4446,7 @@
 "us-119-hr-8671": "2026-09-29",
 "us-119-hr-8689": "2026-09-19",
 "us-119-hr-8706": "2026-11-18",
-"us-119-hr-8730": "2026-12-05",
+"us-119-hr-8730": "2026-12-09",
 "us-119-hr-8740": "2026-09-19",
 "us-119-hr-8747": "2026-10-05",
 "us-119-hr-8790": "2026-09-19",
@@ -4523,7 +4524,7 @@
 "us-119-hr-9907": "2026-08-06",
 "us-119-hr-9914": "2026-11-25",
 "us-119-hr-9915": "2026-10-28",
-"us-119-hr-9917": "2026-11-11",
+"us-119-hr-9917": "2026-12-09",
 "us-119-hr-9922": "2026-08-14",
 "us-119-hr-9925": "2026-10-02",
 "us-119-hr-993": "2026-07-30",

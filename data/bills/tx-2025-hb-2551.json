@@ -1,0 +1,78 @@
+{
+ "id": "tx-2025-hb-2551",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB2551",
+ "title": "Relating to sexually explicit visual material.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-17"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-06",
+  "last_action": "2025-03-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Criminal Jurisprudence",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Caroline Fairly",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-087"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 632,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB02551I.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB2551/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

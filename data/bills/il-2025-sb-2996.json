@@ -1,0 +1,82 @@
+{
+ "id": "il-2025-sb-2996",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB2996",
+ "title": "ELEC CD-AI ADVERT DISCLOSURE",
+ "summary": {
+  "text": "Amends the Election Code. Provides that, if a person, committee, or other entity creates, originally publishes, or originally distributes a qualified political advertisement, the qualified political advertisement shall include, in a clear and conspicuous manner, a statement that the qualified political advertisement was generated in whole or substantially by artificial intelligence. Provides for exemptions from the requirement and for civil penalties, injunctive relief, attorney's fees, and costs for violations.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-29",
+  "last_action": "2026-05-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate Committee Amendment No. 1 Rule 3-9(a) / Re-referred to Assignments",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Mary Edly-Allen",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "Steve Stadelman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-034"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 201,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206843&DocName=10400SB2996&DocNum=2996&DocTypeID=SB&LegID=165496&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB2996/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

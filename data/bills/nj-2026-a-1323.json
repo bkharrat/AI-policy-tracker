@@ -1,0 +1,113 @@
+{
+ "id": "nj-2026-a-1323",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A1323",
+ "title": "Requires boards of education and boards of trustees to adopt policy on use of surveillance systems with artificial intelligence capabilities.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-03-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Received in the Senate, Referred to Senate Education Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Cody Miller",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-004"
+  },
+  {
+   "name": "Vincent Kearney",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Carmen Morales",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Dan Hutchison",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-004"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-19",
+   "chamber": "lower",
+   "motion": "Assembly Science, Innovation and Technology Committee: Reported with Amendments",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A1323"
+  },
+  {
+   "date": "2026-02-24",
+   "chamber": "lower",
+   "motion": "Assembly Floor: Third Reading - Final Passage",
+   "yes": 78,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A1323"
+  }
+ ],
+ "signals": {
+  "days_since_action": 282,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A1500/1323_R1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A1323/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

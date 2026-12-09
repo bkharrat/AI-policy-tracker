@@ -1,0 +1,160 @@
+{
+ "id": "tn-2025-sb-1346",
+ "jurisdiction": {
+  "code": "TN",
+  "name": "Tennessee",
+  "level": "state"
+ },
+ "session": "114th General Assembly",
+ "identifier": "SB1346",
+ "title": "AN ACT to amend Tennessee Code Annotated, Title 28 and Title 39, Chapter 17, relative to the unauthorized use of deepfake or actual likeness.",
+ "summary": {
+  "text": "As enacted, creates a civil and criminal action for individuals who are the subject of an intimate digital depiction that is intentionally disclosed without the individual's consent under certain circumstances. - Amends TCA Title 28 and Title 39, Chapter 17.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-06"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-15"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-28"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-06",
+  "last_action": "2025-05-15",
+  "enacted": "2025-05-09",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date(s) 07/01/2025",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Jeff Yarbro",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "Ferrell Haile",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "Heidi Campbell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Raumesh Akbari",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-029"
+  },
+  {
+   "name": "Paul Bailey",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Janince Bowling",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Shane Reeves",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Paul Rose",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-032"
+  },
+  {
+   "name": "Dawn White",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-013"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-02",
+   "chamber": "upper",
+   "motion": "SENATE JUDICIARY COMMITTEE: Recommended for passage with amendment/s, refer to Senate Calendar Committee Ayes 8, Nays 0 PNV 0",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1346&ga=114"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "upper",
+   "motion": "FLOOR VOTE: as Amended Third Consideration",
+   "yes": 32,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1346&ga=114"
+  },
+  {
+   "date": "2025-04-21",
+   "chamber": "lower",
+   "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+   "yes": 94,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=SB1346&ga=114"
+  }
+ ],
+ "signals": {
+  "days_since_action": 573,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://publications.tnsosfiles.com/acts/114/pub/pc0466.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TN/bill/SB1346/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

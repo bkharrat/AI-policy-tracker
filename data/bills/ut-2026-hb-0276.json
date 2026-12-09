@@ -1,0 +1,169 @@
+{
+ "id": "ut-2026-hb-0276",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2026 General Session",
+ "identifier": "HB0276",
+ "title": "Artificial Intelligence Modifications",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes",
+  "disclosure-labeling",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-20"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-11"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-16",
+  "last_action": "2026-03-24",
+  "enacted": "2026-03-24",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Governor Signed in Lieutenant Governor's office for filing",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Ariel Defay",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-015"
+  },
+  {
+   "name": "Kirk Cullimore",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-12",
+   "chamber": "lower",
+   "motion": "House Comm - Substitute Recommendation",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=40088"
+  },
+  {
+   "date": "2026-02-12",
+   "chamber": "lower",
+   "motion": "House Comm - Amendment Recommendation",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=40089"
+  },
+  {
+   "date": "2026-02-12",
+   "chamber": "lower",
+   "motion": "House Comm - Favorable Recommendation",
+   "yes": 5,
+   "no": 1,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=40091"
+  },
+  {
+   "date": "2026-02-20",
+   "chamber": "lower",
+   "motion": "House/ passed 3rd reading",
+   "yes": 66,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=660&house=H"
+  },
+  {
+   "date": "2026-02-26",
+   "chamber": "upper",
+   "motion": "Senate Comm - Amendment Recommendation",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=41143"
+  },
+  {
+   "date": "2026-02-26",
+   "chamber": "upper",
+   "motion": "Senate Comm - Favorable Recommendation",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=41144"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "upper",
+   "motion": "Senate/ passed 2nd & 3rd readings/ suspension",
+   "yes": 23,
+   "no": 3,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=1731&house=S"
+  },
+  {
+   "date": "2026-03-05",
+   "chamber": "lower",
+   "motion": "House/ concurs with Senate amendment",
+   "yes": 66,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=1273&house=H"
+  }
+ ],
+ "signals": {
+  "days_since_action": 260,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0276.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/HB0276/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "ny-2025-s-08831",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S08831",
+ "title": "Provides for the use of automated employment decision-making tools and artificial intelligence systems by a county, city, town, village, school district, board of cooperative educational services, county vocational education and extension board, district corporation, the state university of New York, the city university of New York, or community college; amends the effectiveness thereof.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-08"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-02-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-08",
+  "last_action": "2026-02-13",
+  "enacted": "2026-02-13",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "SIGNED CHAP.86",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Kristen Gonzalez",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-059"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-12",
+   "chamber": "upper",
+   "motion": "Senate Rules Committee Vote",
+   "yes": 20,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S8831#SC1"
+  },
+  {
+   "date": "2026-01-21",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 55,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S8831#SF1"
+  },
+  {
+   "date": "2026-01-21",
+   "chamber": "lower",
+   "motion": "Assembly Floor Vote - Final Passage",
+   "yes": 139,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S08831&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AF1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 299,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S08831&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S08831",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S08831/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

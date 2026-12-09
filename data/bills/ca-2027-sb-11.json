@@ -1,0 +1,70 @@
+{
+ "id": "ca-2027-sb-11",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2027-2028 Regular Session",
+ "identifier": "SB11",
+ "title": "Transparency in Frontier Artificial Intelligence Act: frontier artificial intelligence developers: moratorium: research and development tax credits.",
+ "summary": {
+  "text": "An act to add Section 22757.17 to the Business and Professions Code, and to amend Sections 17052.12 and 23609 of the Revenue and Taxation Code, relating to artificial intelligence, and declaring the urgency thereof, to take effect immediately.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title; no text available yet",
+ "topics": [
+  "frontier-models"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-12-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-12-07",
+  "last_action": "2026-12-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced. Read first time. To Com. on RLS. for assignment. To print.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jerry McNerney",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-005"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 2,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.099
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": null,
+ "has_text": false,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/SB11/2027",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

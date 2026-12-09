@@ -1,0 +1,97 @@
+{
+ "id": "nj-2024-s-2025",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "S2025",
+ "title": "Appropriates $56,635,803,000 in State funds and $27,501,993,844 in federal funds for the State budget for fiscal year 2025.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-06-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2024-06-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2024-06-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-06-26",
+  "last_action": "2024-06-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Substituted by A4700",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Paul Sarlo",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-036"
+  },
+  {
+   "name": "Linda Greenstein",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-014"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2024-06-26",
+   "chamber": "upper",
+   "motion": "Senate Budget and Appropriations Committee: Reported Favorably",
+   "yes": 9,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/S2025"
+  }
+ ],
+ "signals": {
+  "days_since_action": 894,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/S2500/2025_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S2025/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

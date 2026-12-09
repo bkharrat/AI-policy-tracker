@@ -1,0 +1,148 @@
+{
+ "id": "nh-2026-hb-1406",
+ "jurisdiction": {
+  "code": "NH",
+  "name": "New Hampshire",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1406",
+ "title": "Relative to health carrier recordkeeping requirements in utilization review, including specifications regarding the use of artificial intelligence.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-12-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-17"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-08-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-04",
+  "last_action": "2026-08-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Hearing: 02/17/2026 01:45 pm GP 159",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Alicia Gregg",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-07-HIL"
+  },
+  {
+   "name": "David Nagel",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-06-BEL"
+  },
+  {
+   "name": "Gaby Grossman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-11-ROC"
+  },
+  {
+   "name": "Jessica LaMontagne",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-17-STR"
+  },
+  {
+   "name": "Mark Pearson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-34-ROC"
+  },
+  {
+   "name": "Trinidad Tellez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-40-HIL"
+  },
+  {
+   "name": "Santosh Salvi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-09-HIL"
+  },
+  {
+   "name": "Sanjeev Manohar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-09-HIL"
+  },
+  {
+   "name": "Nancy Murphy",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-12-HIL"
+  },
+  {
+   "name": "Patrick Long",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Regina Birdsell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "Suzanne Prentiss",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 126,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2026&id=2183&txtFormat=html",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NH/bill/HB1406/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

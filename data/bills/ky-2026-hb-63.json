@@ -1,0 +1,139 @@
+{
+ "id": "ky-2026-hb-63",
+ "jurisdiction": {
+  "code": "KY",
+  "name": "Kentucky",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB63",
+ "title": "AN ACT relating to privacy protection.",
+ "summary": {
+  "text": "Create a new section of KRS Chapter 411 to define terms, establish limitations on disseminating \"deep fakes,\" and specify exceptions; create a new section of KRS Chapter 413 to establish a statute of limitations for an action filed for the unlawful dissemination of a deep fake; create a new section of KRS Chapter 519 to establish a criminal penalty for illegally disseminating a deep fake.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "disclosure-labeling",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-07",
+  "last_action": "2026-01-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "to Judiciary (H)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "John Hodgson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-036"
+  },
+  {
+   "name": "Shane Baker",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-085"
+  },
+  {
+   "name": "Ryan Bivens",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Steve Bratcher",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Emily Callaway",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Daniel Grossberg",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Kevin Jackson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "DJ Johnson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Chris Lewis",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-029"
+  },
+  {
+   "name": "Matt Lockett",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Marianne Proctor",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-060"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 329,
+  "bipartisan_share": 0.091,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb63/orig_bill.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/KY/bill/HB63/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

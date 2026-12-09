@@ -1,0 +1,70 @@
+{
+ "id": "oh-2025-hb-1000",
+ "jurisdiction": {
+  "code": "OH",
+  "name": "Ohio",
+  "level": "state"
+ },
+ "session": "136th General Assembly",
+ "identifier": "HB1000",
+ "title": "Regulate deceptive synthetic media with intent to affect election",
+ "summary": {
+  "text": "To amend sections 3517.15, 3517.16, 3517.23, and 3517.99 and to enact section 3517.24 of the Revised Code to regulate the dissemination of deceptive synthetic media with the intent to affect the results of an election for office.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-09-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-09-02",
+  "last_action": "2026-11-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to committee: General Government",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "James Hoops",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-081"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 29,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.092
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb1000/00_IN/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OH/bill/HB1000/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

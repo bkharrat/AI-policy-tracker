@@ -1,0 +1,142 @@
+{
+ "id": "ca-2025-ab-1651",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB1651",
+ "title": "State Bar of California: artificial intelligence.",
+ "summary": {
+  "text": "An act to add Section 6060.15 to the Business and Professions Code, relating to attorneys.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-17"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-16"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-08-03"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-08-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-28",
+  "last_action": "2026-08-22",
+  "enacted": "2026-08-22",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State - Chapter 116, Statutes of 2026.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Diane Dixon",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-072"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-10",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Privacy and Consumer Protection] with recommendation: To Consent Calendar",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1651"
+  },
+  {
+   "date": "2026-04-07",
+   "chamber": "lower",
+   "motion": "Do pass. To Consent Calendar",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1651"
+  },
+  {
+   "date": "2026-04-16",
+   "chamber": "lower",
+   "motion": "AB 1651 Dixon Consent Calendar Second Day Regular Session",
+   "yes": 68,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1651"
+  },
+  {
+   "date": "2026-06-16",
+   "chamber": "upper",
+   "motion": "Do pass as amended, and be ordered to the Consent Calendar",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1651"
+  },
+  {
+   "date": "2026-06-25",
+   "chamber": "upper",
+   "motion": "Consent Calendar 2nd AB1651 Dixon",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1651"
+  },
+  {
+   "date": "2026-08-03",
+   "chamber": "lower",
+   "motion": "AB 1651 Dixon Concurrence in Senate Amendments",
+   "yes": 72,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1651"
+  }
+ ],
+ "signals": {
+  "days_since_action": 109,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.697
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1651#95CHP",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB1651/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

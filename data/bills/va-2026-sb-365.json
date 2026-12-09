@@ -1,0 +1,86 @@
+{
+ "id": "va-2026-sb-365",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB365",
+ "title": "Fostering Access, Innovation, and Responsibility in Artificial Intelligence Act; established.",
+ "summary": {
+  "text": "Fostering Access, Innovation, and Responsibility in Artificial Intelligence Act established. Establishes the Fostering Access, Innovation, and Responsibility in Artificial Intelligence Act (FAIR AI Act) that requires a developer of a base artificial intelligence model, as defined in the bill, to clearly and conspicuously disclose, in a manner that is appropriate for the medium of the content and is easily accessible to the user of such model, in the terms of service governing the use of such model, certain elements related to the artificial intelligence system. The bill creates the FAIR AI Enforcement Fund for the purpose of supporting agency enforcement of artificial intelligence system misuse, bias, and workforce disruption. Finally, the bill limits the defenses available in any criminal or civil action against a defendant that is alleged to have developed, modified, or deployed an artificial intelligence system that caused harm to a plaintiff. The bill has a delayed effective date of July 1, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-02-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Continued to next session in General Laws and Technology (14-Y 0-N 1-A)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Stella Pekarsky",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-036"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "upper",
+   "motion": "Continued to next session in General Laws and Technology (14-Y 0-N 1-A)",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB365/20261/S12V1101"
+  }
+ ],
+ "signals": {
+  "days_since_action": 308,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/SB365/text/SB365",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/SB365/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

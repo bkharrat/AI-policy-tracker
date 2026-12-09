@@ -1,0 +1,96 @@
+{
+ "id": "va-2027-sb-796",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2027 Regular Session",
+ "identifier": "SB796",
+ "title": "Artificial Intelligence Companion Chatbots and Minors Act; established, enforcement, civil penalty.",
+ "summary": {
+  "text": "Artificial Intelligence Chatbots and Minors Act established; enforcement; civil penalties; individual action. Creates the Artificial Intelligence Chatbots and Minors Act to require a covered entity, defined in the bill, to (i) implement certain reasonable systems and processes, (ii) make reasonable efforts to notify appropriate emergency services or law enforcement if it obtains knowledge that a user faces an imminent risk of death or serious physical injury, and (iii) submit a report to the Attorney General after obtaining knowledge of certain covered incidents, defined in the bill, connected to one or more of its chatbots. The bill also requires an operator, defined in the bill, to disclose the non-human nature of the chatbot to users at certain intervals. The bill authorizes the Attorney General to initiate an action to seek an injunction and civil penalties for violations and also provides an individual civil action for any person harmed by a violation or the parent or legal guardian of a minor harmed by a violation.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-23",
+  "last_action": "2026-11-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left in Committee Communications, Technology and Innovation",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Tara Durant",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-027"
+  },
+  {
+   "name": "Adam Ebbin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-039"
+  },
+  {
+   "name": "Chris Head",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Schuyler VanValkenburg",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 22,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.563
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20271/SB796/text/SB796HC1",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/SB796/2027",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

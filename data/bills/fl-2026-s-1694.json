@@ -1,0 +1,110 @@
+{
+ "id": "fl-2026-s-1694",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S1694",
+ "title": "Technology Education",
+ "summary": {
+  "text": "Providing requirements for general education core courses with a technology component; requiring high school computer science courses to include instruction on artificial intelligence, etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-09"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-09",
+  "last_action": "2026-03-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Laid on Table, refer to CS/CS/HB 1503",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Bryan Avila",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-039"
+  },
+  {
+   "name": "Daniel Burgess",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-023"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "upper",
+   "motion": "Senate Education Postsecondary",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1694/Vote/2026-02-04%201030AM~S01694%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2026-02-18",
+   "chamber": "upper",
+   "motion": "Senate Appropriations Committee on Higher Education",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1694/Vote/2026-02-18%201030AM~S01694%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2026-02-24",
+   "chamber": "upper",
+   "motion": "Senate Rules",
+   "yes": 23,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1694/Vote/2026-02-24%201200PM~S01694%20Vote%20Record.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 278,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/1694/BillText/c1/HTML",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/S1694/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

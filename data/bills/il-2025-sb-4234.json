@@ -1,0 +1,76 @@
+{
+ "id": "il-2025-sb-4234",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB4234",
+ "title": "ELEC CD-AI ADVERT DISCLOSURE",
+ "summary": {
+  "text": "Amends the Election Code. Provides that, if a person, committee, or other entity creates, originally publishes, or originally distributes a qualified political advertisement within 120 days before an election or up to 60 days after an election, then the qualified political advertisement shall include, in a clear and conspicuous manner, a statement that the qualified political advertisement is for entertainment purposes only. Provides for exemptions from the requirement and for civil penalties, injunctive relief, attorney's fees, and costs for violations.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-11-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-11-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-11-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-11-13",
+  "last_action": "2026-11-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Assignments",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Christopher Belt",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-057"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 26,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=211749&DocName=10400SB4234&DocNum=4234&DocTypeID=SB&LegID=169031&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB4234/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

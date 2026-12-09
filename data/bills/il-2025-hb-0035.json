@@ -1,0 +1,158 @@
+{
+ "id": "il-2025-hb-0035",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB0035",
+ "title": "AI USE IN HEALTH INSURANCE ACT",
+ "summary": {
+  "text": "Creates the Artificial Intelligence Systems Use in Health Insurance Act. Provides that the Department of Insurance's regulatory oversight of insurers includes oversight of an insurer's use of AI systems to make or support adverse determinations that affect consumers. Provides that any insurer authorized to operate in the State is subject to review by the Department in an investigation or market conduct action regarding the development, implementation, and use of AI systems or predictive models and the outcomes from the use of those AI systems or predictive models. Provides that an insurer authorized to do business in Illinois shall not issue an adverse consumer outcome with regard to the denial, reduction, or termination of insurance plans or benefits that result solely from the use or application of any AI system or predictive model. Provides that any decision-making process for the denial, reduction, or termination of insurance plans or benefits that results from the use of AI systems or predictive models shall be meaningfully reviewed, in accordance with review procedures determined by Department rules, by an individual with authority to override the AI systems and determinations. Authorizes the Department to adopt emergency rules to implement the Act and to adopt rules concerning standards for full and fair disclosure of an insurer's use of AI systems. Makes a conforming change in the Illinois Administrative Procedure Act.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-09"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-09"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-09"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-12-06",
+  "last_action": "2025-06-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate Committee Amendment No. 1 Rule 3-9(a) / Re-referred to Assignments",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Bob Morgan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-058"
+  },
+  {
+   "name": "Lilian Jimenez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Janet Yang Rohr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041"
+  },
+  {
+   "name": "Nicolle Grasse",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-053"
+  },
+  {
+   "name": "Jennifer Gong-Gershowitz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Curtis Tarver",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Hoan Huynh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Laura Fine",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Graciela Guzman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-09",
+   "chamber": "lower",
+   "motion": "Third Reading in House",
+   "yes": 79,
+   "no": 35,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400HB0035_04092025_055000T.pdf"
+  },
+  {
+   "date": "2025-03-11",
+   "chamber": "lower",
+   "motion": "House Insurance Committee",
+   "yes": 3,
+   "no": 5,
+   "result": "fail",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB0035_41996.pdf"
+  },
+  {
+   "date": "2025-04-08",
+   "chamber": "lower",
+   "motion": "House Insurance Committee",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB0035HFA1_43304.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 555,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=195459&DocName=10400HB0035eng&DocNum=35&DocTypeID=HB&LegID=155693&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB0035/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

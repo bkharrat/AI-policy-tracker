@@ -1,0 +1,115 @@
+{
+ "id": "mn-2025-hf-2500",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "HF2500",
+ "title": "Algorithm and AI use prohibited during health insurance prior authorization request review.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-17"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-17",
+  "last_action": "2026-03-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Author added Jones",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Alex Falconer",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-049A"
+  },
+  {
+   "name": "Kristin Bahner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-037B"
+  },
+  {
+   "name": "Kristi Pursell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-058A"
+  },
+  {
+   "name": "Bianca Virnig",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-052B"
+  },
+  {
+   "name": "Kari Rehrauer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-035B"
+  },
+  {
+   "name": "Andrew Smith",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025B"
+  },
+  {
+   "name": "Katie Jones",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061A"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 279,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2500/versions/0/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/HF2500/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,201 @@
+{
+ "id": "ca-2025-sb-903",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB903",
+ "title": "Mental health professionals: artificial intelligence.",
+ "summary": {
+  "text": "An act to add Chapter 13.6 (commencing with Section 4989.80) to Division 2 of the Business and Professions Code, relating to healing arts.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "vetoed",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-19"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-08-31"
+  },
+  {
+   "stage": "vetoed",
+   "date": "2026-09-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-21",
+  "last_action": "2026-09-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "In Senate. Consideration of Governor's veto pending.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Steve Padilla",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Dawn Addis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Josh Lowenthal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-069"
+  },
+  {
+   "name": "Gail Pellerin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Susan Rubio",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-13",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Privacy, Digital Technologies, and Consumer Protection]",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB903"
+  },
+  {
+   "date": "2026-04-20",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB903"
+  },
+  {
+   "date": "2026-05-04",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB903"
+  },
+  {
+   "date": "2026-05-14",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB903"
+  },
+  {
+   "date": "2026-05-19",
+   "chamber": "upper",
+   "motion": "Senate 3rd Reading SB903 Padilla et al",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB903"
+  },
+  {
+   "date": "2026-06-16",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]",
+   "yes": 17,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB903"
+  },
+  {
+   "date": "2026-07-01",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+   "yes": 14,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB903"
+  },
+  {
+   "date": "2026-08-13",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB903"
+  },
+  {
+   "date": "2026-08-31",
+   "chamber": "upper",
+   "motion": "Unfinished Business SB903 Padilla et al. Concurrence",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB903"
+  },
+  {
+   "date": "2026-08-30",
+   "chamber": "lower",
+   "motion": "SB 903 Padilla Senate Third Reading By Pellerin",
+   "yes": 74,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB903"
+  }
+ ],
+ "signals": {
+  "days_since_action": 70,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.403
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB903#94ENR",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/SB903/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

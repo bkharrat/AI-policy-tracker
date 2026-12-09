@@ -1,0 +1,84 @@
+{
+ "id": "il-2025-hb-4804",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB4804",
+ "title": "REGISTERED NURSE USE OF AI",
+ "summary": {
+  "text": "Amends the Nurse Practice Act. In provisions concerning registered professional nurses, adds provisions concerning: the use of artificial intelligence in recorded or transcribed encounters; prohibition on substituting artificial intelligence for nursing services; use of artificial intelligence as clinical decision support under the control of a registered professional nurse; patient notice and transparency; confidentiality protections; exceptions for nonclinical activity; and defined terms. Amends the grounds for discipline to add violations of the artificial intelligence provisions by a registered professional nurse. Requires a health care entity that employs registered professional nurses and deploys artificial intelligence in direct patient care to maintain validation and bias monitoring records for each system and make such records available to the Department of Financial and Professional Regulation upon request; provide registered professional nurses with training on intended use, data limits, and known failure modes; ensure registered professional nurses have access to data inputs and key factors that produced any recommendation used in direct patient care; and prohibit staffing, triage, admission, discharge, or transfer decisions that rely solely on artificial intelligence. Allows the Department to investigate any health care entity that employs registered professional nurses for a violation of the artificial intelligence provisions. Effective immediately.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-02",
+  "last_action": "2026-03-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 19(a) / Re-referred to Rules Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bob Morgan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-058"
+  },
+  {
+   "name": "Elizabeth Hernandez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-002"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 257,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207334&DocName=10400HB4804&DocNum=4804&DocTypeID=HB&LegID=165988&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB4804/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

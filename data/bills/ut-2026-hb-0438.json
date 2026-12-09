@@ -1,0 +1,156 @@
+{
+ "id": "ut-2026-hb-0438",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2026 General Session",
+ "identifier": "HB0438",
+ "title": "Artificial Intelligence Amendments",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "chatbots-minors",
+  "government-use",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-30",
+  "last_action": "2026-03-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House/ filed in House file for bills not passed",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Doug Fiefia",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-048"
+  },
+  {
+   "name": "Kirk Cullimore",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "Jason Thompson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-003"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-12",
+   "chamber": "lower",
+   "motion": "House Comm - Substitute Recommendation",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=40120"
+  },
+  {
+   "date": "2026-02-12",
+   "chamber": "lower",
+   "motion": "House Comm - Favorable Recommendation",
+   "yes": 8,
+   "no": 1,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=40122"
+  },
+  {
+   "date": "2026-02-20",
+   "chamber": "lower",
+   "motion": "House/ passed 3rd reading",
+   "yes": 68,
+   "no": 1,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=662&house=H"
+  },
+  {
+   "date": "2026-03-02",
+   "chamber": "upper",
+   "motion": "Senate Comm - Substitute Recommendation",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=41485"
+  },
+  {
+   "date": "2026-03-02",
+   "chamber": "upper",
+   "motion": "Senate Comm - Favorable Recommendation",
+   "yes": 5,
+   "no": 1,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=41504"
+  },
+  {
+   "date": "2026-03-05",
+   "chamber": "upper",
+   "motion": "Senate/ failed",
+   "yes": 12,
+   "no": 15,
+   "result": "fail",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=1957&house=S"
+  }
+ ],
+ "signals": {
+  "days_since_action": 278,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2026/bills/introduced/HB0438S05.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-06"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/HB0438/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

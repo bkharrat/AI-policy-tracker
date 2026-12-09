@@ -1,0 +1,94 @@
+{
+ "id": "ny-2025-a-09642",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A09642",
+ "title": "Requires the registration of data brokers; imposes regulations upon data brokers; establishes a data deletion mechanism for consumers; imposes penalties upon data brokers for violations of the law.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "employment",
+  "sexual-deepfakes",
+  "government-use",
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-06-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-21",
+  "last_action": "2026-06-01",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "print number 9642a",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Emerita Torres",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-085"
+  },
+  {
+   "name": "Jo Simon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Sarah Clark",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-136"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 191,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A09642&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A09642A",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A09642/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

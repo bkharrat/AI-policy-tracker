@@ -1,0 +1,108 @@
+{
+ "id": "va-2026-hb-1514",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1514",
+ "title": "Employment decisions; automated decision systems, civil penalty.",
+ "summary": {
+  "text": "Employment decisions; automated decision systems; civil penalty. Provides that the Director of the Department of Human Resource Management shall require any state agency that uses an automated decision system as a substantial factor in any employment decision, as those terms are defined in the bill, to (i) ensure that such system and the use of such system complies with federal and state law, (ii) make certain disclosures, (iii) provide an opt-out mechanism, (iv) annually test such system, (v) ensure data security, and (vi) train agency staff on such system. The bill requires the Department and local government employers to establish and publicize a process for applicants for employment and employees to file concerns and complaints regarding the use of automated decision systems in such employment decisions and a process for the investigation and resolution of any such concerns and complaints. The bill also provides that no final employment decision shall be made by an employer without the involvement of a human decision maker, and no employer shall solely use any recommendation or prediction from an automated decision system to make a final employment decision. The bill subjects violating employers to civil penalties.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-23",
+  "last_action": "2026-02-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left in Committee Appropriations",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Kathy Tran",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-018"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-05",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends reporting and referring to Appropriations (8-Y 0-N)",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB1514/20261/H11001V2611985"
+  },
+  {
+   "date": "2026-02-10",
+   "chamber": "lower",
+   "motion": "Reported from General Laws and referred to Appropriations (21-Y 0-N)",
+   "yes": 21,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB1514/20261/H11V2612542"
+  },
+  {
+   "date": "2026-02-11",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends laying on the table (5-Y 0-N)",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB1514/20261/H02004V2612851"
+  }
+ ],
+ "signals": {
+  "days_since_action": 294,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB1514/text/HB1514",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB1514/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

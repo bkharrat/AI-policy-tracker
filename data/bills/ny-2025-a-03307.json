@@ -1,0 +1,141 @@
+{
+ "id": "ny-2025-a-03307",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A03307",
+ "title": "Incorporates the 2022 Uniform Law Commission recommended amendments to the Uniform Commercial Code to provide for emerging technologies; addresses emerging technologies, providing updated rules for commercial transactions involving virtual currencies, distributed ledger technologies (including blockchain), artificial intelligence, and other technological developments.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-11"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-12-01"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-12-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-27",
+  "last_action": "2025-12-05",
+  "enacted": "2025-12-05",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "signed chap.579",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Alex Bores",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-073"
+  },
+  {
+   "name": "Rodneyse Bichotte Hermelyn",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Nader Sayegh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-090"
+  },
+  {
+   "name": "Alicia Hyndman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-029"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-06-04",
+   "chamber": "lower",
+   "motion": "Assembly Judiciary Committee: Favorable refer to committee Rules",
+   "yes": 19,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03307&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  },
+  {
+   "date": "2025-06-11",
+   "chamber": "lower",
+   "motion": "Assembly Rules Committee: Favorable",
+   "yes": 28,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03307&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC2"
+  },
+  {
+   "date": "2025-06-11",
+   "chamber": "lower",
+   "motion": "Assembly Floor Vote - Final Passage",
+   "yes": 146,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03307&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AF1"
+  },
+  {
+   "date": "2025-06-11",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 58,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/A3307#SF1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 369,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03307&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A03307A",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A03307/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

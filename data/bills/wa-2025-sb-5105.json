@@ -1,0 +1,177 @@
+{
+ "id": "wa-2025-sb-5105",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB5105",
+ "title": "Revised for 1st substitute: Concerning sexually explicit depictions of minors.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-05"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-09"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-12-23",
+  "last_action": "2026-03-25",
+  "enacted": "2026-03-25",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date 6/11/2026.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Tina Orwall",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-033"
+  },
+  {
+   "name": "Leonard Christian",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Manka Dhingra",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-045"
+  },
+  {
+   "name": "T'wina Nobles",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-028"
+  },
+  {
+   "name": "Jesse Salomon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-032"
+  },
+  {
+   "name": "Lisa Wellman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-041"
+  },
+  {
+   "name": "Claire Wilson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-030"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-23",
+   "chamber": "upper",
+   "motion": "Senate Committee on Law & Justice: 1st substitute bill be substituted, do pass",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132081&actionText=LAW%20-%20Majority%3B%201st%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=32466&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "Senate 3rd Reading & Final Passage",
+   "yes": 49,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=132081&chamber=Senate&actionHistoryDate=02-05-2025&indexOnDayByChamber=1&billNumber=5105&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2025-03-31",
+   "chamber": "lower",
+   "motion": "House Committee on Community Safety: do pass with amendment(s)",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132081&actionText=CS%20-%20Majority%3B%20do%20pass%20with%20amendment%28s%29.&mId=33233&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-01-28",
+   "chamber": "upper",
+   "motion": "Senate 3rd Reading & Final Passage",
+   "yes": 49,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=132081&chamber=Senate&actionHistoryDate=01-28-2026&indexOnDayByChamber=1&billNumber=5105&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-02-24",
+   "chamber": "lower",
+   "motion": "House Committee on Community Safety: do pass",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132081&actionText=CS%20-%20Majority%3B%20do%20pass.&mId=34061&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-03-03",
+   "chamber": "lower",
+   "motion": "House 3rd Reading & Final Passage",
+   "yes": 93,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=132081&chamber=House&actionHistoryDate=03-03-2026&indexOnDayByChamber=1&billNumber=5105&isInit=False&biennium=2025-26"
+  }
+ ],
+ "signals": {
+  "days_since_action": 259,
+  "bipartisan_share": 0.143,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/5105.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/SB5105/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

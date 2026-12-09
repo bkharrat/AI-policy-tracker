@@ -1,0 +1,84 @@
+{
+ "id": "hi-2025-sb-1156",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB1156",
+ "title": "Relating To Deepfakes.",
+ "summary": {
+  "text": "Establishes the crime of unlawful creation or distribution of a sexually explicit deepfake.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-17",
+  "last_action": "2025-02-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "The committee on LBT deferred the measure.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Mike Gabbard",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "Joy San Buenaventura",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-002"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 670,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2025/bills/SB1156_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/SB1156/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

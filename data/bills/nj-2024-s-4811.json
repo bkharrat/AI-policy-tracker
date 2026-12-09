@@ -1,0 +1,84 @@
+{
+ "id": "nj-2024-s-4811",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "S4811",
+ "title": "Requires BPU, DCA, and DEP to establish expedited approval and permitting procedures for artificial intelligence data centers powered by small modular nuclear reactors.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-11-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-11-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-11-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-11-06",
+  "last_action": "2025-11-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Carmen Amato",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Patrick Diegnan",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-018"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 398,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/S5000/4811_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S4811/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

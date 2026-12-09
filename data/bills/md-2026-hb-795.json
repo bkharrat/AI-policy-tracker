@@ -1,0 +1,86 @@
+{
+ "id": "md-2026-hb-795",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB795",
+ "title": "Health Insurance - Artificial Intelligence - Grievance Process and Reporting (AI Health Insurance Accountability Act of 2026)",
+ "summary": {
+  "text": "Requiring that a carrier's internal grievance process provide for human review of grievances resulting from adverse decisions made using artificial intelligence, algorithm, or other software tools; requiring carriers to report certain information on grievances resulting from adverse decisions made using artificial intelligence, algorithm, or other software tools; requiring a carrier to provide a model review process under certain circumstances; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-04",
+  "last_action": "2026-02-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Withdrawn by Sponsor",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Chao Wu",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-009"
+  },
+  {
+   "name": "Matthew Schindler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Jen Terrasa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 289,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0795f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB795/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

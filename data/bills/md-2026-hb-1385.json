@@ -1,0 +1,123 @@
+{
+ "id": "md-2026-hb-1385",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1385",
+ "title": "Health Insurance - Use of Artificial Intelligence - Human Evaluation",
+ "summary": {
+  "text": "Requiring that certain audits and compliance reviews of an artificial intelligence, algorithm, or other software tool used for utilization review include a certain evaluation by a licensed health care professional; and requiring that the review and revision of the performance, use, and outcomes of an artificial intelligence, algorithm, or other software tool used for utilization review include a certain human evaluation and use of the findings of the evaluation for a certain purpose.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-13",
+  "last_action": "2026-02-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 3/12 at 1:00 p.m.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Terri Hill",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-012"
+  },
+  {
+   "name": "Anne Kaiser",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Gabriel Moreno",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Julie Palakovich Carr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Sheila Ruth",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Matthew Schindler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Veronica Turner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Jennifer White Holland",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Chao Wu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-009"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 299,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb1385f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB1385/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

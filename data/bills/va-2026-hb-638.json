@@ -1,0 +1,90 @@
+{
+ "id": "va-2026-hb-638",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB638",
+ "title": "Data brokers; regulation, civil penalties.",
+ "summary": {
+  "text": "Regulation of data brokers; civil penalties. Prohibits a person from acquiring personally identifiable information, defined in the bill, through fraudulent means or acquiring and using such information for the purpose of (i) stalking or harassing another person; (ii) committing a fraud, including identity theft, financial fraud, or email fraud; or (iii) engaging in unlawful discrimination, including employment discrimination or housing discrimination. The bill requires a data broker, defined in the bill, to develop, implement, and maintain a comprehensive information security program that includes certain features and technical elements. The bill also requires a data broker operating in the Commonwealth, beginning on December 1, 2027, and annually thereafter, to register with the Secretary of the Commonwealth. The bill provides that a violation of its provisions constitutes a prohibited practice under the Virginia Consumer Protection Act. The bill has a delayed effective date of July 1, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-02-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Continued to next session in Communications, Technology and Innovation (Voice Vote)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Michelle Maldonado",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Bonita Anthony",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Rozia Henson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-019"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 303,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB638/text/HB638HC1",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB638/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

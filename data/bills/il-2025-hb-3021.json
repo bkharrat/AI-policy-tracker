@@ -1,0 +1,115 @@
+{
+ "id": "il-2025-hb-3021",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB3021",
+ "title": "CONSUMER FRAUD-AI DECEPTION",
+ "summary": {
+  "text": "Amends the Consumer Fraud and Deceptive Business Practices Act. Provides that it is an unlawful practice for any person to engage in a commercial transaction or trade practice with a consumer in which: (1) the consumer is communicating or otherwise interacting with a chatbot, artificial intelligence agent, avatar, or other computer technology that engages in a textual or aural conversation; (2) the communication may mislead or deceive a reasonable consumer to believe that the consumer is communicating with a human representative; and (3) the consumer is not notified in a clear and conspicuous manner that the consumer is communicating with an artificial intelligence system and not a human representative. Effective January 1, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-06",
+  "last_action": "2026-04-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Floor Amendment No. 1 Rule 19(c) / Re-referred to Rules Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Abdelnasser Rashid",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Kambium Buckner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Theresa Mah",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Camille Lilly",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-078"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-18",
+   "chamber": "lower",
+   "motion": "House Consumer Protection Committee",
+   "yes": 6,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB3021_42413.pdf"
+  },
+  {
+   "date": "2025-04-08",
+   "chamber": "lower",
+   "motion": "House Consumer Protection Committee",
+   "yes": 5,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB3021HFA1_43331.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 236,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201086&DocName=10400HB3021&DocNum=3021&DocTypeID=HB&LegID=161298&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB3021/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

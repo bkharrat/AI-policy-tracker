@@ -1,0 +1,81 @@
+{
+ "id": "la-2026-sb-474",
+ "jurisdiction": {
+  "code": "LA",
+  "name": "Louisiana",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB474",
+ "title": "Creates the Protecting Louisiana's Infrastructure from Artificial Intelligence Risk Act. (1/1/27)",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models",
+  "employment",
+  "government-use",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-31"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-04-01"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-31",
+  "last_action": "2026-04-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Read by title and returned to the Calendar, subject to call.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Gregory Miller",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-019"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 232,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1462764",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/LA/bill/SB474/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

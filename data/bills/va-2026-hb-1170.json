@@ -1,0 +1,96 @@
+{
+ "id": "va-2026-hb-1170",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1170",
+ "title": "Law-enforcement agencies & sheriff's dept.; policy on use of covered artificial intelligence syst.",
+ "summary": {
+  "text": "Department of Criminal Justice Services; law-enforcement agencies and sheriff's departments; policy on use of covered artificial intelligence systems. Requires the Department of Criminal Justice Services to establish a model policy for the use of a covered artificial intelligence system, defined in the bill, by any state or local law-enforcement agency or sheriff's department by October 1, 2026. The bill also requires each local law-enforcement agency and sheriff's department and the Department of State Police to establish and adopt a written policy for the use of a covered AI system by such agency or department that meets or exceeds the model policy established by the Department of Criminal Justice Services by January 1, 2027. The bill requires such policies be publicly available on the law-enforcement agency's or sheriff's department's website.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "government-use",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-14",
+  "last_action": "2026-02-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Tabled in Communications, Technology and Innovation (21-Y 1-N)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Stacey Annie Carroll",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-064"
+  },
+  {
+   "name": "Michelle Maldonado",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-02",
+   "chamber": "lower",
+   "motion": "Tabled in Communications, Technology and Innovation (21-Y 1-N)",
+   "yes": 21,
+   "no": 1,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB1170/20261/H21V2611326"
+  }
+ ],
+ "signals": {
+  "days_since_action": 310,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB1170/text/HB1170",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB1170/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,124 @@
+{
+ "id": "oh-2025-hb-813",
+ "jurisdiction": {
+  "code": "OH",
+  "name": "Ohio",
+  "level": "state"
+ },
+ "session": "136th General Assembly",
+ "identifier": "HB813",
+ "title": "Regards AI-generated products, AI-systems acting as humans",
+ "summary": {
+  "text": "To enact sections 1349.12, 1349.13, 1349.14, 1349.15, and 1349.16 of the Revised Code to require AI-generated products have a watermark and to require disclosure when AI-systems are acting as humans.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-13",
+  "last_action": "2026-05-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to committee: Technology and Innovation",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Christine Cockley",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-006"
+  },
+  {
+   "name": "Joseph Miller",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-053"
+  },
+  {
+   "name": "Sean Brennan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-014"
+  },
+  {
+   "name": "Juanita Brent",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-018"
+  },
+  {
+   "name": "Karen Brownlee",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-028"
+  },
+  {
+   "name": "Crystal Lett",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Lauren McNally",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-058"
+  },
+  {
+   "name": "Beryl Brown Piccolantonio",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-004"
+  },
+  {
+   "name": "Allison Russo",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-007"
+  },
+  {
+   "name": "Eric Synenberg",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-021"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 210,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb813/00_IN/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OH/bill/HB813/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

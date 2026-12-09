@@ -1,0 +1,74 @@
+{
+ "id": "ma-2025-h-83",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "H83",
+ "title": "Establishing a special legislative commission to study load growth due to AI and data centers",
+ "summary": {
+  "text": "By Representative Jones of North Reading, a petition of Bradley H. Jones, Jr., and others for an investigation and study by a special legislative commission (including members of the General Court) to study load growth due to AI and data centers. Advanced Information Technology, the Internet and Cybersecurity.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-27",
+  "last_action": "2026-01-08",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Discharged to the committee on House Rules",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bradley Jones",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-20-MID"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 335,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/H83.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/H83/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

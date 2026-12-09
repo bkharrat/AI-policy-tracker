@@ -1,0 +1,80 @@
+{
+ "id": "mo-2026-hb-2350",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB2350",
+ "title": "Modifies certain provisions to include artificially generated visual depictions of a minor",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "election-deepfakes",
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-08"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-10",
+  "last_action": "2026-02-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "HCS Reported Do Pass (H) - AYES: 10 NOES: 0 PRESENT: 1",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Sherri Gallick",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-062"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 286,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/4451H.01I.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/HB2350/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

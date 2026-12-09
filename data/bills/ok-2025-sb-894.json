@@ -1,0 +1,100 @@
+{
+ "id": "ok-2025-sb-894",
+ "jurisdiction": {
+  "code": "OK",
+  "name": "Oklahoma",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB894",
+ "title": "Artificial intelligence; prohibiting distribution of certain media and requiring certain disclosures. Effective date.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-03"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-03",
+  "last_action": "2025-03-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Coauthored by Representative Newton (principal House author)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Bill Coleman",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-010"
+  },
+  {
+   "name": "Carl Newton",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-058"
+  },
+  {
+   "name": "Ally Seifried",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-27",
+   "chamber": "upper",
+   "motion": "Senate: Technology & Telecommunications Committee: DO PASS AMENDED",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/Senate/SB894_VOTES.HTM"
+  }
+ ],
+ "signals": {
+  "days_since_action": 644,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20FLR/SFLR/SB894%20SFLR.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OK/bill/SB894/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

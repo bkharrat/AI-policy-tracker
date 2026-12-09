@@ -1,0 +1,108 @@
+{
+ "id": "ri-2025-h-5123",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "H5123",
+ "title": "Requires DOA provide inventory of all state agencies using artificial intelligence (AI); establishes a 13 member permanent commission to monitor the use of AI in state government and makes recommendations for state government policy and other decisions.",
+ "summary": {
+  "text": "STATE AFFAIRS AND GOVERNMENT -- ARTIFICIAL INTELLIGENCE ACCOUNTABILITY ACT - Requires DOA provide inventory of all state agencies using artificial intelligence (AI); establishes a 13 member permanent commission to monitor the use of AI in state government and makes recommendations for state government policy and other decisions.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-22",
+  "last_action": "2025-02-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Committee recommended measure be held for further study",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "John Lombardi",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-008"
+  },
+  {
+   "name": "Raymond Hull",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Edith Ajello",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-001"
+  },
+  {
+   "name": "Brandon Potter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Jennifer Stewart",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-059"
+  },
+  {
+   "name": "Leonela Felix",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 666,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText25/HouseText25/H5123.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/H5123/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

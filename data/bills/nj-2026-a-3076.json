@@ -1,0 +1,96 @@
+{
+ "id": "nj-2026-a-3076",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A3076",
+ "title": "Requires AG to study use of artificial intelligence for certain law enforcement purposes and issue report.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-10-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported out of Assembly Committee, 2nd Reading",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Christopher Tully",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Annette Quijano",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Balvir Singh",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-007"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-10-19",
+   "chamber": "lower",
+   "motion": "Assembly Public Safety and Preparedness Committee Committee: Reported Favorably",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3076"
+  }
+ ],
+ "signals": {
+  "days_since_action": 51,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.172
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A3500/3076_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A3076/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

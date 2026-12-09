@@ -1,0 +1,110 @@
+{
+ "id": "md-2025-hb-1391",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB1391",
+ "title": "Education - Artificial Intelligence - Guidelines and Professional Development",
+ "summary": {
+  "text": "Requiring the State Department of Education, in consultation with relevant stakeholders, to develop and periodically update certain guidance on artificial intelligence; requiring the Department to promote training and workforce development in artificial intelligence; requiring the Career and Technical Education Committee and the CTE Skills Standards Advisory Committee to use the Department's guidance and, if necessary, consult with the Department before incorporating the use of artificial intelligence into certain CTE actions; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-17"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-07",
+  "last_action": "2025-03-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred Education, Energy, and the Environment",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Caylin Young",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-045"
+  },
+  {
+   "name": "Eric Ebersole",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Kris Fair",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "April Fleming Miller",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-004"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-17",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 128,
+   "no": 11,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/0826.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 632,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/hb/hb1391t.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB1391/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

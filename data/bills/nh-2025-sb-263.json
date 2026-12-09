@@ -1,0 +1,129 @@
+{
+ "id": "nh-2025-sb-263",
+ "jurisdiction": {
+  "code": "NH",
+  "name": "New Hampshire",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB263",
+ "title": "Criminalizing and creating a private right of action for the facilitation, encouragement, offer, solicitation, or recommendation of certain acts or actions through a responsive generative communication to a child, and relative to the termination of tenancy at the expiration of the tenancy or lease term.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-28"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-23",
+  "last_action": "2025-06-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Sen. Gannon Moved Nonconcur with the House Amendment, Motion Adopted, Voice Vote; 06/12/2025; Senate Journal 16",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Sharon Carson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-014"
+  },
+  {
+   "name": "Daniel Innis",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-007"
+  },
+  {
+   "name": "Timothy Lang",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Jason Osborne",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-02-ROC"
+  },
+  {
+   "name": "Jim Kofalt",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-32-HIL"
+  },
+  {
+   "name": "Sherman Packard",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-16-ROC"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-06-05",
+   "chamber": "lower",
+   "motion": "Table",
+   "yes": 179,
+   "no": 193,
+   "result": "fail",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/Roll_Calls/billstatus_rcdetails.aspx?vs=210&sy=2025&lb=H&eb=SB0263&sortoption=&txtsessionyear=2025&txtbillnumber=SB263&ddlsponsors=&lsr=1152"
+  },
+  {
+   "date": "2025-06-05",
+   "chamber": "lower",
+   "motion": "OTPA",
+   "yes": 202,
+   "no": 168,
+   "result": "pass",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/Roll_Calls/billstatus_rcdetails.aspx?vs=211&sy=2025&lb=H&eb=SB0263&sortoption=&txtsessionyear=2025&txtbillnumber=SB263&ddlsponsors=&lsr=1152"
+  }
+ ],
+ "signals": {
+  "days_since_action": 545,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2025&txtFormat=html&v=SA&id=1163",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NH/bill/SB263/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

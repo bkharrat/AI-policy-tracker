@@ -1,0 +1,164 @@
+{
+ "id": "tx-2025-hb-581",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB581",
+ "title": "Relating to the creation of artificial sexual material harmful to minors.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-11-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-24"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-29"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-11-12",
+  "last_action": "2025-06-20",
+  "enacted": "2025-06-20",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective on 9/1/25",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Mary Gonzalez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-075"
+  },
+  {
+   "name": "Suleman Lalani",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-076"
+  },
+  {
+   "name": "Linda Garcia",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-107"
+  },
+  {
+   "name": "Terry Wilson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Bryan Hughes",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-001"
+  },
+  {
+   "name": "Brent Hagenbuch",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-030"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-23",
+   "chamber": "lower",
+   "motion": "Read 2nd time RV#426",
+   "yes": 149,
+   "no": 0,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB581&RcdVtNo=426&Ch=H&Dt=04/23/2025"
+  },
+  {
+   "date": "2025-04-24",
+   "chamber": "lower",
+   "motion": "Read 3rd time RV#471",
+   "yes": 146,
+   "no": 0,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB581&RcdVtNo=471&Ch=H&Dt=04/24/2025"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "upper",
+   "motion": "Three day rule suspended",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-22-F.PDF#page=14"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "upper",
+   "motion": "Read 3rd time",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-22-F.PDF#page=14"
+  },
+  {
+   "date": "2025-05-28",
+   "chamber": "lower",
+   "motion": "House concurs in Senate amendment(s) RV#3951",
+   "yes": 133,
+   "no": 1,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB581&RcdVtNo=3951&Ch=H&Dt=05/28/2025"
+  }
+ ],
+ "signals": {
+  "days_since_action": 537,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00581F.htm",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB581/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

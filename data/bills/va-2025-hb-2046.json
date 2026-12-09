@@ -1,0 +1,189 @@
+{
+ "id": "va-2025-hb-2046",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB2046",
+ "title": "High-risk artificial intelligence; development, deployment, and use by public bodies, report.",
+ "summary": {
+  "text": "High-risk artificial intelligence; development, deployment, and use by public bodies; work group; report. Creates requirements for the development, deployment, and use of high-risk artificial intelligence systems, as defined in the bill, by public bodies. The bill also directs the Chief Information Officer of the Commonwealth (CIO) to develop, publish, and maintain policies and procedures concerning the development, procurement, implementation, utilization, and ongoing assessment of systems that employ high-risk artificial intelligence systems that are consistent with the requirements created by the bill. The bill directs the CIO to convene a work group to examine the impact on and the ability of local governments to comply with the requirements of the bill. The substantive requirements of the bill have a delayed effective date of July 1, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "consequential-decisions",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-07",
+  "last_action": "2025-02-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Failed to pass",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bonita Anthony",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-092"
+  },
+  {
+   "name": "Debra Gardner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-076"
+  },
+  {
+   "name": "Dan Helmer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Michael Jones",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-077"
+  },
+  {
+   "name": "Karen Keys-Gamarra",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Destiny LeVere Bolling",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-080"
+  },
+  {
+   "name": "Michelle Maldonado",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-050"
+  },
+  {
+   "name": "Joshua Thomas",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-27",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends reporting with substitute and referring to Appropriations (5-Y 4-N 1-A)",
+   "yes": 5,
+   "no": 4,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2046/20251/H21001V2511157"
+  },
+  {
+   "date": "2025-01-27",
+   "chamber": "lower",
+   "motion": "Reported from Communications, Technology and Innovation with substitute and referred to Appropriations (12-Y 10-N)",
+   "yes": 12,
+   "no": 10,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2046/20251/H21V2511180"
+  },
+  {
+   "date": "2025-01-31",
+   "chamber": "lower",
+   "motion": "Reported from Appropriations (12-Y 10-N)",
+   "yes": 12,
+   "no": 10,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2046/20251/H02V2512183"
+  },
+  {
+   "date": "2025-02-04",
+   "chamber": "lower",
+   "motion": "Read third time and passed House (51-Y 47-N)",
+   "yes": 51,
+   "no": 47,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2046/20251/2518485"
+  },
+  {
+   "date": "2025-02-12",
+   "chamber": "upper",
+   "motion": "Reported from General Laws and Technology with substitute and rereferred to Finance and Appropriations (15-Y 0-N)",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2046/20251/S12V1550"
+  },
+  {
+   "date": "2025-02-14",
+   "chamber": "upper",
+   "motion": "Reported from Finance and Appropriations (14-Y 0-N)",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2046/20251/S05V1841"
+  },
+  {
+   "date": "2025-02-17",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed (on 2nd reading) (39-Y 0-N)",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2046/20251/SV567"
+  }
+ ],
+ "signals": {
+  "days_since_action": 655,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20251/HB2046/text/HB2046S1",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB2046/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

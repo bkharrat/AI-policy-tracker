@@ -1,0 +1,126 @@
+{
+ "id": "ri-2025-s-0358",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "S0358",
+ "title": "Provides a civil cause of action for individuals injured by artificial intelligence.",
+ "summary": {
+  "text": "COURTS AND CIVIL PROCEDURE -- PROCEDURE GENERALLY -- CAUSES OF ACTION - Provides a civil cause of action for individuals injured by artificial intelligence.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-21",
+  "last_action": "2025-03-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Committee recommended measure be held for further study",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Victoria Gu",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-038"
+  },
+  {
+   "name": "Samuel Zurier",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Louis Dipalma",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "John Burke",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Samuel Bell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Meghan Kallman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Jacob Bissaillon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "Dawn Euer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "David Tikoian",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 631,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText25/SenateText25/S0358.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/S0358/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

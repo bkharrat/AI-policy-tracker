@@ -1,0 +1,158 @@
+{
+ "id": "ut-2026-sb-0319",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2026 General Session",
+ "identifier": "SB0319",
+ "title": "Health Insurance Preauthorization Amendments",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-25"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-03"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-11"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-23",
+  "last_action": "2026-03-19",
+  "enacted": "2026-03-19",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Governor Signed in Lieutenant Governor's office for filing",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "John Johnson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-003"
+  },
+  {
+   "name": "Katy Hall",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-011"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-27",
+   "chamber": "upper",
+   "motion": "Senate Comm - Favorable Recommendation",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=41266"
+  },
+  {
+   "date": "2026-03-02",
+   "chamber": "upper",
+   "motion": "Senate/ passed 2nd reading",
+   "yes": 22,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=1510&house=S"
+  },
+  {
+   "date": "2026-03-03",
+   "chamber": "upper",
+   "motion": "Senate/ passed 3rd reading",
+   "yes": 28,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=1562&house=S"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "lower",
+   "motion": "House Comm - Substitute Recommendation",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=41771"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "lower",
+   "motion": "House Comm - Favorable Recommendation",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=41772"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "lower",
+   "motion": "House/ passed 3rd reading",
+   "yes": 69,
+   "no": 1,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=1225&house=H"
+  },
+  {
+   "date": "2026-03-05",
+   "chamber": "upper",
+   "motion": "Senate/ concurs with House amendment",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=1806&house=S"
+  }
+ ],
+ "signals": {
+  "days_since_action": 265,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0319.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/SB0319/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

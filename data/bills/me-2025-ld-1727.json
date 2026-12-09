@@ -1,0 +1,116 @@
+{
+ "id": "me-2025-ld-1727",
+ "jurisdiction": {
+  "code": "ME",
+  "name": "Maine",
+  "level": "state"
+ },
+ "session": "132nd Legislature",
+ "identifier": "LD1727",
+ "title": "An Act to Ensure Transparency in Consumer Transactions Involving Artificial Intelligence",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-04-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-17"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-09"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-06-09"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-04-17",
+  "last_action": "2025-06-10",
+  "enacted": "2025-06-10",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "PASSED TO BE ENACTED, in concurrence.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Amy Kuhn",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-111"
+  },
+  {
+   "name": "Anne Carney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-029"
+  },
+  {
+   "name": "Adam Lee",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-089"
+  },
+  {
+   "name": "Jennifer Poirier",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Eleanor Sato",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-109"
+  },
+  {
+   "name": "Daniel Sayre",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-135"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 547,
+  "bipartisan_share": 0.167,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP1154&item=3&snum=132",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ME/bill/LD1727/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

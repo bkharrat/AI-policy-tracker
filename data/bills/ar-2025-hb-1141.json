@@ -1,0 +1,86 @@
+{
+ "id": "ar-2025-hb-1141",
+ "jurisdiction": {
+  "code": "AR",
+  "name": "Arkansas",
+  "level": "state"
+ },
+ "session": "95th General Assembly (2025 Regular)",
+ "identifier": "HB1141",
+ "title": "To Create Criminal Offenses Related To Deceptive And Injurious Media In The Course Of Election Campaigns.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-15"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-15"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-15",
+  "last_action": "2025-05-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in House Committee at Sine Die adjournment.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Scott Richardson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Joshua Bryant",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-032"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 583,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2025R%2FPublic%2FHB1141.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-05-05"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AR/bill/HB1141/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

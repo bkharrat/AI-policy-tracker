@@ -1,0 +1,150 @@
+{
+ "id": "va-2026-sb-384",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB384",
+ "title": "Artificial intelligence; framework for person/entity acting as an independent verification org.",
+ "summary": {
+  "text": "Joint Commission on Technology and Science; artificial intelligence; independent verification organizations. Directs the Joint Commission on Technology and Science (JCOTS) to evaluate the feasibility and impact of developing a framework for any person or entity seeking to act as an independent verification organization that assesses artificial intelligence models' or applications' adherence to standards reflecting best practices for the prevention of personal injury and property damage. The bill directs JCOTS to submit a report with its recommendations and any findings to the Chairs of the Senate Committees on Finance and Appropriations and General Laws and Technology and the House Committees on Appropriations and Communications, Technology and Innovation by November 1, 2026.  This bill is identical to HB 797.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-30"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-04-08",
+  "enacted": "2026-04-08",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Acts of Assembly Chapter text (CHAP0426)",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Angelia Williams Graves",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-28",
+   "chamber": "upper",
+   "motion": "Reported from General Laws and Technology with substitute and rereferred to Finance and Appropriations (13-Y 1-N 1-A)",
+   "yes": 13,
+   "no": 1,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB384/20261/S12V754"
+  },
+  {
+   "date": "2026-02-04",
+   "chamber": "upper",
+   "motion": "Reported from Finance and Appropriations with substitute (15-Y 0-N)",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB384/20261/S5V1052"
+  },
+  {
+   "date": "2026-02-05",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed (on 1st reading) (40-Y 0-N 0-A)",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB384/20261/SV239"
+  },
+  {
+   "date": "2026-02-09",
+   "chamber": "upper",
+   "motion": "Read third time and passed Senate (40-Y 0-N 0-A)",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB384/20261/SV280"
+  },
+  {
+   "date": "2026-03-02",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends reporting (5-Y 0-N)",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB384/20261/H20001V2613855"
+  },
+  {
+   "date": "2026-03-06",
+   "chamber": "lower",
+   "motion": "Reported from Rules (18-Y 0-N)",
+   "yes": 18,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB384/20261/H20V2614090"
+  },
+  {
+   "date": "2026-03-11",
+   "chamber": "lower",
+   "motion": "Passed House (99-Y 0-N 0-A)",
+   "yes": 99,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB384/20261/26110984"
+  }
+ ],
+ "signals": {
+  "days_since_action": 245,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/SB384/text/CHAP0426",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/SB384/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

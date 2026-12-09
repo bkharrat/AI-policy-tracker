@@ -1,0 +1,84 @@
+{
+ "id": "pa-2025-sb-508",
+ "jurisdiction": {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB508",
+ "title": "Prohibiting solar radiation modification or sunlight reflection methods, cloud seeding and polluting atmospheric interventions within this Commonwealth; imposing duties on the Pennsylvania State Police and sheriffs; and imposing penalties.",
+ "summary": {
+  "text": "An Act prohibiting solar radiation modification or sunlight reflection methods, cloud seeding and polluting atmospheric interventions within this Commonwealth; imposing duties on the Pennsylvania State Police and sheriffs; and imposing penalties.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-21",
+  "last_action": "2025-03-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Agriculture & Rural Affairs",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Doug Mastriano",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-033"
+  },
+  {
+   "name": "Camera Bartolotta",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-046"
+  },
+  {
+   "name": "Dawn Keefer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-031"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 628,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0508/PN0469",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/PA/bill/SB508/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

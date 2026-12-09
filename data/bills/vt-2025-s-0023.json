@@ -1,0 +1,124 @@
+{
+ "id": "vt-2025-s-0023",
+ "jurisdiction": {
+  "code": "VT",
+  "name": "Vermont",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "S0023",
+ "title": "An act relating to the use of synthetic media in elections",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-20"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-02-18"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-22",
+  "last_action": "2026-03-11",
+  "enacted": "2026-03-10",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate Message: Signed by Governor March 5, 2026",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Ruth Hardy",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-ADD"
+  },
+  {
+   "name": "Alison Clarkson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-WIN"
+  },
+  {
+   "name": "Brian Collamore",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-RUT"
+  },
+  {
+   "name": "Robert Norris",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-FRA"
+  },
+  {
+   "name": "Tanya Vyhovsky",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-CHI"
+  },
+  {
+   "name": "Anne Watson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-WAS"
+  },
+  {
+   "name": "Rebecca White",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-WIN"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 273,
+  "bipartisan_share": 0.286,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT075/ACT075%20As%20Enacted.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VT/bill/S0023/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,98 @@
+{
+ "id": "nv-2025-ab-271",
+ "jurisdiction": {
+  "code": "NV",
+  "name": "Nevada",
+  "level": "state"
+ },
+ "session": "83rd Legislature (2025)",
+ "identifier": "AB271",
+ "title": "Revises provisions relating to elections. (BDR 24-138)",
+ "summary": {
+  "text": "AN ACT relating to elections; prohibiting the use of artificial intelligence in equipment used for voting, ballot processing or ballot counting; requiring certain published material that is generated through the use of artificial intelligence or that includes a materially deceptive depiction of a candidate to include certain disclosures; prohibiting, with certain exceptions, the distribution of synthetic media that contains a deceptive and fraudulent deepfake of a candidate; providing penalties; and providing other matters properly relating thereto.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-20",
+  "last_action": "2025-04-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "(Pursuant to Joint Standing Rule No. 14.3.1, no further action allowed.)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bert Gurr",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-033"
+  },
+  {
+   "name": "Rich DeLong",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-026"
+  },
+  {
+   "name": "Brian Hibbetts",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Alexis Hansen",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-032"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 606,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.leg.state.nv.us/Session/83rd2025/Bills/AB/AB271.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-04-12"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NV/bill/AB271/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,106 @@
+{
+ "id": "md-2025-hb-981",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB981",
+ "title": "State Department of Education and Department of Information Technology - Evaluation on Artificial Intelligence in Public Schools",
+ "summary": {
+  "text": "Requiring the State Department of Education to conduct an evaluation on the use and potential use of artificial intelligence in public schools; requiring that the evaluation consist of a survey of local school systems and a review of available systems that use artificial intelligence to assist with student learning; requiring the Department of Information Technology to assist the State Department of Education in performing its review; and requiring the Department to issue a final report on the results of the evaluation by December 15, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-31"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-31"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-31",
+  "last_action": "2025-02-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 2/24 at 11:00 a.m.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Eric Ebersole",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-044"
+  },
+  {
+   "name": "Caylin Young",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045"
+  },
+  {
+   "name": "Aaron Kaufman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Cheryl Pasteur",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Edith Patterson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Jared Solomon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 670,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/hb/hb0981f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB981/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

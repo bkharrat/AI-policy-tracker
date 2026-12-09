@@ -1,0 +1,127 @@
+{
+ "id": "or-2026-hb-4018",
+ "jurisdiction": {
+  "code": "OR",
+  "name": "Oregon",
+  "level": "state"
+ },
+ "session": "2026 Legislative Measures",
+ "identifier": "HB4018",
+ "title": "Relating to elections; and declaring an emergency.",
+ "summary": {
+  "text": "The Act changes laws about campaign money. (Flesch Readability Score: 66.7). Modifies the timelines for the enactment of certain campaign finance regulations. Modifies the names of certain political committees. Modifies provisions related to in-kind contributions and provisions related to campaign funds that may be carried forward. Temporarily reenacts previously repealed provisions related to covered organizations. Permits corporations and labor unions to establish separate, segregated funds that operate like political committees. Modifies specified deadlines regarding certain filings. Permits a person to cure a violation of election laws. Declares an emergency, effective on passage.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-05"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-05"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-02",
+  "last_action": "2026-04-13",
+  "enacted": "2026-04-09",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chapter 139, (2026 Laws): Effective date April 9, 2026.",
+  "chamber": "lower"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2026-02-17",
+   "chamber": "lower",
+   "motion": "House Committee Do pass with amendments and be referred to Ways and Means. (Printed A-Eng.)",
+   "yes": 6,
+   "no": 1,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2026R1/CommitteeReports/MajorityReport/40228"
+  },
+  {
+   "date": "2026-03-03",
+   "chamber": "lower",
+   "motion": "House Committee Do pass with amendments to the A-Eng bill. (Printed B-Eng.)",
+   "yes": 17,
+   "no": 7,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2026R1/CommitteeReports/MajorityReport/40417"
+  },
+  {
+   "date": "2026-03-05",
+   "chamber": "lower",
+   "motion": "House Committee Do Pass the B-Eng bill",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2026R1/CommitteeReports/MajorityReport/40448"
+  },
+  {
+   "date": "2026-03-05",
+   "chamber": "lower",
+   "motion": "House Third Reading",
+   "yes": 39,
+   "no": 19,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/MeasureVotes?id=669972"
+  },
+  {
+   "date": "2026-03-05",
+   "chamber": "upper",
+   "motion": "Senate Third Reading",
+   "yes": 20,
+   "no": 9,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/MeasureVotes?id=670094"
+  }
+ ],
+ "signals": {
+  "days_since_action": 240,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/HB4018/Enrolled",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OR/bill/HB4018/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

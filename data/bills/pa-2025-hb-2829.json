@@ -1,0 +1,99 @@
+{
+ "id": "pa-2025-hb-2829",
+ "jurisdiction": {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB2829",
+ "title": "Providing for the establishment of standards, protections and transparency of artificial intelligence frameworks developed by frontier developers; imposing duties on the Pennsylvania Emergency Management Agency and the Attorney General; and imposing penalties.",
+ "summary": {
+  "text": "An Act providing for the establishment of standards, protections and transparency of artificial intelligence frameworks developed by frontier developers; imposing duties on the Pennsylvania Emergency Management Agency and the Attorney General; and imposing penalties.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models",
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-10-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-10-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-10-05",
+  "last_action": "2026-10-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Communications & Technology",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Manuel Guzman",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-127"
+  },
+  {
+   "name": "Carol Hill-Evans",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Danilo Burgos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-197"
+  },
+  {
+   "name": "Dan Williams",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-074"
+  },
+  {
+   "name": "Ben Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-153"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 65,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.164
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2829/PN4002",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/PA/bill/HB2829/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

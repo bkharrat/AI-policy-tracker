@@ -1,0 +1,138 @@
+{
+ "id": "il-2025-sb-3262",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB3262",
+ "title": "COMPANION AI PROTECTION ACT",
+ "summary": {
+  "text": "Creates the Companion Artificial Intelligence Protection Act. Provides that an operator of a companion artificial intelligence product shall not deploy or operate a companion artificial intelligence product that incorporates specified features. Provides for auditing and reporting requirements. Provides that an operator shall provide a clear notification during an interaction with a companion artificial intelligence product informing the user that the user is communicating with a companion artificial intelligence product. Requires the implementation of mandatory user safeguards, including a crisis intervention protocol. Sets forth provisions concerning liability and enforcement. Effective January 1, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-03",
+  "last_action": "2026-05-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 3-9(a) / Re-referred to Assignments",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Mary Edly-Allen",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "Rachel Ventura",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-043"
+  },
+  {
+   "name": "Meg Loughran Cappel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-049"
+  },
+  {
+   "name": "Lakesia Collins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Graciela Guzman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Robert Martwick",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Karina Villa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "Mark Walker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Suzanne Glowiak Hilton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-023"
+  },
+  {
+   "name": "Mike Porfirio",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Napoleon Harris",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 201,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207378&DocName=10400SB3262&DocNum=3262&DocTypeID=SB&LegID=166032&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB3262/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

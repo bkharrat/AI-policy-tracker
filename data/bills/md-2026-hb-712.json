@@ -1,0 +1,76 @@
+{
+ "id": "md-2026-hb-712",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB712",
+ "title": "Civil Actions - Product Liability - Artificial Intelligence Systems",
+ "summary": {
+  "text": "Establishing a cause of action against a developer of a certain artificial intelligence system for defective design, failure to provide adequate instruction or warning, and breach of express warranty; establishing that a deployer of a certain artificial intelligence system may be sued in lieu of a developer under certain circumstances; authorizing the Attorney General to bring an action against a developer or a deployer for harm caused by a certain dangerous or defective product; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-02",
+  "last_action": "2026-02-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 2/25 at 1:00 p.m.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Robin Grammer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-006"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 307,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0712f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB712/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

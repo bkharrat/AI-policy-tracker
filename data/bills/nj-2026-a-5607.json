@@ -1,0 +1,108 @@
+{
+ "id": "nj-2026-a-5607",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A5607",
+ "title": "Establishes content and data privacy requirements for chatbot providers.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-10-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-10-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-10-05",
+  "last_action": "2026-10-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported and Referred to Assembly Appropriations Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Cody Miller",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-004"
+  },
+  {
+   "name": "Marisa Sweeney",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-025"
+  },
+  {
+   "name": "Joe Danielsen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-017"
+  },
+  {
+   "name": "Anthony Angelozzi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Sterley Stanley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-10-19",
+   "chamber": "lower",
+   "motion": "Assembly Public Safety and Preparedness Committee Committee: Reported Favorably",
+   "yes": 5,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5607"
+  }
+ ],
+ "signals": {
+  "days_since_action": 51,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.172
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A6000/5607_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5607/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

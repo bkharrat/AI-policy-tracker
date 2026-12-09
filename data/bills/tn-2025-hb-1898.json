@@ -1,0 +1,220 @@
+{
+ "id": "tn-2025-hb-1898",
+ "jurisdiction": {
+  "code": "TN",
+  "name": "Tennessee",
+  "level": "state"
+ },
+ "session": "114th General Assembly",
+ "identifier": "HB1898",
+ "title": "AN ACT to amend Tennessee Code Annotated, Title 4; Title 10, Chapter 7; Title 47; Title 58 and Title 68, relative to artificial intelligence.",
+ "summary": {
+  "text": "As introduced, enacts the \"Artificial Intelligence Public Safety and Child Protection Transparency Act.\" - Amends TCA Title 4; Title 10, Chapter 7; Title 47; Title 58 and Title 68.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models",
+  "chatbots-minors",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-22",
+  "last_action": "2026-04-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Received from House, Passed on First Consideration",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jason Zachary",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-014"
+  },
+  {
+   "name": "Mark Cochran",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Rusty Grills",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-077"
+  },
+  {
+   "name": "Dennis Powers",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-036"
+  },
+  {
+   "name": "John Crawford",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-001"
+  },
+  {
+   "name": "Jerome Moon",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Kirk Haston",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-072"
+  },
+  {
+   "name": "Jake McCalmon",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-063"
+  },
+  {
+   "name": "Gino Bulso",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Dan Howell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Susan Lynn",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Mary Littleton",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-078"
+  },
+  {
+   "name": "David Hawk",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Rebecca Alexander",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Richard Scarbrough",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Jason Powell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-053"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-18",
+   "chamber": "lower",
+   "motion": "HOUSE BANKING AND CONSUMER AFFAIRS SUBCOMMITTEE: Rec for pass if am by s/c ref. to Commerce Committee",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB1898&ga=114"
+  },
+  {
+   "date": "2026-03-25",
+   "chamber": "lower",
+   "motion": "HOUSE COMMERCE COMMITTEE: Rec. for pass. if am., ref. to Government Operations Committee",
+   "yes": 20,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB1898&ga=114"
+  },
+  {
+   "date": "2026-03-30",
+   "chamber": "lower",
+   "motion": "HOUSE GOVERNMENT OPERATIONS COMMITTEE: Rec. for pass; ref to Calendar & Rules Committee",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB1898&ga=114"
+  },
+  {
+   "date": "2026-04-16",
+   "chamber": "lower",
+   "motion": "FLOOR VOTE: REGULAR CALENDAR AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+   "yes": 94,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB1898&ga=114"
+  },
+  {
+   "date": "2026-04-16",
+   "chamber": "lower",
+   "motion": "FLOOR VOTE: REGULAR CALENDAR MOTION TO ADOPT AMENDMENT # 3 BY ZACHARY PASSAGE ON THIRD CONSIDERATION",
+   "yes": 92,
+   "no": 1,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB1898&ga=114"
+  }
+ ],
+ "signals": {
+  "days_since_action": 233,
+  "bipartisan_share": 0.062,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.tn.gov/Bills/114/Bill/HB1898.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TN/bill/HB1898/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

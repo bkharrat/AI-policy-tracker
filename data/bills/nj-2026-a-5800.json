@@ -1,0 +1,82 @@
+{
+ "id": "nj-2026-a-5800",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A5800",
+ "title": "Establishes public-private partnerships to develop artificial intelligence job training.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "government-use",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-11-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-11-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-11-16",
+  "last_action": "2026-11-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Cody Miller",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-004"
+  },
+  {
+   "name": "Christopher Tully",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 23,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.187
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A6000/5800_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5800/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

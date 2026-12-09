@@ -1,0 +1,78 @@
+{
+ "id": "wv-2026-sb-454",
+ "jurisdiction": {
+  "code": "WV",
+  "name": "West Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB454",
+ "title": "Stop Non-Consensual Distribution of Intimate Deep Fake Media Act",
+ "summary": {
+  "text": "The purpose of this bill is to create the Stop Non-Consensual Distribution of Intimate Deep Fake Media Act.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-16",
+  "last_action": "2026-01-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "To Judiciary",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Laura Wakim Chapman",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-001"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 327,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb454%20intr.htm&yr=2026&sesstype=RS&i=454",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WV/bill/SB454/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

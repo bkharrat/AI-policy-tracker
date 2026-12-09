@@ -1,0 +1,156 @@
+{
+ "id": "me-2025-ld-2162",
+ "jurisdiction": {
+  "code": "ME",
+  "name": "Maine",
+  "level": "state"
+ },
+ "session": "132nd Legislature",
+ "identifier": "LD2162",
+ "title": "An Act to Regulate and Prevent Children's Access to Artificial Intelligence Chatbots with Human-like Features and Social Artificial Intelligence Companions",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-08"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-04-09"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-04-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Possession of the Senate when the Legislature adjourned Sine Die and was PLACED IN THE LEGISLATIVE FILES. (DEAD)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Lori Gramlich",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-131"
+  },
+  {
+   "name": "Donna Bailey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Michael Brennan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-115"
+  },
+  {
+   "name": "Ryan Fecteau",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-132"
+  },
+  {
+   "name": "Robert Foley",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-145"
+  },
+  {
+   "name": "Kristi Mathieson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-151"
+  },
+  {
+   "name": "Matthew Moonen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-117"
+  },
+  {
+   "name": "Teresa Pierce",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "Melanie Sachs",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-102"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-09",
+   "chamber": "lower",
+   "motion": "Enactment - Emer RC #803",
+   "yes": 104,
+   "no": 43,
+   "result": "pass",
+   "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280101203&chamber=House&serialnumber=803"
+  },
+  {
+   "date": "2026-04-09",
+   "chamber": "upper",
+   "motion": "Accept Report 'a' Ought To Pass As Amended RC #932",
+   "yes": 20,
+   "no": 14,
+   "result": "pass",
+   "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280101203&chamber=Senate&serialnumber=932"
+  }
+ ],
+ "signals": {
+  "days_since_action": 224,
+  "bipartisan_share": 0.111,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP1451&item=1&snum=132",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-04-29",
+  "no governor action recorded within 90 days of the last action"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ME/bill/LD2162/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

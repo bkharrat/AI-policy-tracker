@@ -1,0 +1,90 @@
+{
+ "id": "nj-2026-a-5496",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A5496",
+ "title": "Regulates use of artificial intelligence in certain mortgage lending decision tools to minimize discrimination in lending.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-09-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-09-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-09-14",
+  "last_action": "2026-11-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported and Referred to Assembly Housing Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Maureen Rowan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-002"
+  },
+  {
+   "name": "Michael Venezia",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-034"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-11-16",
+   "chamber": "lower",
+   "motion": "Assembly Science, Innovation and Technology Committee: Reported Favorably",
+   "yes": 5,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5496"
+  }
+ ],
+ "signals": {
+  "days_since_action": 23,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.187
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A5500/5496_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5496/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

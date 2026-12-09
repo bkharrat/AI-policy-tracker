@@ -1,0 +1,84 @@
+{
+ "id": "mo-2026-hb-2361",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB2361",
+ "title": "Establishes provisions relating to altered sexual depictions",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-08"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-10",
+  "last_action": "2026-02-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "HCS Reported Do Pass (H) - AYES: 10 NOES: 0 PRESENT: 1",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Melissa Schmidt",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-141"
+  },
+  {
+   "name": "Mike Jones",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-012"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 286,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/4792H.01I.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/HB2361/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

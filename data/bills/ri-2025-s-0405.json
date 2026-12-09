@@ -1,0 +1,82 @@
+{
+ "id": "ri-2025-s-0405",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "S0405",
+ "title": "Establishes the Rhode Island Clean Air Preservation Act that establishes a regulatory process to prohibit polluting atmospheric experimentation.",
+ "summary": {
+  "text": "HEALTH AND SAFETY -- THE RHODE ISLAND CLEAN AIR PRESERVATION ACT - Establishes the Rhode Island Clean Air Preservation Act that establishes a regulatory process to prohibit polluting atmospheric experimentation.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-26",
+  "last_action": "2025-02-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, referred to Senate Environment and Agriculture",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Elaine Morgan",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-034"
+  },
+  {
+   "name": "Leonidas Raptakis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-033"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 651,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText25/SenateText25/S0405.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/S0405/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

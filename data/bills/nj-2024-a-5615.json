@@ -1,0 +1,90 @@
+{
+ "id": "nj-2024-a-5615",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "A5615",
+ "title": "Requires AG to study use of artificial intelligence for certain law enforcement purposes and issue report.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-05-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-05-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-05",
+  "last_action": "2025-05-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, Referred to Assembly Public Safety and Preparedness Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Christopher Tully",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Annette Quijano",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Balvir Singh",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-007"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 583,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/A6000/5615_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5615/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,106 @@
+{
+ "id": "fl-2025-s-1400",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "S1400",
+ "title": "Removal of Altered Sexual Depictions Posted Without Consent",
+ "summary": {
+  "text": "Citing this act as \"Brooke's Law\"; requiring covered platforms to establish a process by a specified date for removal of altered sexual depictions posted without the consent of the identifiable person; providing immunity for good faith compliance, etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-26",
+  "last_action": "2025-04-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Laid on Table, companion bill(s) passed, see CS/CS/HB 1161 (Ch. 2025-133)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Alexis Calatayud",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-038"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-17",
+   "chamber": "upper",
+   "motion": "Senate Commerce and Tourism",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2025/1400/Vote/2025-03-17%200130PM~S01400%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2025-04-01",
+   "chamber": "upper",
+   "motion": "Senate Criminal Justice",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2025/1400/Vote/2025-04-01%200130PM~S01400%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2025-04-08",
+   "chamber": "upper",
+   "motion": "Senate Rules",
+   "yes": 24,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2025/1400/Vote/2025-04-08%200900AM~S01400%20Vote%20Record.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 595,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2025/1400/BillText/c1/HTML",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/S1400/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

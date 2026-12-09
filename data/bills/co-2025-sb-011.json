@@ -1,0 +1,237 @@
+{
+ "id": "co-2025-sb-011",
+ "jurisdiction": {
+  "code": "CO",
+  "name": "Colorado",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB011",
+ "title": "Detection Components for Wildfire Mitigation",
+ "summary": {
+  "text": "Concerning the use of artificial-intelligence-enabled detection components to mitigate wildfires.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-28"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-08",
+  "last_action": "2025-05-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Committee on Appropriations Lay Over Unamended - Amendment(s) Failed",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Lindsey Daugherty",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-019"
+  },
+  {
+   "name": "Cleave Simpson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Kyle Brown",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-012"
+  },
+  {
+   "name": "Ron Weinberg",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-051"
+  },
+  {
+   "name": "Mark Baisley",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Lisa Cutter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Cathy Kipp",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Dafna Michaelson Jenet",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-021"
+  },
+  {
+   "name": "Katie Wallace",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-017"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-19",
+   "chamber": "upper",
+   "motion": "Senate Transportation & Energy: Adopt amendment L.001",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/57ca283dfe60d0e787258c3600739642-sb25-011-0-activity-vote-summary"
+  },
+  {
+   "date": "2025-03-05",
+   "chamber": "upper",
+   "motion": "Senate Transportation & Energy: Reconsider amendment L.001",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/b5172e6f04fe983d87258c440070c8e9-sb25-011-0-activity-vote-summary"
+  },
+  {
+   "date": "2025-03-11",
+   "chamber": "upper",
+   "motion": "Senate Finance: Refer Senate Bill 25-011 to the Committee on Appropriations.",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/d9c0af0cf2723d2887258c4a006dfde3-sb25-011-0-activity-vote-summary"
+  },
+  {
+   "date": "2025-03-05",
+   "chamber": "upper",
+   "motion": "Senate Transportation & Energy: Adopt amendment L.003",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/b5172e6f04fe983d87258c440070c8e9-sb25-011-1-activity-vote-summary"
+  },
+  {
+   "date": "2025-03-05",
+   "chamber": "upper",
+   "motion": "Senate Transportation & Energy: Refer Senate Bill 25-011, as amended, to the Committee on Finance.",
+   "yes": 8,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/b5172e6f04fe983d87258c440070c8e9-sb25-011-2-activity-vote-summary"
+  },
+  {
+   "date": "2025-04-22",
+   "chamber": "upper",
+   "motion": "Senate Appropriations: Adopt amendment L.005",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/5a73f46d6057017087258c74004d73fb-sb25-011-0-activity-vote-summary"
+  },
+  {
+   "date": "2025-04-22",
+   "chamber": "upper",
+   "motion": "Senate Appropriations: Adopt amendment L.006",
+   "yes": 3,
+   "no": 4,
+   "result": "fail",
+   "url": "https://leg.colorado.gov/content/5a73f46d6057017087258c74004d73fb-sb25-011-1-activity-vote-summary"
+  },
+  {
+   "date": "2025-04-22",
+   "chamber": "upper",
+   "motion": "Senate Appropriations: Refer Senate Bill 25-011, as amended, to the Committee of the Whole.",
+   "yes": 6,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/5a73f46d6057017087258c74004d73fb-sb25-011-2-activity-vote-summary"
+  },
+  {
+   "date": "2025-04-24",
+   "chamber": "upper",
+   "motion": "Senate: Committee of the Whole Cow * (s.001)",
+   "yes": 15,
+   "no": 15,
+   "result": "fail",
+   "url": "https://leg.colorado.gov/content/sb25-011vote6cb116"
+  },
+  {
+   "date": "2025-04-24",
+   "chamber": "upper",
+   "motion": "Senate: Committee of the Whole Cow * (s.001)",
+   "yes": 14,
+   "no": 17,
+   "result": "fail",
+   "url": "https://leg.colorado.gov/content/sb25-011vote6bc4f6"
+  },
+  {
+   "date": "2025-04-25",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading Bill",
+   "yes": 26,
+   "no": 9,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/sb25-011vote583596"
+  },
+  {
+   "date": "2025-04-29",
+   "chamber": "lower",
+   "motion": "House Finance: Refer Senate Bill 25-011 to the Committee on Appropriations.",
+   "yes": 9,
+   "no": 4,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/71203642401d3ee787258c7b0082bef6-sb25-011-0-activity-vote-summary"
+  }
+ ],
+ "signals": {
+  "days_since_action": 575,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leg.colorado.gov/sites/default/files/documents/2025A/bills/2025a_011_ren.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CO/bill/SB011/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

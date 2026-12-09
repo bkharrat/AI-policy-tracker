@@ -1,0 +1,98 @@
+{
+ "id": "la-2026-hb-734",
+ "jurisdiction": {
+  "code": "LA",
+  "name": "Louisiana",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB734",
+ "title": "Creates a consumer bill of rights regarding artificial intelligence",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes",
+  "sexual-deepfakes",
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-27"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-27",
+  "last_action": "2026-03-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Withdrawn from the files of the House.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Josh Carlson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-043"
+  },
+  {
+   "name": "Daryl Deshotel",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Laurie Schlegel",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-082"
+  },
+  {
+   "name": "Kim Carver",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-089"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 254,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1446623",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/LA/bill/HB734/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,180 @@
+{
+ "id": "wa-2025-sb-5395",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB5395",
+ "title": "Making improvements to transparency and accountability in the prior authorization determination process.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-11"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-12"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-21",
+  "last_action": "2026-03-23",
+  "enacted": "2026-03-23",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date 6/11/2026*.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Tina Orwall",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-033"
+  },
+  {
+   "name": "Ron Muzzall",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Robert Hasegawa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Liz Lovelett",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-040"
+  },
+  {
+   "name": "T'wina Nobles",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-028"
+  },
+  {
+   "name": "Vandana Slatter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-048A"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-21",
+   "chamber": "upper",
+   "motion": "Senate Committee on Health & Long-Term Care: 1st substitute bill be substituted, do pass",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132984&actionText=HLTC%20-%20Majority%3B%201st%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=32878&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-01-27",
+   "chamber": "upper",
+   "motion": "Senate Committee on Ways & Means: 2nd substitute bill be substituted, do pass",
+   "yes": 21,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132984&actionText=WM%20-%20Majority%3B%202nd%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=33739&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-02-11",
+   "chamber": "upper",
+   "motion": "Senate 3rd Reading & Final Passage",
+   "yes": 48,
+   "no": 1,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=132984&chamber=Senate&actionHistoryDate=02-11-2026&indexOnDayByChamber=1&billNumber=5395&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-02-25",
+   "chamber": "lower",
+   "motion": "House Committee on Health Care & Wellness: do pass with amendment(s)",
+   "yes": 16,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132984&actionText=HCW%20-%20Majority%3B%20do%20pass%20with%20amendment%28s%29.&mId=34034&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-03-02",
+   "chamber": "lower",
+   "motion": "House Committee on Appropriations: do pass with amendment(s) but without amendment(s) by Health Care &amp; Wellness",
+   "yes": 29,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132984&actionText=APP%20-%20Majority%3B%20do%20pass%20with%20amendment%28s%29%20but%20without%20amendment%28s%29%20by%20Health%20Care%20%26amp%3B%20Wellness.&mId=34090&"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "lower",
+   "motion": "House Final Passage as Amended by the House",
+   "yes": 94,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=132984&chamber=House&actionHistoryDate=03-04-2026&indexOnDayByChamber=1&billNumber=5395&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-03-09",
+   "chamber": "upper",
+   "motion": "Senate Final Passage as Amended by the House",
+   "yes": 49,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=132984&chamber=Senate&actionHistoryDate=03-09-2026&indexOnDayByChamber=1&billNumber=5395&isInit=False&biennium=2025-26"
+  }
+ ],
+ "signals": {
+  "days_since_action": 261,
+  "bipartisan_share": 0.167,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5395-S2.SL.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/SB5395/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

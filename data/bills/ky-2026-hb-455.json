@@ -1,0 +1,110 @@
+{
+ "id": "ky-2026-hb-455",
+ "jurisdiction": {
+  "code": "KY",
+  "name": "Kentucky",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB455",
+ "title": "AN ACT relating to artificial intelligence and declaring an emergency.",
+ "summary": {
+  "text": "Create new sections of KRS Chapter 367 to define terms; restrict the use of artificial intelligence by certain licensed professionals in therapy and psychotherapy services; prohibit licensed professionals from using artificial intelligence to assist in providing supplementary support in therapy or psychotherapy services where the client's therapeutic session is recorded; provide exceptions; prohibit advertising or offering therapy or psychotherapy services unless the therapy or psychotherapy services are conducted by a licensed professional; limit how a licensed professional may use artificial intelligence; require all records between a licensed professional and a patient to be confidential; grant enforcement authority to the relevant board; exclude religious counseling, peer support, and self-help materials; EMERGENCY.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-24"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-21",
+  "last_action": "2026-02-24",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "to Committee on Committees (S)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Kimberly Banta",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-063"
+  },
+  {
+   "name": "Beverly Chester-Burton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Sarah Stalker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Lisa Willner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-035"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-23",
+   "chamber": "lower",
+   "motion": "House: Veto Override RCS# 127",
+   "yes": 88,
+   "no": 7,
+   "result": "pass",
+   "url": "https://apps.legislature.ky.gov/record/26RS/hb455/vote_history.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 288,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb455/bill.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/KY/bill/HB455/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

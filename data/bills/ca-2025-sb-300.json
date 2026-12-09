@@ -1,0 +1,115 @@
+{
+ "id": "ca-2025-sb-300",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB300",
+ "title": "Companion chatbots.",
+ "summary": {
+  "text": "An act to amend Section 22602 of the Business and Professions Code, relating to artificial intelligence.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-19"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-01-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-10",
+  "last_action": "2026-08-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Ordered to inactive file on request of Assembly Member Aguiar-Curry.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Steve Padilla",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-018"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-13",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB300"
+  },
+  {
+   "date": "2026-01-26",
+   "chamber": "upper",
+   "motion": "Senate 3rd Reading SB300 Padilla",
+   "yes": 38,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB300"
+  },
+  {
+   "date": "2026-07-01",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Appropriations]",
+   "yes": 12,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB300"
+  },
+  {
+   "date": "2026-08-13",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB300"
+  }
+ ],
+ "signals": {
+  "days_since_action": 101,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.432
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB300#97AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/SB300/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

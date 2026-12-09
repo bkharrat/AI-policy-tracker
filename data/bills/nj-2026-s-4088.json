@@ -1,0 +1,78 @@
+{
+ "id": "nj-2026-s-4088",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "S4088",
+ "title": "Prohibits advertising generative artificial intelligence as able to practice regulated profession or occupation.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-05-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-04",
+  "last_action": "2026-05-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced in the Senate, Referred to Senate Commerce Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Raj Mukherji",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-032"
+  },
+  {
+   "name": "Joseph Lagana",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-038"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 219,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/S4500/4088_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S4088/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

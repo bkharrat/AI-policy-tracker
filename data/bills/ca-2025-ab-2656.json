@@ -1,0 +1,177 @@
+{
+ "id": "ca-2025-ab-2656",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB2656",
+ "title": "Public employees: notice: artificial intelligence performing service within scope of work.",
+ "summary": {
+  "text": "An act to add Section 3558.10 to the Government Code, relating to public employment.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "vetoed",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-19"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-26"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-08-25"
+  },
+  {
+   "stage": "vetoed",
+   "date": "2026-09-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-20",
+  "last_action": "2026-09-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Vetoed by Governor.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Cottie Petrie-Norris",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-073"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-16",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Public Employment and Retirement]",
+   "yes": 14,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2656"
+  },
+  {
+   "date": "2026-04-22",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Appropriations]",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2656"
+  },
+  {
+   "date": "2026-05-14",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2656"
+  },
+  {
+   "date": "2026-05-26",
+   "chamber": "lower",
+   "motion": "AB 2656 Petrie-Norris Assembly Third Reading",
+   "yes": 72,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2656"
+  },
+  {
+   "date": "2026-06-17",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Privacy, Digital Technologies, and Consumer Protection]",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2656"
+  },
+  {
+   "date": "2026-06-29",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2656"
+  },
+  {
+   "date": "2026-08-03",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2656"
+  },
+  {
+   "date": "2026-08-13",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2656"
+  },
+  {
+   "date": "2026-08-24",
+   "chamber": "upper",
+   "motion": "Assembly 3rd Reading AB2656 Petrie-Norris By Smallwood-Cuevas",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2656"
+  },
+  {
+   "date": "2026-08-25",
+   "chamber": "lower",
+   "motion": "AB 2656 Petrie-Norris Concurrence in Senate Amendments",
+   "yes": 74,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2656"
+  }
+ ],
+ "signals": {
+  "days_since_action": 70,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.403
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2656#95ENR",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB2656/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

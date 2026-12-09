@@ -1,0 +1,319 @@
+{
+ "id": "pa-2025-hb-1925",
+ "jurisdiction": {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB1925",
+ "title": "Providing for artificial intelligence in facilities, for artificial intelligence use by insurers and for artificial intelligence use by MA or CHIP managed care plans; imposing duties on the Department of Health, the Insurance Department and the Department of Human Services; and imposing penalties.",
+ "summary": {
+  "text": "An Act amending Titles 35 (Health and Safety), 40 (Insurance) and 67 (Public Welfare) of the Pennsylvania Consolidated Statutes, providing for artificial intelligence in facilities, for artificial intelligence use by insurers and for artificial intelligence use by MA or CHIP managed care plans; imposing duties on the Department of Health, the Insurance Department and the Department of Human Services; and imposing penalties.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-10-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-10-06"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-09-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-10-06",
+  "last_action": "2026-10-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Institutional Sustainability & Innovation",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Arvind Venkat",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-030"
+  },
+  {
+   "name": "Joseph Hogan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-142"
+  },
+  {
+   "name": "Tarik Khan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-194"
+  },
+  {
+   "name": "Bridget Kosierowski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-114"
+  },
+  {
+   "name": "Gregory Scott",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Carol Hill-Evans",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Robert Freeman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-136"
+  },
+  {
+   "name": "Nikki Rivera",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Liz Hanbidge",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "James Haddock",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-118"
+  },
+  {
+   "name": "Ben Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-153"
+  },
+  {
+   "name": "La'Tasha Mayes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Kristine Howard",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-167"
+  },
+  {
+   "name": "Manuel Guzman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-127"
+  },
+  {
+   "name": "Kyle Donahue",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-113"
+  },
+  {
+   "name": "Mark Gillen",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-128"
+  },
+  {
+   "name": "Roni Green",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-190"
+  },
+  {
+   "name": "Benjamin Waxman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-182"
+  },
+  {
+   "name": "Tarah Probst",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-189"
+  },
+  {
+   "name": "Christopher Pielli",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-156"
+  },
+  {
+   "name": "Jeanne McNeill",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-133"
+  },
+  {
+   "name": "Lisa Borowski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-168"
+  },
+  {
+   "name": "Melissa Shusterman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-157"
+  },
+  {
+   "name": "Darisha Parker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-198"
+  },
+  {
+   "name": "Johanny Cepeda-Freytiz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-129"
+  },
+  {
+   "name": "Steven Malagari",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-053"
+  },
+  {
+   "name": "Roman Kozak",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Sean Dougherty",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-172"
+  },
+  {
+   "name": "Brian Munroe",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-144"
+  },
+  {
+   "name": "Carol Kazeem",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-159"
+  },
+  {
+   "name": "Tina Davis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-141"
+  },
+  {
+   "name": "David Madsen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-104"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-05",
+   "chamber": "lower",
+   "motion": "House Communications &amp; Technology: PN2403 A02691, Adopt Amendment",
+   "yes": 0,
+   "no": 0,
+   "result": "fail",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=2127&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-05-05",
+   "chamber": "lower",
+   "motion": "House Communications &amp; Technology: PN2403 A03160, Adopt Amendment",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=2128&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-05-05",
+   "chamber": "lower",
+   "motion": "House Communications &amp; Technology: PN2403, Report Bill As Amended",
+   "yes": 19,
+   "no": 7,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=2129&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-09-29",
+   "chamber": "lower",
+   "motion": "House Floor: PN3349 A04011",
+   "yes": 203,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=1386"
+  },
+  {
+   "date": "2026-09-30",
+   "chamber": "lower",
+   "motion": "House Appropriations: PN3349, Re-report Bill As Committed",
+   "yes": 37,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=62&rollcallid=2914&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-09-30",
+   "chamber": "lower",
+   "motion": "House Floor: PN3963, FINAL PASSAGE",
+   "yes": 144,
+   "no": 59,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=1415"
+  }
+ ],
+ "signals": {
+  "days_since_action": 56,
+  "bipartisan_share": 0.094,
+  "lobbying_filings": 0,
+  "momentum": 0.507
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1925/PN3963",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/PA/bill/HB1925/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

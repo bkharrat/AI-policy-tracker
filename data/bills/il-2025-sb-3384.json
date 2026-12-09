@@ -1,0 +1,84 @@
+{
+ "id": "il-2025-sb-3384",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB3384",
+ "title": "AI COMPANION MODEL SAFETY ACT",
+ "summary": {
+  "text": "Creates the Artificial Intelligence Companion Model Safety Act. Provides that an operator shall not operate or provide an artificial intelligence companion to a user unless the artificial intelligence companion contains a protocol to take reasonable efforts to detect and address suicidal ideation or expressions of self-harm by a user to the artificial intelligence companion. Provides that an operator shall provide a clear and conspicuous notification to a user that states, either verbally or in text, that the user is not communicating with a human, at specified times. Provides for civil penalties. Provides that all moneys collected under the Act shall be deposited into the Statewide 9-8-8 Trust Fund. Amends the State Finance Act to make a conforming change. Effective January 1, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-04",
+  "last_action": "2026-05-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Suspend Rule 21 - Prevailed 066-029-000",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Laura Ellman",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "Rachel Ventura",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-043"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 198,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207615&DocName=10400SB3384&DocNum=3384&DocTypeID=SB&LegID=166269&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB3384/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

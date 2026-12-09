@@ -1,0 +1,140 @@
+{
+ "id": "wa-2025-sb-6284",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB6284",
+ "title": "Providing consumer protections for artificial intelligence systems.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-22",
+  "last_action": "2026-02-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public hearing in the Senate Committee on Ways & Means at 1:30 PM.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Marko Liias",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "Matt Boehnke",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-008"
+  },
+  {
+   "name": "Sharon Shewmake",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-042"
+  },
+  {
+   "name": "Paul Harris",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Steven Conway",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-029"
+  },
+  {
+   "name": "Robert Hasegawa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "T'wina Nobles",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-028"
+  },
+  {
+   "name": "Derek Stanford",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "Keith Wagoner",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-039"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-03",
+   "chamber": "upper",
+   "motion": "Senate Committee on Environment, Energy & Technology: 1st substitute bill be substituted, do pass",
+   "yes": 8,
+   "no": 2,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=136326&actionText=ENET%20-%20Majority%3B%201st%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=33882&isInit=False&biennium=2025-26"
+  }
+ ],
+ "signals": {
+  "days_since_action": 306,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/6284-S.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/SB6284/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,149 @@
+{
+ "id": "ut-2026-hb-0320",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2026 General Session",
+ "identifier": "HB0320",
+ "title": "Office of Artificial Intelligence Policy Amendments",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-17"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-06"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-22",
+  "last_action": "2026-03-18",
+  "enacted": "2026-03-18",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Governor Signed in Lieutenant Governor's office for filing",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Paul Cutler",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-018"
+  },
+  {
+   "name": "Kirk Cullimore",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "lower",
+   "motion": "House Comm - Amendment Recommendation",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=39522"
+  },
+  {
+   "date": "2026-02-04",
+   "chamber": "lower",
+   "motion": "House Comm - Favorable Recommendation",
+   "yes": 7,
+   "no": 1,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=39523"
+  },
+  {
+   "date": "2026-02-17",
+   "chamber": "lower",
+   "motion": "House/ passed 3rd reading",
+   "yes": 69,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=451&house=H"
+  },
+  {
+   "date": "2026-02-23",
+   "chamber": "upper",
+   "motion": "Senate Comm - Favorable Recommendation",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=40721"
+  },
+  {
+   "date": "2026-02-26",
+   "chamber": "upper",
+   "motion": "Senate/ passed 2nd reading",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=1298&house=S"
+  },
+  {
+   "date": "2026-02-27",
+   "chamber": "upper",
+   "motion": "Senate/ passed 3rd reading",
+   "yes": 28,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=1412&house=S"
+  }
+ ],
+ "signals": {
+  "days_since_action": 266,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0320.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/HB0320/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,84 @@
+{
+ "id": "ar-2025-hb-1518",
+ "jurisdiction": {
+  "code": "AR",
+  "name": "Arkansas",
+  "level": "state"
+ },
+ "session": "95th General Assembly (2025 Regular)",
+ "identifier": "HB1518",
+ "title": "To Create The Offense Of Creating, Distributing, Possessing, Or Viewing Artificial Intelligence-generated Matter Depicting Sexually Explicit Conduct Involving A Child.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-18",
+  "last_action": "2025-03-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "WITHDRAWN BY AUTHOR",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Stephen Meeks",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-042"
+  },
+  {
+   "name": "Missy Irvin",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-024"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 631,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2025R%2FPublic%2FHB1518.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AR/bill/HB1518/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

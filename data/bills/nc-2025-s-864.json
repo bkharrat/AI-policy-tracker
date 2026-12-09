@@ -1,0 +1,99 @@
+{
+ "id": "nc-2025-s-864",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "S864",
+ "title": "Safe and Responsible AI in Schools Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-04-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-28",
+  "last_action": "2026-04-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Ref To Com On Rules and Operations of the Senate",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Dana Jones",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "Woodson Bradley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-042"
+  },
+  {
+   "name": "Jim Burgin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Norman Sanderson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Vickie Sawyer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-037"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 224,
+  "bipartisan_share": 0.2,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S864v1.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/S864/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

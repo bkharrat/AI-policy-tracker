@@ -1,0 +1,109 @@
+{
+ "id": "ms-2026-hb-1723",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1723",
+ "title": "Artificial intelligence; define.",
+ "summary": {
+  "text": "An Act To Define The Term \"artificial Intelligence\"; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-19"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-02-27"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-19",
+  "last_action": "2026-03-09",
+  "enacted": "2026-03-09",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by Governor",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Jill Ford",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-073"
+  },
+  {
+   "name": "Omeria Scott",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-080"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "lower",
+   "motion": "House Passed",
+   "yes": 87,
+   "no": 22,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0300027.pdf"
+  },
+  {
+   "date": "2026-02-26",
+   "chamber": "upper",
+   "motion": "Senate Passed",
+   "yes": 49,
+   "no": 0,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0520003.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 275,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1700-1799/HB1723SG.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/HB1723/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "il-2025-sb-2398",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB2398",
+ "title": "SPORTS WAGERING-AI RESTRICTION",
+ "summary": {
+  "text": "Amends the Sports Wagering Act. Prohibits a sports wagering licensee from using artificial intelligence to: (1) track the sports wagers of an individual; (2) create an offer or promotion targeting a specific individual; or (3) create a gambling product.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-08-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-07",
+  "last_action": "2025-08-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Added as Co-Sponsor Sen. David Koehler",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "William Cunningham",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Willie Preston",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "David Koehler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-046"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 471,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202201&DocName=10400SB2398&DocNum=2398&DocTypeID=SB&LegID=162416&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB2398/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

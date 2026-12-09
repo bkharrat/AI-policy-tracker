@@ -1,0 +1,78 @@
+{
+ "id": "il-2025-hb-3529",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB3529",
+ "title": "AI PRINCIPLES",
+ "summary": {
+  "text": "Creates the Illinois High-Impact AI Governance Principles and Disclosure Act. Makes findings. Defines terms. Requires the Department of Innovation and Technology to adopt rules regulating businesses that use AI systems to ensure compliance with the 5 principles of AI governance. Lists the 5 principles of AI governance. Requires the Department to adopt rules to ensure that a business that uses an AI system publishes a report on the business's website, with certain requirements. Provides for a civil penalty for violations. Limits applicability to businesses with 10 or more employees. Effective January 1, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-07",
+  "last_action": "2025-03-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 19(a) / Re-referred to Rules Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Janet Yang Rohr",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-041"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 628,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202007&DocName=10400HB3529&DocNum=3529&DocTypeID=HB&LegID=162219&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB3529/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,125 @@
+{
+ "id": "ny-2025-a-06767",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A06767",
+ "title": "Prohibits the provision of an artificial intelligence companion to a user unless such artificial intelligence companion contains a protocol for addressing possible suicidal ideation or self-harm expressed by a user, possible physical harm to others expressed by a user, and possible financial harm to others expressed by a user; requires certain notifications to certain users regarding crisis service providers and the non-human nature of such companion models.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-25"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-13",
+  "last_action": "2026-01-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "ordered to third reading cal.175",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Clyde Vanel",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-033"
+  },
+  {
+   "name": "Nily Rozic",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-25",
+   "chamber": "lower",
+   "motion": "Assembly Consumer Affairs And Protection Committee: Favorable refer to committee Codes",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A06767&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  },
+  {
+   "date": "2025-03-25",
+   "chamber": "lower",
+   "motion": "Assembly Codes Committee: Favorable refer to committee Rules",
+   "yes": 21,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A06767&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC2"
+  },
+  {
+   "date": "2025-03-25",
+   "chamber": "lower",
+   "motion": "Assembly Rules Committee: Favorable",
+   "yes": 30,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A06767&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC3"
+  },
+  {
+   "date": "2025-03-25",
+   "chamber": "lower",
+   "motion": "Assembly Floor Vote - Final Passage",
+   "yes": 149,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A06767&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AF1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 336,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A06767&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A06767",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A06767/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

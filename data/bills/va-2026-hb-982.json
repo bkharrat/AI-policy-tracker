@@ -1,0 +1,88 @@
+{
+ "id": "va-2026-hb-982",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB982",
+ "title": "Political campaign advertisements; synthetic media, penalty.",
+ "summary": {
+  "text": "Elections; political campaign advertisements; synthetic media; penalty. Prohibits electioneering communications containing synthetic media, as those terms are defined in the bill, from being published or broadcast without containing the following conspicuously displayed statement: \"This message contains synthetic media that has been altered from its original source or artificially generated and may present conduct or speech that did not occur.\" The bill creates a civil penalty not to exceed $25,000 for a violation of such prohibition and a Class 1 misdemeanor for a willful violation. The bill permits any registered voter who receives an electioneering communication in violation of this requirement to institute an action for preventative relief to prohibit the publication or dissemination of such electioneering communication, including an application for a permanent or temporary injunction.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-02-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left in Committee Privileges and Elections",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Thomas Garrett",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-056"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-03",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends laying on the table (7-Y 1-N)",
+   "yes": 7,
+   "no": 1,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB982/20261/H18003V2611410"
+  }
+ ],
+ "signals": {
+  "days_since_action": 294,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB982/text/HB982",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB982/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

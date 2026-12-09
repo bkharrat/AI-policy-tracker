@@ -1,0 +1,118 @@
+{
+ "id": "ny-2025-a-10000",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A10000",
+ "title": "Makes appropriations for the support of government - State Operations Budget.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-27"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-28"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-06-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-21",
+  "last_action": "2026-06-10",
+  "enacted": "2026-06-09",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "tabled line veto memo.1",
+  "chamber": "lower"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2026-05-27",
+   "chamber": "lower",
+   "motion": "Assembly Rules Committee: Favorable",
+   "yes": 19,
+   "no": 9,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10000&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC2"
+  },
+  {
+   "date": "2026-05-27",
+   "chamber": "lower",
+   "motion": "Assembly Ways And Means Committee: Favorable refer to committee Rules",
+   "yes": 22,
+   "no": 10,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10000&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  },
+  {
+   "date": "2026-05-27",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 43,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/A10000#SF1"
+  },
+  {
+   "date": "2026-05-27",
+   "chamber": "lower",
+   "motion": "Assembly Floor Vote - Final Passage",
+   "yes": 102,
+   "no": 40,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10000&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AF1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 182,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10000&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A10000D",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A10000/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

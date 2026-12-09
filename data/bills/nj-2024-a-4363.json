@@ -1,0 +1,82 @@
+{
+ "id": "nj-2024-a-4363",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "A4363",
+ "title": "Provides funding to nonprofit organizations to implement smart technology and artificial intelligence systems to enhance security infrastructure.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-05-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2024-05-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2024-05-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-05-13",
+  "last_action": "2024-05-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Reginald Atkins",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Carmen Morales",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-034"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 940,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/A4500/4363_I2.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A4363/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

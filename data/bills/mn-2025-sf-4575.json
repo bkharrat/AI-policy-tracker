@@ -1,0 +1,78 @@
+{
+ "id": "mn-2025-sf-4575",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "SF4575",
+ "title": "Generative artificial intelligence in official records usage prohibition provision",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-18"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-18",
+  "last_action": "2026-03-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Judiciary and Public Safety",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Erin Maye Quade",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-056"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 266,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4575/versions/0/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/SF4575/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

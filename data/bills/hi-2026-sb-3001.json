@@ -1,0 +1,174 @@
+{
+ "id": "hi-2026-sb-3001",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB3001",
+ "title": "Relating To Artificial Intelligence.",
+ "summary": {
+  "text": "Requires operators of AI companions in the State to issue certain disclosures to users. Requires operators to develop certain protocols to respond to user prompts regarding suicidal ideation or self-harm. Establishes protections for users and minor users of AI companions. Beginning 1/1/2028, requires operators to submit annual reports to the Behavioral Health Administration of the Department of Health containing certain information. Establishes that violations are to be considered unfair or deceptive acts or practices. (CD1)",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-10"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-06"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-07-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-23",
+  "last_action": "2026-07-14",
+  "enacted": "2026-07-14",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Act 248, on 07/14/2026 (Gov. Msg. No. 1350).",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jarrett Keohokalole",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-024"
+  },
+  {
+   "name": "Stanley Chang",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Troy Hashimoto",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-005"
+  },
+  {
+   "name": "Angus McKelvey",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Karl Rhoads",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-013"
+  },
+  {
+   "name": "Tim Richards",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-004"
+  },
+  {
+   "name": "Joy San Buenaventura",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-002"
+  },
+  {
+   "name": "Glenn Wakai",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-10",
+   "chamber": "upper",
+   "motion": "Senate Commerce and Consumer Protection: Passed, With Amendments",
+   "yes": 3,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3001&year=2026"
+  },
+  {
+   "date": "2026-02-10",
+   "chamber": "upper",
+   "motion": "Senate Labor and Technology: Passed, With Amendments",
+   "yes": 3,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3001&year=2026"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "upper",
+   "motion": "Senate Judiciary: Passed, With Amendments",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3001&year=2026"
+  },
+  {
+   "date": "2026-04-29",
+   "chamber": "lower",
+   "motion": "House Conference: Passed, With Amendments",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3001&year=2026"
+  },
+  {
+   "date": "2026-04-29",
+   "chamber": "upper",
+   "motion": "Senate Conference: Passed, With Amendments",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=3001&year=2026"
+  }
+ ],
+ "signals": {
+  "days_since_action": 148,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.589
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB3001_CD1_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/SB3001/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

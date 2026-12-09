@@ -1,0 +1,91 @@
+{
+ "id": "co-2025-hb-1009",
+ "jurisdiction": {
+  "code": "CO",
+  "name": "Colorado",
+  "level": "state"
+ },
+ "session": "2025 First Special Session",
+ "identifier": "HB1009",
+ "title": "Artificial Intelligence Systems",
+ "summary": {
+  "text": "HB25B-1009 Artificial Intelligence Systems | Colorado General Assembly",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-08-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-08-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-08-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-08-21",
+  "last_action": "2025-08-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Committee on Business Affairs & Labor Postpone Indefinitely",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Ron Weinberg",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-051"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-08-21",
+   "chamber": "lower",
+   "motion": "House Business Affairs & Labor: Postpone House Bill 25B-1009 indefinitely.",
+   "yes": 8,
+   "no": 4,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/fec8366a81f2c29887258ced0070ab12-hb25b-1009-0-activity-vote-summary"
+  }
+ ],
+ "signals": {
+  "days_since_action": 475,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leg.colorado.gov/sites/default/files/documents/2025B/bills/2025b_1009_01.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-08-21"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CO/bill/HB1009/2025/X1",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

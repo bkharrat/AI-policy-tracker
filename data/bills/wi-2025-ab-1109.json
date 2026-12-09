@@ -1,0 +1,152 @@
+{
+ "id": "wi-2025-ab-1109",
+ "jurisdiction": {
+  "code": "WI",
+  "name": "Wisconsin",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB1109",
+ "title": "Use of artificial intelligence to deny prior authorization for medical necessity or experimental status.",
+ "summary": {
+  "text": "An Act to create 609.825 and 632.852 of the statutes; Relating to: use of artificial intelligence to deny prior authorization for medical necessity or experimental status.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-13",
+  "last_action": "2026-03-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senator Keyeski added as a cosponsor",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Angelito Tenorio",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-014"
+  },
+  {
+   "name": "Angelina Cruz",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-062"
+  },
+  {
+   "name": "Ryan Clancy",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-019"
+  },
+  {
+   "name": "Darrin Madison",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-010"
+  },
+  {
+   "name": "Maureen McCarville",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-042"
+  },
+  {
+   "name": "Vinnie Miresse",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-071"
+  },
+  {
+   "name": "Amaad Rivera-Wagner",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-090"
+  },
+  {
+   "name": "Christine Sinicki",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Randy Udell",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-047"
+  },
+  {
+   "name": "Karen Kirsch",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-007"
+  },
+  {
+   "name": "Kelda Roys",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-026"
+  },
+  {
+   "name": "Christopher Larson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-007"
+  },
+  {
+   "name": "Mark Spreitzer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 254,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/AB1109.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-23"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WI/bill/AB1109/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "ms-2026-sb-2050",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB2050",
+ "title": "Artificial intelligence; require disclosure when used in political advertisements.",
+ "summary": {
+  "text": "An Act To Amend Section 23-15-897, Mississippi Code Of 1972, To Require Qualified Political Advertisements That Utilize Artificial Intelligence To Disclose The Use Of Artificial Intelligence To The Public; To Define What Is Considered A Qualified Political Advertisement And Artificial Intelligence As Used In This Section; To Clarify What Information Must Be Present In An Advertisement To Satisfy The Disclosure Requirement; To Specify Who Is Not Liable For The Failure Of Disclosure Of The Use Of Artificial Intelligence; To Provide Civil Penalties For Failing To Disclose The Use Of Artificial Intelligence In A Qualified Political Advertisement; To State Where An Aggrieved Party Or The Attorney General May Bring Suit Against A Candidate, Committee Or Other Person Who Fails To Disclose The Use Of Artificial Intelligence In A Qualified Political Advertisement; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-08"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-08",
+  "last_action": "2026-03-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died In Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bradford Blackmon",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "Albert Butler",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-037"
+  },
+  {
+   "name": "Sollie Norwood",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-028"
+  },
+  {
+   "name": "Derrick Simmons",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-012"
+  },
+  {
+   "name": "Sarita Simmons",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-013"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-10",
+   "chamber": "upper",
+   "motion": "Senate Passed As Amended",
+   "yes": 52,
+   "no": 0,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0360055.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 281,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2001-2099/SB2050PS.htm",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-03"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/SB2050/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

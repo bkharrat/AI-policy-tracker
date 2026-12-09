@@ -1,0 +1,144 @@
+{
+ "id": "md-2026-sb-720",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB720",
+ "title": "Education - Artificial Intelligence - Guidelines, Professional Development, and Collaborative (Artificial Intelligence Ready Schools Act)",
+ "summary": {
+  "text": "Requiring the State Department of Education to provide certain guidance on artificial intelligence to local school systems, educators, parents, and students through an online platform; requiring the Department to develop certain guidelines, best practices, and evaluative tools to assist local school systems in the evaluation of artificial intelligence tools selected for use by local school systems; establishing the Maryland AI Education Collaborative on Artificial Intelligence in K-12 Education; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-20"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-04-13"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-06",
+  "last_action": "2026-05-26",
+  "enacted": "2026-05-26",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by the Governor - Chapter 634",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Katie Hester",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Dalya Attar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-041"
+  },
+  {
+   "name": "Benjamin Brooks",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Brian Feldman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Kevin Harris",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Ron Watson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-023"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-20",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 41,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/Senate/0594.pdf"
+  },
+  {
+   "date": "2026-04-13",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 45,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/Senate/1236.pdf"
+  },
+  {
+   "date": "2026-04-13",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 129,
+   "no": 8,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/1501.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 197,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_634_sb0720e.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/SB720/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

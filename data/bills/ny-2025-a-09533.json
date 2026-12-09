@@ -1,0 +1,100 @@
+{
+ "id": "ny-2025-a-09533",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A09533",
+ "title": "Requires covered employers to provide notice to certain affected employees prior to any technological displacement; requires reporting; requires a workforce transition period; makes related provisions.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-14",
+  "last_action": "2026-04-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "reported referred to codes",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Harry Bronson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-138"
+  },
+  {
+   "name": "Jonathan Jacobson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-104"
+  },
+  {
+   "name": "William Colton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-28",
+   "chamber": "lower",
+   "motion": "Assembly Labor Committee: Favorable refer to committee Codes",
+   "yes": 24,
+   "no": 1,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A09533&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 225,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A09533&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A09533A",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A09533/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

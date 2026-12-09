@@ -1,0 +1,158 @@
+{
+ "id": "wa-2025-sb-5984",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB5984",
+ "title": "Revised for 1st substitute: Regulating artificial intelligence companion chatbots.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-12"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-06",
+  "last_action": "2026-03-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "By resolution, returned to Senate Rules Committee for third reading.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Lisa Wellman",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-041"
+  },
+  {
+   "name": "Sharon Shewmake",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-042"
+  },
+  {
+   "name": "Noel Frame",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-036"
+  },
+  {
+   "name": "Robert Hasegawa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "T'wina Nobles",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-028"
+  },
+  {
+   "name": "Jamie Pedersen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-043"
+  },
+  {
+   "name": "Marcus Riccelli",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003A"
+  },
+  {
+   "name": "Javier Valdez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-046"
+  },
+  {
+   "name": "Jeff Wilson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-30",
+   "chamber": "upper",
+   "motion": "Senate Committee on Environment, Energy & Technology: 1st substitute bill be substituted, do pass",
+   "yes": 7,
+   "no": 1,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=135520&actionText=ENET%20-%20Majority%3B%201st%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=33812&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-02-12",
+   "chamber": "upper",
+   "motion": "Senate 3rd Reading & Final Passage",
+   "yes": 38,
+   "no": 11,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=135520&chamber=Senate&actionHistoryDate=02-12-2026&indexOnDayByChamber=1&billNumber=5984&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-02-24",
+   "chamber": "lower",
+   "motion": "House Committee on Technology, Economic Development, & Veterans: do pass with amendment(s)",
+   "yes": 8,
+   "no": 2,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=135520&actionText=TEDV%20-%20Majority%3B%20do%20pass%20with%20amendment%28s%29.&mId=34012&isInit=False&biennium=2025-26"
+  }
+ ],
+ "signals": {
+  "days_since_action": 272,
+  "bipartisan_share": 0.111,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/5984.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/SB5984/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,128 @@
+{
+ "id": "co-2025-hb-1212",
+ "jurisdiction": {
+  "code": "CO",
+  "name": "Colorado",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB1212",
+ "title": "Public Safety Protections Artificial Intelligence",
+ "summary": {
+  "text": "Concerning public safety protection from the risks of artificial intelligence systems.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models",
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-11"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-11"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-11",
+  "last_action": "2025-05-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Second Reading Laid Over to 05/09/2025 - No Amendments",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Manny Rutinel",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-032"
+  },
+  {
+   "name": "Matt Soper",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-054"
+  },
+  {
+   "name": "Lisa Cutter",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-020"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-04",
+   "chamber": "lower",
+   "motion": "House Judiciary: Adopt amendment L.003",
+   "yes": 0,
+   "no": 0,
+   "result": "fail",
+   "url": "https://leg.colorado.gov/content/a0537a874da3dc6d87258c4300824ca1-hb25-1212-0-activity-vote-summary"
+  },
+  {
+   "date": "2025-03-04",
+   "chamber": "lower",
+   "motion": "House Judiciary: Adopt amendment L.002",
+   "yes": 5,
+   "no": 4,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/a0537a874da3dc6d87258c4300824ca1-hb25-1212-1-activity-vote-summary"
+  },
+  {
+   "date": "2025-03-04",
+   "chamber": "lower",
+   "motion": "House Judiciary: Adopt amendment L.007",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/a0537a874da3dc6d87258c4300824ca1-hb25-1212-2-activity-vote-summary"
+  },
+  {
+   "date": "2025-03-04",
+   "chamber": "lower",
+   "motion": "House Judiciary: Refer House Bill 25-1212, as amended, to the Committee of the Whole.",
+   "yes": 7,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/a0537a874da3dc6d87258c4300824ca1-hb25-1212-3-activity-vote-summary"
+  }
+ ],
+ "signals": {
+  "days_since_action": 583,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leg.colorado.gov/sites/default/files/documents/2025A/bills/2025a_1212_01.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CO/bill/HB1212/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

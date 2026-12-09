@@ -1,0 +1,129 @@
+{
+ "id": "or-2025-hb-3936",
+ "jurisdiction": {
+  "code": "OR",
+  "name": "Oregon",
+  "level": "state"
+ },
+ "session": "2025 Legislative Measures",
+ "identifier": "HB3936",
+ "title": "Relating to the security of state assets.",
+ "summary": {
+  "text": "Bans the use of AI on state assets if the AI is developed or owned by a covered vendor. (Flesch Readability Score: 80.6). [Digest: Bans the use of AI on state assets if the AI is owned or developed by a foreign corporate entity. (Flesch Readability Score: 68.0).] Prohibits any hardware, software or service that uses artificial intelligence from being installed or downloaded onto or used or accessed by state information technology assets if the artificial intelligence is developed or owned by a [corporate entity that is incorporated or registered under the laws of a foreign country] covered vendor. Provides for exceptions.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-15"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-06-12"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-18",
+  "last_action": "2025-07-25",
+  "enacted": "2025-06-24",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chapter 396, (2025 Laws): Effective date January 1, 2026.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Darcey Edwards",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-031"
+  },
+  {
+   "name": "Travis Nelson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-09",
+   "chamber": "lower",
+   "motion": "House Committee Do pass with amendments. (Printed A-Eng.)",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2025R1/CommitteeReports/MajorityReport/38916"
+  },
+  {
+   "date": "2025-05-14",
+   "chamber": "lower",
+   "motion": "House Third Reading",
+   "yes": 52,
+   "no": 0,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/MeasureVotes?id=646853"
+  },
+  {
+   "date": "2025-04-18",
+   "chamber": "lower",
+   "motion": "House Committee Do pass the A-Eng bill",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2025R1/CommitteeReports/MajorityReport/39214"
+  },
+  {
+   "date": "2025-06-12",
+   "chamber": "upper",
+   "motion": "Senate Third Reading",
+   "yes": 27,
+   "no": 0,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/MeasureVotes?id=654191"
+  }
+ ],
+ "signals": {
+  "days_since_action": 502,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3936/Enrolled",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OR/bill/HB3936/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

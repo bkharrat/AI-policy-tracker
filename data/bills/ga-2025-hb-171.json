@@ -1,0 +1,128 @@
+{
+ "id": "ga-2025-hb-171",
+ "jurisdiction": {
+  "code": "GA",
+  "name": "Georgia",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB171",
+ "title": "Crimes and offenses; obscenity; repeal and replace Code Section 16-12-80",
+ "summary": {
+  "text": "A BILL to be entitled an Act to amend Part 1 of Article 3 of Chapter 12 of Title 16 of the O.C.G.A., relating to general provisions relative to obscenity and related offenses, so as to repeal and replace Code Section 16-12-80, relating to obscene material, distribution, and penalty; to prohibit distribution of computer generated obscene material depicting a child; to provide for a standard for obscenity; to provide for a penalty and probation; to amend Article 1 of Chapter 10 of Title 17 of the Official Code of Georgia Annotated, relating to procedure for sentencing and imposition of punishment, so as to provide for sentencing of defendants who utilize artificial intelligence in the commission of certain crimes; to provide for notices for enhanced sentencing, and enhanced sentencing; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-29",
+  "last_action": "2026-03-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate Committee Favorably Reported By Substitute",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Brad Thomas",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Todd Jones",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-025"
+  },
+  {
+   "name": "Sandy Donatucci",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-105"
+  },
+  {
+   "name": "Leesa Hagan",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-156"
+  },
+  {
+   "name": "John Carson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Carter Barrett",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-024"
+  },
+  {
+   "name": "Shawn Still",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-048"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-26",
+   "chamber": "lower",
+   "motion": "Passage: House Vote #94",
+   "yes": 160,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.ga.gov/legislation/69648#24872"
+  }
+ ],
+ "signals": {
+  "days_since_action": 257,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/247693",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/GA/bill/HB171/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,154 @@
+{
+ "id": "md-2026-hb-883",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB883",
+ "title": "Consumer Protection - Artificial Intelligence - Behavioral Health Care Prohibitions",
+ "summary": {
+  "text": "Prohibiting a developer of artificial intelligence from making, or knowingly causing artificial intelligence to make, certain representations or statements or to provide certain services or experiences relating to behavioral health care; requiring certain artificial intelligence sold, leased, given, or otherwise provided to consumers in the State to include a certain notice or protocols; making a violation of the Act an unfair, abusive, or deceptive trade practice under the Maryland Consumer Protection Act; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-04",
+  "last_action": "2026-03-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 4/01 at 1:00 p.m.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Lily Qi",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-015"
+  },
+  {
+   "name": "Adrian Boafo",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Michele Guyton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Anne Kaiser",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Jeffrie Long",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "April Fleming Miller",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Julie Palakovich Carr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "April Rose",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Chris Tomlinson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Veronica Turner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Jamila Woods",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Chao Wu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-009"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-23",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 110,
+   "no": 23,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/0892.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 259,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0883t.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB883/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,119 @@
+{
+ "id": "tn-2025-sb-1580",
+ "jurisdiction": {
+  "code": "TN",
+  "name": "Tennessee",
+  "level": "state"
+ },
+ "session": "114th General Assembly",
+ "identifier": "SB1580",
+ "title": "AN ACT to amend Tennessee Code Annotated, Title 33; Title 47 and Title 63, relative to mental health.",
+ "summary": {
+  "text": "As enacted, prohibits a person from developing or deploying an artificial intelligence system that advertises or represents to the public that such system is or is able to act as a qualified mental health professional. - Amends TCA Title 33; Title 47 and Title 63.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-09"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-17"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-12",
+  "last_action": "2026-04-06",
+  "enacted": "2026-04-01",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date(s) 07/01/2026",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Page Walley",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-026"
+  },
+  {
+   "name": "Rusty Crowe",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Jeff Yarbro",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-021"
+  },
+  {
+   "name": "Shane Reeves",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-014"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "upper",
+   "motion": "SENATE HEALTH AND WELFARE COMMITTEE: Recommended for passage, refer to Senate Calendar Committee",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1580&ga=114"
+  },
+  {
+   "date": "2026-02-09",
+   "chamber": "upper",
+   "motion": "FLOOR VOTE: Motion to Adopt",
+   "yes": 32,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1580&ga=114"
+  }
+ ],
+ "signals": {
+  "days_since_action": 247,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://publications.tnsosfiles.com/acts/114/pub/pc0647.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TN/bill/SB1580/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

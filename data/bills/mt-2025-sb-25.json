@@ -1,0 +1,177 @@
+{
+ "id": "mt-2025-sb-25",
+ "jurisdiction": {
+  "code": "MT",
+  "name": "Montana",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB25",
+ "title": "Revise election laws regarding disclosure requirements for the use of AI in elections",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-12-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-07"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-15"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-09-11",
+  "last_action": "2025-05-13",
+  "enacted": "2025-05-08",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chapter Number Assigned",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Janet Ellis",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-041"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-28",
+   "chamber": "upper",
+   "motion": "(S) State Administration--Do Pass",
+   "yes": 8,
+   "no": 1,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0229?open_tab=status#49153"
+  },
+  {
+   "date": "2025-02-28",
+   "chamber": "upper",
+   "motion": "(S) State Administration--Do Pass As Amended",
+   "yes": 8,
+   "no": 1,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0229?open_tab=status#52001"
+  },
+  {
+   "date": "2025-03-06",
+   "chamber": "upper",
+   "motion": "(S) 2nd Reading Passed",
+   "yes": 38,
+   "no": 12,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0229?open_tab=status#52995"
+  },
+  {
+   "date": "2025-03-06",
+   "chamber": "upper",
+   "motion": "(S) 3rd Reading Passed",
+   "yes": 38,
+   "no": 11,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0229?open_tab=status#53212"
+  },
+  {
+   "date": "2025-04-03",
+   "chamber": "lower",
+   "motion": "(H) State Administration--Be Concurred In As Amended",
+   "yes": 15,
+   "no": 4,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0229?open_tab=status#67955"
+  },
+  {
+   "date": "2025-04-08",
+   "chamber": "lower",
+   "motion": "(H) 2nd Reading Motion to Amend Failed",
+   "yes": 46,
+   "no": 52,
+   "result": "fail",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0229?open_tab=status#71390"
+  },
+  {
+   "date": "2025-04-08",
+   "chamber": "lower",
+   "motion": "(H) 2nd Reading Concurred",
+   "yes": 79,
+   "no": 19,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0229?open_tab=status#71392"
+  },
+  {
+   "date": "2025-04-09",
+   "chamber": "lower",
+   "motion": "(H) 3rd Reading Concurred",
+   "yes": 80,
+   "no": 17,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0229?open_tab=status#72437"
+  },
+  {
+   "date": "2025-04-12",
+   "chamber": "upper",
+   "motion": "(S) 2nd Reading House Amendments Concurred",
+   "yes": 50,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0229?open_tab=status#75678"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "upper",
+   "motion": "(S) 3rd Reading Passed as Amended by House",
+   "yes": 45,
+   "no": 3,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0229?open_tab=status#76364"
+  }
+ ],
+ "signals": {
+  "days_since_action": 575,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://docs.legmt.gov/download-ticket?ticketId=ec3bdef8-4d48-4fbc-ab0b-9b6123d325f1",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MT/bill/SB25/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

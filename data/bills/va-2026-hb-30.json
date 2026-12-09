@@ -1,0 +1,92 @@
+{
+ "id": "va-2026-hb-30",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Special I",
+ "identifier": "HB30",
+ "title": "Budget Bill.",
+ "summary": {
+  "text": "Budget Bill. Provides for all appropriations of the Budget submitted by the Governor of Virginia in accordance with the provisions of Â§ 2.2-1509 of the Code of Virginia, and provides a portion of revenues for the two years ending respectively on the thirtieth day of June 2027 and the thirtieth day of June 2028.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "government-use",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-12-17"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-04"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-06-22"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-06-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-17",
+  "last_action": "2026-06-29",
+  "enacted": "2026-06-29",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Acts of Assembly Chapter text (CHAP0001)",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Luke Torian",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-024"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 163,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.547
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://budget.lis.virginia.gov/get/budget/5311/HB30/",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB30/2026/X1",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

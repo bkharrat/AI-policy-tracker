@@ -1,0 +1,108 @@
+{
+ "id": "md-2025-sb-904",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB904",
+ "title": "Data Brokers - Registry and Gross Income Tax (Building Information Guardrails Data Act of 2025)",
+ "summary": {
+  "text": "Establishing the Privacy Protection and Enforcement Unit within the Division of Consumer Protection in the Office of the Attorney General; establishing a data broker registry; requiring certain data brokers to register each year with the Comptroller; and imposing a tax on the gross income of certain data brokers for taxable years beginning after December 31, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-03"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-03",
+  "last_action": "2025-02-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 3/05 at 1:00 p.m. (Budget and Taxation)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Katie Hester",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "William Ferguson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-046"
+  },
+  {
+   "name": "Sara Love",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Dawn Gile",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-033"
+  },
+  {
+   "name": "Michael Jackson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Jim Rosapepe",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-021"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 672,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/sb/sb0904f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/SB904/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

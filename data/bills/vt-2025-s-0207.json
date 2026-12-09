@@ -1,0 +1,108 @@
+{
+ "id": "vt-2025-s-0207",
+ "jurisdiction": {
+  "code": "VT",
+  "name": "Vermont",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "S0207",
+ "title": "An act relating to prohibiting surveillance pricing",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-06",
+  "last_action": "2026-01-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Read 1st time & referred to Committee on Economic Development, Housing and General Affairs",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Rebecca White",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-WIN"
+  },
+  {
+   "name": "Martine Gulick",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-CHI"
+  },
+  {
+   "name": "Wendy Harrison",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-WIN"
+  },
+  {
+   "name": "Joseph Major",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-WIN"
+  },
+  {
+   "name": "Robert Plunkett",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-BEN"
+  },
+  {
+   "name": "Tanya Vyhovsky",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-CHI"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 337,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/S-0207/S-0207%20As%20Introduced.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VT/bill/S0207/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

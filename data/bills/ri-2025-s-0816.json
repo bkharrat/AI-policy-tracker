@@ -1,0 +1,157 @@
+{
+ "id": "ri-2025-s-0816",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "S0816",
+ "title": "Creates the deceptive and fraudulent synthetic media in election communications chapter to regulate the use of synthetic media in elections.",
+ "summary": {
+  "text": "ELECTIONS -- DECEPTIVE AND FRAUDULENT SYNTHETIC MEDIA IN ELECTION COMMUNICATIONS - Creates the deceptive and fraudulent synthetic media in election communications chapter to regulate the use of synthetic media in elections.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-14"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-20"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-07-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-14",
+  "last_action": "2025-07-02",
+  "enacted": "2025-07-02",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Louis Dipalma",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-012"
+  },
+  {
+   "name": "Hanna Gallo",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "David Tikoian",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "Matthew LaMountain",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Walter Felag",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Todd Patalano",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-026"
+  },
+  {
+   "name": "Peter Appollonio",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-029"
+  },
+  {
+   "name": "Leonidas Raptakis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-033"
+  },
+  {
+   "name": "Mark McKenney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-030"
+  },
+  {
+   "name": "Dawn Euer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-06-20",
+   "chamber": "upper",
+   "motion": "Passage",
+   "yes": 35,
+   "no": 0,
+   "result": "pass",
+   "url": "https://webserver.rilegislature.gov/SVotes/votereport.asp?id=17130"
+  },
+  {
+   "date": "2025-06-20",
+   "chamber": "lower",
+   "motion": "Passage In Concurrence",
+   "yes": 70,
+   "no": 2,
+   "result": "pass",
+   "url": "https://webserver.rilegislature.gov/HVotes/votereport.asp?id=22265"
+  }
+ ],
+ "signals": {
+  "days_since_action": 525,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText25/SenateText25/S0816A.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/S0816/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,82 @@
+{
+ "id": "nj-2026-a-5316",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A5316",
+ "title": "Establishes five-year \"New Jersey Artificial Intelligence Workforce Transition Act.\"",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-06-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-06-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-06-23",
+  "last_action": "2026-06-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "William Moen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-005"
+  },
+  {
+   "name": "Mitchelle Drulis",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-016"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 169,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.106
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A5500/5316_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5316/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

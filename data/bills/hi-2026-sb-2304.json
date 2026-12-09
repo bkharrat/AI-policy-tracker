@@ -1,0 +1,76 @@
+{
+ "id": "hi-2026-sb-2304",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB2304",
+ "title": "Relating To Identity Theft.",
+ "summary": {
+  "text": "Includes fraudulent impersonation or false depiction through artificial intelligence or materially deceptive media in the offenses of identity theft.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-15",
+  "last_action": "2026-01-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "The committee on LBT deferred the measure.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Ronald Kouchi",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-008"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 313,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB2304_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/SB2304/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

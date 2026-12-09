@@ -1,0 +1,71 @@
+{
+ "id": "ia-2025-ssb-3118",
+ "jurisdiction": {
+  "code": "IA",
+  "name": "Iowa",
+  "level": "state"
+ },
+ "session": "91st General Assembly",
+ "identifier": "SSB3118",
+ "title": "A bill for an act relating to utilization review organizations' use of artificial intelligence, prior authorization determinations and exemptions, and prepayment audits, and including applicability provisions.(See SF 2421.)",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-05",
+  "last_action": "2026-02-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Committee report approving bill, renumbered as SF 2421.",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [],
+ "signals": {
+  "days_since_action": 293,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.iowa.gov/docs/publications/LGI/91/attachments/SSB3118.html",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IA/bill/SSB3118/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

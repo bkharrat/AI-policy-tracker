@@ -1,0 +1,88 @@
+{
+ "id": "ny-2025-a-08595",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A08595",
+ "title": "Enacts the \"New York artificial intelligence transparency for journalism act\"; requires developers of generative artificial intelligence systems or services to post certain information on the developer's website regarding video, audio, text and data from a covered publication used to train the generative artificial intelligence system or service; allows journalism providers to bring an action for damages or injunctive relief against developers.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-05-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-05-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-22",
+  "last_action": "2026-01-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to codes",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Steven Otis",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-091"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-29",
+   "chamber": "lower",
+   "motion": "Assembly Science And Technology Committee: Favorable refer to committee Codes",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08595&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 336,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08595&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A08595B",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A08595/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "md-2026-sb-827",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB827",
+ "title": "Consumer Protection and Product Liability - Chatbots",
+ "summary": {
+  "text": "Regulating the manner in which a developer designs and creates and an operator makes available to users in the State a chatbot, including establishing safety and privacy protections for users, establishing an enhanced protection for users who are minors under the age of 13 years, and requiring the display of certain warnings when using a chatbot; establishing that a chatbot is considered a product for certain product liability actions; applying certain provisions of the Act to governmental units; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-06",
+  "last_action": "2026-02-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 3/12 at 1:00 p.m.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Katie Hester",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 300,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0827f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/SB827/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

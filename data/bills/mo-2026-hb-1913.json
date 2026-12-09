@@ -1,0 +1,84 @@
+{
+ "id": "mo-2026-hb-1913",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1913",
+ "title": "Creates the offense of and civil penalties for disclosure of intimate digital depictions",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-01",
+  "last_action": "2026-02-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "HCS Reported Do Pass (H) - AYES: 10 NOES: 0 PRESENT: 1",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Cecelie Williams",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-111"
+  },
+  {
+   "name": "Marty Murray",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-078"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 286,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/5514H.01I.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/HB1913/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

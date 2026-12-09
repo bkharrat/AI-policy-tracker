@@ -1,0 +1,141 @@
+{
+ "id": "ca-2025-ab-2298",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB2298",
+ "title": "Pupil instruction: computer science: content standards.",
+ "summary": {
+  "text": "An act to amend Section 33548 of the Education Code, relating to pupil instruction.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-19"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-21"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-08-27"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-09-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-19",
+  "last_action": "2026-09-10",
+  "enacted": "2026-09-10",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State - Chapter 188, Statutes of 2026.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Jacqui Irwin",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-042"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-08",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Appropriations] with recommendation: To Consent Calendar",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2298"
+  },
+  {
+   "date": "2026-05-13",
+   "chamber": "lower",
+   "motion": "Do pass. To Consent Calendar",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2298"
+  },
+  {
+   "date": "2026-05-21",
+   "chamber": "lower",
+   "motion": "AB 2298 Irwin Consent Calendar Second Day Regular Session",
+   "yes": 68,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2298"
+  },
+  {
+   "date": "2026-06-17",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2298"
+  },
+  {
+   "date": "2026-08-27",
+   "chamber": "upper",
+   "motion": "Assembly 3rd Reading AB2298 Irwin By Hurtado",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2298"
+  },
+  {
+   "date": "2026-08-27",
+   "chamber": "lower",
+   "motion": "AB 2298 Irwin Concurrence in Senate Amendments",
+   "yes": 77,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2298"
+  }
+ ],
+ "signals": {
+  "days_since_action": 90,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.75
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2298#95CHP",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB2298/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

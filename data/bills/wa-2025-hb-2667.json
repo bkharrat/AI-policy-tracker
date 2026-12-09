@@ -1,0 +1,94 @@
+{
+ "id": "wa-2025-hb-2667",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB2667",
+ "title": "Providing consumer protections for artificial intelligence systems.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-26",
+  "last_action": "2026-01-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "First reading, referred to Technology, Economic Development, & Veterans.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Clyde Shavers",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-010A"
+  },
+  {
+   "name": "Stephanie Barnard",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-008A"
+  },
+  {
+   "name": "Natasha Hill",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003A"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 317,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/2667.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/HB2667/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

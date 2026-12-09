@@ -1,0 +1,105 @@
+{
+ "id": "ia-2025-sf-2417",
+ "jurisdiction": {
+  "code": "IA",
+  "name": "Iowa",
+  "level": "state"
+ },
+ "session": "91st General Assembly",
+ "identifier": "SF2417",
+ "title": "A bill for an act establishing requirements and guidelines for conversational AI services, and providing civil penalties, and including applicability provisions. (Formerly SSB 3011.) Effective date: 07/01/2026. Applicability date: 07/01/2027.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-19"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-24"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-02"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-19",
+  "last_action": "2026-05-02",
+  "enacted": "2026-05-02",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor. S.J. 1013.",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2026-02-19",
+   "chamber": "upper",
+   "motion": "Senate Technology Report",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.iowa.gov/docs/publications/SJNL/20260219_SJNL.pdf#340"
+  },
+  {
+   "date": "2026-02-24",
+   "chamber": "upper",
+   "motion": "Shall the bill pass?",
+   "yes": 48,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.iowa.gov/docs/publications/SJNL/20260224_SJNL.pdf#391"
+  },
+  {
+   "date": "2026-04-15",
+   "chamber": "lower",
+   "motion": "Shall the bill pass?",
+   "yes": 95,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.iowa.gov/docs/publications/HJNL/20260415_HJNL.pdf#903"
+  }
+ ],
+ "signals": {
+  "days_since_action": 221,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF2417.html",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IA/bill/SF2417/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

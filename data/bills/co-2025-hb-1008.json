@@ -1,0 +1,152 @@
+{
+ "id": "co-2025-hb-1008",
+ "jurisdiction": {
+  "code": "CO",
+  "name": "Colorado",
+  "level": "state"
+ },
+ "session": "2025 First Special Session",
+ "identifier": "HB1008",
+ "title": "Consumer Protections for Artificial Intelligence Interactions",
+ "summary": {
+  "text": "HB25B-1008 Consumer Protections for AI Interactions | Colorado General Assembly",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "consequential-decisions",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-08-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-08-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-08-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-08-21",
+  "last_action": "2025-08-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Third Reading Laid Over Daily - No Amendments",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Michael Carter",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-036"
+  },
+  {
+   "name": "William Lindstedt",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-033"
+  },
+  {
+   "name": "Judith Amabile",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Lisa Frizell",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-002"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-08-21",
+   "chamber": "lower",
+   "motion": "House Business Affairs & Labor: Refer House Bill 25B-1008, as amended, to the Committee on Appropriations.",
+   "yes": 8,
+   "no": 5,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/504eb10881511bd187258ced0071dce8-hb25b-1008-0-activity-vote-summary"
+  },
+  {
+   "date": "2025-08-22",
+   "chamber": "lower",
+   "motion": "House Appropriations: Refer House Bill 25B-1008, as amended, to the Committee of the Whole.",
+   "yes": 8,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/54ff8ea02e28032d87258cee00793102-hb25b-1008-0-activity-vote-summary"
+  },
+  {
+   "date": "2025-08-21",
+   "chamber": "lower",
+   "motion": "House Business Affairs & Labor: Adopt amendment L.001",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/504eb10881511bd187258ced0071dce8-hb25b-1008-1-activity-vote-summary"
+  },
+  {
+   "date": "2025-08-21",
+   "chamber": "lower",
+   "motion": "House Business Affairs & Labor: Refer House Bill 25B-1008, as amended, to the Committee on Appropriations.",
+   "yes": 8,
+   "no": 5,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/504eb10881511bd187258ced0071dce8-hb25b-1008-2-activity-vote-summary"
+  },
+  {
+   "date": "2025-08-22",
+   "chamber": "lower",
+   "motion": "House Appropriations: Adopt amendment L.014",
+   "yes": 9,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/54ff8ea02e28032d87258cee00793102-hb25b-1008-1-activity-vote-summary"
+  },
+  {
+   "date": "2025-08-22",
+   "chamber": "lower",
+   "motion": "House Appropriations: Refer House Bill 25B-1008, as amended, to the Committee of the Whole.",
+   "yes": 8,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/54ff8ea02e28032d87258cee00793102-hb25b-1008-2-activity-vote-summary"
+  }
+ ],
+ "signals": {
+  "days_since_action": 471,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leg.colorado.gov/sites/default/files/documents/2025B/bills/2025b_1008_eng.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CO/bill/HB1008/2025/X1",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

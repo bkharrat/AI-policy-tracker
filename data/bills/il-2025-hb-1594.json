@@ -1,0 +1,78 @@
+{
+ "id": "il-2025-hb-1594",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB1594",
+ "title": "EMPLOYMENT&ACCOMODATION-WEIGHT",
+ "summary": {
+  "text": "Amends the Illinois Human Rights Act. Provides that it is a civil rights violation for an employer, employment agency, or labor organization to take certain employment-related actions on the basis of an individual's weight and size. Provides that it is a civil rights violation for the owner, lessee, proprietor, manager, superintendent, agent, or employee of a place of public accommodation, because of the weight and size of any person, directly or indirectly, to refuse, withhold from, or deny to any individual any of the accommodations, advantages, facilities, or privileges of the place of public accommodation.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-28"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-22",
+  "last_action": "2025-01-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Rules Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Laura Faver Dias",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-062"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 680,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197513&DocName=10400HB1594&DocNum=1594&DocTypeID=HB&LegID=157723&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB1594/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

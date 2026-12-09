@@ -1,0 +1,94 @@
+{
+ "id": "ut-2026-sjr-017",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2026 General Session",
+ "identifier": "SJR017",
+ "title": "Resolution Encouraging Innovation in Legislative Analysis and Information Services",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-20",
+  "last_action": "2026-03-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate/ filed in Senate file for bills not passed",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Emily Buss",
+   "party": "I",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "Ariel Defay",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-015"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-04",
+   "chamber": "upper",
+   "motion": "Senate Comm - Favorable Recommendation",
+   "yes": 3,
+   "no": 1,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=41732"
+  }
+ ],
+ "signals": {
+  "days_since_action": 278,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2026/bills/introduced/SJR017.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-06"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/SJR017/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

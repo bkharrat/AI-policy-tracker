@@ -1,0 +1,96 @@
+{
+ "id": "wa-2025-sb-6120",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB6120",
+ "title": "Regulating high-risk artificial intelligence system development, deployment, and use.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-14",
+  "last_action": "2026-01-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "First reading, referred to Environment, Energy & Technology.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Lisa Wellman",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-041"
+  },
+  {
+   "name": "Robert Hasegawa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "T'wina Nobles",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-028"
+  },
+  {
+   "name": "Yasmin Trudeau",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 329,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/6120.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/SB6120/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "wv-2026-hb-4770",
+ "jurisdiction": {
+  "code": "WV",
+  "name": "West Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB4770",
+ "title": "Establishing limitations on the use of artificial intelligence and artificial intelligence technology to deliver mental health care, with exceptions for administrative support functions",
+ "summary": {
+  "text": "The purpose of this bill is to establish regulations governing the use of artificial intelligence in the administration and delivery of mental health care in West Virginia.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-23",
+  "last_action": "2026-02-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "To House Finance",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Evan Worrell",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-023"
+  },
+  {
+   "name": "Michael Hite",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Mickey Petitto",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-070"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 309,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb4770%20sub1.htm&yr=2026&sesstype=RS&i=4770",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WV/bill/HB4770/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "ia-2025-sf-2421",
+ "jurisdiction": {
+  "code": "IA",
+  "name": "Iowa",
+  "level": "state"
+ },
+ "session": "91st General Assembly",
+ "identifier": "SF2421",
+ "title": "A bill for an act relating to utilization review organizations' use of artificial intelligence, prior authorization determinations and exemptions, and audits, and including applicability provisions.(Formerly SSB 3118.)",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-24"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-23",
+  "last_action": "2026-03-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Withdrawn. S.J. 475.",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2026-02-23",
+   "chamber": "upper",
+   "motion": "Senate Health And Human Services Report",
+   "yes": 17,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.iowa.gov/docs/publications/SJNL/20260223_SJNL.pdf#367"
+  },
+  {
+   "date": "2026-03-03",
+   "chamber": "upper",
+   "motion": "Senate Commerce Report",
+   "yes": 16,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.iowa.gov/docs/publications/SJNL/20260303_SJNL.pdf#457"
+  }
+ ],
+ "signals": {
+  "days_since_action": 280,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.iowa.gov/docs/publications/LGI/91/attachments/SF2421.html",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IA/bill/SF2421/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

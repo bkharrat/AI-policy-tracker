@@ -1,0 +1,114 @@
+{
+ "id": "ga-2025-sb-37",
+ "jurisdiction": {
+  "code": "GA",
+  "name": "Georgia",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB37",
+ "title": "\"AI Accountability Act\"; enact",
+ "summary": {
+  "text": "A BILL to be entitled an Act to amend Chapter 1 of Title 50 of the O.C.G.A., relating to general provisions regarding state government, so as to require that all governmental entities develop and maintain artificial intelligence system usage plans; to amend Chapter 12 of Title 50 of the O.C.G.A., relating to commissions and other agencies, so as to create the Georgia Board for Artificial Intelligence; to provide for guidance to governmental entities in their development of artificial intelligence system usage plans; to provide for the purpose, membership, and duties of such board; to provide for definitions; to provide for related matters; to provide for a short title; to provide for legislative findings; to repeal conflicting laws; and for other purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-28"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-27",
+  "last_action": "2025-01-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate Read and Referred",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "John Albers",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-056"
+  },
+  {
+   "name": "Shawn Still",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-048"
+  },
+  {
+   "name": "Jason Esteves",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-035"
+  },
+  {
+   "name": "Max Burns",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-023"
+  },
+  {
+   "name": "Chuck Payne",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-054"
+  },
+  {
+   "name": "Randy Robertson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-029"
+  },
+  {
+   "name": "Larry Walker",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-020"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 680,
+  "bipartisan_share": 0.143,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/230409",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/GA/bill/SB37/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

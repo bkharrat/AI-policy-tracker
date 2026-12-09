@@ -1,0 +1,86 @@
+{
+ "id": "fl-2026-h-0899",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "H0899",
+ "title": "Task Force on Artificial Intelligence in Public Postsecondary Education",
+ "summary": {
+  "text": "Creates Task Force on Artificial Intelligence in Public Postsecondary Education.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-23",
+  "last_action": "2026-03-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Education Administration Subcommittee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Leonard Spencer",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-045"
+  },
+  {
+   "name": "Daryl Campbell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-099"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 271,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/899/BillText/Filed/PDF",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-13"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/H0899/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

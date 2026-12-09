@@ -1,0 +1,166 @@
+{
+ "id": "ri-2026-s-2195",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S2195",
+ "title": "Creates additional safety features for AI companion technology that include addressing suicidal ideation, potential physical harm or financial harm to others expressed by a user. It also requires notification the AI companion does not have human emotions.",
+ "summary": {
+  "text": "COMMERCIAL LAW -- GENERAL REGULATORY PROVISIONS -- ARTIFICIAL INTELLIGENCE COMPANION MODELS - Creates additional safety features for AI companion technology that include addressing suicidal ideation, potential physical harm or financial harm to others expressed by a user. It also requires notification the AI companion does not have human emotions.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-21"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-06-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-23",
+  "last_action": "2026-06-22",
+  "enacted": "2026-06-22",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Lori Urso",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-008"
+  },
+  {
+   "name": "Victoria Gu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-038"
+  },
+  {
+   "name": "Louis Dipalma",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Thomas Paolino",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Samuel Zurier",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Melissa Murray",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-024"
+  },
+  {
+   "name": "Peter Appollonio",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-029"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-24",
+   "chamber": "upper",
+   "motion": "Senate Committee on Artificial Intelligence & Emerging Tech: Be held for further study",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://status.rilegislature.gov/committee_vote_detail.aspx?id=40872"
+  },
+  {
+   "date": "2026-05-14",
+   "chamber": "upper",
+   "motion": "Senate Committee on Artificial Intelligence & Emerging Tech: Passage of Sub A",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://status.rilegislature.gov/committee_vote_detail.aspx?id=42505"
+  },
+  {
+   "date": "2026-05-21",
+   "chamber": "upper",
+   "motion": "Passage",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://webserver.rilegislature.gov/SVotes/votereport.asp?id=17514"
+  },
+  {
+   "date": "2026-05-21",
+   "chamber": "upper",
+   "motion": "Passage",
+   "yes": 37,
+   "no": 0,
+   "result": "pass",
+   "url": "https://webserver.rilegislature.gov/SVotes/votereport.asp?id=17515"
+  },
+  {
+   "date": "2026-06-04",
+   "chamber": "lower",
+   "motion": "House Committee on Innovation, Internet, & Technology: Passage of Sub A as amended in concurrence",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://status.rilegislature.gov/committee_vote_detail.aspx?id=43268"
+  }
+ ],
+ "signals": {
+  "days_since_action": 170,
+  "bipartisan_share": 0.143,
+  "lobbying_filings": 0,
+  "momentum": 0.528
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText26/SenateText26/S2195Aaa.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/S2195/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "nj-2026-s-4645",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "S4645",
+ "title": "Prohibits private use and regulates government use of automated license plate readers.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-10-01"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-10-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-10-01",
+  "last_action": "2026-10-01",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "John Burzichelli",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-003"
+  },
+  {
+   "name": "Joseph Vitale",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-019"
+  },
+  {
+   "name": "Vin Gopal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 69,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.162
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/S5000/4645_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S4645/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

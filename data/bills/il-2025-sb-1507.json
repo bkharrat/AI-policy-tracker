@@ -1,0 +1,164 @@
+{
+ "id": "il-2025-sb-1507",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB1507",
+ "title": "VEH CD-SAFETY ZONES",
+ "summary": {
+  "text": "Amends the Illinois Vehicle Code. Provides that the University of Illinois Chicago Urban Transportation Center shall conduct a study that includes the following: (1) a comprehensive review of the City of Chicago's website multi-year crash data on North and South DuSable Lake Shore Drive; (2) the available research on potential effectiveness of cameras powered by artificial intelligence in improving compliance and reducing crashes and road fatalities on North and South DuSable Lake Shore Drive; (3) an analysis of driving behavior to detect risky driving patterns and to address the DuSable Lake Shore Drive crash corridors; (4) an assessment of the effectiveness of psychological deterrence in reducing habitual speeding; and (5) an assessment of how fatalities can be reduced using these cameras powered by artificial intelligence and other technical options that may be available in place of cameras powered by artificial intelligence. Provides that the Department of Transportation shall adopt any rules necessary to implement this provision.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-10"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-22"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-08-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-04",
+  "last_action": "2025-08-15",
+  "enacted": "2025-08-15",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Act . . . . . . . . . 104-0381",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Sara Feigenholtz",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Robert Peters",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Margaret Croke",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-012"
+  },
+  {
+   "name": "Angelica Guerrero-Cuellar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Ann Williams",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Jaime Andrade",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-10",
+   "chamber": "upper",
+   "motion": "Third Reading in Senate",
+   "yes": 37,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/10400SB1507_04102025_015000T.pdf"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Third Reading in House",
+   "yes": 77,
+   "no": 34,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400SB1507_05222025_064000T.pdf"
+  },
+  {
+   "date": "2025-04-03",
+   "chamber": "upper",
+   "motion": "Senate Executive Committee",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB1507SCA1_43081.pdf"
+  },
+  {
+   "date": "2025-04-03",
+   "chamber": "upper",
+   "motion": "Senate Executive Committee",
+   "yes": 8,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB1507_43082.pdf"
+  },
+  {
+   "date": "2025-04-23",
+   "chamber": "lower",
+   "motion": "House Transportation: Vehicles &amp; Safety Committee",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400SB1507_43544.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 481,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=199923&DocName=10400SB1507enr&DocNum=1507&DocTypeID=SB&LegID=160135&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB1507/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

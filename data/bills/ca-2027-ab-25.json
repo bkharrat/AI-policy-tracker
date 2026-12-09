@@ -1,0 +1,100 @@
+{
+ "id": "ca-2027-ab-25",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2027-2028 Regular Session",
+ "identifier": "AB25",
+ "title": "Worker data: prohibitions: artificial intelligence.",
+ "summary": {
+  "text": "An act to add Part 5.9 (commencing with Section 1590) to Division 2 of the Labor Code, relating to employment.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title; no text available yet",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-12-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-12-07",
+  "last_action": "2026-12-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Read first time. To print.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Josh Lowenthal",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-069"
+  },
+  {
+   "name": "Chris Ward",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-078"
+  },
+  {
+   "name": "Sade Elhawary",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-057"
+  },
+  {
+   "name": "Matt Haney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Alex Lee",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Liz Ortega",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 2,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.099
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": null,
+ "has_text": false,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB25/2027",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

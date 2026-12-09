@@ -1,0 +1,85 @@
+{
+ "id": "la-2026-sb-246",
+ "jurisdiction": {
+  "code": "LA",
+  "name": "Louisiana",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB246",
+ "title": "Establishes requirements for health insurance issuers using artificial intelligence or automated decision systems. (8/1/26)",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "consequential-decisions",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-26",
+  "last_action": "2026-05-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Read by title; withdrawn from the files of the Senate.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "W. Jay Luneau",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-029"
+  },
+  {
+   "name": "Regina Barrow",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 195,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1449226",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/LA/bill/SB246/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

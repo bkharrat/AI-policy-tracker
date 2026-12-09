@@ -1,0 +1,104 @@
+{
+ "id": "tx-2025-hb-5118",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB5118",
+ "title": "Relating to a study on employer and state agency use of automated employment decision tools in assessing an applicant's suitability for a position.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "government-use",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-13",
+  "last_action": "2025-05-15",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Placed on General State Calendar",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Salman Bhojani",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-092"
+  },
+  {
+   "name": "Claudia Ordaz Perez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-079"
+  },
+  {
+   "name": "John Lujan",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-118"
+  },
+  {
+   "name": "Caroline Harris Davila",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-052"
+  },
+  {
+   "name": "Oscar Longoria",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-035"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 573,
+  "bipartisan_share": 0.4,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB05118H.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB5118/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

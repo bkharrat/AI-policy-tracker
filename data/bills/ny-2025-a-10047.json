@@ -1,0 +1,78 @@
+{
+ "id": "ny-2025-a-10047",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A10047",
+ "title": "Establishes disclosure requirements for AI-generated or materially AI-altered media depicting historically recognized human disasters when such media is publicly distributed; requires platform operators to allow the use of labelling; provides for enforcement by the attorney general.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-30",
+  "last_action": "2026-01-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to consumer affairs and protection",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Charles Lavine",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-013"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 313,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10047&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A10047",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A10047/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

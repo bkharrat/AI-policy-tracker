@@ -1,0 +1,336 @@
+{
+ "id": "ar-2025-hb-1877",
+ "jurisdiction": {
+  "code": "AR",
+  "name": "Arkansas",
+  "level": "state"
+ },
+ "session": "95th General Assembly (2025 Regular)",
+ "identifier": "HB1877",
+ "title": "Concerning Criminal Offenses Related To Possession Of Sexually Explicit Material That Depicts A Child; And To Include A Computer Generated Image That Is Indistinguishable From The Image Of A Child.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-20"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-08"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-16"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-20",
+  "last_action": "2025-04-22",
+  "enacted": "2025-04-22",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Notification that HB1877 is now Act 977",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Stephen Meeks",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-042"
+  },
+  {
+   "name": "Joshua Bryant",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-032"
+  },
+  {
+   "name": "Brandon Achor",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-071"
+  },
+  {
+   "name": "Glenn Barnes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-065"
+  },
+  {
+   "name": "Lincoln Barnett",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-063"
+  },
+  {
+   "name": "Howard Beaty",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Rick Beck",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-043"
+  },
+  {
+   "name": "Mary Bentley",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Harlan Breaux",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Keith Brooks",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-078"
+  },
+  {
+   "name": "Karilyn Brown",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-067"
+  },
+  {
+   "name": "Matt Brown",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-055"
+  },
+  {
+   "name": "Rebecca Burkes",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Cindy Crawford",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-051"
+  },
+  {
+   "name": "Jon Eubanks",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-046"
+  },
+  {
+   "name": "Tony Furman",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-082"
+  },
+  {
+   "name": "Zack Gramlich",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-050"
+  },
+  {
+   "name": "Steve Hollowell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Jack Ladyman",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Robin Lundstrum",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Roger Lynch",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "John Maddox",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-086"
+  },
+  {
+   "name": "Julie Mayberry",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Mindy McAlindon",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Richard McGrew",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-085"
+  },
+  {
+   "name": "Jessie McGruder",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Brit McKenzie",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Jon Milligan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Jeremiah Moore",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Jason Nazarenko",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Stetson Painter",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "Shad Pearce",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Marcus Richmond",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Ryan Rose",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-048"
+  },
+  {
+   "name": "Johnny Rye",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-036"
+  },
+  {
+   "name": "Matthew Shepherd",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-097"
+  },
+  {
+   "name": "Kendon Underwood",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Deann Vaught",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-087"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-08",
+   "chamber": "lower",
+   "motion": "Third Reading",
+   "yes": 93,
+   "no": 0,
+   "result": "pass",
+   "url": "https://arkleg.state.ar.us/Bills/Votes?id=HB1877&rcs=1035&chamber=House&ddBienniumSession=2025%2F2025R"
+  },
+  {
+   "date": "2025-04-10",
+   "chamber": "upper",
+   "motion": "Third Reading",
+   "yes": 35,
+   "no": 0,
+   "result": "pass",
+   "url": "https://arkleg.state.ar.us/Bills/Votes?id=HB1877&rcs=1171&chamber=Senate&ddBienniumSession=2025%2F2025R"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "lower",
+   "motion": "Senate amendment # 1 read and concurred in.",
+   "yes": 92,
+   "no": 0,
+   "result": "pass",
+   "url": "https://arkleg.state.ar.us/Bills/Votes?id=HB1877&rcs=1391&chamber=House&ddBienniumSession=2025%2F2025R"
+  }
+ ],
+ "signals": {
+  "days_since_action": 596,
+  "bipartisan_share": 0.079,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2F&file=977.pdf&ddBienniumSession=2025%2F2025R",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AR/bill/HB1877/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

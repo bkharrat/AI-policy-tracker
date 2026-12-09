@@ -1,0 +1,102 @@
+{
+ "id": "ny-2025-s-06751",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S06751",
+ "title": "Excludes a production using artificial intelligence or autonomous vehicles in a manner which results in the displacement of employees whose salaries are qualified expenses from the definition of qualified film for the purposes of the empire state film production credit.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-21",
+  "last_action": "2026-01-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "REFERRED TO INVESTIGATIONS AND GOVERNMENT OPERATIONS",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Lea Webb",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-052"
+  },
+  {
+   "name": "Leroy Comrie",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "John Liu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Jessica Ramos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Julia Salazar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 336,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S06751&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S06751",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S06751/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

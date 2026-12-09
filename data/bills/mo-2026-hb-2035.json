@@ -1,0 +1,113 @@
+{
+ "id": "mo-2026-hb-2035",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB2035",
+ "title": "Establishes and modifies provisions relating to artificially generated material",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "election-deepfakes",
+  "sexual-deepfakes",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-30"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-01",
+  "last_action": "2026-04-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Hearing Held (S)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jeff Farnan",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-001"
+  },
+  {
+   "name": "George Hruza",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-089"
+  },
+  {
+   "name": "Marty Murray",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-078"
+  },
+  {
+   "name": "John Hewkin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-120"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-26",
+   "chamber": "lower",
+   "motion": "House: HBs 3rd READ - INFORMAL HCS HBS 2035 & 2350, A.A.",
+   "yes": 142,
+   "no": 2,
+   "result": "pass",
+   "url": "https://documents.house.mo.gov/billtracking/bills261/rollcalls/042.021.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 224,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/4570H.03D.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/HB2035/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

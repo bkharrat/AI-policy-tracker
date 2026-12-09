@@ -1,0 +1,80 @@
+{
+ "id": "ms-2026-hb-1048",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1048",
+ "title": "Artifical intelligence; prohibit use of in professional mental and behavioral health care.",
+ "summary": {
+  "text": "An Act To Prohibit The Use Of Artificial Intelligence For Providing Professional Mental And Behavioral Health Care; To Prohibit An Artificial Intelligence Provider From Making Any Representation Or Statement That An Artificial Intelligence System Is Capable Of Providing Such Care Or Programming A System To Provide Such Care; To Prohibit A Person Licensed To Provide Professional Mental And Behavioral Health Care Using Artificial Intelligence In His Or Her Practice; To Provide An Exception For Licensees Using Artificial Intelligence For Certain Administrative And Supplementary Support Services; To Amend Sections 73-30-21, 73-31-21, 73-53-17, 73-54-29, 73-65-13 And 73-66-17, Mississippi Code Of 1972, To Provide That A Licensee Who Violates This Act Is Subject To Disciplinary Action By The Licensing Board; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-16",
+  "last_action": "2026-02-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died In Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jill Ford",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-073"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 309,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1000-1099/HB1048IN.htm",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-02-03"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/HB1048/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

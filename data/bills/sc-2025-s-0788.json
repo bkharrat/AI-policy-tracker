@@ -1,0 +1,100 @@
+{
+ "id": "sc-2025-s-0788",
+ "jurisdiction": {
+  "code": "SC",
+  "name": "South Carolina",
+  "level": "state"
+ },
+ "session": "126th General Assembly",
+ "identifier": "S0788",
+ "title": "Artificial Intelligence and Therapy or Psychotherapy",
+ "summary": {
+  "text": "Amend The South Carolina Code Of Laws By Adding Article 5 To Chapter 1, Title 40, So As To Provide Definitions Related To Artificial Intelligence And Therapy Or Psychotherapy; To Provide That A Licensed Professional Shall Not Be Permitted To Use Artificial Intelligence To Assist In Providing Supplementary Support In Therapy Or Psychotherapy Where The Client's Therapeutic Session Is Recorded Unless The Patient Is Informed That Artificial Intelligence Will Be Used And For What Purpose And The Patient Consents To This Use; To Provide That An Individual, Corporation, Or Entity May Not Offer Therapy Or Psychotherapy Services, Including Through The Use Of Internet-based Artificial Intelligence, Unless The Therapy Or Psychotherapy Services Are Conducted By A Licensed Professional; To Provide That A Licensed Professional May Not Allow Artificial Intelligence To Make Independent Therapeutic Decisions; To Require That All Records Kept By A Licensed Professional Be Kept Confidential; To Provide Exceptions; And To Provide Penalties For Violations.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-04-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Committee on Medical, Military, Public and Municipal Affairs",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Allen Blackmon",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-027"
+  },
+  {
+   "name": "Everett Stubbs",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Matthew Leber",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-041"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-28",
+   "chamber": "upper",
+   "motion": "Senate: 2nd Reading",
+   "yes": 44,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.scstatehouse.gov/votehistory.php?KEY=27447"
+  }
+ ],
+ "signals": {
+  "days_since_action": 223,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/788_20260428.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/SC/bill/S0788/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

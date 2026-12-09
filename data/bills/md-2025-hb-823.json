@@ -1,0 +1,127 @@
+{
+ "id": "md-2025-hb-823",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB823",
+ "title": "Generative Artificial Intelligence - Training Data Transparency",
+ "summary": {
+  "text": "Requiring a developer of a generative artificial intelligence system, on or before January 1, 2026, and before the developer releases or substantially modifies a certain generative artificial intelligence system, to publish on the developer's website documentation detailing the data used to train the generative artificial intelligence system.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-29",
+  "last_action": "2025-01-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 2/18 at 1:00 p.m.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Chao Wu",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-009"
+  },
+  {
+   "name": "Lily Qi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Heather Bagnall",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Terri Hill",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Bernice Mireku-North",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Scott Phillips",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Sheila Ruth",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Matthew Schindler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Natalie Ziegler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-009"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 679,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/hb/hb0823f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB823/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

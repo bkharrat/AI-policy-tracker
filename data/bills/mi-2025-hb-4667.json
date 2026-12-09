@@ -1,0 +1,72 @@
+{
+ "id": "mi-2025-hb-4667",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "HB4667",
+ "title": "Crimes: other; use of artificial intelligence to commit certain crimes; prohibit. Amends 1931 PA 328 (MCL 750.1 - 750.568) by adding sec. 411y.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-06-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-06-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-06-24",
+  "last_action": "2025-06-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Bill Electronically Reproduced 06/24/2025",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Sarah Lightner",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-045"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 532,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2025-HIB-4667.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/HB4667/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

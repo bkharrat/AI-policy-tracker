@@ -1,0 +1,86 @@
+{
+ "id": "tn-2025-hb-0531",
+ "jurisdiction": {
+  "code": "TN",
+  "name": "Tennessee",
+  "level": "state"
+ },
+ "session": "114th General Assembly",
+ "identifier": "HB0531",
+ "title": "AN ACT to amend Tennessee Code Annotated, Title 49, relative to artificial intelligence.",
+ "summary": {
+  "text": "As introduced, requires local education agencies and public charter schools to provide age-appropriate instruction to students on how to access, utilize, and critically evaluate various artificial intelligence tools within the curriculum taught by the educator; requires the department of education to issue guidance on how to implement the required instruction; requires the department to provide a professional development program in artificial intelligence education for educators, subject to available funding. - Amends TCA Title 49.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-29",
+  "last_action": "2025-03-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Taken off notice for cal. in Education Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Andrew Farmer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-017"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-04",
+   "chamber": "lower",
+   "motion": "HOUSE EDUCATION INSTRUCTION SUBCOMMITTEE: Rec. for pass by s/c ref. to Education Committee",
+   "yes": 3,
+   "no": 1,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/default.aspx?BillNumber=HB0531&ga=114"
+  }
+ ],
+ "signals": {
+  "days_since_action": 631,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.tn.gov/Bills/114/Bill/HB0531.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TN/bill/HB0531/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

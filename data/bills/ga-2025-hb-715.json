@@ -1,0 +1,98 @@
+{
+ "id": "ga-2025-hb-715",
+ "jurisdiction": {
+  "code": "GA",
+  "name": "Georgia",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB715",
+ "title": "Fair and Future Ready Housing Act; enact",
+ "summary": {
+  "text": "A BILL to be entitled an Act to amend Article 4 of Chapter 3 of Title 8 of the Official Code of Georgia Annotated, relating to fair housing, so as to provide for artificial intelligence or automated decision tools in actions for discriminatory housing practices; to prohibit the use of certain defenses in actions for discriminatory housing practices; to prohibit the use of artificial intelligence or automated decision tools without human oversight in making certain housing determinations; to prohibit making certain housing determinations using artificial intelligence or automated decision tools without certain disclosures; to provide for enforcement by Attorney General; to provide for fines; to provide for a short title; to provide for definitions; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-03",
+  "last_action": "2025-03-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Second Readers",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bryce Berry",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-056"
+  },
+  {
+   "name": "Dar'shun Kendrick",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-095"
+  },
+  {
+   "name": "Jasmine Clark",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-108"
+  },
+  {
+   "name": "Stacey Evans",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-057"
+  },
+  {
+   "name": "Scott Holcomb",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-101"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 643,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/234930",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/GA/bill/HB715/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

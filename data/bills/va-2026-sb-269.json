@@ -1,0 +1,110 @@
+{
+ "id": "va-2026-sb-269",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB269",
+ "title": "Mental health service providers;  definitions, use of artificial intelligence system, civil penalty.",
+ "summary": {
+  "text": "Use of artificial intelligence system by mental health service providers; civil penalty. Permits the use of an artificial intelligence system by mental health service providers to assist in providing therapy or counseling services if such mental health service provider maintains full responsibility for all interactions, outputs, and data use associated with the system. The bill prohibits the use of an artificial intelligence system to provide therapy or counseling services without a mental health service provider. The bill specifies that records kept by mental health service providers must comply with health records privacy requirements; creates an exception for religious counseling, peer support, or self-help materials and educational resources; and establishes a civil penalty not to exceed $10,000 for violations of the statute.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-12",
+  "last_action": "2026-03-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Continued to next session in Communications, Technology and Innovation (Voice Vote)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Barbara Favola",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-040"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-28",
+   "chamber": "upper",
+   "motion": "Reported from General Laws and Technology with substitute (15-Y 0-N)",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB269/20261/S12V747"
+  },
+  {
+   "date": "2026-01-30",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed Block Vote (on 1st reading) (38-Y 0-N 0-A)",
+   "yes": 38,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB269/20261/SV158"
+  },
+  {
+   "date": "2026-02-03",
+   "chamber": "upper",
+   "motion": "Read third time and passed Senate (39-Y 0-N 0-A)",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB269/20261/SV183"
+  }
+ ],
+ "signals": {
+  "days_since_action": 282,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/SB269/text/SB269S1",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/SB269/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

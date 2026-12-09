@@ -1,0 +1,171 @@
+{
+ "id": "sd-2025-sb-164",
+ "jurisdiction": {
+  "code": "SD",
+  "name": "South Dakota",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB164",
+ "title": "Prohibit the use of a deepfake to influence an election and to provide a penalty therefor.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-30"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-25"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-10"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-03-31"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-30",
+  "last_action": "2025-03-31",
+  "enacted": "2025-03-31",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by the Governor on March 31, 2025 S.J. 539",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Liz Larson",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-010"
+  },
+  {
+   "name": "Eric Emery",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Scott Moore",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Erik Muckey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Carl Perry",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Jamie Smith",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Nicole Uhre-Balk",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Mike Weisgram",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Kadyn Wittman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-24",
+   "chamber": "upper",
+   "motion": "Do Pass Amended",
+   "yes": 8,
+   "no": 1,
+   "result": "pass",
+   "url": "https://sdlegislature.gov/api/Votes/81758"
+  },
+  {
+   "date": "2025-02-25",
+   "chamber": "upper",
+   "motion": "Do Pass Amended",
+   "yes": 32,
+   "no": 3,
+   "result": "pass",
+   "url": "https://sdlegislature.gov/api/Votes/81883"
+  },
+  {
+   "date": "2025-03-05",
+   "chamber": "lower",
+   "motion": "Do Pass",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://sdlegislature.gov/api/Votes/82281"
+  },
+  {
+   "date": "2025-03-10",
+   "chamber": "lower",
+   "motion": "Do Pass Amended",
+   "yes": 45,
+   "no": 24,
+   "result": "pass",
+   "url": "https://sdlegislature.gov/api/Votes/82428"
+  }
+ ],
+ "signals": {
+  "days_since_action": 618,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mylrc.sdlegislature.gov/api/Documents/284327.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/SD/bill/SB164/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "vt-2025-h-0650",
+ "jurisdiction": {
+  "code": "VT",
+  "name": "Vermont",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "H0650",
+ "title": "An act relating to educational technology products",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-27"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-05-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Committee on Finance per Senate Rule 31",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Angela Arsenault",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-CHI2"
+  },
+  {
+   "name": "Edye Graning",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-CHI3"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 210,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0650/H-0650%20As%20passed%20by%20the%20House%20Official.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VT/bill/H0650/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

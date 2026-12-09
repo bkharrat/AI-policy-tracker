@@ -1,0 +1,102 @@
+{
+ "id": "mo-2026-hb-2368",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB2368",
+ "title": "Creates provisions relating to artificial intelligence in mental health",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-19"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-11",
+  "last_action": "2026-03-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "HCS Reported Do Pass (H) - AYES: 14 NOES: 0 PRESENT: 0",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Tara Peters",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-122"
+  },
+  {
+   "name": "Wendy Hausman",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-065"
+  },
+  {
+   "name": "Stephanie Boykin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Carolyn Caton",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "George Hruza",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-089"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 272,
+  "bipartisan_share": 0.2,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/5958H.05C.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/HB2368/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

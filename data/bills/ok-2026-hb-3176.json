@@ -1,0 +1,177 @@
+{
+ "id": "ok-2026-hb-3176",
+ "jurisdiction": {
+  "code": "OK",
+  "name": "Oklahoma",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB3176",
+ "title": "State development; Oklahoma Gas, Artificial Intelligence, and Space Research Hub; National Laboratory; Oklahoma Department of Commerce; effective date.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-11"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-02",
+  "last_action": "2026-04-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Appropriations",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Nick Archer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-055"
+  },
+  {
+   "name": "Dave Rader",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-039"
+  },
+  {
+   "name": "Mark Lepak",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Meloyde Blancett",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-078"
+  },
+  {
+   "name": "Josh West",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Brian Hill",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Anthony Moore",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Eric Roberts",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-083"
+  },
+  {
+   "name": "Preston Stinson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Clay Staires",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Mark Chapman",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-012"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-09",
+   "chamber": "lower",
+   "motion": "House: Government Modernization and Technology Committee: DO PASS",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/HB3176_VOTES.HTM"
+  },
+  {
+   "date": "2026-02-26",
+   "chamber": "lower",
+   "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS",
+   "yes": 14,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/HB3176_VOTES.HTM"
+  },
+  {
+   "date": "2026-03-10",
+   "chamber": "lower",
+   "motion": "House: THIRD READING",
+   "yes": 51,
+   "no": 37,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/HB3176_VOTES.HTM"
+  },
+  {
+   "date": "2026-04-16",
+   "chamber": "upper",
+   "motion": "Senate: Technology & Telecommunications Committee: DO PASS AMENDED",
+   "yes": 7,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/Senate/HB3176_VOTES.HTM"
+  }
+ ],
+ "signals": {
+  "days_since_action": 237,
+  "bipartisan_share": 0.091,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENGR/hB/HB3176%20ENGR.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OK/bill/HB3176/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

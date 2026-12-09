@@ -1,0 +1,92 @@
+{
+ "id": "nj-2026-a-5090",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A5090",
+ "title": "\"GAI Accountability Act;\" imposes civil penalties on generative artificial intelligence platforms engaging in harmful activity, including exploitation of children.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-05-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-14",
+  "last_action": "2026-05-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Andrew Macurdy",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Ellen Park",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-037"
+  },
+  {
+   "name": "Balvir Singh",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-007"
+  },
+  {
+   "name": "Carmen Morales",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 209,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A5500/5090_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5090/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

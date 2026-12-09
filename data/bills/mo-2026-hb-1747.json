@@ -1,0 +1,76 @@
+{
+ "id": "mo-2026-hb-1747",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1747",
+ "title": "Allows a person to bring a cause of action against another person or entity for damages for failing to state certain content is generated or modified using artificial intelligence",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-23"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-01",
+  "last_action": "2026-04-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "HCS Reported Do Pass (H) - AYES: 5 NOES: 3 PRESENT: 2",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Scott Miller",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-069"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 244,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/4019H.04C.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/HB1747/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

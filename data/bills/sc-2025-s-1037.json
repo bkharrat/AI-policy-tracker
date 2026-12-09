@@ -1,0 +1,92 @@
+{
+ "id": "sc-2025-s-1037",
+ "jurisdiction": {
+  "code": "SC",
+  "name": "South Carolina",
+  "level": "state"
+ },
+ "session": "126th General Assembly",
+ "identifier": "S1037",
+ "title": "Protecting Children from Chatbots",
+ "summary": {
+  "text": "Amend The South Carolina Code Of Laws So As To Enact The \"protecting Children From Chatbots Act\"; By Adding Chapter 81 To Title 39, So As To Define Terms Related To Chatbot Usage; To Provide That A Covered Entity Shall Make A Limited-access Mode Of A Chatbot Available And Verify The User's Age; To Provide That If A Parent Provides Consent, Then A Minor Shall Be Able To Use A Chatbot In Limited-access Mode Or Access Restricted Features; To Prohibit A Covered Entity From Prioritizing Engagement At The Expense Of The User's Well-being; To Provide Procedures To Report Incidents Of Harm That A Chatbot Inflicts On A Minor; And To Provide Penalties.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-19",
+  "last_action": "2026-03-24",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Scrivener's error corrected",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Joshua Kimbrell",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "Billy Garrett",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Rex Rice",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Brian Adams",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-044"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 260,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/1037_20260324.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/SC/bill/S1037/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

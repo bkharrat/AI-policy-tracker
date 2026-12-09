@@ -1,0 +1,158 @@
+{
+ "id": "ok-2026-hb-3545",
+ "jurisdiction": {
+  "code": "OK",
+  "name": "Oklahoma",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB3545",
+ "title": "Technology; artificial intelligence; state agencies; prohibited uses; permitted uses; Office of Management and Enterprise Services; effective date.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-12"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-02",
+  "last_action": "2026-04-01",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Second Reading referred to Technology and Telecommunications",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Cody Maynard",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Jerry Alvord",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-014"
+  },
+  {
+   "name": "Brian Hill",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Jim Olsen",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Daniel Pae",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-062"
+  },
+  {
+   "name": "Arturo Alonso-Sandoval",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-089"
+  },
+  {
+   "name": "Derrick Hildebrant",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Ronald Stewart",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-073"
+  },
+  {
+   "name": "Amanda Clinton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-071"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-09",
+   "chamber": "lower",
+   "motion": "House: Government Modernization and Technology Committee: DO PASS AS AMENDED BY CS",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/HB3545_VOTES.HTM"
+  },
+  {
+   "date": "2026-02-24",
+   "chamber": "lower",
+   "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS AS AMENDED BY CS",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/HB3545_VOTES.HTM"
+  },
+  {
+   "date": "2026-03-11",
+   "chamber": "lower",
+   "motion": "House: THIRD READING",
+   "yes": 96,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/HB3545_VOTES.HTM"
+  }
+ ],
+ "signals": {
+  "days_since_action": 252,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENGR/hB/HB3545%20ENGR.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OK/bill/HB3545/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

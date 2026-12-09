@@ -1,0 +1,145 @@
+{
+ "id": "il-2025-sb-3261",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB3261",
+ "title": "ARTIFICIAL INTELLIGENCE SAFETY",
+ "summary": {
+  "text": "Creates the Artificial Intelligence Public Safety and Child Protection Transparency Act. Provides that a frontier artificial intelligence model developer or large chatbot provider shall write, implement, comply with, and clearly and conspicuously publish on its website a public safety and child protection plan. Provides that the Attorney General shall establish a mechanism to be used by a large frontier developer, a large chatbot provider, or a member of the public to report a safety incident related to specified artificial intelligence models or chatbots. Sets forth provisions concerning the protection of whistleblowers; third party audits of large frontier developers; and civil penalties. Provides for rulemaking by the Attorney General. Effective January 1, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models",
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-03",
+  "last_action": "2026-05-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 3-9(a) / Re-referred to Assignments",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Mary Edly-Allen",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "Mark Walker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Graciela Guzman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Adriane Johnson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-030"
+  },
+  {
+   "name": "Laura Ellman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-021"
+  },
+  {
+   "name": "Patrick Joyce",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-040"
+  },
+  {
+   "name": "Doris Turner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-048"
+  },
+  {
+   "name": "Susan Rezin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-038"
+  },
+  {
+   "name": "Mike Porfirio",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Rachel Ventura",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-043"
+  },
+  {
+   "name": "Meg Loughran Cappel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-049"
+  },
+  {
+   "name": "Suzanne Glowiak Hilton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-023"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 201,
+  "bipartisan_share": 0.083,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207377&DocName=10400SB3261&DocNum=3261&DocTypeID=SB&LegID=166031&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB3261/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

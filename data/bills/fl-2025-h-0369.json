@@ -1,0 +1,112 @@
+{
+ "id": "fl-2025-h-0369",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "H0369",
+ "title": "Provenance of Digital Content",
+ "summary": {
+  "text": "Requires certain artificial intelligence developers make provenance data available through specified options; requires such developers to make provenance readers available in specified manner; requires certain social media platforms to retain & make available certain provenance data; provides that violation constitutes unfair or deceptive act or practice.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-12"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-04",
+  "last_action": "2025-06-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died on Second Reading Calendar",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Fiona McFarland",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-073"
+  },
+  {
+   "name": "Fentrice Driskell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-067"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-19",
+   "chamber": "lower",
+   "motion": "House Information Technology Budget & Policy Subcommittee",
+   "yes": 17,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flhouse.gov/Sections/Committees/billvote.aspx?VoteId=73152&IsPCB=0&BillId=80943"
+  },
+  {
+   "date": "2025-03-31",
+   "chamber": "lower",
+   "motion": "House Economic Infrastructure Subcommittee",
+   "yes": 16,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flhouse.gov/Sections/Committees/billvote.aspx?VoteId=73845&IsPCB=0&BillId=80943"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House Commerce Committee",
+   "yes": 25,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flhouse.gov/Sections/Committees/billvote.aspx?VoteId=74652&IsPCB=0&BillId=80943"
+  }
+ ],
+ "signals": {
+  "days_since_action": 541,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2025/369/BillText/c3/PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/H0369/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

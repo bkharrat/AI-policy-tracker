@@ -1,0 +1,170 @@
+{
+ "id": "ny-2025-s-07599",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S07599",
+ "title": "Regulates automated decision-making by government agencies; requires agencies to conduct impact assessments; requires disclosure of automated decision-making tools utilized by governmental agencies.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-04-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-23"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-12"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-12-08"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-12-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-04-23",
+  "last_action": "2025-12-19",
+  "enacted": "2025-12-19",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "APPROVAL MEMO.86",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Kristen Gonzalez",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-059"
+  },
+  {
+   "name": "Cordell Cleare",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-030"
+  },
+  {
+   "name": "Andrew Gounardes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-026"
+  },
+  {
+   "name": "Peter Harckham",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-040"
+  },
+  {
+   "name": "Robert Jackson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "John Liu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Roxanne Persaud",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "Julia Salazar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "James Sanders",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Lea Webb",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-052"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-27",
+   "chamber": "upper",
+   "motion": "Senate Internet And Technology Committee Vote",
+   "yes": 6,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S7599#SC1"
+  },
+  {
+   "date": "2025-06-12",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 59,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S7599#SF1"
+  },
+  {
+   "date": "2025-06-16",
+   "chamber": "lower",
+   "motion": "Assembly Floor Vote - Final Passage",
+   "yes": 143,
+   "no": 2,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S07599&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AF1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 355,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S07599&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S07599C",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S07599/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

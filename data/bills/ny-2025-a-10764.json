@@ -1,0 +1,76 @@
+{
+ "id": "ny-2025-a-10764",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A10764",
+ "title": "Enacts the \"utility billing integrity act\" to establish utility billing integrity and consumer protections through anomaly detection, advanced data analytics and the usage of artificial intelligence; requires every utility to implement and maintain a billing integrity program utilizing anomaly detection systems to review all residential utility bills prior to issuance; provides that where a billing anomaly is identified, the utility shall provide prompt notice to the customer that the bill is under review.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-01"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-04-01"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-01",
+  "last_action": "2026-04-01",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to energy",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jacob Blumencranz",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-015"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 252,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10764&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A10764",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A10764/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "mn-2025-sf-4997",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "SF4997",
+ "title": "Artificial intelligence chatbot technology requirements provision",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-04-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-07",
+  "last_action": "2026-04-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Author added Kreun",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Erin Maye Quade",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-056"
+  },
+  {
+   "name": "Liz Boldon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "Michael Kreun",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-032"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 231,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4997/versions/0/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/SF4997/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

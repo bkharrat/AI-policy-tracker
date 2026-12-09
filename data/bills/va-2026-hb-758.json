@@ -1,0 +1,100 @@
+{
+ "id": "va-2026-hb-758",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB758",
+ "title": "Artificial Intelligence Chatbots and Minors Act; established, prohibited practices, penalties.",
+ "summary": {
+  "text": "Artificial Intelligence Chatbots and Minors Act established; prohibited practices; penalties. Creates the Artificial Intelligence Chatbots and Minors Act to require that deployers that operate or distribute a chatbot in the Commonwealth (i) ensure that any chatbot operated or distributed by the deployer does not make human-like features, defined in the bill, available to minors to use, interact with, purchase, or converse with and (ii) implement reasonable age verification systems to ensure that chatbots with human-like features are not made available to minors. The bill also requires deployers operating or distributing a chatbot that is a social artificial intelligence companion, defined in the bill, to ensure such chatbot is not available to minors. The bill provides that a violation of its provisions constitutes a prohibited practice under the Virginia Consumer Protection Act.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-02-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left in Committee Communications, Technology and Innovation",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Chris Runion",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-035"
+  },
+  {
+   "name": "Ellen McLaughlin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-036"
+  },
+  {
+   "name": "Delores Oates",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-031"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends laying on the table (7-Y 3-N)",
+   "yes": 7,
+   "no": 3,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB758/20261/H21002V2611694"
+  }
+ ],
+ "signals": {
+  "days_since_action": 294,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB758/text/HB758",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB758/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,136 @@
+{
+ "id": "de-2025-hb-306",
+ "jurisdiction": {
+  "code": "DE",
+  "name": "Delaware",
+  "level": "state"
+ },
+ "session": "153rd General Assembly",
+ "identifier": "HB306",
+ "title": "An Act To Amend Title 6 Of The Delaware Code Regarding Communication With A Computer.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-05"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-05",
+  "last_action": "2026-05-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Assigned to Banking, Business, Insurance & Technology Committee in Senate",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Cyndie Romer",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-025"
+  },
+  {
+   "name": "Bryan Townsend",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Alonna Berry",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Mara Gorman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Krista Griffith",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Eric Morrison",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Kerri Harris",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "David Sokola",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-008"
+  },
+  {
+   "name": "Jack Walsh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-05",
+   "chamber": "lower",
+   "motion": "House Third Reading",
+   "yes": 25,
+   "no": 12,
+   "result": "pass",
+   "url": "https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId#58116"
+  }
+ ],
+ "signals": {
+  "days_since_action": 218,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=142896&legislationTypeId=1&docTypeId=2&legislationName=HB306",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/DE/bill/HB306/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

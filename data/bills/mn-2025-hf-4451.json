@@ -1,0 +1,78 @@
+{
+ "id": "mn-2025-hf-4451",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "HF4451",
+ "title": "Use of electronic monitoring tools in employment settings regulated.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-18"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-18",
+  "last_action": "2026-03-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduction and first reading, referred to Workforce, Labor, and Economic Development Finance and Policy",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "David Gottfried",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-040B"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 266,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4451/versions/0/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/HF4451/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,104 @@
+{
+ "id": "tx-2025-hb-3694",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB3694",
+ "title": "Relating to the unlawful production or distribution of certain sexually explicit media and to the removal of certain intimate visual depictions published on online platforms without the consent of the person depicted; increasing criminal penalties.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-25"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-04",
+  "last_action": "2025-05-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Criminal Justice",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Richard Raymond",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-042"
+  },
+  {
+   "name": "Ana-Maria Rodriguez Ramos",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-102"
+  },
+  {
+   "name": "Ryan Guillen",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-031"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-16",
+   "chamber": "lower",
+   "motion": "Read 3rd time RV#2818",
+   "yes": 131,
+   "no": 0,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB3694&RcdVtNo=2818&Ch=H&Dt=05/16/2025"
+  }
+ ],
+ "signals": {
+  "days_since_action": 569,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB03694E.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB3694/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

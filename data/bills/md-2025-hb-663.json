@@ -1,0 +1,90 @@
+{
+ "id": "md-2025-hb-663",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB663",
+ "title": "Civil Actions - Sexual Deepfake Representations and Revenge Porn",
+ "summary": {
+  "text": "Authorizing a person to bring and maintain a civil action for defamation against another person who distributes a computer-generated visual representation that is indistinguishable from an actual visual representation of the person and falsely depicts the person with his or her intimate parts exposed or engaged in sexual activity; clarifying what constitutes a visual representation for a certain prohibition against distributing a certain visual representation in a certain manner; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-24",
+  "last_action": "2025-02-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 2/19 at 11:00 a.m.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Lesley Lopez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-039"
+  },
+  {
+   "name": "Nick Allen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Aaron Kaufman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 660,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/hb/hb0663f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB663/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

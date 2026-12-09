@@ -1,0 +1,78 @@
+{
+ "id": "md-2025-hb-1089",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB1089",
+ "title": "Data Brokers - Registry and Gross Income Tax (Building Information Guardrails Data Act of 2025)",
+ "summary": {
+  "text": "Establishing the Privacy Protection and Enforcement Unit within the Division of Consumer Protection in the Office of the Attorney General; establishing a data broker registry; requiring certain data brokers to register each year with the Comptroller; imposing a tax on the gross income of certain data brokers for taxable years beginning after December 31, 2026; requiring the revenue from the data broker tax be used by Maryland Public Television to provide digital literacy support to students in kindergarten through 12th grade; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-05",
+  "last_action": "2025-02-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 2/25 at 1:00 p.m. (Economic Matters)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jared Solomon",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-018"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 671,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/hb/hb1089f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB1089/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

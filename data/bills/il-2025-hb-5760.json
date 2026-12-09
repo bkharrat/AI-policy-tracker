@@ -1,0 +1,82 @@
+{
+ "id": "il-2025-hb-5760",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB5760",
+ "title": "AI WORK TRANSITION COMMISSION",
+ "summary": {
+  "text": "Creates the Commission on Artificial Intelligence and Workforce Transition Act. Establishes the Commission on Artificial Intelligence and Workforce Transition. Provides that the Commission shall direct specified State agencies to conduct assessments of the actual and projected impact of generative artificial intelligence systems and frontier artificial intelligence systems on Illinois industries, occupations, regions, and workers. Provides that the Commission shall identify, review, and make recommendations regarding State and federal workforce development, education, apprenticeship, unemployment insurance, and income support programs with consideration of the assessments. Requires specified State agencies to designate a senior staff liaison to the Commission and to conduct assessments, analyses, and data collection activities directed by the Commission. Provides that the Commission shall prepare and file an initial comprehensive report and biennial update reports concerning findings and recommendations. Sets forth provisions concerning membership; administrative support; meetings; and confidentiality. Repeals the Act on January 1, 2034. Effective immediately.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models",
+  "employment",
+  "government-use",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-30"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-30",
+  "last_action": "2026-05-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Rules Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Kimberly Du Buclet",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-005"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 218,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=210747&DocName=10400HB5760&DocNum=5760&DocTypeID=HB&LegID=168389&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB5760/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

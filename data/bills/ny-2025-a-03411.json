@@ -1,0 +1,148 @@
+{
+ "id": "ny-2025-a-03411",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A03411",
+ "title": "Requires the owner, licensee or operator of a generative artificial intelligence system to conspicuously display a notice on the system's user interface that is reasonably calculated to consistently apprise the user that the outputs of the generative artificial intelligence system may be inaccurate.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "vetoed",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-11-13"
+  },
+  {
+   "stage": "vetoed",
+   "date": "2026-11-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-27",
+  "last_action": "2026-11-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "tabled",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Clyde Vanel",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-033"
+  },
+  {
+   "name": "Steven Otis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-091"
+  },
+  {
+   "name": "Angelo Santabarbara",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-111"
+  },
+  {
+   "name": "Linda Rosenthal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-067"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-29",
+   "chamber": "lower",
+   "motion": "Assembly Science And Technology Committee: Favorable refer to committee Codes",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03411&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  },
+  {
+   "date": "2025-06-05",
+   "chamber": "lower",
+   "motion": "Assembly Codes Committee: Favorable refer to committee Rules",
+   "yes": 21,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03411&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC2"
+  },
+  {
+   "date": "2025-06-11",
+   "chamber": "lower",
+   "motion": "Assembly Rules Committee: Favorable",
+   "yes": 28,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03411&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC3"
+  },
+  {
+   "date": "2026-01-28",
+   "chamber": "lower",
+   "motion": "Assembly Floor Vote - Final Passage",
+   "yes": 141,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03411&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AF1"
+  },
+  {
+   "date": "2026-03-09",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 58,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/A3411#SF1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 19,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.474
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03411&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A03411B",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A03411/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

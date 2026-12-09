@@ -1,0 +1,126 @@
+{
+ "id": "nc-2025-h-1004",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "H1004",
+ "title": "UNC AI & Technology Hubs",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-04-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-04-10",
+  "last_action": "2025-04-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Ref to the Com on Appropriations, if favorable, Rules, Calendar, and Operations of the House",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Zack Forde-Hawkins",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-031"
+  },
+  {
+   "name": "Jarrod Lowery",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-047"
+  },
+  {
+   "name": "Robert Reives",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-054"
+  },
+  {
+   "name": "Eric Ager",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-114"
+  },
+  {
+   "name": "Mary Belk",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-088"
+  },
+  {
+   "name": "Mike Colvin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Mary Harrison",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Carolyn Logan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-101"
+  },
+  {
+   "name": "Nasif Majeed",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-099"
+  },
+  {
+   "name": "Phil Rubin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 604,
+  "bipartisan_share": 0.1,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H1004v1.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/H1004/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

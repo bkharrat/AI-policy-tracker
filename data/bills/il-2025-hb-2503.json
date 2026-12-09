@@ -1,0 +1,101 @@
+{
+ "id": "il-2025-hb-2503",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB2503",
+ "title": "SCH CD-ARTIFICIAL INTELLIGENCE",
+ "summary": {
+  "text": "Amends the School Code. Requires the State Board of Education to establish the State Instructional Technology Advisory Board, which shall collaborate with the State Board of Education to provide guidance, integration, oversight, and evaluation of education technologies, including, but not limited to, artificial intelligence technologies. Sets forth the membership of the Advisory Board and terms. Requires the State Board, with the Advisory Board, to develop standards concerning safety, transparency, data privacy, and educational quality for any artificial intelligence technology that may be used in schools and develop guidance for school districts and educators on the use of artificial intelligence in education and the development of artificial intelligence literacy. Requires the annual school district report to the State Board regarding educational technology capacity and policies to include how students, teachers, and district employees use artificial intelligence. Provides that the Internet safety education curriculum shall include instruction in the safe and responsible use of artificial intelligence. Makes other changes. Effective immediately.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-03"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-03",
+  "last_action": "2025-04-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Added Co-Sponsor Rep. Will Guzzardi",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Laura Faver Dias",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-062"
+  },
+  {
+   "name": "Camille Lilly",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-078"
+  },
+  {
+   "name": "Will Guzzardi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-12",
+   "chamber": "lower",
+   "motion": "House Education Policy Committee",
+   "yes": 9,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB2503_42071.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 595,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=200093&DocName=10400HB2503&DocNum=2503&DocTypeID=HB&LegID=160306&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB2503/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

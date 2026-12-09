@@ -1,0 +1,162 @@
+{
+ "id": "ut-2025-hb-0444",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2025 General Session",
+ "identifier": "HB0444",
+ "title": "Data Privacy Amendments",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "government-use",
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-21"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-28"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-12"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-03-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-07",
+  "last_action": "2025-03-27",
+  "enacted": "2025-03-27",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Governor Signed in Lieutenant Governor's office for filing",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Jefferson Moss",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-051"
+  },
+  {
+   "name": "Kirk Cullimore",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-25",
+   "chamber": "lower",
+   "motion": "House Comm - Substitute Recommendation",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=36429"
+  },
+  {
+   "date": "2025-02-25",
+   "chamber": "lower",
+   "motion": "House Comm - Favorable Recommendation",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=36430"
+  },
+  {
+   "date": "2025-02-27",
+   "chamber": "lower",
+   "motion": "House/ passed 3rd reading",
+   "yes": 73,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2025GS&voteid=943&house=H"
+  },
+  {
+   "date": "2025-03-03",
+   "chamber": "upper",
+   "motion": "Senate Comm - Substitute Recommendation",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=37024"
+  },
+  {
+   "date": "2025-03-03",
+   "chamber": "upper",
+   "motion": "Senate Comm - Favorable Recommendation",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=37026"
+  },
+  {
+   "date": "2025-03-06",
+   "chamber": "upper",
+   "motion": "Senate/ passed 2nd & 3rd readings/ suspension",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2025GS&voteid=1846&house=S"
+  },
+  {
+   "date": "2025-03-06",
+   "chamber": "lower",
+   "motion": "House/ concurs with Senate amendment",
+   "yes": 70,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2025GS&voteid=1342&house=H"
+  }
+ ],
+ "signals": {
+  "days_since_action": 622,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0444.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/HB0444/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,115 @@
+{
+ "id": "md-2025-hb-956",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB956",
+ "title": "Consumer Protection - Workgroup on Artificial Intelligence Implementation",
+ "summary": {
+  "text": "Establishing the Workgroup on Artificial Intelligence Implementation; requiring the Workgroup to monitor and make recommendations related to the regulation of artificial intelligence, consumer protection, current private sector use of artificial intelligence, enforcement authority for the Office of the Attorney General's Office of Consumer Protection, and impact in the determination of government benefits; and requiring the Workgroup to make its recommendations to certain committees of the General Assembly by July 1, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-31"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-31"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-11"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-07"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-31",
+  "last_action": "2025-04-22",
+  "enacted": "2025-04-22",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by the Governor - Chapter 105",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "C.T. Wilson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-028"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-11",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 138,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/0408.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 139,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/1353.pdf"
+  },
+  {
+   "date": "2025-04-04",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 42,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/Senate/1076.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 596,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_105_hb0956e.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB956/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

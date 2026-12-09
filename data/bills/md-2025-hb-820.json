@@ -1,0 +1,256 @@
+{
+ "id": "md-2025-hb-820",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB820",
+ "title": "Health Insurance - Utilization Review - Use of Artificial Intelligence",
+ "summary": {
+  "text": "Requiring that certain carriers, pharmacy benefits managers, and private review agents ensure that artificial intelligence, algorithm, or other software tools are used in a certain manner when used for conducting utilization review.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-06"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-07"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-29",
+  "last_action": "2025-05-20",
+  "enacted": "2025-05-20",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by the Governor - Chapter 747",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Terri Hill",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-012"
+  },
+  {
+   "name": "Joseline Pena-Melnyk",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Anne Kaiser",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Aaron Kaufman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Jazz Lewis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Jeffrie Long",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Malcolm Ruff",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041"
+  },
+  {
+   "name": "Caylin Young",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045"
+  },
+  {
+   "name": "Heather Bagnall",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Harry Bhandari",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Brian Chisholm",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Bonnie Cullison",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-019"
+  },
+  {
+   "name": "Pam Guzzone",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Tom Hutchinson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Steve Johnson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Ken Kerr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "Nicholaus Kipke",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Lesley Lopez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Ashanti Martinez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Teresa Reilly",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Samuel Rosenberg",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041"
+  },
+  {
+   "name": "Kathy Szeliga",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Deni Taveras",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Jennifer White Holland",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Jamila Woods",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Teresa Woorman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-06",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 135,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/0292.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 47,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/Senate/1232.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 568,
+  "bipartisan_share": 0.192,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_747_hb0820t.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB820/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

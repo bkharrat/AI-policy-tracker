@@ -1,0 +1,108 @@
+{
+ "id": "mi-2025-hb-6392",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "HB6392",
+ "title": "Torts: liability; liability for artificial intelligence misidentification; establish. Amends 1961 PA 236 (MCL 600.101 - 600.9947) by adding sec. 2980.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-09-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-09-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-09-24",
+  "last_action": "2026-09-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Bill Electronically Reproduced 09/24/2026",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Brenda Carter",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-053"
+  },
+  {
+   "name": "Penelope Tsernoglou",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-075"
+  },
+  {
+   "name": "Reggie Miller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Kimberly Edwards",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Samantha Steckloff",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-019"
+  },
+  {
+   "name": "Amos O'Neal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-094"
+  },
+  {
+   "name": "Emily Dievendorf",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-077"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 71,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.161
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-6392.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/HB6392/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "nm-2025-hb-530",
+ "jurisdiction": {
+  "code": "NM",
+  "name": "New Mexico",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB530",
+ "title": "Sensitive Deepfake Images",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-20",
+  "last_action": "2025-02-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Sent to HCPAC - Referrals: HCPAC/HJC",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Christine Chandler",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-043"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 657,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.nmlegis.gov/Sessions/25%20Regular/bills/house/HB0530.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NM/bill/HB530/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,102 @@
+{
+ "id": "ny-2025-s-01854",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S01854",
+ "title": "Establishes the New York workforce stabilization act; requires certain businesses to conduct artificial intelligence impact assessments on the application and use of such artificial intelligence and to submit such impact assessments to the department of labor prior to the implementation of the artificial intelligence; establishes a surcharge on certain corporations that use artificial intelligence or data mining or have greater than a threshold number of employees displaced by artificial intelligence of a rate of 2% of the corporation's business income base; defines data mining.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-14"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-14",
+  "last_action": "2026-01-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "REFERRED TO LABOR",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Michelle Hinchey",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-041"
+  },
+  {
+   "name": "Kristen Gonzalez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-059"
+  },
+  {
+   "name": "Robert Jackson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "John Liu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Julia Salazar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 336,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S01854&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S01854A",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S01854/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

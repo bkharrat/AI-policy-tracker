@@ -1,0 +1,140 @@
+{
+ "id": "ut-2025-sb-0332",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2025 General Session",
+ "identifier": "SB0332",
+ "title": "Artificial Intelligence Revisions",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-25"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-03"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-07"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-03-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-24",
+  "last_action": "2025-03-25",
+  "enacted": "2025-03-25",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Governor Signed in Lieutenant Governor's office for filing",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Kirk Cullimore",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-019"
+  },
+  {
+   "name": "Jefferson Moss",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-051"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-26",
+   "chamber": "upper",
+   "motion": "Senate Comm - Favorable Recommendation",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=36618"
+  },
+  {
+   "date": "2025-02-28",
+   "chamber": "upper",
+   "motion": "Senate/ passed 2nd reading",
+   "yes": 25,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2025GS&voteid=1469&house=S"
+  },
+  {
+   "date": "2025-03-03",
+   "chamber": "upper",
+   "motion": "Senate/ passed 3rd reading",
+   "yes": 24,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2025GS&voteid=1483&house=S"
+  },
+  {
+   "date": "2025-03-04",
+   "chamber": "lower",
+   "motion": "House Comm - Favorable Recommendation",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=37306"
+  },
+  {
+   "date": "2025-03-05",
+   "chamber": "lower",
+   "motion": "House/ passed 3rd reading",
+   "yes": 74,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2025GS&voteid=1202&house=H"
+  }
+ ],
+ "signals": {
+  "days_since_action": 624,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0332.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/SB0332/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "mn-2025-hf-4532",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "HF4532",
+ "title": "Artificial intelligence safety and disclosure requirements established, and civil remedies provided.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-23"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-23",
+  "last_action": "2026-03-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduction and first reading, referred to Commerce Finance and Policy",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Katie Jones",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-061A"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 261,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4532/versions/0/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/HF4532/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

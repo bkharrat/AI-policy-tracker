@@ -1,0 +1,110 @@
+{
+ "id": "md-2026-hb-1250",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1250",
+ "title": "Consumer Protection and Product Liability - Chatbots",
+ "summary": {
+  "text": "Regulating the manner in which a developer designs and creates and an operator makes available to users in the State a chatbot, including establishing safety and privacy protections for users; establishing, an enhanced protection for users who are minors under the age of 13 years; requiring the display of certain warnings when using a chatbot; establishing that a chatbot is considered a product for certain product liability actions; applying certain provisions of the Act to governmental units; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-12",
+  "last_action": "2026-02-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 3/03 at 1:00 p.m.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Lily Qi",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-015"
+  },
+  {
+   "name": "Derrick Coley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Kris Fair",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "April Fleming Miller",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Pamela Queen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "April Rose",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Chris Tomlinson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 294,
+  "bipartisan_share": 0.429,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb1250f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB1250/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

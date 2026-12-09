@@ -1,0 +1,76 @@
+{
+ "id": "tx-2025-hb-3755",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB3755",
+ "title": "Relating to biometric identifiers used in the performance of artificial intelligence.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-04",
+  "last_action": "2025-03-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Delivery of Government Efficiency",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Giovanni Capriglione",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-098"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 623,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB03755I.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB3755/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

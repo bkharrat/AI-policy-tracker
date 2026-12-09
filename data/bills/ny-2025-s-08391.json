@@ -1,0 +1,117 @@
+{
+ "id": "ny-2025-s-08391",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S08391",
+ "title": "Relates to the right of publicity; amends the definitions of \"deceased performer\", \"deceased personality\" and \"digital replica\" in relation to the right of publicity; relates to the use of a deceased performer's digital replica without authorization by the applicable right holder.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-06-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-06-06"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-13"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-12-01"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-12-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-06-06",
+  "last_action": "2025-12-11",
+  "enacted": "2025-12-11",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "SIGNED CHAP.616",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Michael Gianaris",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-012"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-06-12",
+   "chamber": "upper",
+   "motion": "Senate Rules Committee Vote",
+   "yes": 20,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S8391#SC1"
+  },
+  {
+   "date": "2025-06-13",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 59,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S8391#SF1"
+  },
+  {
+   "date": "2025-06-17",
+   "chamber": "lower",
+   "motion": "Assembly Floor Vote - Final Passage",
+   "yes": 141,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S08391&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AF1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 363,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S08391&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S08391",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S08391/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

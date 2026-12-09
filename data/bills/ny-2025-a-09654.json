@@ -1,0 +1,80 @@
+{
+ "id": "ny-2025-a-09654",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A09654",
+ "title": "Enacts the New York Artificial Intelligence Civil Rights Act establishing protections for individual rights with respect to computational algorithms; establishes protections against the use of algorithms involved in consequential decisions, such as those that impact people's rights, civil liberties, and livelihoods, including employment, banking, health care, the criminal justice system, public accommodations, and government services; prohibits developers and deployers from offering, licensing, or using covered algorithms that discriminate based on protected characteristics or that cause a disparate impact; requires developers and deployers of covered algorithms to complete independently audited pre-deployment evaluations and post-deployment impact assessments to identify, evaluate, and mitigate any potential biased use or discriminatory outcomes; requires developers and deployers to mitigate any harms identified by the pre-deployment evaluations and impact assessments and ensure that any covered algorithm performs reasonably well and is consistent with its publicly-advertised purpose; increases transparency around the use of covered algorithms in consequential decisions, including providing individuals a right to appeal an algorithmic decision to a human decision-maker; provides remedies for violations.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-21",
+  "last_action": "2026-01-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to science and technology",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Michaelle Solages",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-022"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 322,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A09654&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A09654",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A09654/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,146 @@
+{
+ "id": "ri-2025-s-0013",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "S0013",
+ "title": "Promotes transparency and accountability in the use of artificial intelligence by health insurers to manage coverage and claims.",
+ "summary": {
+  "text": "INSURANCE -- THE TRANSPARENCY AND ACCOUNTABILITY IN ARTIFICIAL INTELLIGENCE USE BY HEALTH INSURERS TO MANAGE COVERAGE AND CLAIMS ACT - Promotes transparency and accountability in the use of artificial intelligence by health insurers to manage coverage and claims.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-23",
+  "last_action": "2025-06-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate passed Sub A",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Linda Ujifusa",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "Valarie Lawson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Samuel Bell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Victoria Gu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-038"
+  },
+  {
+   "name": "Samuel Zurier",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Tiara Mack",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-006"
+  },
+  {
+   "name": "Jonathon Acosta",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Alana DiMario",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-036"
+  },
+  {
+   "name": "John Burke",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Pamela Lauria",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-032"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-06-10",
+   "chamber": "upper",
+   "motion": "Passage",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://webserver.rilegislature.gov/SVotes/votereport.asp?id=16920"
+  }
+ ],
+ "signals": {
+  "days_since_action": 547,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText25/SenateText25/S0013A.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/S0013/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

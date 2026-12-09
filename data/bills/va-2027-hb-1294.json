@@ -1,0 +1,78 @@
+{
+ "id": "va-2027-hb-1294",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2027 Regular Session",
+ "identifier": "HB1294",
+ "title": "Use of artificial intelligence-based tools; covered artificial intelligence, disclosure of use.",
+ "summary": {
+  "text": "Use of artificial intelligence-based tools; covered artificial intelligence; disclosure of use. Requires the use of covered artificial intelligence, as defined in the bill, in a criminal investigation to be disclosed in a police report filed for that investigation. Such a report shall be submitted to the attorney for the Commonwealth upon arrest or issuance of a summons and made available to the individual under investigation or such individual's counsel. The bill provides that any use of covered artificial intelligence subsequent to arrest shall be disclosed to the attorney for the Commonwealth and the individual under investigation as soon as practicable but no later than 30 calendar days following such use. The bill enumerates what each report shall include regarding the use of covered artificial intelligence and provides that the first draft of any report or record created in whole or in part by generative artificial intelligence shall be retained for as long as the final report is retained. The bill also provides that the program used to generate a draft or final report shall maintain an audit trail that identifies (i) the person who used artificial intelligence to create or edit the report; (ii) any changes made to the report following the initial draft; and (iii) the video and audio footage used to create a report, if any. The bill provides that the Attorney General may investigate and, if warranted, bring a civil action against any law-enforcement agency to obtain equitable or declaratory relief to enforce the provisions of the bill and provides that a resident of the jurisdiction may bring a civil action against the law-enforcement agency to obtain equitable or declaratory relief to enforce the provisions of the bill. The bill requires such plaintiff to provide written notice of any alleged violation to the law-enforcement agency at least 90 days prior to filing suit, in a manner that is reasonably calculated to enable the law-enforcement agency to cure the alleged violation.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-15"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-15",
+  "last_action": "2026-11-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left in Committee Communications, Technology and Innovation",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Nadarius Clark",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-084"
+  },
+  {
+   "name": "Michelle Maldonado",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 22,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.188
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20271/HB1294/text/HB1294",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB1294/2027",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

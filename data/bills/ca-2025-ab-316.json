@@ -1,0 +1,157 @@
+{
+ "id": "ca-2025-ab-316",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB316",
+ "title": "Artificial intelligence: defenses.",
+ "summary": {
+  "text": "An act to add Section 1714.46 to the Civil Code, relating to civil actions.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-10"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-19"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-09-09"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-10-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-24",
+  "last_action": "2025-10-13",
+  "enacted": "2025-10-13",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State - Chapter 672, Statutes of 2025.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Maggy Krell",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-006"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-25",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB316"
+  },
+  {
+   "date": "2025-05-06",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 11,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB316"
+  },
+  {
+   "date": "2025-05-19",
+   "chamber": "lower",
+   "motion": "AB 316 Krell Assembly Third Reading",
+   "yes": 70,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB316"
+  },
+  {
+   "date": "2025-06-24",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB316"
+  },
+  {
+   "date": "2025-07-07",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB316"
+  },
+  {
+   "date": "2025-08-29",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB316"
+  },
+  {
+   "date": "2025-09-08",
+   "chamber": "upper",
+   "motion": "Assembly 3rd Reading AB316 Krell By Umberg",
+   "yes": 38,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB316"
+  },
+  {
+   "date": "2025-09-09",
+   "chamber": "lower",
+   "motion": "AB 316 Krell Concurrence in Senate Amendments",
+   "yes": 78,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB316"
+  }
+ ],
+ "signals": {
+  "days_since_action": 422,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB316#95CHP",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB316/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

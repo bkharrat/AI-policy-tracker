@@ -1,0 +1,144 @@
+{
+ "id": "tn-2025-sb-1700",
+ "jurisdiction": {
+  "code": "TN",
+  "name": "Tennessee",
+  "level": "state"
+ },
+ "session": "114th General Assembly",
+ "identifier": "SB1700",
+ "title": "AN ACT to amend Tennessee Code Annotated, Title 29; Title 37 and Title 47, relative to artificial intelligence.",
+ "summary": {
+  "text": "As enacted, requires the Tennessee advisory commission on intergovernmental relations (TACIR) to conduct a study of the potential regulation of artificial intelligence systems and generative artificial intelligence chatbots in this state. - Amends TCA Title 29; Title 37 and Title 47.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-15"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-14"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-04-27"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-15",
+  "last_action": "2026-05-27",
+  "enacted": "2026-05-22",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date(s) 05/22/2026",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Raumesh Akbari",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-029"
+  },
+  {
+   "name": "Jeff Yarbro",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-021"
+  },
+  {
+   "name": "Heidi Campbell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Charlane Oliver",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "Todd Gardenhire",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-010"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-10",
+   "chamber": "upper",
+   "motion": "SENATE COMMERCE AND LABOR COMMITTEE: Recommended for passage with amendment/s, refer to Senate Finance, Ways, and Means Committee Ayes 7, Nays 0 PNV 0",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1700&ga=114"
+  },
+  {
+   "date": "2026-04-01",
+   "chamber": "upper",
+   "motion": "SENATE FINANCE, WAYS AND MEANS COMMITTEE: Recommended for passage with amendment/s, refer to Senate Calendar Committee Ayes 10, Nays 0 PNV 0",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1700&ga=114"
+  },
+  {
+   "date": "2026-04-14",
+   "chamber": "upper",
+   "motion": "FLOOR VOTE: as Amended Third Consideration",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1700&ga=114"
+  },
+  {
+   "date": "2026-04-21",
+   "chamber": "lower",
+   "motion": "FLOOR VOTE: REGULAR CALENDAR PASSAGE ON THIRD CONSIDERATION",
+   "yes": 90,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1700&ga=114"
+  }
+ ],
+ "signals": {
+  "days_since_action": 196,
+  "bipartisan_share": 0.2,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://publications.tnsosfiles.com/acts/114/pub/pc1082.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TN/bill/SB1700/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

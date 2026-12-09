@@ -1,0 +1,81 @@
+{
+ "id": "ms-2026-hb-1810",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1810",
+ "title": "\"Mississippi Human Capital Supplemental Tax Act\"; create.",
+ "summary": {
+  "text": "An Act To Create The \"mississippi Human Capital Supplemental Tax Act\"; To Establish And Levy A Supplemental Tax On Artificial Intelligence Displacement Of Human Workers; To Provide For The Rate Of The Tax; To Create The \"mississippi Workforce Transition And Development Fund\" As A Special Fund In The State Treasury; To Provide The Purposes For Which Monies In The Fund May Be Used; To Create The Ai Workforce Impact Advisory Council And To Provide For The Composition Of The Council; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-30",
+  "last_action": "2026-02-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died In Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Daryl Porter",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-098"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 287,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1800-1899/HB1810IN.htm",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-02-25"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/HB1810/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,104 @@
+{
+ "id": "pa-2025-sb-1505",
+ "jurisdiction": {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB1505",
+ "title": "In school safety and security, providing for prohibition of artificial intelligence for school-based mental health and counseling.",
+ "summary": {
+  "text": "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in school safety and security, providing for prohibition of artificial intelligence for school-based mental health and counseling.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-10-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-10-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-10-26",
+  "last_action": "2026-10-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Education",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Nicholas Miller",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-014"
+  },
+  {
+   "name": "Jay Costa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-043"
+  },
+  {
+   "name": "Christine Tartaglione",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Amanda Cappelletti",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Nick Pisciottano",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-045"
+  },
+  {
+   "name": "John Kane",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 44,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.176
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB1505/PN2069",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/PA/bill/SB1505/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

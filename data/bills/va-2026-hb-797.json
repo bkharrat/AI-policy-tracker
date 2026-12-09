@@ -1,0 +1,183 @@
+{
+ "id": "va-2026-hb-797",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB797",
+ "title": "Artificial intelligence; framework for person/entity acting as an independent verification org.",
+ "summary": {
+  "text": "Joint Commission on Technology and Science; artificial intelligence; independent verification organizations. Directs the Joint Commission on Technology and Science (JCOTS) to evaluate the feasibility and impact of developing a framework for any person or entity seeking to act as an independent verification organization that assesses artificial intelligence models' or applications' adherence to standards reflecting best practices for the prevention of personal injury and property damage. The bill directs JCOTS to submit a report with its recommendations and any findings to the Chairs of the Senate Committees on Finance and Appropriations and General Laws and Technology and the House Committees on Appropriations and Communications, Technology and Innovation by November 1, 2026. This bill is identical to SB 384.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-30"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-04-08",
+  "enacted": "2026-04-08",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Acts of Assembly Chapter text (CHAP0425)",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "C.E. Hayes",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-091"
+  },
+  {
+   "name": "Bonita Anthony",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-06",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends reporting with substitute (7-Y 0-N)",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB797/20261/H02004V2612163"
+  },
+  {
+   "date": "2026-02-09",
+   "chamber": "lower",
+   "motion": "Reported from Appropriations with substitute (22-Y 0-N)",
+   "yes": 22,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB797/20261/H02V2612350"
+  },
+  {
+   "date": "2026-02-02",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends reporting with substitute and referring to Appropriations (8-Y 2-N)",
+   "yes": 8,
+   "no": 2,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB797/20261/H21001V2611262"
+  },
+  {
+   "date": "2026-02-02",
+   "chamber": "lower",
+   "motion": "Reported from Communications, Technology and Innovation with substitute and referred to Appropriations (18-Y 4-N)",
+   "yes": 18,
+   "no": 4,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB797/20261/H21V2611318"
+  },
+  {
+   "date": "2026-02-16",
+   "chamber": "lower",
+   "motion": "Read third time and passed House (79-Y 19-N 0-A)",
+   "yes": 79,
+   "no": 19,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB797/20261/26110263"
+  },
+  {
+   "date": "2026-02-25",
+   "chamber": "upper",
+   "motion": "Reported from General Laws and Technology with substitute and rereferred to Finance and Appropriations (15-Y 0-N)",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB797/20261/S12V2040"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "upper",
+   "motion": "Reported from Finance and Appropriations (15-Y 0-N)",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB797/20261/S5V2475"
+  },
+  {
+   "date": "2026-03-05",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed (on 2nd reading) (39-Y 0-N 0-A)",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB797/20261/SV992"
+  },
+  {
+   "date": "2026-03-09",
+   "chamber": "upper",
+   "motion": "Passed Senate with substitute Block Vote (40-Y 0-N 0-A)",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB797/20261/SV1052"
+  },
+  {
+   "date": "2026-03-10",
+   "chamber": "lower",
+   "motion": "Senate substitute agreed to by House (84-Y 14-N 0-A)",
+   "yes": 84,
+   "no": 14,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB797/20261/26110944"
+  }
+ ],
+ "signals": {
+  "days_since_action": 245,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB797/text/CHAP0425",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB797/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

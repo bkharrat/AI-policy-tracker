@@ -1,0 +1,84 @@
+{
+ "id": "nj-2024-s-4463",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "S4463",
+ "title": "Prohibits advertising artificial intelligence system as licensed mental health professional.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-05-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-05-19"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-19",
+  "last_action": "2025-05-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced in the Senate, Referred to Senate Commerce Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "John Burzichelli",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-003"
+  },
+  {
+   "name": "Vin Gopal",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-011"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 569,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/S4500/4463_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S4463/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

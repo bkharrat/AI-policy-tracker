@@ -1,0 +1,75 @@
+{
+ "id": "tn-2025-sb-2020",
+ "jurisdiction": {
+  "code": "TN",
+  "name": "Tennessee",
+  "level": "state"
+ },
+ "session": "114th General Assembly",
+ "identifier": "SB2020",
+ "title": "AN ACT to amend Tennessee Code Annotated, Title 56, Chapter 7, relative to health insurance practices.",
+ "summary": {
+  "text": "As introduced, prohibits health insurance entities from downcoding reimbursement claims from healthcare professionals except in limited circumstances; makes certain other changes related to health insurance claim adjudication. - Amends TCA Title 56, Chapter 7.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-22",
+  "last_action": "2026-02-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Withdrawn.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Shane Reeves",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-014"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 310,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.tn.gov/Bills/114/Bill/SB2020.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TN/bill/SB2020/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

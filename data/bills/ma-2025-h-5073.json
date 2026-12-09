@@ -1,0 +1,67 @@
+{
+ "id": "ma-2025-h-5073",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "H5073",
+ "title": "Study Order",
+ "summary": {
+  "text": "Relativerelative to artificial intelligence.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-12",
+  "last_action": "2026-02-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Discharged to the committee on House Rules",
+  "chamber": "lower"
+ },
+ "sponsors": [],
+ "votes": [],
+ "signals": {
+  "days_since_action": 300,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/H5073.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/H5073/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

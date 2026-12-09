@@ -1,0 +1,116 @@
+{
+ "id": "az-2026-sb-1717",
+ "jurisdiction": {
+  "code": "AZ",
+  "name": "Arizona",
+  "level": "state"
+ },
+ "session": "Fifty-seventh Legislature - Second Regular Session (2026)",
+ "identifier": "SB1717",
+ "title": "Biometric identifiers; commercial use; prohibitions",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-05",
+  "last_action": "2026-02-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate read second time",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Lauren Kuby",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-008"
+  },
+  {
+   "name": "Lela Alston",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Eva Diaz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "Sally Gonzales",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Theresa Hatathlie",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-006"
+  },
+  {
+   "name": "Catherine Miranda",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Analise Ortiz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-024"
+  },
+  {
+   "name": "Priya Sundareshan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 303,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.azleg.gov/legtext/57leg/2r/bills/sb1717p.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AZ/bill/SB1717/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,106 @@
+{
+ "id": "nj-2024-a-5777",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "A5777",
+ "title": "Establishes Bridge Transportation Asset Management Plan Pilot Program; appropriates $9.5 million.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-06-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-06-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-06-16",
+  "last_action": "2025-06-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported and Referred to Assembly Appropriations Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Clinton Calabrese",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-036"
+  },
+  {
+   "name": "William Moen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-005"
+  },
+  {
+   "name": "Robert Karabinchak",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-018"
+  },
+  {
+   "name": "Linda Carter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-06-16",
+   "chamber": "lower",
+   "motion": "Assembly Transportation and Independent Authorities Committee: Reported Favorably",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A5777"
+  }
+ ],
+ "signals": {
+  "days_since_action": 541,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/A6000/5777_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5777/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

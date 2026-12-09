@@ -1,0 +1,124 @@
+{
+ "id": "nj-2024-a-4888",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "A4888",
+ "title": "Establishes AI and Labor Market Study Commission to analyze impact of artificial intelligence on labor market.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-10-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2024-10-17"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-10-17",
+  "last_action": "2025-01-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Appropriations Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Reginald Atkins",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Shanique Speight",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-029"
+  },
+  {
+   "name": "Barbara McCann Stamato",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-031"
+  },
+  {
+   "name": "William Sampson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Linda Carter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Jessica Ramirez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Carmen Morales",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-23",
+   "chamber": "lower",
+   "motion": "Assembly Science, Innovation and Technology Committee: Reported with Amendments",
+   "yes": 6,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A4888"
+  }
+ ],
+ "signals": {
+  "days_since_action": 685,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/A5000/4888_R1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A4888/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

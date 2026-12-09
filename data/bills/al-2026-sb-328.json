@@ -1,0 +1,78 @@
+{
+ "id": "al-2026-sb-328",
+ "jurisdiction": {
+  "code": "AL",
+  "name": "Alabama",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB328",
+ "title": "Artificial Intelligence; state agencies required to perform quarterly AI-assisted review of rules",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-25"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-25"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-25",
+  "last_action": "2026-02-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Pending Senate Fiscal Responsibility and Economic Development",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Chris Elliott",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-032"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 287,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB328-int.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AL/bill/SB328/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

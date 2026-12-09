@@ -1,0 +1,120 @@
+{
+ "id": "ar-2025-hb-1071",
+ "jurisdiction": {
+  "code": "AR",
+  "name": "Arkansas",
+  "level": "state"
+ },
+ "session": "95th General Assembly (2025 Regular)",
+ "identifier": "HB1071",
+ "title": "To Amend The Frank Broyles Publicity Rights Protection Act Of 2016; And To Provide Protections For An Individual Whose Photograph, Voice, Or Likeness Is Reproduced Through Means Of Artificial Intelligence And Used Commercially.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-12-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-02-20"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-02-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-12-19",
+  "last_action": "2025-02-26",
+  "enacted": "2025-02-25",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Returned by the Committee with the recommendation that it do pass, concur in Senate Amendment No. 1",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Scott Richardson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Joshua Bryant",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-032"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-27",
+   "chamber": "lower",
+   "motion": "Third Reading",
+   "yes": 95,
+   "no": 1,
+   "result": "pass",
+   "url": "https://arkleg.state.ar.us/Bills/Votes?id=HB1071&rcs=45&chamber=House&ddBienniumSession=2025%2F2025R"
+  },
+  {
+   "date": "2025-02-13",
+   "chamber": "upper",
+   "motion": "Third Reading",
+   "yes": 33,
+   "no": 0,
+   "result": "pass",
+   "url": "https://arkleg.state.ar.us/Bills/Votes?id=HB1071&rcs=214&chamber=Senate&ddBienniumSession=2025%2F2025R"
+  },
+  {
+   "date": "2025-02-19",
+   "chamber": "lower",
+   "motion": "Senate amendment # 1 read and concurred in.",
+   "yes": 92,
+   "no": 0,
+   "result": "pass",
+   "url": "https://arkleg.state.ar.us/Bills/Votes?id=HB1071&rcs=274&chamber=House&ddBienniumSession=2025%2F2025R"
+  }
+ ],
+ "signals": {
+  "days_since_action": 651,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2F&file=159.pdf&ddBienniumSession=2025%2F2025R",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AR/bill/HB1071/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

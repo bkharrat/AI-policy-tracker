@@ -1,0 +1,196 @@
+{
+ "id": "pa-2025-hb-2314",
+ "jurisdiction": {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB2314",
+ "title": "Providing for a public education campaign focused on educating the public about artificial intelligence and improving AI consumer literacy.",
+ "summary": {
+  "text": "An Act providing for a public education campaign focused on educating the public about artificial intelligence and improving AI consumer literacy.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-24"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-06-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-24",
+  "last_action": "2026-06-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Communications & Technology",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Joseph Ciresi",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-146"
+  },
+  {
+   "name": "Jason Ortitay",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-046"
+  },
+  {
+   "name": "Nikki Rivera",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Sean Dougherty",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-172"
+  },
+  {
+   "name": "Arvind Venkat",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Carol Hill-Evans",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Danilo Burgos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-197"
+  },
+  {
+   "name": "Benjamin Waxman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-182"
+  },
+  {
+   "name": "Ben Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-153"
+  },
+  {
+   "name": "Manuel Guzman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-127"
+  },
+  {
+   "name": "Ed Neilson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-174"
+  },
+  {
+   "name": "Lisa Borowski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-168"
+  },
+  {
+   "name": "John Inglis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Johanny Cepeda-Freytiz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-129"
+  },
+  {
+   "name": "Robert Freeman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-136"
+  },
+  {
+   "name": "Jeremy Shaffer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-028"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-29",
+   "chamber": "lower",
+   "motion": "House Communications &amp; Technology: PN3066, Report Bill As Committed",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=2079&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-06-03",
+   "chamber": "lower",
+   "motion": "House Appropriations: PN3066, Re-report Bill As Committed",
+   "yes": 37,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=62&rollcallid=2266&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-06-03",
+   "chamber": "lower",
+   "motion": "House Floor: PN3066, FINAL PASSAGE",
+   "yes": 198,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=1107"
+  }
+ ],
+ "signals": {
+  "days_since_action": 187,
+  "bipartisan_share": 0.125,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2314/PN3066",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/PA/bill/HB2314/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

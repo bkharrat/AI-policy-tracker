@@ -1,0 +1,873 @@
+{
+ "id": "nc-2025-s-257",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "S257",
+ "title": "2026 Appropriations Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "government-use",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-11"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-15"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-07-02"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-07-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-10",
+  "last_action": "2026-07-07",
+  "enacted": "2026-07-07",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Ch. SL 2026-41",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "William Jackson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Ralph Hise",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-047"
+  },
+  {
+   "name": "Michael Lee",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-007"
+  },
+  {
+   "name": "Norman Sanderson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 10 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/113"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 12",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/114"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 14",
+   "yes": 44,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/115"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 16",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/116"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 18",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/117"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 2",
+   "yes": 44,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/108"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 20",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/118"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 23",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/119"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 25",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/120"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 26 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/121"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 27 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/122"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 28 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/123"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 29 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/124"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 3",
+   "yes": 47,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/109"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 32",
+   "yes": 45,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/125"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 33 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/126"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 34 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/127"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 35 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/128"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 38",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/129"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 4 Motion 1 To Table",
+   "yes": 25,
+   "no": 22,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/110"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 40",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/130"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 41 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/131"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 43 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/132"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 45 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/133"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 46 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/134"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 47 Motion 1 To Table",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/135"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 49",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/136"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 51",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/137"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 6",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/111"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Amendment 8",
+   "yes": 28,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/112"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Second Reading",
+   "yes": 31,
+   "no": 16,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/138"
+  },
+  {
+   "date": "2025-04-17",
+   "chamber": "upper",
+   "motion": "Third Reading",
+   "yes": 30,
+   "no": 15,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/140"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A1 Belk Second Reading",
+   "yes": 46,
+   "no": 66,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/345"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A10 Crawford Second Reading",
+   "yes": 113,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/354"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A11 Ball Second Reading",
+   "yes": 46,
+   "no": 65,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/360"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A12 Ball Second Reading",
+   "yes": 42,
+   "no": 60,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/355"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A13 Belk Second Reading",
+   "yes": 43,
+   "no": 60,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/356"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A14 Dahle Second Reading",
+   "yes": 46,
+   "no": 58,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/357"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A15 Greenfield Second Reading",
+   "yes": 46,
+   "no": 59,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/358"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A16 Greenfield Second Reading",
+   "yes": 47,
+   "no": 65,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/361"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A17 Harrison Second Reading",
+   "yes": 46,
+   "no": 65,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/359"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A18 Cervania Second Reading",
+   "yes": 44,
+   "no": 67,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/362"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A19 Cervania Second Reading",
+   "yes": 44,
+   "no": 67,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/363"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A2 Belk Second Reading",
+   "yes": 46,
+   "no": 66,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/346"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A20 Hawkins Second Reading",
+   "yes": 47,
+   "no": 62,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/364"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A21 Hawkins Second Reading",
+   "yes": 49,
+   "no": 57,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/365"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A23 Lambeth Second Reading",
+   "yes": 77,
+   "no": 36,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/389"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A24 Logan Second Reading",
+   "yes": 47,
+   "no": 60,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/366"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A25 Logan Second Reading",
+   "yes": 45,
+   "no": 62,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/367"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A26 Logan Second Reading",
+   "yes": 46,
+   "no": 61,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/368"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A27 Longest Second Reading",
+   "yes": 46,
+   "no": 63,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/369"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A28 Lopez Second Reading",
+   "yes": 46,
+   "no": 65,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/370"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A29 Lopez Second Reading",
+   "yes": 44,
+   "no": 63,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/371"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A3 Brown, G. Second Reading",
+   "yes": 47,
+   "no": 68,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/347"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A30 Lopez Second Reading",
+   "yes": 45,
+   "no": 63,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/372"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A31 Lopez Second Reading",
+   "yes": 44,
+   "no": 64,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/373"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A32 Morey Second Reading",
+   "yes": 49,
+   "no": 60,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/374"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A33 Morey Second Reading",
+   "yes": 47,
+   "no": 62,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/375"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A34 Prather Second Reading",
+   "yes": 44,
+   "no": 64,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/377"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A34 Prather Second Reading M4 Previous Question",
+   "yes": 65,
+   "no": 42,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/376"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A35 Prather Second Reading",
+   "yes": 42,
+   "no": 63,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/378"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A36 Prather Second Reading",
+   "yes": 43,
+   "no": 63,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/379"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A37 Prather Second Reading",
+   "yes": 41,
+   "no": 66,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/380"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A38 Price Second Reading",
+   "yes": 98,
+   "no": 7,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/381"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A39 Rubin Second Reading",
+   "yes": 44,
+   "no": 63,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/382"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A4 Brown, T. Second Reading",
+   "yes": 48,
+   "no": 65,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/348"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A40 Rubin Second Reading",
+   "yes": 46,
+   "no": 63,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/383"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A41 Rubin Second Reading M3 To Lay On The Table",
+   "yes": 67,
+   "no": 43,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/384"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A42 Rubin Second Reading M3 To Lay On The Table",
+   "yes": 68,
+   "no": 42,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/385"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A43 Schietzelt Second Reading",
+   "yes": 71,
+   "no": 37,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/386"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A44 von Haefen Second Reading",
+   "yes": 46,
+   "no": 66,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/387"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A45 von Haefen Second Reading M3 To Lay On The Table",
+   "yes": 70,
+   "no": 42,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/388"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A5 Buansi Second Reading",
+   "yes": 49,
+   "no": 66,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/349"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A6 Butler Second Reading",
+   "yes": 48,
+   "no": 67,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/350"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A7 Cervania Second Reading",
+   "yes": 41,
+   "no": 72,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/351"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A8 Cervania Second Reading",
+   "yes": 43,
+   "no": 69,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/352"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "A9 Clark Second Reading",
+   "yes": 46,
+   "no": 68,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/353"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "Second Reading",
+   "yes": 93,
+   "no": 20,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/390"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "A46 Arp Third Reading",
+   "yes": 106,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/391"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Third Reading",
+   "yes": 86,
+   "no": 20,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/392"
+  },
+  {
+   "date": "2025-06-03",
+   "chamber": "upper",
+   "motion": "Second Reading Motion 9 To Concur",
+   "yes": 9,
+   "no": 37,
+   "result": "fail",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/239"
+  },
+  {
+   "date": "2026-07-01",
+   "chamber": "upper",
+   "motion": "Conference Rpt Second Reading",
+   "yes": 36,
+   "no": 13,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/658"
+  },
+  {
+   "date": "2026-07-01",
+   "chamber": "lower",
+   "motion": "R2 Ruled Mat&#x27;l C RPT Adoption",
+   "yes": 90,
+   "no": 23,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/779"
+  },
+  {
+   "date": "2026-07-02",
+   "chamber": "upper",
+   "motion": "Conference Rpt Third Reading",
+   "yes": 35,
+   "no": 10,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/S/672"
+  },
+  {
+   "date": "2026-07-02",
+   "chamber": "lower",
+   "motion": "R3 Ruled Mat&#x27;l C RPT Adoption",
+   "yes": 86,
+   "no": 21,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/783"
+  }
+ ],
+ "signals": {
+  "days_since_action": 155,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.569
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S257v8.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/S257/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

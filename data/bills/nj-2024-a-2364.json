@@ -1,0 +1,155 @@
+{
+ "id": "nj-2024-a-2364",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "A2364",
+ "title": "Establishes Deepfake Technology Unit in DLPS; appropriates $2 million.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-01-09"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2024-01-09"
+  },
+  {
+   "stage": "dead",
+   "date": "2024-05-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-01-09",
+  "last_action": "2024-05-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported and Referred to Assembly Appropriations Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Christopher Tully",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Louis Greenwald",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-006"
+  },
+  {
+   "name": "Ellen Park",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-037"
+  },
+  {
+   "name": "Carol Murphy",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Joe Danielsen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Robert Karabinchak",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Shanique Speight",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-029"
+  },
+  {
+   "name": "Lisa Swain",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Yvonne Lopez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-019"
+  },
+  {
+   "name": "Julio Marenco",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Clinton Calabrese",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2024-03-04",
+   "chamber": "lower",
+   "motion": "Assembly Science, Innovation and Technology Committee: Reported with Amendments",
+   "yes": 5,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A2364"
+  },
+  {
+   "date": "2024-05-20",
+   "chamber": "lower",
+   "motion": "Assembly Judiciary Committee: Reported Favorably",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A2364"
+  }
+ ],
+ "signals": {
+  "days_since_action": 933,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/A2500/2364_R1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A2364/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "hi-2026-hb-2211",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB2211",
+ "title": "Relating To Technology Enablement.",
+ "summary": {
+  "text": "Appropriates funds to the Hawaii Technology Development Corporation to assist small businesses, including those related to the tourism sector, with technology enablement, including the adoption of artificial intelligence and advanced digital tools. Requires the Hawaii Technology Development Corporation to submit a report to the Legislature.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-26",
+  "last_action": "2026-01-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to ECD/TOU, FIN, referral sheet 5",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Sean Quinlan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-047"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 313,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2211_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/HB2211/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

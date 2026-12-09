@@ -1,0 +1,181 @@
+{
+ "id": "tx-2025-hb-2818",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB2818",
+ "title": "Relating to the artificial intelligence division within the Department of Information Resources.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-19"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-25"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-29"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-13",
+  "last_action": "2025-06-20",
+  "enacted": "2025-06-20",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective on 9/1/25",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Giovanni Capriglione",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-098"
+  },
+  {
+   "name": "Suleman Lalani",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-076"
+  },
+  {
+   "name": "Mihaela Plesa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Ramon Romero",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-090"
+  },
+  {
+   "name": "Tan Parker",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-012"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-24",
+   "chamber": "lower",
+   "motion": "RV#533",
+   "yes": 136,
+   "no": 10,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB2818&RcdVtNo=533&Ch=H&Dt=04/24/2025"
+  },
+  {
+   "date": "2025-04-24",
+   "chamber": "lower",
+   "motion": "Record vote RV#534",
+   "yes": 137,
+   "no": 10,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB2818&RcdVtNo=534&Ch=H&Dt=04/24/2025"
+  },
+  {
+   "date": "2025-04-25",
+   "chamber": "lower",
+   "motion": "Read 3rd time RV#578",
+   "yes": 111,
+   "no": 14,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB2818&RcdVtNo=578&Ch=H&Dt=04/25/2025"
+  },
+  {
+   "date": "2025-05-26",
+   "chamber": "upper",
+   "motion": "Three day rule suspended",
+   "yes": 0,
+   "no": 1,
+   "result": "fail",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-26-F.PDF#page=111"
+  },
+  {
+   "date": "2025-05-26",
+   "chamber": "upper",
+   "motion": "Read 3rd time",
+   "yes": 0,
+   "no": 1,
+   "result": "fail",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-26-F.PDF#page=111"
+  },
+  {
+   "date": "2025-05-28",
+   "chamber": "lower",
+   "motion": "House concurs in Senate amendment(s) RV#3989",
+   "yes": 105,
+   "no": 32,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB2818&RcdVtNo=3989&Ch=H&Dt=05/28/2025"
+  },
+  {
+   "date": "2025-05-26",
+   "chamber": "upper",
+   "motion": "Three day rule suspended",
+   "yes": 0,
+   "no": 1,
+   "result": "fail",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-26-F.PDF#page=111"
+  },
+  {
+   "date": "2025-05-26",
+   "chamber": "upper",
+   "motion": "Read 3rd time",
+   "yes": 0,
+   "no": 1,
+   "result": "fail",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-26-F.PDF#page=111"
+  }
+ ],
+ "signals": {
+  "days_since_action": 537,
+  "bipartisan_share": 0.4,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB02818F.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB2818/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

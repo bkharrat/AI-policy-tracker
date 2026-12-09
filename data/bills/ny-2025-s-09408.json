@@ -1,0 +1,116 @@
+{
+ "id": "ny-2025-s-09408",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S09408",
+ "title": "Prohibits the manufacture, exchange, distribution and sale of chatbot toys in this state.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-10"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-06-01"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-11-24"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-11-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-10",
+  "last_action": "2026-11-24",
+  "enacted": "2026-11-24",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "APPROVAL MEMO.14",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Andrew Gounardes",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-026"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-01",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 57,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S9408#SF1"
+  },
+  {
+   "date": "2026-06-01",
+   "chamber": "upper",
+   "motion": "Senate Rules Committee Vote",
+   "yes": 20,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S9408#SC1"
+  },
+  {
+   "date": "2026-06-02",
+   "chamber": "lower",
+   "motion": "Assembly Floor Vote - Final Passage",
+   "yes": 140,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09408&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AF1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 15,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.958
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S09408&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S09408A",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S09408/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

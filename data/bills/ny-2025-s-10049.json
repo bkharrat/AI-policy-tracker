@@ -1,0 +1,105 @@
+{
+ "id": "ny-2025-s-10049",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S10049",
+ "title": "Updates the definition of cyberbullying in the dignity for all students act to include intentionally using artificial intelligence to mimic or alter a person's likeness or voice without their consent.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-04-24"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-28"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-24",
+  "last_action": "2026-05-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to education",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Robert Jackson",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "Patricia Fahy",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-046"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-05",
+   "chamber": "upper",
+   "motion": "Senate Education Committee Vote",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S10049#SC1"
+  },
+  {
+   "date": "2026-05-28",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 60,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S10049#SF1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 195,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S10049&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S10049",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S10049/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

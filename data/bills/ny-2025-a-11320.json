@@ -1,0 +1,88 @@
+{
+ "id": "ny-2025-a-11320",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A11320",
+ "title": "Prohibits the department of corrections and community supervision from using artificial intelligence in evaluating the risk and needs principles used to measure rehabilitation of a person, in determining which incarcerated individuals may be released on parole or the level of supervision for individuals on parole; prohibits the department from using artificial intelligence when developing transitional accountability plans.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-05-11"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-11"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-11",
+  "last_action": "2026-05-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to correction",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Steven Otis",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-091"
+  },
+  {
+   "name": "Angelo Santabarbara",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-111"
+  },
+  {
+   "name": "Emily Gallagher",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-050"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 212,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A11320&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A11320",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A11320/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

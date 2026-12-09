@@ -1,0 +1,84 @@
+{
+ "id": "il-2025-sb-1366",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB1366",
+ "title": "STATE GOVT AI ACT",
+ "summary": {
+  "text": "Creates the State Government AI Act. Provides that, before January 1, 2028, the Department of Innovation and Technology shall adopt rules establishing policies and procedures concerning the development, procurement, deployment, use, and assessment of artificial intelligence by agencies of State government. Prohibits the deployment and use of artificial intelligence by agencies of State government, unless permitted by rules adopted by the Department. Requires certain impact assessment reports. Defines terms. Effective immediately.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-29",
+  "last_action": "2025-02-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Added as Co-Sponsor Sen. Terri Bryant",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Sally Turner",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-044"
+  },
+  {
+   "name": "Terri Bryant",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-058"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 651,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=199201&DocName=10400SB1366&DocNum=1366&DocTypeID=SB&LegID=159412&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB1366/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

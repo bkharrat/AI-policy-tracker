@@ -1,0 +1,96 @@
+{
+ "id": "de-2025-hb-453",
+ "jurisdiction": {
+  "code": "DE",
+  "name": "Delaware",
+  "level": "state"
+ },
+ "session": "153rd General Assembly",
+ "identifier": "HB453",
+ "title": "An Act To Amend Title 6 Of The Delaware Code Relating To Consumer Protection And Surveillance Based Pricing Discrimination.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-06-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-06-18",
+  "last_action": "2026-06-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Amendment HA 2 to HS 1 - Introduced and Placed With Bill",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Nnamdi Chukwuocha",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-001"
+  },
+  {
+   "name": "Spiros Mantzavinos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-007"
+  },
+  {
+   "name": "Alonna Berry",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Larry Lambert",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Madinah Wilson-Anton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 167,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.054
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143615&legislationTypeId=6&docTypeId=2&legislationName=HS1forHB453",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/DE/bill/HB453/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,201 @@
+{
+ "id": "ny-2025-s-08451",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S08451",
+ "title": "Enacts the \"New York fundamental artificial intelligence requirements in (FAIR) news act\"; provides transparency requirements for news media content composed, authored, or otherwise created through generative AI.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-07-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-07-07"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-06-04"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-06-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-07-07",
+  "last_action": "2026-06-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "returned to senate",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Patricia Fahy",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-046"
+  },
+  {
+   "name": "April Baskin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-063"
+  },
+  {
+   "name": "Erik Bottcher",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-047"
+  },
+  {
+   "name": "Nathalia Fernandez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-034"
+  },
+  {
+   "name": "Kristen Gonzalez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-059"
+  },
+  {
+   "name": "Andrew Gounardes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-026"
+  },
+  {
+   "name": "Peter Harckham",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-040"
+  },
+  {
+   "name": "Michelle Hinchey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-041"
+  },
+  {
+   "name": "Robert Jackson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Rachel May",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-048"
+  },
+  {
+   "name": "Shelley Mayer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-037"
+  },
+  {
+   "name": "Anthony Palumbo",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "Jessica Ramos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Christopher Ryan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-050"
+  },
+  {
+   "name": "Julia Salazar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "Luis Sepulveda",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-032"
+  },
+  {
+   "name": "James Skoufis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-042"
+  },
+  {
+   "name": "Lea Webb",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-052"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-04",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 53,
+   "no": 7,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S8451#SF1"
+  },
+  {
+   "date": "2026-06-05",
+   "chamber": "lower",
+   "motion": "Assembly Floor Vote - Final Passage",
+   "yes": 130,
+   "no": 1,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S08451&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AF1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 187,
+  "bipartisan_share": 0.056,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S08451&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S08451B",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S08451/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

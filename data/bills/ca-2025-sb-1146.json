@@ -1,0 +1,155 @@
+{
+ "id": "ca-2025-sb-1146",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB1146",
+ "title": "Advertisement claims: health-related consumer products and services: digital replicas and synthetic performers.",
+ "summary": {
+  "text": "An act to add Section 651.4 to the Business and Professions Code, relating to advertisements.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-18",
+  "last_action": "2026-08-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "August 13 hearing: Held in committee and under submission.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Lena Gonzalez",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-033"
+  },
+  {
+   "name": "Isaac Bryan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-055"
+  },
+  {
+   "name": "Josh Lowenthal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-069"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-06",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Judiciary]",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB1146"
+  },
+  {
+   "date": "2026-04-14",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB1146"
+  },
+  {
+   "date": "2026-04-27",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB1146"
+  },
+  {
+   "date": "2026-05-14",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB1146"
+  },
+  {
+   "date": "2026-05-18",
+   "chamber": "upper",
+   "motion": "Senate 3rd Reading SB1146 Gonzalez",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB1146"
+  },
+  {
+   "date": "2026-06-16",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Judiciary]",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB1146"
+  },
+  {
+   "date": "2026-06-23",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Appropriations]",
+   "yes": 11,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB1146"
+  }
+ ],
+ "signals": {
+  "days_since_action": 118,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.403
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1146#96AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/SB1146/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

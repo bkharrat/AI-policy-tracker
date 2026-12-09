@@ -1,0 +1,84 @@
+{
+ "id": "vt-2025-h-0365",
+ "jurisdiction": {
+  "code": "VT",
+  "name": "Vermont",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "H0365",
+ "title": "An act relating to the regulation of social media platforms and artificial intelligence systems",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-26",
+  "last_action": "2025-02-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Read first time and referred to the Committee on Commerce and Economic Development",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Angela Arsenault",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-CHI2"
+  },
+  {
+   "name": "Edye Graning",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-CHI3"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 651,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.vermont.gov/Documents/2026/Docs/BILLS/H-0365/H-0365%20As%20Introduced.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VT/bill/H0365/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

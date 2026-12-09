@@ -1,0 +1,152 @@
+{
+ "id": "nc-2025-h-934",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "H934",
+ "title": "AI Regulatory Reform Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-04-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-04-10",
+  "last_action": "2025-05-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Re-ref Com On Election Law",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jake Johnson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-113"
+  },
+  {
+   "name": "Jeff Zenger",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-074"
+  },
+  {
+   "name": "Zack Forde-Hawkins",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-031"
+  },
+  {
+   "name": "Vernetta Alston",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-029"
+  },
+  {
+   "name": "Eric Ager",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-114"
+  },
+  {
+   "name": "Mary Belk",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-088"
+  },
+  {
+   "name": "Laura Budd",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-103"
+  },
+  {
+   "name": "Maria Cervania",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041"
+  },
+  {
+   "name": "Tracy Clark",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Neal Jackson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-078"
+  },
+  {
+   "name": "Jordan Lopez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-112"
+  },
+  {
+   "name": "Garland Pierce",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-048"
+  },
+  {
+   "name": "Phil Rubin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Bill Ward",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 582,
+  "bipartisan_share": 0.286,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H934v2.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/H934/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

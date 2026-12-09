@@ -1,0 +1,79 @@
+{
+ "id": "al-2026-hb-324",
+ "jurisdiction": {
+  "code": "AL",
+  "name": "Alabama",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB324",
+ "title": "Artificial intelligence; age verification systems required for chatbots, safeguard protocols required, therapy chatbot requirements established, private right of action and enforcement provided for",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-22",
+  "last_action": "2026-01-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Pending House Judiciary",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Parker Moore",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-004"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 321,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB324-int.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AL/bill/HB324/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

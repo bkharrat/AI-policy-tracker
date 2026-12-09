@@ -1,0 +1,154 @@
+{
+ "id": "ny-2025-a-03125",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A03125",
+ "title": "Relates to the use of automated decision tools by landlords for making housing decisions; sets conditions and rules for use of such tools.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-23",
+  "last_action": "2026-01-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "ordered to third reading cal.103",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Linda Rosenthal",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-067"
+  },
+  {
+   "name": "Deborah Glick",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Dana Levenberg",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Maryjane Shimsky",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Jo Simon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Christopher Burdick",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-093"
+  },
+  {
+   "name": "Chantel Jackson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-079"
+  },
+  {
+   "name": "Nikki Lucas",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Steven Otis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-091"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-02",
+   "chamber": "lower",
+   "motion": "Assembly Housing Committee: Favorable refer to committee Codes",
+   "yes": 18,
+   "no": 8,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03125&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  },
+  {
+   "date": "2025-05-20",
+   "chamber": "lower",
+   "motion": "Assembly Codes Committee: Favorable refer to committee Rules",
+   "yes": 14,
+   "no": 6,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03125&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC2"
+  },
+  {
+   "date": "2025-05-29",
+   "chamber": "lower",
+   "motion": "Assembly Rules Committee: Favorable",
+   "yes": 18,
+   "no": 9,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03125&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC3"
+  }
+ ],
+ "signals": {
+  "days_since_action": 336,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A03125&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A03125A",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A03125/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

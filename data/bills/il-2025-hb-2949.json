@@ -1,0 +1,160 @@
+{
+ "id": "il-2025-hb-2949",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB2949",
+ "title": "FY27 BUDGET IMPLEMENTATION",
+ "summary": {
+  "text": "Creates the Fiscal Year 2027 Budget Implementation Act. Adds, deletes, and makes changes to various statutory provisions as needed to implement the State budget for Fiscal Year 2027. Effective immediately, except some provisions take effect on other dates.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-06"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-08"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-06-01"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-06-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-05",
+  "last_action": "2026-06-16",
+  "enacted": "2026-06-16",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Act . . . . . . . . . 104-0466",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Will Guzzardi",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-039"
+  },
+  {
+   "name": "Elgie Sims",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-017"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-08",
+   "chamber": "lower",
+   "motion": "Third Reading in House",
+   "yes": 114,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400HB2949_04082025_032000T.pdf"
+  },
+  {
+   "date": "2025-03-19",
+   "chamber": "lower",
+   "motion": "House State Government Administration Committee",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB2949_42642.pdf"
+  },
+  {
+   "date": "2025-05-14",
+   "chamber": "upper",
+   "motion": "Senate Executive Committee",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400HB2949SCA1_44270.pdf"
+  },
+  {
+   "date": "2025-05-14",
+   "chamber": "upper",
+   "motion": "Senate Executive Committee",
+   "yes": 9,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400HB2949_44271.pdf"
+  },
+  {
+   "date": "2026-05-31",
+   "chamber": "lower",
+   "motion": "House Concurrence",
+   "yes": 76,
+   "no": 39,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400HB2949sam003_05312026_059001C.pdf"
+  },
+  {
+   "date": "2026-05-31",
+   "chamber": "lower",
+   "motion": "House Concurrence",
+   "yes": 76,
+   "no": 39,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400HB2949sam001_05312026_059000C.pdf"
+  },
+  {
+   "date": "2026-05-31",
+   "chamber": "upper",
+   "motion": "Senate Third Reading",
+   "yes": 37,
+   "no": 18,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/10400HB2949_05312026_043000T.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 176,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.511
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=200944&DocName=10400HB2949enr&DocNum=2949&DocTypeID=HB&LegID=161156&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB2949/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

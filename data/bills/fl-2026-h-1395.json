@@ -1,0 +1,81 @@
+{
+ "id": "fl-2026-h-1395",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "H1395",
+ "title": "Artificial Intelligence",
+ "summary": {
+  "text": "Prohibits governmental entities from extending or renewing contract with specified entities; prohibits governmental entities from taking certain actions relating to contracting for AI technology, software, or products unless certain requirements are met; prohibits governmental entities from entering into contracts for AI technology, software, or products under certain conditions; provides rights of Floridians relating to AI use; requires consent for minors to create new or maintain existing companion chatbot platforms; requires companion chatbot platforms to make certain disclosures & institute certain measures to protect minors; prohibits AI technology companies from selling or disclosing personal information of users unless information is deidentified; prohibits commercial use of individual's name, image, or likeness created through AI without consent; provides for enforcement; provides for civil penalties & damages; provides for private causes of action.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-09"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-15"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-09",
+  "last_action": "2026-03-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Information Technology Budget & Policy Subcommittee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Alejandro Rizo",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-112"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 271,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/1395/BillText/Filed/PDF",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-13"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/H1395/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

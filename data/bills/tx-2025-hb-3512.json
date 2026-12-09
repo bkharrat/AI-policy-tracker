@@ -1,0 +1,154 @@
+{
+ "id": "tx-2025-hb-3512",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB3512",
+ "title": "Relating to artificial intelligence training programs for certain employees and officials of state agencies and local governments.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-24"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-06"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-29"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-28",
+  "last_action": "2025-06-20",
+  "enacted": "2025-06-20",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective on 9/1/25",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Giovanni Capriglione",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-098"
+  },
+  {
+   "name": "Angelia Orr",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Cesar Blanco",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-029"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-06",
+   "chamber": "lower",
+   "motion": "Read 3rd time RV#1418",
+   "yes": 148,
+   "no": 0,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB3512&RcdVtNo=1418&Ch=H&Dt=05/06/2025"
+  },
+  {
+   "date": "2025-05-25",
+   "chamber": "upper",
+   "motion": "Three day rule suspended",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-25-F.PDF#page=141"
+  },
+  {
+   "date": "2025-05-25",
+   "chamber": "upper",
+   "motion": "Read 3rd time",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-25-F.PDF#page=141"
+  },
+  {
+   "date": "2025-05-28",
+   "chamber": "lower",
+   "motion": "House concurs in Senate amendment(s) RV#3980",
+   "yes": 119,
+   "no": 18,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB3512&RcdVtNo=3980&Ch=H&Dt=05/28/2025"
+  },
+  {
+   "date": "2025-05-25",
+   "chamber": "upper",
+   "motion": "Three day rule suspended",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-25-F.PDF#page=141"
+  },
+  {
+   "date": "2025-05-25",
+   "chamber": "upper",
+   "motion": "Read 3rd time",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-25-F.PDF#page=141"
+  }
+ ],
+ "signals": {
+  "days_since_action": 537,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB03512F.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB3512/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

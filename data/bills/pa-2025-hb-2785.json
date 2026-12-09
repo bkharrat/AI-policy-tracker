@@ -1,0 +1,165 @@
+{
+ "id": "pa-2025-hb-2785",
+ "jurisdiction": {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB2785",
+ "title": "In books, furniture and supplies, providing for procurement and technology requirements.",
+ "summary": {
+  "text": "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in books, furniture and supplies, providing for procurement and technology requirements.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-09-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-09-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-09-24",
+  "last_action": "2026-10-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Laid on the table",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Peter Schweyer",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-134"
+  },
+  {
+   "name": "Tarah Probst",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-189"
+  },
+  {
+   "name": "Melissa Shusterman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-157"
+  },
+  {
+   "name": "Sean Dougherty",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-172"
+  },
+  {
+   "name": "James Prokopiak",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-140"
+  },
+  {
+   "name": "Jeanne McNeill",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-133"
+  },
+  {
+   "name": "Christopher Pielli",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-156"
+  },
+  {
+   "name": "Danilo Burgos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-197"
+  },
+  {
+   "name": "Mary Isaacson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-175"
+  },
+  {
+   "name": "Ben Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-153"
+  },
+  {
+   "name": "Nikki Rivera",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Dan Williams",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-074"
+  },
+  {
+   "name": "Johanny Cepeda-Freytiz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-129"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-10-06",
+   "chamber": "lower",
+   "motion": "House Education: PN3917 A04449, Adopt Amendment",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=12&rollcallid=2967&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-10-06",
+   "chamber": "lower",
+   "motion": "House Education: PN3917, Report Bill As Amended",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=12&rollcallid=2968&sessYr=2025&sessInd=0"
+  }
+ ],
+ "signals": {
+  "days_since_action": 64,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.164
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2785/PN4005",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/PA/bill/HB2785/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

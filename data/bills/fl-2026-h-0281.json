@@ -1,0 +1,98 @@
+{
+ "id": "fl-2026-h-0281",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "H0281",
+ "title": "Use of Artificial Intelligence in Psychological, Clinical, Counseling, and Therapy Services",
+ "summary": {
+  "text": "Prohibits use of artificial intelligence in practice of psychology, clinical social work, marriage & family therapy, & mental health counseling, respectively; defines \"artificial intelligence\"; provides exceptions.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-10-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-11-04"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-10-28",
+  "last_action": "2026-03-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Health Professions & Programs Subcommittee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Christine Hunschofsky",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-095"
+  },
+  {
+   "name": "Dana Trabulsy",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-084"
+  },
+  {
+   "name": "Anna Eskamani",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Marie Woodson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-105"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 271,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/281/BillText/Filed/PDF",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-13"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/H0281/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

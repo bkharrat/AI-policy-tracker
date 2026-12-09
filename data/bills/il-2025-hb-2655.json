@@ -1,0 +1,94 @@
+{
+ "id": "il-2025-hb-2655",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB2655",
+ "title": "BD HIGHER ED-AI ED REPORT",
+ "summary": {
+  "text": "Amends the Board of Higher Education Act. Requires the Board of Higher Education to prepare and submit to the General Assembly a report on the state of artificial intelligence education and development in public and private institutions of higher education. Sets forth what information the report must contain. Repeals the provisions 2 years after the effective date of the amendatory Act.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-04",
+  "last_action": "2025-03-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 19(a) / Re-referred to Rules Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Abdelnasser Rashid",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Diane Blair-Sherlock",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046"
+  },
+  {
+   "name": "Michael Crawford",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Kevin Olickal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 628,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=200402&DocName=10400HB2655&DocNum=2655&DocTypeID=HB&LegID=160615&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB2655/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

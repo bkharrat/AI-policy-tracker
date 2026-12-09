@@ -1,0 +1,137 @@
+{
+ "id": "ca-2025-ab-412",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB412",
+ "title": "Generative artificial intelligence: training data: copyrighted materials.",
+ "summary": {
+  "text": "An act to add Title 15.3 (commencing with Section 3115) to Part 4 of Division 3 of the Civil Code, relating to artificial intelligence.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-04",
+  "last_action": "2026-08-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "In committee: Held under submission.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Rebecca Bauer-Kahan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-016"
+  },
+  {
+   "name": "Ash Kalra",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-18",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Judiciary]",
+   "yes": 10,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB412"
+  },
+  {
+   "date": "2025-05-06",
+   "chamber": "lower",
+   "motion": "Do pass as amended",
+   "yes": 9,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB412"
+  },
+  {
+   "date": "2025-05-12",
+   "chamber": "lower",
+   "motion": "AB 412 Bauer-Kahan Assembly Third Reading",
+   "yes": 45,
+   "no": 16,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB412"
+  },
+  {
+   "date": "2026-06-08",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Judiciary]",
+   "yes": 6,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB412"
+  },
+  {
+   "date": "2026-06-23",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB412"
+  },
+  {
+   "date": "2026-08-03",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB412"
+  }
+ ],
+ "signals": {
+  "days_since_action": 118,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.403
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB412#90AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB412/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

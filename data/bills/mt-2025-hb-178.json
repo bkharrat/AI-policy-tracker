@@ -1,0 +1,170 @@
+{
+ "id": "mt-2025-hb-178",
+ "jurisdiction": {
+  "code": "MT",
+  "name": "Montana",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB178",
+ "title": "Limit government use of AI systems",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-14"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-11"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-11-12",
+  "last_action": "2025-05-08",
+  "enacted": "2025-05-05",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chapter Number Assigned",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Braxton Mitchell",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-003"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-03",
+   "chamber": "lower",
+   "motion": "(H) Judiciary--Do Pass As Amended",
+   "yes": 14,
+   "no": 6,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC1339?open_tab=status#30809"
+  },
+  {
+   "date": "2025-02-12",
+   "chamber": "lower",
+   "motion": "(H) 2nd Reading Passed",
+   "yes": 86,
+   "no": 14,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC1339?open_tab=status#35471"
+  },
+  {
+   "date": "2025-02-13",
+   "chamber": "lower",
+   "motion": "(H) 3rd Reading Passed",
+   "yes": 88,
+   "no": 11,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC1339?open_tab=status#36401"
+  },
+  {
+   "date": "2025-03-20",
+   "chamber": "upper",
+   "motion": "(S) Energy, Technology & Federal Relations--Be Concurred In As Amended",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC1339?open_tab=status#58724"
+  },
+  {
+   "date": "2025-03-26",
+   "chamber": "upper",
+   "motion": "(S) 2nd Reading Concurred",
+   "yes": 46,
+   "no": 4,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC1339?open_tab=status#61703"
+  },
+  {
+   "date": "2025-03-27",
+   "chamber": "upper",
+   "motion": "(S) 3rd Reading Concurred",
+   "yes": 50,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC1339?open_tab=status#62661"
+  },
+  {
+   "date": "2025-04-11",
+   "chamber": "lower",
+   "motion": "(H) 2nd Reading Senate Amendments Concurred",
+   "yes": 100,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC1339?open_tab=status#74892"
+  },
+  {
+   "date": "2025-04-11",
+   "chamber": "lower",
+   "motion": "(H) 3rd Reading Passed as Amended by Senate",
+   "yes": 96,
+   "no": 3,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC1339?open_tab=status#75443"
+  },
+  {
+   "date": "2025-02-03",
+   "chamber": "lower",
+   "motion": "(H) Judiciary--Do Pass As Amended",
+   "yes": 14,
+   "no": 6,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC1339?open_tab=status#84860"
+  }
+ ],
+ "signals": {
+  "days_since_action": 580,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://docs.legmt.gov/download-ticket?ticketId=6acf2488-0490-4187-b84e-85aee3f10818",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MT/bill/HB178/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

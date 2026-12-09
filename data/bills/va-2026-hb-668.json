@@ -1,0 +1,130 @@
+{
+ "id": "va-2026-hb-668",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB668",
+ "title": "Mental health service providers; use of artificial intelligence system, civil penalty.",
+ "summary": {
+  "text": "Use of artificial intelligence system by mental health service providers; civil penalty. Permits the use of an artificial intelligence system by mental health service providers for administrative support and supplementary support, as those terms are defined in the bill, and prohibits the use of an artificial intelligence system to provide therapy or counseling services without a mental health service provider. The bill specifies that records kept by mental health service providers must comply with health records privacy requirements; creates an exception for religious counseling, peer support, or self-help materials and educational resources; and establishes a civil penalty not to exceed $10,000 for violations of the statute.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-02-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left in Committee Communications, Technology and Innovation",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Michelle Maldonado",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Jackie Glass",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-093"
+  },
+  {
+   "name": "Irene Shin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Bonita Anthony",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "C.E. Hayes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-091"
+  },
+  {
+   "name": "Rozia Henson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-019"
+  },
+  {
+   "name": "Sam Rasoul",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Barbara Favola",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-040"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends laying on the table (6-Y 4-N)",
+   "yes": 6,
+   "no": 4,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB668/20261/H21002V2611683"
+  }
+ ],
+ "signals": {
+  "days_since_action": 294,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB668/text/HB668HC1",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB668/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

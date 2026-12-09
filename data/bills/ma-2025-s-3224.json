@@ -1,0 +1,71 @@
+{
+ "id": "ma-2025-s-3224",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "S3224",
+ "title": "Amendment S.3224",
+ "summary": {
+  "text": "Relative to economic development in the commonwealth.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "frontier-models",
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-07-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-07-23",
+  "last_action": "2026-07-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "See S3178",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Michael Rush",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-NORFOL"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 139,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.061
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/S3224.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/S3224/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

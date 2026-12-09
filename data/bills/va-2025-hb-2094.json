@@ -1,0 +1,306 @@
+{
+ "id": "va-2025-hb-2094",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB2094",
+ "title": "High-risk artificial intelligence; definitions, development, deployment, and use, civil penalties.",
+ "summary": {
+  "text": "High-risk artificial intelligence; development, deployment, and use; civil penalties. Creates requirements for the development, deployment, and use of high-risk artificial intelligence systems, defined in the bill, and civil penalties for noncompliance, to be enforced by the Attorney General. The bill has a delayed effective date of July 1, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "vetoed",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-03"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-07"
+  },
+  {
+   "stage": "vetoed",
+   "date": "2025-03-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-07",
+  "last_action": "2025-04-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House sustained Governor's veto",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Michelle Maldonado",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-050"
+  },
+  {
+   "name": "Jackie Glass",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-089"
+  },
+  {
+   "name": "C.E. Hayes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-077"
+  },
+  {
+   "name": "Irene Shin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-086"
+  },
+  {
+   "name": "Bonita Anthony",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Alex Askew",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Katrina Callsen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Nadarius Clark",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-079"
+  },
+  {
+   "name": "Laura Jane Cohen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Joshua Cole",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Kelly Convirs-Fowler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Michael Feggans",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-097"
+  },
+  {
+   "name": "Rozia Henson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-019"
+  },
+  {
+   "name": "Phil Hernandez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-094"
+  },
+  {
+   "name": "Charniele Herring",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046"
+  },
+  {
+   "name": "Karen Keys-Gamarra",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Amy Laufer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-055"
+  },
+  {
+   "name": "Destiny LeVere Bolling",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-080"
+  },
+  {
+   "name": "Adele McClure",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Marcia Price",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Holly Seibold",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Shelly Simonds",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-094"
+  },
+  {
+   "name": "Kathy Tran",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Rodney Willett",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-073"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-27",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends reporting with substitute and referring to Appropriations (6-Y 4-N)",
+   "yes": 6,
+   "no": 4,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2094/20251/H21001V2511161"
+  },
+  {
+   "date": "2025-01-27",
+   "chamber": "lower",
+   "motion": "Reported from Communications, Technology and Innovation with substitute and referred to Appropriations (12-Y 10-N)",
+   "yes": 12,
+   "no": 10,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2094/20251/H21V2511181"
+  },
+  {
+   "date": "2025-01-31",
+   "chamber": "lower",
+   "motion": "Reported from Appropriations with substitute (12-Y 10-N)",
+   "yes": 12,
+   "no": 10,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2094/20251/H02V2512184"
+  },
+  {
+   "date": "2025-02-04",
+   "chamber": "lower",
+   "motion": "Read third time and passed House (51-Y 47-N)",
+   "yes": 51,
+   "no": 47,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2094/20251/2518489"
+  },
+  {
+   "date": "2025-02-12",
+   "chamber": "upper",
+   "motion": "Reported from General Laws and Technology with substitute and rereferred to Finance and Appropriations (9-Y 3-N 3-A)",
+   "yes": 9,
+   "no": 3,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2094/20251/S12V1617"
+  },
+  {
+   "date": "2025-02-14",
+   "chamber": "upper",
+   "motion": "Reported from Finance and Appropriations (9-Y 4-N)",
+   "yes": 9,
+   "no": 4,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2094/20251/S05V1822"
+  },
+  {
+   "date": "2025-02-17",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed (on 2nd reading) (39-Y 0-N)",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2094/20251/SV567"
+  },
+  {
+   "date": "2025-02-19",
+   "chamber": "upper",
+   "motion": "Passed Senate with substitute (21-Y 19-N)",
+   "yes": 21,
+   "no": 19,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2094/20251/SV702"
+  },
+  {
+   "date": "2025-02-20",
+   "chamber": "lower",
+   "motion": "Senate substitute agreed to by House (52-Y 46-N)",
+   "yes": 52,
+   "no": 46,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2094/20251/2519039"
+  }
+ ],
+ "signals": {
+  "days_since_action": 616,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.25
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20251/HB2094/text/HB2094ER",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB2094/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

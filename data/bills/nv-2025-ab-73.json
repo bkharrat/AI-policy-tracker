@@ -1,0 +1,100 @@
+{
+ "id": "nv-2025-ab-73",
+ "jurisdiction": {
+  "code": "NV",
+  "name": "Nevada",
+  "level": "state"
+ },
+ "session": "83rd Legislature (2025)",
+ "identifier": "AB73",
+ "title": "Establishes requirements for certain communications relating to an election. (BDR 24-487)",
+ "summary": {
+  "text": "AN ACT relating to campaign practices; requiring certain communications relating to an election that include synthetic media to contain a disclosure; and providing other matters properly relating thereto.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2024-11-20"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-28"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-29"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-11-20",
+  "last_action": "2025-06-03",
+  "enacted": "2025-06-03",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chapter 224. (Effective January 1, 2026)",
+  "chamber": "lower"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2025-04-22",
+   "chamber": "lower",
+   "motion": "Assembly Final Passage",
+   "yes": 42,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/GetBillVoteMembers?voteKey=12527&voteResultPanel=All"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "upper",
+   "motion": "Senate Final Passage",
+   "yes": 21,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/GetBillVoteMembers?voteKey=12966&voteResultPanel=All"
+  }
+ ],
+ "signals": {
+  "days_since_action": 554,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.leg.state.nv.us/Session/83rd2025/Bills/AB/AB73_EN.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NV/bill/AB73/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

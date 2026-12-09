@@ -1,0 +1,90 @@
+{
+ "id": "md-2025-sb-936",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB936",
+ "title": "Consumer Protection - High-Risk Artificial Intelligence - Developer and Deployer Requirements",
+ "summary": {
+  "text": "Requiring a certain developer of, and a certain deployer who uses, a certain high-risk artificial intelligence system to use reasonable care to protect consumers from known and reasonably foreseeable risks of certain algorithmic discrimination in a certain high-risk artificial intelligence system; regulating the use of high-risk artificial intelligence systems by establishing certain requirements for disclosures, impact assessments, and other consumer protection provisions; authorizing the Attorney General to enforce the Act; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-03"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-03",
+  "last_action": "2025-02-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 2/27 at 1:00 p.m.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Katie Hester",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Dawn Gile",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-033"
+  },
+  {
+   "name": "Sara Love",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 671,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/sb/sb0936f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/SB936/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

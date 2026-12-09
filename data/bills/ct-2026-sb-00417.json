@@ -1,0 +1,120 @@
+{
+ "id": "ct-2026-sb-00417",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2026 General Assembly",
+ "identifier": "SB00417",
+ "title": "An Act Requiring The Department Of Economic And Community Development To Develop A Plan To Establish An Artificial Intelligence Small Business Program.",
+ "summary": {
+  "text": "To require the Department of Economic and Community Development to develop a plan to establish an artificial intelligence small business program.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-05"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-28"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-05"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-05",
+  "last_action": "2026-06-02",
+  "enacted": "2026-05-05",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by the Governor",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Kerry Szeps Wood",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-029"
+  },
+  {
+   "name": "Savet Constantine",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Kenneth Gucker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-138"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-28",
+   "chamber": "upper",
+   "motion": "Senate Roll Call Vote 158 ",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00158-R00SB00417-SV.PDF"
+  },
+  {
+   "date": "2026-05-05",
+   "chamber": "lower",
+   "motion": "House Roll Call Vote 265 AS AMENDED ",
+   "yes": 150,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2026/VOTE/H/PDF/2026HV-00265-R00SB00417-HV.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 190,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2026/ACT/SA/PDF/2026SA-00023-R00SB-00417-SA.PDF",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/SB00417/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

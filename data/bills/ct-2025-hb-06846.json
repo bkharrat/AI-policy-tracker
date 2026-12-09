@@ -1,0 +1,90 @@
+{
+ "id": "ct-2025-hb-06846",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2025 General Assembly",
+ "identifier": "HB06846",
+ "title": "An Act Concerning The Use Of Artificial Intelligence And Other Means To Generate Deceptive Synthetic Media And Affect Elections.",
+ "summary": {
+  "text": "To prohibit distribution of certain deceptive synthetic media within the ninety-day period preceding an election or primary.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-31"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-31"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-31",
+  "last_action": "2025-04-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Tabled for the Calendar, House",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Matt Blumenthal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-147"
+  },
+  {
+   "name": "Hubert Delany",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-144"
+  },
+  {
+   "name": "James Maroney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 590,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2025/TOB/H/PDF/2025HB-06846-R02-HB.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/HB06846/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,125 @@
+{
+ "id": "nj-2024-a-4558",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "A4558",
+ "title": "Establishes Next New Jersey Program for artificial intelligence investments.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-06-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2024-06-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2024-06-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-06-13",
+  "last_action": "2024-06-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Substituted by S3432",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Christopher Tully",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "William Sampson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-031"
+  },
+  {
+   "name": "Robert Karabinchak",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-018"
+  },
+  {
+   "name": "Cody Miller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Reginald Atkins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Carol Murphy",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Shanique Speight",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-029"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2024-06-26",
+   "chamber": "lower",
+   "motion": "Assembly Budget Committee: Reported Favorably",
+   "yes": 10,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A4558"
+  }
+ ],
+ "signals": {
+  "days_since_action": 894,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/A5000/4558_R1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A4558/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

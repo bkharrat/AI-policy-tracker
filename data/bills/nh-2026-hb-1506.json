@@ -1,0 +1,120 @@
+{
+ "id": "nh-2026-hb-1506",
+ "jurisdiction": {
+  "code": "NH",
+  "name": "New Hampshire",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1506",
+ "title": "Creating an exception to the restricted uses of artificial intelligence by state agencies.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-12-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-10",
+  "last_action": "2026-03-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Refer for Interim Study: Motion Adopted Voice Vote 03/11/2026 House Journal  7 P. 43",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Thomas Cormen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-15-GRA"
+  },
+  {
+   "name": "Tanya Donnelly",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-25-ROC"
+  },
+  {
+   "name": "Dan McGuire",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-14-MER"
+  },
+  {
+   "name": "Chris Muns",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-29-ROC"
+  },
+  {
+   "name": "David Preece",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-17-HIL"
+  },
+  {
+   "name": "Travis Corcoran",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-28-HIL"
+  },
+  {
+   "name": "Suzanne Prentiss",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "David Watters",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-004"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 273,
+  "bipartisan_share": 0.375,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2026&id=1711&txtFormat=html",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NH/bill/HB1506/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

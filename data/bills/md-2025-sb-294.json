@@ -1,0 +1,152 @@
+{
+ "id": "md-2025-sb-294",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB294",
+ "title": "Maryland Cybersecurity Council - Alterations",
+ "summary": {
+  "text": "Altering the selection of the membership and chair of the Maryland Cybersecurity Council; requiring, beginning October 1, 2025, and every 2 years thereafter, the Council to elect a chair and vice chair from among the members of the Council; and requiring the Council, working with certain entities, to assess and address cybersecurity threats and associated risks from artificial intelligence and quantum computing.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-10"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-12"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-07"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-10",
+  "last_action": "2025-05-20",
+  "enacted": "2025-05-20",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by the Governor - Chapter 628",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Brian Feldman",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-015"
+  },
+  {
+   "name": "Dalya Attar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-041"
+  },
+  {
+   "name": "Benjamin Brooks",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Katie Hester",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Cheryl Kagan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Bryan Simonaire",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Ron Watson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-023"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-12",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 47,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/Senate/0469.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 135,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/1271.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 45,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/Senate/1198.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 568,
+  "bipartisan_share": 0.143,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_628_sb0294e.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/SB294/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

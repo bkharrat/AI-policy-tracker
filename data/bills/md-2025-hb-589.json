@@ -1,0 +1,82 @@
+{
+ "id": "md-2025-hb-589",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB589",
+ "title": "Artificial Intelligence - Causing Injury or Death - Civil and Criminal Liability",
+ "summary": {
+  "text": "Establishing that a person who intentionally, knowingly, or negligently designs or creates artificial intelligence software able to cause physical injury or death is strictly liable for damages and subject to a civil penalty if the software is used to cause personal injury or death; and prohibiting a person from intentionally, knowingly, or negligently designing or creating artificial intelligence software able to cause injury or death.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-23",
+  "last_action": "2025-01-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 2/11 at 1:00 p.m.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Robin Grammer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-006"
+  },
+  {
+   "name": "Lauren Arikan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-007"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 681,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/hb/hb0589f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB589/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

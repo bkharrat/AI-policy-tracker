@@ -1,0 +1,126 @@
+{
+ "id": "or-2026-sb-1546",
+ "jurisdiction": {
+  "code": "OR",
+  "name": "Oregon",
+  "level": "state"
+ },
+ "session": "2026 Legislative Measures",
+ "identifier": "SB1546",
+ "title": "Relating to artificial intelligence companions.",
+ "summary": {
+  "text": "Tells those who make AI software to tell users that the users are talking to software, not a human. Tells them they must try to prevent users from getting output that causes suicidal feelings or thoughts. (Flesch Readability Score: 71.0). Requires operators of artificial intelligence companions and artificial intelligence companion platforms to provide notice to users that the users are interacting with artificial output if a reasonable person that interacts with the artificial intelligence companion or artificial intelligence companion platform would believe that the person was interacting with a natural person. Requires the operators to have in place a protocol for detecting suicidal ideation or intent or self-harm ideation or intent and to prevent output that could cause such ideation or intent in users. Specifies minimum contents of the protocol, including referral to an appropriate crisis lifeline and additional intervention informed by clinical best practices and expertise. Requires an operator to make certain statements and disclosures if the operator has reason to believe that a user that interacts with the operator's artificial intelligence companion or artificial intelligence platform is a minor. Requires the operator to take reasonable steps to prevent the artificial intelligence companion from generating statements that would lead a reasonable person to believe that the person was interacting with a natural person and to require the artificial intelligence companion to make certain other statements. Requires an operator to post a report each year on a publicly accessible website that discloses incidents in which the operator referred a user to resources to prevent suicidal ideation, suicide or self-harm. Allows a user that suffers ascertainable harm to bring an action for damages and injunctive relief.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-19"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-04"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-31"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-02",
+  "last_action": "2026-04-06",
+  "enacted": "2026-03-31",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date, January 1, 2027.",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2026-02-12",
+   "chamber": "upper",
+   "motion": "Senate Committee Do pass with amendments. (Printed A-Eng.)",
+   "yes": 4,
+   "no": 1,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2026R1/CommitteeReports/MajorityReport/40059"
+  },
+  {
+   "date": "2026-02-19",
+   "chamber": "upper",
+   "motion": "Senate Third Reading",
+   "yes": 26,
+   "no": 1,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/MeasureVotes?id=667520"
+  },
+  {
+   "date": "2026-02-26",
+   "chamber": "lower",
+   "motion": "House Committee Do pass with amendments to the A-Eng bill. (Printed B-Eng.)",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2026R1/CommitteeReports/MajorityReport/40346"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "lower",
+   "motion": "House Third Reading",
+   "yes": 52,
+   "no": 0,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/MeasureVotes?id=669712"
+  },
+  {
+   "date": "2026-03-05",
+   "chamber": "upper",
+   "motion": "Senate Third Reading in Concurrence",
+   "yes": 28,
+   "no": 2,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/MeasureVotes?id=669935"
+  }
+ ],
+ "signals": {
+  "days_since_action": 247,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/SB1546/Enrolled",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OR/bill/SB1546/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

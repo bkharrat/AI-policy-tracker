@@ -1,0 +1,104 @@
+{
+ "id": "mo-2026-hb-1887",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1887",
+ "title": "Creates the offense of and civil penalties for disclosure of intimate digital depictions",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-01",
+  "last_action": "2026-04-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Hearing Scheduled (S) - CANCELLED: Wednesday, April 29, 2026, 11:00 a.m., Senate Lounge - 3rd Floor",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Wendy Hausman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-065"
+  },
+  {
+   "name": "Marty Murray",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-078"
+  },
+  {
+   "name": "John Simmons",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-109"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-20",
+   "chamber": "lower",
+   "motion": "House: HBs FOR THIRD READING HCS HBS 1887, 2361, 1913, 2862 & 2321, A.A.",
+   "yes": 145,
+   "no": 3,
+   "result": "pass",
+   "url": "https://documents.house.mo.gov/billtracking/bills261/rollcalls/054.010.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 226,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/5399H.03D.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/HB1887/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

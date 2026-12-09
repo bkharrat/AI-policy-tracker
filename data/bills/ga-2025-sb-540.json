@@ -1,0 +1,162 @@
+{
+ "id": "ga-2025-sb-540",
+ "jurisdiction": {
+  "code": "GA",
+  "name": "Georgia",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB540",
+ "title": "Online Internet Safety; certain disclosures related to conversational AI services; require",
+ "summary": {
+  "text": "A BILL to be entitled an Act to amend Chapter 5 of Title 39 of the Official Code of Georgia Annotated, relating to online internet safety, so as to require certain disclosures related to conversational AI services; to require the operators of conversational AI services to take steps to limit certain actions related to minors by such systems; to require operators to provide certain privacy tools to users; to require operators to adopt a protocol for a conversational AI service's response to suicidal ideation or self-harm; to provide for enforcement by the Attorney General; to provide for exceptions; to provide for definitions; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-20"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-06"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-04-10"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-19",
+  "last_action": "2026-05-11",
+  "enacted": "2026-05-11",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective Date 2027-07-01",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Jason Anavitarte",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "Larry Walker",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-020"
+  },
+  {
+   "name": "Shawn Still",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-048"
+  },
+  {
+   "name": "Brian Strickland",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-042"
+  },
+  {
+   "name": "Ben Watson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-001"
+  },
+  {
+   "name": "Marty Harbin",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-016"
+  },
+  {
+   "name": "Jason T. Dickerson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "Timothy Bearden",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-030"
+  },
+  {
+   "name": "Todd Jones",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-025"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-06",
+   "chamber": "upper",
+   "motion": "Passage By Substitute: Senate Vote #660",
+   "yes": 54,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.ga.gov/legislation/73452#26125"
+  },
+  {
+   "date": "2026-03-25",
+   "chamber": "lower",
+   "motion": "Passage: House Vote #765",
+   "yes": 166,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.ga.gov/legislation/73452#26338"
+  },
+  {
+   "date": "2026-03-27",
+   "chamber": "upper",
+   "motion": "Agree To House Substitute: Senate Vote #857",
+   "yes": 44,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.legis.ga.gov/legislation/73452#26423"
+  }
+ ],
+ "signals": {
+  "days_since_action": 212,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/248169",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/GA/bill/SB540/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

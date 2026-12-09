@@ -1,0 +1,76 @@
+{
+ "id": "il-2025-sb-3601",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB3601",
+ "title": "PROFESSIONAL AI OVERSIGHT ACT",
+ "summary": {
+  "text": "Creates the Professional AI Oversight Act. Defines terms. Provides that a licensee shall prominently disclose when a person who is paying for a service provided by the licensee is interacting with artificial intelligence. Provides that the disclosure shall (i) be provided verbally at the start of an oral exchange or conversation and in writing before a written exchange and (ii) notify the person of the specific purpose of the artificial intelligence that will be used in the interaction. Sets forth rulemaking authority for the Department of Financial and Professional Regulation. Provides that any individual, corporation, or entity found in violation of the Act shall pay a civil penalty to the Department in an amount not to exceed $2,500 per violation, as determined by the Department, with penalties assessed based on the degree of harm and the circumstances of the violation. Provides that an individual, corporation, or entity that is found in violation of the Act shall pay the civil penalty within 60 days after the date of the issuance of an order by the Department imposing the civil penalty. Provides that the Department's order shall constitute a judgment and may be filed and executed in the same manner as any judgment from a court of record. Provides that the Department may investigate any actual, alleged, or suspected violation of the Act. Amends the Consumer Fraud and Deceptive Business Practices Act. Provides that it is an unlawful practice within the meaning of the Act for any person to use, prompt, or otherwise cause artificial intelligence to interact with a person while engaging in trade and commerce without clearly and conspicuously disclosing to the person with whom the artificial intelligence interacts, if asked or prompted by that person, that the person is interacting with artificial intelligence and not a human. Effective January 1, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-05",
+  "last_action": "2026-05-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 3-9(a) / Re-referred to Assignments",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Steve Stadelman",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-034"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 201,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208042&DocName=10400SB3601&DocNum=3601&DocTypeID=SB&LegID=166696&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB3601/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

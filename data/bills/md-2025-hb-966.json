@@ -1,0 +1,90 @@
+{
+ "id": "md-2025-hb-966",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB966",
+ "title": "Courts - Artificial Intelligence Evidence Clinic Pilot Program - Establishment",
+ "summary": {
+  "text": "Establishing an Artificial Intelligence Evidence Clinic Pilot Program within the Administrative Office of the Courts to provide expertise in artificial intelligence to the circuit courts and the District Court in the form of expert testimony on the authenticity of electronic evidence that a court determines may have been created or altered using artificial intelligence; requiring the Administrative Office of the Courts to develop a grant application for the Program and award grants to eligible institutions of higher education; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-31"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-31"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-31",
+  "last_action": "2025-04-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred Rules",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jon Cardin",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-03",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 129,
+   "no": 9,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/1138.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 615,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/hb/hb0966t.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB966/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "sc-2025-h-4582",
+ "jurisdiction": {
+  "code": "SC",
+  "name": "South Carolina",
+  "level": "state"
+ },
+ "session": "126th General Assembly",
+ "identifier": "H4582",
+ "title": "Artificial Intelligence Electives",
+ "summary": {
+  "text": "Amend The South Carolina Code Of Laws By Adding Section 59-59-260 So As To Provide That Each School District May Provide Age-appropriate Instruction To Students On How To Access, Utilize, And Critically Evaluate Various Artificial Intelligence Tools.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-16",
+  "last_action": "2026-01-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Committee on Education and Public Works",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "William Clyburn",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-082"
+  },
+  {
+   "name": "Bill Taylor",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-086"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 330,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/4582_20251217.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/SC/bill/H4582/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

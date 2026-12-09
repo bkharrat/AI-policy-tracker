@@ -1,0 +1,121 @@
+{
+ "id": "nj-2026-a-4733",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A4733",
+ "title": "Prohibits advertising generative artificial intelligence as able to practice regulated profession or occupation.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-10",
+  "last_action": "2026-05-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported and Referred to Assembly Appropriations Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Louis Greenwald",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-006"
+  },
+  {
+   "name": "Gabriel Rodriguez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-033"
+  },
+  {
+   "name": "David Bailey",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-003"
+  },
+  {
+   "name": "Michael Venezia",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Maureen Rowan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Robert Karabinchak",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-16",
+   "chamber": "lower",
+   "motion": "Assembly Science, Innovation and Technology Committee: Reported Favorably",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4733"
+  },
+  {
+   "date": "2026-05-28",
+   "chamber": "lower",
+   "motion": "Assembly Regulated Professions Committee: Reported Favorably",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4733"
+  }
+ ],
+ "signals": {
+  "days_since_action": 195,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A5000/4733_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A4733/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

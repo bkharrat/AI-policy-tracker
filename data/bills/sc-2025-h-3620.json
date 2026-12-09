@@ -1,0 +1,87 @@
+{
+ "id": "sc-2025-h-3620",
+ "jurisdiction": {
+  "code": "SC",
+  "name": "South Carolina",
+  "level": "state"
+ },
+ "session": "126th General Assembly",
+ "identifier": "H3620",
+ "title": "AI Child Abuse",
+ "summary": {
+  "text": "Amend The South Carolina Code Of Laws By Adding Section 16-15-390 So As To Create The Offense Of Obscene Visual Representations Of Child Sexual Abuse, Define Terms, And Establish Penalties; By Amending Section 23-3-430, Relating To The Sex Offender Registry, So As To Add The Offense Of Obscene Visual Representations Of Child Sexual Abuse To The Sex Offender Registry; And By Amending Section 23-3-462, Relating To The Termination Of Sex Offender Registration Requirements, So As To Clarify When An Offender May File A Request For Termination Of The Requirement.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-12-12",
+  "last_action": "2025-03-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Member(s) request name added as sponsor: Schuessler",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Paula Rawl Calhoon",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-087"
+  },
+  {
+   "name": "Beth Bernstein",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-078"
+  },
+  {
+   "name": "Carla Schuessler",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-061"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 644,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3620_20241212.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/SC/bill/H3620/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,166 @@
+{
+ "id": "ca-2025-ab-682",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB682",
+ "title": "Health care coverage reporting.",
+ "summary": {
+  "text": "An act to add Sections 1367.242 and 1371.33 to the Health and Safety Code, and to add Section 10123.133 and 10123.1915 to the Insurance Code, relating to health care coverage.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "vetoed",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-27"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-09-10"
+  },
+  {
+   "stage": "vetoed",
+   "date": "2025-10-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-14",
+  "last_action": "2026-01-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Consideration of Governor's veto stricken from file.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Liz Ortega",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Ash Kalra",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-025"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-29",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Appropriations] with recommendation: To Consent Calendar",
+   "yes": 16,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB682"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "Do pass. To Consent Calendar",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB682"
+  },
+  {
+   "date": "2025-05-27",
+   "chamber": "lower",
+   "motion": "AB 682 Ortega Consent Calendar Second Day Regular Session",
+   "yes": 76,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB682"
+  },
+  {
+   "date": "2025-07-16",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB682"
+  },
+  {
+   "date": "2025-08-18",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB682"
+  },
+  {
+   "date": "2025-08-29",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB682"
+  },
+  {
+   "date": "2025-09-09",
+   "chamber": "upper",
+   "motion": "Assembly 3rd Reading AB682 Ortega et al. By Cortese",
+   "yes": 31,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB682"
+  },
+  {
+   "date": "2025-09-10",
+   "chamber": "lower",
+   "motion": "AB 682 Ortega Concurrence in Senate Amendments",
+   "yes": 66,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB682"
+  }
+ ],
+ "signals": {
+  "days_since_action": 321,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.25
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB682#95ENR",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB682/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

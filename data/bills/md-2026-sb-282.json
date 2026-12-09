@@ -1,0 +1,164 @@
+{
+ "id": "md-2026-sb-282",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB282",
+ "title": "Budget Bill (Fiscal Year 2027)",
+ "summary": {
+  "text": "Making the proposed appropriations contained in the State Budget for the fiscal year ending June 30, 2027, in accordance with Article III, Section 52 of the Maryland Constitution; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-18"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-30"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-21",
+  "last_action": "2026-04-08",
+  "enacted": "2026-04-08",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by the Governor - Chapter 4",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2026-03-17",
+   "chamber": "upper",
+   "motion": "Floor Amendment 133129/1 (Senator Corderman) Rejected",
+   "yes": 13,
+   "no": 31,
+   "result": "fail",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/Senate/0399.pdf"
+  },
+  {
+   "date": "2026-03-18",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 40,
+   "no": 6,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/Senate/0415.pdf"
+  },
+  {
+   "date": "2026-03-25",
+   "chamber": "lower",
+   "motion": "Floor Amendment 853927/1 (Delegate Hartman) Rejected",
+   "yes": 32,
+   "no": 97,
+   "result": "fail",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/0903.pdf"
+  },
+  {
+   "date": "2026-03-26",
+   "chamber": "lower",
+   "motion": "Floor Amendment 633124/1 (Delegate Arikan) Rejected",
+   "yes": 23,
+   "no": 97,
+   "result": "fail",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/0921.pdf"
+  },
+  {
+   "date": "2026-03-26",
+   "chamber": "lower",
+   "motion": "Floor Amendment 843724/1 (Delegate Chisholm) Rejected",
+   "yes": 36,
+   "no": 97,
+   "result": "fail",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/0922.pdf"
+  },
+  {
+   "date": "2026-03-26",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 114,
+   "no": 22,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/0923.pdf"
+  },
+  {
+   "date": "2026-03-30",
+   "chamber": "upper",
+   "motion": "Conference Committee Report Adopted",
+   "yes": 38,
+   "no": 6,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/Senate/0740.pdf"
+  },
+  {
+   "date": "2026-03-30",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 38,
+   "no": 6,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/Senate/0741.pdf"
+  },
+  {
+   "date": "2026-03-30",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 102,
+   "no": 13,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/0933.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 245,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_4_sb0282e.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/SB282/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

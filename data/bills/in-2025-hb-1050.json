@@ -1,0 +1,133 @@
+{
+ "id": "in-2025-hb-1050",
+ "jurisdiction": {
+  "code": "IN",
+  "name": "Indiana",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB1050",
+ "title": "Technical corrections.",
+ "summary": {
+  "text": "Technical corrections. Addresses technical issues in the Indiana Code, including those related to spelling, tabulation, formatting, grammar, and cross-references. Resolves technical conflicts from the 2024 legislative session. Makes conforming amendments. (The introduced version of this bill was prepared by the code revision committee.)",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "government-use",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-12"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-03-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-08",
+  "last_action": "2025-03-25",
+  "enacted": "2025-03-25",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Law 1",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Karen Engleman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-070"
+  },
+  {
+   "name": "Pat Boy",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Edward DeLaney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-086"
+  },
+  {
+   "name": "Kyle Pierce",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-036"
+  },
+  {
+   "name": "Aaron Freeman",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-032"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-28",
+   "chamber": "lower",
+   "motion": "House - Third reading",
+   "yes": 92,
+   "no": 0,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1050/rollcalls/HB1050.18_H.pdf"
+  },
+  {
+   "date": "2025-03-11",
+   "chamber": "upper",
+   "motion": "Senate - Third reading",
+   "yes": 48,
+   "no": 0,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1050/rollcalls/HB1050.222_S.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 624,
+  "bipartisan_share": 0.4,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1050/HB1050.04.ENRS.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IN/bill/HB1050/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

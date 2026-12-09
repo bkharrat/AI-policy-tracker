@@ -1,0 +1,92 @@
+{
+ "id": "sc-2025-s-0896",
+ "jurisdiction": {
+  "code": "SC",
+  "name": "South Carolina",
+  "level": "state"
+ },
+ "session": "126th General Assembly",
+ "identifier": "S0896",
+ "title": "Chatbot Regulation",
+ "summary": {
+  "text": "Amend The South Carolina Code Of Laws So As To Enact The \"chatbot Protection Act\"; And By Adding Chapter 80 To Title 39 So As To Provide Restrictions On Certain Chatbot Activities And To Provide For Civil Remedies.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-05",
+  "last_action": "2026-05-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Committee report: Favorable with amendment Labor, Commerce and Industry",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Matthew Leber",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-041"
+  },
+  {
+   "name": "Overture Walker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "Allen Blackmon",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Joshua Kimbrell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-011"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 217,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/896_20260506.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/SC/bill/S0896/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

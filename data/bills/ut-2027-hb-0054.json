@@ -1,0 +1,68 @@
+{
+ "id": "ut-2027-hb-0054",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2027 General Session",
+ "identifier": "HB0054",
+ "title": "Office of Artificial Intelligence Policy Sunset Amendments",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-12-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-12-08",
+  "last_action": "2026-12-08",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "LFA/ bill sent to agencies for fiscal input for HB0054 in Legislative Fiscal Agency",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Cory Maloy",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-052"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 1,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2027/bills/introduced/HB0054.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/HB0054/2027",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

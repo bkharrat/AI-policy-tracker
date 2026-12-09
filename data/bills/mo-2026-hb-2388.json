@@ -1,0 +1,112 @@
+{
+ "id": "mo-2026-hb-2388",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB2388",
+ "title": "Creates the \"Clear Skies Act\" prohibiting geoengineering, cloud seeding and other atmospheric interventions, and authorizing DNR to investigate violations, and includes penalty provisions",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-25"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-12",
+  "last_action": "2026-05-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "HCS Reported Do Pass (H) - AYES: 8 NOES: 3 PRESENT: 0",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Steve Jordan",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-151"
+  },
+  {
+   "name": "Chad Perkins",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Burt Whaley",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-138"
+  },
+  {
+   "name": "Keith Elliott",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-153"
+  },
+  {
+   "name": "Mazzie Christensen",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Mike Costlow",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-108"
+  },
+  {
+   "name": "Matthew Overcast",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-155"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 211,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/5461H.01I.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/HB2388/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

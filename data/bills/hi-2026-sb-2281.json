@@ -1,0 +1,158 @@
+{
+ "id": "hi-2026-sb-2281",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB2281",
+ "title": "Relating To The Use Of Artificial Intelligence In Health Care.",
+ "summary": {
+  "text": "Requires health care providers using artificial intelligence (AI) in patient interactions to disclose to the patient that the patient is interacting with artificial intelligence. Requires health care providers using AI in making consequential decisions relating to the patient to provide certain notice and statements to the patient; maintain a qualified AI oversight personnel who shall be a natural person that reviews, evaluates, and validates or overrides AI outputs; monitor and conduct regular performance evaluations of their AI systems; implement procedures to address identified deficiencies; and maintain certain records. Requires the Department of Health to adopt rules. Implementation effective 7/1/2028. Effective 1/30/2050. (SD1)",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "consequential-decisions",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-15",
+  "last_action": "2026-02-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Report adopted; Passed Second Reading, as amended (SD 1) and referred to CPN/WAM.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Joy San Buenaventura",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-002"
+  },
+  {
+   "name": "Stanley Chang",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Kurt Fevella",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-020"
+  },
+  {
+   "name": "Carol Fukunaga",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "Troy Hashimoto",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-005"
+  },
+  {
+   "name": "Jarrett Keohokalole",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-024"
+  },
+  {
+   "name": "Michelle Kidani",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Angus McKelvey",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Sharon Moriwaki",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-012"
+  },
+  {
+   "name": "Karl Rhoads",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-013"
+  },
+  {
+   "name": "Tim Richards",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-004"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "upper",
+   "motion": "Senate Labor and Technology: Passed, With Amendments",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2281&year=2026"
+  },
+  {
+   "date": "2026-02-04",
+   "chamber": "upper",
+   "motion": "Senate Health and Human Services: Passed, With Amendments",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2281&year=2026"
+  }
+ ],
+ "signals": {
+  "days_since_action": 294,
+  "bipartisan_share": 0.091,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB2281_SD1_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/SB2281/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

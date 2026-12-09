@@ -1,0 +1,127 @@
+{
+ "id": "ut-2026-hb-0529",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2026 General Session",
+ "identifier": "HB0529",
+ "title": "Secretary of State Amendments",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-19"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-27"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-10",
+  "last_action": "2026-03-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House/ filed in House file for bills not passed",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Lisa Shepherd",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-061"
+  },
+  {
+   "name": "Brady Brammer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-021"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-24",
+   "chamber": "lower",
+   "motion": "House Comm - Amendment Recommendation",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=40849"
+  },
+  {
+   "date": "2026-02-24",
+   "chamber": "lower",
+   "motion": "House Comm - Favorable Recommendation",
+   "yes": 7,
+   "no": 1,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=40850"
+  },
+  {
+   "date": "2026-02-26",
+   "chamber": "lower",
+   "motion": "House/ passed 3rd reading",
+   "yes": 57,
+   "no": 12,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=962&house=H"
+  },
+  {
+   "date": "2026-03-02",
+   "chamber": "upper",
+   "motion": "Senate Comm - Tabled",
+   "yes": 6,
+   "no": 1,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=41461"
+  }
+ ],
+ "signals": {
+  "days_since_action": 278,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2026/bills/amended/AV_HB0529_2026-02-24_14-40-43.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-06"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/HB0529/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

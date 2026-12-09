@@ -1,0 +1,100 @@
+{
+ "id": "vt-2025-h-0816",
+ "jurisdiction": {
+  "code": "VT",
+  "name": "Vermont",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "H0816",
+ "title": "An act relating to regulating the use of artificial intelligence in the provision of mental health services",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-18"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-22"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-29",
+  "last_action": "2026-05-29",
+  "enacted": "2026-05-29",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House message: Governor approved bill on June 17, 2026",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Daisy Berbeco",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-CHI21"
+  },
+  {
+   "name": "Angela Arsenault",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-CHI2"
+  },
+  {
+   "name": "Monique Priestley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-ORA2"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 194,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT156/ACT156%20As%20Enacted.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VT/bill/H0816/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

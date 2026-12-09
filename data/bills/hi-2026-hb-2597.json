@@ -1,0 +1,221 @@
+{
+ "id": "hi-2026-hb-2597",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB2597",
+ "title": "Relating To Artificial Intelligence.",
+ "summary": {
+  "text": "Requires the Chief Data Officer to enhance the State's open data portal website through the phased development and publishing of an artificial intelligence chatbot and necessary data visualizations on statewide shared data sets to assist the public. Requires the Chief Data Officer to develop a system to evaluate and select artificial intelligence governance tools for use by state departments and agencies and establish a mechanism for reporting and publication of artificial intelligence use cases and artificial intelligence vendors used by the departments and agencies. Appropriates funds. Effective 1/1/2077. (SD1)",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-28",
+  "last_action": "2026-03-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Report adopted; Passed Second Reading, as amended (SD 1) and referred to WAM.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Linda Ichiyama",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-031"
+  },
+  {
+   "name": "Andrew Garrett",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-022"
+  },
+  {
+   "name": "Mark Hashem",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-019"
+  },
+  {
+   "name": "Greggor Ilagan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-004"
+  },
+  {
+   "name": "Kirstin Kahaloa",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-006"
+  },
+  {
+   "name": "Jeanne Kapela",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-005"
+  },
+  {
+   "name": "Sue Keohokapu-Lee Loy",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-002"
+  },
+  {
+   "name": "Darius Kila",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-044"
+  },
+  {
+   "name": "Sam Kong",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-033"
+  },
+  {
+   "name": "Matthias Kusch",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-001"
+  },
+  {
+   "name": "Lisa Marten",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-051"
+  },
+  {
+   "name": "Tyson Miyake",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-010"
+  },
+  {
+   "name": "Daynette Morikawa",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-017"
+  },
+  {
+   "name": "Amy Perruso",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Mahina Poepoe",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Julie Reyes Oda",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-040"
+  },
+  {
+   "name": "Jackson Sayama",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Kanani Souza",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-043"
+  },
+  {
+   "name": "Gregg Takayama",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-034"
+  },
+  {
+   "name": "Shirley Ann Templo",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-030"
+  },
+  {
+   "name": "Kyle Yamashita",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-012"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-25",
+   "chamber": "upper",
+   "motion": "Senate Government Operations: Passed, With Amendments",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2597&year=2026"
+  },
+  {
+   "date": "2026-03-25",
+   "chamber": "upper",
+   "motion": "Senate Labor and Technology: Passed, With Amendments",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2597&year=2026"
+  }
+ ],
+ "signals": {
+  "days_since_action": 254,
+  "bipartisan_share": 0.095,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2597_SD1_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/HB2597/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

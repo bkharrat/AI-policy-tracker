@@ -1,0 +1,76 @@
+{
+ "id": "ny-2025-a-11723",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A11723",
+ "title": "Provides that a communication or attorney work product otherwise protected by the attorney-client privilege or which otherwise shall not be obtainable by another party shall not lose its privileged or unobtainable character solely as a result of it being produced by, transmitted to, processed by, stored on, or otherwise facilitated through an artificial intelligence technology; requires authorization from the client to utilize artificial intelligence.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-09-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-09-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-09-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-09-16",
+  "last_action": "2026-09-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to judiciary",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Clyde Vanel",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-033"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 84,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A11723&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A11723",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A11723/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

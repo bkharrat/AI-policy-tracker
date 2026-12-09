@@ -1,0 +1,81 @@
+{
+ "id": "md-2025-hb-1331",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB1331",
+ "title": "Consumer Protection - Artificial Intelligence",
+ "summary": {
+  "text": "Regulating the manner in which a developer or deployer of artificial intelligence must protect consumers from certain risks; requiring a developer that offers to sell a certain artificial intelligence system to provide certain information and make certain disclosures; requiring a deployer to implement a certain risk management policy and take certain precautions to protect consumers from certain risks; requiring a deployer to complete an impact assessment and make certain disclosures; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "disclosure-labeling",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-07",
+  "last_action": "2025-02-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 3/04 at 1:00 p.m.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Lily Qi",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-015"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 670,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/hb/hb1331f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB1331/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

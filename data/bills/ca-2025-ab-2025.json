@@ -1,0 +1,150 @@
+{
+ "id": "ca-2025-ab-2025",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB2025",
+ "title": "Tenancy: digitally altered images: disclosure.",
+ "summary": {
+  "text": "An act to amend Section 10140.8 of the Business and Professions Code, and to add Section 1940.11 to the Civil Code, relating to tenancy.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-16"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-14"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-08-25"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-09-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-17",
+  "last_action": "2026-09-27",
+  "enacted": "2026-09-27",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State - Chapter 572, Statutes of 2026.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Gail Pellerin",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-028"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-16",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Appropriations] with recommendation: To Consent Calendar",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2025"
+  },
+  {
+   "date": "2026-05-06",
+   "chamber": "lower",
+   "motion": "Do pass. To Consent Calendar",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2025"
+  },
+  {
+   "date": "2026-05-14",
+   "chamber": "lower",
+   "motion": "AB 2025 Pellerin Consent Calendar Second Day Regular Session",
+   "yes": 77,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2025"
+  },
+  {
+   "date": "2026-06-08",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Privacy, Digital Technologies, and Consumer Protection]",
+   "yes": 8,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2025"
+  },
+  {
+   "date": "2026-06-22",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2025"
+  },
+  {
+   "date": "2026-08-24",
+   "chamber": "upper",
+   "motion": "Assembly 3rd Reading AB2025 Pellerin By Archuleta",
+   "yes": 39,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2025"
+  },
+  {
+   "date": "2026-08-25",
+   "chamber": "lower",
+   "motion": "AB 2025 Pellerin Concurrence in Senate Amendments",
+   "yes": 78,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2025"
+  }
+ ],
+ "signals": {
+  "days_since_action": 73,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.797
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2025#94CHP",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB2025/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

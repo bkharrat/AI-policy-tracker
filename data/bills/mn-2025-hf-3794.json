@@ -1,0 +1,110 @@
+{
+ "id": "mn-2025-hf-3794",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "HF3794",
+ "title": "Surveillance-based price and wage discrimination prohibited.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-26",
+  "last_action": "2026-04-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Author added Lee, K.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Emma Greenman",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-063B"
+  },
+  {
+   "name": "Erin Koegel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039A"
+  },
+  {
+   "name": "Alicia Kozlowski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008B"
+  },
+  {
+   "name": "Kristi Pursell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-058A"
+  },
+  {
+   "name": "Kari Rehrauer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-035B"
+  },
+  {
+   "name": "Liz Lee",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-067A"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 230,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3794/versions/0/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/HF3794/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

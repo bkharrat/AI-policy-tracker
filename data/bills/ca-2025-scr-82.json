@@ -1,0 +1,125 @@
+{
+ "id": "ca-2025-scr-82",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SCR82",
+ "title": "Public higher education: artificial intelligence usage.",
+ "summary": {
+  "text": "Relative to artificial intelligence in public higher education.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-05-15"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-05-15"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-07-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-15",
+  "last_action": "2026-08-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "August 13 hearing: Held in committee and under submission.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Roger Niello",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Mike Fong",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-049"
+  },
+  {
+   "name": "LaShae Sharp-Collins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-079"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-07-02",
+   "chamber": "upper",
+   "motion": "Be adopted and be ordered to the Consent Calendar",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SCR82"
+  },
+  {
+   "date": "2025-07-10",
+   "chamber": "upper",
+   "motion": "Consent Calendar 2nd SCR82 Niello",
+   "yes": 37,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SCR82"
+  },
+  {
+   "date": "2026-06-09",
+   "chamber": "lower",
+   "motion": "Be adopted and re-referred to the Committee on [Privacy and Consumer Protection]",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SCR82"
+  },
+  {
+   "date": "2026-06-16",
+   "chamber": "lower",
+   "motion": "Be adopted and re-referred to the Committee on [Appropriations]",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SCR82"
+  }
+ ],
+ "signals": {
+  "days_since_action": 118,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.403
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SCR82#98AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/SCR82/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

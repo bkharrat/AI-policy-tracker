@@ -1,0 +1,94 @@
+{
+ "id": "mn-2025-hf-1142",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "HF1142",
+ "title": "Use of tenant screening software that uses nonpublic competitor data to set rent prohibited, and use of software that is biased against protected classes prohibited.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-19"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-19",
+  "last_action": "2025-02-24",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Author added Jones",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Michael Howard",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-051A"
+  },
+  {
+   "name": "Samantha Sencer-Mura",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-063A"
+  },
+  {
+   "name": "Matt Norris",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032B"
+  },
+  {
+   "name": "Katie Jones",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061A"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 653,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1142/versions/0/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/HF1142/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

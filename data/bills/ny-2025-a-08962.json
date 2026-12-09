@@ -1,0 +1,299 @@
+{
+ "id": "ny-2025-a-08962",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A08962",
+ "title": "Enacts the \"New York fundamental artificial intelligence requirements in (FAIR) news act\"; provides transparency requirements for news media content composed, authored, or otherwise created through generative AI.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-08-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-08-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-06-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-08-13",
+  "last_action": "2026-06-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "substituted by s8451b",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Nily Rozic",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-025"
+  },
+  {
+   "name": "Anna Kelles",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-125"
+  },
+  {
+   "name": "Micah Lasher",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-069"
+  },
+  {
+   "name": "Patrick Carroll",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Jessica Gonzalez-Rojas",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Robert Carroll",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Alex Bores",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-073"
+  },
+  {
+   "name": "Paula Kay",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-100"
+  },
+  {
+   "name": "Maryjane Shimsky",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Phillip Steck",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-110"
+  },
+  {
+   "name": "Sarahana Shrestha",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-103"
+  },
+  {
+   "name": "Catalina Cruz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Tony Simone",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-075"
+  },
+  {
+   "name": "Andrew Hevesi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Rebecca Kassay",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Joseph DeStefano",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "Tommy Schiavoni",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-001"
+  },
+  {
+   "name": "Karen McMahon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-146"
+  },
+  {
+   "name": "Jonathan Rivera",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-149"
+  },
+  {
+   "name": "Grace Lee",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-065"
+  },
+  {
+   "name": "Diana Moreno",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036"
+  },
+  {
+   "name": "Kwani O'Pharrow",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "William Colton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Matthew Slater",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-094"
+  },
+  {
+   "name": "Jo Simon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Didi Barrett",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-106"
+  },
+  {
+   "name": "Emily Gallagher",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-050"
+  },
+  {
+   "name": "Jarett Gandolfo",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Doug Smith",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "George Alvarez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-078"
+  },
+  {
+   "name": "Christopher Burdick",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-093"
+  },
+  {
+   "name": "Michael Durso",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Patrick Burke",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-142"
+  },
+  {
+   "name": "Steve Stern",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Emerita Torres",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-085"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-05",
+   "chamber": "lower",
+   "motion": "Assembly Rules Committee: Favorable",
+   "yes": 29,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08962&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC2"
+  },
+  {
+   "date": "2026-06-05",
+   "chamber": "lower",
+   "motion": "Assembly Ways And Means Committee: Favorable refer to committee Rules",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08962&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 187,
+  "bipartisan_share": 0.143,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08962&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A08962B",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A08962/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

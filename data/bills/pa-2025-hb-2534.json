@@ -1,0 +1,135 @@
+{
+ "id": "pa-2025-hb-2534",
+ "jurisdiction": {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB2534",
+ "title": "Providing for artificial intelligence transparency, for duties of covered providers of generative artificial intelligence systems and for large online platforms and generative artificial intelligence system hosting platforms; and imposing a penalty.",
+ "summary": {
+  "text": "An Act providing for artificial intelligence transparency, for duties of covered providers of generative artificial intelligence systems and for large online platforms and generative artificial intelligence system hosting platforms; and imposing a penalty.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-05-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-26",
+  "last_action": "2026-09-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Laid on the table",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jason Ortitay",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Joseph Ciresi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-146"
+  },
+  {
+   "name": "Arvind Venkat",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Tina Pickett",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-110"
+  },
+  {
+   "name": "Lindsay Powell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Nikki Rivera",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Kristine Howard",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-167"
+  },
+  {
+   "name": "Ben Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-153"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-09-30",
+   "chamber": "lower",
+   "motion": "House Communications &amp; Technology: PN3431 A04342, Adopt Amendment",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=2897&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-09-30",
+   "chamber": "lower",
+   "motion": "House Communications &amp; Technology: PN3431, Report Bill As Amended",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=2898&sessYr=2025&sessInd=0"
+  }
+ ],
+ "signals": {
+  "days_since_action": 70,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.161
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2534/PN3968",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/PA/bill/HB2534/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

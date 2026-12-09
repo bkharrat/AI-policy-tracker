@@ -1,0 +1,82 @@
+{
+ "id": "wv-2026-sb-665",
+ "jurisdiction": {
+  "code": "WV",
+  "name": "West Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB665",
+ "title": "Protecting environment and humans from geoengineering and weather modification experiments",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-29",
+  "last_action": "2026-01-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "To Natural Resources",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Bill Hamilton",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "Patricia Rucker",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-016"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 314,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb665%20intr.htm&yr=2026&sesstype=RS&i=665",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WV/bill/SB665/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,137 @@
+{
+ "id": "de-2025-hb-404",
+ "jurisdiction": {
+  "code": "DE",
+  "name": "Delaware",
+  "level": "state"
+ },
+ "session": "153rd General Assembly",
+ "identifier": "HB404",
+ "title": "An Act To Amend Title 14 Of The Delaware Code Relating To The Artificial Intelligence And Extended Reality In Schools Pilot Program.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-06-11"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-06-11"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-06-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-06-11",
+  "last_action": "2026-06-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Passed By House. Votes: 36 YES 4 NO 1 ABSENT",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jeff Hilovsky",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-004"
+  },
+  {
+   "name": "Eric Buckson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Daniel Short",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Kamela Smith",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Michael Smith",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Sherae'a Moore",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "DeShanna Neal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Josue Ortega",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "David Wilson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-018"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-30",
+   "chamber": "lower",
+   "motion": "House Third Reading",
+   "yes": 36,
+   "no": 4,
+   "result": "pass",
+   "url": "https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId#58891"
+  }
+ ],
+ "signals": {
+  "days_since_action": 162,
+  "bipartisan_share": 0.444,
+  "lobbying_filings": 0,
+  "momentum": 0.33
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143513&legislationTypeId=6&docTypeId=2&legislationName=HS1forHB404",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/DE/bill/HB404/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

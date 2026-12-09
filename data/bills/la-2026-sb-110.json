@@ -1,0 +1,406 @@
+{
+ "id": "la-2026-sb-110",
+ "jurisdiction": {
+  "code": "LA",
+  "name": "Louisiana",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB110",
+ "title": "Prohibits using a child's image to train artificial intelligence to produce child sexual abuse materials. (8/1/26)",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-23"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-18"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-12"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-23",
+  "last_action": "2026-05-14",
+  "enacted": "2026-05-14",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date 8/1/2026.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Heather Cloud",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-028"
+  },
+  {
+   "name": "Mark Abraham",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "Regina Barrow",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Stewart Cathey",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-033"
+  },
+  {
+   "name": "Rick Edmonds",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-006"
+  },
+  {
+   "name": "Michael Fesi",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Valarie Hodges",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Caleb Kleinpeter",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Patrick McMath",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Blake Miguez",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "Gregory Miller",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "Beth Mizell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "John Morris",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-035"
+  },
+  {
+   "name": "Brach Myers",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-023"
+  },
+  {
+   "name": "Thomas Pressly",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-038"
+  },
+  {
+   "name": "Mike Reese",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-030"
+  },
+  {
+   "name": "Alan Seabaugh",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Jeremy Stine",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "William Wheat",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-037"
+  },
+  {
+   "name": "Glen Womack",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-032"
+  },
+  {
+   "name": "Daryl Adams",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-062"
+  },
+  {
+   "name": "Beryl Amedee",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-051"
+  },
+  {
+   "name": "Dennis Bamburg",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Mike Bayham",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-103"
+  },
+  {
+   "name": "Stephanie Berault",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-076"
+  },
+  {
+   "name": "Beth Billings",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-056"
+  },
+  {
+   "name": "Doyle Boudreaux",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Kim Carver",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-089"
+  },
+  {
+   "name": "Emily Chenevert",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Kellee Dickerson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-064"
+  },
+  {
+   "name": "Peter Egan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-074"
+  },
+  {
+   "name": "Barbara Freiberg",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Jay Galle",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-104"
+  },
+  {
+   "name": "Brian Glorioso",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-090"
+  },
+  {
+   "name": "Dodie Horton",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Mike Johnson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Vanessa Caston Lafleur",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-101"
+  },
+  {
+   "name": "Rodney Lyons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-087"
+  },
+  {
+   "name": "Michael Melerine",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Dustin Miller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Pat Moore",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Charles Owen",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Paul Sawyer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-069"
+  },
+  {
+   "name": "Rodney Schamerhorn",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Laurie Schlegel",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-082"
+  },
+  {
+   "name": "Annie Spell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-045"
+  },
+  {
+   "name": "Debbie Villio",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-079"
+  },
+  {
+   "name": "Joy Walters",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Mark Wright",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-077"
+  },
+  {
+   "name": "John Wyble",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-075"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-17",
+   "chamber": "upper",
+   "motion": "Senate Vote on SB 110 FINAL PASSAGE (#33)",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1450765"
+  },
+  {
+   "date": "2026-03-17",
+   "chamber": "upper",
+   "motion": "Senate Vote on SB 110 CO-AUTHORS (#34)",
+   "yes": 17,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1450766"
+  },
+  {
+   "date": "2026-05-07",
+   "chamber": "lower",
+   "motion": "House Vote on SB 110 FINAL PASSAGE (#1001)",
+   "yes": 98,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1470252"
+  }
+ ],
+ "signals": {
+  "days_since_action": 209,
+  "bipartisan_share": 0.14,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1475166",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/LA/bill/SB110/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,213 @@
+{
+ "id": "oh-2025-sb-163",
+ "jurisdiction": {
+  "code": "OH",
+  "name": "Ohio",
+  "level": "state"
+ },
+ "session": "136th General Assembly",
+ "identifier": "SB163",
+ "title": "Regards AI images, simulated child porn, replica identity fraud",
+ "summary": {
+  "text": "To amend sections 1345.51, 2907.321, 2907.322, 2907.323, and 2913.49 and to enact sections 1349.13 and 1349.14 of the Revised Code to require AI-generated products to have a watermark, to prohibit simulated child pornography, and to prohibit identity fraud using a replica of a person.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-04-01"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-04-01",
+  "last_action": "2026-05-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to committee: Technology and Innovation",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Louis Blessing",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-008"
+  },
+  {
+   "name": "Terry Johnson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-014"
+  },
+  {
+   "name": "Nickie Antonio",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-023"
+  },
+  {
+   "name": "Willis Blackshear",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Jerry Cirino",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Hearcel Craig",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-015"
+  },
+  {
+   "name": "Alessandro Cutrona",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-033"
+  },
+  {
+   "name": "William DeMora",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-025"
+  },
+  {
+   "name": "Paula Hicks-Hudson",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "Stephen Huffman",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-005"
+  },
+  {
+   "name": "Catherine Ingram",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Al Landis",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "George Lang",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-004"
+  },
+  {
+   "name": "Thomas Patton",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-017"
+  },
+  {
+   "name": "Bill Reineke",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-026"
+  },
+  {
+   "name": "Michele Reynolds",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-003"
+  },
+  {
+   "name": "Kristina Roegner",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-027"
+  },
+  {
+   "name": "Mark Romanchuk",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-022"
+  },
+  {
+   "name": "Timothy Schaffer",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-020"
+  },
+  {
+   "name": "Jane Timken",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-029"
+  },
+  {
+   "name": "Shane Wilkin",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-017"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-20",
+   "chamber": "upper",
+   "motion": "Senate Favorable Passage",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb163/votes"
+  },
+  {
+   "date": "2026-05-20",
+   "chamber": "upper",
+   "motion": "Senate Passed",
+   "yes": 30,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb163/votes"
+  }
+ ],
+ "signals": {
+  "days_since_action": 196,
+  "bipartisan_share": 0.286,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb163/02_PS/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OH/bill/SB163/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

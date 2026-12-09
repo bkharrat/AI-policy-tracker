@@ -1,0 +1,109 @@
+{
+ "id": "me-2025-ld-524",
+ "jurisdiction": {
+  "code": "ME",
+  "name": "Maine",
+  "level": "state"
+ },
+ "session": "132nd Legislature",
+ "identifier": "LD524",
+ "title": "An Act to Protect Children from Technology-facilitated Sexual Abuse",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "election-deepfakes",
+  "sexual-deepfakes",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-11"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-11"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-02-12"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-11",
+  "last_action": "2026-04-14",
+  "enacted": "2026-04-14",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Subsequently, PASSED TO BE ENACTED - Emergency - 2/3 Elected Required, in concurrence.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Amy Kuhn",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-111"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-10",
+   "chamber": "upper",
+   "motion": "Acceptance Of Report RC #710",
+   "yes": 32,
+   "no": 0,
+   "result": "pass",
+   "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280096447&chamber=Senate&serialnumber=710"
+  },
+  {
+   "date": "2026-02-24",
+   "chamber": "lower",
+   "motion": "Enactment - Emer RC #619",
+   "yes": 128,
+   "no": 0,
+   "result": "pass",
+   "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280096447&chamber=House&serialnumber=619"
+  }
+ ],
+ "signals": {
+  "days_since_action": 239,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP0343&item=3&snum=132",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ME/bill/LD524/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

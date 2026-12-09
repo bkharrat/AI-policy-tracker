@@ -1,0 +1,125 @@
+{
+ "id": "tx-2025-hb-421",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB421",
+ "title": "Relating to the creation of certain explicit deep fake material; providing a private cause of action.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-11-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-28"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-29"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-11-12",
+  "last_action": "2025-04-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Criminal Justice",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Mary Gonzalez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-075"
+  },
+  {
+   "name": "Armando Walle",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-140"
+  },
+  {
+   "name": "Maria Flores",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-051"
+  },
+  {
+   "name": "Penny Morales Shaw",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-148"
+  },
+  {
+   "name": "Mihaela Plesa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-070"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-28",
+   "chamber": "lower",
+   "motion": "Read 2nd time RV#665",
+   "yes": 144,
+   "no": 0,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB421&RcdVtNo=665&Ch=H&Dt=04/28/2025"
+  },
+  {
+   "date": "2025-04-29",
+   "chamber": "lower",
+   "motion": "Read 3rd time RV#756",
+   "yes": 147,
+   "no": 0,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB421&RcdVtNo=756&Ch=H&Dt=04/29/2025"
+  }
+ ],
+ "signals": {
+  "days_since_action": 588,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00421E.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB421/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

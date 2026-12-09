@@ -1,0 +1,145 @@
+{
+ "id": "de-2025-hb-16",
+ "jurisdiction": {
+  "code": "DE",
+  "name": "Delaware",
+  "level": "state"
+ },
+ "session": "153rd General Assembly",
+ "identifier": "HB16",
+ "title": "An Act To Amend Title 29 Of The Delaware Code Relating To The Artificial Intelligence Commission.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-13"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-17"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-29",
+  "last_action": "2025-05-13",
+  "enacted": "2025-05-13",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Krista Griffith",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-012"
+  },
+  {
+   "name": "Jeffrey Spiegelman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Stephanie Hansen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Brian Pettyjohn",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "Kendra Johnson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Cyndie Romer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Madinah Wilson-Anton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Elizabeth Lockman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-13",
+   "chamber": "lower",
+   "motion": "House Third Reading",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId#56590"
+  },
+  {
+   "date": "2025-04-17",
+   "chamber": "upper",
+   "motion": "Senate Third Reading",
+   "yes": 19,
+   "no": 0,
+   "result": "pass",
+   "url": "https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId#56782"
+  }
+ ],
+ "signals": {
+  "days_since_action": 575,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=141828&legislationTypeId=1&docTypeId=2&legislationName=HB16",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/DE/bill/HB16/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

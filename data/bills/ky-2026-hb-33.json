@@ -1,0 +1,108 @@
+{
+ "id": "ky-2026-hb-33",
+ "jurisdiction": {
+  "code": "KY",
+  "name": "Kentucky",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB33",
+ "title": "AN ACT relating to data privacy.",
+ "summary": {
+  "text": "Amend KRS 367.3611 to define \"automated-decision system,\" \"base price,\" \"individualized data,\" and \"surveillance pricing\"; amend KRS 367.3617 to prohibit any controller under the Kentucky Consumer Data Protection Act from engaging in surveillance pricing, or offering, setting, or displaying a price for a good or service to a consumer using an automated-decision system that is based, in whole or in part, on individualized data; provide that the Act may be cited as the Kentucky Price Fairness Act.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-06",
+  "last_action": "2026-01-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "to Small Business & Information Technology (H)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Adam Moore",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-045"
+  },
+  {
+   "name": "Scott Sharp",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-100"
+  },
+  {
+   "name": "Chad Aull",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-079"
+  },
+  {
+   "name": "Kimberly Banta",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-063"
+  },
+  {
+   "name": "George Brown",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-077"
+  },
+  {
+   "name": "Alan Gentry",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 330,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/hb33/orig_bill.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/KY/bill/HB33/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

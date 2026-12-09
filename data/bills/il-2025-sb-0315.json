@@ -1,0 +1,684 @@
+{
+ "id": "il-2025-sb-0315",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB0315",
+ "title": "BUSINESS-TECH",
+ "summary": {
+  "text": "Creates the Artificial Intelligence Safety Measures Act. Defines terms. Requires large frontier developers to create, implement, publish, and annually update a frontier AI framework addressing catastrophic-risk assessment, mitigations, cybersecurity, internal governance, third-party evaluations, and risks from internal use of frontier models. Requires transparency reports before deploying new or substantially modified frontier models and requires summaries of catastrophic-risk assessments. Mandates annual independent third-party audits and establishes access, reporting, retention, and publication requirements for audit results. Requires frontier developers to report critical safety incidents and requires large frontier developers to submit periodic summaries of internal-use risk assessments. Directs the Illinois Emergency Management Agency and Office of Homeland Security, in consultation with the Attorney General, to administer reporting mechanisms, issue guidance, and prepare annual reports. Establishes interoperability with certain regulatory regimes. Requires large frontier developers to file disclosure statements and pay fees. Provides whistleblower protections and internal reporting processes for covered employees. Establishes civil penalties for violations and clarifies that no private right of action is created. Amends the Freedom of Information Act to exempt specified information related to the Act from disclosure. Amends the Whistleblower Act to prohibit retaliation for good-faith disclosures of violations of the Artificial Intelligence Safety Measures Act. Contains home rule limitations and severability provisions. Effective January 1, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "frontier-models",
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-21"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-29"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-07-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-23",
+  "last_action": "2026-07-06",
+  "enacted": "2026-07-06",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Act . . . . . . . . . 104-0538",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Mary Edly-Allen",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "Susan Rezin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-038"
+  },
+  {
+   "name": "Rachel Ventura",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-043"
+  },
+  {
+   "name": "Darby Hills",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-026"
+  },
+  {
+   "name": "Karina Villa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "William Cunningham",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "Adriane Johnson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-030"
+  },
+  {
+   "name": "Ram Villivalam",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-008"
+  },
+  {
+   "name": "Mike Simmons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-007"
+  },
+  {
+   "name": "Steve Stadelman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-034"
+  },
+  {
+   "name": "Mike Porfirio",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Laura Fine",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Lakesia Collins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Javier Cervantes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "Meg Loughran Cappel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-049"
+  },
+  {
+   "name": "Mattie Hunter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Suzanne Glowiak Hilton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-023"
+  },
+  {
+   "name": "Mark Walker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "David Koehler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-046"
+  },
+  {
+   "name": "Elgie Sims",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Chris Balkema",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-053"
+  },
+  {
+   "name": "Graciela Guzman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Sara Feigenholtz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-006"
+  },
+  {
+   "name": "Celina Villanueva",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Laura Ellman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-021"
+  },
+  {
+   "name": "Paul Faraci",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-052"
+  },
+  {
+   "name": "Donald DeWitte",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-033"
+  },
+  {
+   "name": "Li Arellano",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-037"
+  },
+  {
+   "name": "Sally Turner",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-044"
+  },
+  {
+   "name": "John Curran",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-041"
+  },
+  {
+   "name": "Erica Harriss",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-056"
+  },
+  {
+   "name": "Cristina Castro",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "Daniel Didech",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-059"
+  },
+  {
+   "name": "Emanuel Welch",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Tony McCombie",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-089"
+  },
+  {
+   "name": "Norine Hammond",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-094"
+  },
+  {
+   "name": "Jennifer Gong-Gershowitz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Dave Vella",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-068"
+  },
+  {
+   "name": "LaShawn Ford",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Carol Ammons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-103"
+  },
+  {
+   "name": "Robyn Gabel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Jeff Keicher",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Maurice West",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-067"
+  },
+  {
+   "name": "Bob Morgan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-058"
+  },
+  {
+   "name": "Edgar Gonzalez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Abdelnasser Rashid",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Mary Canty",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Nabeela Syed",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-051"
+  },
+  {
+   "name": "Justin Cochran",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-055"
+  },
+  {
+   "name": "Kimberly Du Buclet",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Joyce Mason",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Mary Gill",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Angelica Guerrero-Cuellar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Hoan Huynh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Rita Mayfield",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Yolanda Morris",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Laura Faver Dias",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-062"
+  },
+  {
+   "name": "Norma Hernandez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-077"
+  },
+  {
+   "name": "Anne Stava-Murray",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-081"
+  },
+  {
+   "name": "Ann Williams",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Stephanie Kifowit",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-084"
+  },
+  {
+   "name": "Jawaharial Williams",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Tracy Katz Muhl",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Jay Hoffman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-113"
+  },
+  {
+   "name": "Theresa Mah",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Natalie Manley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-098"
+  },
+  {
+   "name": "Diane Blair-Sherlock",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046"
+  },
+  {
+   "name": "Lisa Davis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Margaret DeLaRosa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Marcus Evans",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Nicolle Grasse",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-053"
+  },
+  {
+   "name": "Katie Stuart",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-112"
+  },
+  {
+   "name": "Michelle Mussman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-056"
+  },
+  {
+   "name": "Janet Yang Rohr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041"
+  },
+  {
+   "name": "Matt Hanson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-083"
+  },
+  {
+   "name": "Kevin Olickal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Sharon Chung",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-091"
+  },
+  {
+   "name": "Maura Hirschauer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-049"
+  },
+  {
+   "name": "Suzanne Ness",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Debbie Meyers-Martin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Margaret Croke",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Lilian Jimenez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Barbara Hernandez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-050"
+  },
+  {
+   "name": "Dagmara Avelar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-085"
+  },
+  {
+   "name": "Anna Moeller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-043"
+  },
+  {
+   "name": "Martha Deuter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045"
+  },
+  {
+   "name": "Rick Ryan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036"
+  },
+  {
+   "name": "Gregg Johnson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-072"
+  },
+  {
+   "name": "Michael Crawford",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Camille Lilly",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-078"
+  },
+  {
+   "name": "Jehan Gordon-Booth",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-19",
+   "chamber": "upper",
+   "motion": "Senate Executive Committee",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB0315_42687.pdf"
+  },
+  {
+   "date": "2026-05-13",
+   "chamber": "upper",
+   "motion": "Senate Executive Committee",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB0315SFA1_47002.pdf"
+  },
+  {
+   "date": "2026-05-20",
+   "chamber": "upper",
+   "motion": "Senate Executive Committee",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB0315SFA2_47155.pdf"
+  },
+  {
+   "date": "2026-05-26",
+   "chamber": "lower",
+   "motion": "House Executive Committee",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400SB0315_47211.pdf"
+  },
+  {
+   "date": "2026-05-21",
+   "chamber": "upper",
+   "motion": "Senate Third Reading",
+   "yes": 52,
+   "no": 5,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/10400SB0315_05212026_015000T.pdf"
+  },
+  {
+   "date": "2026-05-27",
+   "chamber": "lower",
+   "motion": "House Third Reading",
+   "yes": 110,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400SB0315_05272026_007000T.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 156,
+  "bipartisan_share": 0.121,
+  "lobbying_filings": 0,
+  "momentum": 0.567
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197587&DocName=10400SB0315enr&DocNum=315&DocTypeID=SB&LegID=157797&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB0315/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

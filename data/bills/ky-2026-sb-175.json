@@ -1,0 +1,78 @@
+{
+ "id": "ky-2026-sb-175",
+ "jurisdiction": {
+  "code": "KY",
+  "name": "Kentucky",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB175",
+ "title": "AN ACT relating to the establishment of the Kentucky Health Command.",
+ "summary": {
+  "text": "Create a new section of KRS 42.720 to 42.742 to define terms; establish the Kentucky Health Command in the Commonwealth Office of Technology; require the Kentucky Health Command to contract with a private sector entity to develop and provide standards and qualifications for the utilization of an artificial intelligence-assited virtual health platform; establish a process by which rural health care providers and facilities may contract for use of the aritificial intelligence-assisted virtual health platform; establish a process for distribution of net advertising revenue; establish activities the virtual health platform may perform; prohibit the virtual health platform from engaging in the practice of medicine or diagnosing or treating any disease, illness, or medical condition; amend KRS 42.724 to conform.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-10",
+  "last_action": "2026-02-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "to Committee on Committees (S)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Stephen Meredith",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-005"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 302,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://apps.legislature.ky.gov/recorddocuments/bill/26RS/sb175/orig_bill.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/KY/bill/SB175/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

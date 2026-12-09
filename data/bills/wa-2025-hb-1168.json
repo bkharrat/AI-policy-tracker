@@ -1,0 +1,106 @@
+{
+ "id": "wa-2025-hb-1168",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB1168",
+ "title": "Increasing transparency in artificial intelligence.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-06",
+  "last_action": "2026-01-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Technology, Economic Development, & Veterans.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Clyde Shavers",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-010A"
+  },
+  {
+   "name": "Jamila Taylor",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030A"
+  },
+  {
+   "name": "Cindy Ryu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032A"
+  },
+  {
+   "name": "Mary Fosse",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038B"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-28",
+   "chamber": "lower",
+   "motion": "House Committee on Technology, Economic Development, & Veterans: 1st substitute bill be substituted, do pass",
+   "yes": 8,
+   "no": 5,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132176&actionText=TEDV%20-%20Majority%3B%201st%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=32578&isInit=False&biennium=2025-26"
+  }
+ ],
+ "signals": {
+  "days_since_action": 331,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/1168.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/HB1168/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

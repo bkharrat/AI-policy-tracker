@@ -1,0 +1,79 @@
+{
+ "id": "al-2025-hb-515",
+ "jurisdiction": {
+  "code": "AL",
+  "name": "Alabama",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB515",
+ "title": "Artificial intelligence; regulate use in health coverage decisions",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-04-03"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-04-03",
+  "last_action": "2025-04-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Pending House Insurance",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Mark Shirey",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-100"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 615,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2025RS/HB515-int.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AL/bill/HB515/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

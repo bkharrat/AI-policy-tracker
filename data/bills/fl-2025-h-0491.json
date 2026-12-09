@@ -1,0 +1,128 @@
+{
+ "id": "fl-2025-h-0491",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "H0491",
+ "title": "Use of Artificial Intelligence by Governmental Agencies to Detect Concealed Firearms",
+ "summary": {
+  "text": "Prohibits governmental agency or specified contractors from using or contracting with any other entities to use artificial intelligence to detect concealed firearms in public places; provides exceptions; provides remedy.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-19"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-24"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-10",
+  "last_action": "2025-06-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Rules",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Monique Miller",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-033"
+  },
+  {
+   "name": "David Borrero",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-111"
+  },
+  {
+   "name": "Johanna Lopez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-043"
+  },
+  {
+   "name": "Judson Sapp",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-020"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-26",
+   "chamber": "lower",
+   "motion": "House Criminal Justice Subcommittee",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flhouse.gov/Sections/Committees/billvote.aspx?VoteId=73553&IsPCB=1&BillId=81058"
+  },
+  {
+   "date": "2025-04-17",
+   "chamber": "lower",
+   "motion": "House Judiciary Committee",
+   "yes": 19,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flhouse.gov/Sections/Committees/billvote.aspx?VoteId=74782&IsPCB=0&BillId=81058"
+  },
+  {
+   "date": "2025-04-24",
+   "chamber": "lower",
+   "motion": "House: Third Reading RCS#239",
+   "yes": 114,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2025/491/Vote/HouseVote_h00491c1239.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 541,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2025/491/BillText/c1/PDF",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-06-16"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/H0491/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

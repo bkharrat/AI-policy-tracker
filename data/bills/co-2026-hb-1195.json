@@ -1,0 +1,463 @@
+{
+ "id": "co-2026-hb-1195",
+ "jurisdiction": {
+  "code": "CO",
+  "name": "Colorado",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1195",
+ "title": "Psychotherapy Artificial Intelligence Restrictions",
+ "summary": {
+  "text": "Concerning restrictions on the use of artificial intelligence relating to psychotherapy services.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title; no text available yet",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-11"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-11"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-29"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-12"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-06-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-11",
+  "last_action": "2026-06-03",
+  "enacted": "2026-06-03",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Governor Signed",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Javier Mabrey",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-001"
+  },
+  {
+   "name": "Gretchen Rydin",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Judith Amabile",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Kyle Mullica",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-024"
+  },
+  {
+   "name": "Jennifer Bacon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Andrew Boesenecker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-053"
+  },
+  {
+   "name": "Brandi Bradley",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Kyle Brown",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Sean Camacho",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Chad Clifford",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Monica Duran",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Regina English",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Lisa Feret",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Ava Flanell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Lorena Garcia",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Eliza Hamrick",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Jamie Jackson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041"
+  },
+  {
+   "name": "Junie Joseph",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Sheila Lieder",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Mandy Lindsay",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Meghan Lukens",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Tisha Mauro",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046"
+  },
+  {
+   "name": "Julie McCluskie",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Karen McCormick",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Kenny Nguyen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Amy Paschal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Emily Sirota",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Lesley Smith",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-049"
+  },
+  {
+   "name": "Katie Stewart",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-059"
+  },
+  {
+   "name": "Rebekah Stewart",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Tammy Story",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Brianna Titone",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Elizabeth Velasco",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Yara Zokaie",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Adrienne Benavidez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-021"
+  },
+  {
+   "name": "James Coleman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-033"
+  },
+  {
+   "name": "Lisa Cutter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Tony Exum",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Julie Gonzales",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-034"
+  },
+  {
+   "name": "Nick Hinrichsen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Iman Jodeh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-029"
+  },
+  {
+   "name": "Cathy Kipp",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Chris Kolker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Janice Marchman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Robert Rodriguez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-032"
+  },
+  {
+   "name": "Katie Wallace",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-017"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-04",
+   "chamber": "lower",
+   "motion": "House Health &amp; Human Services: Refer House Bill 26-1195, as amended, to the Committee of the Whole.",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/29583/votes/42805"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "lower",
+   "motion": "House Health &amp; Human Services: Adopt amendment L.001 (Attachment G).",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/29583/votes/44217"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "lower",
+   "motion": "House Health &amp; Human Services: Adopt amendment L.002 (Attachment H).",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/29583/votes/44218"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "lower",
+   "motion": "House Health &amp; Human Services: Adopt amendment L.003 (Attachment I).",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/29583/votes/44219"
+  },
+  {
+   "date": "2026-04-16",
+   "chamber": "lower",
+   "motion": "House: Third Reading Bill",
+   "yes": 62,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/bill_votes/29213"
+  },
+  {
+   "date": "2026-05-06",
+   "chamber": "upper",
+   "motion": "Senate Health &amp; Human Services: Refer House Bill 26-1195, as amended, to the Committee of the Whole.",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/30803/votes/45336"
+  },
+  {
+   "date": "2026-05-06",
+   "chamber": "upper",
+   "motion": "Senate Health &amp; Human Services: Adopt amendment L.011 (Attachment B).",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/30803/votes/45404"
+  },
+  {
+   "date": "2026-05-06",
+   "chamber": "upper",
+   "motion": "Senate Health &amp; Human Services: Adopt amendment L.012 (Attachment C).",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/30803/votes/45405"
+  },
+  {
+   "date": "2026-05-06",
+   "chamber": "upper",
+   "motion": "Senate Health &amp; Human Services: Adopt amendment L.013 (Attachment D).",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/committee_meeting_hearing_items/30803/votes/45406"
+  },
+  {
+   "date": "2026-05-11",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading Bill",
+   "yes": 33,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/bill_votes/29843"
+  },
+  {
+   "date": "2026-05-12",
+   "chamber": "lower",
+   "motion": "House: Senate Amendments Concur",
+   "yes": 62,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/bill_votes/29912"
+  },
+  {
+   "date": "2026-05-12",
+   "chamber": "lower",
+   "motion": "House: Senate Amendments Repass",
+   "yes": 64,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/bill_votes/29913"
+  }
+ ],
+ "signals": {
+  "days_since_action": 189,
+  "bipartisan_share": 0.043,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leg.colorado.gov/bill_files/117064/download",
+ "has_text": false,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CO/bill/HB1195/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

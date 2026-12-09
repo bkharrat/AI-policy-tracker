@@ -1,0 +1,95 @@
+{
+ "id": "il-2025-hb-3506",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB3506",
+ "title": "ARTIFICIAL INTELLIGENCE SAFETY",
+ "summary": {
+  "text": "Reinserts the provisions of the introduced bill with the following changes. Changes references from \"developer\" to \"large developer\". Provides that a large developer that has one or more employees in the State shall not make, adopt, or enforce any rule, regulation, or policy preventing an employee from disclosing information to a government or law enforcement agency or any supervisor, principal officer, or board member related to an activity, policy, or practice of the large developer, where the employee has a good faith belief that the activity, policy, or practice of the large developer poses critical risk. Sets forth provisions concerning enforcement of whistleblower protections and civil damages for employees. Makes changes in definitions. Makes other changes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models",
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-07",
+  "last_action": "2026-01-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Added Co-Sponsor Rep. Matt Hanson",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Daniel Didech",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-059"
+  },
+  {
+   "name": "Matt Hanson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-083"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-20",
+   "chamber": "lower",
+   "motion": "House Cybersecurity, Data Analytics, &amp; IT Committee",
+   "yes": 7,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB3506_42852.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 322,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201979&DocName=10400HB3506&DocNum=3506&DocTypeID=HB&LegID=162191&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB3506/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

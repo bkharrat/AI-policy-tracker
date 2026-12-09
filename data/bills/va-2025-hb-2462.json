@@ -1,0 +1,159 @@
+{
+ "id": "va-2025-hb-2462",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB2462",
+ "title": "Unauthorized use of name, portrait, etc.; digital replica, civil liability, statute of limitations.",
+ "summary": {
+  "text": "Unauthorized use of name, portrait, voice, likeness, or picture of any person; digital replica; civil liability; statute of limitations. Expands the existing ability for any person to maintain a suit in equity, including the accompanying remedies available, for the unauthorized use of his name, portrait, or picture for advertising purposes or for the purposes of trade to include the unauthorized use of his voice or likeness. The bill also creates civil liability for a person who produces, distributes, or makes available the digital replica, defined in the bill, of a person's voice or likeness in an expressive audiovisual work or sound recording without prior written consent, with exceptions enumerated in the bill. The bill also extends the current statute of limitations for such civil suits from 20 years to 100 years after the death of such person.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-01-30"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-08",
+  "last_action": "2025-02-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Failed to Pass from conference",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jackie Glass",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-089"
+  },
+  {
+   "name": "Nadarius Clark",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-079"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-27",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends reporting with substitute (7-Y 3-N)",
+   "yes": 7,
+   "no": 3,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2462/20251/H21001V2511170"
+  },
+  {
+   "date": "2025-01-27",
+   "chamber": "lower",
+   "motion": "Reported from Communications, Technology and Innovation with substitute (12-Y 10-N)",
+   "yes": 12,
+   "no": 10,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2462/20251/H21V2511184"
+  },
+  {
+   "date": "2025-01-31",
+   "chamber": "lower",
+   "motion": "Read third time and passed House (55-Y 41-N)",
+   "yes": 55,
+   "no": 41,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2462/20251/2518334"
+  },
+  {
+   "date": "2025-02-17",
+   "chamber": "upper",
+   "motion": "Reported from Courts of Justice with substitute (10-Y 5-N)",
+   "yes": 10,
+   "no": 5,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2462/20251/S13V1899"
+  },
+  {
+   "date": "2025-02-18",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed (on 2nd reading) (39-Y 0-N)",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2462/20251/SV634"
+  },
+  {
+   "date": "2025-02-19",
+   "chamber": "upper",
+   "motion": "Passed Senate with substitute (22-Y 17-N)",
+   "yes": 22,
+   "no": 17,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2462/20251/SV732"
+  },
+  {
+   "date": "2025-02-20",
+   "chamber": "lower",
+   "motion": "Senate substitute rejected by House (1-Y 97-N)",
+   "yes": 1,
+   "no": 97,
+   "result": "fail",
+   "url": "https://lis.virginia.gov/vote-details/HB2462/20251/2519052"
+  },
+  {
+   "date": "2025-02-20",
+   "chamber": "upper",
+   "motion": "Senate insisted on substitute (39-Y 0-N)",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2462/20251/SV879"
+  }
+ ],
+ "signals": {
+  "days_since_action": 655,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20251/HB2462/text/HB2462S1",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB2462/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,110 @@
+{
+ "id": "va-2026-hb-713",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB713",
+ "title": "Fostering Access, Innovation, and Responsibility in Artificial Intelligence Act; established.",
+ "summary": {
+  "text": "Fostering Access, Innovation, and Responsibility in Artificial Intelligence Act established. Establishes the Fostering Access, Innovation, and Responsibility in Artificial Intelligence Act (FAIR AI Act) that requires a developer of a base artificial intelligence model, as defined in the bill, to clearly and conspicuously disclose, in a manner that is appropriate for the medium of the content and is easily accessible to the user of such model, in the terms of service governing the use of such model, certain elements related to the artificial intelligence system. The bill creates the FAIR AI Enforcement Fund for the purpose of supporting agency enforcement of artificial intelligence system misuse, bias, and workforce disruption. Finally, the bill limits the defenses available in any criminal or civil action against a defendant that is alleged to have developed, modified, or deployed an artificial intelligence system that caused harm to a plaintiff. The bill has a delayed effective date of July 1, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-02-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left in Committee Appropriations",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Joshua Thomas",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Michelle Maldonado",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-09",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends reporting with amendment(s) (6-Y 2-N 1-A)",
+   "yes": 6,
+   "no": 2,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB713/20261/H21001V2612245"
+  },
+  {
+   "date": "2026-02-09",
+   "chamber": "lower",
+   "motion": "Reported from Communications, Technology and Innovation with amendment(s) and referred to Appropriations (14-Y 7-N 1-A)",
+   "yes": 14,
+   "no": 7,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB713/20261/H21V2612285"
+  },
+  {
+   "date": "2026-02-11",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends laying on the table (5-Y 0-N)",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB713/20261/H02004V2612849"
+  }
+ ],
+ "signals": {
+  "days_since_action": 294,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB713/text/HB713",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB713/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

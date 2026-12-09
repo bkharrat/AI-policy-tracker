@@ -1,0 +1,312 @@
+{
+ "id": "wa-2025-hb-2225",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB2225",
+ "title": "Revised for 1st substitute: Regulating artificial intelligence companion chatbots.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-17"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-12"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-31",
+  "last_action": "2026-03-24",
+  "enacted": "2026-03-24",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date 1/1/2027.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Lisa Callan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-005B"
+  },
+  {
+   "name": "Brianna Thomas",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034A"
+  },
+  {
+   "name": "Cindy Ryu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032A"
+  },
+  {
+   "name": "Lisa Parshley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022B"
+  },
+  {
+   "name": "Tarra Simmons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023A"
+  },
+  {
+   "name": "Mari Leavitt",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028A"
+  },
+  {
+   "name": "Liz Berry",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036B"
+  },
+  {
+   "name": "Julia Reed",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036A"
+  },
+  {
+   "name": "Julio Cortes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038A"
+  },
+  {
+   "name": "Sharlett Mena",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-029B"
+  },
+  {
+   "name": "Alicia Rule",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042A"
+  },
+  {
+   "name": "Chris Stearns",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047B"
+  },
+  {
+   "name": "Janice Zahn",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041A"
+  },
+  {
+   "name": "Carolyn Eslick",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-039B"
+  },
+  {
+   "name": "Chipalo Street",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-037B"
+  },
+  {
+   "name": "Sharon Wylie",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-049A"
+  },
+  {
+   "name": "Davina Duerr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-001A"
+  },
+  {
+   "name": "Shelley Kloba",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-001B"
+  },
+  {
+   "name": "Shaun Scott",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-043B"
+  },
+  {
+   "name": "Dave Paul",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010B"
+  },
+  {
+   "name": "Mia Gregerson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033B"
+  },
+  {
+   "name": "Timm Ormsby",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003B"
+  },
+  {
+   "name": "Roger Goodman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045A"
+  },
+  {
+   "name": "Kristine Reeves",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030B"
+  },
+  {
+   "name": "Clyde Shavers",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010A"
+  },
+  {
+   "name": "My-Linh Thai",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041B"
+  },
+  {
+   "name": "Nicole Macri",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-043A"
+  },
+  {
+   "name": "Mary Fosse",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038B"
+  },
+  {
+   "name": "Natasha Hill",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003A"
+  },
+  {
+   "name": "Gerry Pollet",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046A"
+  },
+  {
+   "name": "Osman Salahuddin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-048A"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-23",
+   "chamber": "lower",
+   "motion": "House Committee on Technology, Economic Development, & Veterans: 1st substitute bill be substituted, do pass",
+   "yes": 7,
+   "no": 2,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=135442&actionText=TEDV%20-%20Majority%3B%201st%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=33673&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-02-17",
+   "chamber": "lower",
+   "motion": "House 3rd Reading & Final Passage",
+   "yes": 69,
+   "no": 28,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=135442&chamber=House&actionHistoryDate=02-17-2026&indexOnDayByChamber=1&billNumber=2225&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-02-20",
+   "chamber": "upper",
+   "motion": "Senate Committee on Environment, Energy & Technology: do pass",
+   "yes": 7,
+   "no": 2,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=135442&actionText=ENET%20-%20Majority%3B%20do%20pass.&mId=33995&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-03-06",
+   "chamber": "upper",
+   "motion": "Senate 3rd Reading & Final Passage as Amended by the Senate",
+   "yes": 43,
+   "no": 5,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=135442&chamber=Senate&actionHistoryDate=03-06-2026&indexOnDayByChamber=1&billNumber=2225&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-03-11",
+   "chamber": "lower",
+   "motion": "House Final Passage as Amended by the Senate",
+   "yes": 74,
+   "no": 21,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=135442&chamber=House&actionHistoryDate=03-11-2026&indexOnDayByChamber=1&billNumber=2225&isInit=False&biennium=2025-26"
+  }
+ ],
+ "signals": {
+  "days_since_action": 260,
+  "bipartisan_share": 0.032,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/2225-S.SL.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/HB2225/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

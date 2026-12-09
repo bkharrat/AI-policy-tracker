@@ -1,0 +1,112 @@
+{
+ "id": "ny-2025-a-07172",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A07172",
+ "title": "Requires the division of criminal justice services to promulgate a written protocol for the regulation of the use of artificial intelligence and facial recognition technology in criminal investigations.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-06-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-21",
+  "last_action": "2026-06-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "ordered to third reading rules cal.396",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Rodneyse Bichotte Hermelyn",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-042"
+  },
+  {
+   "name": "Yudelka Tapia",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-086"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-13",
+   "chamber": "lower",
+   "motion": "Assembly Codes Committee: Favorable refer to committee Ways and Means",
+   "yes": 14,
+   "no": 4,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A07172&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  },
+  {
+   "date": "2026-06-03",
+   "chamber": "lower",
+   "motion": "Assembly Rules Committee: Favorable",
+   "yes": 20,
+   "no": 9,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A07172&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC3"
+  },
+  {
+   "date": "2026-06-03",
+   "chamber": "lower",
+   "motion": "Assembly Ways And Means Committee: Favorable refer to committee Rules",
+   "yes": 22,
+   "no": 10,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A07172&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC2"
+  }
+ ],
+ "signals": {
+  "days_since_action": 189,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A07172&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A07172B",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A07172/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

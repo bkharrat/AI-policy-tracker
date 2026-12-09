@@ -1,0 +1,82 @@
+{
+ "id": "ny-2025-a-09253",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A09253",
+ "title": "Requires policing agencies to conduct an inventory of, and develop a publicly-available policy for, any artificial intelligence used to aid criminal investigations.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-11-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-11-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-11-21",
+  "last_action": "2026-03-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "print number 9253a",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Linda Rosenthal",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-067"
+  },
+  {
+   "name": "Karines Reyes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-087"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 267,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A09253&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A09253A",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A09253/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

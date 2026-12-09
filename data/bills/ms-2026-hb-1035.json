@@ -1,0 +1,104 @@
+{
+ "id": "ms-2026-hb-1035",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1035",
+ "title": "MS Future Innovators Act; enact to require high school computer science or CTE with embedded computer science course.",
+ "summary": {
+  "text": "An Act To Create The Mississippi Future Innovators Act; To Create New Section 37-13-215, Mississippi Code Of 1972, To Provide That, Beginning With The Entering Ninth-grade Class Of 2029-2030, A Public High School Student Shall, Before Graduation, Be Required To Earn One Unit Of Credit In A High School Computer Science Course, Or One Unit Of Credit In An Industry-aligned Career And Technical Education (cte) With Embedded Computer Science Course; To Provide The State Graduation Requirements That May Be Satisfied By Either Of These Courses; To Require That Such Courses Include Instruction On The Fundamental Concepts Of Emerging Computer Science Technologies, Such As Artificial Intelligence; To Amend Section 37-13-205, Mississippi Code Of 1972, To Define \"career And Technical Education With Embedded Computer Science Course\" For Purposes Of The Mississippi Computer Science And Cyber Education Equality Act; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-16"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-11"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-16",
+  "last_action": "2026-03-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died In Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Kevin Felsher",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-117"
+  },
+  {
+   "name": "Fabian Nelson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-066"
+  },
+  {
+   "name": "Omeria Scott",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-080"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-11",
+   "chamber": "lower",
+   "motion": "House Passed",
+   "yes": 120,
+   "no": 0,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2026/pdf/votes/house/0370016.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 281,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1000-1099/HB1035PS.htm",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-03"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/HB1035/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

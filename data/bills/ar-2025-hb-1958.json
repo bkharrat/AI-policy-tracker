@@ -1,0 +1,120 @@
+{
+ "id": "ar-2025-hb-1958",
+ "jurisdiction": {
+  "code": "AR",
+  "name": "Arkansas",
+  "level": "state"
+ },
+ "session": "95th General Assembly (2025 Regular)",
+ "identifier": "HB1958",
+ "title": "To Require Public Entities To Create A Policy Concerning The Authorized Use Of Artificial Intelligence.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-04-01"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-01"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-07"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-15"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-04-01",
+  "last_action": "2025-04-17",
+  "enacted": "2025-04-17",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Notification that HB1958 is now Act 848",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Stephen Meeks",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-042"
+  },
+  {
+   "name": "Jane English",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-013"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-07",
+   "chamber": "lower",
+   "motion": "Third Reading",
+   "yes": 93,
+   "no": 0,
+   "result": "pass",
+   "url": "https://arkleg.state.ar.us/Bills/Votes?id=HB1958&rcs=983&chamber=House&ddBienniumSession=2025%2F2025R"
+  },
+  {
+   "date": "2025-04-10",
+   "chamber": "upper",
+   "motion": "Third Reading",
+   "yes": 35,
+   "no": 0,
+   "result": "pass",
+   "url": "https://arkleg.state.ar.us/Bills/Votes?id=HB1958&rcs=1169&chamber=Senate&ddBienniumSession=2025%2F2025R"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "lower",
+   "motion": "Senate amendment # 1 read and concurred in.",
+   "yes": 99,
+   "no": 0,
+   "result": "pass",
+   "url": "https://arkleg.state.ar.us/Bills/Votes?id=HB1958&rcs=1229&chamber=House&ddBienniumSession=2025%2F2025R"
+  }
+ ],
+ "signals": {
+  "days_since_action": 601,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2F&file=848.pdf&ddBienniumSession=2025%2F2025R",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AR/bill/HB1958/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

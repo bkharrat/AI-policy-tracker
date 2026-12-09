@@ -1,0 +1,112 @@
+{
+ "id": "wa-2025-hb-1566",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB1566",
+ "title": "Making improvements to transparency and accountability in the prior authorization determination process.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-24",
+  "last_action": "2026-01-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "By resolution, reintroduced and retained in present status.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Alicia Rule",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-042A"
+  },
+  {
+   "name": "Matt Marshall",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-002B"
+  },
+  {
+   "name": "Clyde Shavers",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010A"
+  },
+  {
+   "name": "Gerry Pollet",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046A"
+  },
+  {
+   "name": "Shelley Kloba",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-001B"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-19",
+   "chamber": "lower",
+   "motion": "House Committee on Health Care & Wellness: 1st substitute bill be substituted, do pass",
+   "yes": 17,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=133153&actionText=HCW%20-%20Majority%3B%201st%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=32811&isInit=False&biennium=2025-26"
+  }
+ ],
+ "signals": {
+  "days_since_action": 331,
+  "bipartisan_share": 0.2,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/1566-S.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/HB1566/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,97 @@
+{
+ "id": "in-2026-hb-1201",
+ "jurisdiction": {
+  "code": "IN",
+  "name": "Indiana",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1201",
+ "title": "Various mental health and insurance matters.",
+ "summary": {
+  "text": "Various mental health and insurance matters. Prohibits the use of an artificial intelligence system to impersonate or act as a substitute for a licensed mental health professional. Requires the department of insurance to contract with an objective third party to verify that health carriers are in compliance with network adequacy standards. Sets forth notice requirements for an amendment to a health provider contract. Prohibits the use of downcoding in a specified manner. Requires an insurer and a health maintenance organization to reimburse providers of mental illness or substance abuse services at rates that are at least as favorable relative to Medicare rates as reimbursement rates are for providers of medical or surgical services relative to Medicare rates. Prohibits an insurer and a health maintenance organization from retroactively auditing a paid claim or seeking recoupment or a refund of a paid claim after a certain time frame. Sets forth a limitation on the amount that an insured or enrollee may be charged for receiving mental and behavioral care services from an out of network provider under certain circumstances.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-05",
+  "last_action": "2026-01-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Representative Goss-Reaves added as coauthor",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Elizabeth Rowray",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-035"
+  },
+  {
+   "name": "Becky Cash",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Cindy Ledbetter",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-075"
+  },
+  {
+   "name": "Lori Goss-Reaves",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-031"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 321,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1201/HB1201.01.INTR.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IN/bill/HB1201/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

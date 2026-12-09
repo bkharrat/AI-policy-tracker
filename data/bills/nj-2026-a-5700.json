@@ -1,0 +1,82 @@
+{
+ "id": "nj-2026-a-5700",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A5700",
+ "title": "Establishes Youth Well-Being and Digital Accountability Act and Fund; creates independent authority to administer funds from social media settlements once threshold is met.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "government-use",
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-10-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-10-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-10-19",
+  "last_action": "2026-10-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, Referred to Assembly Children, Families and Food Security Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Andrea Katz",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-008"
+  },
+  {
+   "name": "Margie Donlon",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 51,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.172
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A6000/5700_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5700/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

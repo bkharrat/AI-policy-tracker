@@ -1,0 +1,89 @@
+{
+ "id": "ny-2025-s-10025",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S10025",
+ "title": "Requires state-level public employers that intend to begin any procurement process or plan to acquire or deploy any new application or technology that utilizes an artificial intelligence model or artificial intelligence system to notify any duly recognized and certified employee representative of such intention no less than twelve months before commencing such process.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-04-23"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-23",
+  "last_action": "2026-05-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "REPORTED AND COMMITTED TO INTERNET AND TECHNOLOGY",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Michelle Hinchey",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-041"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-18",
+   "chamber": "upper",
+   "motion": "Senate Civil Service And Pensions Committee Vote",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S10025#SC1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 205,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S10025&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S10025",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S10025/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

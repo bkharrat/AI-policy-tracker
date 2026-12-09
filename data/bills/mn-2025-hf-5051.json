@@ -1,0 +1,82 @@
+{
+ "id": "mn-2025-hf-5051",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "HF5051",
+ "title": "Disclosures when selling or distributing programs with artificial intelligence required.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-04-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-22",
+  "last_action": "2026-04-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Author added Hollins",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "David Gottfried",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-040B"
+  },
+  {
+   "name": "Athena Hollins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-066B"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 230,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/5051/versions/0/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/HF5051/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

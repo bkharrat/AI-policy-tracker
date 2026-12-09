@@ -1,0 +1,181 @@
+{
+ "id": "sd-2026-hb-1125",
+ "jurisdiction": {
+  "code": "SD",
+  "name": "South Dakota",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1125",
+ "title": "Create a taskforce to study the impact of artificial intelligence systems on the state.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-26",
+  "last_action": "2026-02-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House of Representatives Do Pass Amended, Failed, YEAS 26, NAYS 43. H.J. 225",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Taffy Howard",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-034"
+  },
+  {
+   "name": "Terri Jorgenson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-029"
+  },
+  {
+   "name": "Bobbi Andera",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Heather Baxter",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Greg Blanc",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-035"
+  },
+  {
+   "name": "Josephine Garcia",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Timothy Goodwin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Travis Ismay",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Phil Jensen",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Logan Manhart",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-001"
+  },
+  {
+   "name": "Scott Moore",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Lauren Nelson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "Carl Perry",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Tesa Schwans",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Larry Zikmund",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-014"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-02",
+   "chamber": "lower",
+   "motion": "Do Pass Amended",
+   "yes": 7,
+   "no": 5,
+   "result": "pass",
+   "url": "https://sdlegislature.gov/api/Votes/83108"
+  },
+  {
+   "date": "2026-02-04",
+   "chamber": "lower",
+   "motion": "Do Pass Amended",
+   "yes": 26,
+   "no": 43,
+   "result": "fail",
+   "url": "https://sdlegislature.gov/api/Votes/83266"
+  }
+ ],
+ "signals": {
+  "days_since_action": 308,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mylrc.sdlegislature.gov/api/Documents/299949.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/SD/bill/HB1125/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,128 @@
+{
+ "id": "ga-2025-hb-147",
+ "jurisdiction": {
+  "code": "GA",
+  "name": "Georgia",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB147",
+ "title": "Georgia Technology Authority; annual inventory of artificial intelligence usage by state agencies; provide",
+ "summary": {
+  "text": "A BILL to be entitled an Act to amend Chapter 25 of Title 50 of the Official Code of Georgia Annotated, relating to the Georgia Technology Authority, so as to provide for an annual inventory of artificial intelligence usage by state agencies; to provide for annual reports of such; to provide for the authority to develop and establish certain policies; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-28"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-28",
+  "last_action": "2026-03-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate Committee Favorably Reported By Substitute",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Brad Thomas",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Todd Jones",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-025"
+  },
+  {
+   "name": "Clint Crowe",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-118"
+  },
+  {
+   "name": "Joseph Gullett",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-019"
+  },
+  {
+   "name": "Rob Clifton",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-131"
+  },
+  {
+   "name": "Don Parsons",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-044"
+  },
+  {
+   "name": "Ed Setzler",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-037"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-20",
+   "chamber": "lower",
+   "motion": "Passage: House Vote #50",
+   "yes": 172,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.ga.gov/legislation/69569#24818"
+  }
+ ],
+ "signals": {
+  "days_since_action": 266,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/246183",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/GA/bill/HB147/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

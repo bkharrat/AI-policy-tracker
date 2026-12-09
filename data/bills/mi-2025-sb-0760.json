@@ -1,0 +1,103 @@
+{
+ "id": "mi-2025-sb-0760",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "SB0760",
+ "title": "Trade: business regulation; availability of companion chatbots to minors; prohibit. Creates new act.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-12-17"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-17",
+  "last_action": "2026-04-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred To Committee On Communications And Technology",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Dayna Polehanki",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-005"
+  },
+  {
+   "name": "Erika Geiss",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-001"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-25",
+   "chamber": "upper",
+   "motion": "Reported Favorably Without Amendment 3/24/2026",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/Senate/htm/2026-SJ-03-25-029.htm"
+  },
+  {
+   "date": "2026-04-29",
+   "chamber": "upper",
+   "motion": "Senate Third Reading: Passed Roll Call # 66",
+   "yes": 20,
+   "no": 17,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/Senate/htm/2026-SJ-04-29-038.htm"
+  }
+ ],
+ "signals": {
+  "days_since_action": 224,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/billengrossed/Senate/htm/2025-SEBS-0760.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/SB0760/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

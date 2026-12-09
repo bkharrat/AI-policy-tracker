@@ -1,0 +1,134 @@
+{
+ "id": "mi-2025-hb-4536",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "HB4536",
+ "title": "Insurance: health insurers; use of artificial intelligence tools to make decisions regarding claims; prohibit. Amends 1956 PA 218 (MCL 500.100 - 500.8302) by adding sec. 3406ss.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-06-03"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-06-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-06-03",
+  "last_action": "2026-03-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Re-referred To Committee On Communications And Technology",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Carrie Rheingans",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-047"
+  },
+  {
+   "name": "Betsy Coffia",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-103"
+  },
+  {
+   "name": "Natalie Price",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Erin Byrnes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Jason Morgan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Dylan Wegela",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Penelope Tsernoglou",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-075"
+  },
+  {
+   "name": "Kelly Breen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Stephanie Young",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Jimmie Wilson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Sharon MacDonell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-056"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 265,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2025-HIB-4536.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/HB4536/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,188 @@
+{
+ "id": "md-2025-hb-525",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB525",
+ "title": "Election Law - Influencing a Voter By Dissemination of a Deepfake - Prohibition",
+ "summary": {
+  "text": "Prohibiting a person from, with fraudulent intent, influencing or attempting to influence a voter's decision whether or not to cast a vote or how to vote on a candidate or ballot issue by disseminating a deepfake; and defining \"deepfake\" as an image, an audio recording, or a video recording that has been intentionally created or manipulated with the use of generative artificial intelligence or other digital technology to create a realistic but false depiction of a person that an ordinary person would conclude is an actual representation.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-22",
+  "last_action": "2025-04-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred Rules",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jessica Feldmark",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-012"
+  },
+  {
+   "name": "Dana Jones",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Anne Kaiser",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Scott Phillips",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Sheila Ruth",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Courtney Watson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Melissa Wells",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Jamila Woods",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Jheanelle Wilkins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Julie Palakovich Carr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Denise Roberts",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Greg Wims",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Eric Ebersole",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Kris Fair",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "Edith Patterson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Caylin Young",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045"
+  },
+  {
+   "name": "Joe Vogel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-03",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 127,
+   "no": 10,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/1154.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 614,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/hb/hb0525t.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB525/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

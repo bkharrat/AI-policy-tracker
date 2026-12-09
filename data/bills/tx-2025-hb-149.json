@@ -1,0 +1,241 @@
+{
+ "id": "tx-2025-hb-149",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB149",
+ "title": "Relating to regulation of the use of artificial intelligence systems in this state; providing civil penalties.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes",
+  "sexual-deepfakes",
+  "government-use",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-14"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-23"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-31"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-14",
+  "last_action": "2025-06-22",
+  "enacted": "2025-06-22",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective on 1/1/26",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Giovanni Capriglione",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-098"
+  },
+  {
+   "name": "Angie Button",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-112"
+  },
+  {
+   "name": "Greg Bonnen",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-024"
+  },
+  {
+   "name": "Angelia Orr",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Salman Bhojani",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-092"
+  },
+  {
+   "name": "Cody Harris",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Suleman Lalani",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-076"
+  },
+  {
+   "name": "John Lujan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-118"
+  },
+  {
+   "name": "William Metcalf",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Mihaela Plesa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Charles Schwertner",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-005"
+  },
+  {
+   "name": "Royce West",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-023"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-22",
+   "chamber": "lower",
+   "motion": "RV#321",
+   "yes": 147,
+   "no": 0,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB149&RcdVtNo=321&Ch=H&Dt=04/22/2025"
+  },
+  {
+   "date": "2025-04-22",
+   "chamber": "lower",
+   "motion": "Statement(s) of vote recorded in Journal RV#322",
+   "yes": 137,
+   "no": 10,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB149&RcdVtNo=322&Ch=H&Dt=04/22/2025"
+  },
+  {
+   "date": "2025-04-23",
+   "chamber": "lower",
+   "motion": "RV#375",
+   "yes": 147,
+   "no": 0,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB149&RcdVtNo=375&Ch=H&Dt=04/23/2025"
+  },
+  {
+   "date": "2025-04-23",
+   "chamber": "lower",
+   "motion": "Statement(s) of vote recorded in Journal RV#376",
+   "yes": 146,
+   "no": 3,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB149&RcdVtNo=376&Ch=H&Dt=04/23/2025"
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "upper",
+   "motion": "Three day rule suspended",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-23-F.PDF#page=13"
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "upper",
+   "motion": "Read 3rd time",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-23-F.PDF#page=13"
+  },
+  {
+   "date": "2025-05-30",
+   "chamber": "lower",
+   "motion": "House concurs in Senate amendment(s) RV#4059",
+   "yes": 121,
+   "no": 17,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB149&RcdVtNo=4059&Ch=H&Dt=05/30/2025"
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "upper",
+   "motion": "Three day rule suspended",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-23-F.PDF#page=13"
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "upper",
+   "motion": "Read 3rd time",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-23-F.PDF#page=13"
+  }
+ ],
+ "signals": {
+  "days_since_action": 535,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB149/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

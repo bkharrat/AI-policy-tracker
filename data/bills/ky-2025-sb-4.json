@@ -1,0 +1,121 @@
+{
+ "id": "ky-2025-sb-4",
+ "jurisdiction": {
+  "code": "KY",
+  "name": "Kentucky",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB4",
+ "title": "AN ACT relating to protection of information and declaring an emergency.",
+ "summary": {
+  "text": "Amend KRS 42.722 to define terms relating to artificial intelligence; amend KRS 42.726 to require the Commonwealth Office of Technology to establish and implement policy standards for the use of artificial intelligence; create a new section of KRS 42.720 to 42.742 to create the Artificial Intelligence Governance Committee; task the committee with the establishment of responsible, ethical, and transparent procedures for the allowable use, development, and approval of artificial intelligence for any department, program, cabinet, agency, and administrative body that uses and accesses the Commonwealth's information technology and technology infrastructure; require public disclosure of any use of artificial intelligence; provide employee education and training; prioritize personal privacy and protection of the data of individuals and businesses; require the Commonwealth Office of Technology to promulgate administrative regulations; amend KRS 117.001 to define \"electioneering communication,\" \"information content provider,\" \"interactive computer service,\" \"sponsor,\" and \"synthetic media\"; create a new section of KRS Chapter 117 to establish a cause of action for the use of synthetic media in an electioneering communication; establish an affirmative defense that the electioneering communication includes a conspicuous disclosure; provide that the sponsor of the electioneering communication may be held liable, but the medium and its advertising sales representative are not liable, except in certain circumstances; EMERGENCY.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "employment",
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-04"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-13"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-03-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-18",
+  "last_action": "2025-03-24",
+  "enacted": "2025-03-24",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "signed by Governor (Acts Ch. 66)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Amanda Mays Bledsoe",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-012"
+  },
+  {
+   "name": "Brandon Storm",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-021"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-28",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading RSN# 3413",
+   "yes": 30,
+   "no": 3,
+   "result": "pass",
+   "url": "https://apps.legislature.ky.gov/record/25RS/sb4/vote_history.pdf"
+  },
+  {
+   "date": "2025-03-13",
+   "chamber": "lower",
+   "motion": "House: Third Reading RCS# 236",
+   "yes": 86,
+   "no": 10,
+   "result": "pass",
+   "url": "https://apps.legislature.ky.gov/record/25RS/sb4/vote_history.pdf"
+  },
+  {
+   "date": "2025-03-13",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading RSN# 3513",
+   "yes": 33,
+   "no": 4,
+   "result": "pass",
+   "url": "https://apps.legislature.ky.gov/record/25RS/sb4/vote_history.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 625,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://apps.legislature.ky.gov/law/acts/25RS/documents/0066.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/KY/bill/SB4/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

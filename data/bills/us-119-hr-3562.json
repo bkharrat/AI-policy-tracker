@@ -1,0 +1,560 @@
+{
+ "id": "us-119-hr-3562",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 3562",
+ "title": "DEFIANCE Act of 2025",
+ "summary": {
+  "text": "Disrupt Explicit Forged Images And Non-Consensual Edits Act of 2025 or the DEFIANCE Act of 2025   This bill expands civil remedies for the nonconsensual disclosure of intimate images (i.e., nonconsensual pornography). The bill also establishes a new federal civil action for nonconsensual conduct involving intimate digital forgeries (i.e.,&nbsp;deepfakes).&nbsp;The term  intimate digital forgery  means any intimate visual depiction of an identifiable individual created using software, machine learning, artificial intelligence, or other computer-generated or technological means that looks authentic.  With respect to the nonconsensual disclosure of intimate images, current law allows an identifiable individual to recover civil remedies, including litigation costs, damages, and injunctive relief. This bill increases the available damages by allowing the individual to recover punitive damages and by including, as part of actual damages, profits of the defendant that are attributable to the conduct at issue.  The bill also allows an identifiable individual who is the subject of an intimate digital forgery to file a federal civil action against anyone who knowingly discloses, produces&nbsp;or possesses with intent to disclose, or solicits and receives the intimate digital forgery without the individual's consent. Under the bill, the identifiable individual may recover the same expanded civil remedies that are available for the nonconsensual disclosure of intimate images.  Finally, the bill establishes a 10-year statute of limitations for filing civil actions involving nonconsensual intimate digital forgeries or nonconsensual disclosure of intimate images. The statute begins to run when the individual discovers the violation or turns 18, whichever is later.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/3562/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-05-21"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-05-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-21",
+  "last_action": "2025-05-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on the Judiciary.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Ocasio-Cortez, Alexandria [D-NY-14]",
+   "party": "D",
+   "role": "primary",
+   "district": "14"
+  },
+  {
+   "name": "Rep. Lee, Laurel M. [R-FL-15]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Cammack, Kat [R-FL-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Deluzio, Christopher R. [D-PA-17]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Dingell, Debbie [D-MI-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Lawler, Michael [R-NY-17]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Lieu, Ted [D-CA-36]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "36"
+  },
+  {
+   "name": "Rep. Mace, Nancy [R-SC-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Miller, Max L. [R-OH-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Raskin, Jamie [D-MD-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Pettersen, Brittany [D-CO-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Van Drew, Jefferson [R-NJ-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Velázquez, Nydia M. [D-NY-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Tenney, Claudia [R-NY-24]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "24"
+  },
+  {
+   "name": "Rep. Crockett, Jasmine [D-TX-30]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "30"
+  },
+  {
+   "name": "Rep. Malliotakis, Nicole [R-NY-11]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Gottheimer, Josh [D-NJ-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Edwards, Chuck [R-NC-11]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Correa, J. Luis [D-CA-46]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "46"
+  },
+  {
+   "name": "Rep. Carey, Mike [R-OH-15]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Harder, Josh [D-CA-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Gooden, Lance [R-TX-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Grijalva, Adelita S. [D-AZ-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Luna, Anna Paulina [R-FL-13]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Ansari, Yassamin [D-AZ-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Kean, Thomas H. [R-NJ-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Tlaib, Rashida [D-MI-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Evans, Dwight [D-PA-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. McBride, Sarah [D-DE-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DE"
+  },
+  {
+   "name": "Rep. Moran, Nathaniel [R-TX-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Moskowitz, Jared [D-FL-23]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "23"
+  },
+  {
+   "name": "Rep. Houchin, Erin [R-IN-9]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Landsman, Greg [D-OH-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Bost, Mike [R-IL-12]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DC"
+  },
+  {
+   "name": "Rep. De La Cruz, Monica [R-TX-15]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Costa, Jim [D-CA-21]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "21"
+  },
+  {
+   "name": "Rep. Letlow, Julia [R-LA-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Khanna, Ro [D-CA-17]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Timmons, William R. [R-SC-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Auchincloss, Jake [D-MA-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Buchanan, Vern [R-FL-16]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "16"
+  },
+  {
+   "name": "Rep. Davis, Donald G. [D-NC-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Miller-Meeks, Mariannette [R-IA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Watson Coleman, Bonnie [D-NJ-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Wagner, Ann [R-MO-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Titus, Dina [D-NV-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Bresnahan, Robert P. [R-PA-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Panetta, Jimmy [D-CA-19]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "19"
+  },
+  {
+   "name": "Rep. LaLota, Nick [R-NY-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Foushee, Valerie P. [D-NC-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Steube, W. Gregory [R-FL-17]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Dean, Madeleine [D-PA-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Garbarino, Andrew R. [R-NY-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Suozzi, Thomas R. [D-NY-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Moore, Blake D. [R-UT-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Ross, Deborah K. [D-NC-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Salazar, Maria Elvira [R-FL-27]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "27"
+  },
+  {
+   "name": "Rep. Meng, Grace [D-NY-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Fuller, Clay [R-GA-14]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. McGarvey, Morgan [D-KY-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Baird, James R. [R-IN-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Omar, Ilhan [D-MN-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Joyce, David P. [R-OH-14]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. DelBene, Suzan K. [D-WA-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Balint, Becca [D-VT-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "VT"
+  },
+  {
+   "name": "Rep. Turner, Michael R. [R-OH-10]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Miller, Carol D. [R-WV-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Subramanyam, Suhas [D-VA-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Sykes, Emilia Strong [D-OH-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Moolenaar, John R. [R-MI-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Elfreth, Sarah [D-MD-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Carter, Earl L. \"Buddy\" [R-GA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Wilson, Joe [R-SC-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Dexter, Maxine [D-OR-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Fry, Russell [R-SC-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Soto, Darren [D-FL-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Harshbarger, Diana [R-TN-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Liccardo, Sam T. [D-CA-16]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "16"
+  },
+  {
+   "name": "Rep. Langworthy, Nicholas A. [R-NY-23]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "23"
+  },
+  {
+   "name": "Rep. Neguse, Joe [D-CO-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 567,
+  "bipartisan_share": 0.488,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/3562/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3562",
+   "retrieved_at": "2026-12-09T10:03:35Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:03:35Z"
+}

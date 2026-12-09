@@ -1,0 +1,125 @@
+{
+ "id": "va-2026-hb-669",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB669",
+ "title": "Impersonation of certain licensed professionals by chatbot; definitions, notice, civil liability.",
+ "summary": {
+  "text": "Professions and occupations; impersonation of certain licensed professionals by chatbot; notice; civil liability. Provides that a proprietor that owns, operates, or deploys a chatbot, defined in the bill, shall not permit such chatbot to provide any substantive response, information, or advice, or take any action that, if taken by a natural person, would (i) constitute the unlawful practice of architecture, engineering, surveying, landscape architecture, geology, dentistry, medicine, nursing, optometry, pharmacy, physical therapy, certain mental health professions, psychology, social work, or veterinary medicine; (ii) violate the provisions of law making it unlawful for any person to practice medicine, osteopathic medicine, chiropractic, or podiatry or as a physician assistant in the Commonwealth without a valid unrevoked license or to practice law without being authorized or licensed; or (iii) violate the provisions of law making it unlawful for a teacher to be employed without a license or provisional license or relating to division superintendents, members of a school board or other school officers, or principals or teachers in a public school. The bill allows a person injured by a proprietor who engages in any such conduct to sue therefor no more than two years after the cause of action accrues and recover compensatory damages and reasonable attorney fees and costs. The bill also requires a proprietor operating or deploying a chatbot to provide a clear, conspicuous, and explicit notice to users that they are interacting with a chatbot but specifies that the provisions of such notice shall not be a defense to liability.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-02-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left in Committee Appropriations",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Michelle Maldonado",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Jackie Glass",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-093"
+  },
+  {
+   "name": "Irene Shin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Bonita Anthony",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-09",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends reporting with substitute (9-Y 0-N)",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB669/20261/H21001V2612251"
+  },
+  {
+   "date": "2026-02-09",
+   "chamber": "lower",
+   "motion": "Reported from Communications, Technology and Innovation with substitute and referred to Appropriations (20-Y 1-N 1-A)",
+   "yes": 20,
+   "no": 1,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB669/20261/H21V2612284"
+  },
+  {
+   "date": "2026-02-11",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends laying on the table (5-Y 0-N)",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB669/20261/H02004V2612848"
+  }
+ ],
+ "signals": {
+  "days_since_action": 294,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB669/text/HB669H1",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB669/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

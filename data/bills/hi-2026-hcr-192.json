@@ -1,0 +1,130 @@
+{
+ "id": "hi-2026-hcr-192",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HCR192",
+ "title": "Requesting The Hawaii Civil Rights Commission To Examine The Applicability Of Existing State Anti-discrimination Laws To Algorithmic And Automated Decision Systems.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-09"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-16",
+  "last_action": "2026-04-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to JDC.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Amy Perruso",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Terez Amato",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Della au Belatti",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-026"
+  },
+  {
+   "name": "Tina Grandinetti",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Ikaika Hussey",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-029"
+  },
+  {
+   "name": "Kim Iwamoto",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-025"
+  },
+  {
+   "name": "Matthias Kusch",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-001"
+  },
+  {
+   "name": "Nicole Lowen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-007"
+  },
+  {
+   "name": "Mahina Poepoe",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-013"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 243,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HCR192_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/HCR192/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

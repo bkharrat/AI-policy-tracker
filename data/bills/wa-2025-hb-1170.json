@@ -1,0 +1,207 @@
+{
+ "id": "wa-2025-hb-1170",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB1170",
+ "title": "Informing users when content is developed or modified by artificial intelligence.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-12"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-06",
+  "last_action": "2026-03-24",
+  "enacted": "2026-03-24",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date 2/1/2027.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Clyde Shavers",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-010A"
+  },
+  {
+   "name": "Jamila Taylor",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030A"
+  },
+  {
+   "name": "Cindy Ryu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032A"
+  },
+  {
+   "name": "Alex Ramel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040B"
+  },
+  {
+   "name": "Mary Fosse",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038B"
+  },
+  {
+   "name": "Sharon Wylie",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-049A"
+  },
+  {
+   "name": "Gerry Pollet",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046A"
+  },
+  {
+   "name": "Timm Ormsby",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003B"
+  },
+  {
+   "name": "Natasha Hill",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003A"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-28",
+   "chamber": "lower",
+   "motion": "House Committee on Technology, Economic Development, & Veterans: 1st substitute bill be substituted, do pass",
+   "yes": 8,
+   "no": 5,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132178&actionText=TEDV%20-%20Majority%3B%201st%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=32578&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-01-16",
+   "chamber": "lower",
+   "motion": "House Committee on Technology, Economic Development, & Veterans: 2nd substitute bill be substituted, do pass",
+   "yes": 7,
+   "no": 4,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132178&actionText=TEDV%20-%20Majority%3B%202nd%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=33629&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-02-02",
+   "chamber": "lower",
+   "motion": "House Committee on Appropriations: do pass 2nd substitute bill proposed by Technology, Economic Development, &amp; Veterans",
+   "yes": 18,
+   "no": 9,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132178&actionText=APP%20-%20Majority%3B%20do%20pass%202nd%20substitute%20bill%20proposed%20by%20Technology%2C%20Economic%20Development%2C%20%26amp%3B%20Veterans.&mId=33"
+  },
+  {
+   "date": "2026-02-13",
+   "chamber": "lower",
+   "motion": "House 3rd Reading & Final Passage",
+   "yes": 56,
+   "no": 37,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=132178&chamber=House&actionHistoryDate=02-13-2026&indexOnDayByChamber=1&billNumber=1170&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-02-24",
+   "chamber": "upper",
+   "motion": "Senate Committee on Environment, Energy & Technology: do pass with amendment(s)",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132178&actionText=ENET%20-%20Majority%3B%20do%20pass%20with%20amendment%28s%29.&mId=34066&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-03-02",
+   "chamber": "upper",
+   "motion": "Senate Committee on Ways & Means: do pass with amendment(s)",
+   "yes": 23,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132178&actionText=WM%20-%20Majority%3B%20do%20pass%20with%20amendment%28s%29.&mId=34076&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "upper",
+   "motion": "Senate 3rd Reading & Final Passage as Amended by the Senate",
+   "yes": 46,
+   "no": 3,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=132178&chamber=Senate&actionHistoryDate=03-04-2026&indexOnDayByChamber=1&billNumber=1170&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-03-11",
+   "chamber": "lower",
+   "motion": "House Final Passage as Amended by the Senate",
+   "yes": 55,
+   "no": 38,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=132178&chamber=House&actionHistoryDate=03-11-2026&indexOnDayByChamber=1&billNumber=1170&isInit=False&biennium=2025-26"
+  }
+ ],
+ "signals": {
+  "days_since_action": 260,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/1170.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/HB1170/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

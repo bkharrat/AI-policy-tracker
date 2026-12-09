@@ -1,0 +1,100 @@
+{
+ "id": "ms-2025-hb-1535",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB1535",
+ "title": "Artificial Intelligence Task Force; create and prescribe responsibilities of.",
+ "summary": {
+  "text": "An Act To Establish The Artificial Intelligence Regulation (air) Task Force; To Provide For The Appointment Of Members Of The Task Force, Including Ex-officio Members; To Specify The Task Force's Purpose And Duties As A Regulatory Sandbox; To Direct The Task Force To Study And Evaluate Artificial Intelligence Applications, Risks And Policy Recommendations; To Require That The Task Force Will Report Its Findings And Any Recommendations To The Legislature Annually By December 1; To Authorize Fund And Support For The Task Force's Work; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-01-30"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-20",
+  "last_action": "2025-03-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died On Calendar",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jill Ford",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-073"
+  },
+  {
+   "name": "Zakiya Summers",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-068"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-30",
+   "chamber": "lower",
+   "motion": "House Passed",
+   "yes": 118,
+   "no": 0,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2025/pdf/votes/house/0240005.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 637,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2025/html/HB/1500-1599/HB1535PS.htm",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-03-12"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/HB1535/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

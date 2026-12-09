@@ -1,0 +1,157 @@
+{
+ "id": "il-2025-hb-4705",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB4705",
+ "title": "ARTIFICIAL INTELLIGENCE SAFETY",
+ "summary": {
+  "text": "Creates the Artificial Intelligence Public Safety and Child Protection Transparency Act. Provides that a frontier artificial intelligence model developer or large chatbot provider shall write, implement, comply with, and clearly and conspicuously publish on its website a public safety and child protection plan. Provides that the Attorney General shall establish a mechanism to be used by a large frontier developer, a large chatbot provider, or a member of the public to report a safety incident related to specified artificial intelligence models or chatbots. Sets forth provisions concerning the protection of whistleblowers; third party audits of large frontier developers; and civil penalties. Provides for rulemaking by the Attorney General. Effective January 1, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models",
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-29",
+  "last_action": "2026-05-08",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Added Co-Sponsor Rep. Katie Stuart",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Daniel Didech",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-059"
+  },
+  {
+   "name": "Kimberly Du Buclet",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Rita Mayfield",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Justin Cochran",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-055"
+  },
+  {
+   "name": "Mary Canty",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Nabeela Syed",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-051"
+  },
+  {
+   "name": "Dave Vella",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-068"
+  },
+  {
+   "name": "Suzanne Ness",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Maura Hirschauer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-049"
+  },
+  {
+   "name": "Margaret Croke",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Martha Deuter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045"
+  },
+  {
+   "name": "Margaret DeLaRosa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Kambium Buckner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Katie Stuart",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-112"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 215,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207071&DocName=10400HB4705&DocNum=4705&DocTypeID=HB&LegID=165724&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB4705/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

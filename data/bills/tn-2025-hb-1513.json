@@ -1,0 +1,155 @@
+{
+ "id": "tn-2025-hb-1513",
+ "jurisdiction": {
+  "code": "TN",
+  "name": "Tennessee",
+  "level": "state"
+ },
+ "session": "114th General Assembly",
+ "identifier": "HB1513",
+ "title": "AN ACT to amend Tennessee Code Annotated, Title 2, Chapter 19, relative to the Transparency for Deepfakes in Political Advertising Act.",
+ "summary": {
+  "text": "As enacted, requires political advertisements to include a disclaimer if the advertisements include deepfake elements impersonating or depicting a candidate engaging in activity or speech in which the impersonated or depicted candidate did not in fact engage; makes a violation of such disclaimer requirement a Class C misdemeanor; entitles candidate to damages and equitable relief for violations. - Amends TCA Title 2, Chapter 19.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-10"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-12"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-12",
+  "last_action": "2026-03-30",
+  "enacted": "2026-03-26",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date(s) 07/01/2026",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Jason Zachary",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-014"
+  },
+  {
+   "name": "Lowell Russell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Elaine Davis",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Jake McCalmon",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-063"
+  },
+  {
+   "name": "John Clemmons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-055"
+  },
+  {
+   "name": "Jason Powell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-053"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-17",
+   "chamber": "lower",
+   "motion": "HOUSE ELECTIONS & CAMPAIGN FINANCE SUBCOMMITTEE: Rec. for pass by s/c ref. to State & Local Government Committee",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB1513&ga=114"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "lower",
+   "motion": "HOUSE STATE & LOCAL GOVERNMENT COMMITTEE: Rec. for pass. if am., ref. to Calendar & Rules Committee",
+   "yes": 22,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB1513&ga=114"
+  },
+  {
+   "date": "2026-03-09",
+   "chamber": "lower",
+   "motion": "FLOOR VOTE: REGULAR CALENDAR AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+   "yes": 91,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB1513&ga=114"
+  },
+  {
+   "date": "2026-03-12",
+   "chamber": "upper",
+   "motion": "FLOOR VOTE: Third Consideration",
+   "yes": 33,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=HB1513&ga=114"
+  }
+ ],
+ "signals": {
+  "days_since_action": 254,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://publications.tnsosfiles.com/acts/114/pub/pc0625.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TN/bill/HB1513/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

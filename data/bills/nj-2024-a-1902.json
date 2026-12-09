@@ -1,0 +1,81 @@
+{
+ "id": "nj-2024-a-1902",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "A1902",
+ "title": "\"New Jersey Disclosure and Accountability Transparency Act (NJ DaTA)\"; establishes certain requirements for disclosure and processing of personally identifiable information; establishes Office of Data Protection and Responsible Use in Division of Consumer Affairs.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "government-use",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-01-09"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2024-01-09"
+  },
+  {
+   "stage": "dead",
+   "date": "2024-01-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-01-09",
+  "last_action": "2024-01-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Ellen Park",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-037"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 1065,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/A2000/1902_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A1902/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

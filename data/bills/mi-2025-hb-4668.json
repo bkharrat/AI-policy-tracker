@@ -1,0 +1,85 @@
+{
+ "id": "mi-2025-hb-4668",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "HB4668",
+ "title": "Trade: business regulation; requirements and safety standards for developers of certain artificial intelligence models; provide for. Creates new act.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models",
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-06-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-06-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-06-24",
+  "last_action": "2026-03-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Re-referred To Committee On Communications And Technology",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Sarah Lightner",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-045"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-09-11",
+   "chamber": "lower",
+   "motion": "Reported With Recommendation For Referral To Committee On Communications And Technology",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2025-HJ-09-11-082.htm"
+  }
+ ],
+ "signals": {
+  "days_since_action": 265,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2025-HIB-4668.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/HB4668/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

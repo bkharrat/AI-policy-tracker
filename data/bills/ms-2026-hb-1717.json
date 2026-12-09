@@ -1,0 +1,81 @@
+{
+ "id": "ms-2026-hb-1717",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1717",
+ "title": "Mississippi Medical Judgement Protection Act; create.",
+ "summary": {
+  "text": "An Act To Create The Mississippi Medical Judgment Protection Act; To State Legislative Findings; To Define Terms; To Require Providers Or Facilities Using Artificial Intelligence That Materially Contributes To A Diagnosis, Treatment Plan, Problem List Entry, Order Or Clinical Note To Disclose Such Use In The Medical Record; To Require A Licensed Clinician To Review And Approve Any Artificial Intelligence Output Used For Such Purposes; To Provide Certain Notice Requirements; To Require The Maintenance Of Tamper-resistant Audit Logs Capturing The Identity Of The Reviewing Clinician; To Prohibit Automated Denial Or Delay Of Coverage Or Payment For Medical Services; To Require Payers To Submit Annual Reports On Use Of Artificial Intelligence To The Department Of Insurance; To Authorize Licensing Authorities, The Department Of Insurance, And The Division Of Medicaid To Enforce This Act; To Authorize Delayed Enforcement Of Certain Provisions And Provide Safe Harbors For Providers, Facilities And Payers In Substantial Compliance With This Act; To Amend Sections 73-9-61, 73-15-29, 73-21-97, 73-21-163, 73-25-29, 73-26-5, 73-27-13, 73-31-21, 73-43-11, 83-5-917 And 83-5-933, Mississippi Code Of 1972, To Conform To The Provisions Of This Act; To Bring Forward Section 25-53-301, Mississippi Code Of 1972, For The Purpose Of Possible Amendment; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-19"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-19",
+  "last_action": "2026-02-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died In Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Brent Powell",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-059"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 309,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1700-1799/HB1717IN.htm",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-02-03"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/HB1717/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

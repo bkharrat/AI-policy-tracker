@@ -1,0 +1,105 @@
+{
+ "id": "ga-2025-hb-1351",
+ "jurisdiction": {
+  "code": "GA",
+  "name": "Georgia",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB1351",
+ "title": "State government; require state agencies to provide a notice to employees when using artificial intelligence in personnel matters",
+ "summary": {
+  "text": "A BILL to be entitled an Act to amend Chapter 1 of Title 50 of the Official Code of Georgia Annotated, relating to general provisions of state government, so as to require state agencies to provide a notice to employees when using artificial intelligence in personnel matters; to require a governmental agency to issue a disclaimer regarding the use of artificial intelligence; to provide for definitions; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-17"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-17",
+  "last_action": "2026-02-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Second Readers",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Park Cannon",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-058"
+  },
+  {
+   "name": "Scott Holcomb",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-101"
+  },
+  {
+   "name": "Arlene Beckles",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-096"
+  },
+  {
+   "name": "Stacey Evans",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-057"
+  },
+  {
+   "name": "Akbar Ali",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-106"
+  },
+  {
+   "name": "Long Tran",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-080"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 293,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/242856",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/GA/bill/HB1351/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

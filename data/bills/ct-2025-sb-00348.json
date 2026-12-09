@@ -1,0 +1,84 @@
+{
+ "id": "ct-2025-sb-00348",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2025 General Assembly",
+ "identifier": "SB00348",
+ "title": "An Act Concerning Unlawful Dissemination Of Intimate Images That Are Digitally Altered Or Created Through The Use Of Artificial Intelligence.",
+ "summary": {
+  "text": "To criminalize unauthorized dissemination of intimate images that are digitally altered or created through the use of artificial intelligence.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-09"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-09"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-09",
+  "last_action": "2025-01-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Joint Committee on Judiciary",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Tony Hwang",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-028"
+  },
+  {
+   "name": "Eric Berthel",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-032"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 699,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2025/TOB/S/PDF/2025SB-00348-R00-SB.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/SB00348/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

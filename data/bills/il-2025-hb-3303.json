@@ -1,0 +1,78 @@
+{
+ "id": "il-2025-hb-3303",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB3303",
+ "title": "ELEC CD-DECEPTIVE MATERIAL",
+ "summary": {
+  "text": "Amends the Election Code. Provides that a person shall not distribute, or enter into an agreement with another person to distribute, materially deceptive media if: (1) the person knows the media falsely represents a depicted individual; (2) the distribution occurs within 90 days before an election; (3) the person intends the distribution to harm the reputation or electoral prospects of a candidate in an election and the distribution is reasonably likely to cause that result; and (4) the person intends the distribution to change the voting behavior of electors in an election by deceiving the electors into incorrectly believing that the depicted individual in fact engaged in the speech or conduct depicted, and the distribution is reasonably likely to cause that result. Sets forth exceptions to the provision and penalties for violations of the provision. Effective immediately.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-06",
+  "last_action": "2026-03-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 19(a) / Re-referred to Rules Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Marcus Evans",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-033"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 257,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201581&DocName=10400HB3303&DocNum=3303&DocTypeID=HB&LegID=161793&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB3303/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

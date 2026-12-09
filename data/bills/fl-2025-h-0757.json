@@ -1,0 +1,185 @@
+{
+ "id": "fl-2025-h-0757",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "H0757",
+ "title": "Sexual Images",
+ "summary": {
+  "text": "Prohibits person from possessing with intent to promote specified depictions including lewd or lascivious image; prohibits person from soliciting, possessing, controlling, or intentionally viewing depiction including lewd or lascivious image; provides criteria that may be used to evidence actual or simulated lewd exhibition of genitals; prohibits person from soliciting depiction including child pornography; prohibits person from willfully generating an altered sexual depiction of an identifiable person, without consent; prohibits person from soliciting an altered sexual depiction of an identifiable person without consent; prohibits person from possessing with intent to maliciously promote altered sexual depiction of identifiable person without consent.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-26"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-23"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-24"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-19",
+  "last_action": "2025-05-28",
+  "enacted": "2025-05-27",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chapter No. 2025-99",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Mike Redondo",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-118"
+  },
+  {
+   "name": "Jennifer Kincart Jonsson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-049"
+  },
+  {
+   "name": "Webster Barnaby",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-029"
+  },
+  {
+   "name": "Yvette Benarroch",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-081"
+  },
+  {
+   "name": "Ryan Chamberlin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Sam Greco",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-019"
+  },
+  {
+   "name": "J.J. Grow",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Kim Kendall",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Michael Owen",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Rachel Plakon",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-036"
+  },
+  {
+   "name": "Michelle Salzman",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-001"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-19",
+   "chamber": "lower",
+   "motion": "House Criminal Justice Subcommittee",
+   "yes": 17,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flhouse.gov/Sections/Committees/billvote.aspx?VoteId=73083&IsPCB=1&BillId=81383"
+  },
+  {
+   "date": "2025-04-02",
+   "chamber": "lower",
+   "motion": "House Judiciary Committee",
+   "yes": 21,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flhouse.gov/Sections/Committees/billvote.aspx?VoteId=74135&IsPCB=0&BillId=81383"
+  },
+  {
+   "date": "2025-04-23",
+   "chamber": "lower",
+   "motion": "House: Third Reading RCS#195",
+   "yes": 115,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2025/757/Vote/HouseVote_h00757c2195.PDF"
+  },
+  {
+   "date": "2025-04-24",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading RCS#19",
+   "yes": 37,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2025/757/Vote/SenateVote_h00757c2019.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 560,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2025/757/BillText/er/PDF",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/H0757/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

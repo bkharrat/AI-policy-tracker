@@ -1,0 +1,138 @@
+{
+ "id": "md-2025-hb-740",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB740",
+ "title": "Election Law - Campaign Materials - Disclosure of Use of Synthetic Media",
+ "summary": {
+  "text": "Requiring that candidates, campaign finance entities, and specified other persons, or agents of candidates, campaign finance entities, or specified other persons, that publish, distribute, or disseminate, or cause to be published, distributed, or disseminated, to another person in the State campaign materials that use or contain synthetic media include a specified disclosure in a specified manner; and defining \"synthetic media\" as an image, an audio recording, or a video recording that has been intentionally manipulated in a certain manner.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-27",
+  "last_action": "2025-01-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 2/11 at 1:00 p.m.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Anne Kaiser",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-014"
+  },
+  {
+   "name": "Michele Guyton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Susan McComas",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Julie Palakovich Carr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Joseline Pena-Melnyk",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Sheila Ruth",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Matthew Schindler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Deni Taveras",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Jen Terrasa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Chris Tomlinson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Veronica Turner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 680,
+  "bipartisan_share": 0.182,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/hb/hb0740f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB740/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

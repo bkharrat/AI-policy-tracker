@@ -1,0 +1,123 @@
+{
+ "id": "wv-2025-sb-198",
+ "jurisdiction": {
+  "code": "WV",
+  "name": "West Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB198",
+ "title": "Prohibiting creation, production, distribution, or possession of artificially generated child pornography",
+ "summary": {
+  "text": "The purpose of this bill is to establish the criminal offenses of creating, producing, distributing, or possessing with intent to distribute artificial intelligence-created visual depictions of child pornography when no actual minor is depicted; to set forth findings; to define terms; to clarify that the visual depiction of a minor need not be of an actual person; and to establish criminal penalties.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-12"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-03"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-10"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-12",
+  "last_action": "2025-04-24",
+  "enacted": "2025-04-24",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by Governor 4/24/2025",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Amy Nichole Grady",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-004"
+  },
+  {
+   "name": "Vince Deeds",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-010"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-03",
+   "chamber": "upper",
+   "motion": "Passed Senate (Roll No. 51)",
+   "yes": 33,
+   "no": 0,
+   "result": "pass",
+   "url": "http://www.wvlegislature.gov/legisdocs/2025/RS/votes/senate/03-03-0051.pdf"
+  },
+  {
+   "date": "2025-04-08",
+   "chamber": "lower",
+   "motion": "Passed House (Roll No. 414)",
+   "yes": 99,
+   "no": 0,
+   "result": "pass",
+   "url": "http://www.wvlegislature.gov/legisdocs/2025/RS/votes/house/00414.pdf"
+  },
+  {
+   "date": "2025-04-10",
+   "chamber": "upper",
+   "motion": "Senate concurred in House amendments and passed bill (Roll No. 449)",
+   "yes": 33,
+   "no": 0,
+   "result": "pass",
+   "url": "http://www.wvlegislature.gov/legisdocs/2025/RS/votes/senate/04-10-0449.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 594,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb198%20sub1%20enr.htm&yr=2025&sesstype=RS&i=198",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WV/bill/SB198/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

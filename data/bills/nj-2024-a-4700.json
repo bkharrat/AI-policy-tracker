@@ -1,0 +1,164 @@
+{
+ "id": "nj-2024-a-4700",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "A4700",
+ "title": "Appropriates $56,635,803,000 in State funds and $27,501,993,844 in federal funds for the State budget for fiscal year 2025.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-06-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2024-06-26"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2024-06-28"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2024-06-28"
+  },
+  {
+   "stage": "enacted",
+   "date": "2024-06-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-06-26",
+  "last_action": "2024-06-28",
+  "enacted": "2024-06-28",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved With Line Item Veto P.L.2024, c.22.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Eliana Marin",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-029"
+  },
+  {
+   "name": "Benjie Wimberly",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-035"
+  },
+  {
+   "name": "Paul Sarlo",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-036"
+  },
+  {
+   "name": "Linda Greenstein",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-014"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2024-06-26",
+   "chamber": "lower",
+   "motion": "Assembly Budget Committee: Reported Favorably",
+   "yes": 9,
+   "no": 5,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A4700"
+  },
+  {
+   "date": "2024-06-28",
+   "chamber": "upper",
+   "motion": "Senate Floor: Substitute for S2025 (Voice Vote)",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A4700"
+  },
+  {
+   "date": "2024-06-28",
+   "chamber": "lower",
+   "motion": "Assembly Floor: Table Motion",
+   "yes": 41,
+   "no": 25,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A4700"
+  },
+  {
+   "date": "2024-06-28",
+   "chamber": "lower",
+   "motion": "Assembly Floor: Third Reading - Final Passage",
+   "yes": 55,
+   "no": 22,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A4700"
+  },
+  {
+   "date": "2024-06-28",
+   "chamber": "upper",
+   "motion": "Senate Floor: Table Motion",
+   "yes": 24,
+   "no": 15,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A4700"
+  },
+  {
+   "date": "2024-06-28",
+   "chamber": "upper",
+   "motion": "Senate Floor: Third Reading - Final Passage",
+   "yes": 27,
+   "no": 13,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A4700"
+  }
+ ],
+ "signals": {
+  "days_since_action": 894,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/AL24/22_.HTM",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A4700/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

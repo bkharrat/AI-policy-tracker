@@ -1,0 +1,136 @@
+{
+ "id": "ok-2026-sb-1521",
+ "jurisdiction": {
+  "code": "OK",
+  "name": "Oklahoma",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB1521",
+ "title": "Artificial intelligence; definitions; requiring operators make certain disclosure; preventative measures for minor account holders; prohibitions; enforcement authority to Attorney General; civil penalty. Effective date.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes",
+  "chatbots-minors",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-24"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-02",
+  "last_action": "2026-04-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "HAs read",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Warren Hamilton",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-007"
+  },
+  {
+   "name": "Cody Maynard",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-021"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-19",
+   "chamber": "upper",
+   "motion": "Senate: Technology & Telecommunications Committee: DO PASS AMENDED",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/Senate/SB1521_VOTES.HTM"
+  },
+  {
+   "date": "2026-03-23",
+   "chamber": "upper",
+   "motion": "Senate: THIRD READING",
+   "yes": 43,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/Senate/SB1521_VOTES.HTM"
+  },
+  {
+   "date": "2026-04-06",
+   "chamber": "lower",
+   "motion": "House: Government Modernization and Technology Committee: DO PASS",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/SB1521_VOTES.HTM"
+  },
+  {
+   "date": "2026-04-14",
+   "chamber": "lower",
+   "motion": "House: Commerce and Economic Development Oversight Committee: DO PASS AS AMENDED BY CS",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/SB1521_VOTES.HTM"
+  },
+  {
+   "date": "2026-04-28",
+   "chamber": "lower",
+   "motion": "House: THIRD READING",
+   "yes": 90,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/SB1521_VOTES.HTM"
+  }
+ ],
+ "signals": {
+  "days_since_action": 224,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20AMENDMENTS/Amendment%20and%20Engr/SB1521%20HASB%20AND%20ENGR.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OK/bill/SB1521/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

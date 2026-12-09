@@ -1,0 +1,106 @@
+{
+ "id": "oh-2025-hb-392",
+ "jurisdiction": {
+  "code": "OH",
+  "name": "Ohio",
+  "level": "state"
+ },
+ "session": "136th General Assembly",
+ "identifier": "HB392",
+ "title": "Enact the Ohio Right to Compute Act",
+ "summary": {
+  "text": "To enact section 9.89 of the Revised Code to limit further regulation of certain computational systems, require risk management policies for AI-controlled critical infrastructure, and to name this act the Ohio Right to Compute Act.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "election-deepfakes",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-07-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-11-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-07-07",
+  "last_action": "2026-11-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported - Re-referred to Technology and Innovation: Rules and Reference",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Tex Fischer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-059"
+  },
+  {
+   "name": "Steve Demetriou",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-035"
+  },
+  {
+   "name": "Ty Mathews",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-083"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-10",
+   "chamber": "lower",
+   "motion": "House Favorable Passage",
+   "yes": 9,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb392/votes"
+  },
+  {
+   "date": "2026-11-10",
+   "chamber": "lower",
+   "motion": "House Re-referred",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb392/votes"
+  }
+ ],
+ "signals": {
+  "days_since_action": 29,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.184
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb392/02_RCH/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OH/bill/HB392/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

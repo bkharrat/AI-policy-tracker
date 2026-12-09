@@ -1,0 +1,180 @@
+{
+ "id": "md-2026-sb-8",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB8",
+ "title": "Criminal Law - Identity Fraud - Artificial Intelligence and Deepfake Representations",
+ "summary": {
+  "text": "Prohibiting a person from utilizing certain personal identifying information or engaging in certain conduct in order to cause physical injury, serious emotional distress, or economic damages; prohibiting a person from using certain artificial intelligence or certain deepfake representations for certain purposes; providing penalties of 5 years of imprisonment and a fine of up $10,000 or both where one victim is involved, and for two or more victims the term of imprisonment is up to 10 years and the fine is up to $15,000 or both; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "government-use",
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-19"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-04-10"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-08-26",
+  "last_action": "2026-05-12",
+  "enacted": "2026-05-12",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by the Governor - Chapter 445",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Katie Hester",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Sara Love",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Shelly Hettleman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "William Smith",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Jeff Waldstreicher",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "Nick Charles",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "William Folden",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Shaneka Henson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-030"
+  },
+  {
+   "name": "Mary James",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-034"
+  },
+  {
+   "name": "Mike McKay",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "Anthony Muse",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-026"
+  },
+  {
+   "name": "Charles Sydnor",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-044"
+  },
+  {
+   "name": "Chris West",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-042"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-19",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 45,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/Senate/0478.pdf"
+  },
+  {
+   "date": "2026-04-10",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 132,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/1322.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 211,
+  "bipartisan_share": 0.231,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_445_sb0008t.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/SB8/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

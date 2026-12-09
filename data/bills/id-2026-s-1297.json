@@ -1,0 +1,105 @@
+{
+ "id": "id-2026-s-1297",
+ "jurisdiction": {
+  "code": "ID",
+  "name": "Idaho",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S1297",
+ "title": "Adds to existing law to establish the Conversational AI Safety Act.",
+ "summary": {
+  "text": "ARTIFICIAL INTELLIGENCE -- Adds to existing law to establish the Conversational AI Safety Act.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-16"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-19"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-30"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-31"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-13",
+  "last_action": "2026-03-31",
+  "enacted": "2026-03-31",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Session Law Chapter 249 Effective: 07/01/2027",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Brooke Green",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018B"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-19",
+   "chamber": "upper",
+   "motion": "Senate Third Reading",
+   "yes": 21,
+   "no": 12,
+   "result": "pass",
+   "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1297/"
+  },
+  {
+   "date": "2026-03-26",
+   "chamber": "lower",
+   "motion": "House Third Reading",
+   "yes": 54,
+   "no": 12,
+   "result": "pass",
+   "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1297/"
+  }
+ ],
+ "signals": {
+  "days_since_action": 253,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/S1297E1.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ID/bill/S1297/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

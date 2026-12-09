@@ -1,0 +1,157 @@
+{
+ "id": "ri-2026-h-7349",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "H7349",
+ "title": "Establishes regulations regarding the use of artificial intelligence in mental health care treatments.",
+ "summary": {
+  "text": "BEHAVIORAL HEALTHCARE, DEVELOPMENTAL DISABILITIES AND HOSPITALS -- OVERSIGHT OF ARTIFICIAL INTELLIGENCE TECHNOLOGY IN MENTAL HEALTH CARE ACT - Establishes regulations regarding the use of artificial intelligence in mental health care treatments.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-06-08"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-06-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-28",
+  "last_action": "2026-06-22",
+  "enacted": "2026-06-22",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Tina Spears",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-036"
+  },
+  {
+   "name": "Lauren Carson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-075"
+  },
+  {
+   "name": "Mary Messier",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-062"
+  },
+  {
+   "name": "June Speakman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-068"
+  },
+  {
+   "name": "Evan Shanley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Hagan McEntee",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Jacquelyn Baginski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Katherine Kazarian",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-063"
+  },
+  {
+   "name": "Megan Cotter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Susan Donovan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-069"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-08",
+   "chamber": "lower",
+   "motion": "Passage",
+   "yes": 69,
+   "no": 2,
+   "result": "pass",
+   "url": "https://webserver.rilegislature.gov/HVotes/votereport.asp?id=22775"
+  },
+  {
+   "date": "2026-06-04",
+   "chamber": "lower",
+   "motion": "House Committee on Health & Human Services: Passage of Sub A",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://status.rilegislature.gov/committee_vote_detail.aspx?id=43289"
+  }
+ ],
+ "signals": {
+  "days_since_action": 170,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.528
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7349A.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/H7349/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

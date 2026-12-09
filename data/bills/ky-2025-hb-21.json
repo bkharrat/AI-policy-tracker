@@ -1,0 +1,90 @@
+{
+ "id": "ky-2025-hb-21",
+ "jurisdiction": {
+  "code": "KY",
+  "name": "Kentucky",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB21",
+ "title": "AN ACT relating to privacy protection.",
+ "summary": {
+  "text": "Create a new section of KRS Chapter 411 to define terms and establish limitations on \"deep fakes\"; create a new section of KRS Chapter 413 to establish a statute of limitations for an action filed for the unlawful dissemination of a deep fake; create a new section of KRS Chapter 519 to establish a criminal penalty for illegally disseminating a deep fake.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-07",
+  "last_action": "2025-02-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "to Small Business & Information Technology (H)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "John Hodgson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-036"
+  },
+  {
+   "name": "Emily Callaway",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Daniel Grossberg",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 673,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://apps.legislature.ky.gov/recorddocuments/bill/25RS/hb21/orig_bill.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/KY/bill/HB21/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

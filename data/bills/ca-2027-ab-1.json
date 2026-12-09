@@ -1,0 +1,80 @@
+{
+ "id": "ca-2027-ab-1",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2027-2028 Regular Session",
+ "identifier": "AB1",
+ "title": "AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act.",
+ "summary": {
+  "text": "An act to amend Sections 22757.10, 22757.11, 22757.12, 22757.13, 22757.14, 22757.15, and 22757.16 of, and to add Sections 22757.12.3, 22757.12.7, 22757.13.3, 22757.13.5, and 22757.13.7 to, the Business and Professions Code, to add Section 8586.51 to the Government Code, and to amend Sections 1107.1 and 1107.2 of, and to repeal and add Section 1107 of, the Labor Code, relating to artificial intelligence, and declaring the urgency thereof, to take effect immediately.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title; no text available yet",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-12-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-12-07",
+  "last_action": "2026-12-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Read first time. To print.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Rebecca Bauer-Kahan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-016"
+  },
+  {
+   "name": "Steve Padilla",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "Robert Rivas",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-029"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 2,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.099
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": null,
+ "has_text": false,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB1/2027",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

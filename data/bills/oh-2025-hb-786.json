@@ -1,0 +1,125 @@
+{
+ "id": "oh-2025-hb-786",
+ "jurisdiction": {
+  "code": "OH",
+  "name": "Ohio",
+  "level": "state"
+ },
+ "session": "136th General Assembly",
+ "identifier": "HB786",
+ "title": "Prohibit artificial depiction of a minor for obscene purposes",
+ "summary": {
+  "text": "To amend sections 2907.321, 2907.322, and 2907.323 of the Revised Code to prohibit use of an artificially generated depiction of a minor for obscene purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "sexual-deepfakes",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-24",
+  "last_action": "2026-03-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to committee: Judiciary",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Roy Klopfenstein",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-082"
+  },
+  {
+   "name": "Josh Williams",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-044"
+  },
+  {
+   "name": "Adam Bird",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-063"
+  },
+  {
+   "name": "Gary Click",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-088"
+  },
+  {
+   "name": "Tex Fischer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-059"
+  },
+  {
+   "name": "Sarah Fowler Arthur",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-099"
+  },
+  {
+   "name": "Thomas Hall",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Marilyn John",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-076"
+  },
+  {
+   "name": "Johnathan Newman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-080"
+  },
+  {
+   "name": "Brian Stewart",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-012"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 259,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb786/00_IN/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OH/bill/HB786/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

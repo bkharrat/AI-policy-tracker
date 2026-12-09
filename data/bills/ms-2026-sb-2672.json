@@ -1,0 +1,97 @@
+{
+ "id": "ms-2026-sb-2672",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB2672",
+ "title": "Mississippi Department of Information Technology Services; bring forward code sections.",
+ "summary": {
+  "text": "An Act To Bring Forward Sections 25-53-1, 25-53-3, 25-53-5, 25-53-7, 25-53-9, 25-53-11, 25-53-13, 25-53-15, 25-53-17, 25-53-19, 25-53-21, 25-53-23, 25-53-25, 25-53-29, 25-53-51, 25-53-53, 25-53-55, 25-53-57, 25-53-59, 25-53-105, 25-53-107, 25-53-109, 25-53-111, 25-53-113, 25-53-113, 25-53-115, 25-53-117, 25-53-119, 25-53-121, 25-53-123, 25-53-125, 25-53-151, 25-53-171, 25-53-191, 25-53-193, 25-53-201, 25-53-231, 25-53-233, 25-53-235, 25-53-237, 25-53-239, 25-53-241, 25-53-251, 25-53-253, 25-53-255, 25-53-257, 25-53-261, 25-53-281, 25-53-301, And 25-53-101 For Purposes Of Possible Amendment; To Amend Section 25-53-259, Mississippi Code Of 1972, To Make Technical, Nonsubstantive Changes; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "government-use",
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-19"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-12"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-19",
+  "last_action": "2026-03-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died In Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Daniel Sparks",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-005"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-12",
+   "chamber": "upper",
+   "motion": "Senate Passed",
+   "yes": 50,
+   "no": 2,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0380020.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 281,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2600-2699/SB2672PS.htm",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-03"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/SB2672/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,172 @@
+{
+ "id": "ca-2025-ab-979",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB979",
+ "title": "California Cybersecurity Integration Center: artificial intelligence.",
+ "summary": {
+  "text": "An act to amend Section 8586.5 of the Government Code, relating to technology.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-28"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-02"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-09-12"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-10-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-20",
+  "last_action": "2025-10-03",
+  "enacted": "2025-10-03",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State - Chapter 285, Statutes of 2025.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Jacqui Irwin",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-042"
+  },
+  {
+   "name": "Jerry McNerney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-01",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Appropriations] with recommendation: To Consent Calendar",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB979"
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB979"
+  },
+  {
+   "date": "2025-06-02",
+   "chamber": "lower",
+   "motion": "AB 979 Irwin Assembly Third Reading",
+   "yes": 78,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB979"
+  },
+  {
+   "date": "2025-06-24",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Judiciary] with the recommendation: To Consent Calendar",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB979"
+  },
+  {
+   "date": "2025-07-01",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Appropriations] with the recommendation: To Consent Calendar",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB979"
+  },
+  {
+   "date": "2025-08-18",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB979"
+  },
+  {
+   "date": "2025-08-29",
+   "chamber": "upper",
+   "motion": "Do pass as amended",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB979"
+  },
+  {
+   "date": "2025-09-11",
+   "chamber": "upper",
+   "motion": "Special Consent AB979 Irwin et al. By McNerney",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB979"
+  },
+  {
+   "date": "2025-09-12",
+   "chamber": "lower",
+   "motion": "AB 979 Irwin Concurrence in Senate Amendments",
+   "yes": 79,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB979"
+  }
+ ],
+ "signals": {
+  "days_since_action": 432,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB979#93CHP",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB979/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

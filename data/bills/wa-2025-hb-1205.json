@@ -1,0 +1,159 @@
+{
+ "id": "wa-2025-hb-1205",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB1205",
+ "title": "Prohibiting the knowing distribution of a forged digital likeness.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-04"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-11"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-08",
+  "last_action": "2025-04-16",
+  "enacted": "2025-04-16",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date 7/27/2025.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Cindy Ryu",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-032A"
+  },
+  {
+   "name": "Edwin Obras",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033A"
+  },
+  {
+   "name": "Julio Cortes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038A"
+  },
+  {
+   "name": "Lisa Callan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-005B"
+  },
+  {
+   "name": "Gerry Pollet",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046A"
+  },
+  {
+   "name": "Shelley Kloba",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-001B"
+  },
+  {
+   "name": "Joe Timmons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042B"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-13",
+   "chamber": "lower",
+   "motion": "House Committee on Community Safety: 1st substitute bill be substituted, do pass",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132267&actionText=CS%20-%20Majority%3B%201st%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=32737&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2025-03-04",
+   "chamber": "lower",
+   "motion": "House 3rd Reading & Final Passage",
+   "yes": 90,
+   "no": 7,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=132267&chamber=House&actionHistoryDate=03-04-2025&indexOnDayByChamber=1&billNumber=1205&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2025-03-20",
+   "chamber": "upper",
+   "motion": "Senate Committee on Law & Justice: do pass",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=132267&actionText=LAW%20-%20Majority%3B%20do%20pass.&mId=33061&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2025-04-04",
+   "chamber": "upper",
+   "motion": "Senate 3rd Reading & Final Passage",
+   "yes": 43,
+   "no": 6,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=132267&chamber=Senate&actionHistoryDate=04-04-2025&indexOnDayByChamber=1&billNumber=1205&isInit=False&biennium=2025-26"
+  }
+ ],
+ "signals": {
+  "days_since_action": 602,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/1205.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/HB1205/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

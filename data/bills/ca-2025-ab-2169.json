@@ -1,0 +1,82 @@
+{
+ "id": "ca-2025-ab-2169",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB2169",
+ "title": "Social media platforms: artificial intelligence models.",
+ "summary": {
+  "text": "An act to add Chapter 22.2.10 (commencing with Section 22589.10) to Division 8 of the Business and Professions Code, relating to personal information.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-18",
+  "last_action": "2026-05-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "In committee: Held under submission.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Josh Lowenthal",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-069"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-21",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+   "yes": 8,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2169"
+  }
+ ],
+ "signals": {
+  "days_since_action": 209,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2169#98AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB2169/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

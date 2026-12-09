@@ -1,0 +1,134 @@
+{
+ "id": "il-2025-sb-2394",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB2394",
+ "title": "FIRST 2025 GENERAL REVISORY",
+ "summary": {
+  "text": "Creates the First 2025 General Revisory Act. Combines multiple versions of Sections amended by more than one Public Act. Renumbers Sections of various Acts to eliminate duplication. Corrects obsolete cross-references and technical errors. Makes stylistic changes. Effective immediately.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-09"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-31"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-08-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-07",
+  "last_action": "2025-08-15",
+  "enacted": "2025-08-15",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Act . . . . . . . . . 104-0417",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "William Cunningham",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Ann Williams",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-09",
+   "chamber": "upper",
+   "motion": "Motion in Senate",
+   "yes": 56,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/10400SB2394_04092025_001050.pdf"
+  },
+  {
+   "date": "2025-05-31",
+   "chamber": "lower",
+   "motion": "Third Reading in House",
+   "yes": 117,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400SB2394_05312025_022000T.pdf"
+  },
+  {
+   "date": "2025-03-19",
+   "chamber": "upper",
+   "motion": "Senate State Government Committee",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB2394_42614.pdf"
+  },
+  {
+   "date": "2025-04-30",
+   "chamber": "lower",
+   "motion": "House Executive Committee",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400SB2394_43710.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 481,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202195&DocName=10400SB2394enr&DocNum=2394&DocTypeID=SB&LegID=162410&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB2394/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,140 @@
+{
+ "id": "ut-2025-sb-0271",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2025 General Session",
+ "identifier": "SB0271",
+ "title": "Unauthorized Artificial Intelligence Impersonation Amendments",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-14"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-03-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-13",
+  "last_action": "2025-03-27",
+  "enacted": "2025-03-27",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Governor Signed in Lieutenant Governor's office for filing",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Mike McKell",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-025"
+  },
+  {
+   "name": "Jordan Teuscher",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-044"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-19",
+   "chamber": "upper",
+   "motion": "Senate Comm - Favorable Recommendation",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=36050"
+  },
+  {
+   "date": "2025-02-25",
+   "chamber": "upper",
+   "motion": "Senate/ passed 2nd reading",
+   "yes": 24,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2025GS&voteid=1132&house=S"
+  },
+  {
+   "date": "2025-02-27",
+   "chamber": "upper",
+   "motion": "Senate/ passed 3rd reading",
+   "yes": 25,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2025GS&voteid=1344&house=S"
+  },
+  {
+   "date": "2025-03-04",
+   "chamber": "lower",
+   "motion": "House Comm - Favorable Recommendation",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=37244"
+  },
+  {
+   "date": "2025-03-07",
+   "chamber": "lower",
+   "motion": "House/ passed 3rd reading",
+   "yes": 70,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2025GS&voteid=1594&house=H"
+  }
+ ],
+ "signals": {
+  "days_since_action": 622,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0271.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/SB0271/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

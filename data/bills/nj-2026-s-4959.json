@@ -1,0 +1,74 @@
+{
+ "id": "nj-2026-s-4959",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "S4959",
+ "title": "Requires AG to study use of artificial intelligence for certain law enforcement purposes and issue report.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-11-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-11-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-11-23",
+  "last_action": "2026-11-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced in the Senate, Referred to Senate Law and Public Safety Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Benjie Wimberly",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-035"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 16,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.191
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/S5000/4959_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S4959/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

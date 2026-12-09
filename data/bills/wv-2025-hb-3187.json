@@ -1,0 +1,159 @@
+{
+ "id": "wv-2025-hb-3187",
+ "jurisdiction": {
+  "code": "WV",
+  "name": "West Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB3187",
+ "title": "Relating to the West Virginia Task Force on Artificial Intelligence",
+ "summary": {
+  "text": "The purpose of this bill is to add identification of economic opportunities to the agenda of the Task Force, require that the Task Force submit annual electric reports to the House, Senate and Governor; and changing the termination date of the Task Force to July 1, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-06"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-21"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-10"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-06",
+  "last_action": "2025-04-25",
+  "enacted": "2025-04-25",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by Governor 4/25/2025",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jarred Cannon",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Roger Hanshaw",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-062"
+  },
+  {
+   "name": "Jordan Maynor",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-041"
+  },
+  {
+   "name": "Daniel Linville",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Michael Hornby",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-093"
+  },
+  {
+   "name": "Matthew Rohrbach",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Laura Kimble",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-071"
+  },
+  {
+   "name": "Josh Holstein",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Clay Riley",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-072"
+  },
+  {
+   "name": "Kayla Young",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-056"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-21",
+   "chamber": "lower",
+   "motion": "Passed House (Roll No. 145)",
+   "yes": 97,
+   "no": 0,
+   "result": "pass",
+   "url": "http://www.wvlegislature.gov/legisdocs/2025/RS/votes/house/00145.pdf"
+  },
+  {
+   "date": "2025-04-10",
+   "chamber": "upper",
+   "motion": "Passed Senate (Roll No. 442)",
+   "yes": 34,
+   "no": 0,
+   "result": "pass",
+   "url": "http://www.wvlegislature.gov/legisdocs/2025/RS/votes/senate/04-10-0442.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 593,
+  "bipartisan_share": 0.1,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb3187%20enr.htm&yr=2025&sesstype=RS&i=3187",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WV/bill/HB3187/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

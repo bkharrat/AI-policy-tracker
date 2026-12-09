@@ -1,0 +1,68 @@
+{
+ "id": "oh-2025-scr-14",
+ "jurisdiction": {
+  "code": "OH",
+  "name": "Ohio",
+  "level": "state"
+ },
+ "session": "136th General Assembly",
+ "identifier": "SCR14",
+ "title": "Urge Congress to reject moratorium on state regulation of AI",
+ "summary": {
+  "text": "To urge the Congress of the United States to reject any moratorium on state laws regulating artificial intelligence.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-17",
+  "last_action": "2026-02-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to committee: Financial Institutions, Insurance and Technology",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Louis Blessing",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-008"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 301,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/scr14/00_IN/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OH/bill/SCR14/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

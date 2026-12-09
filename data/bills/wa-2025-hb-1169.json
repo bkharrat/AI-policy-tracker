@@ -1,0 +1,114 @@
+{
+ "id": "wa-2025-hb-1169",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB1169",
+ "title": "Concerning offenses involving fabricated depictions of minors.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-06",
+  "last_action": "2026-01-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "By resolution, reintroduced and retained in present status.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Mari Leavitt",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-028A"
+  },
+  {
+   "name": "Cindy Ryu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032A"
+  },
+  {
+   "name": "Liz Berry",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036B"
+  },
+  {
+   "name": "Dan Bronoske",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028B"
+  },
+  {
+   "name": "Gerry Pollet",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046A"
+  },
+  {
+   "name": "Timm Ormsby",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003B"
+  },
+  {
+   "name": "Natasha Hill",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003A"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 331,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/1169.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/HB1169/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

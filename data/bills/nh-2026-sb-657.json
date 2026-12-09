@@ -1,0 +1,118 @@
+{
+ "id": "nh-2026-sb-657",
+ "jurisdiction": {
+  "code": "NH",
+  "name": "New Hampshire",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB657",
+ "title": "Relative to the use of information technology and artificial intelligence systems by state agencies.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-27"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-04",
+  "last_action": "2026-05-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Sen. Gannon Moved Nonconcur with the House Amendment, Motion Adopted, Voice Vote; 05/21/2026; Senate Journal 13",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Rebecca Perkins Kwoka",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "Cindy Rosenwald",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Suzanne Prentiss",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Patrick Long",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "David Watters",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Alexis Simpson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-33-ROC"
+  },
+  {
+   "name": "Laura Telerski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-11-HIL"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 202,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2026&txtFormat=html&v=HA&id=2483",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NH/bill/SB657/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

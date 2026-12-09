@@ -1,0 +1,88 @@
+{
+ "id": "va-2025-hb-2554",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB2554",
+ "title": "Artificial Intelligence Transparency Act; established.",
+ "summary": {
+  "text": "Artificial Intelligence Transparency Act established. Requires developers of generative artificial intelligence systems made available in the Commonwealth to ensure that any generative artificial intelligence system that produces audio, images, text, or video content includes on such AI-generated content a clear and conspicuous disclosure that meets certain requirements specified in the bill. The bill also requires developers of generative artificial intelligence systems to implement reasonable procedures to prevent downstream use of such system without the required disclosures and requires any third-party licensee of a generative artificial intelligence system to also implement such procedures. The bill provides that a violation of the disclosure requirements constitutes a prohibited practice under the Virginia Consumer Protection Act. The bill allows the Attorney General to offer developers a right to cure noncompliance that is noticed by the Attorney General and provides that a person or entity claiming to be injured due to a violation of the disclosure requirements shall be entitled to initiate an action for monetary damages or equitable relief.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-11"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-11"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-11",
+  "last_action": "2025-02-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left in Communications, Technology and Innovation",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Rozia Henson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-019"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-22",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends laying on the table (8-Y 1-N)",
+   "yes": 8,
+   "no": 1,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2554/20251/H21002V2510662"
+  }
+ ],
+ "signals": {
+  "days_since_action": 673,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20251/HB2554/text/HB2554",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB2554/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

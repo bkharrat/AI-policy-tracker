@@ -1,0 +1,146 @@
+{
+ "id": "la-2026-sb-347",
+ "jurisdiction": {
+  "code": "LA",
+  "name": "Louisiana",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB347",
+ "title": "Provides for the crime of \"unlawful deepfake\" to be added to the definition of power-based violence under the Campus Accountability and Safety Act. (gov sig)",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-27"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-29"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-21"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-27",
+  "last_action": "2026-05-29",
+  "enacted": "2026-05-29",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date 5/29/2026.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Regina Barrow",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-015"
+  },
+  {
+   "name": "Barbara Freiberg",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Terry Landry Jr.",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-067"
+  },
+  {
+   "name": "Chasity Martinez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Laurie Schlegel",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-082"
+  },
+  {
+   "name": "Sylvia Taylor",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-057"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-28",
+   "chamber": "upper",
+   "motion": "Senate Vote on SB 347 FINAL PASSAGE (#493)",
+   "yes": 38,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1467162"
+  },
+  {
+   "date": "2026-05-19",
+   "chamber": "lower",
+   "motion": "House Vote on SB 347 FINAL PASSAGE (#1377)",
+   "yes": 97,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1474275"
+  },
+  {
+   "date": "2026-05-20",
+   "chamber": "upper",
+   "motion": "Senate Vote on SB 347 FINAL PASSAGE (#1094)",
+   "yes": 32,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1475314"
+  }
+ ],
+ "signals": {
+  "days_since_action": 194,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1480197",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/LA/bill/SB347/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,258 @@
+{
+ "id": "tx-2025-sb-1188",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "SB1188",
+ "title": "Relating to electronic health record requirements; authorizing a civil penalty.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-28"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-07"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-28"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-07",
+  "last_action": "2025-06-20",
+  "enacted": "2025-06-20",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective on 9/1/25",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Lois Kolkhorst",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Greg Bonnen",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-024"
+  },
+  {
+   "name": "William Metcalf",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-016"
+  },
+  {
+   "name": "Cody Harris",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Janis Holt",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-018"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-07",
+   "chamber": "upper",
+   "motion": "Rules suspended-Regular order of business",
+   "yes": 24,
+   "no": 6,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ04-07-F.PDF#page=12"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "upper",
+   "motion": "Three day rule suspended",
+   "yes": 23,
+   "no": 7,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ04-07-F.PDF#page=12"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "upper",
+   "motion": "Read 3rd time",
+   "yes": 24,
+   "no": 6,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ04-07-F.PDF#page=13"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "upper",
+   "motion": "Vote recorded in Journal",
+   "yes": 23,
+   "no": 7,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ04-07-F.PDF#page=12"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "upper",
+   "motion": "Three day rule suspended",
+   "yes": 24,
+   "no": 6,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ04-07-F.PDF#page=13"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Rule 8, Section 1(a)(1) RV#3224",
+   "yes": 85,
+   "no": 52,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=SB1188&RcdVtNo=3224&Ch=H&Dt=05/22/2025"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Amendment tabled RV#3225",
+   "yes": 86,
+   "no": 56,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=SB1188&RcdVtNo=3225&Ch=H&Dt=05/22/2025"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Amendment tabled RV#3226",
+   "yes": 83,
+   "no": 57,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=SB1188&RcdVtNo=3226&Ch=H&Dt=05/22/2025"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Amendment tabled RV#3227",
+   "yes": 82,
+   "no": 56,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=SB1188&RcdVtNo=3227&Ch=H&Dt=05/22/2025"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Amendment tabled RV#3228",
+   "yes": 84,
+   "no": 59,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=SB1188&RcdVtNo=3228&Ch=H&Dt=05/22/2025"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Amendment tabled RV#3229",
+   "yes": 83,
+   "no": 58,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=SB1188&RcdVtNo=3229&Ch=H&Dt=05/22/2025"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Amendment tabled RV#3230",
+   "yes": 85,
+   "no": 58,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=SB1188&RcdVtNo=3230&Ch=H&Dt=05/22/2025"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Amendment tabled RV#3231",
+   "yes": 83,
+   "no": 57,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=SB1188&RcdVtNo=3231&Ch=H&Dt=05/22/2025"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Record vote RV#3232",
+   "yes": 86,
+   "no": 56,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=SB1188&RcdVtNo=3232&Ch=H&Dt=05/22/2025"
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "lower",
+   "motion": "Read 3rd time RV#3317",
+   "yes": 86,
+   "no": 49,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=SB1188&RcdVtNo=3317&Ch=H&Dt=05/23/2025"
+  },
+  {
+   "date": "2025-05-28",
+   "chamber": "upper",
+   "motion": "Senate concurs in House amendment(s)",
+   "yes": 23,
+   "no": 8,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-28-F.PDF#page=8"
+  }
+ ],
+ "signals": {
+  "days_since_action": 537,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/SB1188/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

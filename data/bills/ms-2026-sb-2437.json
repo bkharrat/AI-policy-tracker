@@ -1,0 +1,98 @@
+{
+ "id": "ms-2026-sb-2437",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB2437",
+ "title": "Artificial intelligence; define.",
+ "summary": {
+  "text": "An Act To Define \"artificial Intelligence\"; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-19"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-19",
+  "last_action": "2026-03-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died On Calendar",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bart Williams",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-015"
+  },
+  {
+   "name": "Kevin Blackwell",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-019"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "upper",
+   "motion": "Senate Passed",
+   "yes": 52,
+   "no": 0,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2026/pdf/votes/senate/0300035.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 273,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2400-2499/SB2437PS.htm",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-11"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/SB2437/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

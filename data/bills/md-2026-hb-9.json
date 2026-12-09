@@ -1,0 +1,81 @@
+{
+ "id": "md-2026-hb-9",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB9",
+ "title": "3-1-1 Systems - Expansion Program and Oversight Board - Establishment",
+ "summary": {
+  "text": "Establishing the Maryland 3-1-1 Oversight Board in the Maryland Information Network to oversee the expansion of 3-1-1 systems in Maryland; establishing the 3-1-1 Program to use certain artificial intelligence to answer certain questions and route certain calls in certain counties; and requiring the expansion of the 3-1-1 Program to all of the counties in Maryland after a certain time period.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "chatbots-minors",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-10-17",
+  "last_action": "2026-01-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 2/10 at 1:00 p.m.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Lesley Lopez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-039"
+  },
+  {
+   "name": "Ken Kerr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 315,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0009f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB9/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

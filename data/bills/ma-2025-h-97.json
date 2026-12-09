@@ -1,0 +1,83 @@
+{
+ "id": "ma-2025-h-97",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "H97",
+ "title": "Protecting consumers in interactions with artificial intelligence systems",
+ "summary": {
+  "text": "Relative to consumers interactions with artificial intelligence systems. Advanced Information Technology, the Internet and Cybersecurity.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "insurance",
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-27",
+  "last_action": "2025-12-24",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Bill reported favorably by committee and referred to the committee on House Ways and Means",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "David Rogers",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-24-MID"
+  },
+  {
+   "name": "Andres Vargas",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-03-ESS"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 350,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/H97.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/H97/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

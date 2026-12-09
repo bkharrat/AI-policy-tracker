@@ -1,0 +1,405 @@
+{
+ "id": "wa-2025-hb-1622",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB1622",
+ "title": "Allowing bargaining over matters related to the use of artificial intelligence.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-08"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-27",
+  "last_action": "2026-02-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Rules 2 Review.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Lisa Parshley",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-022B"
+  },
+  {
+   "name": "Beth Doglio",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022A"
+  },
+  {
+   "name": "Mary Fosse",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038B"
+  },
+  {
+   "name": "Alex Ramel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040B"
+  },
+  {
+   "name": "Lillian Ortiz-Self",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021B"
+  },
+  {
+   "name": "Steve Bergquist",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011B"
+  },
+  {
+   "name": "Travis Couture",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-035B"
+  },
+  {
+   "name": "Joe Timmons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042B"
+  },
+  {
+   "name": "Edwin Obras",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033A"
+  },
+  {
+   "name": "Julia Reed",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036A"
+  },
+  {
+   "name": "Dan Bronoske",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028B"
+  },
+  {
+   "name": "Adam Bernbaum",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024A"
+  },
+  {
+   "name": "Sam Low",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-039A"
+  },
+  {
+   "name": "Greg Nance",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023B"
+  },
+  {
+   "name": "Suzanne Schmidt",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-004A"
+  },
+  {
+   "name": "Tarra Simmons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023A"
+  },
+  {
+   "name": "Julio Cortes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038A"
+  },
+  {
+   "name": "Monica Stonier",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-049B"
+  },
+  {
+   "name": "Darya Farivar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046B"
+  },
+  {
+   "name": "Shaun Scott",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-043B"
+  },
+  {
+   "name": "Strom Peterson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021A"
+  },
+  {
+   "name": "Nicole Macri",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-043A"
+  },
+  {
+   "name": "Dave Paul",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010B"
+  },
+  {
+   "name": "Sharlett Mena",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-029B"
+  },
+  {
+   "name": "Steve Tharinger",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024B"
+  },
+  {
+   "name": "Chris Stearns",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047B"
+  },
+  {
+   "name": "Liz Berry",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036B"
+  },
+  {
+   "name": "Brandy Donaghy",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044A"
+  },
+  {
+   "name": "Mia Gregerson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033B"
+  },
+  {
+   "name": "Jamila Taylor",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030A"
+  },
+  {
+   "name": "Roger Goodman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045A"
+  },
+  {
+   "name": "Natasha Hill",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003A"
+  },
+  {
+   "name": "Shelley Kloba",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-001B"
+  },
+  {
+   "name": "Joe Fitzgibbon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034B"
+  },
+  {
+   "name": "Osman Salahuddin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-048A"
+  },
+  {
+   "name": "Michelle Valdez",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-026B"
+  },
+  {
+   "name": "My-Linh Thai",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041B"
+  },
+  {
+   "name": "Jake Fey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-027B"
+  },
+  {
+   "name": "Lauren Davis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032B"
+  },
+  {
+   "name": "Clyde Shavers",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010A"
+  },
+  {
+   "name": "Sharon Santos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-037A"
+  },
+  {
+   "name": "Victoria Hunt",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-005A"
+  },
+  {
+   "name": "Daniel Griffey",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-035A"
+  },
+  {
+   "name": "Adison Richards",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026A"
+  },
+  {
+   "name": "Davina Duerr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-001A"
+  },
+  {
+   "name": "Janice Zahn",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041A"
+  },
+  {
+   "name": "Brianna Thomas",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034A"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-18",
+   "chamber": "lower",
+   "motion": "House Committee on Labor & Workplace Standards: do pass",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=133277&actionText=LAWS%20-%20Majority%3B%20do%20pass.&mId=32856&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2025-02-27",
+   "chamber": "lower",
+   "motion": "House Committee on Appropriations: do pass 1st substitute bill proposed by Labor &amp; Workplace Standards",
+   "yes": 22,
+   "no": 7,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=133277&actionText=APP%20-%20Majority%3B%20do%20pass%201st%20substitute%20bill%20proposed%20by%20Labor%20%26amp%3B%20Workplace%20Standards.&mId=32909&isInit=False&bienni"
+  },
+  {
+   "date": "2025-03-08",
+   "chamber": "lower",
+   "motion": "House 3rd Reading & Final Passage",
+   "yes": 58,
+   "no": 38,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=133277&chamber=House&actionHistoryDate=03-08-2025&indexOnDayByChamber=1&billNumber=1622&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2025-04-01",
+   "chamber": "upper",
+   "motion": "Senate Committee on Labor & Commerce: do pass with amendment(s)",
+   "yes": 5,
+   "no": 4,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=133277&actionText=LC%20-%20Majority%3B%20do%20pass%20with%20amendment%28s%29.&mId=33201&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-01-28",
+   "chamber": "lower",
+   "motion": "House Committee on Appropriations: 2nd substitute bill be substituted, do pass",
+   "yes": 19,
+   "no": 8,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=133277&actionText=APP%20-%20Majority%3B%202nd%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=33782&isInit=False&biennium=2025-26"
+  }
+ ],
+ "signals": {
+  "days_since_action": 309,
+  "bipartisan_share": 0.106,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/1622-S2.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/HB1622/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

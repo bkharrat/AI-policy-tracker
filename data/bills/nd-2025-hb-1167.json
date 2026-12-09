@@ -1,0 +1,160 @@
+{
+ "id": "nd-2025-hb-1167",
+ "jurisdiction": {
+  "code": "ND",
+  "name": "North Dakota",
+  "level": "state"
+ },
+ "session": "69th Legislative Assembly",
+ "identifier": "HB1167",
+ "title": "Artificial intelligence disclosure statements.",
+ "summary": {
+  "text": "AN ACT to create and enact a new section to chapter 16.1-10 of the North Dakota Century Code, relating to artificial intelligence disclosure statements.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-20"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-04"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-07",
+  "last_action": "2025-04-14",
+  "enacted": "2025-04-11",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Filed with Secretary Of State 04/11",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jonathan Warrey",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-022"
+  },
+  {
+   "name": "Landon Bahl",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-017"
+  },
+  {
+   "name": "Nels Christianson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-018"
+  },
+  {
+   "name": "Josh Christy",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-027"
+  },
+  {
+   "name": "Gretchen Dobervich",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Dan Vollmer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-006"
+  },
+  {
+   "name": "Scott Meyer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "Jonathan Sickler",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Mark Weber",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-022"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-19",
+   "chamber": "lower",
+   "motion": "House Second reading",
+   "yes": 93,
+   "no": 0,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/hr-dailyjnl-30.pdf#Page715"
+  },
+  {
+   "date": "2025-03-18",
+   "chamber": "upper",
+   "motion": "Senate Second reading",
+   "yes": 46,
+   "no": 0,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/sr-dailyjnl-42.pdf#Page779"
+  },
+  {
+   "date": "2025-04-02",
+   "chamber": "lower",
+   "motion": "House Second reading",
+   "yes": 90,
+   "no": 0,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/hr-dailyjnl-53.pdf#Page1142"
+  }
+ ],
+ "signals": {
+  "days_since_action": 604,
+  "bipartisan_share": 0.111,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://ndlegis.gov/assembly/69-2025/regular/documents/25-0529-05000.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ND/bill/HB1167/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

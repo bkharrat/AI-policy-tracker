@@ -1,0 +1,180 @@
+{
+ "id": "nc-2025-h-1161",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "H1161",
+ "title": "Omnibus Artificial Intelligence Protections",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "election-deepfakes",
+  "government-use",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-30"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-30",
+  "last_action": "2026-05-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Ref to the Com on Appropriations, if favorable, Rules, Calendar, and Operations of the House",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Carolyn Logan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-101"
+  },
+  {
+   "name": "Maria Cervania",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-041"
+  },
+  {
+   "name": "Julia Greenfield",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-100"
+  },
+  {
+   "name": "Zack Forde-Hawkins",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-031"
+  },
+  {
+   "name": "Cynthia Ball",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-049"
+  },
+  {
+   "name": "Gloristine Brown",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Kanika Brown",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-071"
+  },
+  {
+   "name": "Deb Butler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Tracy Clark",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Mike Colvin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Allison Dahle",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Mary Harrison",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Frances Jackson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045"
+  },
+  {
+   "name": "Monika Johnson-Hostler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Marcia Morey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Renee Price",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-050"
+  },
+  {
+   "name": "James Roberson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Brian Turner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-116"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 219,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H1161v1.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/H1161/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

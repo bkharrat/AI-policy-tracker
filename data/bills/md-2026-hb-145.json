@@ -1,0 +1,121 @@
+{
+ "id": "md-2026-hb-145",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB145",
+ "title": "Election Law - Election Misinformation, Election Disinformation, and Deepfakes",
+ "summary": {
+  "text": "Requiring and authorizing the State Administrator of Elections to take certain actions if the State Administrator receives a credible report that election misinformation or election disinformation, including a deepfake, has been or is being communicated, disseminated, or distributed; requiring the Administrator to communicate accurate information to the public; and prohibiting a person, under certain circumstances, from knowingly or with reckless disregard using or disseminating a deepfake to produce materially false information.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-07-16",
+  "last_action": "2026-04-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred Rules",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jessica Feldmark",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-012"
+  },
+  {
+   "name": "Kris Fair",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "Mary Lehman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Sheila Ruth",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Jen Terrasa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-09",
+   "chamber": "lower",
+   "motion": "Floor Amendment 213325/1 (Delegate Arikan) Rejected",
+   "yes": 39,
+   "no": 90,
+   "result": "fail",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/1235.pdf"
+  },
+  {
+   "date": "2026-04-10",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 95,
+   "no": 36,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/1290.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 243,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0145t.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB145/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

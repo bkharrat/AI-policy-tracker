@@ -1,0 +1,110 @@
+{
+ "id": "nj-2024-s-4143",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "S4143",
+ "title": "Requires energy usage plan for proposed artificial intelligence data centers and cryptocurrency mining facilities; requires all electricity for artificial intelligence data centers and cryptocurrency mining facilities to be derived from new clean energy sources.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-20",
+  "last_action": "2025-06-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate Amendment (Voice) (Ruiz)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Robert Smith",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-017"
+  },
+  {
+   "name": "John McKeon",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-027"
+  },
+  {
+   "name": "Andrew Zwicker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Shirley Turner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Patrick Diegnan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-17",
+   "chamber": "upper",
+   "motion": "Senate Environment and Energy Committee: Reported Favorably",
+   "yes": 3,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/S4143"
+  }
+ ],
+ "signals": {
+  "days_since_action": 555,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/S4500/4143_R1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S4143/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

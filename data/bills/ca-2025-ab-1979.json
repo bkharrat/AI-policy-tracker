@@ -1,0 +1,177 @@
+{
+ "id": "ca-2025-ab-1979",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB1979",
+ "title": "Health care services: artificial intelligence.",
+ "summary": {
+  "text": "An act to add Chapter 25.5 (commencing with Section 22758.5) to Division 8 of the Business and Professions Code, and to amend Sections 56.05 and 56.06 of the Civil Code, relating to health care services.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-16"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-21"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-08-27"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-09-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-13",
+  "last_action": "2026-09-30",
+  "enacted": "2026-09-30",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State - Chapter 854, Statutes of 2026.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Mia Bonta",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-018"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-07",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Privacy and Consumer Protection]",
+   "yes": 12,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1979"
+  },
+  {
+   "date": "2026-04-21",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+   "yes": 11,
+   "no": 4,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1979"
+  },
+  {
+   "date": "2026-05-14",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 11,
+   "no": 4,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1979"
+  },
+  {
+   "date": "2026-05-21",
+   "chamber": "lower",
+   "motion": "AB 1979 Bonta Assembly Third Reading",
+   "yes": 48,
+   "no": 15,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1979"
+  },
+  {
+   "date": "2026-06-15",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Health]",
+   "yes": 7,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1979"
+  },
+  {
+   "date": "2026-07-01",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1979"
+  },
+  {
+   "date": "2026-08-03",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1979"
+  },
+  {
+   "date": "2026-08-13",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1979"
+  },
+  {
+   "date": "2026-08-26",
+   "chamber": "upper",
+   "motion": "Assembly 3rd Reading AB1979 Bonta By Cabaldon",
+   "yes": 30,
+   "no": 9,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1979"
+  },
+  {
+   "date": "2026-08-27",
+   "chamber": "lower",
+   "motion": "AB 1979 Bonta Concurrence in Senate Amendments",
+   "yes": 66,
+   "no": 10,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1979"
+  }
+ ],
+ "signals": {
+  "days_since_action": 70,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.806
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979#89CHP",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB1979/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

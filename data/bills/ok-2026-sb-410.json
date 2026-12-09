@@ -1,0 +1,117 @@
+{
+ "id": "ok-2026-sb-410",
+ "jurisdiction": {
+  "code": "OK",
+  "name": "Oklahoma",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB410",
+ "title": "Schools; requiring students beginning certain school year to complete a computer science unit to graduate with standard diploma. Effective date. Emergency.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-03"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-03",
+  "last_action": "2025-04-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Policy recommendation to the Education Oversight committee; Do Pass Common Education",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Brenda Stanley",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-042"
+  },
+  {
+   "name": "Dick Lowe",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-056"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-25",
+   "chamber": "upper",
+   "motion": "Senate: Education Committee: DO PASS AMENDED CS",
+   "yes": 9,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/Senate/SB410_VOTES.HTM"
+  },
+  {
+   "date": "2025-03-25",
+   "chamber": "upper",
+   "motion": "Senate: THIRD READING",
+   "yes": 44,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/Senate/SB410_VOTES.HTM"
+  },
+  {
+   "date": "2025-04-09",
+   "chamber": "lower",
+   "motion": "House: Common Education Committee: DO PASS",
+   "yes": 9,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/SB410_VOTES.HTM"
+  }
+ ],
+ "signals": {
+  "days_since_action": 608,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENGR/SB/SB410%20ENGR.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OK/bill/SB410/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

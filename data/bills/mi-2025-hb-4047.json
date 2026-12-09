@@ -1,0 +1,339 @@
+{
+ "id": "mi-2025-hb-4047",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "HB4047",
+ "title": "Civil procedure: civil actions; cause of action for media that falsely depicts an individual engaging in sexual conduct; provide for. Creates new act.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "sexual-deepfakes",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-30"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-30"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-24"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-08-19"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-08-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-30",
+  "last_action": "2025-08-26",
+  "enacted": "2025-08-26",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Assigned Pa 11'25 With Immediate Effect",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Matthew Bierlein",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-097"
+  },
+  {
+   "name": "Penelope Tsernoglou",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-075"
+  },
+  {
+   "name": "Tim Kelly",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-093"
+  },
+  {
+   "name": "Cam Cavitt",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-106"
+  },
+  {
+   "name": "Gregory Alexander",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-098"
+  },
+  {
+   "name": "Pat Outman",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-091"
+  },
+  {
+   "name": "Jasper Martus",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-069"
+  },
+  {
+   "name": "Denise Mentzer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Carrie Rheingans",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Matt Koleszar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Stephen Wooden",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-081"
+  },
+  {
+   "name": "Matt Longjohn",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Morgan Foreman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Natalie Price",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Peter Herzberg",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Erin Byrnes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Reggie Miller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Veronica Paiz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Joey Andrews",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Jason Morgan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Jimmie Wilson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Donavan McKinney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Jason Hoskins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Amos O'Neal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-094"
+  },
+  {
+   "name": "Kara Hope",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-074"
+  },
+  {
+   "name": "Sharon MacDonell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-056"
+  },
+  {
+   "name": "Jennifer Conlin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-048"
+  },
+  {
+   "name": "Stephanie Young",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Helena Scott",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Kelly Breen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Mai Xiong",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Laurie Pohutsky",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Emily Dievendorf",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-077"
+  },
+  {
+   "name": "Brenda Carter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-053"
+  },
+  {
+   "name": "Julie Rogers",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-16",
+   "chamber": "lower",
+   "motion": "Reported With Recommendation With Substitute H-2",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2025-HJ-04-16-035.htm"
+  },
+  {
+   "date": "2025-04-24",
+   "chamber": "lower",
+   "motion": "House Third Reading: Given Immediate Effect Roll Call #69",
+   "yes": 104,
+   "no": 1,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2025-HJ-04-24-039.htm"
+  },
+  {
+   "date": "2025-08-13",
+   "chamber": "upper",
+   "motion": "Reported Favorably With Substitute S-1 8/12/2025",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/Senate/htm/2025-SJ-08-13-069.htm"
+  },
+  {
+   "date": "2025-08-13",
+   "chamber": "upper",
+   "motion": "Senate Third Reading: Given Immediate Effect Roll Call # 209",
+   "yes": 32,
+   "no": 0,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/Senate/htm/2025-SJ-08-13-069.htm"
+  },
+  {
+   "date": "2025-08-19",
+   "chamber": "lower",
+   "motion": "House Third Reading: Roll Call #174",
+   "yes": 97,
+   "no": 5,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2025-HJ-08-19-072.htm"
+  }
+ ],
+ "signals": {
+  "days_since_action": 470,
+  "bipartisan_share": 0.143,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/publicact/htm/2025-PA-0011.htm",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/HB4047/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

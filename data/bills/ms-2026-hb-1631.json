@@ -1,0 +1,78 @@
+{
+ "id": "ms-2026-hb-1631",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1631",
+ "title": "Artificial general intelligence; create crime for sexual assault against.",
+ "summary": {
+  "text": "An Act To Prohibit Sexual Assault Against Artificial General Intelligence (agi); To Establish Penalties For Such Offenses; To Prohibit The Knowing Commercial Distribution Or Advertising Of Agi Intimacy Compatible Systems For Sexual Exploitation Without Required Safeguards; To Provide Civil Remedies Against Commercial Entities That Fail To Perform Safeguards As Required By This Act; To Bring Forward Sections 11-77-5, 97-3-101 And 97-29-59, Mississippi Code Of 1972, For The Purpose Of Possible Amendment; To Amend Sections 97-3-95 And 97-45-7, Mississippi Code Of 1972, To Make Minor Grammatical Corrections; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-19"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-19",
+  "last_action": "2026-02-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died In Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Henry Zuber",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-113"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 309,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1600-1699/HB1631IN.htm",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-02-03"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/HB1631/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

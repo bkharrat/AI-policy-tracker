@@ -1,0 +1,152 @@
+{
+ "id": "tn-2025-sb-1493",
+ "jurisdiction": {
+  "code": "TN",
+  "name": "Tennessee",
+  "level": "state"
+ },
+ "session": "114th General Assembly",
+ "identifier": "SB1493",
+ "title": "AN ACT to amend Tennessee Code Annotated, Title 29; Title 33; Title 39 and Title 47, relative to artificial intelligence.",
+ "summary": {
+  "text": "As enacted, requires TACIR to study artificial intelligence and submit a report to the governor and both speakers by January 31, 2027. - Amends TCA Title 29; Title 33; Title 39 and Title 47.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-23"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-04-30"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-18",
+  "last_action": "2026-05-27",
+  "enacted": "2026-05-22",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date(s) 05/22/2026",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Becky Massey",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Ken Yager",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-012"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-24",
+   "chamber": "upper",
+   "motion": "SENATE JUDICIARY COMMITTEE: Recommended for passage with amendment/s, refer to Senate Calendar Committee Ayes 7, Nays 0 PNV 2",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1493&ga=114"
+  },
+  {
+   "date": "2026-04-23",
+   "chamber": "lower",
+   "motion": "FLOOR VOTE: REGULAR CALENDAR AS AMENDED PASSAGE ON THIRD CONSIDERATION",
+   "yes": 88,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1493&ga=114"
+  },
+  {
+   "date": "2026-04-23",
+   "chamber": "lower",
+   "motion": "FLOOR VOTE: REGULAR CALENDAR MOTION TO ADOPT AMENDMENT # 4 BY ZACHARY PASSAGE ON THIRD CONSIDERATION",
+   "yes": 89,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1493&ga=114"
+  },
+  {
+   "date": "2026-04-23",
+   "chamber": "lower",
+   "motion": "FLOOR VOTE: REGULAR CALENDAR MOTION TO CONSIDER AMENDMENT # 4 BY ZACHARY PASSAGE ON THIRD CONSIDERATION",
+   "yes": 81,
+   "no": 7,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1493&ga=114"
+  },
+  {
+   "date": "2026-04-23",
+   "chamber": "upper",
+   "motion": "FLOOR VOTE: Motion to Adopt Amend# 3 by Senator Lowe",
+   "yes": 25,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1493&ga=114"
+  },
+  {
+   "date": "2026-04-23",
+   "chamber": "upper",
+   "motion": "FLOOR VOTE: Motion to Concur House Amendment # 4",
+   "yes": 26,
+   "no": 4,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1493&ga=114"
+  },
+  {
+   "date": "2026-04-23",
+   "chamber": "upper",
+   "motion": "FLOOR VOTE: as Amended Third Consideration",
+   "yes": 27,
+   "no": 0,
+   "result": "pass",
+   "url": "https://wapp.capitol.tn.gov/apps/Billinfo/Default?BillNumber=SB1493&ga=114"
+  }
+ ],
+ "signals": {
+  "days_since_action": 196,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://publications.tnsosfiles.com/acts/114/pub/pc1066.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TN/bill/SB1493/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

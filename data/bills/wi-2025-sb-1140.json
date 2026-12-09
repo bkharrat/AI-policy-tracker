@@ -1,0 +1,128 @@
+{
+ "id": "wi-2025-sb-1140",
+ "jurisdiction": {
+  "code": "WI",
+  "name": "Wisconsin",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB1140",
+ "title": "Algorithmic pricing of essential consumer goods, granting rule-making authority, and providing a penalty.",
+ "summary": {
+  "text": "An Act to create 100.309 of the statutes; Relating to: algorithmic pricing of essential consumer goods, granting rule-making authority, and providing a penalty.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-19"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-19",
+  "last_action": "2026-03-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senator Keyeski added as a coauthor",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jeff Smith",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "Timothy Carpenter",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-003"
+  },
+  {
+   "name": "Kristin Dassler-Alfheim",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Melissa Ratcliff",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-016"
+  },
+  {
+   "name": "Lori Palmeri",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Ryan Clancy",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-019"
+  },
+  {
+   "name": "Alex Joers",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-081"
+  },
+  {
+   "name": "Darrin Madison",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Renuka Mayadev",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-077"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 254,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/SB1140.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-23"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WI/bill/SB1140/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

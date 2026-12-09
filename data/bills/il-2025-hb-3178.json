@@ -1,0 +1,135 @@
+{
+ "id": "il-2025-hb-3178",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB3178",
+ "title": "DIGITAL PROTECT-USE OF REPLICA",
+ "summary": {
+  "text": "Amends the Digital Voice and Likeness Protection Act. Provides that a provision in an agreement between an individual and any other person for the performance of personal or professional services is unenforceable only as it relates to a new performance, fixed on or after January 1, 2026, by a digital replica of an individual if specified conditions are satisfied. Provides that the failure to include a reasonably specific description of the intended uses of a digital replica shall not render a provision in an agreement unenforceable when the uses of the digital replica are consistent with the terms of the contract for the performance of personal or professional services and the fundamental character of the photography or sound track as recorded or performed. Provides that the requirements do not affect any other provision of a contract. Makes other changes. Effective January 1, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-09"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-22"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-08-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-06",
+  "last_action": "2025-08-15",
+  "enacted": "2025-08-15",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Act . . . . . . . . . 104-0282",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jennifer Gong-Gershowitz",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-017"
+  },
+  {
+   "name": "Hoan Huynh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Mary Edly-Allen",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-031"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-09",
+   "chamber": "lower",
+   "motion": "Third Reading in House",
+   "yes": 114,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400HB3178_04092025_027000T.pdf"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "upper",
+   "motion": "Motion in Senate",
+   "yes": 58,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/10400HB3178_05222025_054069.pdf"
+  },
+  {
+   "date": "2025-03-19",
+   "chamber": "lower",
+   "motion": "House Judiciary - Civil Committee",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB3178_42485.pdf"
+  },
+  {
+   "date": "2025-04-30",
+   "chamber": "upper",
+   "motion": "Senate Judiciary Committee",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400HB3178_43792.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 481,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201405&DocName=10400HB3178enr&DocNum=3178&DocTypeID=HB&LegID=161617&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB3178/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

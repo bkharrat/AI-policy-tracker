@@ -1,0 +1,192 @@
+{
+ "id": "va-2025-sb-775",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB775",
+ "title": "Political campaign advertisements; synthetic media, penalty.",
+ "summary": {
+  "text": "Elections; political campaign advertisements; synthetic media; penalty. Prohibits electioneering communications containing synthetic media, as those terms are defined in the bill, from being published or broadcast without containing the following conspicuously displayed statement: \"This message contains synthetic media that has been altered from its original source or artificially generated and may present conduct or speech that did not occur.\" The bill creates a civil penalty not to exceed $25,000 for a violation of such prohibition and, for a willful violation, a Class 1 misdemeanor. The bill permits any registered voter who receives an electioneering communication in violation of this requirement to institute an action for preventative relief to prohibit the publication or dissemination of such electioneering communication, including an application for a permanent or temporary injunction. This bill is identical to HB 2479.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "vetoed",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-12-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2024-12-24"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-07"
+  },
+  {
+   "stage": "vetoed",
+   "date": "2025-03-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-12-24",
+  "last_action": "2025-04-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate sustained Governor's veto",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Scott Surovell",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-036"
+  },
+  {
+   "name": "Saddam Salim",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-037"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-28",
+   "chamber": "upper",
+   "motion": "Reported from Privileges and Elections with substitute (8-Y 7-N)",
+   "yes": 8,
+   "no": 7,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB775/20251/S08V835"
+  },
+  {
+   "date": "2025-02-03",
+   "chamber": "upper",
+   "motion": "Reported from Courts of Justice with substitute (8-Y 5-N 2-A)",
+   "yes": 8,
+   "no": 5,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB775/20251/S13V1107"
+  },
+  {
+   "date": "2025-02-04",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed (on 3rd reading) (40-Y 0-N)",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB775/20251/SV331"
+  },
+  {
+   "date": "2025-02-04",
+   "chamber": "upper",
+   "motion": "Passed Senate (23-Y 17-N)",
+   "yes": 23,
+   "no": 17,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB775/20251/SV332"
+  },
+  {
+   "date": "2025-02-04",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed (on 1st reading) (40-Y 0-N)",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB775/20251/SV328"
+  },
+  {
+   "date": "2025-02-14",
+   "chamber": "lower",
+   "motion": "Reported from Privileges and Elections with substitute (15-Y 7-N)",
+   "yes": 15,
+   "no": 7,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB775/20251/H18V2512824"
+  },
+  {
+   "date": "2025-02-19",
+   "chamber": "lower",
+   "motion": "Passed House with substitute (72-Y 25-N)",
+   "yes": 72,
+   "no": 25,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB775/20251/2518888"
+  },
+  {
+   "date": "2025-02-20",
+   "chamber": "upper",
+   "motion": "House substitute rejected by Senate (0-Y 39-N)",
+   "yes": 0,
+   "no": 39,
+   "result": "fail",
+   "url": "https://lis.virginia.gov/vote-details/SB775/20251/SV852"
+  },
+  {
+   "date": "2025-02-20",
+   "chamber": "upper",
+   "motion": "Senate acceded to request (38-Y 0-N)",
+   "yes": 38,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB775/20251/SV898"
+  },
+  {
+   "date": "2025-02-22",
+   "chamber": "lower",
+   "motion": "Conference report agreed to by House (71-Y 25-N)",
+   "yes": 71,
+   "no": 25,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB775/20251/2519201"
+  },
+  {
+   "date": "2025-02-22",
+   "chamber": "upper",
+   "motion": "Conference report agreed to by Senate (22-Y 18-N)",
+   "yes": 22,
+   "no": 18,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB775/20251/SV995"
+  }
+ ],
+ "signals": {
+  "days_since_action": 616,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.25
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20251/SB775/text/SB775ER",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/SB775/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

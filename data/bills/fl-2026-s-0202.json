@@ -1,0 +1,104 @@
+{
+ "id": "fl-2026-s-0202",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S0202",
+ "title": "Mandatory Human Reviews of Insurance Claim Denials",
+ "summary": {
+  "text": "Requiring that insurers' decisions to deny a claim or any portion of a claim be made by qualified human professionals; prohibiting the use of algorithms, artificial intelligence, or machine learning systems as the sole basis for determining whether to adjust or deny a claim; authorizing the Office of Insurance Regulation to conduct market conduct examinations and investigations under certain circumstances, etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-10-15"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-11-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-10-15",
+  "last_action": "2026-03-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Banking and Insurance",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jennifer Bradley",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Ileana Garcia",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-036"
+  },
+  {
+   "name": "Debbie Mayfield",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "Barbara Sharief",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-035"
+  },
+  {
+   "name": "Kristen Arrington",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-025"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 271,
+  "bipartisan_share": 0.4,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/202/BillText/Filed/HTML",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-13"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/S0202/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

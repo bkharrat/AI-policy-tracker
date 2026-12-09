@@ -1,0 +1,79 @@
+{
+ "id": "in-2025-hb-1620",
+ "jurisdiction": {
+  "code": "IN",
+  "name": "Indiana",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB1620",
+ "title": "Disclosure of artificial intelligence use in health care.",
+ "summary": {
+  "text": "Disclosure of artificial intelligence use in health care. Requires a health care provider to disclose to a patient the provider's use of artificial intelligence technology to: (1) make or inform any decision involved in the provision of health care to the patient; or (2) generate any part of a communication to the patient regarding the patient's health care. Requires an insurer that provides accident and sickness coverage to disclose to an insured the insurer's use of artificial intelligence technology to: (1) make or inform any decision involved in the provision of the coverage to the insured; or (2) generate any part of a communication to the insured regarding the coverage.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-21",
+  "last_action": "2025-01-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "First reading: referred to Committee on Public Health",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Joanna King",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-049"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 687,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1620/HB1620.01.INTR.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IN/bill/HB1620/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

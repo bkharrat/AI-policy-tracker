@@ -1,0 +1,152 @@
+{
+ "id": "az-2026-hb-2409",
+ "jurisdiction": {
+  "code": "AZ",
+  "name": "Arizona",
+  "level": "state"
+ },
+ "session": "Fifty-seventh Legislature - Second Regular Session (2026)",
+ "identifier": "HB2409",
+ "title": "Artificial intelligence; statewide education program",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-23"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-22",
+  "last_action": "2026-03-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate consent calendar",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Alexander Kolodin",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-003"
+  },
+  {
+   "name": "Joseph Chaplik",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "Janeen Connolly",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Laurin Hendrix",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Teresa Martinez",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Justin Wilmeth",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-002"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-12",
+   "chamber": "lower",
+   "motion": "House Artificial Intelligence & Innovation Committee Action (DP)",
+   "yes": 4,
+   "no": 3,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=84172&includeVotes=true&officialOnly=true#0"
+  },
+  {
+   "date": "2026-02-16",
+   "chamber": "lower",
+   "motion": "House Rules Committee Action (C&P)",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=84172&includeVotes=true&officialOnly=true#1"
+  },
+  {
+   "date": "2026-02-23",
+   "chamber": "lower",
+   "motion": "House - Third Reading",
+   "yes": 32,
+   "no": 25,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=84172&billStatusActionId=241443&includeVotes=true"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "upper",
+   "motion": "Senate Education Committee Action (DP)",
+   "yes": 4,
+   "no": 2,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=84172&includeVotes=true&officialOnly=true#2"
+  },
+  {
+   "date": "2026-03-09",
+   "chamber": "upper",
+   "motion": "Senate Rules Committee Action (PFC)",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=84172&includeVotes=true&officialOnly=true#3"
+  }
+ ],
+ "signals": {
+  "days_since_action": 275,
+  "bipartisan_share": 0.167,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.azleg.gov/legtext/57leg/2r/bills/hb2409h.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AZ/bill/HB2409/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

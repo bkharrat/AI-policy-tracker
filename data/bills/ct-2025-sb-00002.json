@@ -1,0 +1,363 @@
+{
+ "id": "ct-2025-sb-00002",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2025 General Assembly",
+ "identifier": "SB00002",
+ "title": "An Act Concerning Artificial Intelligence.",
+ "summary": {
+  "text": "To (1) establish various requirements concerning artificial intelligence systems, (2) require the Department of Economic and Community Development to (A) establish an artificial intelligence regulatory sandbox program, (B) plan to establish a technology transfer program, (C) establish a confidential computing cluster, (D) conduct a \"CT AI Symposium\", and (E) design an algorithmic computer model, (3) require the Board of Regents for Higher Education to establish a \"Connecticut AI Academy\" and require the Labor Department, and home visiting programs overseen by the Commissioner of Early Childhood, to provide information concerning said academy, (4) establish a Connecticut Technology Advisory Board, (5) modify the \"computer science education and workforce development account\", (6) modify the Technology Talent and Innovation Fund Advisory Committee, (7) establish an artificial intelligence systems fellowship program, (8) establish an artificial intelligence task force, (9) require state agencies to take various actions regarding generative artificial intelligence, and (10) prohibit dissemination of certain synthetic images.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-14"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-08",
+  "last_action": "2025-05-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Calendar Number 599",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Martin Looney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Robert Duff",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "Saud Anwar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Jorge Cabrera",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Christine Cohen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Mae Flexer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-029"
+  },
+  {
+   "name": "Sujata Gadkar-Wilcox",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "Herron Gaston",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-023"
+  },
+  {
+   "name": "Jan Hochadel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Paul Honig",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-008"
+  },
+  {
+   "name": "Julie Kushner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-024"
+  },
+  {
+   "name": "Matthew Lesser",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Rick Lopes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-006"
+  },
+  {
+   "name": "Cici Maher",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-026"
+  },
+  {
+   "name": "James Maroney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Martha Marx",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Douglas McCrory",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Patricia Miller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Norman Needleman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-033"
+  },
+  {
+   "name": "Catherine Osten",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "MD Rahman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Derek Slap",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Gary Winfield",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Geraldo Reyes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-075"
+  },
+  {
+   "name": "Tom Delnicki",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Nick Gauthier",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Rebecca Martinez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Roland Lemar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Marcus Brown",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-127"
+  },
+  {
+   "name": "Anthony Nolan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Hubert Delany",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-144"
+  },
+  {
+   "name": "William Heffernan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-115"
+  },
+  {
+   "name": "Bobby Gibson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Michael Shannon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-117"
+  },
+  {
+   "name": "Eilish Collins Main",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-146"
+  },
+  {
+   "name": "Lucy Dathan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-142"
+  },
+  {
+   "name": "Kaitlyn Shake",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-120"
+  },
+  {
+   "name": "Alphonse Paolillo",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-097"
+  },
+  {
+   "name": "Gary Turco",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Kadeem Roberts",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-137"
+  },
+  {
+   "name": "Heather Bond Somers",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "James Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Antonio Felipe",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-130"
+  },
+  {
+   "name": "Robert Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Travis Simms",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-140"
+  },
+  {
+   "name": "Hilda Santiago",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-084"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-14",
+   "chamber": "upper",
+   "motion": "Senate Roll Call Vote 173 ",
+   "yes": 32,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2025/VOTE/S/PDF/2025SV-00173-R00SB00002-SV.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 572,
+  "bipartisan_share": 0.043,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2025/TOB/S/PDF/2025SB-00002-R04-SB.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/SB00002/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

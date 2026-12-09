@@ -1,0 +1,143 @@
+{
+ "id": "md-2026-sb-114",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB114",
+ "title": "3-1-1 Systems - Expansion Program and Oversight Board - Establishment",
+ "summary": {
+  "text": "Establishing the Maryland 3-1-1 Oversight Board in the Maryland Information Network to oversee the expansion of 3-1-1 systems in Maryland; establishing the 3-1-1 Program to use certain artificial intelligence to answer certain questions and route certain calls in certain counties; and requiring creation and implementation of a plan to expand the 3-1-1 Program to all of the counties in Maryland after a certain time period.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "chatbots-minors",
+  "government-use",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-13"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-04-13"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-10-17",
+  "last_action": "2026-05-12",
+  "enacted": "2026-05-12",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by the Governor - Chapter 434",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Cheryl Kagan",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-017"
+  },
+  {
+   "name": "Paul Corderman",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Dalya Attar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-041"
+  },
+  {
+   "name": "Benjamin Brooks",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Brian Feldman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Kevin Harris",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Katie Hester",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-13",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 45,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/Senate/0387.pdf"
+  },
+  {
+   "date": "2026-04-13",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 133,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/1701.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 211,
+  "bipartisan_share": 0.143,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_434_sb0114t.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/SB114/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

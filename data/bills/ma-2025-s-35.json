@@ -1,0 +1,75 @@
+{
+ "id": "ma-2025-s-35",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "S35",
+ "title": "Fostering artificial intelligence responsibility",
+ "summary": {
+  "text": "For legislation to promote employee physical and mental health and wellbeing by limiting the use of electronic monitoring tools. Advanced Information Technology, the Internet and Cybersecurity.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-27",
+  "last_action": "2025-10-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Bill reported favorably by committee and referred to the committee on Senate Ways and Means",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Dylan Fernandes",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-PLYMOU"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 419,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/S35.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/S35/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

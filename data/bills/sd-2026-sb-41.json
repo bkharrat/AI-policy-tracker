@@ -1,0 +1,127 @@
+{
+ "id": "sd-2026-sb-41",
+ "jurisdiction": {
+  "code": "SD",
+  "name": "South Dakota",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB41",
+ "title": "Revise a provision related to criminal invasions of privacy, prohibit the creation and distribution of digitally fabricated material of an identifiable individual, and provide penalties therefor.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-01-16"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-03"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-03-30",
+  "enacted": "2026-03-30",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by the Governor on March 30, 2026 S.J. 548",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2026-01-15",
+   "chamber": "upper",
+   "motion": "Do Pass",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://sdlegislature.gov/api/Votes/82647"
+  },
+  {
+   "date": "2026-01-16",
+   "chamber": "upper",
+   "motion": "Do Pass",
+   "yes": 32,
+   "no": 0,
+   "result": "pass",
+   "url": "https://sdlegislature.gov/api/Votes/82708"
+  },
+  {
+   "date": "2026-03-02",
+   "chamber": "lower",
+   "motion": "Do Pass",
+   "yes": 8,
+   "no": 3,
+   "result": "pass",
+   "url": "https://sdlegislature.gov/api/Votes/84396"
+  },
+  {
+   "date": "2026-03-03",
+   "chamber": "lower",
+   "motion": "Do Pass Amended",
+   "yes": 60,
+   "no": 6,
+   "result": "pass",
+   "url": "https://sdlegislature.gov/api/Votes/84530"
+  },
+  {
+   "date": "2026-03-05",
+   "chamber": "upper",
+   "motion": "Concurred in amendments",
+   "yes": 34,
+   "no": 0,
+   "result": "pass",
+   "url": "https://sdlegislature.gov/api/Votes/84663"
+  }
+ ],
+ "signals": {
+  "days_since_action": 254,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mylrc.sdlegislature.gov/api/Documents/306427.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/SD/bill/SB41/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

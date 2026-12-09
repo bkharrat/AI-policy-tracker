@@ -1,0 +1,95 @@
+{
+ "id": "oh-2025-hb-628",
+ "jurisdiction": {
+  "code": "OH",
+  "name": "Ohio",
+  "level": "state"
+ },
+ "session": "136th General Assembly",
+ "identifier": "HB628",
+ "title": "License artificial intelligence risk mitigation organizations",
+ "summary": {
+  "text": "To enact sections 3755.01, 3755.02, 3755.03, 3755.04, 3755.041, 3755.05, 3755.06, 3755.07, 3755.08, 3755.09, 3755.091, 3755.10, 3755.11, and 3755.12 of the Revised Code to create an independent verification organization license for verifying artificial intelligence risk mitigation.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-11",
+  "last_action": "2026-02-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to committee: Technology and Innovation",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Ty Mathews",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-083"
+  },
+  {
+   "name": "Kellie Deeter",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-054"
+  },
+  {
+   "name": "Tex Fischer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-059"
+  },
+  {
+   "name": "Thomas Hall",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Kevin Ritter",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-094"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 308,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb628/00_IN/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OH/bill/HB628/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

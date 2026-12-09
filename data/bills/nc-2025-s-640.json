@@ -1,0 +1,108 @@
+{
+ "id": "nc-2025-s-640",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "S640",
+ "title": "AI Ethics and Literacy Across Education",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-25"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-25",
+  "last_action": "2025-03-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Ref To Com On Rules and Operations of the Senate",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Woodson Bradley",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-042"
+  },
+  {
+   "name": "Caleb Theodros",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-041"
+  },
+  {
+   "name": "Jay Chaudhuri",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-015"
+  },
+  {
+   "name": "Natalie Murdock",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "DeAndrea Salvador",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-039"
+  },
+  {
+   "name": "Kandie Smith",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Joyce Waddell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-040"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 623,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S640v1.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/S640/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

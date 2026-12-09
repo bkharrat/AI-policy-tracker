@@ -1,0 +1,156 @@
+{
+ "id": "nm-2025-hb-178",
+ "jurisdiction": {
+  "code": "NM",
+  "name": "New Mexico",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB178",
+ "title": "Nursing Practice Changes",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-28"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-04"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-20"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-28",
+  "last_action": "2025-04-08",
+  "enacted": "2025-04-08",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor - Chapter 101 - Apr. 8",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Janelle Anyanonu",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-019"
+  },
+  {
+   "name": "Cynthia Borrego",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-017"
+  },
+  {
+   "name": "Mark Duncan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Doreen Gallegos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Yanira Gurrola",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Pamelya Herndon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Dayan Hochman-Vigil",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Doreen Johnson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Jenifer Jones",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Elizabeth Stefanics",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-039"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-04",
+   "chamber": "lower",
+   "motion": "House Final Passage",
+   "yes": 56,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.nmlegis.gov/Sessions/25%20Regular/votes/HB0178HVOTE.pdf"
+  },
+  {
+   "date": "2025-03-20",
+   "chamber": "upper",
+   "motion": "Senate Final Passage",
+   "yes": 41,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nmlegis.gov/Sessions/25%20Regular/votes/HB0178SVOTE.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 610,
+  "bipartisan_share": 0.2,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.nmlegis.gov/Sessions/25%20Regular/final/HB0178.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NM/bill/HB178/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

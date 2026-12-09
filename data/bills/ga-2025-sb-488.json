@@ -1,0 +1,100 @@
+{
+ "id": "ga-2025-sb-488",
+ "jurisdiction": {
+  "code": "GA",
+  "name": "Georgia",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB488",
+ "title": "Torts; generative artificial intelligence systems shall constitute personal property for purposes of certain actions for product liability alleging injury to a minor; provide",
+ "summary": {
+  "text": "A BILL to be entitled an Act to amend Chapter 1 of Title 51 of the Official Code of Georgia Annotated, relating to general provisions relative to torts, so as to provide that generative artificial intelligence systems shall constitute personal property for purposes of certain actions for product liability alleging injury to a minor; to provide for liability of product sellers in such actions; to establish rebuttable presumptions relative to manufacturers and product sellers in such actions; to provide for definitions; to provide for an effective date and applicability; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-11"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-10",
+  "last_action": "2026-03-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate Tabled",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Ed Setzler",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-037"
+  },
+  {
+   "name": "Marty Harbin",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-016"
+  },
+  {
+   "name": "Sally Harrell",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-040"
+  },
+  {
+   "name": "Brian Strickland",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-042"
+  },
+  {
+   "name": "Elena Parent",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-044"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 278,
+  "bipartisan_share": 0.4,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/242170",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/GA/bill/SB488/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

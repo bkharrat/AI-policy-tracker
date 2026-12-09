@@ -1,0 +1,150 @@
+{
+ "id": "me-2025-ld-109",
+ "jurisdiction": {
+  "code": "ME",
+  "name": "Maine",
+  "level": "state"
+ },
+ "session": "132nd Legislature",
+ "identifier": "LD109",
+ "title": "Resolve, Directing the Maine Arts Commission to Study Federal and National Efforts to Protect Artists from Copyright Infringement by Artificial Intelligence Companies and Users and to Monitor Educational Use",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-22"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-23"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-08",
+  "last_action": "2025-07-08",
+  "enacted": "2025-06-25",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "HELD BY THE GOVERNOR.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Janice Dodge",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-039"
+  },
+  {
+   "name": "Poppy Arford",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-101"
+  },
+  {
+   "name": "Cheryl Golek",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-099"
+  },
+  {
+   "name": "Amy Kuhn",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-111"
+  },
+  {
+   "name": "Christina Mitchell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-110"
+  },
+  {
+   "name": "D. Ray",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "David Sinclair",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-050"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-22",
+   "chamber": "lower",
+   "motion": "Acc Maj Otp As Amended Rep RC #93",
+   "yes": 80,
+   "no": 64,
+   "result": "pass",
+   "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280095662&chamber=House&serialnumber=93"
+  },
+  {
+   "date": "2025-04-23",
+   "chamber": "upper",
+   "motion": "Accept Majority Ought To Pass As Amended Report RC #123",
+   "yes": 18,
+   "no": 14,
+   "result": "pass",
+   "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280095662&chamber=Senate&serialnumber=123"
+  },
+  {
+   "date": "2025-06-25",
+   "chamber": "lower",
+   "motion": "Recede And Concur RC #589",
+   "yes": 75,
+   "no": 64,
+   "result": "pass",
+   "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280095662&chamber=House&serialnumber=589"
+  }
+ ],
+ "signals": {
+  "days_since_action": 519,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP0074&item=6&snum=132",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ME/bill/LD109/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

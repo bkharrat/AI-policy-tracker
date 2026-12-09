@@ -1,0 +1,86 @@
+{
+ "id": "ny-2025-s-01815",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S01815",
+ "title": "Requires publishers of books created wholly or partially with the use of generative artificial intelligence to disclose such use of generative artificial intelligence before the completion of such sale; applies to all printed and digital books consisting of text, pictures, audio, puzzles, games or any combination thereof.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-14"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-14",
+  "last_action": "2026-04-01",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "REPORTED AND COMMITTED TO CONSUMER PROTECTION",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Nathalia Fernandez",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-034"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-01",
+   "chamber": "upper",
+   "motion": "Senate Internet And Technology Committee Vote",
+   "yes": 6,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S1815#SC1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 252,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S01815&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S01815",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S01815/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

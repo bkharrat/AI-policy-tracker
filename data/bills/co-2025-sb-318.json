@@ -1,0 +1,106 @@
+{
+ "id": "co-2025-sb-318",
+ "jurisdiction": {
+  "code": "CO",
+  "name": "Colorado",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB318",
+ "title": "Artificial Intelligence Consumer Protections",
+ "summary": {
+  "text": "Concerning consumer protections in interactions with artificial intelligence systems.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-04-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-28"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-04-28",
+  "last_action": "2025-05-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate Committee on Business, Labor, & Technology Postpone Indefinitely",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Robert Rodriguez",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-032"
+  },
+  {
+   "name": "Brianna Titone",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-027"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-05",
+   "chamber": "upper",
+   "motion": "Senate Business, Labor, & Technology: Postpone Senate Bill 25-318 indefinitely.",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/6a4104a3a717e90b87258c81005f8e89-sb25-318-0-activity-vote-summary"
+  },
+  {
+   "date": "2025-05-05",
+   "chamber": "upper",
+   "motion": "Senate Business, Labor, & Technology: Postpone Senate Bill 25-318 indefinitely.",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/6a4104a3a717e90b87258c81005f8e89-sb25-318-1-activity-vote-summary"
+  }
+ ],
+ "signals": {
+  "days_since_action": 583,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leg.colorado.gov/sites/default/files/documents/2025A/bills/2025a_318_01.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-05-05"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CO/bill/SB318/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

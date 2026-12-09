@@ -1,0 +1,119 @@
+{
+ "id": "ny-2025-a-08887",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A08887",
+ "title": "Requires advertisements to disclose the use of a synthetic performer; imposes a $1,000 civil penalty for a first violation and a $5,000 penalty for any subsequent violation.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-06-09"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-06-09"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-06-09",
+  "last_action": "2025-06-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "substituted by s8420a",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Linda Rosenthal",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-067"
+  },
+  {
+   "name": "Harry Bronson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-138"
+  },
+  {
+   "name": "Angelo Santabarbara",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-111"
+  },
+  {
+   "name": "Maryjane Shimsky",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Dana Levenberg",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-095"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-06-12",
+   "chamber": "lower",
+   "motion": "Assembly Rules Committee: Favorable",
+   "yes": 20,
+   "no": 9,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08887&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  },
+  {
+   "date": "2025-06-12",
+   "chamber": "lower",
+   "motion": "Assembly Ways And Means Committee: Favorable refer to committee Rules",
+   "yes": 30,
+   "no": 4,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08887&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC2"
+  }
+ ],
+ "signals": {
+  "days_since_action": 544,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08887&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A08887B",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A08887/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

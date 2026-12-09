@@ -1,0 +1,115 @@
+{
+ "id": "ca-2025-ab-1988",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB1988",
+ "title": "Companion chatbots: crisis interruption pauses.",
+ "summary": {
+  "text": "An act to add Chapter 22.2.6 (commencing with Section 22587.1) to Division 8 of the Business and Professions Code, relating to artificial intelligence.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-09"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-13",
+  "last_action": "2026-06-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "In committee: Set, final hearing. Hearing canceled at the request of author.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Gail Pellerin",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-028"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-16",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Health]",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1988"
+  },
+  {
+   "date": "2026-04-21",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Appropriations] with recommendation: To Consent Calendar",
+   "yes": 16,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1988"
+  },
+  {
+   "date": "2026-05-14",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1988"
+  },
+  {
+   "date": "2026-05-21",
+   "chamber": "lower",
+   "motion": "AB 1988 Pellerin Assembly Third Reading",
+   "yes": 73,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1988"
+  }
+ ],
+ "signals": {
+  "days_since_action": 166,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.323
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1988#98AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB1988/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

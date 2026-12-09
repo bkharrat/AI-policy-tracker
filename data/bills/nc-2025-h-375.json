@@ -1,0 +1,203 @@
+{
+ "id": "nc-2025-h-375",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "H375",
+ "title": "AI/Ban Deceptive Ads",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes",
+  "sexual-deepfakes",
+  "disclosure-labeling",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-11"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-11",
+  "last_action": "2025-03-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Ref to the Com on Commerce and Economic Development, if favorable, Election Law, if favorable, Judiciary 2, if favorable, Rules, Calendar, and Operations of the House",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Harry Warren",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-076"
+  },
+  {
+   "name": "Robert Davis",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Mike Schietzelt",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-035"
+  },
+  {
+   "name": "John Blust",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-062"
+  },
+  {
+   "name": "James Adams",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Jonathan Almond",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-073"
+  },
+  {
+   "name": "Jerry Branson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-059"
+  },
+  {
+   "name": "Terry Brown",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Allen Buansi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-056"
+  },
+  {
+   "name": "Tracy Clark",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Mary Harrison",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Cody Huneycutt",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-067"
+  },
+  {
+   "name": "Frances Jackson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045"
+  },
+  {
+   "name": "Carolyn Logan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-101"
+  },
+  {
+   "name": "Tim Longest",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Jarrod Lowery",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Jeffrey McNeely",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-084"
+  },
+  {
+   "name": "Garland Pierce",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-048"
+  },
+  {
+   "name": "Joe Pike",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Lindsey Prather",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-115"
+  },
+  {
+   "name": "Renee Price",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-050"
+  },
+  {
+   "name": "Bill Ward",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 636,
+  "bipartisan_share": 0.455,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H375v1.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/H375/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

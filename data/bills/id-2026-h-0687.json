@@ -1,0 +1,85 @@
+{
+ "id": "id-2026-h-0687",
+ "jurisdiction": {
+  "code": "ID",
+  "name": "Idaho",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "H0687",
+ "title": "Adds to existing law to establish provisions regarding unbiased artificial intelligence in state government purchasing.",
+ "summary": {
+  "text": "PROCUREMENT -- Adds to existing law to establish provisions regarding unbiased artificial intelligence in state government purchasing.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-17"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-02"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-16",
+  "last_action": "2026-03-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, read first time; referred to: State Affairs",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2026-03-02",
+   "chamber": "lower",
+   "motion": "House Third Reading",
+   "yes": 56,
+   "no": 11,
+   "result": "pass",
+   "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0687/"
+  }
+ ],
+ "signals": {
+  "days_since_action": 281,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0687.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ID/bill/H0687/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

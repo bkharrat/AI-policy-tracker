@@ -1,0 +1,208 @@
+{
+ "id": "nc-2025-h-565",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "H565",
+ "title": "Limit Use of AI Medicaid/Commercial Insurance",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-31"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-27",
+  "last_action": "2026-06-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Re-ref Com On Rules and Operations of the Senate",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Timothy Reeder",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-009"
+  },
+  {
+   "name": "Larry Potts",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-081"
+  },
+  {
+   "name": "Phillip Shepard",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-015"
+  },
+  {
+   "name": "Cody Huneycutt",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-067"
+  },
+  {
+   "name": "Eric Ager",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-114"
+  },
+  {
+   "name": "Gloristine Brown",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Kanika Brown",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-071"
+  },
+  {
+   "name": "Celeste Cairns",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Grant Campbell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-083"
+  },
+  {
+   "name": "Maria Cervania",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041"
+  },
+  {
+   "name": "Julia Greenfield",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-100"
+  },
+  {
+   "name": "Mary Harrison",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Zack Forde-Hawkins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Keith Kidwell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-079"
+  },
+  {
+   "name": "Nasif Majeed",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-099"
+  },
+  {
+   "name": "Jeffrey McNeely",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-084"
+  },
+  {
+   "name": "Ben Moss",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Ray Pickett",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-093"
+  },
+  {
+   "name": "Lindsey Prather",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-115"
+  },
+  {
+   "name": "Heather Rhyne",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-097"
+  },
+  {
+   "name": "Shelly Willingham",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-30",
+   "chamber": "lower",
+   "motion": "Second Reading",
+   "yes": 110,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.ncleg.gov/Legislation/Votes/RollCallVoteTranscript/2025/H/195"
+  }
+ ],
+ "signals": {
+  "days_since_action": 169,
+  "bipartisan_share": 0.476,
+  "lobbying_filings": 0,
+  "momentum": 0.318
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H565v5.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/H565/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

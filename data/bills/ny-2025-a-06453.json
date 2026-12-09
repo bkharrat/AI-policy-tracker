@@ -1,0 +1,388 @@
+{
+ "id": "ny-2025-a-06453",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A06453",
+ "title": "Relates to the training and use of artificial intelligence frontier models; defines terms; establishes remedies for violations.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-05",
+  "last_action": "2025-06-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "substituted by s6953b",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Alex Bores",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-073"
+  },
+  {
+   "name": "Micah Lasher",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-069"
+  },
+  {
+   "name": "Rebecca Seawright",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-076"
+  },
+  {
+   "name": "Amy Paulin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-088"
+  },
+  {
+   "name": "Yudelka Tapia",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-086"
+  },
+  {
+   "name": "Steven Raga",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Maryjane Shimsky",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Karines Reyes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-087"
+  },
+  {
+   "name": "Harvey Epstein",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-074"
+  },
+  {
+   "name": "Patrick Burke",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-142"
+  },
+  {
+   "name": "Andrew Hevesi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Patrick Carroll",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "John Zaccaro",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-080"
+  },
+  {
+   "name": "Alicia Hyndman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-029"
+  },
+  {
+   "name": "Donna Lupardo",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-123"
+  },
+  {
+   "name": "Rebecca Kassay",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Grace Lee",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-065"
+  },
+  {
+   "name": "Maritza Davila",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-053"
+  },
+  {
+   "name": "Tommy Schiavoni",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-001"
+  },
+  {
+   "name": "Jennifer Lunsford",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-135"
+  },
+  {
+   "name": "Keith Brown",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Michael Tannousis",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-064"
+  },
+  {
+   "name": "Emerita Torres",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-085"
+  },
+  {
+   "name": "Larinda Hooks",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Eddie Gibbs",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-068"
+  },
+  {
+   "name": "Gabriella Romero",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-109"
+  },
+  {
+   "name": "William Colton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "William Conrad",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-140"
+  },
+  {
+   "name": "Demond Meeks",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-137"
+  },
+  {
+   "name": "Deborah Glick",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Catalina Cruz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Brian Cunningham",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-043"
+  },
+  {
+   "name": "Phara Souffrant Forrest",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Monique Chandler-Waterman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-058"
+  },
+  {
+   "name": "Albert Stirpe",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-127"
+  },
+  {
+   "name": "Jordan Wright",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Jo Simon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Landon Dais",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-077"
+  },
+  {
+   "name": "Josh Jensen",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-134"
+  },
+  {
+   "name": "Nily Rozic",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Jessica Gonzalez-Rojas",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Michaelle Solages",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Emily Gallagher",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-050"
+  },
+  {
+   "name": "Steven Otis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-091"
+  },
+  {
+   "name": "Anna Kelles",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-125"
+  },
+  {
+   "name": "David Weprin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Aron Wieder",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-097"
+  },
+  {
+   "name": "Judy Griffin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-29",
+   "chamber": "lower",
+   "motion": "Assembly Science And Technology Committee: Favorable refer to committee Codes",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A06453&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  },
+  {
+   "date": "2025-06-12",
+   "chamber": "lower",
+   "motion": "Assembly Rules Committee: Favorable",
+   "yes": 21,
+   "no": 8,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A06453&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC2"
+  },
+  {
+   "date": "2025-06-12",
+   "chamber": "lower",
+   "motion": "Assembly Ways And Means Committee: Favorable refer to committee Rules",
+   "yes": 25,
+   "no": 9,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A06453&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC3"
+  }
+ ],
+ "signals": {
+  "days_since_action": 545,
+  "bipartisan_share": 0.062,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A06453&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A06453B",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A06453/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

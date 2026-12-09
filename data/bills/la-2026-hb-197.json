@@ -1,0 +1,78 @@
+{
+ "id": "la-2026-hb-197",
+ "jurisdiction": {
+  "code": "LA",
+  "name": "Louisiana",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB197",
+ "title": "Provides for the use of artificial intelligence by healthcare providers",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-18"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-18",
+  "last_action": "2026-03-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Read by title, under the rules, referred to the Committee on Health and Welfare.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jessica Domangue",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-053"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 275,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1439657",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/LA/bill/HB197/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

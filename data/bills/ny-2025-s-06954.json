@@ -1,0 +1,134 @@
+{
+ "id": "ny-2025-s-06954",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S06954",
+ "title": "Requires synthetic content creations system providers to include provenance data on synthetic content produced or modified by a synthetic content creations system that such provider makes available.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-27"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-12"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-06-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-27",
+  "last_action": "2026-06-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "returned to senate",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Andrew Gounardes",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-026"
+  },
+  {
+   "name": "Patricia Fahy",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-046"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-27",
+   "chamber": "upper",
+   "motion": "Senate Internet And Technology Committee Vote",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S6954#SC1"
+  },
+  {
+   "date": "2025-06-12",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 58,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S6954#SF1"
+  },
+  {
+   "date": "2026-02-25",
+   "chamber": "upper",
+   "motion": "Senate Internet And Technology Committee Vote",
+   "yes": 6,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S6954#SC2"
+  },
+  {
+   "date": "2026-06-03",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 60,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S6954#SF2"
+  },
+  {
+   "date": "2026-06-05",
+   "chamber": "lower",
+   "motion": "Assembly Floor Vote - Final Passage",
+   "yes": 141,
+   "no": 0,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S06954&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AF1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 188,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S06954&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S06954B",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S06954/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

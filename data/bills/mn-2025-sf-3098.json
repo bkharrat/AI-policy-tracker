@@ -1,0 +1,92 @@
+{
+ "id": "mn-2025-sf-3098",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "SF3098",
+ "title": "Prohibition from using artificial intelligence to dynamically set product prices",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-27"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-27",
+  "last_action": "2026-03-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Comm report: Amended, No recommendation, re-referred to Commerce and Consumer Protection",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Erin Maye Quade",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-056"
+  },
+  {
+   "name": "Liz Boldon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "Omar Fateh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-062"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 266,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3098/versions/1/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/SF3098/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

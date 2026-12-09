@@ -1,0 +1,236 @@
+{
+ "id": "pa-2025-hb-2006",
+ "jurisdiction": {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB2006",
+ "title": "Providing for safety regarding artificial intelligence in companionship applications; and imposing a penalty.",
+ "summary": {
+  "text": "An Act providing for safety regarding artificial intelligence in companionship applications; and imposing a penalty.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes",
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-11-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-11-06"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-09-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-11-06",
+  "last_action": "2026-10-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Communications & Technology",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Melissa Shusterman",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-157"
+  },
+  {
+   "name": "Ben Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-153"
+  },
+  {
+   "name": "Keith Harris",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-195"
+  },
+  {
+   "name": "Ismail Smith-Wade-El",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-049"
+  },
+  {
+   "name": "Benjamin Waxman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-182"
+  },
+  {
+   "name": "Tarah Probst",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-189"
+  },
+  {
+   "name": "Liz Hanbidge",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Mandy Steele",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Gregory Scott",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Jen Mazzocco",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Stephen Samuelson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-135"
+  },
+  {
+   "name": "David Madsen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-104"
+  },
+  {
+   "name": "Christopher Pielli",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-156"
+  },
+  {
+   "name": "Paul Friel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Johanny Cepeda-Freytiz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-129"
+  },
+  {
+   "name": "Joseph Webster",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-150"
+  },
+  {
+   "name": "Tarik Khan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-194"
+  },
+  {
+   "name": "Jacklyn Rusnock",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-126"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-23",
+   "chamber": "lower",
+   "motion": "House Communications &amp; Technology: PN2560 A03751, Adopt Amendment",
+   "yes": 14,
+   "no": 12,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=2551&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-06-23",
+   "chamber": "lower",
+   "motion": "House Communications &amp; Technology: PN2560, Report Bill As Amended",
+   "yes": 14,
+   "no": 12,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=2552&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-07-01",
+   "chamber": "lower",
+   "motion": "House Rules: PN3676, Re-report Bill As Committed",
+   "yes": 18,
+   "no": 15,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=67&rollcallid=2704&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-07-01",
+   "chamber": "lower",
+   "motion": "House Floor: PN3676 A04086",
+   "yes": 104,
+   "no": 98,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=1307"
+  },
+  {
+   "date": "2026-09-28",
+   "chamber": "lower",
+   "motion": "House Appropriations: PN3747, Re-report Bill As Committed",
+   "yes": 37,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=62&rollcallid=2805&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-09-28",
+   "chamber": "lower",
+   "motion": "House Floor: PN3747, FINAL PASSAGE",
+   "yes": 133,
+   "no": 70,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=1365"
+  }
+ ],
+ "signals": {
+  "days_since_action": 57,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.505
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2006/PN3747",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/PA/bill/HB2006/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

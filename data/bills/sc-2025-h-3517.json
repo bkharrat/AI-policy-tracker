@@ -1,0 +1,74 @@
+{
+ "id": "sc-2025-h-3517",
+ "jurisdiction": {
+  "code": "SC",
+  "name": "South Carolina",
+  "level": "state"
+ },
+ "session": "126th General Assembly",
+ "identifier": "H3517",
+ "title": "Deceptive and fraudulent deepfake media in elections",
+ "summary": {
+  "text": "Amend The South Carolina Code Of Laws By Adding Section 7-25-230 So As To Prohibit The Distribution Of Deceptive And Fraudulent Deepfake Media Of A Candidate Within Ninety Days Of An Election Unless The Media Includes Requisite Disclosure Language, And To Authorize A Candidate Whose Likeness Is Depicted In Media Distributed In Violation Of This Section To Seek Injunctive Or Other Equitable Relief As Well As An Action For Damages Against The Distributor Of The Media.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-12-05",
+  "last_action": "2025-01-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Committee on Judiciary",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jermaine Johnson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-052"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 694,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3517_20241205.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/SC/bill/H3517/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

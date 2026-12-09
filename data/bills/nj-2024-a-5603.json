@@ -1,0 +1,112 @@
+{
+ "id": "nj-2024-a-5603",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "A5603",
+ "title": "Prohibits advertising artificial intelligence system as licensed mental health professional.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-05-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-05-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-05",
+  "last_action": "2025-06-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported out of Assembly Committee, 2nd Reading",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "David Bailey",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-003"
+  },
+  {
+   "name": "William Sampson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-031"
+  },
+  {
+   "name": "Dan Hutchison",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-004"
+  },
+  {
+   "name": "Luanne Peterpaul",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Margie Donlon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-06-16",
+   "chamber": "lower",
+   "motion": "Assembly Science, Innovation and Technology Committee: Reported Favorably",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A5603"
+  }
+ ],
+ "signals": {
+  "days_since_action": 541,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/A6000/5603_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5603/2024",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

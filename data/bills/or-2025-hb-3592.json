@@ -1,0 +1,180 @@
+{
+ "id": "or-2025-hb-3592",
+ "jurisdiction": {
+  "code": "OR",
+  "name": "Oregon",
+  "level": "state"
+ },
+ "session": "2025 Legislative Measures",
+ "identifier": "HB3592",
+ "title": "Relating to artificial intelligence.",
+ "summary": {
+  "text": "Creates a commission on AI to be a central resource on the use of AI in this state. Directs the DOJ to hire a Chief Artificial Intelligence Officer. (Flesch Readability Score: 68.7). [Digest: Creates a commission on AI to be a central resource on the use of AI in this state. Directs the SCIO to hire a Chief Artificial Intelligence Officer. (Flesch Readability Score: 65.7).] Establishes the [Oregon] Senator Aaron Woods Commission on Artificial Intelligence within the Department of Justice. Establishes the commission's purpose to serve as a central resource to monitor the use of artificial intelligence technologies and systems in this state and report on long-term policy implications. Directs the commission to provide an annual report to the Legislative Assembly. Allows the commission to make recommendations for legislation, regulations or policies to the Legislative Assembly. Directs the [State Chief Information Officer] Attorney General to hire a Chief Artificial Intelligence Officer to assist the commission in carrying out the commission's duties. Allows the Department of Justice to charge a state or local agency or public body for the commission's services.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-18",
+  "last_action": "2025-06-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "In committee upon adjournment.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Daniel Nguyen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Aaron Woods",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-013"
+  },
+  {
+   "name": "Ben Bowman",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-025"
+  },
+  {
+   "name": "Tom Andersen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-019"
+  },
+  {
+   "name": "Farrah Chaichi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Lisa Fragala",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Zach Hudson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-049"
+  },
+  {
+   "name": "Shannon Isadore",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Kevin Mannix",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Pam Marsh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Sarah Finger McDonald",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Susan McLain",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-029"
+  },
+  {
+   "name": "Hoa Nguyen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-048"
+  },
+  {
+   "name": "Robert Nosse",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Jules Walters",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Courtney Neron Misslin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-06-11",
+   "chamber": "lower",
+   "motion": "House Committee Without recommendation as to passage, with amendments, and be referred to Ways and Means by prior reference. (Printed A-Eng.)",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://olis.oregonlegislature.gov/liz/2025R1/CommitteeReports/MajorityReport/39420"
+  }
+ ],
+ "signals": {
+  "days_since_action": 530,
+  "bipartisan_share": 0.062,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3592/A-Engrossed",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-06-27"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OR/bill/HB3592/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

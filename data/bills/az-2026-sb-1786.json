@@ -1,0 +1,169 @@
+{
+ "id": "az-2026-sb-1786",
+ "jurisdiction": {
+  "code": "AZ",
+  "name": "Arizona",
+  "level": "state"
+ },
+ "session": "Fifty-seventh Legislature - Second Regular Session (2026)",
+ "identifier": "SB1786",
+ "title": "Artificial intelligence; content verification",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-05",
+  "last_action": "2026-05-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Transmit to Senate",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Warren Petersen",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-014"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-18",
+   "chamber": "upper",
+   "motion": "Senate Judiciary and Elections Committee Action (DP)",
+   "yes": 4,
+   "no": 3,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=85450&includeVotes=true&officialOnly=true#0"
+  },
+  {
+   "date": "2026-02-23",
+   "chamber": "upper",
+   "motion": "Senate Rules Committee Action (PFC)",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=85450&includeVotes=true&officialOnly=true#1"
+  },
+  {
+   "date": "2026-03-02",
+   "chamber": "upper",
+   "motion": "Senate - Committee of the Whole (DP)",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=85450&billStatusActionId=242737&includeVotes=true"
+  },
+  {
+   "date": "2026-03-03",
+   "chamber": "upper",
+   "motion": "Senate - Third Reading",
+   "yes": 17,
+   "no": 13,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=85450&billStatusActionId=243112&includeVotes=true"
+  },
+  {
+   "date": "2026-03-26",
+   "chamber": "lower",
+   "motion": "House Artificial Intelligence & Innovation Committee Action (DPA)",
+   "yes": 4,
+   "no": 2,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=85450&includeVotes=true&officialOnly=true#2"
+  },
+  {
+   "date": "2026-03-30",
+   "chamber": "lower",
+   "motion": "House Rules Committee Action (C&P)",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusStandingAction/?billStatusId=85450&includeVotes=true&officialOnly=true#3"
+  },
+  {
+   "date": "2026-04-13",
+   "chamber": "lower",
+   "motion": "House - Committee of the Whole (DPA)",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=85450&billStatusActionId=245190&includeVotes=true"
+  },
+  {
+   "date": "2026-04-15",
+   "chamber": "lower",
+   "motion": "House - Third Reading",
+   "yes": 33,
+   "no": 20,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=85450&billStatusActionId=245286&includeVotes=true"
+  },
+  {
+   "date": "2026-04-27",
+   "chamber": "lower",
+   "motion": "Motion Motion by Representative Carbone that the House request the Senate to return SB1786 for the purpose of reconsideration. Motion Passed by vv.",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=85450&billStatusActionId=245488&includeVotes=true"
+  },
+  {
+   "date": "2026-05-04",
+   "chamber": "upper",
+   "motion": "Motion Without objection, at the request of the House of Representatives, Senate Bill 1786 be returned to the House of Representatives for the purpose of reconsideration. Hearing no objection, so ordered.",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://apps.azleg.gov/api/BillStatusFloorAction/?billStatusId=85450&billStatusActionId=245637&includeVotes=true"
+  }
+ ],
+ "signals": {
+  "days_since_action": 218,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.azleg.gov/legtext/57leg/2r/bills/sb1786h.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AZ/bill/SB1786/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

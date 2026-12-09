@@ -1,0 +1,86 @@
+{
+ "id": "nj-2026-a-5482",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A5482",
+ "title": "Establishes six month moratorium on approvals, construction, expansion, subsidies, and tax incentives for certain artificial intelligence data centers; creates Artificial Intelligence Data Center Impact Commission.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-09-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-09-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-09-14",
+  "last_action": "2026-09-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, Referred to Assembly State and Local Government Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Annette Quijano",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Balvir Singh",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-007"
+  },
+  {
+   "name": "Tennille McCoy",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 86,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.152
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A5500/5482_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5482/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

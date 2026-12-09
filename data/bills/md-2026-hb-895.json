@@ -1,0 +1,411 @@
+{
+ "id": "md-2026-hb-895",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB895",
+ "title": "Food Retailers and Third-Party Delivery Service Providers - Dynamic Pricing and Personal Data (Protection From Predatory Pricing Act)",
+ "summary": {
+  "text": "Prohibiting a food retailer and a third-party delivery service provider from engaging in the practice of dynamic pricing or using consumer personal data to set a price for consumer goods or services; prohibiting a food retailer and a third-party delivery service provider from using protected class data to offer, advertise, or sell a consumer good or service under certain circumstances; making a certain violation of the Act an unfair, abusive, or deceptive trade practice that is subject to enforcement and penalties; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "employment",
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-21"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-04-11"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-04",
+  "last_action": "2026-04-28",
+  "enacted": "2026-04-28",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by the Governor - Chapter 154",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Gabriel Acevero",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-039"
+  },
+  {
+   "name": "Nick Allen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Marlon Amprey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Dylan Behler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Harry Bhandari",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Adrian Boafo",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Derrick Coley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Eric Ebersole",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Mark Edelson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046"
+  },
+  {
+   "name": "Diana Fennell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Linda Foley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Catherine Forbes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-043"
+  },
+  {
+   "name": "Michael Griffith",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Michele Guyton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Andrea Harrison",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Terri Hill",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Kevin Hornberger",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Julian Ivey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Dana Jones",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Aaron Kaufman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Ken Kerr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "Robbyn Lewis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046"
+  },
+  {
+   "name": "Bernice Mireku-North",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "David Moon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Gabriel Moreno",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Julie Palakovich Carr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Cheryl Pasteur",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Edith Patterson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Scott Phillips",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Andrew Pruski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Denise Roberts",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Malcolm Ruff",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041"
+  },
+  {
+   "name": "Gary Simmons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Karen Simpson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "Jared Solomon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Ryan Spiegel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Vaughn Stewart",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-019"
+  },
+  {
+   "name": "Deni Taveras",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Karen Toles",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Chris Tomlinson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Veronica Turner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Joe Vogel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Courtney Watson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Jennifer White Holland",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Greg Wims",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Jamila Woods",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Natalie Ziegler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-009"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-20",
+   "chamber": "lower",
+   "motion": "Floor Amendment 473426/1 (Delegate Chisholm) Rejected",
+   "yes": 37,
+   "no": 92,
+   "result": "fail",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/0613.pdf"
+  },
+  {
+   "date": "2026-03-20",
+   "chamber": "lower",
+   "motion": "Floor Amendment 373526/1 (Delegate Hartman) Rejected",
+   "yes": 36,
+   "no": 90,
+   "result": "fail",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/0614.pdf"
+  },
+  {
+   "date": "2026-03-21",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 96,
+   "no": 32,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/0716.pdf"
+  },
+  {
+   "date": "2026-04-10",
+   "chamber": "upper",
+   "motion": "Third Readings Passed with Amendments",
+   "yes": 41,
+   "no": 1,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/Senate/1117.pdf"
+  },
+  {
+   "date": "2026-04-11",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 100,
+   "no": 31,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/House/1425.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 225,
+  "bipartisan_share": 0.064,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_154_hb0895e.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB895/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

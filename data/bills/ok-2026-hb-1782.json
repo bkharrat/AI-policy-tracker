@@ -1,0 +1,137 @@
+{
+ "id": "ok-2026-hb-1782",
+ "jurisdiction": {
+  "code": "OK",
+  "name": "Oklahoma",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1782",
+ "title": "Artificial intelligence education; creating the AI Education Innovation Act, the AI Education Innovation Revolving Fund and the AI Education Advisory Council; effective date.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-03"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-12"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-03",
+  "last_action": "2026-04-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Placed on General Order",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Anthony Moore",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-057"
+  },
+  {
+   "name": "Ally Seifried",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-002"
+  },
+  {
+   "name": "Danny Williams",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Nick Archer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-055"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-04",
+   "chamber": "lower",
+   "motion": "House: Appropriations and Budget Committee: DO PASS AS AMENDED BY CS",
+   "yes": 28,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/HB1782_VOTES.HTM"
+  },
+  {
+   "date": "2026-03-11",
+   "chamber": "lower",
+   "motion": "House: THIRD READING",
+   "yes": 81,
+   "no": 9,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/House/HB1782_VOTES.HTM"
+  },
+  {
+   "date": "2026-04-16",
+   "chamber": "upper",
+   "motion": "Senate: Technology & Telecommunications Committee: DO PASS",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/Senate/HB1782_VOTES.HTM"
+  },
+  {
+   "date": "2026-04-16",
+   "chamber": "upper",
+   "motion": "Senate: Technology & Telecommunications Committee: DO PASS AMENDED",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.oklegislature.gov/cf/2025-26%20SUPPORT%20DOCUMENTS/votes/Senate/HB1782_VOTES.HTM"
+  }
+ ],
+ "signals": {
+  "days_since_action": 232,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20FLR/SFLR/HB1782%20SFLR.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OK/bill/HB1782/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

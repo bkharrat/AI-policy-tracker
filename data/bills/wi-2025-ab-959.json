@@ -1,0 +1,138 @@
+{
+ "id": "wi-2025-ab-959",
+ "jurisdiction": {
+  "code": "WI",
+  "name": "Wisconsin",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB959",
+ "title": "The legal status of artificial intelligence.",
+ "summary": {
+  "text": "An Act to amend 990.01 (26); to create 134.44 of the statutes; Relating to: the legal status of artificial intelligence.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-29",
+  "last_action": "2026-03-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Failed to pass pursuant to Senate Joint Resolution 1",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Lindee Brill",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-027"
+  },
+  {
+   "name": "Barbara Dittrich",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-099"
+  },
+  {
+   "name": "David Armstrong",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-067"
+  },
+  {
+   "name": "Elijah Behnke",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-006"
+  },
+  {
+   "name": "Dan Knodl",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-024"
+  },
+  {
+   "name": "Dave Maxey",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-083"
+  },
+  {
+   "name": "David Murphy",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-056"
+  },
+  {
+   "name": "Adam Neylon",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-015"
+  },
+  {
+   "name": "Jerry O'Connor",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-060"
+  },
+  {
+   "name": "Andre Jacque",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "Romaine Quinn",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-025"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 261,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/AB959.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-23"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WI/bill/AB959/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

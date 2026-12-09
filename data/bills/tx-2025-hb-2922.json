@@ -1,0 +1,96 @@
+{
+ "id": "tx-2025-hb-2922",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB2922",
+ "title": "Relating to use of artificial intelligence in utilization review conducted for health benefit plans.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-19"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-18",
+  "last_action": "2025-03-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Insurance",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "David Spiller",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-068"
+  },
+  {
+   "name": "Cassandra Garcia Hernandez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-115"
+  },
+  {
+   "name": "Suleman Lalani",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-076"
+  },
+  {
+   "name": "Richard Hayes",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-057"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 630,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB02922I.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB2922/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

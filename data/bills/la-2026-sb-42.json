@@ -1,0 +1,418 @@
+{
+ "id": "la-2026-sb-42",
+ "jurisdiction": {
+  "code": "LA",
+  "name": "Louisiana",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB42",
+ "title": "Prohibits using artificial intelligence to create child sexual abuse materials. (8/1/26)",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-10"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-24"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-06-01"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-06-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-10",
+  "last_action": "2026-06-09",
+  "enacted": "2026-06-09",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date 8/1/2026.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Rick Edmonds",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Blake Miguez",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "Beryl Amedee",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-051"
+  },
+  {
+   "name": "Tony Bacala",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-059"
+  },
+  {
+   "name": "Mike Bayham",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-103"
+  },
+  {
+   "name": "Stephanie Berault",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-076"
+  },
+  {
+   "name": "Beth Billings",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-056"
+  },
+  {
+   "name": "Doyle Boudreaux",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Delisha Boyd",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-102"
+  },
+  {
+   "name": "Reese Broussard",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Marcus Bryant",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Dewith Carrier",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Kim Carver",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-089"
+  },
+  {
+   "name": "Emily Chenevert",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Kimberly Coates",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-073"
+  },
+  {
+   "name": "Raymond Crews",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Kellee Dickerson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-064"
+  },
+  {
+   "name": "Peter Egan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-074"
+  },
+  {
+   "name": "Gabe Firment",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Adrian Fisher",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Aimee Freeman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-098"
+  },
+  {
+   "name": "Barbara Freiberg",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Brian Glorioso",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-090"
+  },
+  {
+   "name": "Dodie Horton",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Mike Johnson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Alonzo Knox",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-093"
+  },
+  {
+   "name": "Jeremy LaCombe",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Vanessa Caston Lafleur",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-101"
+  },
+  {
+   "name": "Jacob Landry",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-049"
+  },
+  {
+   "name": "Ed Larvadain",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Rodney Lyons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-087"
+  },
+  {
+   "name": "Shane Mack",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Chasity Martinez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Michael Melerine",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Pat Moore",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Ed Murray",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-097"
+  },
+  {
+   "name": "Candace Newell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-099"
+  },
+  {
+   "name": "Paul Sawyer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-069"
+  },
+  {
+   "name": "Rodney Schamerhorn",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Laurie Schlegel",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-082"
+  },
+  {
+   "name": "Annie Spell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-045"
+  },
+  {
+   "name": "Sylvia Taylor",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Lauren Ventrella",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-065"
+  },
+  {
+   "name": "Debbie Villio",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-079"
+  },
+  {
+   "name": "Mark Wright",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-077"
+  },
+  {
+   "name": "John Wyble",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-075"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-23",
+   "chamber": "upper",
+   "motion": "Senate Vote on SB 42 FINAL PASSAGE (#86)",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1452845"
+  },
+  {
+   "date": "2026-05-07",
+   "chamber": "lower",
+   "motion": "House Vote on SB 42 FINAL PASSAGE (#995)",
+   "yes": 96,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1470243"
+  },
+  {
+   "date": "2026-05-07",
+   "chamber": "lower",
+   "motion": "House Vote on SB 42 FINAL PASSAGE (#1029)",
+   "yes": 90,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1470317"
+  },
+  {
+   "date": "2026-05-18",
+   "chamber": "upper",
+   "motion": "Senate Vote on SB 42 AMENDMENT # 870 BY EDMONDS REJECT (#891)",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1473520"
+  },
+  {
+   "date": "2026-05-18",
+   "chamber": "upper",
+   "motion": "Senate Vote on SB 42 REJECT (#891)",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1473764"
+  },
+  {
+   "date": "2026-05-29",
+   "chamber": "upper",
+   "motion": "Senate Vote on SB 42 ADOPT (#1567)",
+   "yes": 35,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1478934"
+  },
+  {
+   "date": "2026-05-31",
+   "chamber": "lower",
+   "motion": "House Vote on SB 42 ADOPT CONFERENCE REPORT (#1792)",
+   "yes": 91,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479323"
+  }
+ ],
+ "signals": {
+  "days_since_action": 183,
+  "bipartisan_share": 0.283,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1481251",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/LA/bill/SB42/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

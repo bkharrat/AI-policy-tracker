@@ -1,0 +1,79 @@
+{
+ "id": "ny-2025-a-11175",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A11175",
+ "title": "Requires state-level public employers that intend to begin any procurement process or plan to acquire or deploy any new application or technology that utilizes an artificial intelligence model or artificial intelligence system to notify any duly recognized and certified employee representative of such intention no less than twelve months before commencing such process.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-05-01"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-01"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-01",
+  "last_action": "2026-05-01",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to governmental employees",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Harry Bronson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-138"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 222,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A11175&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A11175",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A11175/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,129 @@
+{
+ "id": "va-2026-sb-586",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB586",
+ "title": "Health carriers; use of artificial intelligence, disclosures.",
+ "summary": {
+  "text": "Health carriers; use of artificial intelligence; disclosures. Requires health carriers to disclose to the State Corporation Commission's Bureau of Insurance how artificial intelligence is used to manage claims coverage and to submit all information enabling decisions made by artificial intelligence to the Bureau upon request. The bill also requires health carriers to provide notice to enrollees and health care providers when artificial intelligence has been used to issue an adverse determination and to provide a clear and timely process for appeal of such determination.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-14",
+  "last_action": "2026-02-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Continued to next session in Communications, Technology and Innovation (Voice Vote)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Saddam Salim",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-037"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed Block Vote (on 1st reading) (40-Y 0-N 0-A)",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB586/20261/SV220"
+  },
+  {
+   "date": "2026-02-06",
+   "chamber": "upper",
+   "motion": "Read third time and passed Senate (22-Y 18-N 0-A)",
+   "yes": 22,
+   "no": 18,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB586/20261/SV258"
+  },
+  {
+   "date": "2026-02-06",
+   "chamber": "upper",
+   "motion": "Reconsideration of passage agreed to by Senate",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB586/20261/SV262"
+  },
+  {
+   "date": "2026-02-06",
+   "chamber": "upper",
+   "motion": "Read third time and passed Senate (23-Y 16-N 0-A)",
+   "yes": 23,
+   "no": 16,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB586/20261/SV263"
+  },
+  {
+   "date": "2026-02-02",
+   "chamber": "upper",
+   "motion": "Reported from Commerce and Labor with substitute (9-Y 6-N)",
+   "yes": 9,
+   "no": 6,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB586/20261/S2V906"
+  }
+ ],
+ "signals": {
+  "days_since_action": 289,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/SB586/text/SB586S1",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/SB586/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

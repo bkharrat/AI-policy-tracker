@@ -1,0 +1,153 @@
+{
+ "id": "pa-2025-hb-2786",
+ "jurisdiction": {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB2786",
+ "title": "In student supports, providing for artificial intelligence policy.",
+ "summary": {
+  "text": "An Act amending the act of March 10, 1949 (P.L.30, No.14), known as the Public School Code of 1949, in student supports, providing for artificial intelligence policy.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-09-25"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-09-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-09-25",
+  "last_action": "2026-10-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Laid on the table",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Brandon Dukes",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-012"
+  },
+  {
+   "name": "Jose Giral",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-180"
+  },
+  {
+   "name": "Christopher Pielli",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-156"
+  },
+  {
+   "name": "Ben Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-153"
+  },
+  {
+   "name": "Ed Neilson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-174"
+  },
+  {
+   "name": "Peter Schweyer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-134"
+  },
+  {
+   "name": "Nikki Rivera",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "James Haddock",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-118"
+  },
+  {
+   "name": "Dan Williams",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-074"
+  },
+  {
+   "name": "John Inglis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Johanny Cepeda-Freytiz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-129"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-10-06",
+   "chamber": "lower",
+   "motion": "House Education: PN3929 A04448, Adopt Amendment",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=12&rollcallid=2969&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2026-10-06",
+   "chamber": "lower",
+   "motion": "House Education: PN3929, Report Bill As Amended",
+   "yes": 14,
+   "no": 12,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=12&rollcallid=2970&sessYr=2025&sessInd=0"
+  }
+ ],
+ "signals": {
+  "days_since_action": 64,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.164
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB2786/PN4006",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/PA/bill/HB2786/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

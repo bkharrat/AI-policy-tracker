@@ -1,0 +1,84 @@
+{
+ "id": "mo-2025-hb-362",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB362",
+ "title": "Creates the offense of and civil penalties for disclosure of intimate digital depictions",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-30"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-12-03",
+  "last_action": "2025-04-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Perfected with Amendments (H) - HA 1, adopted",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Cecelie Williams",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-111"
+  },
+  {
+   "name": "Terri Violet",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-104"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 595,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://documents.house.mo.gov/billtracking/bills251/hlrbillspdf/1251H.02P.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/HB362/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

@@ -1,0 +1,102 @@
+{
+ "id": "mn-2025-sf-1857",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "SF1857",
+ "title": "Minor access to chatbots for conversational purposes by persons prohibition, penalties provided",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-24"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-24",
+  "last_action": "2026-04-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Author added Klein",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Erin Maye Quade",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-056"
+  },
+  {
+   "name": "Eric Lucero",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-030"
+  },
+  {
+   "name": "Zaynab Mohamed",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-063"
+  },
+  {
+   "name": "Clare Oumou Verbeten",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-066"
+  },
+  {
+   "name": "Matt Klein",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-053"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 246,
+  "bipartisan_share": 0.2,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/1857/versions/2/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/SF1857/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

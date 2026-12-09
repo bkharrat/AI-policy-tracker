@@ -1,0 +1,209 @@
+{
+ "id": "il-2025-sb-0316",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB0316",
+ "title": "BUSINESS-TECH",
+ "summary": {
+  "text": "Creates the Artificial Intelligence Companion Model Safety Act. Provides that an operator shall not make available or deploy an artificial intelligence companion unless the artificial intelligence companion maintains and implements a protocol to detect and address suicidal ideation or expressions of self-harm by a user to the artificial intelligence companion. Requires an operator to provide a clear and conspicuous notification to a user, either verbally or in writing, in the language that the user is interacting with the artificial intelligence companion, that the user is communicating with an automated system and not with a human. Provides that an operator shall, for a user that the operator determines to be a minor, or if the operator's artificial intelligence companion is directed to minors, implement reasonable measures to prevent its artificial intelligence companion from generating or producing material that is harmful to minors or directly stating that the minor should engage in conduct that is harmful to minors. Provides that a violation of specified provisions constitutes an unlawful practice under the Consumer Fraud and Deceptive Business Practices Act. Specifies that the remedies provided in the Act are cumulative and do not preclude any other lawful civil, administrative, or criminal remedy available under State or federal law, including, but not limited to, product liability actions. Amends the State Finance Act, the Wellness and Oversight for Psychological Resources Act, and the Consumer Fraud and Deceptive Business Practices Act to make conforming changes. Effective January 1, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-06-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-24",
+  "last_action": "2026-06-15",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Added Alternate Chief Co-Sponsor Rep. Janet Yang Rohr",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Laura Ellman",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "Mary Edly-Allen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Rachel Ventura",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-043"
+  },
+  {
+   "name": "Mike Porfirio",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Lakesia Collins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Javier Cervantes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "Mattie Hunter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Meg Loughran Cappel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-049"
+  },
+  {
+   "name": "Sara Feigenholtz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-006"
+  },
+  {
+   "name": "Laura Fine",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Li Arellano",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-037"
+  },
+  {
+   "name": "Mark Walker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Donald DeWitte",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-033"
+  },
+  {
+   "name": "Sally Turner",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-044"
+  },
+  {
+   "name": "Jennifer Gong-Gershowitz",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-017"
+  },
+  {
+   "name": "Janet Yang Rohr",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-19",
+   "chamber": "upper",
+   "motion": "Senate Executive Committee",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB0316_42687.pdf"
+  },
+  {
+   "date": "2026-05-13",
+   "chamber": "upper",
+   "motion": "Senate Executive Committee",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB0316SFA1_46996.pdf"
+  },
+  {
+   "date": "2026-05-20",
+   "chamber": "upper",
+   "motion": "Senate Executive Committee",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB0316SFA2_47147.pdf"
+  },
+  {
+   "date": "2026-05-21",
+   "chamber": "upper",
+   "motion": "Senate Third Reading",
+   "yes": 57,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/10400SB0316_05212026_016000T.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 177,
+  "bipartisan_share": 0.188,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197588&DocName=10400SB0316eng&DocNum=316&DocTypeID=SB&LegID=157798&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB0316/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

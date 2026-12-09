@@ -1,0 +1,76 @@
+{
+ "id": "hi-2026-hb-487",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB487",
+ "title": "Relating To Government Efficiency.",
+ "summary": {
+  "text": "Appropriate funds to the legislative reference bureau to procure artificial intelligence software and analytic services to streamline state law and regulations. Requires a report to the legislature.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-12-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-17",
+  "last_action": "2025-12-08",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Carried over to 2026 Regular Session.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Chris Muraoka",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-045"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 366,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB487_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/HB487/2026",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}

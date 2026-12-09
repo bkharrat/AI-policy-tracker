@@ -1,0 +1,143 @@
+{
+ "id": "wi-2025-ab-377",
+ "jurisdiction": {
+  "code": "WI",
+  "name": "Wisconsin",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB377",
+ "title": "Establishing English as the official state language, use of artificial intelligence or other machine-assisted translation tools in lieu of appointing English language interpreters, and use of English for governmental oral and written communication and for nongovernmental purposes. (FE)",
+ "summary": {
+  "text": "An Act to amend 885.37 (1), 885.37 (3) (b) and 885.38 (3) (a) (intro.); to create 1.101 of the statutes; Relating to: establishing English as the official state language, use of artificial intelligence or other machine-assisted translation tools in lieu of appointing English language interpreters, and use of English for governmental oral and written communication and for nongovernmental purposes. (FE)",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-07-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-07-17"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-01-15"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-07-17",
+  "last_action": "2026-03-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Failed to concur in pursuant to Senate Joint Resolution 1",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "David Murphy",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-056"
+  },
+  {
+   "name": "Elijah Behnke",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-006"
+  },
+  {
+   "name": "Robert Brooks",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-059"
+  },
+  {
+   "name": "Rick Gundrum",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-058"
+  },
+  {
+   "name": "Rob Kreibich",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-028"
+  },
+  {
+   "name": "Dave Maxey",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-083"
+  },
+  {
+   "name": "Jerry O'Connor",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-060"
+  },
+  {
+   "name": "Andre Jacque",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "Steve Nass",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-011"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-15",
+   "chamber": "lower",
+   "motion": "Assembly: Read a third time and passed",
+   "yes": 51,
+   "no": 45,
+   "result": "pass",
+   "url": "https://docs.legis.wisconsin.gov/document/votes/2025/av0163"
+  }
+ ],
+ "signals": {
+  "days_since_action": 261,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/AB377.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-23"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WI/bill/AB377/2025",
+   "retrieved_at": "2026-12-09T10:20:23Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:20:23Z"
+}
