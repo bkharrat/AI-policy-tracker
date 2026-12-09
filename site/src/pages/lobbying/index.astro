@@ -33,7 +33,7 @@ for (const o of all) {
 const mostLobbied = (fed: boolean) =>
   [...perBill.entries()]
     .map(([id, set]) => ({ bill: byId.get(id), n: set.size }))
-    .filter((x): x is { bill: Bill; n: number } => !!x.bill && (x.bill.jurisdiction.level === "federal") === fed && (!fed || x.bill.tier === 1))
+    .filter((x): x is { bill: Bill; n: number } => !!x.bill && (x.bill.jurisdiction.level === "federal") === fed && x.bill.tier === 1)
     .sort((a, b) => b.n - a.n)
     .slice(0, 12);
 const fedTop = mostLobbied(true);
@@ -89,7 +89,7 @@ const fedFresh = data.federal.retrieved_at ? fmtDate(data.federal.retrieved_at.s
 
   <section class="section" id="bills">
     <h2>The most-lobbied AI bills</h2>
-    <p class="quiet small">Counted by the number of organizations that named a bill in a lobbying report or went on record about it.</p>
+    <p class="quiet small">Bills whose main subject is AI, counted by the number of organizations that named the bill in a lobbying report or went on record about it.</p>
     <div class="two-col">
       <div>
         <h3 class="col-h">In Congress</h3>
