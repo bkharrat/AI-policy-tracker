@@ -1,0 +1,1239 @@
+{
+ "_note": "Pages shaped like GET https://lda.gov/api/v1/filings/?filing_year=<year>&ordering=dt_posted responses (field names from https://lda.gov/api/openapi/v1/ and a live response). Registrants, clients and lobbyists are fictional. The real API returns up to 25 filings a page; these pages are short so pagination is exercised.",
+ "pages": {
+  "2025": [
+   {
+    "count": 4,
+    "next": null,
+    "previous": null,
+    "results": [
+     {
+      "url": "https://lda.gov/api/v1/filings/5f0c1d2e-0000-4000-8000-000000000001/",
+      "filing_uuid": "5f0c1d2e-0000-4000-8000-000000000001",
+      "filing_type": "Q1",
+      "filing_type_display": "1st Quarter - Report",
+      "filing_year": 2025,
+      "filing_period": "first_quarter",
+      "filing_period_display": "1st Quarter (Jan 1 - Mar 31)",
+      "filing_document_url": "https://lda.gov/filings/public/filing/5f0c1d2e-0000-4000-8000-000000000001/print/",
+      "filing_document_content_type": "text/html",
+      "income": "80000.00",
+      "expenses": null,
+      "expenses_method": null,
+      "expenses_method_display": null,
+      "posted_by_name": "Dana Whitfield",
+      "dt_posted": "2025-04-18T15:02:11-04:00",
+      "termination_date": null,
+      "registrant_country": "United States of America",
+      "registrant_ppb_country": null,
+      "registrant_address_1": "1100 EXAMPLE AVE NW",
+      "registrant_address_2": null,
+      "registrant_different_address": false,
+      "registrant_city": "Washington",
+      "registrant_state": "DC",
+      "registrant_zip": "20001",
+      "registrant": {
+       "id": 401100001,
+       "url": "https://lda.gov/api/v1/registrants/401100001/",
+       "house_registrant_id": 91001,
+       "name": "BLUE RIDGE POLICY GROUP LLC",
+       "description": null,
+       "address_1": "1100 EXAMPLE AVE NW",
+       "address_2": null,
+       "address_3": null,
+       "address_4": null,
+       "city": "Washington",
+       "state": "DC",
+       "state_display": "District of Columbia",
+       "zip": "20001",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "contact_name": "DANA WHITFIELD",
+       "contact_telephone": "+1 202-555-0100",
+       "dt_updated": "2025-01-15T10:00:00.000000-05:00"
+      },
+      "client": {
+       "id": 300001,
+       "url": "https://lda.gov/api/v1/clients/300001/",
+       "client_id": 300001,
+       "name": "NOVA MODELS INC",
+       "general_description": "Developer of large language models",
+       "client_government_entity": null,
+       "client_self_select": false,
+       "state": "CA",
+       "state_display": "California",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_state": "CA",
+       "ppb_state_display": "California",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "effective_date": "2024-02-01"
+      },
+      "lobbying_activities": [
+       {
+        "general_issue_code": "CPI",
+        "general_issue_code_display": "Computer Industry",
+        "description": "H.R. 1234 / S. 146, TAKE IT DOWN Act. Issues related to artificial intelligence safety, frontier model evaluations and export controls on AI chips.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       },
+       {
+        "general_issue_code": "SCI",
+        "general_issue_code_display": "Science/Technology",
+        "description": "H.R. 1234 / S. 146, TAKE IT DOWN Act. Issues related to artificial intelligence safety, frontier model evaluations and export controls on AI chips.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       }
+      ],
+      "conviction_disclosures": [],
+      "foreign_entities": [],
+      "affiliated_organizations": []
+     },
+     {
+      "url": "https://lda.gov/api/v1/filings/5f0c1d2e-0000-4000-8000-000000000002/",
+      "filing_uuid": "5f0c1d2e-0000-4000-8000-000000000002",
+      "filing_type": "RR",
+      "filing_type_display": "Registration",
+      "filing_year": 2025,
+      "filing_period": null,
+      "filing_period_display": null,
+      "filing_document_url": "https://lda.gov/filings/public/filing/5f0c1d2e-0000-4000-8000-000000000002/print/",
+      "filing_document_content_type": "text/html",
+      "income": null,
+      "expenses": null,
+      "expenses_method": null,
+      "expenses_method_display": null,
+      "posted_by_name": "Sam Okafor",
+      "dt_posted": "2025-04-25T09:30:00-04:00",
+      "termination_date": null,
+      "registrant_country": "United States of America",
+      "registrant_ppb_country": null,
+      "registrant_address_1": "1100 EXAMPLE AVE NW",
+      "registrant_address_2": null,
+      "registrant_different_address": false,
+      "registrant_city": "Arlington",
+      "registrant_state": "VA",
+      "registrant_zip": "22201",
+      "registrant": {
+       "id": 401100005,
+       "url": "https://lda.gov/api/v1/registrants/401100005/",
+       "house_registrant_id": 91005,
+       "name": "KESTREL CONSULTING",
+       "description": null,
+       "address_1": "1100 EXAMPLE AVE NW",
+       "address_2": null,
+       "address_3": null,
+       "address_4": null,
+       "city": "Arlington",
+       "state": "VA",
+       "state_display": "Virginia",
+       "zip": "22201",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "contact_name": "SAM OKAFOR",
+       "contact_telephone": "+1 202-555-0100",
+       "dt_updated": "2025-01-15T10:00:00.000000-05:00"
+      },
+      "client": {
+       "id": 300005,
+       "url": "https://lda.gov/api/v1/clients/300005/",
+       "client_id": 300005,
+       "name": "COALITION FOR SAFE KIDS ONLINE",
+       "general_description": "Child online safety advocacy",
+       "client_government_entity": null,
+       "client_self_select": false,
+       "state": "DC",
+       "state_display": "District of Columbia",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_state": "DC",
+       "ppb_state_display": "District of Columbia",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "effective_date": "2024-02-01"
+      },
+      "lobbying_activities": [
+       {
+        "general_issue_code": "CSP",
+        "general_issue_code_display": "Consumer Issues/Safety/Products",
+        "description": "Online safety for minors, including AI companion chatbots.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       }
+      ],
+      "conviction_disclosures": [],
+      "foreign_entities": [],
+      "affiliated_organizations": []
+     },
+     {
+      "url": "https://lda.gov/api/v1/filings/5f0c1d2e-0000-4000-8000-000000000003/",
+      "filing_uuid": "5f0c1d2e-0000-4000-8000-000000000003",
+      "filing_type": "1A",
+      "filing_type_display": "1st Quarter - Amendment",
+      "filing_year": 2025,
+      "filing_period": "first_quarter",
+      "filing_period_display": "1st Quarter (Jan 1 - Mar 31)",
+      "filing_document_url": "https://lda.gov/filings/public/filing/5f0c1d2e-0000-4000-8000-000000000003/print/",
+      "filing_document_content_type": "text/html",
+      "income": "90000.00",
+      "expenses": null,
+      "expenses_method": null,
+      "expenses_method_display": null,
+      "posted_by_name": "Dana Whitfield",
+      "dt_posted": "2025-05-02T10:15:00-04:00",
+      "termination_date": null,
+      "registrant_country": "United States of America",
+      "registrant_ppb_country": null,
+      "registrant_address_1": "1100 EXAMPLE AVE NW",
+      "registrant_address_2": null,
+      "registrant_different_address": false,
+      "registrant_city": "Washington",
+      "registrant_state": "DC",
+      "registrant_zip": "20001",
+      "registrant": {
+       "id": 401100001,
+       "url": "https://lda.gov/api/v1/registrants/401100001/",
+       "house_registrant_id": 91001,
+       "name": "BLUE RIDGE POLICY GROUP LLC",
+       "description": null,
+       "address_1": "1100 EXAMPLE AVE NW",
+       "address_2": null,
+       "address_3": null,
+       "address_4": null,
+       "city": "Washington",
+       "state": "DC",
+       "state_display": "District of Columbia",
+       "zip": "20001",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "contact_name": "DANA WHITFIELD",
+       "contact_telephone": "+1 202-555-0100",
+       "dt_updated": "2025-01-15T10:00:00.000000-05:00"
+      },
+      "client": {
+       "id": 300001,
+       "url": "https://lda.gov/api/v1/clients/300001/",
+       "client_id": 300001,
+       "name": "NOVA MODELS INC",
+       "general_description": "Developer of large language models",
+       "client_government_entity": null,
+       "client_self_select": false,
+       "state": "CA",
+       "state_display": "California",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_state": "CA",
+       "ppb_state_display": "California",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "effective_date": "2024-02-01"
+      },
+      "lobbying_activities": [
+       {
+        "general_issue_code": "CPI",
+        "general_issue_code_display": "Computer Industry",
+        "description": "S.146, TAKE IT DOWN Act; H.J.Res. 12; issues related to artificial intelligence safety and frontier model evaluations.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       }
+      ],
+      "conviction_disclosures": [],
+      "foreign_entities": [],
+      "affiliated_organizations": []
+     },
+     {
+      "url": "https://lda.gov/api/v1/filings/5f0c1d2e-0000-4000-8000-000000000004/",
+      "filing_uuid": "5f0c1d2e-0000-4000-8000-000000000004",
+      "filing_type": "Q2",
+      "filing_type_display": "2nd Quarter - Report",
+      "filing_year": 2025,
+      "filing_period": "second_quarter",
+      "filing_period_display": "2nd Quarter (Apr 1 - June 30)",
+      "filing_document_url": "https://lda.gov/filings/public/filing/5f0c1d2e-0000-4000-8000-000000000004/print/",
+      "filing_document_content_type": "text/html",
+      "income": "40000.00",
+      "expenses": null,
+      "expenses_method": null,
+      "expenses_method_display": null,
+      "posted_by_name": "Marcus Oyelaran",
+      "dt_posted": "2025-07-21T16:44:09-04:00",
+      "termination_date": null,
+      "registrant_country": "United States of America",
+      "registrant_ppb_country": null,
+      "registrant_address_1": "1100 EXAMPLE AVE NW",
+      "registrant_address_2": null,
+      "registrant_different_address": false,
+      "registrant_city": "Alexandria",
+      "registrant_state": "VA",
+      "registrant_zip": "22314",
+      "registrant": {
+       "id": 401100003,
+       "url": "https://lda.gov/api/v1/registrants/401100003/",
+       "house_registrant_id": 91003,
+       "name": "HARBOR STREET ADVOCATES",
+       "description": null,
+       "address_1": "1100 EXAMPLE AVE NW",
+       "address_2": null,
+       "address_3": null,
+       "address_4": null,
+       "city": "Alexandria",
+       "state": "VA",
+       "state_display": "Virginia",
+       "zip": "22314",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "contact_name": "MARCUS OYELARAN",
+       "contact_telephone": "+1 202-555-0100",
+       "dt_updated": "2025-01-15T10:00:00.000000-05:00"
+      },
+      "client": {
+       "id": 300003,
+       "url": "https://lda.gov/api/v1/clients/300003/",
+       "client_id": 300003,
+       "name": "MIDWEST HOSPITAL ASSOCIATION",
+       "general_description": "Trade association of hospitals",
+       "client_government_entity": null,
+       "client_self_select": false,
+       "state": "IL",
+       "state_display": "Illinois",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_state": "IL",
+       "ppb_state_display": "Illinois",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "effective_date": "2024-02-01"
+      },
+      "lobbying_activities": [
+       {
+        "general_issue_code": "HCR",
+        "general_issue_code_display": "Health Issues",
+        "description": "Section 230 reform as it affects patient portals; S. Rept. 119-12; implementation of Pub. L. 119-21; $1.5 billion for rural hospitals; AI/AN health programs at the Indian Health Service; H.R. Rep. 119-45 report language.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       }
+      ],
+      "conviction_disclosures": [],
+      "foreign_entities": [],
+      "affiliated_organizations": []
+     }
+    ]
+   }
+  ],
+  "2026": [
+   {
+    "count": 7,
+    "next": "https://lda.gov/api/v1/filings/?filing_year=2026&ordering=dt_posted&page=2&page_size=25",
+    "previous": null,
+    "results": [
+     {
+      "url": "https://lda.gov/api/v1/filings/5f0c1d2e-0000-4000-8000-000000000005/",
+      "filing_uuid": "5f0c1d2e-0000-4000-8000-000000000005",
+      "filing_type": "Q2",
+      "filing_type_display": "2nd Quarter - Report",
+      "filing_year": 2026,
+      "filing_period": "second_quarter",
+      "filing_period_display": "2nd Quarter (Apr 1 - June 30)",
+      "filing_document_url": "https://lda.gov/filings/public/filing/5f0c1d2e-0000-4000-8000-000000000005/print/",
+      "filing_document_content_type": "text/html",
+      "income": "90000.00",
+      "expenses": null,
+      "expenses_method": null,
+      "expenses_method_display": null,
+      "posted_by_name": "Dana Whitfield",
+      "dt_posted": "2026-07-20T14:05:51-04:00",
+      "termination_date": null,
+      "registrant_country": "United States of America",
+      "registrant_ppb_country": null,
+      "registrant_address_1": "1100 EXAMPLE AVE NW",
+      "registrant_address_2": null,
+      "registrant_different_address": false,
+      "registrant_city": "Washington",
+      "registrant_state": "DC",
+      "registrant_zip": "20001",
+      "registrant": {
+       "id": 401100001,
+       "url": "https://lda.gov/api/v1/registrants/401100001/",
+       "house_registrant_id": 91001,
+       "name": "BLUE RIDGE POLICY GROUP LLC",
+       "description": null,
+       "address_1": "1100 EXAMPLE AVE NW",
+       "address_2": null,
+       "address_3": null,
+       "address_4": null,
+       "city": "Washington",
+       "state": "DC",
+       "state_display": "District of Columbia",
+       "zip": "20001",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "contact_name": "DANA WHITFIELD",
+       "contact_telephone": "+1 202-555-0100",
+       "dt_updated": "2025-01-15T10:00:00.000000-05:00"
+      },
+      "client": {
+       "id": 300001,
+       "url": "https://lda.gov/api/v1/clients/300001/",
+       "client_id": 300001,
+       "name": "NOVA MODELS INC",
+       "general_description": "Developer of large language models",
+       "client_government_entity": null,
+       "client_self_select": false,
+       "state": "CA",
+       "state_display": "California",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_state": "CA",
+       "ppb_state_display": "California",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "effective_date": "2024-02-01"
+      },
+      "lobbying_activities": [
+       {
+        "general_issue_code": "TRD",
+        "general_issue_code_display": "Trade (domestic/foreign)",
+        "description": "Export controls on advanced AI chips; H.R. 9381, Chip Security Act.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       }
+      ],
+      "conviction_disclosures": [],
+      "foreign_entities": [],
+      "affiliated_organizations": []
+     },
+     {
+      "url": "https://lda.gov/api/v1/filings/5f0c1d2e-0000-4000-8000-000000000006/",
+      "filing_uuid": "5f0c1d2e-0000-4000-8000-000000000006",
+      "filing_type": "Q2",
+      "filing_type_display": "2nd Quarter - Report",
+      "filing_year": 2026,
+      "filing_period": "second_quarter",
+      "filing_period_display": "2nd Quarter (Apr 1 - June 30)",
+      "filing_document_url": "https://lda.gov/filings/public/filing/5f0c1d2e-0000-4000-8000-000000000006/print/",
+      "filing_document_content_type": "text/html",
+      "income": null,
+      "expenses": "20000.00",
+      "expenses_method": "a",
+      "expenses_method_display": "Method A. Reporting amounts using LDA definitions only",
+      "posted_by_name": "Ellen Brandt",
+      "dt_posted": "2026-07-20T17:12:40-04:00",
+      "termination_date": null,
+      "registrant_country": "United States of America",
+      "registrant_ppb_country": null,
+      "registrant_address_1": "1100 EXAMPLE AVE NW",
+      "registrant_address_2": null,
+      "registrant_different_address": false,
+      "registrant_city": "Madison",
+      "registrant_state": "WI",
+      "registrant_zip": "53703",
+      "registrant": {
+       "id": 401100004,
+       "url": "https://lda.gov/api/v1/registrants/401100004/",
+       "house_registrant_id": 91004,
+       "name": "PRAIRIE DAIRY COALITION",
+       "description": null,
+       "address_1": "1100 EXAMPLE AVE NW",
+       "address_2": null,
+       "address_3": null,
+       "address_4": null,
+       "city": "Madison",
+       "state": "WI",
+       "state_display": "Wisconsin",
+       "zip": "53703",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "contact_name": "ELLEN BRANDT",
+       "contact_telephone": "+1 202-555-0100",
+       "dt_updated": "2025-01-15T10:00:00.000000-05:00"
+      },
+      "client": {
+       "id": 300004,
+       "url": "https://lda.gov/api/v1/clients/300004/",
+       "client_id": 300004,
+       "name": "PRAIRIE DAIRY COALITION",
+       "general_description": "Dairy producers",
+       "client_government_entity": null,
+       "client_self_select": false,
+       "state": "WI",
+       "state_display": "Wisconsin",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_state": "WI",
+       "ppb_state_display": "Wisconsin",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "effective_date": "2024-02-01"
+      },
+      "lobbying_activities": [
+       {
+        "general_issue_code": "AGR",
+        "general_issue_code_display": "Agriculture",
+        "description": "Artificial insemination programs for dairy herds; H.R. 2, farm bill reauthorization; USTR's s. 301 investigation of dairy tariffs.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       }
+      ],
+      "conviction_disclosures": [],
+      "foreign_entities": [],
+      "affiliated_organizations": []
+     },
+     {
+      "url": "https://lda.gov/api/v1/filings/5f0c1d2e-0000-4000-8000-000000000007/",
+      "filing_uuid": "5f0c1d2e-0000-4000-8000-000000000007",
+      "filing_type": "2A",
+      "filing_type_display": "2nd Quarter - Amendment",
+      "filing_year": 2026,
+      "filing_period": "second_quarter",
+      "filing_period_display": "2nd Quarter (Apr 1 - June 30)",
+      "filing_document_url": "https://lda.gov/filings/public/filing/5f0c1d2e-0000-4000-8000-000000000007/print/",
+      "filing_document_content_type": "text/html",
+      "income": "90000.00",
+      "expenses": null,
+      "expenses_method": null,
+      "expenses_method_display": null,
+      "posted_by_name": "Dana Whitfield",
+      "dt_posted": "2026-08-03T11:20:00-04:00",
+      "termination_date": null,
+      "registrant_country": "United States of America",
+      "registrant_ppb_country": null,
+      "registrant_address_1": "1100 EXAMPLE AVE NW",
+      "registrant_address_2": null,
+      "registrant_different_address": false,
+      "registrant_city": "Washington",
+      "registrant_state": "DC",
+      "registrant_zip": "20001",
+      "registrant": {
+       "id": 401100001,
+       "url": "https://lda.gov/api/v1/registrants/401100001/",
+       "house_registrant_id": 91001,
+       "name": "BLUE RIDGE POLICY GROUP LLC",
+       "description": null,
+       "address_1": "1100 EXAMPLE AVE NW",
+       "address_2": null,
+       "address_3": null,
+       "address_4": null,
+       "city": "Washington",
+       "state": "DC",
+       "state_display": "District of Columbia",
+       "zip": "20001",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "contact_name": "DANA WHITFIELD",
+       "contact_telephone": "+1 202-555-0100",
+       "dt_updated": "2025-01-15T10:00:00.000000-05:00"
+      },
+      "client": {
+       "id": 300001,
+       "url": "https://lda.gov/api/v1/clients/300001/",
+       "client_id": 300001,
+       "name": "NOVA MODELS INC",
+       "general_description": "Developer of large language models",
+       "client_government_entity": null,
+       "client_self_select": false,
+       "state": "CA",
+       "state_display": "California",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_state": "CA",
+       "ppb_state_display": "California",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "effective_date": "2024-02-01"
+      },
+      "lobbying_activities": [
+       {
+        "general_issue_code": "TRD",
+        "general_issue_code_display": "Trade (domestic/foreign)",
+        "description": "Export controls generally; Commerce Department licensing timelines.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       }
+      ],
+      "conviction_disclosures": [],
+      "foreign_entities": [],
+      "affiliated_organizations": []
+     }
+    ]
+   },
+   {
+    "count": 7,
+    "next": null,
+    "previous": "https://lda.gov/api/v1/filings/?filing_year=2026&ordering=dt_posted&page_size=25",
+    "results": [
+     {
+      "url": "https://lda.gov/api/v1/filings/5f0c1d2e-0000-4000-8000-000000000008/",
+      "filing_uuid": "5f0c1d2e-0000-4000-8000-000000000008",
+      "filing_type": "Q3",
+      "filing_type_display": "3rd Quarter - Report",
+      "filing_year": 2026,
+      "filing_period": "third_quarter",
+      "filing_period_display": "3rd Quarter (July 1 - Sep 30)",
+      "filing_document_url": "https://lda.gov/filings/public/filing/5f0c1d2e-0000-4000-8000-000000000008/print/",
+      "filing_document_content_type": "text/html",
+      "income": null,
+      "expenses": "1250000.00",
+      "expenses_method": "a",
+      "expenses_method_display": "Method A. Reporting amounts using LDA definitions only",
+      "posted_by_name": "Priya Raman",
+      "dt_posted": "2026-10-20T11:00:00-04:00",
+      "termination_date": null,
+      "registrant_country": "United States of America",
+      "registrant_ppb_country": null,
+      "registrant_address_1": "1100 EXAMPLE AVE NW",
+      "registrant_address_2": null,
+      "registrant_different_address": false,
+      "registrant_city": "San Francisco",
+      "registrant_state": "CA",
+      "registrant_zip": "94107",
+      "registrant": {
+       "id": 401100002,
+       "url": "https://lda.gov/api/v1/registrants/401100002/",
+       "house_registrant_id": 91002,
+       "name": "NOVA MODELS INC",
+       "description": null,
+       "address_1": "1100 EXAMPLE AVE NW",
+       "address_2": null,
+       "address_3": null,
+       "address_4": null,
+       "city": "San Francisco",
+       "state": "CA",
+       "state_display": "California",
+       "zip": "94107",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "contact_name": "PRIYA RAMAN",
+       "contact_telephone": "+1 202-555-0100",
+       "dt_updated": "2025-01-15T10:00:00.000000-05:00"
+      },
+      "client": {
+       "id": 300002,
+       "url": "https://lda.gov/api/v1/clients/300002/",
+       "client_id": 300002,
+       "name": "Nova Models Inc",
+       "general_description": "Artificial intelligence research and products",
+       "client_government_entity": null,
+       "client_self_select": false,
+       "state": "CA",
+       "state_display": "California",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_state": "CA",
+       "ppb_state_display": "California",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "effective_date": "2024-02-01"
+      },
+      "lobbying_activities": [
+       {
+        "general_issue_code": "CPI",
+        "general_issue_code_display": "Computer Industry",
+        "description": "S. 2938, Artificial Intelligence Risk Evaluation Act; H.R. 5388, American Artificial Intelligence Leadership and Uniformity Act; federal preemption of state AI laws.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       },
+       {
+        "general_issue_code": "TAX",
+        "general_issue_code_display": "Taxation/Internal Revenue Code",
+        "description": "H.R. 1, One Big Beautiful Bill Act, research and development expensing.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       }
+      ],
+      "conviction_disclosures": [],
+      "foreign_entities": [],
+      "affiliated_organizations": []
+     },
+     {
+      "url": "https://lda.gov/api/v1/filings/5f0c1d2e-0000-4000-8000-000000000009/",
+      "filing_uuid": "5f0c1d2e-0000-4000-8000-000000000009",
+      "filing_type": "Q3",
+      "filing_type_display": "3rd Quarter - Report",
+      "filing_year": 2026,
+      "filing_period": "third_quarter",
+      "filing_period_display": "3rd Quarter (July 1 - Sep 30)",
+      "filing_document_url": "https://lda.gov/filings/public/filing/5f0c1d2e-0000-4000-8000-000000000009/print/",
+      "filing_document_content_type": "text/html",
+      "income": "40000.00",
+      "expenses": null,
+      "expenses_method": null,
+      "expenses_method_display": null,
+      "posted_by_name": "Marcus Oyelaran",
+      "dt_posted": "2026-10-20T15:31:02-04:00",
+      "termination_date": null,
+      "registrant_country": "United States of America",
+      "registrant_ppb_country": null,
+      "registrant_address_1": "1100 EXAMPLE AVE NW",
+      "registrant_address_2": null,
+      "registrant_different_address": false,
+      "registrant_city": "Alexandria",
+      "registrant_state": "VA",
+      "registrant_zip": "22314",
+      "registrant": {
+       "id": 401100003,
+       "url": "https://lda.gov/api/v1/registrants/401100003/",
+       "house_registrant_id": 91003,
+       "name": "HARBOR STREET ADVOCATES",
+       "description": null,
+       "address_1": "1100 EXAMPLE AVE NW",
+       "address_2": null,
+       "address_3": null,
+       "address_4": null,
+       "city": "Alexandria",
+       "state": "VA",
+       "state_display": "Virginia",
+       "zip": "22314",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "contact_name": "MARCUS OYELARAN",
+       "contact_telephone": "+1 202-555-0100",
+       "dt_updated": "2025-01-15T10:00:00.000000-05:00"
+      },
+      "client": {
+       "id": 300003,
+       "url": "https://lda.gov/api/v1/clients/300003/",
+       "client_id": 300003,
+       "name": "MIDWEST HOSPITAL ASSOCIATION",
+       "general_description": "Trade association of hospitals",
+       "client_government_entity": null,
+       "client_self_select": false,
+       "state": "IL",
+       "state_display": "Illinois",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_state": "IL",
+       "ppb_state_display": "Illinois",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "effective_date": "2024-02-01"
+      },
+      "lobbying_activities": [
+       {
+        "general_issue_code": "HCR",
+        "general_issue_code_display": "Health Issues",
+        "description": "Use of AI in prior authorization and clinical decision support; CMS guidance on algorithms in Medicare Advantage.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       },
+       {
+        "general_issue_code": "MMM",
+        "general_issue_code_display": "Medicare/Medicaid",
+        "description": "Medicare physician fee schedule; site-neutral payments.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       }
+      ],
+      "conviction_disclosures": [],
+      "foreign_entities": [],
+      "affiliated_organizations": []
+     },
+     {
+      "url": "https://lda.gov/api/v1/filings/5f0c1d2e-0000-4000-8000-000000000010/",
+      "filing_uuid": "5f0c1d2e-0000-4000-8000-000000000010",
+      "filing_type": "Q3",
+      "filing_type_display": "3rd Quarter - Report",
+      "filing_year": 2026,
+      "filing_period": "third_quarter",
+      "filing_period_display": "3rd Quarter (July 1 - Sep 30)",
+      "filing_document_url": "https://lda.gov/filings/public/filing/5f0c1d2e-0000-4000-8000-000000000010/print/",
+      "filing_document_content_type": "text/html",
+      "income": "30000.00",
+      "expenses": null,
+      "expenses_method": null,
+      "expenses_method_display": null,
+      "posted_by_name": "Sam Okafor",
+      "dt_posted": "2026-10-21T09:45:27-04:00",
+      "termination_date": null,
+      "registrant_country": "United States of America",
+      "registrant_ppb_country": null,
+      "registrant_address_1": "1100 EXAMPLE AVE NW",
+      "registrant_address_2": null,
+      "registrant_different_address": false,
+      "registrant_city": "Arlington",
+      "registrant_state": "VA",
+      "registrant_zip": "22201",
+      "registrant": {
+       "id": 401100005,
+       "url": "https://lda.gov/api/v1/registrants/401100005/",
+       "house_registrant_id": 91005,
+       "name": "KESTREL CONSULTING",
+       "description": null,
+       "address_1": "1100 EXAMPLE AVE NW",
+       "address_2": null,
+       "address_3": null,
+       "address_4": null,
+       "city": "Arlington",
+       "state": "VA",
+       "state_display": "Virginia",
+       "zip": "22201",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "contact_name": "SAM OKAFOR",
+       "contact_telephone": "+1 202-555-0100",
+       "dt_updated": "2025-01-15T10:00:00.000000-05:00"
+      },
+      "client": {
+       "id": 300005,
+       "url": "https://lda.gov/api/v1/clients/300005/",
+       "client_id": 300005,
+       "name": "COALITION FOR SAFE KIDS ONLINE",
+       "general_description": "Child online safety advocacy",
+       "client_government_entity": null,
+       "client_self_select": false,
+       "state": "DC",
+       "state_display": "District of Columbia",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_state": "DC",
+       "ppb_state_display": "District of Columbia",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "effective_date": "2024-02-01"
+      },
+      "lobbying_activities": [
+       {
+        "general_issue_code": "CSP",
+        "general_issue_code_display": "Consumer Issues/Safety/Products",
+        "description": "H.R. 633, TAKE IT DOWN Act implementation at the FTC; S.1748, Kids Online Safety Act.",
+        "foreign_entity_issues": "",
+        "lobbyists": [
+         {
+          "lobbyist": {
+           "id": 150001,
+           "prefix": null,
+           "prefix_display": null,
+           "first_name": "JORDAN",
+           "nickname": null,
+           "middle_name": null,
+           "last_name": "ELLIS",
+           "suffix": null,
+           "suffix_display": null
+          },
+          "covered_position": null,
+          "new": false
+         }
+        ],
+        "government_entities": [
+         {
+          "id": 1,
+          "name": "SENATE"
+         },
+         {
+          "id": 2,
+          "name": "HOUSE OF REPRESENTATIVES"
+         }
+        ]
+       }
+      ],
+      "conviction_disclosures": [],
+      "foreign_entities": [],
+      "affiliated_organizations": []
+     },
+     {
+      "url": "https://lda.gov/api/v1/filings/5f0c1d2e-0000-4000-8000-000000000011/",
+      "filing_uuid": "5f0c1d2e-0000-4000-8000-000000000011",
+      "filing_type": "Q3Y",
+      "filing_type_display": "3rd Quarter - Report (No Activity)",
+      "filing_year": 2026,
+      "filing_period": "third_quarter",
+      "filing_period_display": "3rd Quarter (July 1 - Sep 30)",
+      "filing_document_url": "https://lda.gov/filings/public/filing/5f0c1d2e-0000-4000-8000-000000000011/print/",
+      "filing_document_content_type": "text/html",
+      "income": null,
+      "expenses": null,
+      "expenses_method": null,
+      "expenses_method_display": null,
+      "posted_by_name": "Ellen Brandt",
+      "dt_posted": "2026-10-21T10:02:00-04:00",
+      "termination_date": null,
+      "registrant_country": "United States of America",
+      "registrant_ppb_country": null,
+      "registrant_address_1": "1100 EXAMPLE AVE NW",
+      "registrant_address_2": null,
+      "registrant_different_address": false,
+      "registrant_city": "Madison",
+      "registrant_state": "WI",
+      "registrant_zip": "53703",
+      "registrant": {
+       "id": 401100004,
+       "url": "https://lda.gov/api/v1/registrants/401100004/",
+       "house_registrant_id": 91004,
+       "name": "PRAIRIE DAIRY COALITION",
+       "description": null,
+       "address_1": "1100 EXAMPLE AVE NW",
+       "address_2": null,
+       "address_3": null,
+       "address_4": null,
+       "city": "Madison",
+       "state": "WI",
+       "state_display": "Wisconsin",
+       "zip": "53703",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "contact_name": "ELLEN BRANDT",
+       "contact_telephone": "+1 202-555-0100",
+       "dt_updated": "2025-01-15T10:00:00.000000-05:00"
+      },
+      "client": {
+       "id": 300004,
+       "url": "https://lda.gov/api/v1/clients/300004/",
+       "client_id": 300004,
+       "name": "PRAIRIE DAIRY COALITION",
+       "general_description": "Dairy producers",
+       "client_government_entity": null,
+       "client_self_select": false,
+       "state": "WI",
+       "state_display": "Wisconsin",
+       "country": "US",
+       "country_display": "United States of America",
+       "ppb_state": "WI",
+       "ppb_state_display": "Wisconsin",
+       "ppb_country": "US",
+       "ppb_country_display": "United States of America",
+       "effective_date": "2024-02-01"
+      },
+      "lobbying_activities": [],
+      "conviction_disclosures": [],
+      "foreign_entities": [],
+      "affiliated_organizations": []
+     }
+    ]
+   }
+  ]
+ }
+}

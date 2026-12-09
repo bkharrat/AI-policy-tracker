@@ -25,6 +25,8 @@ jobs:
         run: python -m tracker.federal_register
       - name: Congress bills (Congress.gov and GovInfo)
         run: python -m tracker.congress
+      - name: Lobbying on federal bills
+        run: python -m tracker.lobbying --attach-only
       - name: Commit federal data
         run: |
           git config user.name "ai-policy-tracker-bot"

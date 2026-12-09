@@ -34,7 +34,9 @@ def classify(
     if bill_type and bill_type.strip().lower() in EXCLUDED_BILL_TYPES:
         return Decision(0, "simple or ceremonial resolution", f)
 
-    if f.title_excluded_topic and not f.title_core:
+    # An excluded topic in the title (drones, autonomous vehicles, data centers) rules a bill out,
+    # unless the text has a real AI section, as omnibus and budget bills often do.
+    if f.title_excluded_topic and not f.title_core and not (f.dense_stretch or f.has_definition):
         return Decision(0, "excluded topic in title (scope.md)", f)
 
     if f.title_core:
@@ -44,11 +46,18 @@ def classify(
             return Decision(1, "AI term in title, confirmed by the text", f)
         return Decision("review", "AI term in title but the text never mentions AI", f)
 
+    # Deepfake-type wording in the title ("computer-generated images", "digitally altered"),
+    # backed by AI wording in the text.
+    if f.title_strong and f.has_text and (f.text_core_count >= 1 or f.ai_in_definition):
+        return Decision(1, "deepfake or manipulated-media term in title, AI named in the text", f)
+
     if f.summary_core:
         if f.has_definition:
             return Decision(1, "AI term in official summary and an AI definition in the text", f)
         if f.dense_stretch:
             return Decision(2, "AI term in official summary and a dense AI section", f)
+        if f.ai_in_definition:
+            return Decision(2, "AI term in official summary and a definition that relies on AI", f)
         return Decision("review", "AI term in official summary only", f)
 
     # No AI term in the title or summary, but the whole bill is about AI
@@ -60,6 +69,8 @@ def classify(
         return Decision(2, "dense AI section inside a broader bill", f)
     if f.has_definition:
         return Decision(2, "defines an AI term inside a broader bill", f)
+    if f.ai_in_definition and (f.summary_strong or f.text_core_count >= 2 or f.text_strong_count >= 1):
+        return Decision(2, "a definition in the bill relies on AI (e.g. AI-generated images)", f)
 
     if f.text_core_count >= 1 or f.text_strong_count >= 2:
         return Decision("review", "scattered AI terms only", f)

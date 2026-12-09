@@ -93,6 +93,9 @@ class Features:
     text_weak_count: int = 0
     has_definition: bool = False
     dense_stretch: bool = False
+    title_strong: bool = False
+    summary_strong: bool = False
+    ai_in_definition: bool = False
     matched_terms: list[str] = field(default_factory=list)
 
 
@@ -118,6 +121,21 @@ def _title_has_core(title: str, terms: Terms) -> bool:
     return bool(terms.standalone_ai.search(title))
 
 
+_DEF_START = re.compile(r'["\u201c][^"\u201d\n]{2,80}["\u201d]\s*(?:means|includes|shall mean|has the meaning)', re.I)
+
+
+def _ai_in_definition(body: str, terms: Terms) -> bool:
+    """True when a defined term's definition relies on AI, e.g. '"Computer-generated image" means an
+    image created through the use of artificial intelligence'. That makes AI part of what the bill
+    regulates, even if AI is named only once."""
+    starts = [m.start() for m in _DEF_START.finditer(body)]
+    for i, st in enumerate(starts):
+        end = min(st + 700, starts[i + 1] if i + 1 < len(starts) else len(body))
+        if terms.core.search(body, st, end):
+            return True
+    return False
+
+
 def extract(title: str | None, summary: str | None, text: str | None, terms: Terms | None = None) -> Features:
     terms = terms or load_terms()
     t = clean(title, terms)
@@ -127,6 +145,8 @@ def extract(title: str | None, summary: str | None, text: str | None, terms: Ter
     f.title_core = _title_has_core(t, terms)
     f.summary_core = bool(terms.core.search(s))
     f.title_excluded_topic = bool(terms.excluded_title_topics.search(t))
+    f.title_strong = bool(terms.strong.search(t))
+    f.summary_strong = bool(terms.strong.search(s))
     f.has_text = bool(body.strip())
     f.text_chars = len(body)
     if f.has_text:
@@ -136,6 +156,7 @@ def extract(title: str | None, summary: str | None, text: str | None, terms: Ter
         f.text_strong_count = len(terms.strong.findall(body))
         f.text_weak_count = len(terms.weak.findall(body))
         f.has_definition = bool(terms.definitions.search(body))
+        f.ai_in_definition = _ai_in_definition(body, terms)
         f.dense_stretch = _has_dense_stretch(positions, terms.window_chars, terms.min_core_terms)
         f.matched_terms = sorted({m.group(0).lower() for m in terms.core.finditer(body)})[:20]
     return f

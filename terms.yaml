@@ -47,23 +47,28 @@ core:
   - digital likeness
   - model weights
   - AI chip
+  - synthetic digital content
+  - synthetic content
+  - materially deceptive media
+  - facial recognition
+  - algorithmic pricing
+  - pricing algorithm
+  - surveillance pricing
+  - algorithmic device
+  - responsive generative communication
+  - forged digital likeness
+  - digitally forged
+  - morphed image
 
 # Strong: count toward a match, and qualify a bill alongside any core term or a definition.
 strong:
   - digitally altered
   - digitally manipulated
-  - materially deceptive media
-  - synthetic content
-  - facial recognition
-  - algorithmic pricing
-  - pricing algorithm
-  - surveillance pricing
   - natural language processing
   - computer vision
   - covered model
   - predictive algorithm
   - computer-generated
-  - digitization
 
 # Weak: never qualify a bill alone.
 weak:
@@ -107,6 +112,8 @@ excluded_title_topics:
 # Matches forms like: "Artificial intelligence" means ..., "Deepfake" or "deep fake" has the meaning ...
 definition_terms:
   - artificial intelligence
+  - synthetic digital content
+  - algorithmic device
   - automated decision
   - deepfake
   - deep fake

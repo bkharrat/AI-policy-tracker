@@ -49,6 +49,10 @@ jobs:
         id: congress
         continue-on-error: true
         run: python -m tracker.congress
+      - name: Lobbying on federal bills (copy the latest lda.gov data into bill records)
+        id: lobbying
+        continue-on-error: true
+        run: python -m tracker.lobbying --attach-only
       - name: Bill text (new versions only)
         id: text
         continue-on-error: true

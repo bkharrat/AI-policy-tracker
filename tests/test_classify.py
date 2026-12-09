@@ -110,3 +110,16 @@ def test_ai_in_title_with_one_text_mention_is_tier_1():
     d = classify("Provides a civil cause of action for individuals injured by artificial intelligence.", None,
                  "A developer that trains an artificial intelligence system is liable. " + "filler " * 3000, None)
     assert d.tier == 1
+
+
+def test_definition_relying_on_ai_with_deepfake_title_is_tier_1():
+    filler = " filler words." * 400
+    text = filler + ' "Computer-generated image" means an image created through the use of artificial intelligence. ' + filler
+    d = classify("A prohibition on possessing certain computer-generated images", None, text, None)
+    assert d.tier == 1
+
+
+def test_ai_in_a_list_inside_a_definition_is_not_enough():
+    filler = " filler words." * 400
+    text = filler + ' "Educational technology" includes software, hardware, artificial intelligence tools and devices. ' + filler
+    assert classify("Revises school technology grants", None, text, None).tier == "review"

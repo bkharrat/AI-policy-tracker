@@ -1,0 +1,45 @@
+name: lobbying
+# Federal lobbying reports (lda.gov LD-2 filings). Runs on its own so the multi-hour first
+# backfill never blocks the nightly bill update; the nightly run copies data/lobbying.json
+# into the bill records.
+on:
+  schedule:
+    - cron: "41 5 * * *"   # 05:41 UTC daily; filings arrive quarterly, amendments any time
+  workflow_dispatch:
+    inputs:
+      max_pages:
+        description: "API pages this run (about 1.5 s each). The first full backfill needs about 8,000."
+        default: "1200"
+permissions:
+  contents: write
+concurrency: lobbying
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      LDA_API_KEY: ${{ secrets.LDA_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tests must pass before any data changes
+        run: python -m pytest -q tests/test_lobbying.py
+      - name: Lobbying filings (lda.gov)
+        run: python -m tracker.lobbying --no-attach --max-pages "${{ inputs.max_pages || '1200' }}"
+      - name: Commit lobbying data
+        if: always()
+        run: |
+          git config user.name "ai-policy-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/lobbying.json data/state/lobbying.json
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Lobbying data update $(date -u +%F)"
+            for i in 1 2 3 4; do
+              git pull -q --rebase -X theirs origin main && git push -q && break
+              sleep 10
+            done
+          fi

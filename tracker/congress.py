@@ -39,6 +39,7 @@ SEARCHES = ['"artificial intelligence"', '"machine learning"', "deepfake", '"syn
             '"automated decision"', "chatbot", '"generative"', '"large language model"', '"frontier model"']
 NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 PARTY = {"D": "D", "R": "R", "I": "I", "ID": "I", "L": "Libertarian"}
+TEXT_LOGIC = "2"  # bump when bill_text() or build() changes in a way that needs every bill re-read
 URL_TYPES = {"HR": "house-bill", "S": "senate-bill", "HJRES": "house-joint-resolution", "SJRES": "senate-joint-resolution",
              "HCONRES": "house-concurrent-resolution", "SCONRES": "senate-concurrent-resolution"}
 
@@ -110,12 +111,29 @@ def bill_text(c: Client, btype: str, num: str) -> str | None:
 
 
 def rules_hash() -> str:
-    """Changes whenever the terms, the classifier or this file change, so every candidate is re-checked."""
+    """Changes whenever the terms or the classifier change (or TEXT_LOGIC is bumped), so every candidate is re-checked."""
     import hashlib
-    h = hashlib.sha256()
-    for f in (ROOT / "terms.yaml", ROOT / "tracker" / "classify.py", ROOT / "tracker" / "terms.py", Path(__file__)):
+    h = hashlib.sha256(TEXT_LOGIC.encode())
+    for f in (ROOT / "terms.yaml", ROOT / "tracker" / "classify.py", ROOT / "tracker" / "terms.py"):
         h.update(f.read_bytes())
     return h.hexdigest()[:12]
+
+
+def apply_overrides() -> None:
+    """Manual corrections in data/overrides.json, applied to federal records without any API calls."""
+    path = ROOT / "data" / "overrides.json"
+    overrides = json.loads(path.read_text()) if path.exists() else {}
+    for rid, o in overrides.items():
+        out = BILLS / f"{rid}.json"
+        if not rid.startswith("us-") or not out.exists():
+            continue
+        rec = json.loads(out.read_text())
+        if "tier" in o:
+            rec["tier"] = o["tier"] if o["tier"] in (0, 1, 2) else 0
+            rec["inclusion_reason"] = f"override: {o.get('note', 'manual correction')}"
+        if "topics" in o:
+            rec["topics"] = o["topics"]
+        out.write_text(json.dumps(rec, indent=1, ensure_ascii=False))
 
 
 def build(c: Client, item: dict, previous: dict | None, today: date) -> tuple[dict | None, int | str, str]:
@@ -157,7 +175,7 @@ def build(c: Client, item: dict, previous: dict | None, today: date) -> tuple[di
         "last_action": {"text": (detail.get("latestAction") or {}).get("text") or (st.last_action or {}).get("text", ""), "chamber": None},
         "sponsors": sponsors,
         "votes": [],
-        "signals": {"days_since_action": max(days, 0), "bipartisan_share": _bipartisan(sponsors), "lobbying_filings": 0,
+        "signals": {"days_since_action": max(days, 0), "bipartisan_share": _bipartisan(sponsors), "lobbying_filings": ((previous or {}).get("signals") or {}).get("lobbying_filings", 0),
                     "momentum": round(WEIGHT.get(stage, 0) * (0.5 + 0.5 * max(0.0, 1 - days / 180)), 3)},
         "lobbying": (previous or {}).get("lobbying", []),
         "similar_bills": [],
@@ -213,6 +231,7 @@ def main() -> None:
     state["listed"] = len(listed)
     STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
     STATE_FILE.write_text(json.dumps(state, indent=0, sort_keys=True))
+    apply_overrides()
     pub = sum(1 for p in BILLS.glob("us-*.json") if json.loads(p.read_text()).get("tier") in (1, 2))
     print(f"Congress: {len(listed)} bills listed, {len(text_hits)} full-text hits, {len(cands)} candidates, {built} rebuilt, {pub} published, {c.calls} API calls")
 
