@@ -14,8 +14,12 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
- "topics": [],
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models",
+  "employment",
+  "government-use"
+ ],
  "topics_overridden": false,
  "stage": "introduced",
  "cleared_committee": false,
@@ -54,15 +58,15 @@
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
- "text_url": null,
- "has_text": false,
+ "text_url": "https://www.senate.mo.gov/27info/pdf-bill/intro/SB226.pdf",
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/MO/bill/SB226/2027",
-   "retrieved_at": "2026-12-09T19:33:22Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T19:33:22Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

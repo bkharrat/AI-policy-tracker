@@ -30357,7 +30357,9 @@
 "identifier": "SB8",
 "title": "Agentic artificial intelligence.",
 "tier": 1,
-"topics": [],
+"topics": [
+"government-use"
+],
 "stage": "introduced",
 "cleared_committee": false,
 "state": "CA",
@@ -30600,7 +30602,11 @@
 "identifier": "SB226",
 "title": "Creates provisions relating to artificial intelligence",
 "tier": 1,
-"topics": [],
+"topics": [
+"frontier-models",
+"employment",
+"government-use"
+],
 "stage": "introduced",
 "cleared_committee": false,
 "state": "MO",
