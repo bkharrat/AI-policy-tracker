@@ -1,0 +1,191 @@
+{
+ "id": "ca-20252026-sb-7",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "20252026",
+ "identifier": "SB 7",
+ "title": "Employment: automated decision systems.",
+ "summary": {
+  "text": "Existing law requires the Department of Technology to conduct, in coordination with other interagency bodies as it deems appropriate, a comprehensive inventory of all high-risk automated decision systems (ADS) that have been proposed for use, development, or procurement by, or are being used, developed, or procured by, any state agency.\n\nExisting law establishes the Labor and Workforce Development Agency, which is composed of various departments responsible for protecting and promoting the rights and interests of workers in California, including the Division of Labor Standards Enforcement, led by the Labor Commissioner, within the Department of Industrial Relations.\n\nThis bill would require an employer to provide a written notice that an ADS, for the purpose of making employment-related decisions, not including hiring, is in use at the workplace to all workers that will foreseeably be directly affected by the ADS, as specified. The bill would require the employer to maintain an updated list of all ADS currently in use. The bill would require an employer to notify, as provided, a job applicant that the employer utilizes an ADS when making hiring decisions, if the employer will use the ADS in making decisions for that position. The bill would prohibit an employer from using an ADS that does certain functions and would limit the purposes and manner in which an ADS may be used to make decisions. The bill would authorize a worker to request, and require an employer to provide, a copy of the most recent 12 months of the worker's own data primarily used by an ADS to make a discipline, termination, or deactivation decision, as specified. The bill would require an employer that primarily relied on an ADS to make a discipline, termination, or deactivation decision to provide the affected worker with a written notice, as specified.\n\nThis bill would prohibit an employer from discharging, threatening to discharge, demoting, suspending, or in any manner discriminating or retaliating against any worker for taking certain actions asserting their rights under the bill. The bill would require the Labor Commissioner to enforce the bill's provisions, as specified, and would authorize a public prosecutor to bring a civil action. The bill would set forth specified types of relief that a plaintiff may seek and specified penalties that an employer that violates these provisions is subject to, including a $500 civil penalty. The bill would also provide that an employer who complies with the requirements related to notice in this bill is not required to comply with any substantially similar provisions under any other state law, except as specified. The bill would not apply to parties covered by a valid collective bargaining agreement if the agreement contains specified information, including an explicit waiver of the bill's provisions. The bill would declare that its provisions do not prohibit any employer from complying with regulatory or contractual requirements in the provision of products or services to the federal government, as defined.\n\nThis bill would declare that its provisions are severable.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title; no text available yet",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "vetoed",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-12-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2024-12-02"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-02"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-09-11"
+  },
+  {
+   "stage": "vetoed",
+   "date": "2025-10-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-12-02",
+  "last_action": "2026-03-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2026-11-30"
+ },
+ "last_action": {
+  "text": "Veto sustained.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Bryan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "55"
+  },
+  {
+   "name": "McNerney",
+   "party": "D",
+   "role": "primary",
+   "district": "5"
+  },
+  {
+   "name": "Elhawary",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "57"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-07-16",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Appropriations]",
+   "yes": 9,
+   "no": 4,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-05-19",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-06-25",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Privacy and Consumer Protection]",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-06-02",
+   "chamber": "upper",
+   "motion": "3rd Reading SB7 McNerney et al.",
+   "yes": 27,
+   "no": 10,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-08-29",
+   "chamber": "lower",
+   "motion": "Do pass as amended.",
+   "yes": 10,
+   "no": 4,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-04-29",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+   "yes": 11,
+   "no": 2,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 5,
+   "no": 1,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-09-12",
+   "chamber": "lower",
+   "motion": "SB 7 McNerney Senate Third Reading By Ward",
+   "yes": 45,
+   "no": 17,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-09-12",
+   "chamber": "upper",
+   "motion": "Unfinished Business SB7 McNerney et al. Concurrence",
+   "yes": 28,
+   "no": 9,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-04-09",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Judiciary]",
+   "yes": 4,
+   "no": 1,
+   "result": "pass",
+   "url": null
+  }
+ ],
+ "signals": {
+  "days_since_action": 282,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.25
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB7&version=20250SB792ENR",
+ "has_text": false,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Open States",
+   "url": "https://openstates.org/ca/bills/20252026/SB7/",
+   "retrieved_at": "2026-12-09T08:06:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T08:06:26Z"
+}

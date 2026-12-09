@@ -1,0 +1,162 @@
+{
+ "id": "tx-89r-hb-581",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89R",
+ "identifier": "HB 581",
+ "title": "Relating to the creation of artificial sexual material harmful to minors.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-11-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-24"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-22"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-11-12",
+  "last_action": "2025-06-20",
+  "enacted": "2025-06-20",
+  "effective": null,
+  "session_ends": "2025-06-02"
+ },
+ "last_action": {
+  "text": "Effective on 9/1/25",
+  "chamber": "executive"
+ },
+ "sponsors": [
+  {
+   "name": "González, Mary",
+   "party": "D",
+   "role": "primary",
+   "district": "75"
+  },
+  {
+   "name": "Lalani",
+   "party": "D",
+   "role": "primary",
+   "district": "76"
+  },
+  {
+   "name": "Garcia, Linda",
+   "party": "D",
+   "role": "primary",
+   "district": "107"
+  },
+  {
+   "name": "Wilson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "20"
+  },
+  {
+   "name": "Hughes",
+   "party": "R",
+   "role": "primary",
+   "district": "1"
+  },
+  {
+   "name": "Hagenbuch",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "30"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-22",
+   "chamber": "upper",
+   "motion": "Senate Rule 7.18 and the Constitutional Rule requiring bills to be read on three several days be suspended and that HB 581 be placed on its third reading and final passage.",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-05-28",
+   "chamber": "lower",
+   "motion": "passage",
+   "yes": 133,
+   "no": 1,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-04-23",
+   "chamber": "lower",
+   "motion": "passage",
+   "yes": 149,
+   "no": 0,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-04-24",
+   "chamber": "lower",
+   "motion": "passage",
+   "yes": 146,
+   "no": 0,
+   "result": "pass",
+   "url": null
+  },
+  {
+   "date": "2025-05-28",
+   "chamber": "upper",
+   "motion": "passage",
+   "yes": 133,
+   "no": 1,
+   "result": "pass",
+   "url": null
+  }
+ ],
+ "signals": {
+  "days_since_action": 537,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "http://capitol.texas.gov/tlodocs/89R/billtext/html/HB00581F.HTM",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "Open States",
+   "url": "https://openstates.org/tx/bills/89R/HB581/",
+   "retrieved_at": "2026-12-09T08:06:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T08:06:26Z"
+}
