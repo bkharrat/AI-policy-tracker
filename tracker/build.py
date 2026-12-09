@@ -176,6 +176,20 @@ def build_record(bill: dict, text: str | None, previous: dict | None, os_idx: di
     return record, decision.tier, decision.reason
 
 
+def snippet(text: str | None, width: int = 220) -> str:
+    """The first passage where a core AI term appears, for review and labeling."""
+    if not text:
+        return ""
+    from .terms import clean, load_terms
+
+    t = clean(text, load_terms())
+    m = load_terms().core.search(t)
+    if not m:
+        return ""
+    lo = max(0, m.start() - width)
+    return re.sub(r"\s+", " ", t[lo:m.end() + width]).strip()
+
+
 def main() -> None:
     today = date.today()
     overrides = _load(DATA / "overrides.json", {})
@@ -212,7 +226,9 @@ def main() -> None:
             if "topics" in o:
                 record["topics"], record["topics_overridden"] = o["topics"], True
         candidates[rid] = {"tier": tier, "reason": reason, "title": (bill.get("title") or "")[:200], "state": bill["state"],
-                           "identifier": bill["bill_number"], "has_text": bool(text), "legiscan_id": bid}
+                           "identifier": bill["bill_number"], "has_text": bool(text), "legiscan_id": bid,
+                           "description": (bill.get("description") or "")[:400], "snippet": snippet(text),
+                           "url": bill.get("url"), "stage": record["stage"]}
         if previous and previous.get("tier") in (1, 2) and tier == "review":
             records[rid] = previous  # keep the published version until the rules settle it
             held += 1

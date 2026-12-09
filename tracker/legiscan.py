@@ -20,6 +20,7 @@ import json
 import os
 import time
 import zipfile
+from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
@@ -149,12 +150,15 @@ def _write_if_newer(bill: dict) -> None:
     path.write_text(json.dumps(bill, ensure_ascii=False))
 
 
-def search_candidates(c: Client) -> dict[str, str]:
+def search_candidates(c: Client, full: bool) -> dict[str, str]:
+    """Full sweep (every page, both years) weekly; on other nights only the top 2,000 hits per
+    query for the current year, which keeps a normal night to about 15 queries."""
     found = {}
-    for year in YEARS:
+    years = YEARS if full else (max(YEARS),)
+    for year in years:
         for q in SEARCHES:
             page, total = 1, 1
-            while page <= total:
+            while page <= (total if full else 1):
                 res = c.get("getSearchRaw", state="ALL", query=q, year=year, page=page)["searchresult"]
                 total = int((res.get("summary") or {}).get("page_total") or 1)
                 for r in _rows(res.get("results")):
@@ -199,7 +203,11 @@ def main() -> None:
     try:
         downloaded = sync_datasets(c, state)
         by_title, index = scan(state)
-        hits = search_candidates(c)
+        full = os.environ.get("LEGISCAN_FULL_SEARCH") == "1" or datetime.now(timezone.utc).weekday() == 6 or not state.get("candidates")
+        hits = search_candidates(c, full)
+        if not full:  # keep last full sweep's hits; tonight's search only adds and refreshes
+            hits = {**{b: h for b, h in state.get("search_hits", {}).items()}, **hits}
+        state["search_hits"] = hits
         refreshed = refresh(c, state, hits, index)
         skip = set(state.get("out_of_scope_bills", []))
         state["candidates"] = {b: h for b, h in {**by_title, **hits}.items() if b not in skip and (BILLS / f"{b}.json").exists()}
