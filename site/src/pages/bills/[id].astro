@@ -1,7 +1,7 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
-import { bills, url, fmtDate, TOPICS, STAGE_LABEL, lobbying, type Bill } from "../../lib/data";
+import { bills, url, fmtDate, TOPICS, STAGE_LABEL, lobbying, statePositions, type Bill } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
@@ -29,6 +29,11 @@ const decode = (s: string) => s.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").r
 const who = (s: { name: string; party: string | null }) => (s.party && !/\[[A-Z]+-/.test(s.name) ? `${s.name} (${s.party})` : s.name);
 const lobOrgs = new Set(lob.map((l) => l.client.toUpperCase())).size;
 const lobData = bill.jurisdiction.level === "federal" ? lobbying() : null;
+const posData = bill.jurisdiction.level === "state" ? statePositions(bill.jurisdiction.code) : null;
+const positions = posData?.by_bill[bill.id] ?? [];
+const POS_ORDER = ["support", "oppose", "amend", "monitor"] as const;
+const POS_LABEL = { support: "Supported", oppose: "Opposed", amend: "Sought amendments", monitor: "Monitored" };
+const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.position === p) })).filter((g) => g.orgs.length);
 ---
 <Layout title={`${bill.jurisdiction.code} ${bill.identifier}: ${bill.title}`} description={`${STAGE_LABEL[bill.stage]}. ${bill.title}`}>
   <header class="page-head">
@@ -78,6 +83,26 @@ const lobData = bill.jurisdiction.level === "federal" ? lobbying() : null;
         </>
       ) : (
         <p class="quiet">No federal lobbying report names this bill{lobData.complete ? "" : " so far (older 2025 reports are still being read in)"}. Reports are filed every quarter under the Lobbying Disclosure Act.</p>
+      )}
+    </section>
+  )}
+
+  {posData && (
+    <section class="section">
+      <h2>Who lobbied on it</h2>
+      {positions.length > 0 ? (
+        <>
+          <p class="quiet">Positions that registered lobbyists reported to the {bill.jurisdiction.name} Secretary of State, latest position per organization.</p>
+          {byPos.map((g) => (
+            <div class="positions">
+              <h3>{POS_LABEL[g.p]}<span class="count">{g.orgs.length}</span></h3>
+              <p>{g.orgs.map((x) => x.organization).join(", ")}</p>
+            </div>
+          ))}
+          <p class="quiet small">Source: <a href={positions[0].source_url}>{bill.jurisdiction.name} lobbyist bill positions</a>, retrieved {fmtDate(posData.retrieved_at.slice(0, 10))}.</p>
+        </>
+      ) : (
+        <p class="quiet">No lobbyist reported a position on this bill to the {bill.jurisdiction.name} Secretary of State.</p>
       )}
     </section>
   )}

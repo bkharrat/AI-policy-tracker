@@ -60,6 +60,10 @@ jobs:
       - name: Classify and build records
         id: build
         run: python -m tracker.build
+      - name: Colorado lobbyist positions on tracked bills (Secretary of State daily file)
+        id: lobbying_co
+        continue-on-error: true
+        run: python -m tracker.lobbying_co
       - name: Check well-known laws (recall and status)
         continue-on-error: true
         run: python -m tracker.checks

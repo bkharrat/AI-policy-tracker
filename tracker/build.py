@@ -59,10 +59,25 @@ def norm_number(n: str) -> str:
     return re.sub(r"[^A-Z0-9]", "", (n or "").upper())
 
 
+_ORDINALS = {"first": 1, "1st": 1, "i": 1, "second": 2, "2nd": 2, "ii": 2, "third": 3, "3rd": 3, "iii": 3,
+             "fourth": 4, "4th": 4, "iv": 4, "fifth": 5, "5th": 5, "v": 5, "sixth": 6, "6th": 6, "vi": 6}
+
+
+def session_tag(session: dict) -> str:
+    """'2025' for a regular session; '2025s1' for the first special session of 2025, so a special-session
+    bill never shares an id with the regular-session bill of the same number (CO SB25-004 vs SB25B-004)."""
+    year = str(session.get("year_start", ""))
+    if not int(session.get("special") or 0) and "special" not in (session.get("session_name") or "").lower():
+        return year
+    words = re.findall(r"[a-z0-9]+", (session.get("session_name") or "").lower())
+    n = next((_ORDINALS[w] for w in words if w in _ORDINALS), None)
+    return f"{year}s{n or session.get('session_id', 'x')}"
+
+
 def record_id(bill: dict) -> str:
     number = re.sub(r"([A-Za-z])(\d)", r"\1-\2", bill["bill_number"])
-    year = (bill.get("session") or {}).get("year_start", "")
-    return re.sub(r"[^a-z0-9]+", "-", f"{bill['state']}-{year}-{number}".lower()).strip("-")
+    tag = session_tag(bill.get("session") or {})
+    return re.sub(r"[^a-z0-9]+", "-", f"{bill['state']}-{tag}-{number}".lower()).strip("-")
 
 
 def _bipartisan(sponsors: list[dict]) -> float | None:

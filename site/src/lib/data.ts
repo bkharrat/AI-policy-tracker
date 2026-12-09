@@ -71,6 +71,15 @@ export function aiLobbyists(limit = 15) {
     .slice(0, limit);
 }
 
+export type StatePosition = { organization: string; lobbyist: string; position: "support" | "oppose" | "amend" | "monitor"; date: string; source_url: string };
+const _statePos: Record<string, { source: string; retrieved_at: string; by_bill: Record<string, StatePosition[]> } | null> = {};
+/** Lobbyist positions on a state bill, for states that publish them by bill (data/state_lobbying/<st>.json). */
+export function statePositions(code: string) {
+  const k = code.toLowerCase();
+  if (!(k in _statePos)) _statePos[k] = readJSON(`state_lobbying/${k}.json`, null);
+  return _statePos[k];
+}
+
 export const summary = () => readJSON<Record<string, number | string | boolean>>("summary.json", {});
 
 export const STAGE_LABEL: Record<Stage, string> = {
