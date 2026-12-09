@@ -461,7 +461,10 @@ def _quoted(name: str) -> str:
     return "'" + name.upper().replace("'", "''") + "'"
 
 
-def fetch_csa(api: Api, orgs: list[str]) -> list[dict]:
+CSA_BUDGET = int(os.environ.get("NY_CSA_SECONDS", "1500"))  # seconds allowed for the client spending reports
+
+
+def fetch_csa(api: Api, orgs: list[str], deadline: float | None = None) -> list[dict]:
     """Client Semi-Annual lines for YEARS where the contractual client is one of orgs (case-insensitive)."""
     years = ", ".join(map(str, YEARS))
     batches, cur = [], []
@@ -474,6 +477,8 @@ def fetch_csa(api: Api, orgs: list[str]) -> list[dict]:
         batches.append(cur)
     out = []
     while batches:
+        if deadline is not None and time.monotonic() > deadline:
+            raise SlowQuery("time budget for the client spending reports used up")
         batch = batches.pop()
         params = {"$select": ",".join(CSA_COLUMNS) + ",count(*) as n", "$group": ",".join(CSA_COLUMNS),
                   "$order": ",".join(CSA_COLUMNS),
@@ -563,7 +568,11 @@ def main(argv: list[str] | None = None, api: Api | None = None) -> int:
             by_bill = parse_reports(reports, index)
             orgs = sorted({x["organization"] for rows in by_bill.values() for x in rows}, key=str.casefold)
             print(f"New York lobbying: reading {CSA_ID} for {len(orgs)} organizations")
-            csa = fetch_csa(api, orgs) if orgs else []
+            try:  # spending is optional: if the client reports are too slow tonight, publish the bills without it
+                csa = fetch_csa(api, orgs, deadline=time.monotonic() + CSA_BUDGET) if orgs else []
+            except (SlowQuery, requests.RequestException) as e:
+                print(f"New York lobbying: spending skipped this run ({str(e)[:80]})")
+                csa = None
             if args.save:
                 write(args.save, {"reports": reports, "csa": csa, "freshness": freshness})
             doc = build(reports, csa, index, freshness, stats)
