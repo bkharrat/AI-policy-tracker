@@ -1,0 +1,84 @@
+from tracker.classify import classify
+
+DEF = '"Artificial intelligence" means a machine-based system that infers from input how to generate outputs. '
+
+
+def test_title_and_definition_is_tier_1():
+    d = classify("An act relating to artificial intelligence chatbots", text=DEF + "A chatbot operator shall disclose...")
+    assert d.tier == 1
+
+
+def test_ai_abbreviation_in_title_counts():
+    d = classify("Relating to AI companions and minors", text=DEF + "An AI companion shall verify age.")
+    assert d.tier == 1
+
+
+def test_title_only_without_text_is_tier_1():
+    assert classify("Artificial Intelligence Task Force Act").tier == 1
+
+
+def test_artificial_insemination_is_excluded():
+    d = classify("Relating to livestock artificial insemination programs", text="artificial insemination technicians")
+    assert d.tier == 0
+
+
+def test_license_plate_readers_are_not_ai():
+    d = classify("Automated license plate reader data retention", text="automated license plate reader systems " * 5)
+    assert d.tier == 0
+
+
+def test_autonomous_vehicle_title_is_excluded():
+    d = classify("Autonomous vehicle testing on public roads", text="automated driving system " * 3)
+    assert d.tier == 0
+
+
+def test_algorithm_in_tax_formula_is_not_ai():
+    d = classify("School funding formula", text="The department shall apply the following algorithm to compute aid.")
+    assert d.tier == 0
+
+
+def test_buried_ai_section_is_tier_2():
+    filler = "The agency shall maintain records. " * 200
+    ai_section = (
+        "Sec. 41. The department shall inventory each automated decision system it uses. "
+        "Any artificial intelligence system used for benefits decisions shall be audited. "
+        "Machine learning models used by the department shall be documented. "
+    )
+    d = classify("Omnibus state government operations act", text=filler + ai_section + filler)
+    assert d.tier == 2
+
+
+def test_privacy_law_defining_ai_term_is_tier_2():
+    text = 'Sec. 1. "Automated decision-making technology" means any system that processes personal data. ' + "x " * 50
+    d = classify("Consumer data privacy act", text=text)
+    assert d.tier == 2
+
+
+def test_whereas_only_mentions_do_not_count():
+    text = "WHEREAS, artificial intelligence is transforming the economy; and\nWHEREAS, machine learning matters;\nNOW, THEREFORE, the Week of Innovation is proclaimed."
+    d = classify("Innovation Week", text=text)
+    assert d.tier == 0
+
+
+def test_passing_mention_goes_to_review():
+    text = "Funds may be used for cybersecurity, cloud services, and artificial intelligence pilots. " + "Other provisions. " * 100
+    d = classify("General appropriations act", text=text)
+    assert d.tier == "review"
+
+
+def test_simple_resolution_is_excluded():
+    assert classify("Honoring the AI research team", bill_type="resolution").tier == 0
+
+
+def test_deepfake_election_bill():
+    text = '"Deepfake" or "deep fake" means synthetic media depicting a candidate. A person may not distribute a deepfake within 90 days of an election.'
+    assert classify("Elections; deceptive media", summary="Regulates deepfakes in political ads.", text=text).tier == 1
+
+
+def test_whole_bill_about_ai_without_summary_is_tier_1():
+    text = (
+        '"Synthetic media" means content created with generative artificial intelligence. '
+        "A political committee that distributes synthetic media shall label it. "
+        "The label shall state that the content was created with artificial intelligence."
+    )
+    assert classify("Elections; disclosures", text=text).tier == 1

@@ -1,0 +1,67 @@
+"""Decide whether a bill is an AI policy, using the rules in scope.md.
+
+Returns a tier and the reason, so every inclusion can be explained:
+  1       AI is the main subject
+  2       broader bill with a substantive AI section
+  0       not an AI policy
+  review  the rules can't settle it; kept off the site
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+from .terms import Features, extract
+
+# Simple and ceremonial resolutions never count (scope.md).
+EXCLUDED_BILL_TYPES = {"resolution", "simple resolution", "memorial", "proclamation", "commemoration"}
+
+
+@dataclass
+class Decision:
+    tier: int | str
+    reason: str
+    features: Features
+
+
+def classify(
+    title: str | None,
+    summary: str | None = None,
+    text: str | None = None,
+    bill_type: str | None = None,
+) -> Decision:
+    f = extract(title, summary, text)
+
+    if bill_type and bill_type.strip().lower() in EXCLUDED_BILL_TYPES:
+        return Decision(0, "simple or ceremonial resolution", f)
+
+    if f.title_excluded_topic and not f.title_core:
+        return Decision(0, "excluded topic in title (scope.md)", f)
+
+    if f.title_core:
+        if not f.has_text:
+            return Decision(1, "AI term in title; no text available yet", f)
+        if f.has_definition or f.text_core_count >= 2:
+            return Decision(1, "AI term in title, confirmed by the text", f)
+        return Decision("review", "AI term in title but the text barely mentions AI", f)
+
+    if f.summary_core:
+        if f.has_definition:
+            return Decision(1, "AI term in official summary and an AI definition in the text", f)
+        if f.dense_stretch:
+            return Decision(2, "AI term in official summary and a dense AI section", f)
+        return Decision("review", "AI term in official summary only", f)
+
+    # No AI term in the title or summary, but the whole bill is about AI
+    # (common where states publish no summary): a definition plus AI terms throughout.
+    if f.has_definition and f.text_core_count >= 3 and f.text_chars / f.text_core_count <= 1500:
+        return Decision(1, "AI definition and AI terms throughout the text", f)
+
+    if f.dense_stretch:
+        return Decision(2, "dense AI section inside a broader bill", f)
+    if f.has_definition:
+        return Decision(2, "defines an AI term inside a broader bill", f)
+
+    if f.text_core_count >= 1 or f.text_strong_count >= 2:
+        return Decision("review", "scattered AI terms only", f)
+
+    return Decision(0, "no core AI terms (weak terms only, or none)", f)

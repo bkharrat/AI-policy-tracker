@@ -1,0 +1,109 @@
+# Term list for finding AI policies. Version 1.
+# Matching is case-insensitive unless case_sensitive: true.
+# Expand this list from the labeled set and the NCSL comparison (plan tasks 6 and 8).
+
+# Core: any one in the title or official summary makes a bill a strong candidate.
+core:
+  - artificial intelligence
+  - machine learning
+  - generative artificial intelligence
+  - generative AI
+  - large language model
+  - foundation model
+  - frontier model
+  - frontier artificial intelligence
+  - neural network
+  - deep learning
+  - automated decision system
+  - automated decision tool
+  - automated decision-making technology
+  - automated employment decision tool
+  - automated decision
+  - algorithmic discrimination
+  - deepfake
+  - deep fake
+  - deep-fake
+  - synthetic media
+  - digital replica
+  - chatbot
+  - companion chatbot
+  - AI companion
+  - conversational AI
+  - AI agent
+  - AI-generated
+  - AI system
+  - AI model
+
+# Strong: count toward a match, and qualify a bill alongside any core term or a definition.
+strong:
+  - digitally altered
+  - digitally manipulated
+  - materially deceptive media
+  - synthetic content
+  - facial recognition
+  - algorithmic pricing
+  - pricing algorithm
+  - surveillance pricing
+  - natural language processing
+  - computer vision
+  - covered model
+  - predictive algorithm
+
+# Weak: never qualify a bill alone.
+weak:
+  - algorithm
+  - algorithmic
+  - automated
+  - predictive analytics
+  - robot
+  - robotics
+  - biometric
+
+# "AI" as a standalone word. Case-sensitive. Counts only when the bill also spells out
+# or defines "artificial intelligence".
+standalone_ai:
+  pattern: '\bAI\b'
+  case_sensitive: true
+
+# Phrases removed before matching, so their words do not count.
+excluded_phrases:
+  - artificial insemination
+  - automated license plate reader
+  - automated traffic enforcement
+  - automated speed enforcement
+  - red light camera
+  - speed camera
+  - automated external defibrillator
+  - automated teller machine
+  - voting machine
+  - ballot tabulator
+
+# Excluded topics: if one of these is in the title and no core term is, the bill is out.
+excluded_title_topics:
+  - autonomous vehicle
+  - automated driving system
+  - self-driving
+  - unmanned aircraft
+  - drone
+  - data center
+
+# Definitions: a bill that defines any of these terms is a strong signal of an AI policy.
+# Matches forms like: "Artificial intelligence" means ..., "Deepfake" or "deep fake" has the meaning ...
+definition_terms:
+  - artificial intelligence
+  - automated decision
+  - deepfake
+  - deep fake
+  - synthetic media
+  - digital replica
+  - generative
+  - chatbot
+  - frontier model
+  - foundation model
+  - machine learning
+  - large language model
+
+# Dense stretch: Tier 2 signal for AI sections buried in larger bills.
+dense_stretch:
+  window_chars: 2000
+  min_core_terms: 3

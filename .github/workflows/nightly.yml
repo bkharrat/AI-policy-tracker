@@ -1,0 +1,28 @@
+name: nightly
+on:
+  schedule:
+    - cron: "23 8 * * *"   # 08:23 UTC, about 2:23 a.m. Central
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: nightly
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Tests must pass before any data changes
+        run: python -m pytest -q
+      - name: Federal executive actions (Federal Register, no key)
+        run: python -m tracker.federal_register
+      - name: Commit data if it changed
+        run: |
+          git config user.name "ai-policy-tracker-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Nightly data update $(date -u +%F)" && git push)

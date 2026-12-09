@@ -1,0 +1,47 @@
+{
+  "_note": "Illustrative record to show the shape. Not real data; the nightly job fills real bills.",
+  "id": "ex-2027-sb-101",
+  "jurisdiction": { "code": "EX", "name": "Example State", "level": "state" },
+  "session": "2027",
+  "identifier": "SB 101",
+  "title": "An act relating to artificial intelligence chatbots and minors.",
+  "summary": {
+    "text": "Requires operators of companion chatbots to verify user age and to disclose that the user is talking to an AI.",
+    "source": "state_digest",
+    "url": "https://legislature.example.gov/sb101/digest"
+  },
+  "topics": ["chatbots-minors", "disclosure-labeling"],
+  "topics_overridden": false,
+  "stage": "passed_one_chamber",
+  "stage_history": [
+    { "stage": "introduced", "date": "2027-01-14" },
+    { "stage": "in_committee", "date": "2027-01-20" },
+    { "stage": "passed_one_chamber", "date": "2027-03-03" }
+  ],
+  "dates": {
+    "introduced": "2027-01-14",
+    "last_action": "2027-03-03",
+    "enacted": null,
+    "effective": null,
+    "session_ends": "2027-05-31"
+  },
+  "last_action": { "text": "Passed Senate; referred to House Judiciary.", "chamber": "upper" },
+  "sponsors": [
+    { "name": "Jane Doe", "party": "D", "role": "primary", "district": "12" },
+    { "name": "John Roe", "party": "R", "role": "cosponsor", "district": "4" }
+  ],
+  "votes": [
+    { "date": "2027-03-03", "chamber": "upper", "motion": "Final passage", "yes": 31, "no": 7, "result": "pass", "url": null }
+  ],
+  "signals": { "days_since_action": 6, "bipartisan_share": 0.5, "lobbying_filings": 0, "momentum": 0.72 },
+  "lobbying": [],
+  "similar_bills": [ { "id": "ex2-2027-hb-88", "overlap": 0.68 } ],
+  "headlines": [
+    { "title": "Senate passes chatbot age-check bill", "outlet": "Example News", "date": "2027-03-04", "url": "https://news.example.com/sb101" }
+  ],
+  "text_url": "https://legislature.example.gov/sb101/text",
+  "sources": [
+    { "name": "Open States", "url": "https://open.pluralpolicy.com/", "retrieved_at": "2027-03-09T07:00:00Z" }
+  ],
+  "updated_at": "2027-03-09T07:05:00Z"
+}

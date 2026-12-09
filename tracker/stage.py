@@ -1,0 +1,136 @@
+"""Turn official action histories into one normalized stage.
+
+Rules (scope.md): status comes only from recorded actions; dead only after the
+session ends; enacted needs a second-source confirmation; stages never move
+backward without a recorded action.
+"""
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass, field
+from datetime import date, timedelta
+
+STAGES = ["introduced", "in_committee", "passed_one_chamber", "passed_both", "vetoed", "enacted", "dead"]
+RANK = {s: i for i, s in enumerate(STAGES)}
+
+# A bill that passed both chambers but has no governor action this long after the
+# session ends is treated as dead (covers pocket vetoes without guessing early).
+AWAITING_GOVERNOR_GRACE = timedelta(days=90)
+# If the second source never carries an enacted bill, accept the first source after this.
+CONFIRMATION_WAIT = timedelta(days=7)
+
+
+@dataclass
+class StageResult:
+    stage: str
+    history: list[dict] = field(default_factory=list)  # [{"stage", "date"}], oldest first
+    cleared_committee: bool = False
+    last_action: dict | None = None
+    flags: list[str] = field(default_factory=list)
+
+    def reach(self, stage: str, on: str) -> None:
+        if RANK[stage] > RANK[self.stage] or not self.history:
+            self.stage = stage
+        if stage not in {h["stage"] for h in self.history}:
+            self.history.append({"stage": stage, "date": on})
+
+
+def _finish(r: StageResult, session_end: date | None, today: date) -> StageResult:
+    if session_end and r.stage in ("introduced", "in_committee", "passed_one_chamber") and today > session_end:
+        r.reach("dead", session_end.isoformat())
+    elif session_end and r.stage == "passed_both" and today > session_end + AWAITING_GOVERNOR_GRACE:
+        r.reach("dead", (session_end + AWAITING_GOVERNOR_GRACE).isoformat())
+        r.flags.append("no governor action recorded within 90 days of session end")
+    return r
+
+
+def state_stage(actions: list[dict], session_end: date | None, today: date | None = None) -> StageResult:
+    """Open States actions: {"date", "description", "classification": [...], "organization": {"classification"}}."""
+    today = today or date.today()
+    r = StageResult(stage="introduced")
+    passed: set[str] = set()
+    overrides: set[str] = set()
+    for a in sorted(actions, key=lambda a: (a.get("date", ""), a.get("order", 0))):
+        on = (a.get("date") or "")[:10]
+        kinds = set(a.get("classification") or [])
+        chamber = ((a.get("organization") or {}).get("classification") or "").lower()
+        if kinds & {"filing", "introduction"}:
+            r.reach("introduced", on)
+        if "referral-committee" in kinds:
+            r.reach("in_committee", on)
+        if kinds & {"committee-passage", "committee-passage-favorable"}:
+            r.cleared_committee = True
+        if "passage" in kinds:
+            passed.add(chamber)
+            both = "legislature" in passed or {"upper", "lower"} <= passed
+            r.reach("passed_both" if both else "passed_one_chamber", on)
+            r.cleared_committee = True
+        if "executive-veto" in kinds and r.stage != "enacted":
+            r.reach("vetoed", on)
+        if "veto-override-passage" in kinds:
+            overrides.add(chamber)
+            if "legislature" in overrides or {"upper", "lower"} <= overrides:
+                r.reach("enacted", on)
+        if kinds & {"executive-signature", "became-law"}:
+            r.reach("enacted", on)
+        r.last_action = {"date": on, "text": a.get("description", ""), "chamber": chamber or None}
+    return _finish(r, session_end, today)
+
+
+_FED = [
+    (re.compile(r"^Introduced in (House|Senate)", re.I), "introduced"),
+    (re.compile(r"^Referred to", re.I), "in_committee"),
+    (re.compile(r"Became (Public|Private) Law", re.I), "enacted"),
+    (re.compile(r"^Vetoed by President", re.I), "vetoed"),
+]
+_FED_PASSED = re.compile(r"^Passed/agreed to in (House|Senate)", re.I)
+_FED_OVERRIDE = re.compile(r"^Passed (House|Senate) over veto", re.I)
+_FED_REPORTED = re.compile(r"^(Reported by|Ordered to be Reported)", re.I)
+
+
+def federal_stage(actions: list[dict], congress_end: date | None, today: date | None = None) -> StageResult:
+    """Congress actions from bill status files: {"actionDate", "text"}."""
+    today = today or date.today()
+    r = StageResult(stage="introduced")
+    passed: set[str] = set()
+    overrides: set[str] = set()
+    for a in sorted(actions, key=lambda a: a.get("actionDate", "")):
+        on = (a.get("actionDate") or "")[:10]
+        text = (a.get("text") or "").strip()
+        for pattern, stage in _FED:
+            if pattern.search(text) and not (stage == "vetoed" and r.stage == "enacted"):
+                r.reach(stage, on)
+        if _FED_REPORTED.search(text):
+            r.cleared_committee = True
+        if m := _FED_PASSED.search(text):
+            passed.add(m.group(1).lower())
+            r.reach("passed_both" if len(passed) == 2 else "passed_one_chamber", on)
+            r.cleared_committee = True
+        if m := _FED_OVERRIDE.search(text):
+            overrides.add(m.group(1).lower())
+            if len(overrides) == 2:
+                r.reach("enacted", on)
+        r.last_action = {"date": on, "text": text, "chamber": None}
+    return _finish(r, congress_end, today)
+
+
+def confirm_enacted(stage: str, confirmed: bool | None, enacted_on: str | None, today: date | None = None) -> tuple[str, list[str]]:
+    """Show 'enacted' only after a second source agrees.
+
+    confirmed: True = second source agrees, False = it disagrees, None = it doesn't carry the bill.
+    """
+    if stage != "enacted":
+        return stage, []
+    today = today or date.today()
+    if confirmed:
+        return "enacted", []
+    if confirmed is None and enacted_on and today - date.fromisoformat(enacted_on) >= CONFIRMATION_WAIT:
+        return "enacted", ["enacted on one source only; second source never carried the bill"]
+    return "passed_both", ["enactment pending second-source confirmation"]
+
+
+def guard_regression(previous: str | None, new: str) -> tuple[str, list[str]]:
+    """Never move a stage backward without a recorded action; hold and flag instead."""
+    if previous and previous != "dead" and new != "dead" and RANK[new] < RANK[previous]:
+        return previous, [f"source moved stage backward ({previous} -> {new}); held"]
+    return new, []
