@@ -13,8 +13,8 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "code revision or technical corrections bill (scope.md)",
  "topics": [
   "employment",
   "health-care",
@@ -121,14 +121,15 @@
  "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202195&DocName=10400SB2394enr&DocNum=2394&DocTypeID=SB&LegID=162410&GAID=18&SessionID=114&SpecSess=&Session=",
  "has_text": true,
  "flags": [
-  "enacted on one source only; second source never carried the bill"
+  "enacted on one source only; second source never carried the bill",
+  "AI provisions removed in a later version"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/SB2394/2025",
-   "retrieved_at": "2026-12-09T10:20:23Z"
+   "retrieved_at": "2026-12-09T10:49:08Z"
   }
  ],
- "updated_at": "2026-12-09T10:20:23Z"
+ "updated_at": "2026-12-09T10:49:08Z"
 }

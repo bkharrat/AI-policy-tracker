@@ -51,8 +51,8 @@
 "title": "Military Readiness Through Resilient Lands Act"
 },
 "us-119-hr-10110": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "Housing Price Transparency Act"
 },
 "us-119-hr-10130": {
@@ -166,8 +166,8 @@
 "title": "VA Claims AI Accountability Act"
 },
 "us-119-hr-10448": {
-"reason": "excluded topic in title (scope.md)",
-"tier": 0,
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "Reverse Big Ugly Tax Breaks for Data Centers Act"
 },
 "us-119-hr-10459": {
@@ -221,8 +221,8 @@
 "title": "Ban Artificial Superintelligence Act of 2026"
 },
 "us-119-hr-10563": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "AI term in title, confirmed by the text",
+"tier": 1,
 "title": "Facial Recognition and Biometric Technology Moratorium Act of 2026"
 },
 "us-119-hr-10567": {
@@ -346,8 +346,8 @@
 "title": "Countering Online Trafficking Act"
 },
 "us-119-hr-10950": {
-"reason": "excluded topic in title (scope.md)",
-"tier": 0,
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "Data Center Oversight Act"
 },
 "us-119-hr-10960": {
@@ -771,8 +771,8 @@
 "title": "AI Training Extension Act of 2025"
 },
 "us-119-hr-3782": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "AI term in title, confirmed by the text",
+"tier": 1,
 "title": "To prohibit the Federal Government from using facial recognition technology as a means of identity verification, and for other purposes."
 },
 "us-119-hr-3807": {
@@ -926,8 +926,8 @@
 "title": "Stop AI Price Gouging and Wage Fixing Act of 2025"
 },
 "us-119-hr-4651": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "Immigration Enforcement Staff Body Camera Accountability Act"
 },
 "us-119-hr-4686": {
@@ -936,8 +936,8 @@
 "title": "LIFT Act of 2025"
 },
 "us-119-hr-4695": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "AI term in title, confirmed by the text",
+"tier": 1,
 "title": "Facial Recognition Act of 2025"
 },
 "us-119-hr-471": {
@@ -2161,8 +2161,8 @@
 "title": "Saving Lives and Reducing Health Care Waste by Improving Diagnosis in Medicine Act"
 },
 "us-119-hr-9706": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "AI term in title, confirmed by the text",
+"tier": 1,
 "title": "Facial Recognition to Protect Children Act"
 },
 "us-119-hr-9715": {
@@ -2796,8 +2796,8 @@
 "title": "Cooper Davis and Devin Norring Act"
 },
 "us-119-s-232": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "Preventing Algorithmic Collusion Act of 2025"
 },
 "us-119-s-2342": {
@@ -3246,8 +3246,8 @@
 "title": "Prediction Markets Security and Integrity Act of 2026"
 },
 "us-119-s-4065": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "STAND with Taiwan Act of 2026"
 },
 "us-119-s-4067": {
@@ -3656,8 +3656,8 @@
 "title": "AI AGENT Act of 2026"
 },
 "us-119-s-5054": {
-"reason": "excluded topic in title (scope.md)",
-"tier": 0,
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "Data Center Tax Accountability and Disclosure Act of 2026"
 },
 "us-119-s-5055": {
@@ -3856,8 +3856,8 @@
 "title": "Cybersecurity and AI Board of Investigations Act of 2026"
 },
 "us-119-s-5544": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "AI term in title, confirmed by the text",
+"tier": 1,
 "title": "Facial Recognition and Biometric Technology Moratorium Act of 2026"
 },
 "us-119-s-5549": {
@@ -4077,7 +4077,7 @@
 }
 },
 "listed": 20417,
-"rules": "7ec9e07cee50",
+"rules": "945f4dc7eb3b",
 "seen_update": {
 "us-119-hconres-37": "2026-11-12",
 "us-119-hjres-143": "2026-09-08",
@@ -4319,7 +4319,6 @@
 "us-119-hr-6159": "2026-01-22",
 "us-119-hr-6179": "2026-04-23",
 "us-119-hr-6197": "2026-09-19",
-"us-119-hr-6267": "2026-09-08",
 "us-119-hr-6275": "2026-10-14",
 "us-119-hr-6304": "2026-09-19",
 "us-119-hr-6306": "2025-12-11",
