@@ -158,7 +158,7 @@ def test_main_writes_output(tmp_path, monkeypatch):
     out = tmp_path / "state_lobbying" / "co.json"
     assert co.main(["--bills", str(bills_dir(tmp_path, TRACKED)), "--out", str(out)]) == 0
     doc = json.loads(out.read_text())
-    assert doc["source"].endswith(URL) and doc["retrieved_at"].endswith("Z")
+    assert doc["source_url"] == URL and doc["state"] == "CO" and doc["retrieved_at"].endswith("Z")
     assert doc["by_bill"] == parsed(tmp_path / "x")
 
 

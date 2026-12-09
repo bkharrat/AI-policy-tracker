@@ -1,6 +1,12 @@
 {
- "source": "Colorado Secretary of State, lobbyist client positions on bills (5-year history), https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
- "retrieved_at": "2026-12-09T21:24:46Z",
+ "state": "CO",
+ "source": "Colorado Secretary of State, lobbyist positions on bills",
+ "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+ "retrieved_at": "2026-12-09T22:08:54Z",
+ "kinds": [
+  "positions"
+ ],
+ "note": "Positions that registered professional lobbyists reported for their clients: supporting, opposing, seeking amendments or monitoring, latest per organization.",
  "by_bill": {
   "co-2025-hb-1004": [
    {

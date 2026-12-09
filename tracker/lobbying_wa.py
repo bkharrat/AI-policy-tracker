@@ -124,6 +124,7 @@ def main(argv: list[str] | None = None) -> int:
     fd, tmp = tempfile.mkstemp(dir=args.out.parent, suffix=".tmp")
     with os.fdopen(fd, "w") as fh:
         json.dump(out, fh, indent=1, ensure_ascii=False)
+    os.chmod(tmp, 0o644)
     os.replace(tmp, args.out)
     print(f"Washington: {sum(len(v) for v in by_bill.values())} organization positions on {len(by_bill)} tracked bills")
     return 0

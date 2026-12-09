@@ -128,7 +128,10 @@ def fetch_lines(url: str = URL):
 
 def write(out: Path, by_bill: dict) -> None:
     """Replace out in one step, so a failed run never leaves half a file."""
-    doc = {"source": SOURCE, "retrieved_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    doc = {"state": "CO", "source": "Colorado Secretary of State, lobbyist positions on bills", "source_url": URL,
+           "retrieved_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "kinds": ["positions"],
+           "note": "Positions that registered professional lobbyists reported for their clients: supporting, opposing, "
+                   "seeking amendments or monitoring, latest per organization.",
            "by_bill": by_bill}
     out.parent.mkdir(parents=True, exist_ok=True)
     tmp = out.with_name(out.name + ".tmp")

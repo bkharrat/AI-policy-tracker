@@ -92,8 +92,8 @@ export function aiLobbyists(limit = 15) {
     .slice(0, limit);
 }
 
-export type StatePosition = { organization: string; lobbyist: string; position: "support" | "oppose" | "amend" | "monitor"; date: string; source_url: string };
-const _statePos: Record<string, { source: string; retrieved_at: string; by_bill: Record<string, StatePosition[]> } | null> = {};
+export type StatePosition = { organization: string; lobbyist: string; position: "support" | "oppose" | "amend" | "neutral" | "monitor" | "lobbied"; date: string; source_url: string };
+const _statePos: Record<string, { source?: string; note?: string; retrieved_at: string; by_bill: Record<string, StatePosition[]> } | null> = {};
 /** Lobbyist positions on a state bill, for states that publish them by bill (data/state_lobbying/<st>.json). */
 export function statePositions(code: string) {
   const k = code.toLowerCase();

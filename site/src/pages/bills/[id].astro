@@ -32,8 +32,8 @@ const lobTotal = bill.signals.lobbying_filings ?? lob.length;
 const lobData = bill.jurisdiction.level === "federal" ? lobbying() : null;
 const posData = bill.jurisdiction.level === "state" ? statePositions(bill.jurisdiction.code) : null;
 const positions = posData?.by_bill[bill.id] ?? [];
-const POS_ORDER = ["support", "oppose", "amend", "monitor"] as const;
-const POS_LABEL = { support: "Supported", oppose: "Opposed", amend: "Sought amendments", monitor: "Monitored" };
+const POS_ORDER = ["support", "oppose", "amend", "neutral", "lobbied", "monitor"] as const;
+const POS_LABEL = { support: "Supported", oppose: "Opposed", amend: "Sought changes", neutral: "Neutral or other", lobbied: "Lobbied on it", monitor: "Monitored" };
 const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.position === p) })).filter((g) => g.orgs.length);
 ---
 <Layout title={`${bill.jurisdiction.code} ${bill.identifier}: ${bill.title}`} description={`${STAGE_LABEL[bill.stage]}. ${bill.title}`}>
@@ -96,17 +96,17 @@ const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.positio
       <h2>Who lobbied on it</h2>
       {positions.length > 0 ? (
         <>
-          <p class="quiet">Positions that registered lobbyists reported to the {bill.jurisdiction.name} Secretary of State, latest position per organization.</p>
+          <p class="quiet">{posData.note ?? "Latest recorded position per organization."}</p>
           {byPos.map((g) => (
             <div class="positions">
               <h3>{POS_LABEL[g.p]}<span class="count">{g.orgs.length}</span></h3>
               <p>{g.orgs.map((x, i) => <>{i > 0 && ", "}{orgHref(x.organization) ? <a href={orgHref(x.organization)!}>{x.organization}</a> : x.organization}</>)}</p>
             </div>
           ))}
-          <p class="quiet small">Source: <a href={positions[0].source_url}>{bill.jurisdiction.name} lobbyist bill positions</a>, retrieved {fmtDate(posData.retrieved_at.slice(0, 10))}.</p>
+          <p class="quiet small">Source: <a href={positions[0].source_url}>{posData.source ?? `${bill.jurisdiction.name} lobbying records`}</a>, retrieved {fmtDate(posData.retrieved_at.slice(0, 10))}.</p>
         </>
       ) : (
-        <p class="quiet">No lobbyist reported a position on this bill to the {bill.jurisdiction.name} Secretary of State.</p>
+        <p class="quiet">No organization is on record about this bill in {posData.source ?? `${bill.jurisdiction.name}'s lobbying records`}.</p>
       )}
     </section>
   )}
