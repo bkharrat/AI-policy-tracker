@@ -1,0 +1,22 @@
+---
+import Layout from "../../components/Layout.astro";
+import BillRow from "../../components/BillRow.astro";
+import { bills, isMoving, isPending, byImportance, TOPICS, url } from "../../lib/data";
+export function getStaticPaths() {
+  return Object.keys(TOPICS).map((topic) => ({ params: { topic } }));
+}
+const slug = Astro.params.topic!;
+const t = TOPICS[slug];
+const b = bills().filter((x) => x.topics.includes(slug)).sort(byImportance);
+const enacted = b.filter((x) => x.stage === "enacted");
+const moving = b.filter((x) => isPending(x) && isMoving(x));
+const other = b.filter((x) => isPending(x) && !isMoving(x));
+---
+<Layout title={t.label} description={t.blurb}>
+  <p class="crumbs"><a href={url("/topics")}>Topics</a></p>
+  <h1>{t.label}</h1>
+  <p class="lede">{t.blurb} {enacted.length} enacted in {new Set(enacted.map((x) => x.jurisdiction.code)).size} jurisdictions; {moving.length} moving.</p>
+  {[["Enacted", enacted], ["Moving", moving], ["Introduced", other]].map(([label, list]: any) => list.length > 0 && (
+    <section><h2>{label} <span class="count">{list.length}</span></h2><div class="list">{list.map((x: any) => <BillRow bill={x} />)}</div></section>
+  ))}
+</Layout>

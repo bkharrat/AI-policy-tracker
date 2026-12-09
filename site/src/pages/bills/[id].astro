@@ -1,0 +1,71 @@
+---
+import Layout from "../../components/Layout.astro";
+import StageBar from "../../components/StageBar.astro";
+import StageBadge from "../../components/StageBadge.astro";
+import { bills, url, fmtDate, TOPICS, STAGE_LABEL, type Bill } from "../../lib/data";
+export function getStaticPaths() {
+  return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
+}
+const { bill } = Astro.props as { bill: Bill };
+const primary = bill.sponsors.filter((s) => s.role === "primary");
+const co = bill.sponsors.filter((s) => s.role === "cosponsor");
+const parties = bill.sponsors.reduce((m: Record<string, number>, s) => { const p = s.party ?? "?"; m[p] = (m[p] ?? 0) + 1; return m; }, {});
+const where = bill.jurisdiction.level === "federal" ? "Congress" : bill.jurisdiction.name;
+const summaryLabel = { crs: "Congressional Research Service summary", state_digest: "Official description", title_only: "" }[bill.summary.source];
+const issue = `https://github.com/bkharrat/AI-policy-tracker/issues/new?title=${encodeURIComponent(`Correction: ${bill.id}`)}&body=${encodeURIComponent(`Bill: ${bill.jurisdiction.code} ${bill.identifier}\nPage: https://bkharrat.github.io/AI-policy-tracker/bills/${bill.id}\n\nWhat's wrong:\n`)}`;
+const stateHref = bill.jurisdiction.level === "federal" ? url("/federal") : url(`/states/${bill.jurisdiction.code.toLowerCase()}`);
+---
+<Layout title={`${bill.jurisdiction.code} ${bill.identifier}: ${bill.title}`} description={`${STAGE_LABEL[bill.stage]} · ${bill.title}`}>
+  <p class="crumbs"><a href={stateHref}>{where}</a> · {bill.session}</p>
+  <div class="bill-head">
+    <div class="bill-number">{bill.jurisdiction.code} {bill.identifier} <StageBadge stage={bill.stage} /></div>
+    <h1>{bill.title}</h1>
+    <p class="chips">
+      {bill.tier === 2 && <span class="tier2">Contains AI provisions</span>}
+      {bill.topics.map((t) => <a class="topic" href={url(`/topics/${t}`)}>{TOPICS[t]?.label ?? t}</a>)}
+    </p>
+  </div>
+
+  <StageBar bill={bill} />
+
+  {bill.summary.text && (
+    <section>
+      <h2>{summaryLabel}</h2>
+      <p class="summary">{bill.summary.text}</p>
+    </section>
+  )}
+
+  <section class="facts">
+    <div><h3>Last official action</h3><p>{fmtDate(bill.dates.last_action)}: {bill.last_action.text}</p></div>
+    <div><h3>Introduced</h3><p>{fmtDate(bill.dates.introduced)}</p></div>
+    {bill.dates.enacted && <div><h3>Enacted</h3><p>{fmtDate(bill.dates.enacted)}</p></div>}
+    <div><h3>Sponsors</h3><p>{Object.entries(parties).map(([p, n]) => `${n} ${p}`).join(", ") || "None listed"}{bill.signals.bipartisan_share ? " · bipartisan" : ""}</p></div>
+  </section>
+
+  {bill.sponsors.length > 0 && (
+    <section>
+      <h2>Sponsors</h2>
+      <p>{primary.map((s) => `${s.name}${s.party ? ` (${s.party})` : ""}`).join(", ")}{co.length > 0 && <span class="muted"> · with {co.length} cosponsor{co.length === 1 ? "" : "s"}: {co.slice(0, 12).map((s) => `${s.name}${s.party ? ` (${s.party})` : ""}`).join(", ")}{co.length > 12 ? "…" : ""}</span>}</p>
+    </section>
+  )}
+
+  {bill.votes.length > 0 && (
+    <section>
+      <h2>Recorded votes</h2>
+      <table class="table"><thead><tr><th>Date</th><th>Chamber</th><th>Vote</th><th class="num">Yes</th><th class="num">No</th><th>Result</th></tr></thead>
+        <tbody>{[...bill.votes].sort((a, b) => a.date.localeCompare(b.date)).map((v) => <tr><td>{fmtDate(v.date)}</td><td>{v.chamber === "upper" ? "Senate" : "House"}</td><td>{v.motion}</td><td class="num">{v.yes}</td><td class="num">{v.no}</td><td>{v.result === "pass" ? "Passed" : "Failed"}</td></tr>)}</tbody>
+      </table>
+    </section>
+  )}
+
+  <section class="why">
+    <h2>Why it's on the tracker</h2>
+    <p>{bill.tier === 1 ? "AI is the main subject of this bill." : "This is a broader bill with a substantive AI section."} Rule applied: {bill.inclusion_reason}.{!bill.has_text && " The bill text could not be read yet, so this is based on the official title and description."}</p>
+    {bill.flags && bill.flags.length > 0 && <><p class="small muted">Notes from the automated checks:</p><ul class="flags">{bill.flags.map((f) => <li>{f}</li>)}</ul></>}
+    <p class="links">
+      {bill.text_url && <a href={bill.text_url}>Read the bill text</a>}
+      {bill.sources.map((s) => <a href={s.url}>Source: {s.name}</a>)}
+      <a href={issue}>Report an error</a>
+    </p>
+  </section>
+</Layout>

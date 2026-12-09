@@ -1,0 +1,31 @@
+---
+import Layout from "../../components/Layout.astro";
+import { stateBills, isMoving, isPending, TOPICS, STATES, url } from "../../lib/data";
+const sb = stateBills();
+const topics = Object.entries(TOPICS);
+const cell = (code: string, slug: string) => {
+  const b = sb.filter((x) => x.jurisdiction.code === code && x.topics.includes(slug));
+  if (b.some((x) => x.stage === "enacted")) return "enacted";
+  if (b.some((x) => isPending(x) && isMoving(x))) return "moving";
+  if (b.some((x) => isPending(x))) return "introduced";
+  return "";
+};
+---
+<Layout title="Topics" description="Which states have enacted or are moving AI laws on each topic.">
+  <h1>Topics</h1>
+  <p class="lede">Each cell shows the furthest any bill on that topic has gone in that state this session.</p>
+  <p class="legend-inline"><span><i class="cell enacted"></i>Enacted</span><span><i class="cell moving"></i>Moving</span><span><i class="cell introduced"></i>Introduced</span></p>
+  <div class="grid-scroll">
+    <table class="topic-grid">
+      <thead><tr><th>State</th>{topics.map(([slug, t]) => <th><a href={url(`/topics/${slug}`)}>{t.label}</a></th>)}</tr></thead>
+      <tbody>
+        {Object.entries(STATES).map(([code, name]) => (
+          <tr>
+            <th><a href={url(`/states/${code.toLowerCase()}`)}>{name}</a></th>
+            {topics.map(([slug]) => { const c = cell(code, slug); return <td><i class={`cell ${c}`} title={c || "none"}></i></td>; })}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</Layout>

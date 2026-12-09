@@ -1,0 +1,37 @@
+---
+// Pre-projected US map rendered to SVG at build time: no map tiles, no client JavaScript.
+import { geoPath } from "d3-geo";
+import { feature } from "topojson-client";
+import us from "us-atlas/states-albers-10m.json";
+import { STATES, url } from "../lib/data";
+
+interface Props { counts: Record<string, number>; label: string }
+const { counts, label } = Astro.props;
+const byName = Object.fromEntries(Object.entries(STATES).map(([code, name]) => [name, code]));
+const states = (feature(us as any, (us as any).objects.states) as any).features.filter((f: any) => byName[f.properties.name]);
+const path = geoPath();
+const max = Math.max(1, ...Object.values(counts));
+const bins = [0, 1, 2, 4, 7];
+const level = (n: number) => (n <= 0 ? 0 : n === 1 ? 1 : n <= 3 ? 2 : n <= 6 ? 3 : 4);
+---
+<figure class="usmap">
+  <svg viewBox="0 0 975 610" role="img" aria-label={label}>
+    {states.map((f: any) => {
+      const code = byName[f.properties.name];
+      const n = counts[code] ?? 0;
+      return (
+        <a href={url(`/states/${code.toLowerCase()}`)}>
+          <path d={path(f)} class={`lvl-${level(n)}`}>
+            <title>{`${f.properties.name}: ${n} enacted`}</title>
+          </path>
+        </a>
+      );
+    })}
+  </svg>
+  <figcaption>
+    <span>{label}</span>
+    <span class="legend">
+      {["None", "1", "2–3", "4–6", "7+"].map((t, i) => <span><i class={`lvl-${i}`}></i>{t}</span>)}
+    </span>
+  </figcaption>
+</figure>

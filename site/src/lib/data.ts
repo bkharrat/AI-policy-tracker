@@ -1,0 +1,120 @@
+// Everything the site shows is read from ../data at build time. Nothing is fetched by visitors.
+import fs from "node:fs";
+import path from "node:path";
+
+const DATA = path.resolve(process.cwd(), "../data");
+
+export type Bill = {
+  id: string;
+  jurisdiction: { code: string; name: string; level: "federal" | "state" };
+  session: string;
+  identifier: string;
+  title: string;
+  summary: { text: string | null; source: "crs" | "state_digest" | "title_only"; url: string | null };
+  tier: 0 | 1 | 2;
+  inclusion_reason: string;
+  topics: string[];
+  stage: Stage;
+  cleared_committee?: boolean;
+  stage_history: { stage: string; date: string }[];
+  dates: { introduced: string; last_action: string; enacted: string | null; effective: string | null; session_ends: string | null };
+  last_action: { text: string; chamber: string | null };
+  sponsors: { name: string; party: string | null; role: "primary" | "cosponsor"; district: string | null }[];
+  votes: { date: string; chamber: string; motion: string; yes: number; no: number; result: string; url: string | null }[];
+  signals: { days_since_action: number; bipartisan_share: number | null; lobbying_filings: number; momentum: number };
+  text_url: string | null;
+  has_text?: boolean;
+  flags?: string[];
+  sources: { name: string; url: string; retrieved_at: string }[];
+  updated_at: string;
+};
+export type Stage = "introduced" | "in_committee" | "passed_one_chamber" | "passed_both" | "enacted" | "vetoed" | "dead";
+export type Action = { id: string; type: string; title: string; abstract: string | null; agencies: string[]; date: string; published: string; url: string; executive_order_number?: number | null; comments_count?: number | null };
+
+function readJSON<T>(rel: string, fallback: T): T {
+  const p = path.join(DATA, rel);
+  return fs.existsSync(p) ? (JSON.parse(fs.readFileSync(p, "utf8")) as T) : fallback;
+}
+
+let _bills: Bill[] | null = null;
+export function bills(): Bill[] {
+  if (!_bills) {
+    const dir = path.join(DATA, "bills");
+    _bills = fs.existsSync(dir)
+      ? fs.readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) as Bill).filter((b) => b.tier === 1 || b.tier === 2)
+      : [];
+  }
+  return _bills;
+}
+export const stateBills = () => bills().filter((b) => b.jurisdiction.level === "state");
+export const federalBills = () => bills().filter((b) => b.jurisdiction.level === "federal");
+export const actions = () => readJSON<Action[]>("actions.json", []);
+export const summary = () => readJSON<Record<string, number | string | boolean>>("summary.json", {});
+
+export const STAGE_LABEL: Record<Stage, string> = {
+  introduced: "Introduced",
+  in_committee: "In committee",
+  passed_one_chamber: "Passed one chamber",
+  passed_both: "Passed both chambers",
+  enacted: "Enacted",
+  vetoed: "Vetoed",
+  dead: "Died",
+};
+export const STAGE_ORDER: Stage[] = ["enacted", "passed_both", "passed_one_chamber", "in_committee", "introduced", "vetoed", "dead"];
+
+export const TOPICS: Record<string, { label: string; blurb: string }> = {
+  "frontier-models": { label: "Frontier model safety", blurb: "Safety, testing and incident reporting for the most capable AI models." },
+  "chatbots-minors": { label: "Chatbots and minors", blurb: "Companion chatbots, age checks and protections for young users." },
+  "election-deepfakes": { label: "Election deepfakes", blurb: "AI-generated media in political ads and elections." },
+  "sexual-deepfakes": { label: "Sexual deepfakes", blurb: "Non-consensual intimate images and AI-generated abuse material." },
+  "employment": { label: "Employment and hiring", blurb: "AI used to hire, evaluate or manage workers." },
+  "consequential-decisions": { label: "Automated decisions", blurb: "Algorithmic discrimination and AI in decisions about people." },
+  "disclosure-labeling": { label: "Disclosure and labeling", blurb: "Telling people when content or an interaction is AI." },
+  "government-use": { label: "Government use", blurb: "How state agencies buy, inventory and use AI." },
+  "health-care": { label: "Health care", blurb: "AI in care decisions, mental health and medical claims." },
+  "insurance": { label: "Insurance", blurb: "AI in insurance underwriting and claims." },
+  "algorithmic-pricing": { label: "Algorithmic pricing", blurb: "Pricing and rent-setting software." },
+  "facial-recognition": { label: "Facial recognition", blurb: "Face recognition and biometric surveillance." },
+  "task-forces-studies": { label: "Task forces and studies", blurb: "Commissions, councils and studies on AI." },
+};
+
+export const STATES: Record<string, string> = {
+  AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut", DE: "Delaware",
+  FL: "Florida", GA: "Georgia", HI: "Hawaii", ID: "Idaho", IL: "Illinois", IN: "Indiana", IA: "Iowa", KS: "Kansas", KY: "Kentucky",
+  LA: "Louisiana", ME: "Maine", MD: "Maryland", MA: "Massachusetts", MI: "Michigan", MN: "Minnesota", MS: "Mississippi",
+  MO: "Missouri", MT: "Montana", NE: "Nebraska", NV: "Nevada", NH: "New Hampshire", NJ: "New Jersey", NM: "New Mexico",
+  NY: "New York", NC: "North Carolina", ND: "North Dakota", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania",
+  RI: "Rhode Island", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VT: "Vermont",
+  VA: "Virginia", WA: "Washington", WV: "West Virginia", WI: "Wisconsin", WY: "Wyoming",
+};
+
+export const url = (p: string) => `${import.meta.env.BASE_URL.replace(/\/$/, "")}${p}`;
+
+/** Out of committee or past a chamber, and still alive. */
+export const isMoving = (b: Bill) =>
+  b.stage === "passed_one_chamber" || b.stage === "passed_both" || (!!b.cleared_committee && (b.stage === "introduced" || b.stage === "in_committee"));
+export const isPending = (b: Bill) => ["introduced", "in_committee", "passed_one_chamber", "passed_both"].includes(b.stage);
+
+export function byImportance(a: Bill, b: Bill) {
+  const r = STAGE_ORDER.indexOf(a.stage) - STAGE_ORDER.indexOf(b.stage);
+  return r !== 0 ? r : b.dates.last_action.localeCompare(a.dates.last_action);
+}
+
+export function recentChanges(days = 14) {
+  const all = bills();
+  const latest = all.reduce((m, b) => (b.dates.last_action > m ? b.dates.last_action : m), "");
+  const cutoff = new Date(Date.parse(latest || new Date().toISOString()) - days * 864e5).toISOString().slice(0, 10);
+  // One entry per bill: its most recent move forward (session-end "died" markings are left out).
+  const out: { bill: Bill; stage: string; date: string }[] = [];
+  for (const b of all) {
+    const moves = b.stage_history.filter((h) => h.date >= cutoff && ["passed_one_chamber", "passed_both", "enacted", "vetoed"].includes(h.stage));
+    const last = moves.sort((x, y) => x.date.localeCompare(y.date)).at(-1);
+    if (last) out.push({ bill: b, stage: last.stage, date: last.date });
+  }
+  return out.sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export const fmtDate = (d: string | null | undefined) =>
+  d ? new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" }) : "";
+
+export const plural = (n: number, one: string, many = one + "s") => `${n} ${n === 1 ? one : many}`;

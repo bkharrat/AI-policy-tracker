@@ -1,0 +1,6 @@
+---
+import { STAGE_LABEL, type Stage } from "../lib/data";
+interface Props { stage: Stage }
+const { stage } = Astro.props;
+---
+<span class={`badge stage-${stage}`}>{STAGE_LABEL[stage]}</span>

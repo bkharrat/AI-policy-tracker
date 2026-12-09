@@ -1,0 +1,49 @@
+---
+import "@fontsource/inter/400.css";
+import "@fontsource/inter/500.css";
+import "@fontsource/inter/600.css";
+import "@fontsource/source-serif-4/600.css";
+import "../styles/site.css";
+import { url, summary } from "../lib/data";
+
+interface Props { title?: string; description?: string; }
+const { title, description = "Where US AI regulation stands in Congress and all 50 states, updated every night from official records." } = Astro.props;
+const fullTitle = title ? `${title} · AI Policy Tracker` : "AI Policy Tracker";
+const s = summary();
+const updated = typeof s.generated === "string" ? new Date(s.generated).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : "";
+const path = Astro.url.pathname;
+const nav = [["/states", "States"], ["/topics", "Topics"], ["/federal", "Federal"], ["/search", "Search"], ["/about", "How it works"]];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href={url("/favicon.svg")} type="image/svg+xml" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href={url("/")}>AI Policy Tracker</a>
+        <nav>
+          {nav.map(([href, label]) => <a href={url(href)} class={path.startsWith(url(href)) ? "active" : ""}>{label}</a>)}
+        </nav>
+      </div>
+    </header>
+    <main class="wrap" data-pagefind-body>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>Updated nightly from official records{updated && <> · last run {updated}</>}. Nothing here is written by hand; every inclusion follows <a href={url("/about")}>published rules</a>.</p>
+        <p>State bill data from <a href="https://legiscan.com">LegiScan</a> (CC BY 4.0, modified), cross-checked with <a href="https://openstates.org">Open States</a>. Federal data from Congress.gov, GovInfo and the Federal Register. <a href="https://github.com/bkharrat/AI-policy-tracker">Open source on GitHub</a>.</p>
+      </div>
+    </footer>
+  </body>
+</html>

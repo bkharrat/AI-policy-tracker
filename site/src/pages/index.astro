@@ -1,0 +1,85 @@
+---
+import Layout from "../components/Layout.astro";
+import USMap from "../components/USMap.astro";
+import BillRow from "../components/BillRow.astro";
+import StageBadge from "../components/StageBadge.astro";
+import { stateBills, federalBills, actions, recentChanges, isMoving, isPending, url, fmtDate, plural, TOPICS, STATES } from "../lib/data";
+
+const sb = stateBills();
+const enacted = sb.filter((b) => b.stage === "enacted");
+const enactedByState: Record<string, number> = {};
+for (const b of enacted) enactedByState[b.jurisdiction.code] = (enactedByState[b.jurisdiction.code] ?? 0) + 1;
+const moving = sb.filter((b) => isMoving(b) && isPending(b));
+const fed = federalBills();
+const fedMoving = fed.filter((b) => isPending(b)).sort((a, b) => b.signals.momentum - a.signals.momentum).slice(0, 5);
+const fedActions = actions().slice(0, 5);
+const changes = recentChanges(30).slice(0, 12);
+const topicRows = Object.entries(TOPICS).map(([slug, t]) => {
+  const inTopic = sb.filter((b) => b.topics.includes(slug));
+  return { slug, ...t, enacted: inTopic.filter((b) => b.stage === "enacted").length, states: new Set(inTopic.filter((b) => b.stage === "enacted").map((b) => b.jurisdiction.code)).size, moving: inTopic.filter((b) => isMoving(b) && isPending(b)).length, total: inTopic.length };
+}).sort((a, b) => b.enacted - a.enacted);
+const topStates = Object.entries(enactedByState).sort((a, b) => b[1] - a[1]).slice(0, 6);
+---
+<Layout>
+  <section class="hero">
+    <h1>Where US AI regulation stands</h1>
+    <p class="lede">Every AI bill in Congress and all 50 states, tracked from official records and updated every night.</p>
+  </section>
+
+  <section class="stats">
+    <a class="stat" href={url("/states")}><strong>{enacted.length}</strong><span>state AI laws enacted since 2025, in {plural(Object.keys(enactedByState).length, "state")}</span></a>
+    <a class="stat" href={url("/states")}><strong>{moving.length}</strong><span>state bills moving now (out of committee or past a chamber)</span></a>
+    <a class="stat" href={url("/federal")}><strong>{fed.length}</strong><span>AI bills in the 119th Congress, {fed.filter((b) => b.stage === "enacted").length} enacted</span></a>
+    <a class="stat" href={url("/federal#actions")}><strong>{actions().length}</strong><span>federal executive orders, rules and notices on AI</span></a>
+  </section>
+
+  <section class="grid-2">
+    <div>
+      <h2>Enacted AI laws by state</h2>
+      <USMap counts={enactedByState} label="Enacted AI laws, 2025–2026 sessions. Select a state." />
+      {topStates.length > 0 && <p class="muted small">Most so far: {topStates.map(([c, n], i) => <>{i > 0 && ", "}<a href={url(`/states/${c.toLowerCase()}`)}>{STATES[c]}</a> ({n})</>)}.</p>}
+    </div>
+    <div>
+      <h2>Latest changes</h2>
+      <ul class="changes">
+        {changes.length === 0 && <li class="muted">No bills advanced in the last 30 days.</li>}
+        {changes.map((c) => (
+          <li>
+            <span class="date">{fmtDate(c.date)}</span>
+            <a href={url(`/bills/${c.bill.id}`)}><b>{c.bill.jurisdiction.code} {c.bill.identifier}</b> {c.bill.title}</a>
+            <StageBadge stage={c.stage as any} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>By topic</h2>
+    <div class="topic-cards">
+      {topicRows.map((t) => (
+        <a class="topic-card" href={url(`/topics/${t.slug}`)}>
+          <h3>{t.label}</h3>
+          <p>{t.blurb}</p>
+          <div class="topic-nums"><span><b>{t.enacted}</b> enacted{t.states > 0 && ` in ${plural(t.states, "state")}`}</span><span><b>{t.moving}</b> moving</span></div>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="grid-2">
+    <div>
+      <h2>In Congress</h2>
+      <div class="list">{fedMoving.map((b) => <BillRow bill={b} />)}</div>
+      <p><a href={url("/federal")}>All federal bills and actions →</a></p>
+    </div>
+    <div id="actions">
+      <h2>Latest federal actions</h2>
+      <ul class="actions">
+        {fedActions.map((a) => (
+          <li><span class="date">{fmtDate(a.published)}</span><a href={a.url}>{a.title}</a><span class="muted small">{a.type}{a.agencies?.[0] ? ` · ${a.agencies[0]}` : ""}</span></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Layout>

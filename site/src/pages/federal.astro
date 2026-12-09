@@ -1,0 +1,23 @@
+---
+import Layout from "../components/Layout.astro";
+import BillRow from "../components/BillRow.astro";
+import { federalBills, actions, byImportance, fmtDate } from "../lib/data";
+const fed = federalBills().sort(byImportance);
+const acts = actions();
+const eos = acts.filter((a) => a.type === "Presidential Document");
+const rules = acts.filter((a) => a.type !== "Presidential Document");
+---
+<Layout title="Federal" description="AI bills in Congress and federal executive actions on AI.">
+  <h1>Federal</h1>
+  <p class="lede">AI bills in the 119th Congress, which ends January 3, 2027, and executive orders, rules and notices from the Federal Register.</p>
+  <section>
+    <h2>Bills in Congress <span class="count">{fed.length}</span></h2>
+    <div class="list">{fed.map((b) => <BillRow bill={b} showState={false} />)}</div>
+  </section>
+  <section id="actions">
+    <h2>Executive orders <span class="count">{eos.length}</span></h2>
+    <ul class="actions">{eos.map((a) => <li><span class="date">{fmtDate(a.published)}</span><a href={a.url}>{a.title}</a>{a.executive_order_number && <span class="muted small">Executive Order {a.executive_order_number}</span>}</li>)}</ul>
+    <h2>Rules and notices <span class="count">{rules.length}</span></h2>
+    <ul class="actions">{rules.map((a) => <li><span class="date">{fmtDate(a.published)}</span><a href={a.url}>{a.title}</a><span class="muted small">{a.type}{a.agencies?.[0] ? ` · ${a.agencies[0]}` : ""}{a.comments_count ? ` · ${a.comments_count} public comments` : ""}</span></li>)}</ul>
+  </section>
+</Layout>

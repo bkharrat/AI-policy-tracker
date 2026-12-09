@@ -1,0 +1,36 @@
+---
+import Layout from "../../components/Layout.astro";
+import BillRow from "../../components/BillRow.astro";
+import { stateBills, isMoving, isPending, byImportance, STATES, TOPICS, url } from "../../lib/data";
+export function getStaticPaths() {
+  return Object.keys(STATES).map((code) => ({ params: { code: code.toLowerCase() } }));
+}
+const code = Astro.params.code!.toUpperCase();
+const name = STATES[code];
+const b = stateBills().filter((x) => x.jurisdiction.code === code).sort(byImportance);
+const groups = [
+  ["Enacted", b.filter((x) => x.stage === "enacted")],
+  ["Moving", b.filter((x) => isPending(x) && isMoving(x))],
+  ["Introduced", b.filter((x) => isPending(x) && !isMoving(x))],
+  ["Vetoed", b.filter((x) => x.stage === "vetoed")],
+  ["Died", b.filter((x) => x.stage === "dead")],
+] as const;
+const topicCounts = Object.entries(TOPICS).map(([slug, t]) => [t.label, b.filter((x) => x.topics.includes(slug) && x.stage === "enacted").length, slug] as const).filter(([, n]) => n > 0);
+---
+<Layout title={name} description={`AI bills and enacted AI laws in ${name}.`}>
+  <p class="crumbs"><a href={url("/states")}>States</a></p>
+  <h1>{name}</h1>
+  <p class="lede">{b.filter((x) => x.stage === "enacted").length} AI laws enacted and {b.filter((x) => isPending(x)).length} AI bills pending in the 2025–2026 sessions.</p>
+  {topicCounts.length > 0 && <p class="chips">{topicCounts.map(([label, n, slug]) => <a class="topic" href={url(`/topics/${slug}`)}>{label}: {n}</a>)}</p>}
+  {b.length === 0 && <p class="muted">No AI bills found in this state's 2025–2026 sessions.</p>}
+  {groups.map(([label, list]) => list.length > 0 && (
+    <section>
+      <h2>{label} <span class="count">{list.length}</span></h2>
+      {label === "Died" ? (
+        <details><summary>Show {list.length} bills that died</summary><div class="list">{list.map((x) => <BillRow bill={x} showState={false} />)}</div></details>
+      ) : (
+        <div class="list">{list.map((x) => <BillRow bill={x} showState={false} />)}</div>
+      )}
+    </section>
+  ))}
+</Layout>

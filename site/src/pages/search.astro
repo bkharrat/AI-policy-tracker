@@ -1,0 +1,11 @@
+---
+import Layout from "../components/Layout.astro";
+import { url } from "../lib/data";
+---
+<Layout title="Search" description="Search AI bills by name, number, sponsor or keyword.">
+  <h1>Search</h1>
+  <div id="search"></div>
+  <link href={url("/pagefind/pagefind-ui.css")} rel="stylesheet" />
+  <script is:inline src={url("/pagefind/pagefind-ui.js")}></script>
+  <script is:inline>window.addEventListener("DOMContentLoaded", () => new PagefindUI({ element: "#search", showSubResults: false, showImages: false }));</script>
+</Layout>
