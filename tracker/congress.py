@@ -129,6 +129,9 @@ def apply_overrides() -> None:
         if not rid.startswith("us-") or not out.exists():
             continue
         rec = json.loads(out.read_text())
+        if o.get("title") and not rec.get("title", "").lower().startswith(o["title"].lower()[:60]):
+            print(f"override for {rid} skipped: its title no longer matches the bill")
+            continue
         if "tier" in o:
             rec["tier"] = o["tier"] if o["tier"] in (0, 1, 2) else 0
             rec["inclusion_reason"] = o.get("note") or "manual correction"

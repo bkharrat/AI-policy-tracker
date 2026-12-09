@@ -87,6 +87,7 @@ def apply(*patterns: str) -> None:
 
     path = DATA / "overrides.json"
     overrides = json.loads(path.read_text()) if path.exists() else {}
+    titles = {k: c.get("title", "") for k, c in all_candidates().items()}
     added = {0: 0, 1: 0, 2: 0}
     for pat in patterns or ("labels_review_*.json", "labels_t2_laws_*.json"):
         for f in sorted(glob.glob(str(OUT / pat))):
@@ -96,7 +97,9 @@ def apply(*patterns: str) -> None:
                 prev = overrides.get(rid, {})
                 if prev.get("source") == "report":  # a correction from a reader's report wins
                     continue
-                overrides[rid] = {"tier": v["label"], "note": f"Reviewed individually: {v['why'].rstrip('.')}", "source": "review"}
+                # The title travels with the override, so it can never land on a different bill if ids shift.
+                overrides[rid] = {"tier": v["label"], "note": f"Reviewed individually: {v['why'].rstrip('.')}",
+                                  "source": "review", "title": titles.get(rid, "")[:120]}
                 added[v["label"]] += 1
     path.write_text(json.dumps(dict(sorted(overrides.items())), indent=1, ensure_ascii=False) + "\n")
     print(f"overrides written: {added} (tier: count)")

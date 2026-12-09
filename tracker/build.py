@@ -244,8 +244,11 @@ def main() -> None:
         rid = record_id(bill)
         previous = previous_published.get(rid)
         record, tier, reason = build_record(bill, text, previous, os_idx, today)
-        if rid in overrides:
-            o = overrides[rid]
+        o = overrides.get(rid)
+        if o and o.get("title") and not (bill.get("title") or "").lower().startswith(o["title"].lower()[:60]):
+            print(f"override for {rid} skipped: its title no longer matches the bill")
+            o = None
+        if o:
             if "tier" in o:
                 tier = o["tier"]
                 record["tier"] = tier if tier in (0, 1, 2) else 0
