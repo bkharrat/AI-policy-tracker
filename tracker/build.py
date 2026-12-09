@@ -259,10 +259,8 @@ def main() -> None:
                            "identifier": bill["bill_number"], "has_text": bool(text), "legiscan_id": bid,
                            "description": (bill.get("description") or "")[:400], "snippet": snippet(text),
                            "url": bill.get("url"), "stage": record["stage"]}
-        if previous and previous.get("tier") in (1, 2) and tier == "review":
-            records[rid] = previous  # keep the published version until the rules settle it
-            held += 1
-            continue
+        if tier == "review" and previous and previous.get("tier") in (1, 2):
+            held += 1  # was published, now unclear: taken off until reviewed (precision first)
         if tier == 0 and previous and previous.get("tier") in (1, 2):
             record["flags"].append("AI provisions removed in a later version")
         elif tier not in (1, 2):
