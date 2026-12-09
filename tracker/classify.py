@@ -8,11 +8,14 @@ Returns a tier and the reason, so every inclusion can be explained:
 """
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 
 from .terms import Features, extract
 
 # Simple and ceremonial resolutions never count (scope.md).
+# Code-cleanup bills restate existing law (including AI statutes) without making new policy.
+CODE_CLEANUP = re.compile(r"\b(general revisory|revisory|technical corrections?|maintenance of the codes?|reviser'?s bill|statutory revision)\b", re.I)
 EXCLUDED_BILL_TYPES = {"resolution", "simple resolution", "memorial", "proclamation", "commemoration"}
 
 
@@ -33,6 +36,9 @@ def classify(
 
     if bill_type and bill_type.strip().lower() in EXCLUDED_BILL_TYPES:
         return Decision(0, "simple or ceremonial resolution", f)
+
+    if not f.title_core and CODE_CLEANUP.search(title or ""):
+        return Decision(0, "code revision or technical corrections bill (scope.md)", f)
 
     # An excluded topic in the title (drones, autonomous vehicles, data centers) rules a bill out,
     # unless the text has a real AI section, as omnibus and budget bills often do.

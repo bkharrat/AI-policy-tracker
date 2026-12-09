@@ -36,6 +36,7 @@ A policy counts if its operative text regulates, funds, studies or restricts AI 
 - Automation that is not AI: traffic and speed cameras, license plate readers, voting machines, ATMs, defibrillators
 - "AI" meaning artificial insemination
 - Ceremonial and simple resolutions
+- Code revision and technical-correction bills, which restate existing law without new policy
 - Governors' executive orders (no free source yet; revisit after v1)
 
 ## Status rules

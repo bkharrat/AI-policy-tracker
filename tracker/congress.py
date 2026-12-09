@@ -136,20 +136,51 @@ def apply_overrides() -> None:
         out.write_text(json.dumps(rec, indent=1, ensure_ascii=False))
 
 
+def fetch_bundle(c: Client, item: dict) -> dict:
+    """Everything the record needs from the API, cached in raw/congress/ by the bill's updateDate,
+    so a rule change re-classifies every bill without calling the API again."""
+    btype, num = item["type"].upper(), str(item["number"])
+    path = RAW / f"{btype.lower()}-{num}.json"
+    if path.exists():
+        cached = json.loads(path.read_text())
+        if cached.get("updateDate") == item.get("updateDate") and cached.get("text_logic") == TEXT_LOGIC:
+            return cached
+    base = f"/bill/{CONGRESS}/{btype.lower()}/{num}"
+    bundle = {
+        "updateDate": item.get("updateDate"), "text_logic": TEXT_LOGIC,
+        "detail": c.get(base).get("bill", {}),
+        "summaries": c.get(f"{base}/summaries").get("summaries") or [],
+        "text": bill_text(c, btype, num),
+    }
+    RAW.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(bundle, ensure_ascii=False))
+    return bundle
+
+
+def fetch_history(c: Client, item: dict, bundle: dict) -> dict:
+    """Actions and cosponsors, fetched only for bills that pass the rules, and cached with the rest."""
+    if "actions" not in bundle:
+        base = f"/bill/{CONGRESS}/{item['type'].lower()}/{item['number']}"
+        bundle["actions"] = c.get(f"{base}/actions", limit=250).get("actions") or []
+        bundle["cosponsors"] = c.get(f"{base}/cosponsors", limit=250).get("cosponsors") or []
+        (RAW / f"{item['type'].lower()}-{item['number']}.json").write_text(json.dumps(bundle, ensure_ascii=False))
+    return bundle
+
+
 def build(c: Client, item: dict, previous: dict | None, today: date) -> tuple[dict | None, int | str, str]:
     btype, num = item["type"].upper(), str(item["number"])
-    detail = c.get(f"/bill/{CONGRESS}/{btype.lower()}/{num}").get("bill", {})
-    summaries = c.get(f"/bill/{CONGRESS}/{btype.lower()}/{num}/summaries").get("summaries") or []
+    b = fetch_bundle(c, item)
+    detail, summaries, text = b["detail"], b["summaries"], b["text"]
     crs = re.sub(r"<[^>]+>", " ", sorted(summaries, key=lambda s: s.get("updateDate") or "")[-1]["text"]).strip() if summaries else None
-    text = bill_text(c, btype, num)
     decision = classify(detail.get("title") or item.get("title"), crs, text, "resolution" if btype in EXCLUDED_TYPES else None)
     if decision.tier not in (1, 2):
         return None, decision.tier, decision.reason
 
-    actions = c.get(f"/bill/{CONGRESS}/{btype.lower()}/{num}/actions", limit=250).get("actions") or []
+    b = fetch_history(c, item, b)
+    actions = b["actions"]
     st = federal_stage(actions, CONGRESS_ENDS, today)
     stage, flags = guard_regression((previous or {}).get("stage"), st.stage)
-    cos = c.get(f"/bill/{CONGRESS}/{btype.lower()}/{num}/cosponsors", limit=250).get("cosponsors") or []
+    cos = b["cosponsors"]
     sponsors = [{"name": s.get("fullName") or s.get("lastName", ""), "party": PARTY.get(s.get("party"), s.get("party")), "role": "primary", "district": str(s.get("district")) if s.get("district") else s.get("state")} for s in detail.get("sponsors") or []]
     sponsors += [{"name": s.get("fullName") or "", "party": PARTY.get(s.get("party"), s.get("party")), "role": "cosponsor", "district": str(s.get("district")) if s.get("district") else s.get("state")} for s in cos]
     last = (detail.get("latestAction") or {}).get("actionDate") or (st.last_action or {}).get("date") or today.isoformat()

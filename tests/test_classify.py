@@ -123,3 +123,9 @@ def test_ai_in_a_list_inside_a_definition_is_not_enough():
     filler = " filler words." * 400
     text = filler + ' "Educational technology" includes software, hardware, artificial intelligence tools and devices. ' + filler
     assert classify("Revises school technology grants", None, text, None).tier == "review"
+
+
+def test_code_revision_bills_are_out():
+    text = " ".join(["artificial intelligence system means a machine-based system."] * 20)
+    assert classify("FIRST 2025 GENERAL REVISORY", None, text, None).tier == 0
+    assert classify("Technical corrections.", None, text, None).tier == 0
