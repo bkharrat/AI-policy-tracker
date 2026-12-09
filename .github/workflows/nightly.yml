@@ -9,13 +9,15 @@ concurrency: nightly
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 240
     env:
       OPENSTATES_API_KEY: ${{ secrets.OPENSTATES_API_KEY }}
       CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
       LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
       LDA_API_KEY: ${{ secrets.LDA_API_KEY }}
       CA_ANALYSIS_CACHE: raw/ca_analyses.json
+      NY_LOBBY_CACHE: raw/ny_lobbying_rows.json
+      IL_SLIPS_CACHE: raw/il_slips.json
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

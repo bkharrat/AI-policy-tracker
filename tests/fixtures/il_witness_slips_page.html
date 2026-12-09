@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>Illinois General Assembly - Witness Slips for HB1234</title></head>
+<body>
+<!-- Trimmed from https://www.ilga.gov/Legislation/BillStatus/WitnessSlips (checked 2026-12-09); bill and ids are fictional. -->
+<main id="main-content">
+<section class="inner-page">
+    <div class="container p-1">
+        <div class="row border-bottom pb-3 mb-3">
+            <div class="col-sm">
+                <h2>
+                    HB1234 - 104th General Assembly (2025-2026)
+                </h2>            </div>
+        </div>
+        <div class="row">
+            <div class="col-sm">
+                <ul id="menuTabs" class="nav nav-tabs flex-column flex-sm-row">
+                    <li class="nav-item">
+                        <a id="tab-1" href="/Legislation/BillStatus?GAID=18&amp;DocNum=1234&amp;DocTypeID=HB&amp;LegId=160001&amp;SessionID=114" class="nav-link">Bill Status</a>
+                    </li>
+                    <li class="nav-item">
+                        <a id="tab-4" class="nav-link active">Witness Slips</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div id="content" class="tab-content p-3">
+            <!-- desktop -->
+            <div class="row d-none d-md-flex">
+                <div class="col-sm-12 content">
+                        <a href="/Legislation/BillStatus/WitnessSlips?LegDocId=300001&amp;DocNum=1234&amp;DocTypeID=HB&amp;LegID=160001&amp;GAID=18&amp;SessionID=114&amp;SpecSess=0&amp;Session=0">HB1234</a>
+                        <a href="/Legislation/BillStatus/WitnessSlips?LegDocId=300002&amp;DocNum=1234&amp;DocTypeID=HB&amp;LegID=160001&amp;GAID=18&amp;SessionID=114&amp;SpecSess=0&amp;Session=0">House Amendment 001</a>
+                </div>
+            </div>
+            <!-- mobile -->
+            <div class="row d-md-none">
+                    <div class="col-sm-12 list-group">
+                        <a href="/Legislation/BillStatus/WitnessSlips?LegDocId=300001&amp;DocNum=1234&amp;DocTypeID=HB&amp;LegID=160001&amp;GAID=18&amp;SessionID=114&amp;SpecSess=0&amp;Session=0" class="list-group-item content">HB1234</a>
+                    </div>
+                    <div class="col-sm-12 list-group">
+                        <a href="/Legislation/BillStatus/WitnessSlips?LegDocId=300002&amp;DocNum=1234&amp;DocTypeID=HB&amp;LegID=160001&amp;GAID=18&amp;SessionID=114&amp;SpecSess=0&amp;Session=0" class="list-group-item content">House Amendment 001</a>
+                    </div>
+            </div>
+            <div class="row pt-5">
+                <div class="col-sm">
+                    <div class="row mb-3">
+                        <div class="col-sm-6">
+                            <h2 class="h5">
+                                Legislation: HB1234
+                            </h2>
+                        </div>
+                        <div class="col-sm-6 text-end">
+                            <a href="/Legislation/BillStatus/ExportWitnessSlips?legdocid=300001&legislationname=HB1234"
+                               class="btn btn-primary d-block d-md-inline-block mt-2 mb-2"
+                               target="_blank">
+                                Save Text File
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Desktop tabs-->
+                    <div>
+                        <ul id="menuTabs" class="nav nav-tabs flex-column flex-sm-row" >
+                            <li class="nav-item">
+                                <a id="tab-1" href="/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1234&DocTypeID=HB&LegId=160001&SessionID=114&tabname=prop" class="nav-link  active">Proponents: 5</a>
+                            </li>
+                            <li class="nav-item">
+                                <a id="tab-2" href="/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1234&DocTypeID=HB&LegId=160001&SessionID=114&tabname=opp" class="nav-link  ">Opponents: 5</a>
+                            </li>
+                            <li class="nav-item">
+                                <a id="tab-3" href="/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1234&DocTypeID=HB&LegId=160001&SessionID=114&tabname=nopos" class="nav-link  ">No Position: 1</a>
+                            </li>
+                        </ul>
+                        <select id="witnessSlipSelect" class="custom-select d-block d-md-none">
+                                <option selected value="/Legislation/BillStatus/WitnessSlips?GAID=18&amp;DocNum=1234&amp;DocTypeID=HB&amp;LegId=160001&amp;SessionID=114&amp;tabname=prop]">Proponents: 5</option>
+                                <option value="/Legislation/BillStatus/WitnessSlips?GAID=18&amp;DocNum=1234&amp;DocTypeID=HB&amp;LegId=160001&amp;SessionID=114&amp;tabname=opp">Opponents: 5</option>
+                                <option value="/Legislation/BillStatus/WitnessSlips?GAID=18&amp;DocNum=1234&amp;DocTypeID=HB&amp;LegId=160001&amp;SessionID=114&amp;tabname=nopos">No Position: 1</option>
+                        </select>
+                    </div>
+                    <div id="witness-slips-container">
+                        <div class="spinner-border text-secondary mb-3" role="status"><span class="sr-only">Loading...</span></div>
+                        <p>Loading witness slips...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+<script>
+    async function loadWitnessSlips() {
+        let response = await fetch('/Legislation/BillStatus/WitnessSlipsStream?tabname=prop&legislationname=HB1234&legdocid=300001');
+    }
+</script>
+</body>
+</html>
