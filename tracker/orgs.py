@@ -61,7 +61,8 @@ ALIASES = {
 NOT_ORGS = re.compile(
     r"^(the )?(\w+ )?(state )?(senate|house of (delegates|representatives)|general assembly|legislature)\b|"
     r"\b(office of|offices of) (delegate|senator|representative|assemblymember)|^(senator|delegate|representative|"
-    r"assemblymember|speaker|president of the senate)\b|^(self|none|n/?a|retired|concerned citizen|individual)$",
+    r"assemblymember|speaker|president of the senate)\b|^(self|none|n/?a|retired|concerned citizen|individual)$|"
+    r"^state public advoca(cy|te)$",
     re.I,
 )
 
