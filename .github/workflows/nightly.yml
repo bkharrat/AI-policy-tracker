@@ -56,6 +56,9 @@ jobs:
       - name: Classify and build records
         id: build
         run: python -m tracker.build
+      - name: Check well-known laws (recall and status)
+        continue-on-error: true
+        run: python -m tracker.checks
       - name: Commit data if it changed
         run: |
           git config user.name "ai-policy-tracker-bot"

@@ -1,0 +1,18 @@
+{
+  "_note": "Well-known AI laws and vetoes used as a recall and status check. Each must be on the tracker with this stage.",
+  "expect": [
+    {"state": "CA", "year": 2025, "number": "SB53", "stage": "enacted", "name": "Transparency in Frontier AI Act"},
+    {"state": "CA", "year": 2025, "number": "SB243", "stage": "enacted", "name": "Companion chatbots"},
+    {"state": "TX", "year": 2025, "number": "HB149", "stage": "enacted", "name": "Texas Responsible AI Governance Act"},
+    {"state": "UT", "year": 2025, "number": "SB226", "stage": "enacted", "name": "AI consumer protection amendments"},
+    {"state": "UT", "year": 2025, "number": "HB452", "stage": "enacted", "name": "Mental health chatbots"},
+    {"state": "IL", "year": 2025, "number": "HB1806", "stage": "enacted", "name": "Wellness and Oversight for Psychological Resources Act"},
+    {"state": "NV", "year": 2025, "number": "AB406", "stage": "enacted", "name": "AI in mental and behavioral health care"},
+    {"state": "MT", "year": 2025, "number": "SB212", "stage": "enacted", "name": "Right to Compute Act"},
+    {"state": "KY", "year": 2025, "number": "SB4", "stage": "enacted", "name": "AI governance in state government"},
+    {"state": "NY", "year": 2025, "number": ["S6953", "A6453"], "stage": "enacted", "name": "RAISE Act"},
+    {"state": "VA", "year": 2025, "number": "HB2094", "stage": "vetoed", "name": "High-risk AI developer and deployer act"},
+    {"state": "CA", "year": 2025, "number": "SB7", "stage": "vetoed", "name": "No Robo Bosses Act"},
+    {"state": "CA", "year": 2025, "number": "AB1064", "stage": "vetoed", "name": "LEAD for Kids Act"}
+  ]
+}
