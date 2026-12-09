@@ -4,7 +4,7 @@ import Squares from "../components/Squares.astro";
 import GeoMap from "../components/GeoMap.astro";
 import BillRow from "../components/BillRow.astro";
 import StageBadge from "../components/StageBadge.astro";
-import { stateBills, federalBills, actions, recentChanges, bucket, url, fmtDate, fmtNum, plural, TOPICS, TOPIC_GROUPS, STATES, BUCKETS } from "../lib/data";
+import { stateBills, federalBills, actions, recentChanges, bucket, url, fmtDate, fmtNum, plural, TOPICS, TOPIC_GROUPS, STATES, BUCKETS, orgs, fmtMoney } from "../lib/data";
 
 const sb = stateBills();
 const enacted = sb.filter((b) => b.stage === "enacted");
@@ -54,6 +54,9 @@ const fedSorted = [...fed].sort((a, b) => fedOrder.indexOf(bucket(a)) - fedOrder
 const fedTop = [...fed].filter((b) => alive(b) || b.stage === "enacted").sort((a, b) => b.signals.momentum - a.signals.momentum).slice(0, 4);
 const eos = actions().filter((a) => a.type === "Presidential Document").sort((a, b) => b.published.localeCompare(a.published));
 const rules = actions().filter((a) => a.type !== "Presidential Document");
+const lobbyTop = orgs().filter((o) => o.rank_spend > 0).slice(0, 8);
+const lobbyMax = Math.max(...lobbyTop.map((o) => o.rank_spend), 1);
+const lobbyCount = orgs().filter((o) => (o.federal?.ai_reports ?? 0) > 0 || o.state_count > 0).length;
 ---
 <Layout>
   <section class="hero">
@@ -144,6 +147,24 @@ const rules = actions().filter((a) => a.type !== "Presidential Document");
       ))}
     </div>
   </section>
+
+  {lobbyTop.length > 0 && (
+    <section class="band" aria-labelledby="lobby">
+      <div class="band-head">
+        <h2 id="lobby">Who is lobbying</h2>
+        <p>{fmtNum(lobbyCount)} organizations lobbied on AI in Congress or the states. These spent the most in the quarters they did. <a href={url("/lobbying")}>Every organization and the bills it lobbied on</a></p>
+      </div>
+      <ol class="spend home-spend">
+        {lobbyTop.map((o, i) => (
+          <li>
+            <span class="rank tabular">{i + 1}</span>
+            <a class="who" href={url(`/lobbying/${o.slug}`)}><span class="name">{o.name}</span><span class="meta">{plural(o.bill_count, "AI bill")}</span></a>
+            <span class="amt"><i style={`width:${Math.max(0.6, (o.rank_spend / lobbyMax) * 100)}%`}></i><b class="tabular">{fmtMoney(o.rank_spend)}</b></span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )}
 
   <section class="band dc" aria-labelledby="dc">
     <div class="band-head">
