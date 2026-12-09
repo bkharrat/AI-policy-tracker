@@ -81,3 +81,20 @@ def test_enacted_waits_for_confirmation():
 def test_backward_move_is_held():
     stage, flags = guard_regression("passed_one_chamber", "in_committee")
     assert stage == "passed_one_chamber" and flags
+
+
+def test_legiscan_progress():
+    from tracker.stage import legiscan_stage
+
+    bill = {
+        "progress": [{"date": "2025-02-01", "event": 1}, {"date": "2025-02-03", "event": 9}, {"date": "2025-03-01", "event": 2},
+                     {"date": "2025-04-01", "event": 3}, {"date": "2025-05-01", "event": 8}],
+        "history": [{"date": "2025-05-01", "action": "Chaptered by Secretary of State", "chamber": "S"}],
+        "session": {"sine_die": 1, "year_end": 2025},
+    }
+    r = legiscan_stage(bill, date(2026, 1, 1))
+    assert r.stage == "enacted" and r.cleared_committee
+    bill["progress"] = bill["progress"][:2]
+    assert legiscan_stage(bill, date(2026, 1, 1)).stage == "dead"
+    bill["session"]["sine_die"] = 0
+    assert legiscan_stage(bill, date(2026, 1, 1)).stage == "in_committee"

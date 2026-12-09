@@ -35,9 +35,15 @@ jobs:
         id: fr
         continue-on-error: true
         run: python -m tracker.federal_register
-      - name: State bills (Open States)
+      - name: State bills, all 50 states (LegiScan archives and full-text search)
+        id: ls
+        continue-on-error: true
+        run: python -m tracker.legiscan
+      - name: Second source for cross-checks (Open States)
         id: os
         continue-on-error: true
+        env:
+          OPENSTATES_MAX_CALLS: "120"
         run: python -m tracker.openstates
       - name: Bill text (new versions only)
         id: text
@@ -53,7 +59,7 @@ jobs:
           git add data
           git diff --cached --quiet || (git commit -q -m "Nightly data update $(date -u +%F)" && git push)
       - name: Report any failed source (sends GitHub's failure email)
-        if: steps.fr.outcome == 'failure' || steps.os.outcome == 'failure' || steps.text.outcome == 'failure'
+        if: steps.fr.outcome == 'failure' || steps.ls.outcome == 'failure' || steps.os.outcome == 'failure' || steps.text.outcome == 'failure'
         run: |
-          echo "Federal Register: ${{ steps.fr.outcome }} / Open States: ${{ steps.os.outcome }} / Text: ${{ steps.text.outcome }}"
+          echo "Federal Register: ${{ steps.fr.outcome }} / LegiScan: ${{ steps.ls.outcome }} / Open States: ${{ steps.os.outcome }} / Text: ${{ steps.text.outcome }}"
           exit 1

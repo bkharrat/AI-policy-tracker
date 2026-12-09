@@ -134,3 +134,42 @@ def guard_regression(previous: str | None, new: str) -> tuple[str, list[str]]:
     if previous and previous != "dead" and new != "dead" and RANK[new] < RANK[previous]:
         return previous, [f"source moved stage backward ({previous} -> {new}); held"]
     return new, []
+
+
+# LegiScan progress events (API manual): 1 Introduced, 2 Engrossed (passed origin chamber),
+# 3 Enrolled (passed both), 4 Passed (enacted), 5 Vetoed, 6 Failed, 7 Veto override,
+# 8 Chaptered, 9 Referred to committee, 10 Reported favorably, 11 Reported do-not-pass.
+_LS_EVENTS = {1: "introduced", 9: "in_committee", 2: "passed_one_chamber", 3: "passed_both", 5: "vetoed", 4: "enacted", 8: "enacted", 7: "enacted"}
+_LS_CHAMBER = {"S": "upper", "H": "lower", "A": "lower"}
+
+
+def legiscan_stage(bill: dict, today: date | None = None) -> StageResult:
+    today = today or date.today()
+    r = StageResult(stage="introduced")
+    for p in sorted(bill.get("progress") or [], key=lambda p: p.get("date") or ""):
+        ev, on = int(p.get("event") or 0), (p.get("date") or "")[:10]
+        if ev == 10:
+            r.cleared_committee = True
+        if ev in (2, 3):
+            r.cleared_committee = True
+        if ev == 5 and r.stage == "enacted":
+            continue
+        if ev in _LS_EVENTS:
+            r.reach(_LS_EVENTS[ev], on)
+        if ev == 6:
+            r.flags.append(f"failed a recorded step on {on}")
+    hist = sorted(bill.get("history") or [], key=lambda h: h.get("date") or "")
+    if hist:
+        last = hist[-1]
+        r.last_action = {"date": last.get("date"), "text": last.get("action", ""), "chamber": _LS_CHAMBER.get(last.get("chamber"))}
+        if not r.history:
+            r.history.append({"stage": "introduced", "date": hist[0].get("date")})
+    session = bill.get("session") or {}
+    if int(session.get("sine_die") or 0) == 1:
+        ended = (r.last_action or {}).get("date") or f"{session.get('year_end', today.year)}-12-31"
+        if r.stage in ("introduced", "in_committee", "passed_one_chamber"):
+            r.reach("dead", ended)
+        elif r.stage == "passed_both" and today > date.fromisoformat(ended) + AWAITING_GOVERNOR_GRACE:
+            r.reach("dead", ended)
+            r.flags.append("no governor action recorded within 90 days of the last action")
+    return r

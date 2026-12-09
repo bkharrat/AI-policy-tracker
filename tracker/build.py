@@ -1,10 +1,11 @@
-"""Turn raw state bills into published records (schema/bill.schema.json).
+"""Turn candidate state bills (LegiScan) into published records (schema/bill.schema.json).
 
-Reads raw/openstates/ and raw/text/ (caches) plus committed state; writes:
-  data/bills/<id>.json   every Tier 1 and Tier 2 bill
-  data/candidates.json   every candidate seen, with its tier and the reason
-  data/index.json        compact list of published bills, for the site
-  data/summary.json      counts, for the home page and for monitoring
+Writes:
+  data/bills/<id>.json        every Tier 1 and Tier 2 bill
+  data/candidates.json        every candidate, with its tier and the reason
+  data/index.json             compact list of published bills, for the site
+  data/summary.json           counts, for the home page and monitoring
+  data/state/recall_gaps.json AI bills Open States found that the LegiScan pass missed
 
 Usage: python -m tracker.build
 """
@@ -12,6 +13,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -19,44 +21,47 @@ from jsonschema import Draft202012Validator
 
 from . import topics as topic_rules
 from .classify import classify
-from .openstates import in_scope
-from .stage import RANK, confirm_enacted, guard_regression, state_stage
+from .stage import RANK, confirm_enacted, guard_regression, legiscan_stage
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW_BILLS = ROOT / "raw" / "openstates"
+LS_BILLS = ROOT / "raw" / "legiscan" / "bills"
+OS_BILLS = ROOT / "raw" / "openstates"
 TEXT = ROOT / "raw" / "text"
 DATA = ROOT / "data"
 BILLS = DATA / "bills"
 STATE = DATA / "state"
 SCHEMA = Draft202012Validator(json.loads((ROOT / "schema" / "bill.schema.json").read_text()))
 VOLUME_GUARD = int(os.environ.get("VOLUME_GUARD", "75"))
+NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-EXCLUDED_TYPES = {"resolution", "memorial", "proclamation", "commemoration"}
-STATE_NAMES = {}  # filled from bills as they are read
+# LegiScan bill types that are ceremonial or simple resolutions (scope.md).
+EXCLUDED_TYPES = {"R", "M", "C", "JM", "CM", "P", "A", "RM", "PET"}
+PARTY = {"D": "D", "R": "R", "I": "I", "G": "Green", "L": "Libertarian", "N": "Nonpartisan"}
+CHAMBER = {"S": "upper", "H": "lower", "A": "lower"}
+WEIGHT = {"introduced": 0.1, "in_committee": 0.2, "passed_one_chamber": 0.6, "passed_both": 0.8, "vetoed": 0.5, "enacted": 1.0, "dead": 0.0}
+STATE_NAMES = dict(
+    AL="Alabama", AK="Alaska", AZ="Arizona", AR="Arkansas", CA="California", CO="Colorado", CT="Connecticut", DE="Delaware",
+    FL="Florida", GA="Georgia", HI="Hawaii", ID="Idaho", IL="Illinois", IN="Indiana", IA="Iowa", KS="Kansas", KY="Kentucky",
+    LA="Louisiana", ME="Maine", MD="Maryland", MA="Massachusetts", MI="Michigan", MN="Minnesota", MS="Mississippi",
+    MO="Missouri", MT="Montana", NE="Nebraska", NV="Nevada", NH="New Hampshire", NJ="New Jersey", NM="New Mexico",
+    NY="New York", NC="North Carolina", ND="North Dakota", OH="Ohio", OK="Oklahoma", OR="Oregon", PA="Pennsylvania",
+    RI="Rhode Island", SC="South Carolina", SD="South Dakota", TN="Tennessee", TX="Texas", UT="Utah", VT="Vermont",
+    VA="Virginia", WA="Washington", WV="West Virginia", WI="Wisconsin", WY="Wyoming",
+)
 
 
 def _load(path: Path, default):
     return json.loads(path.read_text()) if path.exists() else default
 
 
-def _party(p: str | None) -> str | None:
-    if not p:
-        return None
-    p = p.lower()
-    if p.startswith("democrat"):
-        return "D"
-    if p.startswith("republican"):
-        return "R"
-    if p.startswith("independent"):
-        return "I"
-    return p.title()
+def norm_number(n: str) -> str:
+    return re.sub(r"[^A-Z0-9]", "", (n or "").upper())
 
 
-def _bill_type(classes: list[str]) -> str | None:
-    classes = [c.lower() for c in classes or []]
-    if classes and all(c in EXCLUDED_TYPES for c in classes):
-        return "resolution"
-    return None
+def record_id(bill: dict) -> str:
+    number = re.sub(r"([A-Za-z])(\d)", r"\1-\2", bill["bill_number"])
+    year = (bill.get("session") or {}).get("year_start", "")
+    return re.sub(r"[^a-z0-9]+", "-", f"{bill['state']}-{year}-{number}".lower()).strip("-")
 
 
 def _bipartisan(sponsors: list[dict]) -> float | None:
@@ -67,72 +72,90 @@ def _bipartisan(sponsors: list[dict]) -> float | None:
     return round(min(d, r) / (d + r), 3)
 
 
-WEIGHT = {"introduced": 0.1, "in_committee": 0.2, "passed_one_chamber": 0.6, "passed_both": 0.8, "vetoed": 0.5, "enacted": 1.0, "dead": 0.0}
+def openstates_index() -> dict[tuple[str, str], list[dict]]:
+    idx: dict[tuple[str, str], list[dict]] = {}
+    for p in OS_BILLS.glob("*.json"):
+        b = json.loads(p.read_text())
+        m = re.search(r"/state:(\w\w)/", b["jurisdiction"]["id"])
+        if m:
+            idx.setdefault((m.group(1).upper(), norm_number(b["identifier"])), []).append(b)
+    return idx
 
 
-def build_record(bill: dict, text: str | None, sessions: dict, previous: dict | None, today: date) -> tuple[dict, str | int, str]:
-    jur = bill["jurisdiction"]
-    code = jur["id"].split("state:")[1][:2].upper()
-    abstract = next((a["abstract"] for a in bill.get("abstracts") or [] if a.get("abstract")), None)
-    decision = classify(bill["title"], abstract, text, _bill_type(bill.get("classification")))
+def os_confirmation(bill: dict, os_idx: dict, enacted_on: str | None) -> bool | None:
+    """True if Open States also shows a signature or became-law action; False if it has a record
+    updated after the enactment date without one; None if it doesn't carry the bill."""
+    year = int((bill.get("session") or {}).get("year_start") or 0)
+    for ob in os_idx.get((bill["state"], norm_number(bill["bill_number"])), []):
+        first = int((ob.get("first_action_date") or "0")[:4] or 0)
+        if not (year - 1 <= first <= year + 1):
+            continue
+        kinds = {k for a in ob.get("actions") or [] for k in a.get("classification") or []}
+        if kinds & {"executive-signature", "became-law", "veto-override-passage"}:
+            return True
+        if enacted_on and (ob.get("latest_action_date") or "")[:10] >= enacted_on:
+            return False
+    return None
 
-    session_info = sessions.get(code, {}).get(bill["session"], {})
-    end = session_info.get("end")
-    st = state_stage(bill.get("actions") or [], date.fromisoformat(end) if end else None, today)
+
+def build_record(bill: dict, text: str | None, previous: dict | None, os_idx: dict, today: date) -> tuple[dict, int | str, str]:
+    desc = bill.get("description") or ""
+    summary = desc if desc and desc.strip().rstrip(".") != (bill.get("title") or "").strip().rstrip(".") else None
+    bill_type = "resolution" if (bill.get("bill_type") or "").upper() in EXCLUDED_TYPES else None
+    decision = classify(bill.get("title"), summary or desc, text, bill_type)
+
+    st = legiscan_stage(bill, today)
     enacted_on = next((h["date"] for h in st.history if h["stage"] == "enacted"), None)
-    stage, flags = confirm_enacted(st.stage, None, enacted_on, today)
+    stage, flags = confirm_enacted(st.stage, os_confirmation(bill, os_idx, enacted_on), enacted_on, today)
     stage, more = guard_regression((previous or {}).get("stage"), stage)
     flags += more + st.flags
 
+    def role(s: dict) -> str:
+        t = int(s.get("sponsor_type_id") or 0)
+        return "primary" if t == 1 or (t == 0 and int(s.get("sponsor_order") or 0) == 1) else "cosponsor"
+
     sponsors = [
-        {
-            "name": s.get("name") or "",
-            "party": _party((s.get("person") or {}).get("party")),
-            "role": "primary" if s.get("primary") else "cosponsor",
-            "district": ((s.get("person") or {}).get("current_role") or {}).get("district"),
-        }
-        for s in bill.get("sponsorships") or []
+        {"name": s.get("name") or "", "party": PARTY.get(s.get("party"), s.get("party") or None), "role": role(s), "district": s.get("district") or None}
+        for s in bill.get("sponsors") or []
+        if not int(s.get("committee_sponsor") or 0)
     ]
-    votes = []
-    for v in bill.get("votes") or []:
-        counts = {c["option"]: c["value"] for c in v.get("counts") or []}
-        chamber = (v.get("organization") or {}).get("classification")
-        if chamber in ("upper", "lower"):
-            votes.append({
-                "date": (v.get("start_date") or "")[:10], "chamber": chamber, "motion": v.get("motion_text") or "",
-                "yes": counts.get("yes", 0), "no": counts.get("no", 0),
-                "result": "pass" if v.get("result") == "pass" else "fail", "url": None,
-            })
-    last = (bill.get("latest_action_date") or "")[:10] or (st.last_action or {}).get("date") or today.isoformat()
+    votes = [
+        {
+            "date": (v.get("date") or "")[:10], "chamber": CHAMBER[v["chamber"]], "motion": v.get("desc") or "",
+            "yes": int(v.get("yea") or 0), "no": int(v.get("nay") or 0),
+            "result": "pass" if int(v.get("passed") or 0) else "fail", "url": v.get("state_link") or v.get("url"),
+        }
+        for v in bill.get("votes") or []
+        if v.get("chamber") in CHAMBER and v.get("date")
+    ]
+    hist = sorted(bill.get("history") or [], key=lambda h: h.get("date") or "")
+    last = ((st.last_action or {}).get("date") or bill.get("status_date") or today.isoformat())[:10]
     days = (today - date.fromisoformat(last)).days
-    versions = bill.get("versions") or []
-    text_url = None
-    if versions:
-        links = sorted(versions, key=lambda v: v.get("date") or "")[-1].get("links") or []
-        text_url = links[0]["url"] if links else None
+    texts = sorted(bill.get("texts") or [], key=lambda t: t.get("date") or "")
+    session = bill.get("session") or {}
 
     record = {
-        "id": RAW_ID(bill),
-        "jurisdiction": {"code": code, "name": jur["name"], "level": "state"},
-        "session": bill["session"],
-        "identifier": bill["identifier"],
-        "title": bill["title"],
-        "summary": {"text": abstract, "source": "state_digest" if abstract else "title_only", "url": None},
+        "id": record_id(bill),
+        "jurisdiction": {"code": bill["state"], "name": STATE_NAMES.get(bill["state"], bill["state"]), "level": "state"},
+        "session": session.get("session_name") or str(session.get("year_start", "")),
+        "identifier": bill["bill_number"],
+        "title": bill.get("title") or desc,
+        "summary": {"text": summary, "source": "state_digest" if summary else "title_only", "url": None},
         "tier": decision.tier if decision.tier in (1, 2) else 0,
         "inclusion_reason": decision.reason,
-        "topics": topic_rules.assign(bill["title"], abstract, text),
+        "topics": topic_rules.assign(bill.get("title") or "", summary, text),
         "topics_overridden": False,
         "stage": stage,
         "cleared_committee": st.cleared_committee,
         "stage_history": st.history,
         "dates": {
-            "introduced": (bill.get("first_action_date") or last)[:10],
+            "introduced": (hist[0]["date"] if hist else last)[:10],
             "last_action": last,
             "enacted": enacted_on if stage == "enacted" else None,
             "effective": None,
-            "session_ends": end,
+            "session_ends": None,
         },
-        "last_action": {"text": bill.get("latest_action_description") or (st.last_action or {}).get("text", ""), "chamber": (st.last_action or {}).get("chamber") if (st.last_action or {}).get("chamber") in ("upper", "lower", "executive") else None},
+        "last_action": {"text": (st.last_action or {}).get("text", ""), "chamber": (st.last_action or {}).get("chamber")},
         "sponsors": sponsors,
         "votes": votes,
         "signals": {
@@ -144,83 +167,90 @@ def build_record(bill: dict, text: str | None, sessions: dict, previous: dict | 
         "lobbying": [],
         "similar_bills": [],
         "headlines": [],
-        "text_url": text_url,
+        "text_url": (texts[-1].get("state_link") or texts[-1].get("url")) if texts else None,
         "has_text": bool(text),
         "flags": flags,
-        "sources": [{"name": "Open States", "url": bill.get("openstates_url") or "https://openstates.org", "retrieved_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}],
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "sources": [{"name": "LegiScan (CC BY 4.0)", "url": bill.get("url") or "https://legiscan.com", "retrieved_at": NOW}],
+        "updated_at": NOW,
     }
     return record, decision.tier, decision.reason
 
 
-def RAW_ID(bill: dict) -> str:
-    from .openstates import slug
-
-    return slug(bill)
-
-
 def main() -> None:
     today = date.today()
-    sessions = _load(STATE / "sessions.json", {})
     overrides = _load(DATA / "overrides.json", {})
-    candidates = _load(DATA / "candidates.json", {})
-    progress = _load(STATE / "openstates_progress.json", {})
+    ls_state = _load(STATE / "legiscan.json", {})
+    os_idx = openstates_index()
     BILLS.mkdir(parents=True, exist_ok=True)
+    previous_published = {p.stem: _load(p, None) for p in BILLS.glob("*.json")}
+    backfill = len(previous_published) < 100
 
-    new_published, held, invalid = [], 0, 0
-    for path in sorted(RAW_BILLS.glob("*.json")):
-        bill = json.loads(path.read_text())
-        slug = path.stem
-        if not in_scope(bill):
-            (BILLS / f"{slug}.json").unlink(missing_ok=True)
-            candidates.pop(slug, None)
+    candidates, records, held = {}, {}, 0
+    for bid in ls_state.get("candidates", {}):
+        path = LS_BILLS / f"{bid}.json"
+        if not path.exists():
             continue
-        text_path = TEXT / f"{slug}.txt"
+        bill = json.loads(path.read_text())
+        text_path = TEXT / f"{bid}.txt"
         text = text_path.read_text() if text_path.exists() else None
-        out = BILLS / f"{slug}.json"
-        previous = _load(out, None)
-        record, tier, reason = build_record(bill, text, sessions, previous, today)
-
-        if slug in overrides:
-            o = overrides[slug]
+        rid = record_id(bill)
+        previous = previous_published.get(rid)
+        record, tier, reason = build_record(bill, text, previous, os_idx, today)
+        if rid in overrides:
+            o = overrides[rid]
             if "tier" in o:
-                record["tier"], record["inclusion_reason"] = o["tier"], f"override: {o.get('note', 'manual correction')}"
                 tier = o["tier"]
+                record["tier"] = tier if tier in (0, 1, 2) else 0
+                record["inclusion_reason"] = f"override: {o.get('note', 'manual correction')}"
             if "topics" in o:
                 record["topics"], record["topics_overridden"] = o["topics"], True
-
-        candidates[slug] = {"tier": tier, "reason": reason, "title": bill["title"][:200], "updated": today.isoformat()}
-
+        candidates[rid] = {"tier": tier, "reason": reason, "title": (bill.get("title") or "")[:200], "state": bill["state"],
+                           "identifier": bill["bill_number"], "has_text": bool(text), "legiscan_id": bid}
         if previous and previous.get("tier") in (1, 2) and tier == "review":
-            held += 1  # keep the published version until the rules settle it
+            records[rid] = previous  # keep the published version until the rules settle it
+            held += 1
             continue
         if tier == 0 and previous and previous.get("tier") in (1, 2):
             record["flags"].append("AI provisions removed in a later version")
         elif tier not in (1, 2):
             continue
-
         errors = list(SCHEMA.iter_errors(record))
         if errors:
-            invalid += 1
-            print(f"schema check failed for {slug}: {errors[0].message}")
+            print(f"schema check failed for {rid}: {errors[0].message}")
+            if previous:
+                records[rid] = previous
             continue
-        if not previous:
-            new_published.append((out, record))
-        else:
-            out.write_text(json.dumps(record, indent=1, ensure_ascii=False))
+        records[rid] = record
 
-    # Volume guard: a flood of new inclusions after backfill usually means a bad term or a source glitch.
-    guard_tripped = progress.get("backfill_done") and len(new_published) > VOLUME_GUARD
-    if guard_tripped:
-        print(f"VOLUME GUARD: {len(new_published)} new inclusions held for review")
-        (STATE / "volume_guard.json").write_text(json.dumps([r["id"] for _, r in new_published], indent=0))
-    else:
-        for out, record in new_published:
-            out.write_text(json.dumps(record, indent=1, ensure_ascii=False))
+    new = [r for r in records if r not in previous_published]
+    guard = not backfill and len(new) > VOLUME_GUARD
+    if guard:
+        print(f"VOLUME GUARD: {len(new)} new inclusions held")
+        (STATE / "volume_guard.json").write_text(json.dumps(new, indent=0))
+        for rid in new:
+            records.pop(rid)
+
+    # Rewrite the published set: drop files that are no longer published (e.g. old ID formats).
+    for p in BILLS.glob("*.json"):
+        if p.stem not in records:
+            p.unlink()
+    for rid, rec in records.items():
+        (BILLS / f"{rid}.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False))
+
+    # Recall check against the second source: AI bills Open States has that LegiScan candidates don't.
+    have = {(c["state"], norm_number(c["identifier"])) for c in candidates.values()}
+    gaps = []
+    for (st_code, num), obs in os_idx.items():
+        if (st_code, num) in have:
+            continue
+        ob = obs[0]
+        d = classify(ob["title"], next((a["abstract"] for a in ob.get("abstracts") or []), None), None)
+        if d.tier in (1, 2):
+            gaps.append({"state": st_code, "identifier": ob["identifier"], "title": ob["title"][:200], "reason": d.reason})
+    (STATE / "recall_gaps.json").write_text(json.dumps(gaps, indent=1, ensure_ascii=False))
 
     (DATA / "candidates.json").write_text(json.dumps(candidates, indent=0, sort_keys=True, ensure_ascii=False))
-    published = [_load(p, None) for p in sorted(BILLS.glob("*.json"))]
-    published = [r for r in published if r and r.get("tier") in (1, 2)]
+    published = list(records.values())
     index = [
         {k: r[k] for k in ("id", "identifier", "title", "tier", "topics", "stage", "cleared_committee")}
         | {"state": r["jurisdiction"]["code"], "last_action": r["dates"]["last_action"], "momentum": r["signals"]["momentum"]}
@@ -228,21 +258,22 @@ def main() -> None:
     ]
     index.sort(key=lambda r: (RANK.get(r["stage"], 0), r["last_action"]), reverse=True)
     (DATA / "index.json").write_text(json.dumps(index, indent=0, ensure_ascii=False))
-
     tiers = [c["tier"] for c in candidates.values()]
     summary = {
-        "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "generated": NOW,
+        "bills_scanned": ls_state.get("archived_bills", 0),
         "candidates": len(candidates),
         "published": len(published),
-        "tier_1": sum(1 for r in published if r["tier"] == 1),
-        "tier_2": sum(1 for r in published if r["tier"] == 2),
+        "tier_1": sum(r["tier"] == 1 for r in published),
+        "tier_2": sum(r["tier"] == 2 for r in published),
         "needs_review": tiers.count("review"),
         "not_ai": tiers.count(0),
-        "enacted": sum(1 for r in published if r["stage"] == "enacted"),
+        "enacted": sum(r["stage"] == "enacted" for r in published),
         "states_with_enacted": len({r["jurisdiction"]["code"] for r in published if r["stage"] == "enacted"}),
+        "candidates_without_text": sum(not c["has_text"] for c in candidates.values()),
+        "recall_gaps_vs_open_states": len(gaps),
         "held_for_review": held,
-        "schema_failures": invalid,
-        "volume_guard_tripped": bool(guard_tripped),
+        "volume_guard_tripped": guard,
     }
     (DATA / "summary.json").write_text(json.dumps(summary, indent=1))
     print(json.dumps(summary, indent=1))

@@ -1,86 +1,127 @@
 """Download the latest text of each candidate bill, only when a new version appears.
 
-Text is cached in raw/text/ (not committed). data/state/text_index.json records which
-version each cached text came from, so unchanged bills are never downloaded twice.
+First choice is the state's own link (free); if that fails, LegiScan's getBillText
+(one query). Text is cached in raw/text/ (not committed); data/state/text_index.json
+records which document each cached text came from.
 
 Usage: python -m tracker.text
 """
 from __future__ import annotations
 
+import base64
 import io
 import json
 import os
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW_BILLS = ROOT / "raw" / "openstates"
+BILLS = ROOT / "raw" / "legiscan" / "bills"
 TEXT = ROOT / "raw" / "text"
 INDEX = ROOT / "data" / "state" / "text_index.json"
-MAX_FETCHES = int(os.environ.get("TEXT_MAX_FETCHES", "900"))
-TIME_LIMIT = int(os.environ.get("TEXT_TIME_LIMIT_SECONDS", "2700"))
-HEADERS = {"User-Agent": "ai-policy-tracker/0.1 (+https://github.com/bkharrat/AI-policy-tracker)"}
+LS_STATE = ROOT / "data" / "state" / "legiscan.json"
+TIME_LIMIT = int(os.environ.get("TEXT_TIME_LIMIT_SECONDS", "3000"))
+LEGISCAN_TEXT_CALLS = int(os.environ.get("LEGISCAN_TEXT_CALLS", "1500"))
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ai-policy-tracker/0.1; +https://github.com/bkharrat/AI-policy-tracker)"}
+MIMES = {1: "text/html", 2: "application/pdf"}
 
 
-def latest_link(bill: dict) -> tuple[str, str, str] | None:
-    """(url, media_type, version_date) of the newest version, preferring HTML over PDF."""
-    versions = sorted(bill.get("versions") or [], key=lambda v: v.get("date") or "")
-    for v in reversed(versions):
-        links = v.get("links") or []
-        for wanted in ("text/html", "application/pdf"):
-            for link in links:
-                if (link.get("media_type") or "").startswith(wanted):
-                    return link["url"], wanted, v.get("date") or ""
-    return None
+def latest_doc(bill: dict) -> dict | None:
+    texts = [t for t in bill.get("texts") or [] if int(t.get("mime_id") or 0) in MIMES]
+    return sorted(texts, key=lambda t: (t.get("date") or "", t.get("doc_id") or 0))[-1] if texts else None
 
 
 def extract_text(content: bytes, media_type: str) -> str:
-    if media_type == "application/pdf":
+    if media_type == "application/pdf" or content[:4] == b"%PDF":
         from pypdf import PdfReader
 
-        reader = PdfReader(io.BytesIO(content))
-        return "\n".join((page.extract_text() or "") for page in reader.pages)
+        return "\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(content)).pages)
     from bs4 import BeautifulSoup
 
     return BeautifulSoup(content, "html.parser").get_text(" ")
 
 
+def from_state_site(doc: dict) -> str:
+    url = doc.get("state_link")
+    if not url:
+        return ""
+    r = requests.get(url, headers=HEADERS, timeout=40)
+    r.raise_for_status()
+    return extract_text(r.content, MIMES[int(doc["mime_id"])])
+
+
+def from_legiscan(doc: dict, key: str) -> str:
+    r = requests.get("https://api.legiscan.com/", params={"key": key, "op": "getBillText", "id": doc["doc_id"]}, timeout=90)
+    r.raise_for_status()
+    t = r.json().get("text") or {}
+    return extract_text(base64.b64decode(t.get("doc") or b""), t.get("mime") or MIMES[int(doc["mime_id"])])
+
+
 def main() -> None:
     TEXT.mkdir(parents=True, exist_ok=True)
     index = json.loads(INDEX.read_text()) if INDEX.exists() else {}
-    session = requests.Session()
-    session.headers.update(HEADERS)
-    start, fetched, failed = time.monotonic(), 0, 0
-    bills = sorted(RAW_BILLS.glob("*.json"), key=lambda p: p.stat().st_mtime, reverse=True)
-    for path in bills:
-        if fetched >= MAX_FETCHES or time.monotonic() - start > TIME_LIMIT:
-            break
-        slug = path.stem
-        link = latest_link(json.loads(path.read_text()))
-        if not link:
+    candidates = json.loads(LS_STATE.read_text()).get("candidates", {}) if LS_STATE.exists() else {}
+    key = os.environ.get("LEGISCAN_API_KEY", "")
+    todo = []
+    for bid in candidates:
+        path = BILLS / f"{bid}.json"
+        if not path.exists():
             continue
-        url, media_type, vdate = link
-        known = index.get(slug)
-        if known and known.get("url") == url and (known.get("ok") is False or (TEXT / f"{slug}.txt").exists()):
-            continue  # same version already handled (or known to be unreadable)
-        fetched += 1
+        doc = latest_doc(json.loads(path.read_text()))
+        if not doc:
+            continue
+        known = index.get(bid)
+        if known and known.get("doc_id") == doc["doc_id"] and (not known.get("ok") or (TEXT / f"{bid}.txt").exists()):
+            continue
+        todo.append((bid, doc))
+
+    start, ok_n, fail_n, ls_calls = time.monotonic(), 0, 0, 0
+
+    def work(bid: str, doc: dict) -> tuple[str, dict, str, str]:
         try:
-            r = session.get(url, timeout=45)
-            r.raise_for_status()
-            text = extract_text(r.content, media_type)
-            ok = len(text.strip()) > 200
-            if ok:
-                (TEXT / f"{slug}.txt").write_text(text)
-        except Exception as exc:  # unreachable site, bad PDF: fall back to title and abstract
-            ok, text = False, ""
-            failed += 1
-            print(f"text failed for {slug}: {type(exc).__name__}")
-        index[slug] = {"url": url, "version_date": vdate, "ok": ok, "chars": len(text)}
+            text = from_state_site(doc)
+            if len(text.strip()) > 200:
+                return bid, doc, text, "state"
+        except Exception:
+            pass
+        return bid, doc, "", "retry"
+
+    retry = []
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        futures = [pool.submit(work, bid, doc) for bid, doc in todo]
+        for f in as_completed(futures):
+            bid, doc, text, how = f.result()
+            if how == "state":
+                (TEXT / f"{bid}.txt").write_text(text)
+                index[bid] = {"doc_id": doc["doc_id"], "date": doc.get("date"), "ok": True, "via": "state", "chars": len(text)}
+                ok_n += 1
+            else:
+                retry.append((bid, doc))
+            if time.monotonic() - start > TIME_LIMIT:
+                break
+
+    for bid, doc in retry:  # state site failed: one LegiScan query each, within budget
+        if not key or ls_calls >= LEGISCAN_TEXT_CALLS or time.monotonic() - start > TIME_LIMIT:
+            break
+        ls_calls += 1
+        try:
+            text = from_legiscan(doc, key)
+            good = len(text.strip()) > 200
+        except Exception:
+            text, good = "", False
+        if good:
+            (TEXT / f"{bid}.txt").write_text(text)
+            ok_n += 1
+        else:
+            fail_n += 1
+        index[bid] = {"doc_id": doc["doc_id"], "date": doc.get("date"), "ok": good, "via": "legiscan", "chars": len(text)}
+
     INDEX.parent.mkdir(parents=True, exist_ok=True)
     INDEX.write_text(json.dumps(index, indent=0, sort_keys=True))
-    print(f"Bill text: {fetched} downloaded, {failed} failed")
+    print(f"Bill text: {len(todo)} needed, {ok_n} read, {fail_n} unreadable, {ls_calls} via LegiScan, {len(todo) - ok_n - fail_n} left for next run")
 
 
 if __name__ == "__main__":
