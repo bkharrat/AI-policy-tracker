@@ -60,10 +60,21 @@ jobs:
       - name: Classify and build records
         id: build
         run: python -m tracker.build
-      - name: Colorado lobbyist positions on tracked bills (Secretary of State daily file)
-        id: lobbying_co
+      - name: State lobbying records on tracked bills (one module per state with bill-level data)
+        id: lobbying_states
         continue-on-error: true
-        run: python -m tracker.lobbying_co
+        run: |
+          failed=""
+          for m in tracker/lobbying_??.py; do
+            st=$(basename "$m" .py)
+            echo "::group::$st"
+            python -m "tracker.$st" || failed="$failed $st"
+            echo "::endgroup::"
+          done
+          if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
+      - name: Who lobbies on AI (organizations across federal and state records)
+        continue-on-error: true
+        run: python -m tracker.orgs
       - name: Check well-known laws (recall and status)
         continue-on-error: true
         run: python -m tracker.checks

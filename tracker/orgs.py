@@ -1,0 +1,205 @@
+"""Who lobbies on AI: one record per organization, joining federal lobbying reports with state records.
+
+Organization names differ from source to source ("GOOGLE CLIENT SERVICES LLC" in federal reports,
+"Google LLC" in Colorado, "Google, Inc." in California analyses). org_key() reduces a name to a
+comparison key (case, punctuation and corporate suffixes dropped), and ALIASES joins the few large
+organizations that file under unrelated names. Nothing is merged on a guess: names that reduce to
+different keys stay separate organizations.
+
+Inputs:  data/lobbying.json (federal, from tracker.lobbying), data/state_lobbying/<st>.json (one per state
+         module), data/bills/*.json (titles, tiers, stages).
+Output:  data/orgs.json, used by the site's Lobbying pages.
+Usage:   python -m tracker.orgs
+"""
+from __future__ import annotations
+
+import json
+import re
+import zlib
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+BILLS = DATA / "bills"
+OUT = DATA / "orgs.json"
+NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+_SUFFIX = re.compile(
+    r"\b(AND (ITS )?(VARIOUS )?(AFFILIATES|SUBSIDIARIES)|INCORPORATED|INC|LLC|L L C|LLP|LP|L P|CORPORATION|CORP|"
+    r"CO|COMPANY|LTD|LIMITED|PLC|PBC|HOLDINGS)$"
+)
+# Organizations that report under names that don't reduce to the same key. Keys on the left are the
+# reduced forms of names actually seen in the sources; values are the key everything is filed under.
+ALIASES = {
+    "GOOGLE CLIENT SERVICES": "GOOGLE", "ALPHABET": "GOOGLE", "GOOGLE AND ITS AFFILIATES": "GOOGLE",
+    "META PLATFORMS": "META", "FACEBOOK": "META",
+    "AMAZON COM SERVICES": "AMAZON", "AMAZON COM": "AMAZON", "AMAZON WEB SERVICES": "AMAZON",
+    "MICROSOFT CORPORATION": "MICROSOFT",
+    "APPLE": "APPLE",
+    "OPENAI OPCO": "OPENAI", "OPENAI GLOBAL": "OPENAI", "OPEN AI": "OPENAI",
+    "ANTHROPIC": "ANTHROPIC",
+    "NVIDIA": "NVIDIA",
+    "INTERNATIONAL BUSINESS MACHINES": "IBM",
+    "INTUIT FORMERLY INTUIT": "INTUIT",
+    "CHAMBER OF COMMERCE OF THE UNITED STATES OF AMERICA": "U S CHAMBER OF COMMERCE",
+    "CHAMBER OF COMMERCE OF THE U S A": "U S CHAMBER OF COMMERCE", "US CHAMBER OF COMMERCE": "U S CHAMBER OF COMMERCE",
+    "CHAMBER OF COMMERCE OF THE UNITED STATES": "U S CHAMBER OF COMMERCE",
+    "UNITED STATES CHAMBER OF COMMERCE": "U S CHAMBER OF COMMERCE",
+    "BSA THE SOFTWARE ALLIANCE": "BSA THE SOFTWARE ALLIANCE", "BSA": "BSA THE SOFTWARE ALLIANCE",
+    "THE SOFTWARE ALLIANCE": "BSA THE SOFTWARE ALLIANCE",
+    "TECHNET": "TECHNET", "TECH NET": "TECHNET",
+}
+
+
+def org_key(name: str) -> str:
+    """'Google LLC' and 'GOOGLE, L.L.C.' share a key; 'Google Fiber' does not."""
+    s = (name or "").upper().replace("&", " AND ")
+    s = re.sub(r"\(.*?\)", " ", s)  # "(FORMERLY ...)", "(AMD)"
+    s = re.sub(r"\bD/?B/?A\b.*$", " ", s)  # "X dba Y": keep X
+    s = re.sub(r"[^A-Z0-9 ]", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"^THE ", "", s)
+    prev = None
+    while prev != s:  # drop stacked suffixes: "Holdings, Inc." -> ""
+        prev = s
+        s = re.sub(r"\s+", " ", _SUFFIX.sub(" ", s)).strip()
+    s = s or re.sub(r"[^A-Z0-9 ]", " ", (name or "").upper()).strip()
+    return ALIASES.get(s, s)
+
+
+def slug(key: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")[:80] or "org"
+
+
+_SMALL = {"AND", "THE", "FOR", "OF", "IN", "ON", "TO", "AT", "BY"}
+_WORDS = {"INC", "CO", "ACT", "NEW", "ONE", "OUR", "ALL", "AIR", "ART", "CAR", "LAW", "OIL", "GAS", "TAX", "SEA", "SKY",
+          "SUN", "BIG", "BAY", "RED", "WAY", "CAN", "HOME", "NET", "WEB", "BOX", "KEY", "USE"}
+_KNOWN = {"AARP": "AARP", "CTIA": "CTIA", "FEDEX": "FedEx", "PHRMA": "PhRMA", "NCTA": "NCTA", "SIIA": "SIIA", "CCIA": "CCIA",
+          "AHIP": "AHIP", "USTELECOM": "USTelecom", "TECHNET": "TechNet", "OPENAI": "OpenAI", "NVIDIA": "NVIDIA",
+          "PAYPAL": "PayPal", "LINKEDIN": "LinkedIn", "YOUTUBE": "YouTube", "TIKTOK": "TikTok", "SPACEX": "SpaceX",
+          "BYTEDANCE": "ByteDance", "MASTERCARD": "Mastercard", "JPMORGAN": "JPMorgan", "SALESFORCE": "Salesforce"}
+
+
+def display_name(names: list[str]) -> str:
+    """The best spelling among those seen: mixed case beats ALL CAPS; then the tidiest, then the shortest."""
+    mixed = [n for n in names if n != n.upper()]
+    pool = mixed or names
+    best = min(pool, key=lambda n: (bool(re.search(r"\.\s+(Inc|LLC)\b|,\s*$", n)), len(n), n))
+    if best == best.upper():  # every source shouts: soften it, keeping acronyms (AARP, CTIA, IBM) and brand spellings
+        def fmt(part: str, lower_small: bool) -> str:
+            core = re.sub(r"[^A-Z]", "", part)
+            if core in _KNOWN:
+                return part.replace(core, _KNOWN[core])
+            if part in _SMALL:
+                return part.lower() if lower_small else part.capitalize()
+            if core and len(core) <= 3 and core not in _WORDS:
+                return part
+            return part.capitalize()
+        best = " ".join("-".join(fmt(p, i > 0 and j == 0) for j, p in enumerate(w.split("-")))
+                        for i, w in enumerate(best.split()))
+    return best
+
+
+def _bills_index() -> dict[str, dict]:
+    out = {}
+    for p in BILLS.glob("*.json"):
+        r = json.loads(p.read_text())
+        if r.get("tier") in (1, 2):
+            out[r["id"]] = {"tier": r["tier"], "stage": r["stage"], "title": r["title"], "identifier": r["identifier"],
+                            "state": r["jurisdiction"]["code"]}
+    return out
+
+
+def build() -> dict:
+    bills = _bills_index()
+    orgs: dict[str, dict] = {}
+
+    def org(name: str) -> dict:
+        k = org_key(name)
+        o = orgs.setdefault(k, {"key": k, "names": set(), "federal": None, "states": {}})
+        o["names"].add(" ".join(name.split()))
+        return o
+
+    fed = json.loads((DATA / "lobbying.json").read_text()) if (DATA / "lobbying.json").exists() else {}
+    for name, f in (fed.get("orgs") or {}).items():
+        o = org(f["name"])
+        o["names"].update(f.get("names", []))
+        prev = o["federal"]
+        if prev:  # two federal spellings that reduce to one key: add them up
+            for k in ("ai_spend", "ai_reports"):
+                prev[k] = (prev.get(k) or 0) + (f.get(k) or 0)
+            for y, v in (f.get("total_by_year") or {}).items():
+                prev.setdefault("total_by_year", {})[y] = prev["total_by_year"].get(y, 0) + v
+            for p, v in (f.get("ai_spend_by_period") or {}).items():
+                prev["ai_spend_by_period"][p] = prev["ai_spend_by_period"].get(p, 0) + v
+            prev["bills"] = sorted({*prev["bills"], *f["bills"]}, key=lambda b: (b["id"]))
+            prev["firms"] = sorted(set(prev["firms"]) | set(f["firms"]))
+            prev["activities"] = (prev["activities"] + f["activities"])[:12]
+            prev["latest"] = max(prev["latest"], f["latest"])
+        else:
+            o["federal"] = {k: v for k, v in f.items() if k not in ("name", "names")}
+
+    sources = {}
+    for p in sorted((DATA / "state_lobbying").glob("*.json")):
+        s = json.loads(p.read_text())
+        st = s.get("state") or p.stem.upper()
+        sources[st] = {k: s.get(k) for k in ("source", "source_url", "retrieved_at", "kinds", "note")}
+        spending = s.get("spending") or {}
+        for rid, rows in (s.get("by_bill") or {}).items():
+            if rid not in bills:
+                continue
+            for row in rows:
+                o = org(row["organization"])
+                stt = o["states"].setdefault(st, {"bills": {}, "spend": None})
+                stt["bills"][rid] = {"position": row.get("position", "lobbied"), "date": row.get("date")}
+        for name, sp in spending.items():
+            k = org_key(name)
+            if k in orgs and st in orgs[k]["states"]:
+                cur = orgs[k]["states"][st]["spend"]
+                orgs[k]["states"][st]["spend"] = {**sp, "amount": (cur or {}).get("amount", 0) + (sp.get("amount") or 0)}
+
+    out = []
+    for k, o in orgs.items():
+        fedb = [b for b in (o["federal"] or {}).get("bills", []) if b["id"] in bills]
+        state_bills = {rid: v for st in o["states"].values() for rid, v in st["bills"].items()}
+        positions = [v["position"] for v in state_bills.values()]
+        rec = {
+            "key": k, "slug": slug(k), "name": display_name(sorted(o["names"])), "aka": sorted(o["names"])[:8],
+            "federal": ({**o["federal"], "bills": fedb} if o["federal"] else None),
+            "states": {st: {"bills": [{"id": rid, **v} for rid, v in sorted(d["bills"].items())], "spend": d["spend"]}
+                       for st, d in sorted(o["states"].items())},
+            "bill_count": len({b["id"] for b in fedb} | set(state_bills)),
+            "state_count": len(o["states"]),
+            "supports": positions.count("support"), "opposes": positions.count("oppose"),
+            "state_spend": sum((d["spend"] or {}).get("amount") or 0 for d in o["states"].values()),
+        }
+        f = rec["federal"] or {}
+        total = sum((f.get("total_by_year") or {}).values()) if f.get("total_by_year") else None
+        rec["federal_total"] = total
+        rec["federal_ai_spend"] = f.get("ai_spend")
+        # Ranked by federal spending in the quarters the organization lobbied on AI, plus state spending where
+        # the state reports it. Federal all-issue totals are shown for context, not ranked on.
+        rec["rank_spend"] = (f.get("ai_spend") or 0) + rec["state_spend"]
+        if rec["bill_count"] or (f.get("ai_reports") or 0):
+            out.append(rec)
+
+    # Slugs must be unique: a later duplicate gets the key's hash tail.
+    seen = set()
+    for r in sorted(out, key=lambda r: -r["rank_spend"]):
+        if r["slug"] in seen:
+            r["slug"] = f"{r['slug']}-{zlib.crc32(r['key'].encode()) % 10000}"
+        seen.add(r["slug"])
+    out.sort(key=lambda r: (-r["rank_spend"], -r["bill_count"], r["name"]))
+    return {"generated": NOW, "federal": {k: fed.get(k) for k in ("retrieved_at", "complete", "totals_complete", "disclaimer", "spend_note")},
+            "states": sources, "orgs": out}
+
+
+def main() -> None:
+    data = build()
+    OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+    print(f"Organizations: {len(data['orgs'])} lobbying on AI; states with records: {', '.join(data['states']) or 'none'}")
+
+
+if __name__ == "__main__":
+    main()

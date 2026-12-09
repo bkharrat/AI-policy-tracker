@@ -27,6 +27,7 @@ from pathlib import Path
 
 import requests
 
+from .orgs import org_key
 from .terms import clean, load_terms
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,6 +35,7 @@ DATA = ROOT / "data"
 BILLS = DATA / "bills"
 OUT = DATA / "lobbying.json"
 STATE_FILE = DATA / "state" / "lobbying.json"
+TOTALS_FILE = DATA / "state" / "lobbying_totals.json"  # every quarterly report's amount, for total spending
 API = "https://lda.gov/api/v1/"
 DOC_URL = "https://lda.gov/filings/public/filing/{}/print/"  # the filing as filed; not rate limited
 CONGRESS_BY_YEAR = {2025: 119, 2026: 119}  # bill numbers restart with each Congress
@@ -153,6 +155,37 @@ def ai_snippet(text: str | None, terms) -> str | None:
     return flat[start:start + SNIPPET].strip()
 
 
+def is_self(f: dict) -> bool:
+    """An organization reporting its own in-house lobbying (expenses), not a firm reporting a client's fees."""
+    cli = f.get("client") or {}
+    if cli.get("client_self_select") is not None:
+        return bool(cli["client_self_select"])
+    return f.get("expenses") is not None and f.get("income") is None
+
+
+def total_row(f: dict) -> tuple[str, list] | None:
+    """(key, [is_amendment, posted, amount, self, client name, period]) for any quarterly report."""
+    ftype = f.get("filing_type") or ""
+    if not is_quarterly(ftype):
+        return None
+    reg, cli = f.get("registrant") or {}, f.get("client") or {}
+    quarter = QUARTERS.get(f.get("filing_period")) or "Q" + ftype.lstrip("Q")[:1]
+    period = f"{f.get('filing_year')} {quarter}"
+    amount = f.get("income") if f.get("income") is not None else f.get("expenses")
+    key = f"{reg.get('id')}|{cli.get('id')}|{period}"
+    return key, [int(is_amendment(ftype)), f.get("dt_posted") or "", float(amount) if amount is not None else None,
+                 int(is_self(f)), " ".join((cli.get("name") or "").split()), period]
+
+
+def add_total(totals: dict, f: dict) -> None:
+    row = total_row(f)
+    if row:
+        key, val = row
+        cur = totals.get(key)
+        if cur is None or (val[0], val[1]) >= (cur[0], cur[1]):  # an amendment, then the latest posting, wins
+            totals[key] = val
+
+
 def parse_filing(f: dict, tracked: set[str], terms) -> dict | None:
     """The part of one LD-2 filing worth keeping, or None. Kept: bills named next to AI text, tracked bills
     named anywhere, the AI snippets, and every amendment (so it can replace the report it amends)."""
@@ -172,7 +205,7 @@ def parse_filing(f: dict, tracked: set[str], terms) -> dict | None:
     reg, cli = f.get("registrant") or {}, f.get("client") or {}
     amount = f.get("income") if f.get("income") is not None else f.get("expenses")
     quarter = QUARTERS.get(f.get("filing_period")) or "Q" + ftype.lstrip("Q")[:1]
-    return {"type": ftype, "period": f"{year} {quarter}", "posted": f.get("dt_posted") or "",
+    return {"type": ftype, "self": is_self(f), "period": f"{year} {quarter}", "posted": f.get("dt_posted") or "",
             "registrant": " ".join((reg.get("name") or "").split()), "registrant_id": reg.get("id"),
             "client": " ".join((cli.get("name") or "").split()), "client_id": cli.get("id"),
             "url": f.get("filing_document_url") or DOC_URL.format(f["filing_uuid"]),
@@ -201,6 +234,7 @@ def scan(c: Client, state: dict, year: int, tracked: set[str], terms) -> int:
     n = 0
     for i, page in enumerate(pages(c, params), 1):
         for f in page.get("results") or []:
+            add_total(state["totals"], f)
             rec = parse_filing(f, tracked, terms)
             if rec:
                 state["filings"][f["filing_uuid"]] = rec
@@ -213,6 +247,8 @@ def scan(c: Client, state: dict, year: int, tracked: set[str], terms) -> int:
         if i % SAVE_EVERY == 0:
             save_state(state)
     state["backfilled"][str(year)] = True
+    if not state["cursor_at_start"].get(str(year)):  # this year's totals were collected from its first filing
+        state["totals_backfilled"][str(year)] = True
     return n
 
 
@@ -250,6 +286,73 @@ def latest(filings: dict) -> dict:
     return {uuid: filings[uuid] for _, uuid in best.values()}
 
 
+SPEND_NOTE = ("Quarterly reports give one amount for all issues. An organization that lobbies in-house reports its "
+              "own expenses, which include what it paid outside firms, so firms' fees from that organization are not "
+              "added again. Amounts under $5,000 are reported as a range and counted as zero.")
+
+
+def _spend(rows: list[tuple[bool, float | None]]) -> float:
+    """One organization's spending for one quarter: its in-house report if it filed one (that figure already
+    includes outside firms), otherwise the sum of what its firms reported receiving."""
+    own = [a or 0 for is_self, a in rows if is_self]
+    return sum(own) if own else sum(a or 0 for _, a in rows)
+
+
+def org_summaries(current: list[tuple[str, dict]], state: dict) -> dict:
+    """Per organization: reports on AI, spending in those reports and in all reports, bills, firms, activities."""
+    tier1, fed_bills = set(), set()
+    for p in BILLS.glob("us-119-*.json"):
+        r = json.loads(p.read_text())
+        if r.get("tier") in (1, 2):
+            fed_bills.add(p.stem)
+            if r["tier"] == 1:
+                tier1.add(p.stem)
+    orgs: dict[str, dict] = {}
+    for uuid, r in current:
+        if not r["bills"] and not r["ai"]:
+            continue
+        o = orgs.setdefault(org_key(r["client"]), {"names": set(), "ai_rows": {}, "bills": {}, "firms": set(),
+                                                    "activities": [], "periods": set(), "reports": 0})
+        o["names"].add(r["client"])
+        is_self = r.get("self", org_key(r["registrant"]) == org_key(r["client"]))
+        if not is_self:
+            o["firms"].add(r["registrant"])
+        on_ai = bool(r["ai"]) or any(b in tier1 for b in r["bills"])
+        if on_ai:
+            o["reports"] += 1
+            o["periods"].add(r["period"])
+            o["ai_rows"].setdefault(r["period"], []).append((is_self, r["amount"]))
+            for snip in r["ai"][:1]:
+                o["activities"].append({"period": r["period"], "registrant": r["registrant"], "text": snip, "url": r["url"]})
+        for b in r["bills"]:
+            if b in fed_bills:
+                o["bills"][b] = o["bills"].get(b, 0) + 1
+    # Total spending on all issues, from every quarterly report read (the totals file).
+    totals: dict[str, dict[str, list]] = {}
+    for _, (_, _, amount, self_, client, period) in state.get("totals", {}).items():
+        k = org_key(client)
+        if k in orgs:
+            totals.setdefault(k, {}).setdefault(period, []).append((bool(self_), amount))
+    out = {}
+    for k, o in orgs.items():
+        if not o["reports"] and not o["bills"]:
+            continue
+        by_period = {p: _spend(rows) for p, rows in sorted(o["ai_rows"].items())}
+        tot = {}
+        for p, rows in (totals.get(k) or {}).items():
+            tot[p[:4]] = tot.get(p[:4], 0) + _spend(rows)
+        o["activities"].sort(key=lambda a: a["period"], reverse=True)
+        out[k] = {
+            "name": min(o["names"], key=len), "names": sorted(o["names"])[:6],
+            "ai_reports": o["reports"], "ai_spend": round(sum(by_period.values())), "ai_spend_by_period": by_period,
+            "total_by_year": {y: round(v) for y, v in sorted(tot.items())} if tot else None,
+            "bills": [{"id": b, "reports": n} for b, n in sorted(o["bills"].items(), key=lambda kv: -kv[1])],
+            "firms": sorted(o["firms"]), "activities": o["activities"][:12],
+            "latest": max(o["periods"]) if o["periods"] else None,
+        }
+    return out
+
+
 def build_output(state: dict) -> dict:
     current = sorted(latest(state["filings"]).items(), key=lambda kv: kv[1]["client"])
     current.sort(key=lambda kv: kv[1]["period"], reverse=True)  # newest quarter first, then client
@@ -271,6 +374,9 @@ def build_output(state: dict) -> dict:
     tracked = {p.stem for p in BILLS.glob("us-119-*.json")}
     counts = {b: len({e["filing_uuid"] for e in v}) for b, v in by_bill.items() if b in tracked}
     return {
+        "orgs": org_summaries(current, state),
+        "totals_complete": all(state.get("totals_backfilled", {}).get(str(y)) for y in YEARS),
+        "spend_note": SPEND_NOTE,
         "retrieved_at": NOW,
         "source": "Lobbying Disclosure Act LD-2 reports, https://lda.gov/api/v1/filings/",
         "disclaimer": DISCLAIMER,
@@ -307,16 +413,25 @@ def attach(records_dir: Path, by_bill: dict | None = None) -> int:
 
 
 def new_state() -> dict:
-    return {"cursor": {}, "backfilled": {}, "tracked": [], "filings": {}}
+    return {"cursor": {}, "backfilled": {}, "totals_backfilled": {}, "tracked": [], "filings": {}, "totals": {},
+            "cursor_at_start": {}}
 
 
 def load_state() -> dict:
-    return {**new_state(), **json.loads(STATE_FILE.read_text())} if STATE_FILE.exists() else new_state()
+    state = {**new_state(), **json.loads(STATE_FILE.read_text())} if STATE_FILE.exists() else new_state()
+    totals = json.loads(TOTALS_FILE.read_text()) if TOTALS_FILE.exists() else {}
+    state["totals"] = totals.get("rows", {})
+    state["totals_backfilled"] = totals.get("backfilled", state.get("totals_backfilled") or {})
+    state["cursor_at_start"] = dict(state["cursor"])
+    return state
 
 
 def save_state(state: dict) -> None:
     STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
-    STATE_FILE.write_text(json.dumps(state, indent=0, sort_keys=True, ensure_ascii=False))
+    body = {k: v for k, v in state.items() if k not in ("totals", "cursor_at_start", "totals_backfilled")}
+    STATE_FILE.write_text(json.dumps(body, indent=0, sort_keys=True, ensure_ascii=False))
+    TOTALS_FILE.write_text(json.dumps({"backfilled": state.get("totals_backfilled", {}), "rows": state.get("totals", {})},
+                                      separators=(",", ":"), sort_keys=True, ensure_ascii=False))
 
 
 def main() -> None:
