@@ -45,6 +45,10 @@ jobs:
         env:
           OPENSTATES_MAX_CALLS: "120"
         run: python -m tracker.openstates
+      - name: Congress bills (Congress.gov and GovInfo)
+        id: congress
+        continue-on-error: true
+        run: python -m tracker.congress
       - name: Bill text (new versions only)
         id: text
         continue-on-error: true
@@ -59,7 +63,7 @@ jobs:
           git add data
           git diff --cached --quiet || (git commit -q -m "Nightly data update $(date -u +%F)" && git push)
       - name: Report any failed source (sends GitHub's failure email)
-        if: steps.fr.outcome == 'failure' || steps.ls.outcome == 'failure' || steps.os.outcome == 'failure' || steps.text.outcome == 'failure'
+        if: steps.fr.outcome == 'failure' || steps.ls.outcome == 'failure' || steps.os.outcome == 'failure' || steps.text.outcome == 'failure' || steps.congress.outcome == 'failure'
         run: |
-          echo "Federal Register: ${{ steps.fr.outcome }} / LegiScan: ${{ steps.ls.outcome }} / Open States: ${{ steps.os.outcome }} / Text: ${{ steps.text.outcome }}"
+          echo "Federal Register: ${{ steps.fr.outcome }} / LegiScan: ${{ steps.ls.outcome }} / Open States: ${{ steps.os.outcome }} / Congress: ${{ steps.congress.outcome }} / Text: ${{ steps.text.outcome }}"
           exit 1

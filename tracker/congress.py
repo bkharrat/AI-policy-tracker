@@ -1,0 +1,209 @@
+"""Bills in the current Congress (119th): every bill listed from the Congress.gov API, plus
+GovInfo full-text search for bills that mention AI only in their text.
+
+Free key from api.data.gov (CONGRESS_API_KEY), 5,000 requests an hour. Writes
+data/bills/us-119-<type>-<number>.json for Tier 1 and Tier 2 bills and
+data/state/congress.json with every candidate's tier and reason.
+
+Usage: CONGRESS_API_KEY=... python -m tracker.congress
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import time
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+import requests
+
+from . import topics as topic_rules
+from .build import SCHEMA, WEIGHT, _bipartisan
+from .classify import classify
+from .stage import federal_stage, guard_regression
+from .terms import clean, load_terms
+from .text import extract_text
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+BILLS = DATA / "bills"
+STATE_FILE = DATA / "state" / "congress.json"
+RAW = ROOT / "raw" / "congress"
+CONGRESS = 119
+CONGRESS_ENDS = date(2027, 1, 3)
+API = "https://api.congress.gov/v3"
+GOVINFO = "https://api.govinfo.gov/search"
+EXCLUDED_TYPES = {"HRES", "SRES"}  # simple resolutions (scope.md)
+SEARCHES = ['"artificial intelligence"', '"machine learning"', "deepfake", '"synthetic media"', '"digital replica"',
+            '"automated decision"', "chatbot", '"generative"', '"large language model"', '"frontier model"']
+NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+PARTY = {"D": "D", "R": "R", "I": "I", "ID": "I", "L": "Libertarian"}
+URL_TYPES = {"HR": "house-bill", "S": "senate-bill", "HJRES": "house-joint-resolution", "SJRES": "senate-joint-resolution",
+             "HCONRES": "house-concurrent-resolution", "SCONRES": "senate-concurrent-resolution"}
+
+
+class Client:
+    def __init__(self, key: str):
+        self.s = requests.Session()
+        self.key, self.calls = key, 0
+
+    def get(self, path: str, **params) -> dict:
+        for attempt in range(4):
+            self.calls += 1
+            r = self.s.get(f"{API}{path}", params={"api_key": self.key, "format": "json", **params}, timeout=60)
+            if r.status_code == 429 or r.status_code >= 500:
+                time.sleep(20 * (attempt + 1))
+                continue
+            r.raise_for_status()
+            return r.json()
+        r.raise_for_status()
+        return {}
+
+
+def list_bills(c: Client) -> list[dict]:
+    out, offset = [], 0
+    while True:
+        page = c.get(f"/bill/{CONGRESS}", limit=250, offset=offset)
+        bills = page.get("bills", [])
+        out.extend(bills)
+        if len(bills) < 250:
+            return out
+        offset += 250
+
+
+def govinfo_hits(key: str) -> set[tuple[str, str]]:
+    """(type, number) of bills whose text matches any AI search."""
+    hits, s = set(), requests.Session()
+    for q in SEARCHES:
+        mark = "*"
+        while mark:
+            body = {"query": f"collection:(BILLS) AND congress:{CONGRESS} AND {q}", "pageSize": 1000, "offsetMark": mark,
+                    "sorts": [{"field": "score", "sortOrder": "DESC"}]}
+            r = s.post(GOVINFO, params={"api_key": key}, json=body, timeout=90)
+            r.raise_for_status()
+            data = r.json()
+            for res in data.get("results", []):
+                m = re.match(r"BILLS-\d+([a-z]+)(\d+)[a-z]+$", res.get("packageId", ""))
+                if m:
+                    hits.add((m.group(1).upper(), m.group(2)))
+            nxt = data.get("offsetMark")
+            mark = nxt if nxt and nxt != mark and data.get("results") else None
+    return hits
+
+
+def bill_text(c: Client, btype: str, num: str) -> str | None:
+    versions = c.get(f"/bill/{CONGRESS}/{btype.lower()}/{num}/text").get("textVersions") or []
+    versions = [v for v in versions if v.get("formats")]
+    if not versions:
+        return None
+    latest = sorted(versions, key=lambda v: v.get("date") or "")[-1]
+    for f in latest["formats"]:
+        m = re.search(r"(BILLS-[0-9a-z]+)\.htm", f.get("url", ""))
+        if m:
+            pkg = m.group(1)
+            r = requests.get(f"https://www.govinfo.gov/content/pkg/{pkg}/html/{pkg}.htm", timeout=60)
+            if r.ok:
+                return extract_text(r.content, "text/html")
+    return None
+
+
+def build(c: Client, item: dict, previous: dict | None, today: date) -> tuple[dict | None, int | str, str]:
+    btype, num = item["type"].upper(), str(item["number"])
+    detail = c.get(f"/bill/{CONGRESS}/{btype.lower()}/{num}").get("bill", {})
+    summaries = c.get(f"/bill/{CONGRESS}/{btype.lower()}/{num}/summaries").get("summaries") or []
+    crs = re.sub(r"<[^>]+>", " ", sorted(summaries, key=lambda s: s.get("updateDate") or "")[-1]["text"]).strip() if summaries else None
+    text = bill_text(c, btype, num)
+    decision = classify(detail.get("title") or item.get("title"), crs, text, "resolution" if btype in EXCLUDED_TYPES else None)
+    if decision.tier not in (1, 2):
+        return None, decision.tier, decision.reason
+
+    actions = c.get(f"/bill/{CONGRESS}/{btype.lower()}/{num}/actions", limit=250).get("actions") or []
+    st = federal_stage(actions, CONGRESS_ENDS, today)
+    stage, flags = guard_regression((previous or {}).get("stage"), st.stage)
+    cos = c.get(f"/bill/{CONGRESS}/{btype.lower()}/{num}/cosponsors", limit=250).get("cosponsors") or []
+    sponsors = [{"name": s.get("fullName") or s.get("lastName", ""), "party": PARTY.get(s.get("party"), s.get("party")), "role": "primary", "district": str(s.get("district")) if s.get("district") else s.get("state")} for s in detail.get("sponsors") or []]
+    sponsors += [{"name": s.get("fullName") or "", "party": PARTY.get(s.get("party"), s.get("party")), "role": "cosponsor", "district": str(s.get("district")) if s.get("district") else s.get("state")} for s in cos]
+    last = (detail.get("latestAction") or {}).get("actionDate") or (st.last_action or {}).get("date") or today.isoformat()
+    days = (today - date.fromisoformat(last[:10])).days
+    enacted_on = next((h["date"] for h in st.history if h["stage"] == "enacted"), None)
+    rid = f"us-{CONGRESS}-{btype.lower()}-{num}"
+    url = f"https://www.congress.gov/bill/{CONGRESS}th-congress/{URL_TYPES.get(btype, 'bill')}/{num}"
+    record = {
+        "id": rid,
+        "jurisdiction": {"code": "US", "name": "Congress", "level": "federal"},
+        "session": f"{CONGRESS}th Congress",
+        "identifier": {"HR": "H.R.", "S": "S.", "HJRES": "H.J.Res.", "SJRES": "S.J.Res.", "HCONRES": "H.Con.Res.", "SCONRES": "S.Con.Res."}.get(btype, btype) + " " + num,
+        "title": detail.get("title") or item.get("title") or "",
+        "summary": {"text": crs, "source": "crs" if crs else "title_only", "url": url + "/summary" if crs else None},
+        "tier": decision.tier,
+        "inclusion_reason": decision.reason,
+        "topics": topic_rules.assign(detail.get("title") or "", crs, text),
+        "topics_overridden": False,
+        "stage": stage,
+        "cleared_committee": st.cleared_committee,
+        "stage_history": st.history,
+        "dates": {"introduced": detail.get("introducedDate") or last[:10], "last_action": last[:10], "enacted": enacted_on, "effective": None, "session_ends": CONGRESS_ENDS.isoformat()},
+        "last_action": {"text": (detail.get("latestAction") or {}).get("text") or (st.last_action or {}).get("text", ""), "chamber": None},
+        "sponsors": sponsors,
+        "votes": [],
+        "signals": {"days_since_action": max(days, 0), "bipartisan_share": _bipartisan(sponsors), "lobbying_filings": 0,
+                    "momentum": round(WEIGHT.get(stage, 0) * (0.5 + 0.5 * max(0.0, 1 - days / 180)), 3)},
+        "lobbying": (previous or {}).get("lobbying", []),
+        "similar_bills": [],
+        "headlines": [],
+        "text_url": url + "/text",
+        "has_text": bool(text),
+        "flags": flags + st.flags,
+        "sources": [{"name": "Congress.gov", "url": url, "retrieved_at": NOW}],
+        "updated_at": NOW,
+    }
+    return record, decision.tier, decision.reason
+
+
+def main() -> None:
+    key = os.environ.get("CONGRESS_API_KEY")
+    if not key:
+        raise SystemExit("CONGRESS_API_KEY is not set")
+    c, today, terms = Client(key), date.today(), load_terms()
+    state = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {"candidates": {}}
+    listed = list_bills(c)
+    try:
+        text_hits = govinfo_hits(key)
+    except Exception as exc:  # search outage: title matches still run
+        print(f"GovInfo search failed: {exc}")
+        text_hits = set()
+    seen_update = state.get("seen_update", {})
+    cands = []
+    for b in listed:
+        head = clean(b.get("title"), terms)
+        k = (b["type"].upper(), str(b["number"]))
+        if terms.core.search(head) or terms.strong.search(head) or terms.standalone_ai.search(head) or k in text_hits:
+            cands.append(b)
+    built = 0
+    for b in cands:
+        rid = f"us-{CONGRESS}-{b['type'].lower()}-{b['number']}"
+        out = BILLS / f"{rid}.json"
+        if seen_update.get(rid) == b.get("updateDate") and (out.exists() or rid in state["candidates"]):
+            continue  # unchanged since the last run
+        previous = json.loads(out.read_text()) if out.exists() else None
+        record, tier, reason = build(c, b, previous, today)
+        built += 1
+        state["candidates"][rid] = {"tier": tier, "reason": reason, "title": (b.get("title") or "")[:200]}
+        seen_update[rid] = b.get("updateDate")
+        if record and not list(SCHEMA.iter_errors(record)):
+            out.write_text(json.dumps(record, indent=1, ensure_ascii=False))
+        elif out.exists() and tier == 0:
+            prev = json.loads(out.read_text())
+            prev["tier"], prev["flags"] = 0, prev.get("flags", []) + ["AI provisions removed in a later version"]
+            out.write_text(json.dumps(prev, indent=1, ensure_ascii=False))
+    state["seen_update"] = seen_update
+    state["listed"] = len(listed)
+    STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    STATE_FILE.write_text(json.dumps(state, indent=0, sort_keys=True))
+    pub = sum(1 for p in BILLS.glob("us-*.json") if json.loads(p.read_text()).get("tier") in (1, 2))
+    print(f"Congress: {len(listed)} bills listed, {len(text_hits)} full-text hits, {len(cands)} candidates, {built} rebuilt, {pub} published, {c.calls} API calls")
+
+
+if __name__ == "__main__":
+    main()

@@ -185,8 +185,15 @@ def main() -> None:
     previous_published = {p.stem: _load(p, None) for p in BILLS.glob("*.json")}
     backfill = len(previous_published) < 100
 
+    # Fail safe: if the raw cache was lost, publish nothing new and keep last night's records.
+    wanted = list(ls_state.get("candidates", {}))
+    present = sum((LS_BILLS / f"{b}.json").exists() for b in wanted)
+    if wanted and present < 0.5 * len(wanted):
+        print(f"Raw cache incomplete ({present}/{len(wanted)} candidate bills present); keeping existing records.")
+        return
+
     candidates, records, held = {}, {}, 0
-    for bid in ls_state.get("candidates", {}):
+    for bid in wanted:
         path = LS_BILLS / f"{bid}.json"
         if not path.exists():
             continue
@@ -232,7 +239,7 @@ def main() -> None:
 
     # Rewrite the published set: drop files that are no longer published (e.g. old ID formats).
     for p in BILLS.glob("*.json"):
-        if p.stem not in records:
+        if not p.stem.startswith("us-") and p.stem not in records:
             p.unlink()
     for rid, rec in records.items():
         (BILLS / f"{rid}.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False))
@@ -250,7 +257,8 @@ def main() -> None:
     (STATE / "recall_gaps.json").write_text(json.dumps(gaps, indent=1, ensure_ascii=False))
 
     (DATA / "candidates.json").write_text(json.dumps(candidates, indent=0, sort_keys=True, ensure_ascii=False))
-    published = list(records.values())
+    federal = [r for r in (_load(p, None) for p in sorted(BILLS.glob("us-*.json"))) if r and r.get("tier") in (1, 2)]
+    published = list(records.values()) + federal
     index = [
         {k: r[k] for k in ("id", "identifier", "title", "tier", "topics", "stage", "cleared_committee")}
         | {"state": r["jurisdiction"]["code"], "last_action": r["dates"]["last_action"], "momentum": r["signals"]["momentum"]}
@@ -263,6 +271,7 @@ def main() -> None:
         "generated": NOW,
         "bills_scanned": ls_state.get("archived_bills", 0),
         "candidates": len(candidates),
+        "federal_published": len(federal),
         "published": len(published),
         "tier_1": sum(r["tier"] == 1 for r in published),
         "tier_2": sum(r["tier"] == 2 for r in published),
