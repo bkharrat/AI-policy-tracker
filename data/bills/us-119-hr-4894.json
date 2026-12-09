@@ -1,0 +1,278 @@
+{
+ "id": "us-119-hr-4894",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 4894",
+ "title": "Deceptive Practices and Voter Intimidation Prevention Act of 2025",
+ "summary": {
+  "text": "Deceptive Practices and Voter Intimidation Prevention Act of 2025   This bill generally prohibits deceptive communications and voter interference regarding federal elections.  Specifically, the bill prohibits any person, within 60 days before a federal election, from communicating, causing to be communicated, or producing for communication certain information on voting, if the person (1) knows such information to be materially false, and (2) has the intent to impede or prevent another person from voting in an election.  Additionally, the bill prohibits any person, within 60 days before a federal election, from&nbsp;using an artificial intelligence system to produce certain information on voting, if the person has the intent to use the system to (1) produce false information, and (2) impede or prevent another person from voting in an election.  The bill also prohibits hindering, interfering with, or preventing voting or registering to vote.  A private right of action for preventive relief is established for persons aggrieved by violations of these prohibitions.  Criminal penalties are also established for violations.  If the Department of Justice (DOJ) receives a credible report that materially false information has been or is being communicated in violation of the prohibitions on deceptive communications, and state and local election officials have not adequately communicated corrected information, then DOJ must communicate to the public accurate information designed to correct the materially false information.  The bill extends the prohibition on certain types of intimidation in federal elections to also prohibit intimidation for processing ballots or tabulating, canvassing, or certifying votes.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/4894/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-08-05"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-08-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-08-05",
+  "last_action": "2025-08-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on the Judiciary.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. McClellan, Jennifer L. [D-VA-4]",
+   "party": "D",
+   "role": "primary",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Sewell, Terri A. [D-AL-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Amo, Gabe [D-RI-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Brown, Shontel M. [D-OH-11]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Carter, Troy A. [D-LA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Foushee, Valerie P. [D-NC-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Clarke, Yvette D. [D-NY-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Fields, Cleo [D-LA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Figures, Shomari [D-AL-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Horsford, Steven [D-NV-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Johnson, Henry C. \"Hank\" [D-GA-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Kamlager-Dove, Sydney [D-CA-37]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "37"
+  },
+  {
+   "name": "Rep. Kelly, Robin L. [D-IL-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. McBath, Lucy [D-GA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. McIver, LaMonica [D-NJ-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Meeks, Gregory W. [D-NY-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Mfume, Kweisi [D-MD-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Thompson, Bennie G. [D-MS-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Watson Coleman, Bonnie [D-NJ-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Williams, Nikema [D-GA-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Wilson, Frederica S. [D-FL-24]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "24"
+  },
+  {
+   "name": "Rep. Moulton, Seth [D-MA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Davis, Danny K. [D-IL-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Simon, Lateefah [D-CA-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Lee, Summer L. [D-PA-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Ramirez, Delia C. [D-IL-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Tlaib, Rashida [D-MI-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Pettersen, Brittany [D-CO-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Huffman, Jared [D-CA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Carson, André [D-IN-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Evans, Dwight [D-PA-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DC"
+  },
+  {
+   "name": "Rep. Thanedar, Shri [D-MI-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Lynch, Stephen F. [D-MA-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Latimer, George [D-NY-16]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "16"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 491,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/4894/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4894",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

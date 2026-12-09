@@ -1,0 +1,84 @@
+{
+ "id": "us-119-s-2997",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 2997",
+ "title": "Right to Override Act",
+ "summary": {
+  "text": "Right to Override Act   This bill requires employers of health care professionals to allow such professionals to override artificial intelligence clinical decision support systems. It also prohibits employers from retaliating against those who override these systems.&nbsp;  The bill defines &nbsp;  artificial intelligence clinical decision   support systems  as technology that supports decision-making through the use of algorithms or models that are based on clinical practice guidelines or training data and that produces predictions, recommendations, evaluations, or analysis .   Health care facilities, health plans, and other entities (including government entities) that employ&nbsp;health care professionals and use these systems must adopt policies that allow health care professionals to use their independent judgment to override outputs&nbsp;from these systems. Such entities must also provide training and establish a committee to advise the entity on these systems. The Department of Health and Human Services (HHS) must enforce these requirements, including by imposing civil penalties for violations.  Also, the bill prohibits these employers from taking adverse employment actions, discriminating,&nbsp;or retaliating against those who override these systems in accordance with employer policies. The Department of Labor must enforce these protections, which may include civil penalties specified in the bill.&nbsp;Individuals alleging violations of these protections may (1) submit an administrative complaint to Labor, or (2) commence a civil action. State programs receiving federal funds do not have immunity regarding such civil actions brought by employees.&nbsp;  States&nbsp;may also bring civil actions against employers for violating the bill’s requirements upon notice to HHS or Labor, as appropriate.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2997/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "employment",
+  "government-use",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-10-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-10-09",
+  "last_action": "2025-10-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Markey, Edward J. [D-MA]",
+   "party": "D",
+   "role": "primary",
+   "district": "MA"
+  },
+  {
+   "name": "Sen. Blumenthal, Richard [D-CT]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "CT"
+  },
+  {
+   "name": "Sen. Smith, Tina [D-MN]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MN"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 426,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2997/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2997",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

@@ -1,0 +1,230 @@
+{
+ "id": "us-119-hr-5089",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 5089",
+ "title": "Weather Act Reauthorization Act of 2025",
+ "summary": {
+  "text": "Weather Research and Forecasting Innovation Reauthorization Act of 2025 or the Weather Act Reauthorization Act of 2025   This bill reauthorizes, revises, and establishes several programs related to weather forecasting, monitoring, and research.&nbsp;  For example, the bill reauthorizes through FY2030 programs that are administered by the Office of Oceanic and Atmospheric Research in the National Oceanic and Atmospheric Administration (NOAA), including the U.S. Weather Research Program. It also provides statutory authority for NOAA's Verification of the Origins of Rotation in Tornadoes Experiment (known as VORTEX-USA).  The bill also requires NOAA to establish programs that support weather forecasting technology, including improvements to radar accuracy, weather forecasting in underserved areas, and coastal flooding forecasting. NOAA must also acquire weather-related data from the private sector and establish a pilot program to test the compatibility of this data with NOAA infrastructure.&nbsp;  In addition, NOAA must improve weather-related communication systems, including those related to hazardous weather events, through system upgrades that use more modern technology (e.g., cloud-based services) and that allow for expanded coverage (e.g., in rural areas).  Finally, NOAA must administer programs that support weather forecasting for agricultural and water management, including pilot programs to improve precipitation forecasts in the western and central states and a soil moisture monitoring network.&nbsp;",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/5089/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-09-02"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-09-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-09-02",
+  "last_action": "2025-09-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Ordered to be Reported (Amended) by Voice Vote.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Lucas, Frank D. [R-OK-3]",
+   "party": "R",
+   "role": "primary",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Lofgren, Zoe [D-CA-18]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "18"
+  },
+  {
+   "name": "Rep. Babin, Brian [R-TX-36]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "36"
+  },
+  {
+   "name": "Rep. Bonamici, Suzanne [D-OR-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Weber, Randy K. Sr. [R-TX-14]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. Stevens, Haley M. [D-MI-11]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Fleischmann, Charles J. \"Chuck\" [R-TN-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Ross, Deborah K. [D-NC-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Franklin, Scott [R-FL-18]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "18"
+  },
+  {
+   "name": "Rep. Foushee, Valerie P. [D-NC-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Haridopolos, Mike [R-FL-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Whitesides, George [D-CA-27]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "27"
+  },
+  {
+   "name": "Rep. Miller, Max L. [R-OH-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Amo, Gabe [D-RI-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Rouzer, David [R-NC-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. McBride, Sarah [D-DE-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DE"
+  },
+  {
+   "name": "Rep. Tenney, Claudia [R-NY-24]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "24"
+  },
+  {
+   "name": "Rep. Frost, Maxwell [D-FL-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. McClain Delaney, April [D-MD-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Friedman, Laura [D-CA-30]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "30"
+  },
+  {
+   "name": "Rep. McCormick, Richard [R-GA-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Moore, Tim [R-NC-14]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. Gillen, Laura [D-NY-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Bost, Mike [R-IL-12]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Baird, James R. [R-IN-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DC"
+  },
+  {
+   "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 455,
+  "bipartisan_share": 0.481,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/5089/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5089",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

@@ -1,0 +1,348 @@
+{
+ "id": "us-119-hr-6875",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 6875",
+ "title": "AI OVERWATCH Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-12-18"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-12-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-18",
+  "last_action": "2026-01-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 2.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Mast, Brian J. [R-FL-21]",
+   "party": "R",
+   "role": "primary",
+   "district": "21"
+  },
+  {
+   "name": "Rep. Huizenga, Bill [R-MI-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Moolenaar, John R. [R-MI-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Kim, Young [R-CA-40]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "40"
+  },
+  {
+   "name": "Rep. Self, Keith [R-TX-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Crawford, Eric A. \"Rick\" [R-AR-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. LaHood, Darin [R-IL-16]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "16"
+  },
+  {
+   "name": "Rep. McCaul, Michael T. [R-TX-10]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Davidson, Warren [R-OH-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Kean, Thomas H. [R-NJ-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Del. Moylan, James C. [R-GU-At Large]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "GU"
+  },
+  {
+   "name": "Rep. Baird, James R. [R-IN-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Fine, Randy [R-FL-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Moran, Nathaniel [R-TX-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Lawler, Michael [R-NY-17]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Miller, Max L. [R-OH-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Meeks, Gregory W. [D-NY-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Newhouse, Dan [R-WA-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Kamlager-Dove, Sydney [D-CA-37]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "37"
+  },
+  {
+   "name": "Rep. Sherman, Brad [D-CA-32]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "32"
+  },
+  {
+   "name": "Rep. Salazar, Maria Elvira [R-FL-27]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "27"
+  },
+  {
+   "name": "Del. Radewagen, Aumua Amata Coleman [R-AS-At Large]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "AS"
+  },
+  {
+   "name": "Rep. Biggs, Sheri [R-SC-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Nunn, Zachary [R-IA-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Taylor, David J. [R-OH-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Haridopolos, Mike [R-FL-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Harrigan, Pat [R-NC-10]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Obernolte, Jay [R-CA-23]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "23"
+  },
+  {
+   "name": "Rep. Kiggans, Jennifer A. [R-VA-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Cline, Ben [R-VA-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Magaziner, Seth [D-RI-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Stauber, Pete [R-MN-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Dunn, Neal P. [R-FL-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Bacon, Don [R-NE-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Weber, Randy K. Sr. [R-TX-14]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. Crane, Elijah [R-AZ-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Palmer, Gary J. [R-AL-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Bilirakis, Gus M. [R-FL-12]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Van Orden, Derrick [R-WI-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Gooden, Lance [R-TX-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Fleischmann, Charles J. \"Chuck\" [R-TN-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Latta, Robert E. [R-OH-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Timmons, William R. [R-SC-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Van Epps, Matt [R-TN-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Franklin, Scott [R-FL-18]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "18"
+  },
+  {
+   "name": "Rep. Goodlander, Maggie [D-NH-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 322,
+  "bipartisan_share": 0.106,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/6875/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6875",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

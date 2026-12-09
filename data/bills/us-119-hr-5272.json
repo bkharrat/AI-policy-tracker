@@ -1,0 +1,134 @@
+{
+ "id": "us-119-hr-5272",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 5272",
+ "title": "Protect Elections from Deceptive AI Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-09-10"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-09-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-09-10",
+  "last_action": "2025-09-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on House Administration.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Johnson, Julie [D-TX-32]",
+   "party": "D",
+   "role": "primary",
+   "district": "32"
+  },
+  {
+   "name": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Houlahan, Chrissy [D-PA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Gonzales, Tony [R-TX-23]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "23"
+  },
+  {
+   "name": "Rep. Alford, Mark [R-MO-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Hoyle, Val T. [D-OR-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Foushee, Valerie P. [D-NC-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Case, Ed [D-HI-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Baumgartner, Michael [R-WA-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Nadler, Jerrold [D-NY-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 455,
+  "bipartisan_share": 0.364,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/5272/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5272",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

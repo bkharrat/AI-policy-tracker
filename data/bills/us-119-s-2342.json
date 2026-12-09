@@ -1,0 +1,72 @@
+{
+ "id": "us-119-s-2342",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 2342",
+ "title": "Intelligence Authorization Act for Fiscal Year 2026",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "government-use",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-07-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-07-17",
+  "last_action": "2025-07-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "By Senator Cotton from Select Committee on Intelligence filed written report. Report No. 119-51. Minority views filed.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Cotton, Tom [R-AR]",
+   "party": "R",
+   "role": "primary",
+   "district": "AR"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 498,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2342/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2342",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

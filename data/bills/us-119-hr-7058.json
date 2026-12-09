@@ -1,0 +1,132 @@
+{
+ "id": "us-119-hr-7058",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 7058",
+ "title": "Foreign Adversary AI Risk Assessment and Diplomacy Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-14",
+  "last_action": "2026-03-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Ordered to be Reported by the Yeas and Nays: 45 - 0.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Baumgartner, Michael [R-WA-5]",
+   "party": "R",
+   "role": "primary",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Hamadeh, Abraham J. [R-AZ-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Salazar, Maria Elvira [R-FL-27]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "27"
+  },
+  {
+   "name": "Rep. Ezell, Mike [R-MS-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Shreve, Jefferson [R-IN-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Lawler, Michael [R-NY-17]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Rutherford, John H. [R-FL-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. McDowell, Addison P. [R-NC-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Haridopolos, Mike [R-FL-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Van Epps, Matt [R-TN-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Fine, Randy [R-FL-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 258,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/7058/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7058",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

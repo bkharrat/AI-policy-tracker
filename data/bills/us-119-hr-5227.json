@@ -1,0 +1,110 @@
+{
+ "id": "us-119-hr-5227",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 5227",
+ "title": "Unleashing Low-Cost Rural AI Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-09-09"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-09-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-09-09",
+  "last_action": "2025-09-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on Science, Space, and Technology.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Costa, Jim [D-CA-21]",
+   "party": "D",
+   "role": "primary",
+   "district": "21"
+  },
+  {
+   "name": "Rep. Moore, Blake D. [R-UT-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Harder, Josh [D-CA-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Gray, Adam [D-CA-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Van Drew, Jefferson [R-NJ-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Lawler, Michael [R-NY-17]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "17"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 456,
+  "bipartisan_share": 0.429,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/5227/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5227",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

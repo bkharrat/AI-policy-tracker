@@ -1,0 +1,80 @@
+{
+ "id": "us-119-hr-5315",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 5315",
+ "title": "FAIR Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-09-11"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-09-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-09-11",
+  "last_action": "2025-09-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on Oversight and Government Reform.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Hageman, Harriet M. [R-WY-At Large]",
+   "party": "R",
+   "role": "primary",
+   "district": "WY"
+  },
+  {
+   "name": "Rep. Moore, Barry [R-AL-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 454,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/5315/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5315",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

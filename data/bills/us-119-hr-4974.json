@@ -1,0 +1,114 @@
+{
+ "id": "us-119-hr-4974",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 4974",
+ "title": "DETECT Act of 2025",
+ "summary": {
+  "text": "Digital Evaluation for Tax Enforcement and Compliance Tracking Act of 2025 or the DETECT Act of 2025   This bill directs the Government Accountability Office to submit a report to Congress within 180 days from the date of enactment on the potential of artificial intelligence to assist the Internal Revenue Service in detecting tax fraud.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/4974/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-08-15"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-08-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-08-15",
+  "last_action": "2025-08-15",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on Ways and Means.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Buchanan, Vern [R-FL-16]",
+   "party": "R",
+   "role": "primary",
+   "district": "16"
+  },
+  {
+   "name": "Rep. Schweikert, David [R-AZ-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Tenney, Claudia [R-NY-24]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "24"
+  },
+  {
+   "name": "Rep. Bean, Aaron [R-FL-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Feenstra, Randy [R-IA-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Smith, Adam [D-WA-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Moran, Nathaniel [R-TX-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Smith, Adrian [R-NE-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 481,
+  "bipartisan_share": 0.125,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/4974/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4974",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

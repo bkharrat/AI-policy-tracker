@@ -1,0 +1,92 @@
+{
+ "id": "us-119-hr-9352",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 9352",
+ "title": "AI-Related Job Impacts Clarity Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-06-18"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-06-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-06-18",
+  "last_action": "2026-06-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on Education and Workforce.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Horsford, Steven [D-NV-4]",
+   "party": "D",
+   "role": "primary",
+   "district": "4"
+  },
+  {
+   "name": "Del. Moylan, James C. [R-GU-At Large]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "GU"
+  },
+  {
+   "name": "Rep. Jacobs, Sara [D-CA-51]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "51"
+  },
+  {
+   "name": "Rep. Walkinshaw, James R. [D-VA-11]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "11"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 174,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.103
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9352/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9352",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

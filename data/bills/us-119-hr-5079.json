@@ -1,0 +1,78 @@
+{
+ "id": "us-119-hr-5079",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 5079",
+ "title": "Widespread Information Management for the Welfare of Infrastructure and Government Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-09-02"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-09-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-09-02",
+  "last_action": "2025-09-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 25 - 0.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Garbarino, Andrew R. [R-NY-2]",
+   "party": "R",
+   "role": "primary",
+   "district": "2"
+  },
+  {
+   "name": "Rep. McCaul, Michael T. [R-TX-10]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "10"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 462,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/5079/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5079",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

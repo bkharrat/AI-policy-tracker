@@ -1,0 +1,92 @@
+{
+ "id": "us-119-hr-9619",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 9619",
+ "title": "People-First Chatbot Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-07-09"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-07-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-07-09",
+  "last_action": "2026-07-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on Energy and Commerce.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Foushee, Valerie P. [D-NC-4]",
+   "party": "D",
+   "role": "primary",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Casar, Greg [D-TX-35]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "35"
+  },
+  {
+   "name": "Rep. Huffman, Jared [D-CA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Costa, Jim [D-CA-21]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "21"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 153,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.115
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9619/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9619",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

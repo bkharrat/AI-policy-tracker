@@ -1,0 +1,110 @@
+{
+ "id": "us-119-hr-8398",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 8398",
+ "title": "Guidelines for Use, Access, and Responsible Disclosure of Financial Data Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-04-21"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-04-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-21",
+  "last_action": "2026-04-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on Financial Services.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Huizenga, Bill [R-MI-4]",
+   "party": "R",
+   "role": "primary",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Barr, Andy [R-KY-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Steil, Bryan [R-WI-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Hill, J. French [R-AR-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Meuser, Daniel [R-PA-9]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Haridopolos, Mike [R-FL-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Lawler, Michael [R-NY-17]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "17"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 232,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8398/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8398",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

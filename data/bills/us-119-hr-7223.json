@@ -1,0 +1,273 @@
+{
+ "id": "us-119-hr-7223",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 7223",
+ "title": "Language Access for All Act of 2026",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-01-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-22",
+  "last_action": "2026-01-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on Oversight and Government Reform.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Meng, Grace [D-NY-6]",
+   "party": "D",
+   "role": "primary",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Chu, Judy [D-CA-28]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "28"
+  },
+  {
+   "name": "Rep. Goldman, Daniel S. [D-NY-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Vargas, Juan [D-CA-52]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "52"
+  },
+  {
+   "name": "Rep. Clarke, Yvette D. [D-NY-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Davis, Danny K. [D-IL-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Espaillat, Adriano [D-NY-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Gomez, Jimmy [D-CA-34]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "34"
+  },
+  {
+   "name": "Rep. Green, Al [D-TX-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DC"
+  },
+  {
+   "name": "Rep. Kamlager-Dove, Sydney [D-CA-37]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "37"
+  },
+  {
+   "name": "Rep. Lofgren, Zoe [D-CA-18]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "18"
+  },
+  {
+   "name": "Rep. Kennedy, Timothy M. [D-NY-26]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "26"
+  },
+  {
+   "name": "Rep. Krishnamoorthi, Raja [D-IL-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Mullin, Kevin [D-CA-15]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Simon, Lateefah [D-CA-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Thanedar, Shri [D-MI-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Tlaib, Rashida [D-MI-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Lieu, Ted [D-CA-36]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "36"
+  },
+  {
+   "name": "Rep. Barragán, Nanette Diaz [D-CA-44]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "44"
+  },
+  {
+   "name": "Rep. Hayes, Jahana [D-CT-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Strickland, Marilyn [D-WA-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Tokuda, Jill N. [D-HI-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Correa, J. Luis [D-CA-46]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "46"
+  },
+  {
+   "name": "Rep. Bera, Ami [D-CA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Carson, André [D-IN-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Fletcher, Lizzie [D-TX-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Case, Ed [D-HI-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Khanna, Ro [D-CA-17]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Frankel, Lois [D-FL-22]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "22"
+  },
+  {
+   "name": "Rep. Smith, Adam [D-WA-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Doggett, Lloyd [D-TX-37]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "37"
+  },
+  {
+   "name": "Rep. Min, Dave [D-CA-47]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "47"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 321,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/7223/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7223",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

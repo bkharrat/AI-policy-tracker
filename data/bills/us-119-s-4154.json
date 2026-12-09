@@ -1,0 +1,90 @@
+{
+ "id": "us-119-s-4154",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 4154",
+ "title": "Research and Oversight of AI in Courts Act of 2026",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "disclosure-labeling",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-19",
+  "last_action": "2026-03-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read twice and referred to the Committee on the Judiciary.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Wicker, Roger F. [R-MS]",
+   "party": "R",
+   "role": "primary",
+   "district": "MS"
+  },
+  {
+   "name": "Sen. Welch, Peter [D-VT]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "VT"
+  },
+  {
+   "name": "Sen. Hyde-Smith, Cindy [R-MS]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "MS"
+  },
+  {
+   "name": "Sen. Warnock, Raphael G. [D-GA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "GA"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 265,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4154/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4154",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

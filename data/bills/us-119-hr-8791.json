@@ -1,0 +1,309 @@
+{
+ "id": "us-119-hr-8791",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 8791",
+ "title": "IGNITE HBCU Excellence Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-05-13"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-05-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-13",
+  "last_action": "2026-05-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on Education and Workforce.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Hill, J. French [R-AR-2]",
+   "party": "R",
+   "role": "primary",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Adams, Alma S. [D-NC-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Turner, Michael R. [R-OH-10]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Sewell, Terri A. [D-AL-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. McCormick, Richard [R-GA-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Figures, Shomari [D-AL-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Rouzer, David [R-NC-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. McIver, LaMonica [D-NJ-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Lawler, Michael [R-NY-17]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Clyburn, James E. [D-SC-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Bice, Stephanie I. [R-OK-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Bishop, Sanford D. [D-GA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Westerman, Bruce [R-AR-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DC"
+  },
+  {
+   "name": "Rep. Donalds, Byron [R-FL-19]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "19"
+  },
+  {
+   "name": "Rep. Beatty, Joyce [D-OH-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Barr, Andy [R-KY-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Bynum, Janelle S. [D-OR-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Hudson, Richard [R-NC-9]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Davis, Donald G. [D-NC-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Moore, Tim [R-NC-14]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. Doggett, Lloyd [D-TX-37]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "37"
+  },
+  {
+   "name": "Rep. Thompson, Glenn [R-PA-15]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Pressley, Ayanna [D-MA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Kustoff, David [R-TN-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Williams, Nikema [D-GA-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Allen, Rick W. [R-GA-12]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. McGarvey, Morgan [D-KY-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Moran, Nathaniel [R-TX-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Foushee, Valerie P. [D-NC-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Baird, James R. [R-IN-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. McBath, Lucy [D-GA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Mackenzie, Ryan [R-PA-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Hayes, Jahana [D-CT-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Murphy, Gregory F. [R-NC-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Grijalva, Adelita S. [D-AZ-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Van Orden, Derrick [R-WI-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Lieu, Ted [D-CA-36]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "36"
+  },
+  {
+   "name": "Rep. Miller, Carol D. [R-WV-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Clarke, Yvette D. [D-NY-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 210,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8791/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8791",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

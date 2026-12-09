@@ -1,0 +1,104 @@
+{
+ "id": "us-119-hr-7294",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 7294",
+ "title": "AI for Secure Networks Act",
+ "summary": {
+  "text": "AI for Secure Networks Act   This bill requires the National Telecommunications and Information Administration (NTIA) to study and report to Congress on the impact of artificial intelligence (AI) technology on the security of telecommunications networks.  The report must include an analysis of (1) how AI may be used to improve and increase the security of telecommunications networks, including in connection with Open Radio Access Network or virtualized security technologies; and (2) risks to telecommunications network security posed by AI. The&nbsp;NTIA must seek public comment on the report before finalizing it and submitting it to Congress.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/7294/summary"
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-01-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-30",
+  "last_action": "2026-09-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Ordered to be Reported by the Yeas and Nays: 37 - 0.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Menendez, Robert [D-NJ-8]",
+   "party": "D",
+   "role": "primary",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Pfluger, August [R-TX-11]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. McClellan, Jennifer L. [D-VA-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Landsman, Greg [D-OH-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Carter, Troy A. [D-LA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 84,
+  "bipartisan_share": 0.167,
+  "lobbying_filings": 0,
+  "momentum": 0.153
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/7294/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7294",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

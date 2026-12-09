@@ -1,0 +1,126 @@
+{
+ "id": "us-119-hr-9939",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 9939",
+ "title": "No AI Data Centers on Federal Lands Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-07-23"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-07-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-07-23",
+  "last_action": "2026-07-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on Natural Resources.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Tlaib, Rashida [D-MI-12]",
+   "party": "D",
+   "role": "primary",
+   "district": "12"
+  },
+  {
+   "name": "Rep. McGovern, James P. [D-MA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Grijalva, Adelita S. [D-AZ-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Ramirez, Delia C. [D-IL-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Pocan, Mark [D-WI-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Watson Coleman, Bonnie [D-NJ-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Chu, Judy [D-CA-28]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "28"
+  },
+  {
+   "name": "Rep. Carson, André [D-IN-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Frost, Maxwell [D-FL-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Lee, Summer L. [D-PA-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 139,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.123
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9939/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9939",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

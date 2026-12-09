@@ -1,0 +1,250 @@
+{
+ "id": "us-119-hr-6356",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 6356",
+ "title": "Artificial Intelligence Civil Rights Act of 2025",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-12-02"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-12-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-02",
+  "last_action": "2025-12-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Clarke, Yvette D. [D-NY-9]",
+   "party": "D",
+   "role": "primary",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Lee, Summer L. [D-PA-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Pressley, Ayanna [D-MA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Jayapal, Pramila [D-WA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Bell, Wesley [D-MO-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Carson, André [D-IN-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Chu, Judy [D-CA-28]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "28"
+  },
+  {
+   "name": "Rep. Davis, Danny K. [D-IL-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Deluzio, Christopher R. [D-PA-17]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Jackson, Jonathan L. [D-IL-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Kelly, Robin L. [D-IL-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. McGovern, James P. [D-MA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DC"
+  },
+  {
+   "name": "Rep. Ocasio-Cortez, Alexandria [D-NY-14]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. Pocan, Mark [D-WI-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Ramirez, Delia C. [D-IL-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Thompson, Bennie G. [D-MS-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Tlaib, Rashida [D-MI-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Watson Coleman, Bonnie [D-NJ-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Wilson, Frederica S. [D-FL-24]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "24"
+  },
+  {
+   "name": "Rep. García, Jesús G. \"Chuy\" [D-IL-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Foushee, Valerie P. [D-NC-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Brown, Shontel M. [D-OH-11]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Mfume, Kweisi [D-MD-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Hayes, Jahana [D-CT-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. DeSaulnier, Mark [D-CA-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Green, Al [D-TX-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Grijalva, Adelita S. [D-AZ-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. McClellan, Jennifer L. [D-VA-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Beatty, Joyce [D-OH-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 372,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/6356/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6356",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

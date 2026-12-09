@@ -1,0 +1,87 @@
+{
+ "id": "us-119-hr-8345",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 8345",
+ "title": "Economy of the Future Commission Act of 2026",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-04-16"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-04-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-16",
+  "last_action": "2026-04-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committees on Energy and Commerce, Transportation and Infrastructure, Oversight and Government Reform, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Obernolte, Jay [R-CA-23]",
+   "party": "R",
+   "role": "primary",
+   "district": "23"
+  },
+  {
+   "name": "Rep. Jacobs, Sara [D-CA-51]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "51"
+  },
+  {
+   "name": "Rep. Beyer, Donald S. [D-VA-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 237,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8345/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8345",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

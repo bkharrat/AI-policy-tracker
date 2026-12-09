@@ -1,0 +1,282 @@
+{
+ "id": "us-119-hr-8031",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 8031",
+ "title": "GUARDRAILS Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-03-20"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-03-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-20",
+  "last_action": "2026-03-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Beyer, Donald S. [D-VA-8]",
+   "party": "D",
+   "role": "primary",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Lieu, Ted [D-CA-36]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "36"
+  },
+  {
+   "name": "Rep. Matsui, Doris O. [D-CA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Jacobs, Sara [D-CA-51]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "51"
+  },
+  {
+   "name": "Rep. McClain Delaney, April [D-MD-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Auchincloss, Jake [D-MA-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Balint, Becca [D-VT-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "VT"
+  },
+  {
+   "name": "Rep. Barragán, Nanette Diaz [D-CA-44]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "44"
+  },
+  {
+   "name": "Rep. Bonamici, Suzanne [D-OR-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Casten, Sean [D-IL-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Chu, Judy [D-CA-28]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "28"
+  },
+  {
+   "name": "Rep. Cisneros, Gilbert Ray [D-CA-31]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "31"
+  },
+  {
+   "name": "Rep. Craig, Angie [D-MN-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Dexter, Maxine [D-OR-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Fletcher, Lizzie [D-TX-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Foster, Bill [D-IL-11]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Foushee, Valerie P. [D-NC-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Friedman, Laura [D-CA-30]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "30"
+  },
+  {
+   "name": "Rep. Khanna, Ro [D-CA-17]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. McBride, Sarah [D-DE-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DE"
+  },
+  {
+   "name": "Rep. McCollum, Betty [D-MN-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. McGarvey, Morgan [D-KY-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. McGovern, James P. [D-MA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Menendez, Robert [D-NJ-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Morrison, Kelly [D-MN-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DC"
+  },
+  {
+   "name": "Rep. Quigley, Mike [D-IL-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Rivas, Luz M. [D-CA-29]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "29"
+  },
+  {
+   "name": "Rep. Scholten, Hillary J. [D-MI-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Takano, Mark [D-CA-39]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "39"
+  },
+  {
+   "name": "Rep. Tlaib, Rashida [D-MI-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Tonko, Paul [D-NY-20]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "20"
+  },
+  {
+   "name": "Rep. Watson Coleman, Bonnie [D-NJ-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Larsen, Rick [D-WA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Larson, John B. [D-CT-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Williams, Nikema [D-GA-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 264,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8031/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8031",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

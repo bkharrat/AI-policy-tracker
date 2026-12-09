@@ -1,0 +1,245 @@
+{
+ "id": "us-119-s-4952",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 4952",
+ "title": "Protecting American Taxpayers Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-07-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-07-13",
+  "last_action": "2026-07-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 452.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Ernst, Joni [R-IA]",
+   "party": "R",
+   "role": "primary",
+   "district": "IA"
+  },
+  {
+   "name": "Sen. Ricketts, Pete [R-NE]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "NE"
+  },
+  {
+   "name": "Sen. Marshall, Roger [R-KS]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "KS"
+  },
+  {
+   "name": "Sen. Cramer, Kevin [R-ND]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "ND"
+  },
+  {
+   "name": "Sen. Moody, Ashley [R-FL]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "FL"
+  },
+  {
+   "name": "Sen. Sheehy, Tim [R-MT]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "MT"
+  },
+  {
+   "name": "Sen. Banks, Jim [R-IN]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "IN"
+  },
+  {
+   "name": "Sen. Grassley, Chuck [R-IA]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "IA"
+  },
+  {
+   "name": "Sen. Cornyn, John [R-TX]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "TX"
+  },
+  {
+   "name": "Sen. Moreno, Bernie [R-OH]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "OH"
+  },
+  {
+   "name": "Sen. Husted, Jon [R-OH]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "OH"
+  },
+  {
+   "name": "Sen. McCormick, David [R-PA]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "PA"
+  },
+  {
+   "name": "Sen. Lankford, James [R-OK]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "OK"
+  },
+  {
+   "name": "Sen. Young, Todd [R-IN]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "IN"
+  },
+  {
+   "name": "Sen. Britt, Katie Boyd [R-AL]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "AL"
+  },
+  {
+   "name": "Sen. Schmitt, Eric [R-MO]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "MO"
+  },
+  {
+   "name": "Sen. Kennedy, John [R-LA]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "LA"
+  },
+  {
+   "name": "Sen. Justice, James C. [R-WV]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "WV"
+  },
+  {
+   "name": "Sen. Lummis, Cynthia M. [R-WY]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "WY"
+  },
+  {
+   "name": "Sen. Barrasso, John [R-WY]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "WY"
+  },
+  {
+   "name": "Sen. Daines, Steve [R-MT]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "MT"
+  },
+  {
+   "name": "Sen. Budd, Ted [R-NC]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "NC"
+  },
+  {
+   "name": "Sen. Hagerty, Bill [R-TN]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "TN"
+  },
+  {
+   "name": "Sen. Blackburn, Marsha [R-TN]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "TN"
+  },
+  {
+   "name": "Sen. Wicker, Roger F. [R-MS]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "MS"
+  },
+  {
+   "name": "Sen. Crapo, Mike [R-ID]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "ID"
+  },
+  {
+   "name": "Sen. Risch, James E. [R-ID]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "ID"
+  },
+  {
+   "name": "Sen. Graham, Darline [R-SC]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SC"
+  },
+  {
+   "name": "Sen. Armstrong, Alan [R-OK]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "OK"
+  },
+  {
+   "name": "Sen. Lee, Mike [R-UT]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "UT"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 148,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.059
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4952/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4952",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

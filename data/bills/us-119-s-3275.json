@@ -1,0 +1,80 @@
+{
+ "id": "us-119-s-3275",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 3275",
+ "title": "Humanoid ROBOT Act of 2025",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-11-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-11-20",
+  "last_action": "2025-11-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Cassidy, Bill [R-LA]",
+   "party": "R",
+   "role": "primary",
+   "district": "LA"
+  },
+  {
+   "name": "Sen. Coons, Christopher A. [D-DE]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DE"
+  },
+  {
+   "name": "Sen. Britt, Katie Boyd [R-AL]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "AL"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 384,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3275/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3275",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

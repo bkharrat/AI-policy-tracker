@@ -1,0 +1,239 @@
+{
+ "id": "us-119-hr-9877",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 9877",
+ "title": "Health Equity and Accountability Act of 2026",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-07-22"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-07-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-07-22",
+  "last_action": "2026-09-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the Subcommittee on Health.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Ruiz, Raul [D-CA-25]",
+   "party": "D",
+   "role": "primary",
+   "district": "25"
+  },
+  {
+   "name": "Rep. Kelly, Robin L. [D-IL-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Meng, Grace [D-NY-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DC"
+  },
+  {
+   "name": "Rep. Bonamici, Suzanne [D-OR-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Chu, Judy [D-CA-28]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "28"
+  },
+  {
+   "name": "Rep. Wilson, Frederica S. [D-FL-24]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "24"
+  },
+  {
+   "name": "Rep. Velázquez, Nydia M. [D-NY-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Ramirez, Delia C. [D-IL-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rescom. Hernández, Pablo Jose [D-PR-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "PR"
+  },
+  {
+   "name": "Rep. García, Jesús G. \"Chuy\" [D-IL-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Lieu, Ted [D-CA-36]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "36"
+  },
+  {
+   "name": "Rep. Frost, Maxwell [D-FL-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Jackson, Jonathan L. [D-IL-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Salinas, Andrea [D-OR-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Pressley, Ayanna [D-MA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Espaillat, Adriano [D-NY-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Mejia, Analilia [D-NJ-11]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Menefee, Christian D. [D-TX-18]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "18"
+  },
+  {
+   "name": "Rep. Thanedar, Shri [D-MI-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Moore, Gwen [D-WI-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Carter, Troy A. [D-LA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Grijalva, Adelita S. [D-AZ-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Tokuda, Jill N. [D-HI-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Randall, Emily [D-WA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Aguilar, Pete [D-CA-33]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "33"
+  },
+  {
+   "name": "Rep. Hayes, Jahana [D-CT-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Garcia, Sylvia R. [D-TX-29]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "29"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 71,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.161
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9877/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9877",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

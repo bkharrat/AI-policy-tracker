@@ -1,0 +1,85 @@
+{
+ "id": "us-119-hr-8800",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 8800",
+ "title": "National Defense Authorization Act for Fiscal Year 2027",
+ "summary": {
+  "text": "National Defense Authorization Act for Fiscal Year 2027   This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE).  Among other elements, the bill   authorizes the procurement of various items, including aircraft and ships;  sets active duty and reserve component personnel strength levels;  sets policy regarding various aspects of military health care and military compensation;  sets policy regarding DOD acquisitions and acquisition management, including contracting authorities and the acquisition workforce;  sets policy for various matters related to DOD interactions with foreign nations, including matters concerning Israel, Europe, and the Indo-Pacific;  sets policy for various matters related to DOD cybersecurity and artificial intelligence;  requires DOD to include projected demand for foreign military sales in certain contexts, including munitions production planning, sustainment planning for major defense acquisition programs, and decisions regarding production rate increases of defense articles;  requires DOD to establish an expedited qualification process for new domestic and allied sources of certain strategic materials, including specified metals, alloys, oxides, and magnets;  authorizes specified military construction projects and extends the authorization of certain projects from previous fiscal years; and&nbsp;  authorizes the National Nuclear Security Administration, Defense Nuclear Facilities Safety Board, Naval Petroleum Reserves, and Maritime Administration.   For additional information on the National Defense Authorization Act (NDAA) see    In Focus IF10516, Defense Primer: Navigating the&nbsp;NDAA , and   In Focus IF10515, Defense Primer: The&nbsp;NDAA Process .",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/8800/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "government-use",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-05-13"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-05-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-07-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-13",
+  "last_action": "2026-09-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Received in the Senate.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Rogers, Mike D. [R-AL-3]",
+   "party": "R",
+   "role": "primary",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Smith, Adam [D-WA-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 86,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.457
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8800/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8800",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

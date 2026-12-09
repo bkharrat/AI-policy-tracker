@@ -1,0 +1,105 @@
+{
+ "id": "us-119-hr-8893",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 8893",
+ "title": "Protecting Consumers from Deceptive AI Act",
+ "summary": {
+  "text": "Protecting Consumers from Deceptive AI Act   This bill requires the National Institute of Standards and Technology (NIST) to establish task forces to support the development of technical standards and guidelines for identifying content created using artificial intelligence (AI).  Specifically, the task forces must address (1) identifying and labeling audio, visual, or text-based content created or substantially modified using generative AI; and (2) providing content provenance metadata, watermarking, digital fingerprinting, and other relevant technical measures. ( Content provenance  is information about the origin and history of digital content.)  The task forces must consider issuing guidance for online platforms on storing and displaying content provenance data and metadata in a manner that preserves privacy (e.g., by informing users when they are sharing content that contains content provenance data or metadata).  To the extent possible, the output of these task forces should inform the development of technical standards by private, consensus organizations.  The task forces must report to NIST within a specified period with recommendations related to relevant technical standards and guidance. They must also periodically report to Congress on their activities.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/8893/summary"
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-05-19"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-05-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-19",
+  "last_action": "2026-06-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 35 - 0.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Foushee, Valerie P. [D-NC-4]",
+   "party": "D",
+   "role": "primary",
+   "district": "4"
+  },
+  {
+   "name": "Del. Moylan, James C. [R-GU-At Large]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "GU"
+  },
+  {
+   "name": "Rep. Beyer, Donald S. [D-VA-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Huffman, Jared [D-CA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 167,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.107
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8893/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8893",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "us-119-s-3982",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 3982",
+ "title": "AI Fraud Accountability Act of 2026",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-04",
+  "last_action": "2026-03-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Sheehy, Tim [R-MT]",
+   "party": "R",
+   "role": "primary",
+   "district": "MT"
+  },
+  {
+   "name": "Sen. Blunt Rochester, Lisa [D-DE]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DE"
+  },
+  {
+   "name": "Sen. Wicker, Roger F. [R-MS]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "MS"
+  },
+  {
+   "name": "Sen. Luján, Ben Ray [D-NM]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NM"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 280,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3982/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3982",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

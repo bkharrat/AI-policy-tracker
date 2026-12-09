@@ -1,0 +1,76 @@
+{
+ "id": "us-119-s-5047",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 5047",
+ "title": "Artificial Intelligence Physical Systems Coordination Act of 2026",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-07-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-07-21",
+  "last_action": "2026-07-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Sheehy, Tim [R-MT]",
+   "party": "R",
+   "role": "primary",
+   "district": "MT"
+  },
+  {
+   "name": "Sen. Kim, Andy [D-NJ]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NJ"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 141,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.061
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5047/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5047",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

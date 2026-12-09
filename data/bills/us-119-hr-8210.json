@@ -1,0 +1,81 @@
+{
+ "id": "us-119-hr-8210",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 8210",
+ "title": "A Stronger Workforce for America Act of 2026",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-04-06"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-04-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-06",
+  "last_action": "2026-04-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 14.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Walberg, Tim [R-MI-5]",
+   "party": "R",
+   "role": "primary",
+   "district": "5"
+  },
+  {
+   "name": "Rep. James, John [R-MI-10]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "10"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 232,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8210/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8210",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

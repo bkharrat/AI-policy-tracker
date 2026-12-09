@@ -1,0 +1,147 @@
+{
+ "id": "us-119-hr-10061",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 10061",
+ "title": "Wildfire Response and Readiness Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-08-06"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-08-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-08-06",
+  "last_action": "2026-09-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the Subcommittee on Economic Opportunity.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Neguse, Joe [D-CO-2]",
+   "party": "D",
+   "role": "primary",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Huffman, Jared [D-CA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Craig, Angie [D-MN-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Salinas, Andrea [D-OR-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Whitesides, George [D-CA-27]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "27"
+  },
+  {
+   "name": "Rep. Pettersen, Brittany [D-CO-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Carbajal, Salud O. [D-CA-24]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "24"
+  },
+  {
+   "name": "Rep. Torres, Norma J. [D-CA-35]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "35"
+  },
+  {
+   "name": "Rep. Case, Ed [D-HI-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Bera, Ami [D-CA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Mullin, Kevin [D-CA-15]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Randall, Emily [D-WA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Vasquez, Gabe [D-NM-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 77,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.157
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/10061/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10061",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

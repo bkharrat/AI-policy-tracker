@@ -1,0 +1,140 @@
+{
+ "id": "us-119-s-4456",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 4456",
+ "title": "AI OVERWATCH Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-30",
+  "last_action": "2026-04-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Banks, Jim [R-IN]",
+   "party": "R",
+   "role": "primary",
+   "district": "IN"
+  },
+  {
+   "name": "Sen. Warren, Elizabeth [D-MA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MA"
+  },
+  {
+   "name": "Sen. Cotton, Tom [R-AR]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "AR"
+  },
+  {
+   "name": "Sen. Shaheen, Jeanne [D-NH]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NH"
+  },
+  {
+   "name": "Sen. Ricketts, Pete [R-NE]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "NE"
+  },
+  {
+   "name": "Sen. Cortez Masto, Catherine [D-NV]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NV"
+  },
+  {
+   "name": "Sen. Scott, Rick [R-FL]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "FL"
+  },
+  {
+   "name": "Sen. Coons, Christopher A. [D-DE]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DE"
+  },
+  {
+   "name": "Sen. McCormick, David [R-PA]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "PA"
+  },
+  {
+   "name": "Sen. Slotkin, Elissa [D-MI]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MI"
+  },
+  {
+   "name": "Sen. Schumer, Charles E. [D-NY]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NY"
+  },
+  {
+   "name": "Sen. Curtis, John R. [R-UT]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "UT"
+  },
+  {
+   "name": "Sen. Blunt Rochester, Lisa [D-DE]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DE"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 223,
+  "bipartisan_share": 0.462,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4456/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4456",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

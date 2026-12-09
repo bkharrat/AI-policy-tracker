@@ -1,0 +1,92 @@
+{
+ "id": "us-119-hr-4801",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 4801",
+ "title": "Unleashing AI Innovation in Financial Services Act",
+ "summary": {
+  "text": "Unleashing AI Innovation in Financial Services Act    This bill allows regulated financial entities to test artificial intelligence (AI) projects under waived or modified regulations upon the approval of an application by the appropriate federal financial regulatory agency. These agencies must establish AI innovation labs to enable such projects.  Under the bill, regulated entities may engage in AI test projects associated with financial products, services, or activities. Regulated entities must apply to the appropriate agency with a description and proposed duration of the AI test project, propose an alternative compliance strategy, and explain how the AI test project serves the public interest and does not present certain risks.&nbsp;  The alternative compliance strategy must include several elements, such as (1) identifying a regulation issued by an agency that the regulated entity requests to be waived or modified and (2) proposing an alternative method of compliance with the regulation's underlying statute. Upon approval, the agency may only enforce such a regulation according to the agreement.&nbsp;  The bill also provides for agency review of such applications, establishes procedures for entities that are subject to regulation by multiple agencies, and allows agencies to file for injunctive relief if an AI test project presents certain risks or dangers.&nbsp;",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/4801/summary"
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-07-29"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-07-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-07-29",
+  "last_action": "2026-06-24",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Placed on the Union Calendar, Calendar No. 619.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Hill, J. French [R-AR-2]",
+   "party": "R",
+   "role": "primary",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Torres, Ritchie [D-NY-15]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Steil, Bryan [R-WI-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Gottheimer, Josh [D-NJ-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 168,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.107
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/4801/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4801",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

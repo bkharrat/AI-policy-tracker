@@ -1,0 +1,100 @@
+{
+ "id": "us-119-hr-5078",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 5078",
+ "title": "PILLAR Act",
+ "summary": {
+  "text": "Protecting Information by Local Leaders for Agency Resilience Act or the PILLAR Act   This bill extends the State and Local Cybersecurity Grant Program through FY2035, expands the scope of the program,&nbsp;and imposes certain limits on the use of grant funds. (The program provides grants to states&nbsp;and Indian tribes to address cybersecurity risks to government information systems.)  The bill expands the scope of systems that may be secured using grant funds to include operational technology systems and specifies that systems using artificial intelligence are included. Such systems must be maintained, owned, or operated by or on behalf of state, local, or tribal governments.  The bill also specifies that grant funds may not be used to purchase software, hardware, or related products or services that do not align with relevant guidance provided by the Cybersecurity and Infrastructure Security Agency (CISA).  Further, the bill increases the federal share of costs available to entities that implement or enable multifactor authentication and identity and access management tools for critical infrastructure by a specified date.  The bill requires annual reports by grant recipients to include a description of recipients’ progress in assuming the cost of continuing cybersecurity programs after grant funds are fully expended.   The Government Accountability Office must periodically review the program. This effort must include a review of artificial intelligence adoption across a sample of grants.  Finally, CISA must implement an outreach plan to inform local governments, including governments in rural areas or areas with small populations, about CISA’s no-cost cybersecurity offerings.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/5078/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-09-02"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-09-02"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-11-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-09-02",
+  "last_action": "2025-11-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Ogles, Andrew [R-TN-5]",
+   "party": "R",
+   "role": "primary",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Garbarino, Andrew R. [R-NY-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Swalwell, Eric [D-CA-14]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. Evans, Gabe [R-CO-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 386,
+  "bipartisan_share": 0.4,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/5078/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5078",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

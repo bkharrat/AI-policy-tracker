@@ -1,0 +1,83 @@
+{
+ "id": "us-119-s-4570",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 4570",
+ "title": "U.S. Tech PATH Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-05-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-19",
+  "last_action": "2026-07-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 510.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Shaheen, Jeanne [D-NH]",
+   "party": "D",
+   "role": "primary",
+   "district": "NH"
+  },
+  {
+   "name": "Sen. Ricketts, Pete [R-NE]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "NE"
+  },
+  {
+   "name": "Sen. Hickenlooper, John W. [D-CO]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "CO"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 135,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.062
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4570/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4570",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

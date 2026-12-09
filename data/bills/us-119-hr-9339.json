@@ -1,0 +1,112 @@
+{
+ "id": "us-119-hr-9339",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 9339",
+ "title": "Affordable Innovation for the Grid Act",
+ "summary": {
+  "text": "Affordable Innovation for the Grid Act   This bill directs the Department of Energy to assess and report on the use of artificial intelligence and high-performance computing technologies to enhance the capacity, reliable operation, and operational efficiency of the bulk-power system.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/9339/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-06-18"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-06-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-09-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-06-18",
+  "last_action": "2026-09-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Harshbarger, Diana [R-TN-1]",
+   "party": "R",
+   "role": "primary",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Mullin, Kevin [D-CA-15]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Onder, Robert F. [R-MO-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Schrier, Kim [D-WA-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Evans, Gabe [R-CO-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Griffith, H. Morgan [R-VA-9]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "9"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 84,
+  "bipartisan_share": 0.429,
+  "lobbying_filings": 0,
+  "momentum": 0.46
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9339/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9339",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}

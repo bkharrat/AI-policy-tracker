@@ -1,0 +1,89 @@
+{
+ "id": "us-119-s-3952",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 3952",
+ "title": "Future of Artificial Intelligence Innovation Act of 2026",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "frontier-models",
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-26",
+  "last_action": "2026-03-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Star Print ordered on the bill.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Young, Todd [R-IN]",
+   "party": "R",
+   "role": "primary",
+   "district": "IN"
+  },
+  {
+   "name": "Sen. Cantwell, Maria [D-WA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "WA"
+  },
+  {
+   "name": "Sen. Blackburn, Marsha [R-TN]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "TN"
+  },
+  {
+   "name": "Sen. Hickenlooper, John W. [D-CO]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "CO"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 265,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3952/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3952",
+   "retrieved_at": "2026-12-09T09:17:26Z"
+  }
+ ],
+ "updated_at": "2026-12-09T09:17:26Z"
+}
