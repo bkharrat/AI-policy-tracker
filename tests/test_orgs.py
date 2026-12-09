@@ -39,3 +39,22 @@ def test_firms_named_for_clients_and_aka_names():
     assert org_key("Consumer Technology Association c/o Multistate Associates") == org_key("Consumer Technology Association")
     assert org_key("TechNet - Technology Network") == org_key("TechNet")
     assert org_key("Applied Intuition") != org_key("Intuit Inc.")
+
+
+def test_two_federal_spellings_of_one_organization_are_added_up(tmp_path, monkeypatch):
+    import json
+    from tracker import orgs
+    data = tmp_path / "data"
+    (data / "bills").mkdir(parents=True)
+    (data / "bills" / "us-119-s-1.json").write_text(json.dumps({"id": "us-119-s-1", "tier": 1, "stage": "introduced",
+        "title": "An AI bill", "identifier": "S. 1", "jurisdiction": {"code": "US"}}))
+    f = lambda name, n: {"name": name, "names": [name], "ai_reports": n, "ai_spend": 100 * n, "ai_spend_by_period": {"2025 Q1": 100 * n},
+                         "total_by_year": {"2025": 1000}, "bills": [{"id": "us-119-s-1", "reports": n}], "firms": [], "activities": [], "latest": "2025 Q1"}
+    (data / "lobbying.json").write_text(json.dumps({"orgs": {"GOOGLE": f("GOOGLE CLIENT SERVICES LLC", 2),
+                                                              "X OBO GOOGLE": f("Cornerstone obo Google Client Services", 1)}}))
+    monkeypatch.setattr(orgs, "DATA", data)
+    monkeypatch.setattr(orgs, "BILLS", data / "bills")
+    out = orgs.build()["orgs"]
+    g = [o for o in out if o["key"] == "GOOGLE"][0]
+    assert g["federal"]["ai_reports"] == 3 and g["federal"]["bills"] == [{"id": "us-119-s-1", "reports": 3}]
+    assert g["federal_total"] == 2000

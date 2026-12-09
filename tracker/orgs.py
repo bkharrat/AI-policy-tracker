@@ -160,10 +160,17 @@ def build() -> dict:
                 prev.setdefault("total_by_year", {})[y] = prev["total_by_year"].get(y, 0) + v
             for p, v in (f.get("ai_spend_by_period") or {}).items():
                 prev["ai_spend_by_period"][p] = prev["ai_spend_by_period"].get(p, 0) + v
-            prev["bills"] = sorted({*prev["bills"], *f["bills"]}, key=lambda b: (b["id"]))
+            merged = {b["id"]: dict(b) for b in prev["bills"]}
+            for b in f["bills"]:
+                if b["id"] in merged:
+                    merged[b["id"]]["reports"] = (merged[b["id"]].get("reports") or 0) + (b.get("reports") or 0)
+                else:
+                    merged[b["id"]] = dict(b)
+            prev["bills"] = sorted(merged.values(), key=lambda b: -(b.get("reports") or 0))
             prev["firms"] = sorted(set(prev["firms"]) | set(f["firms"]))
             prev["activities"] = (prev["activities"] + f["activities"])[:12]
-            prev["latest"] = max(prev["latest"], f["latest"])
+            prev["latest"] = max(prev["latest"] or "", f["latest"] or "") or None
+            prev["ai_reports"] = prev.get("ai_reports") or 0
         else:
             o["federal"] = {k: v for k, v in f.items() if k not in ("name", "names")}
 
