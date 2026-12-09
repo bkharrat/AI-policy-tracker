@@ -234,7 +234,7 @@ def main() -> None:
             if "tier" in o:
                 tier = o["tier"]
                 record["tier"] = tier if tier in (0, 1, 2) else 0
-                record["inclusion_reason"] = f"override: {o.get('note', 'manual correction')}"
+                record["inclusion_reason"] = o.get("note") or "manual correction"
             if "topics" in o:
                 record["topics"], record["topics_overridden"] = o["topics"], True
         candidates[rid] = {"tier": tier, "reason": reason, "title": (bill.get("title") or "")[:200], "state": bill["state"],

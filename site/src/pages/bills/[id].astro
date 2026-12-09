@@ -93,7 +93,7 @@ const lobData = bill.jurisdiction.level === "federal" ? lobbying() : null;
 
   <aside class="why">
     <h2>Why this bill is here</h2>
-    <p>{bill.tier === 1 ? "AI is the main subject of this bill." : "This is a broader bill with a substantive AI section."} Rule applied: {bill.inclusion_reason}.{!bill.has_text && " Its text could not be read yet, so this is based on the official title and description."}</p>
+    <p>{bill.tier === 1 ? "AI is the main subject of this bill." : "This is a broader bill with a substantive AI section."} {bill.inclusion_reason.startsWith("Reviewed") ? `${bill.inclusion_reason}.` : `Rule applied: ${bill.inclusion_reason}.`}{!bill.has_text && " Its text could not be read yet, so this is based on the official title and description."}</p>
     {bill.flags && bill.flags.length > 0 && <ul class="notes">{bill.flags.map((f) => <li>{f}</li>)}</ul>}
     <p class="links">
       {bill.text_url && <a href={bill.text_url}>Read the bill text</a>}

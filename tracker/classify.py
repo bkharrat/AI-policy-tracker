@@ -16,6 +16,13 @@ from .terms import Features, extract
 # Simple and ceremonial resolutions never count (scope.md).
 # Code-cleanup bills restate existing law (including AI statutes) without making new policy.
 CODE_CLEANUP = re.compile(r"\b(general revisory|revisory|technical corrections?|maintenance of the codes?|reviser'?s bill|statutory revision)\b", re.I)
+# A definition that relies on AI counts only for bills about images, likeness or deception, where AI-made
+# content is the point. Elsewhere such definitions are usually existing law reprinted in an amended section.
+IMAGE_CONTEXT = re.compile(
+    r"sexual|intimate|obscen|exploitation|pornograph|abuse material|depiction|image|likeness|voice|"
+    r"impersonat|deceptive|deepfake|synthetic|grooming|extortion|election|campaign|advertis",
+    re.I,
+)
 EXCLUDED_BILL_TYPES = {"resolution", "simple resolution", "memorial", "proclamation", "commemoration"}
 
 
@@ -74,7 +81,7 @@ def classify(
             return Decision(1, "AI term in official summary and an AI definition in the text", f)
         if f.dense_stretch:
             return Decision(2, "AI term in official summary and a dense AI section", f)
-        if f.ai_in_definition:
+        if f.ai_in_definition and IMAGE_CONTEXT.search(f"{title or ''} {summary or ''}"):
             return Decision(2, "AI term in official summary and a definition that relies on AI", f)
         return Decision("review", "AI term in official summary only", f)
 
@@ -87,7 +94,8 @@ def classify(
         return Decision(2, "dense AI section inside a broader bill", f)
     if f.has_definition:
         return Decision(2, "defines an AI term inside a broader bill", f)
-    if f.ai_in_definition and (f.summary_strong or f.text_core_count >= 2 or f.text_strong_count >= 1):
+    if f.ai_in_definition and IMAGE_CONTEXT.search(f"{title or ''} {summary or ''}") and (
+            f.summary_strong or f.text_core_count >= 2 or f.text_strong_count >= 1):
         return Decision(2, "a definition in the bill relies on AI (e.g. AI-generated images)", f)
 
     if f.text_core_count >= 1 or f.text_strong_count >= 2:

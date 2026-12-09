@@ -81,5 +81,29 @@ def score() -> None:
     print(json.dumps(out, indent=1))
 
 
+def apply(*patterns: str) -> None:
+    """Turn reviewers' labels into documented overrides (data/overrides.json). 'unsure' is skipped."""
+    import glob
+
+    path = DATA / "overrides.json"
+    overrides = json.loads(path.read_text()) if path.exists() else {}
+    added = {0: 0, 1: 0, 2: 0}
+    for pat in patterns or ("labels_review_*.json", "labels_t2_laws_*.json"):
+        for f in sorted(glob.glob(str(OUT / pat))):
+            for rid, v in json.loads(Path(f).read_text()).items():
+                if v.get("label") not in (0, 1, 2):
+                    continue
+                prev = overrides.get(rid, {})
+                if prev.get("source") == "report":  # a correction from a reader's report wins
+                    continue
+                overrides[rid] = {"tier": v["label"], "note": f"Reviewed individually: {v['why'].rstrip('.')}", "source": "review"}
+                added[v["label"]] += 1
+    path.write_text(json.dumps(dict(sorted(overrides.items())), indent=1, ensure_ascii=False) + "\n")
+    print(f"overrides written: {added} (tier: count)")
+
+
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "apply":
+        apply(*sys.argv[2:])
+        sys.exit()
     {"sample": sample, "score": score}[sys.argv[1] if len(sys.argv) > 1 else "sample"]()

@@ -131,7 +131,7 @@ def apply_overrides() -> None:
         rec = json.loads(out.read_text())
         if "tier" in o:
             rec["tier"] = o["tier"] if o["tier"] in (0, 1, 2) else 0
-            rec["inclusion_reason"] = f"override: {o.get('note', 'manual correction')}"
+            rec["inclusion_reason"] = o.get("note") or "manual correction"
         if "topics" in o:
             rec["topics"] = o["topics"]
         out.write_text(json.dumps(rec, indent=1, ensure_ascii=False))
