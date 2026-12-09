@@ -4,36 +4,106 @@
   "title": "Bill",
   "description": "One AI bill, federal or state. The nightly job writes one of these per bill; every page on the site reads from them.",
   "type": "object",
-  "required": ["id", "jurisdiction", "session", "identifier", "title", "summary", "topics", "stage", "dates", "sponsors", "sources", "updated_at"],
+  "required": [
+    "id",
+    "jurisdiction",
+    "session",
+    "identifier",
+    "title",
+    "summary",
+    "tier",
+    "inclusion_reason",
+    "topics",
+    "stage",
+    "dates",
+    "sponsors",
+    "sources",
+    "updated_at"
+  ],
   "properties": {
     "id": {
       "type": "string",
       "description": "Stable slug used in URLs: jurisdiction-session-identifier, lowercase.",
-      "examples": ["ca-2025-sb-53", "us-119-hr-1234"]
+      "examples": [
+        "ca-2025-sb-53",
+        "us-119-hr-1234"
+      ]
     },
     "jurisdiction": {
       "type": "object",
-      "required": ["code", "name", "level"],
+      "required": [
+        "code",
+        "name",
+        "level"
+      ],
       "properties": {
-        "code": { "type": "string", "description": "Two-letter state code, or US for Congress." },
-        "name": { "type": "string" },
-        "level": { "enum": ["federal", "state"] }
+        "code": {
+          "type": "string",
+          "description": "Two-letter state code, or US for Congress."
+        },
+        "name": {
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "federal",
+            "state"
+          ]
+        }
       }
     },
-    "session": { "type": "string", "description": "Session label from the source, e.g. 2025-2026 or 119." },
-    "identifier": { "type": "string", "description": "Bill number as the legislature writes it, e.g. SB 53 or H.R. 1234." },
-    "title": { "type": "string", "description": "Official title." },
+    "session": {
+      "type": "string",
+      "description": "Session label from the source, e.g. 2025-2026 or 119."
+    },
+    "identifier": {
+      "type": "string",
+      "description": "Bill number as the legislature writes it, e.g. SB 53 or H.R. 1234."
+    },
+    "title": {
+      "type": "string",
+      "description": "Official title."
+    },
     "summary": {
       "type": "object",
-      "required": ["source"],
+      "required": [
+        "source"
+      ],
       "properties": {
-        "text": { "type": ["string", "null"] },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
         "source": {
-          "enum": ["crs", "state_digest", "title_only"],
+          "enum": [
+            "crs",
+            "state_digest",
+            "title_only"
+          ],
           "description": "crs = Congressional Research Service summary; state_digest = the state's own digest or abstract; title_only = no official summary exists."
         },
-        "url": { "type": ["string", "null"], "format": "uri" }
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        }
       }
+    },
+    "tier": {
+      "enum": [
+        0,
+        1,
+        2
+      ],
+      "description": "1 = AI is the main subject; 2 = broader bill with a substantive AI section; 0 = was published, AI provisions later removed."
+    },
+    "inclusion_reason": {
+      "type": "string",
+      "description": "The rule that included the bill, or the override note."
     },
     "topics": {
       "type": "array",
@@ -50,55 +120,139 @@
           "government-use",
           "health-care",
           "insurance",
+          "algorithmic-pricing",
+          "facial-recognition",
           "task-forces-studies"
         ]
       }
     },
-    "topics_overridden": { "type": "boolean", "default": false },
+    "topics_overridden": {
+      "type": "boolean",
+      "default": false
+    },
     "stage": {
-      "enum": ["introduced", "in_committee", "passed_one_chamber", "passed_both", "enacted", "vetoed", "dead"],
+      "enum": [
+        "introduced",
+        "in_committee",
+        "passed_one_chamber",
+        "passed_both",
+        "enacted",
+        "vetoed",
+        "dead"
+      ],
       "description": "Normalized from the source's action classifications. dead = session ended without enactment."
+    },
+    "cleared_committee": {
+      "type": "boolean",
+      "description": "Out of at least one committee. Used for the default 'moving' view."
     },
     "stage_history": {
       "type": "array",
       "description": "Each stage the bill reached, oldest first. Drives the progress bar and the changes feed.",
       "items": {
         "type": "object",
-        "required": ["stage", "date"],
+        "required": [
+          "stage",
+          "date"
+        ],
         "properties": {
-          "stage": { "type": "string" },
-          "date": { "type": "string", "format": "date" }
+          "stage": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          }
         }
       }
     },
     "dates": {
       "type": "object",
-      "required": ["introduced", "last_action"],
+      "required": [
+        "introduced",
+        "last_action"
+      ],
       "properties": {
-        "introduced": { "type": "string", "format": "date" },
-        "last_action": { "type": "string", "format": "date" },
-        "enacted": { "type": ["string", "null"], "format": "date" },
-        "effective": { "type": ["string", "null"], "format": "date", "description": "Only when the source states it; never guessed." },
-        "session_ends": { "type": ["string", "null"], "format": "date" }
+        "introduced": {
+          "type": "string",
+          "format": "date"
+        },
+        "last_action": {
+          "type": "string",
+          "format": "date"
+        },
+        "enacted": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "effective": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Only when the source states it; never guessed."
+        },
+        "session_ends": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        }
       }
     },
     "last_action": {
       "type": "object",
       "properties": {
-        "text": { "type": "string", "description": "Action text exactly as the legislature recorded it." },
-        "chamber": { "enum": ["upper", "lower", "executive", null] }
+        "text": {
+          "type": "string",
+          "description": "Action text exactly as the legislature recorded it."
+        },
+        "chamber": {
+          "enum": [
+            "upper",
+            "lower",
+            "executive",
+            null
+          ]
+        }
       }
     },
     "sponsors": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["name", "role"],
+        "required": [
+          "name",
+          "role"
+        ],
         "properties": {
-          "name": { "type": "string" },
-          "party": { "type": ["string", "null"], "description": "D, R, I or other, as the source gives it." },
-          "role": { "enum": ["primary", "cosponsor"] },
-          "district": { "type": ["string", "null"] }
+          "name": {
+            "type": "string"
+          },
+          "party": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "D, R, I or other, as the source gives it."
+          },
+          "role": {
+            "enum": [
+              "primary",
+              "cosponsor"
+            ]
+          },
+          "district": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
         }
       }
     },
@@ -106,15 +260,44 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["date", "chamber", "result"],
+        "required": [
+          "date",
+          "chamber",
+          "result"
+        ],
         "properties": {
-          "date": { "type": "string", "format": "date" },
-          "chamber": { "enum": ["upper", "lower"] },
-          "motion": { "type": "string" },
-          "yes": { "type": "integer" },
-          "no": { "type": "integer" },
-          "result": { "enum": ["pass", "fail"] },
-          "url": { "type": ["string", "null"], "format": "uri" }
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "chamber": {
+            "enum": [
+              "upper",
+              "lower"
+            ]
+          },
+          "motion": {
+            "type": "string"
+          },
+          "yes": {
+            "type": "integer"
+          },
+          "no": {
+            "type": "integer"
+          },
+          "result": {
+            "enum": [
+              "pass",
+              "fail"
+            ]
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          }
         }
       }
     },
@@ -122,10 +305,26 @@
       "type": "object",
       "description": "Computed nightly. Used for sorting; shown on the bill page.",
       "properties": {
-        "days_since_action": { "type": "integer" },
-        "bipartisan_share": { "type": ["number", "null"], "minimum": 0, "maximum": 1, "description": "Share of sponsors from the minority party among sponsors; null if fewer than 2 sponsors." },
-        "lobbying_filings": { "type": "integer", "description": "Federal bills only; 0 for state bills." },
-        "momentum": { "type": "number", "description": "Sort score from stage, recency and sponsor count." }
+        "days_since_action": {
+          "type": "integer"
+        },
+        "bipartisan_share": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Share of sponsors from the minority party among sponsors; null if fewer than 2 sponsors."
+        },
+        "lobbying_filings": {
+          "type": "integer",
+          "description": "Federal bills only; 0 for state bills."
+        },
+        "momentum": {
+          "type": "number",
+          "description": "Sort score from stage, recency and sponsor count."
+        }
       }
     },
     "lobbying": {
@@ -133,12 +332,27 @@
       "description": "Federal bills only, from lda.gov filings that name the bill.",
       "items": {
         "type": "object",
-        "required": ["client", "registrant", "period", "url"],
+        "required": [
+          "client",
+          "registrant",
+          "period",
+          "url"
+        ],
         "properties": {
-          "client": { "type": "string" },
-          "registrant": { "type": "string" },
-          "period": { "type": "string", "description": "e.g. 2026 Q3" },
-          "url": { "type": "string", "format": "uri" }
+          "client": {
+            "type": "string"
+          },
+          "registrant": {
+            "type": "string"
+          },
+          "period": {
+            "type": "string",
+            "description": "e.g. 2026 Q3"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
         }
       }
     },
@@ -147,10 +361,19 @@
       "description": "Other bills sharing text, from the MinHash check. Overlap is a share from 0 to 1.",
       "items": {
         "type": "object",
-        "required": ["id", "overlap"],
+        "required": [
+          "id",
+          "overlap"
+        ],
         "properties": {
-          "id": { "type": "string" },
-          "overlap": { "type": "number", "minimum": 0, "maximum": 1 }
+          "id": {
+            "type": "string"
+          },
+          "overlap": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
         }
       }
     },
@@ -159,29 +382,78 @@
       "description": "Headline, outlet, date and link only. Never article text.",
       "items": {
         "type": "object",
-        "required": ["title", "outlet", "date", "url"],
+        "required": [
+          "title",
+          "outlet",
+          "date",
+          "url"
+        ],
         "properties": {
-          "title": { "type": "string" },
-          "outlet": { "type": "string" },
-          "date": { "type": "string", "format": "date" },
-          "url": { "type": "string", "format": "uri" }
+          "title": {
+            "type": "string"
+          },
+          "outlet": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
         }
       }
     },
-    "text_url": { "type": ["string", "null"], "format": "uri", "description": "Latest version of the bill text." },
+    "text_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri",
+      "description": "Latest version of the bill text."
+    },
     "sources": {
       "type": "array",
       "description": "Where each part of the record came from, for the attribution line on the page.",
       "items": {
         "type": "object",
-        "required": ["name", "url", "retrieved_at"],
+        "required": [
+          "name",
+          "url",
+          "retrieved_at"
+        ],
         "properties": {
-          "name": { "type": "string" },
-          "url": { "type": "string", "format": "uri" },
-          "retrieved_at": { "type": "string", "format": "date-time" }
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "retrieved_at": {
+            "type": "string",
+            "format": "date-time"
+          }
         }
       }
     },
-    "updated_at": { "type": "string", "format": "date-time", "description": "When the nightly job last changed this record." }
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the nightly job last changed this record."
+    },
+    "has_text": {
+      "type": "boolean",
+      "description": "Whether the bill text was read; false means title and summary only."
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Notes from the safeguards, e.g. enactment pending confirmation."
+    }
   }
 }
