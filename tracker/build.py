@@ -196,7 +196,7 @@ def main() -> None:
     ls_state = _load(STATE / "legiscan.json", {})
     os_idx = openstates_index()
     BILLS.mkdir(parents=True, exist_ok=True)
-    previous_published = {p.stem: _load(p, None) for p in BILLS.glob("*.json")}
+    previous_published = {p.stem: _load(p, None) for p in BILLS.glob("*.json") if not p.stem.startswith("us-")}
     backfill = len(previous_published) < 100
 
     # Fail safe: if the raw cache was lost, publish nothing new and keep last night's records.

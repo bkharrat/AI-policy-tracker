@@ -40,9 +40,9 @@ def classify(
     if f.title_core:
         if not f.has_text:
             return Decision(1, "AI term in title; no text available yet", f)
-        if f.has_definition or f.text_core_count >= 2:
+        if f.has_definition or f.text_core_count >= 1 or f.text_strong_count >= 1:
             return Decision(1, "AI term in title, confirmed by the text", f)
-        return Decision("review", "AI term in title but the text barely mentions AI", f)
+        return Decision("review", "AI term in title but the text never mentions AI", f)
 
     if f.summary_core:
         if f.has_definition:

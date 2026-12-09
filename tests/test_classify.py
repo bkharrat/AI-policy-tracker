@@ -96,3 +96,17 @@ def test_federal_register_routine_notice_is_dropped():
     rfi = {"type": "Notice", "title": "Request for Information on Security Considerations for Artificial Intelligence Agents", "abstract": ""}
     export = {"type": "Rule", "title": "Enhanced Favorable Treatment for the United Arab Emirates", "abstract": "Revises controls on advanced computing items used to train artificial intelligence models, including frontier models."}
     assert not is_ai_action(meeting) and is_ai_action(rfi) and is_ai_action(export)
+
+
+def test_pdf_ligatures_line_numbers_and_hyphenation_still_match():
+    from tracker.terms import clean, load_terms
+    t = load_terms()
+    for s in ("training of an artiﬁcial intelligence system", "uses of artificial 12 intelligence tools",
+              "an arti-\nficial intelligence system"):
+        assert t.core.search(clean(s, t)), s
+
+
+def test_ai_in_title_with_one_text_mention_is_tier_1():
+    d = classify("Provides a civil cause of action for individuals injured by artificial intelligence.", None,
+                 "A developer that trains an artificial intelligence system is liable. " + "filler " * 3000, None)
+    assert d.tier == 1

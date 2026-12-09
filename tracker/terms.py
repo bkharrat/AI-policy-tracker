@@ -5,6 +5,7 @@ Everything here is deterministic: the same text always gives the same features.
 from __future__ import annotations
 
 import re
+import unicodedata
 from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
@@ -22,7 +23,8 @@ def _phrase_pattern(phrase: str) -> str:
     """Escape a phrase and let spaces or hyphens between words match either."""
     words = [re.escape(w) for w in re.split(r"[\s-]+", phrase.strip()) if w]
     # Optional plural ending: "deepfakes", "chatbots", "automated decision tools".
-    return r"\b" + r"[\s-]+".join(words) + r"(?:s|es)?\b"
+    # Between words, also allow a printed line number ("artificial 9 intelligence" in bills with numbered lines).
+    return r"\b" + r"[\s-]+(?:\d{1,3}\s+)?".join(words) + r"(?:s|es)?\b"
 
 
 @dataclass(frozen=True)
@@ -72,6 +74,8 @@ def clean(text: str | None, terms: Terms) -> str:
     """Normalize quotes, drop whereas clauses, and blank out excluded phrases."""
     if not text:
         return ""
+    text = unicodedata.normalize("NFKC", text).replace("\u00ad", "")  # PDF ligatures (ﬁ) and soft hyphens
+    text = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", text)  # words hyphenated across a line break
     text = text.translate(_QUOTES)
     text = _WHEREAS.sub(" ", text)
     return terms.excluded_phrases.sub(" ", text)
