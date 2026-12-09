@@ -30,7 +30,7 @@ BILLS = RAW / "bills"
 STATE_FILE = ROOT / "data" / "state" / "legiscan.json"
 API = "https://api.legiscan.com/"
 YEARS = (2025, 2026, 2027)  # 2027 = bills pre-filed for next year's sessions
-MAX_CALLS = int(os.environ.get("LEGISCAN_MAX_CALLS", "6000"))
+MAX_CALLS = int(os.environ.get("LEGISCAN_MAX_CALLS", "10000"))
 STATES = set(
     "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ "
     "NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split()
@@ -49,12 +49,12 @@ class Budget(Exception):
 
 class Client:
     def __init__(self, key: str, max_calls: int = MAX_CALLS):
-        self.key, self.calls, self.max_calls = key, 0, max_calls
+        self.key, self.calls, self.max_calls, self.errors = key, 0, max_calls, 0
         self.s = requests.Session()
         self.s.mount("https://", requests.adapters.HTTPAdapter(pool_maxsize=8))
 
     def get(self, op: str, **params) -> dict:
-        if self.calls >= self.max_calls:
+        if self.calls >= self.max_calls or self.errors > 50:
             raise Budget()
         for attempt in range(3):
             self.calls += 1  # approximate under threads; the budget is a soft ceiling
@@ -107,18 +107,41 @@ def sessions(c: Client, state: dict) -> list[dict]:
 
 
 def scan(c: Client, state: dict) -> tuple[dict[str, str], int]:
-    """Read every bill's title and description from each session's master list."""
+    """Read every bill's title and description from each session's master list.
+    Sessions that have adjourned for good are re-read weekly instead of nightly."""
     terms = load_terms()
+    cache = state.setdefault("session_scan", {})
+    now = datetime.now(timezone.utc)
     found, total = {}, 0
     for sess in sessions(c, state):
-        ml = c.get("getMasterList", id=sess["session_id"]).get("masterlist") or {}
+        sid = str(sess["session_id"])
+        prev = cache.get(sid)
+        if prev and int(sess.get("sine_die") or 0) == 1 and (now - datetime.fromisoformat(prev["at"])).days < 7:
+            found.update(prev["found"])
+            total += prev["total"]
+            continue
+        try:
+            ml = c.get("getMasterList", id=sess["session_id"]).get("masterlist") or {}
+        except Budget:
+            raise
+        except Exception as e:  # one bad session must not stop the other 49 states
+            c.errors += 1
+            print(f"master list failed for {sess['state']} {sess.get('name')}: {e}")
+            if prev:
+                found.update(prev["found"])
+                total += prev["total"]
+            continue
+        hits, n = {}, 0
         for b in _rows(ml):
             if "bill_id" not in b:
                 continue
-            total += 1
+            n += 1
             head = clean(f"{b.get('title') or ''}. {b.get('description') or ''}", terms)
             if terms.core.search(head) or terms.strong.search(head) or terms.standalone_ai.search(head):
-                found[str(b["bill_id"])] = b.get("change_hash", "")
+                hits[str(b["bill_id"])] = b.get("change_hash", "")
+        cache[sid] = {"at": now.isoformat(), "found": hits, "total": n}
+        found.update(hits)
+        total += n
     return found, total
 
 
@@ -157,6 +180,10 @@ def refresh(c: Client, state: dict, cands: dict[str, str]) -> int:
             return bid, c.get("getBill", id=bid).get("bill")
         except Budget:
             return bid, None
+        except Exception as e:  # skip this bill tonight, try again tomorrow
+            c.errors += 1
+            print(f"getBill {bid} failed: {e}")
+            return bid, None
 
     n = 0
     with ThreadPoolExecutor(max_workers=4) as pool:
@@ -186,7 +213,9 @@ def main() -> None:
         if not full:
             hits = {**state.get("search_hits", {}), **hits}
         state["search_hits"] = hits
-        cands = {**hits, **by_title}
+        # Title matches first, then full-text hits in relevance order, so a budget cut drops the weakest.
+        cands = dict(by_title)
+        cands.update({b: h for b, h in hits.items() if b not in cands})
         state["candidates"] = cands
         save_state(state)
         refreshed = refresh(c, state, cands)
