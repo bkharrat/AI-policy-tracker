@@ -53,3 +53,11 @@ def test_recent_signature_waits_for_confirmation():
     rec, _, _ = build_record(BILL, TEXT, SESSIONS, None, date(2025, 10, 3))
     assert rec["stage"] == "passed_both"
     assert any("pending" in f for f in rec["flags"])
+
+
+def test_non_state_jurisdictions_are_skipped():
+    from tracker.openstates import state_code
+
+    assert state_code(BILL) == "ca"
+    assert state_code({"jurisdiction": {"id": "ocd-jurisdiction/country:us/government"}}) is None
+    assert state_code({"jurisdiction": {"id": "ocd-jurisdiction/country:us/district:dc/government"}}) is None

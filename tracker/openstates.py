@@ -68,15 +68,23 @@ class Client:
         raise Budget()
 
 
+def state_code(bill: dict) -> str | None:
+    """Two-letter code for the 50 states; None for Congress, DC and territories (out of scope)."""
+    m = re.search(r"/state:(\w\w)/", bill.get("jurisdiction", {}).get("id", ""))
+    return m.group(1) if m else None
+
+
 def slug(bill: dict) -> str:
-    state = re.search(r"state:(\w\w)", bill["jurisdiction"]["id"]).group(1)
-    raw = f"{state}-{bill['session']}-{bill['identifier']}".lower()
+    raw = f"{state_code(bill)}-{bill['session']}-{bill['identifier']}".lower()
     return re.sub(r"[^a-z0-9]+", "-", raw).strip("-")
 
 
-def save_bill(bill: dict) -> None:
+def save_bill(bill: dict) -> bool:
+    if not state_code(bill):
+        return False
     RAW.mkdir(parents=True, exist_ok=True)
     (RAW / f"{slug(bill)}.json").write_text(json.dumps(bill, ensure_ascii=False))
+    return True
 
 
 def load_json(path: Path, default):
@@ -105,8 +113,7 @@ def run_query(c: Client, q: str, since_field: str, since: str, sort: str, cursor
         params += [("include", i) for i in INCLUDE]
         data = c.get("/bills", params)
         for bill in data.get("results", []):
-            save_bill(bill)
-            saved += 1
+            saved += save_bill(bill)
         cursor["max_page"] = data.get("pagination", {}).get("max_page", cursor["next_page"])
         cursor["next_page"] += 1
     cursor["done"] = True
