@@ -177,6 +177,7 @@ def env(tmp_path, monkeypatch):
     monkeypatch.setattr(lb, "BILLS", tmp_path / "bills")
     monkeypatch.setattr(lb, "OUT", tmp_path / "lobbying.json")
     monkeypatch.setattr(lb, "STATE_FILE", tmp_path / "state" / "lobbying.json")
+    monkeypatch.setattr(lb, "TOTALS_FILE", tmp_path / "state" / "lobbying_totals.json")
     monkeypatch.setenv("LDA_API_KEY", "test-key")
     slept = []
     monkeypatch.setattr(lb.time, "sleep", slept.append)
