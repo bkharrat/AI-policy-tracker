@@ -84,8 +84,12 @@ def decide(doc: dict, text: str | None = None) -> str:
     if terms.core.search(title) or terms.standalone_ai.search(title):
         return "publish"
     if text:
-        tier = classify(doc.get("title"), None, text, None).tier
-        return "publish" if tier in (1, 2) else "review" if tier == "review" else "drop"
+        # A presidential document counts only when AI runs through it, not when an order on coal,
+        # tariffs or cybersecurity mentions AI along the way.
+        f = classify(doc.get("title"), None, text, None).features
+        if f.text_core_count >= 6 and f.text_chars / f.text_core_count <= 1200:
+            return "publish"
+        return "review" if f.text_core_count else "drop"
     mentions = len(terms.core.findall(abstract))
     return "publish" if mentions >= 2 else "review" if mentions == 1 else "drop"
 
