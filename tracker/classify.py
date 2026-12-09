@@ -19,6 +19,18 @@ CODE_CLEANUP = re.compile(r"\b(general revisory|revisory|technical corrections?|
 EXCLUDED_BILL_TYPES = {"resolution", "simple resolution", "memorial", "proclamation", "commemoration"}
 
 
+def rules_version() -> str:
+    """A fingerprint of the inclusion rules (terms and classifier). Changes when the rules change."""
+    import hashlib
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parent.parent
+    h = hashlib.sha256()
+    for f in (root / "terms.yaml", root / "tracker" / "classify.py", root / "tracker" / "terms.py"):
+        h.update(f.read_bytes())
+    return h.hexdigest()[:12]
+
+
 @dataclass
 class Decision:
     tier: int | str
@@ -54,7 +66,7 @@ def classify(
 
     # Deepfake-type wording in the title ("computer-generated images", "digitally altered"),
     # backed by AI wording in the text.
-    if f.title_strong and f.has_text and (f.text_core_count >= 1 or f.ai_in_definition):
+    if f.title_strong and f.has_text and (f.text_core_count >= 1 or f.ai_in_definition or f.text_strong_count >= 2):
         return Decision(1, "deepfake or manipulated-media term in title, AI named in the text", f)
 
     if f.summary_core:

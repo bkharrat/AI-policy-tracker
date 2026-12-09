@@ -21,6 +21,7 @@ from jsonschema import Draft202012Validator
 
 from . import topics as topic_rules
 from .classify import classify
+from .classify import rules_version
 from .stage import RANK, confirm_enacted, guard_regression, legiscan_stage
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -257,7 +258,13 @@ def main() -> None:
         records[rid] = record
 
     new = [r for r in records if r not in previous_published]
-    guard = not backfill and len(new) > VOLUME_GUARD
+    # A jump in new bills is suspicious unless the published rules themselves changed tonight.
+    build_state = _load(STATE / "build.json", {})
+    rules_changed = build_state.get("rules") != rules_version()
+    guard = not backfill and not rules_changed and len(new) > VOLUME_GUARD
+    if rules_changed and len(new) > VOLUME_GUARD:
+        print(f"{len(new)} new inclusions after a rule change; volume guard not applied")
+    (STATE / "build.json").write_text(json.dumps({"rules": rules_version()}))
     if guard:
         print(f"VOLUME GUARD: {len(new)} new inclusions held")
         (STATE / "volume_guard.json").write_text(json.dumps(new, indent=0))
