@@ -1,0 +1,106 @@
+{
+ "id": "hi-2025-hb-465",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB465",
+ "title": "Relating To Dynamic Pricing.",
+ "summary": {
+  "text": "Prohibits retailers from using dynamic pricing in the sale of food that is sold, or qualifies to be sold, as part of the federal Supplemental Nutrition Assistance Program or Special Supplemental Foods Program for Women, Infants, and Children. Establishes fines.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-17",
+  "last_action": "2025-01-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to HSH, CPC, JHA, referral sheet 2",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Tina Grandinetti",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Della au Belatti",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-026"
+  },
+  {
+   "name": "Kim Iwamoto",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-025"
+  },
+  {
+   "name": "Amy Perruso",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Mahina Poepoe",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Chris Todd",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-003"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 687,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2025/bills/HB465_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/HB465/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

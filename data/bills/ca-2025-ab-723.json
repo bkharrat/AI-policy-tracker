@@ -1,0 +1,166 @@
+{
+ "id": "ca-2025-ab-723",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB723",
+ "title": "Real estate: digitally altered images: disclosure.",
+ "summary": {
+  "text": "An act to add Section 10140.8 to the Business and Professions Code, relating to real estate.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "deepfake or manipulated-media term in title, AI named in the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-03"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-09-10"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-10-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-14",
+  "last_action": "2025-10-10",
+  "enacted": "2025-10-10",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State - Chapter 497, Statutes of 2025.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Gail Pellerin",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-028"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-01",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB723"
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB723"
+  },
+  {
+   "date": "2025-06-03",
+   "chamber": "lower",
+   "motion": "AB 723 Pellerin Assembly Third Reading",
+   "yes": 66,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB723"
+  },
+  {
+   "date": "2025-07-07",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Judiciary]",
+   "yes": 8,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB723"
+  },
+  {
+   "date": "2025-07-15",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+   "yes": 11,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB723"
+  },
+  {
+   "date": "2025-08-18",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB723"
+  },
+  {
+   "date": "2025-08-29",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB723"
+  },
+  {
+   "date": "2025-09-09",
+   "chamber": "upper",
+   "motion": "Assembly 3rd Reading AB723 Pellerin By Wahab",
+   "yes": 29,
+   "no": 10,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB723"
+  },
+  {
+   "date": "2025-09-10",
+   "chamber": "lower",
+   "motion": "AB 723 Pellerin Concurrence in Senate Amendments",
+   "yes": 64,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB723"
+  }
+ ],
+ "signals": {
+  "days_since_action": 425,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB723#94CHP",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB723/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

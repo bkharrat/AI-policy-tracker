@@ -1,0 +1,96 @@
+{
+ "id": "il-2025-hb-5521",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB5521",
+ "title": "BIOMETRIC SURVEILLANCE ACT",
+ "summary": {
+  "text": "Creates the Illinois Biometric Surveillance Act. Provides that law enforcement agencies may not obtain, retain, possess, access, request, use, or enter into an agreement with a third party, State or local government agency, or federal agency to obtain, retain, possess, access request, or use a biometric identification system. Provides a private right of action and for enforcement by the Attorney General. Amends the Illinois Identification Card Act and the Illinois Vehicle Code to provide that the Secretary of State may not provide facial recognition search services except for verification of an individual's identity when issuing a mobile driver's license or identification card.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-06",
+  "last_action": "2026-04-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Added Co-Sponsor Rep. Diane Blair-Sherlock",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Kelly Cassidy",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-014"
+  },
+  {
+   "name": "Kevin Olickal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Lilian Jimenez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Diane Blair-Sherlock",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 244,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208842&DocName=10400HB5521&DocNum=5521&DocTypeID=HB&LegID=167496&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB5521/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

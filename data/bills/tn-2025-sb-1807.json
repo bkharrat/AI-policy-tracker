@@ -1,0 +1,92 @@
+{
+ "id": "tn-2025-sb-1807",
+ "jurisdiction": {
+  "code": "TN",
+  "name": "Tennessee",
+  "level": "state"
+ },
+ "session": "114th General Assembly",
+ "identifier": "SB1807",
+ "title": "AN ACT to amend Tennessee Code Annotated, Title 29; Title 45; Title 47 and Title 66, relative to algorithmic pricing.",
+ "summary": {
+  "text": "As introduced, prohibits an entity from setting the price of a specific good or service using personalized algorithmic pricing; designates a violation as an unfair or deceptive act or practice affecting trade or commerce in violation of the Tennessee Consumer Protection Act of 1977. - Amends TCA Title 29; Title 45; Title 47 and Title 66.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-20",
+  "last_action": "2026-04-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Assigned to General Subcommittee of Senate Commerce and Labor Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Paul Bailey",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-015"
+  },
+  {
+   "name": "Jeff Yarbro",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-021"
+  },
+  {
+   "name": "Heidi Campbell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Janince Bowling",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-016"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 246,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.tn.gov/Bills/114/Bill/SB1807.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TN/bill/SB1807/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "md-2026-sb-504",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB504",
+ "title": "Data Privacy - Consumer Data, Public Records, and Message Switching System (Data Privacy Act)",
+ "summary": {
+  "text": "Prohibiting a certain controller from knowingly selling the personal data of a consumer to a certain governmental unit that has engaged in or supported civil immigration enforcement under certain circumstances; requiring a custodian of a public record to take reasonable steps to determine whether a public record is being accessed for purposes of enforcing immigration law; requiring an entity that operates a certain message switching system to take certain actions regarding system access; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "government-use",
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-02",
+  "last_action": "2026-04-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred Rules and Executive Nominations",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Clarence Lam",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-012"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-13",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 35,
+   "no": 10,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/Senate/1179.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 240,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0504t.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/SB504/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

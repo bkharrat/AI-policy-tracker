@@ -1,0 +1,84 @@
+{
+ "id": "nj-2026-a-5423",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A5423",
+ "title": "Prohibits using facial recognition technology as sole basis for establishing probable cause for arrest warrant.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-09-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-09-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-09-10",
+  "last_action": "2026-10-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported out of Assembly Committee, 2nd Reading",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Joe Danielsen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-017"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-10-19",
+   "chamber": "lower",
+   "motion": "Assembly Public Safety and Preparedness Committee Committee: Reported Favorably",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5423"
+  }
+ ],
+ "signals": {
+  "days_since_action": 51,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.172
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A5500/5423_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5423/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

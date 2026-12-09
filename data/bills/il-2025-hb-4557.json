@@ -1,0 +1,84 @@
+{
+ "id": "il-2025-hb-4557",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB4557",
+ "title": "DIGITAL FORGERIES IN POLITICS",
+ "summary": {
+  "text": "Creates the Digital Forgeries in Politics Act. Provides that an individual depicted in a digital forgery who is an Illinois resident and a candidate for office in this State has a cause of action against any person who knowingly distributes, or enters into an agreement with another person to distribute, a digital forgery if: (1) the distribution occurs within 90 days before a regular election; and (2) the distribution is reasonably likely to harm the reputation or electoral prospects of a candidate in an election. Sets forth exceptions. Allows a court to issue a temporary restraining order, preliminary injunction, or permanent injunction ordering the defendant to cease the display or distribution of the digital forgery. Includes additional awards to a prevailing plaintiff.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-23",
+  "last_action": "2026-03-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 19(a) / Re-referred to Rules Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jennifer Gong-Gershowitz",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-017"
+  },
+  {
+   "name": "Elizabeth Hernandez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-002"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 257,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206760&DocName=10400HB4557&DocNum=4557&DocTypeID=HB&LegID=165413&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB4557/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

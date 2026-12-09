@@ -1,0 +1,87 @@
+{
+ "id": "wa-2025-sb-6352",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB6352",
+ "title": "Concerning transportation resources.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "government-use",
+  "health-care",
+  "facial-recognition",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-16",
+  "last_action": "2026-02-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Executive session scheduled, but no action was taken in the Senate Committee on Transportation at 2:30 PM.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Marko Liias",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "Curtis King",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-014"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 285,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Senate%20Bills/6352.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/SB6352/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

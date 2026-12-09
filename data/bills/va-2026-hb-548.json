@@ -1,0 +1,128 @@
+{
+ "id": "va-2026-hb-548",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB548",
+ "title": "Uniform Health Care Decisions Act; civil penalty.",
+ "summary": {
+  "text": "Uniform Health Care Decisions Act; civil penalty. Repeals most provisions of the Health Care Decisions Act and enacts the Uniform Health Care Decisions Act. The bill creates a process for the execution of advance health care directives, as defined in the bill; establishes criteria for determining the capacity of an individual to make health care decisions; provides for the establishment of a default surrogate in the absence of an appointed agent for health care decisions; establishes powers and duties of agents appointed by powers of attorney for health care; and establishes duties of health care professionals.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-03-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Fiscal Impact statement From VCSC (3/11/2026 2:17 pm)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Patrick Hope",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-001"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-11",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends reporting with substitute (7-Y 3-N)",
+   "yes": 7,
+   "no": 3,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB548/20261/H08001V2612941"
+  },
+  {
+   "date": "2026-02-13",
+   "chamber": "lower",
+   "motion": "Reported from Courts of Justice with substitute (15-Y 6-N)",
+   "yes": 15,
+   "no": 6,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB548/20261/H08V2613195"
+  },
+  {
+   "date": "2026-02-17",
+   "chamber": "lower",
+   "motion": "Read third time and passed House (62-Y 34-N 0-A)",
+   "yes": 62,
+   "no": 34,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB548/20261/26110383"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "upper",
+   "motion": "Reported from Courts of Justice with substitute and rereferred to Finance and Appropriations (9-Y 6-N)",
+   "yes": 9,
+   "no": 6,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB548/20261/S13V2558"
+  },
+  {
+   "date": "2026-03-06",
+   "chamber": "upper",
+   "motion": "Continued to next session in Finance and Appropriations (15-Y 0-N)",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB548/20261/S5V2735"
+  }
+ ],
+ "signals": {
+  "days_since_action": 273,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB548/text/HB548SC1",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB548/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

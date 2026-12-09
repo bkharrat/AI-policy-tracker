@@ -1,0 +1,134 @@
+{
+ "id": "ri-2026-s-3338",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S3338",
+ "title": "Protects individuals and businesses from those who knowingly impersonate an entity with the intent of facilitating fraud. This act would also protect individuals and businesses from digital forgery.",
+ "summary": {
+  "text": "CRIMINAL OFFENSES -- IMPERSONATION AND IDENTITY FRAUD - Protects individuals and businesses from those who knowingly impersonate an entity with the intent of facilitating fraud. This act would also protect individuals and businesses from digital forgery.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-06-01"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-06-01"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-06-09"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-06-10"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-06-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-06-01",
+  "last_action": "2026-06-23",
+  "enacted": "2026-06-23",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Matthew LaMountain",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "John Burke",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "David Tikoian",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "Hanna Gallo",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-09",
+   "chamber": "upper",
+   "motion": "Passage",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://webserver.rilegislature.gov/SVotes/votereport.asp?id=17819"
+  },
+  {
+   "date": "2026-06-10",
+   "chamber": "lower",
+   "motion": "Passage In Concurrence",
+   "yes": 68,
+   "no": 0,
+   "result": "pass",
+   "url": "https://webserver.rilegislature.gov/HVotes/votereport.asp?id=22908"
+  },
+  {
+   "date": "2026-06-03",
+   "chamber": "upper",
+   "motion": "Senate Committee on Judiciary: Passage",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://status.rilegislature.gov/committee_vote_detail.aspx?id=43256"
+  }
+ ],
+ "signals": {
+  "days_since_action": 169,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.531
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText26/SenateText26/S3338.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/S3338/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

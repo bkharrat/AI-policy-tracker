@@ -1,0 +1,162 @@
+{
+ "id": "nd-2025-hb-1429",
+ "jurisdiction": {
+  "code": "ND",
+  "name": "North Dakota",
+  "level": "state"
+ },
+ "session": "69th Legislative Assembly",
+ "identifier": "HB1429",
+ "title": "Harassment and stalking with a robot; and to provide a penalty.",
+ "summary": {
+  "text": "AN ACT to amend and reenact sections 12.1-17-07 and 12.1-17-07.1 of the North Dakota Century Code, relating to harassment and stalking with a robot; and to provide a penalty.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-25"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-17"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-13",
+  "last_action": "2025-04-24",
+  "enacted": "2025-04-23",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Filed with Secretary Of State 04/22",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Dawson Holle",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-031"
+  },
+  {
+   "name": "Michael Brandenburg",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-028"
+  },
+  {
+   "name": "Gretchen Dobervich",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Craig Headland",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-029"
+  },
+  {
+   "name": "Donna Henderson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-015"
+  },
+  {
+   "name": "Ben Koppelman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-016"
+  },
+  {
+   "name": "Bill Tveit",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-033"
+  },
+  {
+   "name": "Randy Lemm",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Jeffery Magrum",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-008"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-24",
+   "chamber": "lower",
+   "motion": "House Second reading",
+   "yes": 91,
+   "no": 0,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/hr-dailyjnl-33.pdf#Page776"
+  },
+  {
+   "date": "2025-04-04",
+   "chamber": "upper",
+   "motion": "Senate Second reading",
+   "yes": 45,
+   "no": 0,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/sr-dailyjnl-55.pdf#Page988"
+  },
+  {
+   "date": "2025-04-15",
+   "chamber": "lower",
+   "motion": "House Second reading",
+   "yes": 91,
+   "no": 0,
+   "result": "pass",
+   "url": "https://ndlegis.gov/assembly/69-2025/regular/journals/hr-dailyjnl-62.pdf#Page1274"
+  }
+ ],
+ "signals": {
+  "days_since_action": 594,
+  "bipartisan_share": 0.111,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://ndlegis.gov/assembly/69-2025/regular/documents/25-0908-04000.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ND/bill/HB1429/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "ny-2025-a-04991",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A04991",
+ "title": "Prohibits the use of an algorithmic device by a landlord for the purpose of determining the amount of rent to charge a residential tenant; declares that such use is an unfair or deceptive trade practice.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-10",
+  "last_action": "2026-01-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to housing",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Rodneyse Bichotte Hermelyn",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-042"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 336,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A04991&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A04991",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A04991/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

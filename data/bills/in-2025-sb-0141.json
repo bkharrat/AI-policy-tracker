@@ -1,0 +1,171 @@
+{
+ "id": "in-2025-sb-0141",
+ "jurisdiction": {
+  "code": "IN",
+  "name": "Indiana",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB0141",
+ "title": "Eyewitness identification procedures.",
+ "summary": {
+  "text": "Eyewitness identification procedures. Establishes a procedure to be used by a law enforcement agency in conducting a lineup or in person witness identification.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-21"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-28"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-08",
+  "last_action": "2025-05-01",
+  "enacted": "2025-05-01",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Law 127",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Elizabeth Brown",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-015"
+  },
+  {
+   "name": "Susan Glick",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-013"
+  },
+  {
+   "name": "Mike Bohacek",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-008"
+  },
+  {
+   "name": "Rodney Pol",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Eric Koch",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-044"
+  },
+  {
+   "name": "Brett Clark",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-024"
+  },
+  {
+   "name": "Lonnie Randolph",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Gregory Steuerwald",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Wendy McNamara",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-076"
+  },
+  {
+   "name": "Mitch Gore",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-089"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-20",
+   "chamber": "upper",
+   "motion": "Senate - Third reading",
+   "yes": 49,
+   "no": 0,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0141/rollcalls/SB0141.176_S.pdf"
+  },
+  {
+   "date": "2025-03-27",
+   "chamber": "lower",
+   "motion": "House - Third reading",
+   "yes": 92,
+   "no": 0,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0141/rollcalls/SB0141.319_H.pdf"
+  },
+  {
+   "date": "2025-04-16",
+   "chamber": "upper",
+   "motion": "Senate - Senate concurred with House amendments",
+   "yes": 35,
+   "no": 1,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0141/rollcalls/SB0141.452_S.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 587,
+  "bipartisan_share": 0.3,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0141/SB0141.05.ENRH.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IN/bill/SB0141/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

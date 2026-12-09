@@ -1,0 +1,151 @@
+{
+ "id": "la-2026-hb-784",
+ "jurisdiction": {
+  "code": "LA",
+  "name": "Louisiana",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB784",
+ "title": "Provides relative to sex offender registration and notification requirements",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "employment",
+  "sexual-deepfakes",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-27"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-25"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-06-01"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-06-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-27",
+  "last_action": "2026-06-09",
+  "enacted": "2026-06-09",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date: See Act.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Vincent Cox",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-085"
+  },
+  {
+   "name": "Kellee Dickerson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-064"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-25",
+   "chamber": "lower",
+   "motion": "House Vote on HB 784 FINAL PASSAGE (#105)",
+   "yes": 102,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1454163"
+  },
+  {
+   "date": "2026-05-18",
+   "chamber": "upper",
+   "motion": "Senate Vote on HB 784 FINAL PASSAGE (#928)",
+   "yes": 34,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1473648"
+  },
+  {
+   "date": "2026-05-26",
+   "chamber": "lower",
+   "motion": "House Vote on HB 784 REJECT SENATE AMENDMENTS (#1472)",
+   "yes": 97,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1476612"
+  },
+  {
+   "date": "2026-05-26",
+   "chamber": "lower",
+   "motion": "House Vote on HB 784 REJECT SENATE AMENDMENTS (#1472)",
+   "yes": 98,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1477084"
+  },
+  {
+   "date": "2026-06-01",
+   "chamber": "lower",
+   "motion": "House Vote on HB 784 ADOPT CONFERENCE REPORT (#1840)",
+   "yes": 98,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479682"
+  },
+  {
+   "date": "2026-06-01",
+   "chamber": "upper",
+   "motion": "Senate Vote on HB 784 ADOPT (#1639)",
+   "yes": 35,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1479803"
+  }
+ ],
+ "signals": {
+  "days_since_action": 183,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1481468",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/LA/bill/HB784/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

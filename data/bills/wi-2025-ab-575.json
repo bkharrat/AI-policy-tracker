@@ -1,0 +1,129 @@
+{
+ "id": "wi-2025-ab-575",
+ "jurisdiction": {
+  "code": "WI",
+  "name": "Wisconsin",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB575",
+ "title": "Prohibiting state agencies and local governmental units from using facial recognition technology or data generated from it.",
+ "summary": {
+  "text": "An Act to create 995.80 of the statutes; Relating to: prohibiting state agencies and local governmental units from using facial recognition technology or data generated from it.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "government-use",
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-10-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-10-24"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-10-24",
+  "last_action": "2026-03-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Failed to pass pursuant to Senate Joint Resolution 1",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Ryan Clancy",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-019"
+  },
+  {
+   "name": "Angelito Tenorio",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-014"
+  },
+  {
+   "name": "Supreme Omokunde",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-017"
+  },
+  {
+   "name": "Angelina Cruz",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-062"
+  },
+  {
+   "name": "Francesca Hong",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-076"
+  },
+  {
+   "name": "Darrin Madison",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-010"
+  },
+  {
+   "name": "Christian Phelps",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-093"
+  },
+  {
+   "name": "Lisa Subeck",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-079"
+  },
+  {
+   "name": "Christopher Larson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-007"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 261,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/AB575.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-23"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WI/bill/AB575/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

@@ -1,0 +1,118 @@
+{
+ "id": "nj-2026-s-451",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "S451",
+ "title": "Establishes \"Forbidding the Algorithmic Inflation of Rent (FAIR) Act.\"",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-06-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Substituted by A3497 (ACS/1R)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Brian Stack",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-033"
+  },
+  {
+   "name": "Teresa Ruiz",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-029"
+  },
+  {
+   "name": "Angela Mcknight",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Raj Mukherji",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-032"
+  },
+  {
+   "name": "Benjie Wimberly",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-035"
+  },
+  {
+   "name": "Joseph Cryan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "John McKeon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-05",
+   "chamber": "upper",
+   "motion": "Senate Community and Urban Affairs Committee: Reported with Amendments",
+   "yes": 3,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S451"
+  }
+ ],
+ "signals": {
+  "days_since_action": 162,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.11
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/S0500/451_R2.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S451/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

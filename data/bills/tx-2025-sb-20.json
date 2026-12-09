@@ -1,0 +1,232 @@
+{
+ "id": "tx-2025-sb-20",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "SB20",
+ "title": "Relating to the creation of the criminal offense of possession, promotion, or production of certain obscene visual material appearing to depict a child.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-26"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-12"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-26"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-24",
+  "last_action": "2025-06-20",
+  "enacted": "2025-06-20",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective on 9/1/25",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Peter Flores",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-024"
+  },
+  {
+   "name": "Brent Hagenbuch",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-030"
+  },
+  {
+   "name": "Juan Hinojosa",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-020"
+  },
+  {
+   "name": "Joan Huffman",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-017"
+  },
+  {
+   "name": "Phil King",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-010"
+  },
+  {
+   "name": "Tan Parker",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-012"
+  },
+  {
+   "name": "Carol Alvarado",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-006"
+  },
+  {
+   "name": "Brian Birdwell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "Charles Creighton",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Bob Hall",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Kelly Hancock",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Bryan Hughes",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "Lois Kolkhorst",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "Jose Menendez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-026"
+  },
+  {
+   "name": "Mayes Middleton",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Charles Schwertner",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Kevin Sparks",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Giovanni Capriglione",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-098"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-12",
+   "chamber": "upper",
+   "motion": "Three day rule suspended",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ03-12-F.PDF#page=11"
+  },
+  {
+   "date": "2025-03-12",
+   "chamber": "upper",
+   "motion": "Read 3rd time",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ03-12-F.PDF#page=11"
+  },
+  {
+   "date": "2025-05-21",
+   "chamber": "lower",
+   "motion": "Amended RV#3165",
+   "yes": 142,
+   "no": 0,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=SB20&RcdVtNo=3165&Ch=H&Dt=05/21/2025"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "lower",
+   "motion": "Laid out as postponed business RV#3236",
+   "yes": 139,
+   "no": 0,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=SB20&RcdVtNo=3236&Ch=H&Dt=05/22/2025"
+  },
+  {
+   "date": "2025-05-26",
+   "chamber": "upper",
+   "motion": "Senate concurs in House amendment(s)",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://journals.senate.texas.gov/sjrnl/89r/pdf/89RSJ05-26-F.PDF#page=4"
+  }
+ ],
+ "signals": {
+  "days_since_action": 537,
+  "bipartisan_share": 0.167,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00020F.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/SB20/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

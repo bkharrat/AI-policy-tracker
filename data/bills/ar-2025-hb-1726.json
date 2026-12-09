@@ -1,0 +1,120 @@
+{
+ "id": "ar-2025-hb-1726",
+ "jurisdiction": {
+  "code": "AR",
+  "name": "Arkansas",
+  "level": "state"
+ },
+ "session": "95th General Assembly (2025 Regular)",
+ "identifier": "HB1726",
+ "title": "To Create The Arkansas Kids Online Safety Act.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "disclosure-labeling",
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-10"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-17"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-10",
+  "last_action": "2025-05-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Senate Committee at Sine Die adjournment.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Zack Gramlich",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-050"
+  },
+  {
+   "name": "Justin Boyd",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-027"
+  },
+  {
+   "name": "Andrew Collins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-073"
+  },
+  {
+   "name": "Joy Springer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-076"
+  },
+  {
+   "name": "Clarke Tucker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-17",
+   "chamber": "lower",
+   "motion": "Third Reading",
+   "yes": 92,
+   "no": 2,
+   "result": "pass",
+   "url": "https://arkleg.state.ar.us/Bills/Votes?id=HB1726&rcs=587&chamber=House&ddBienniumSession=2025%2F2025R"
+  }
+ ],
+ "signals": {
+  "days_since_action": 583,
+  "bipartisan_share": 0.4,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2025R%2FPublic%2FHB1726.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-05-05"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AR/bill/HB1726/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

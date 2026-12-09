@@ -1,0 +1,139 @@
+{
+ "id": "nm-2025-hb-20",
+ "jurisdiction": {
+  "code": "NM",
+  "name": "New Mexico",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB20",
+ "title": "Technology & Innovation Division",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "employment",
+  "government-use",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-10"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-03"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-22"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-10",
+  "last_action": "2025-04-09",
+  "enacted": "2025-04-09",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor - Chapter 133 - Apr. 9",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Meredith Dixon",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Rebecca Dow",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Doreen Gallegos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Joy Garratt",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-029"
+  },
+  {
+   "name": "Joshua Hernandez",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Cristina Parajon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Nathan Small",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-03",
+   "chamber": "lower",
+   "motion": "House Final Passage",
+   "yes": 54,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.nmlegis.gov/Sessions/25%20Regular/votes/HB0020HVOTE.pdf"
+  },
+  {
+   "date": "2025-03-21",
+   "chamber": "upper",
+   "motion": "Senate Final Passage",
+   "yes": 32,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.nmlegis.gov/Sessions/25%20Regular/votes/HB0020SVOTE.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 609,
+  "bipartisan_share": 0.286,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.nmlegis.gov/Sessions/25%20Regular/final/HB0020.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NM/bill/HB20/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

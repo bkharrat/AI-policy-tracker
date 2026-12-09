@@ -1,0 +1,177 @@
+{
+ "id": "va-2026-hb-1489",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1489",
+ "title": "Hospitals; reports of threats or acts of violence against health care providers.",
+ "summary": {
+  "text": "Hospitals; reports of threats or acts of violence against health care providers; expansion of reporting requirements. Expands the reporting requirements for incidents of workplace violence in hospitals with an emergency department by requiring additional descriptors of incidents, requiring hospitals to report collected data to additional parties, and directing the Department of Health to publish a report containing an annual summary of such data. The bill directs the Board of Health to promulgate regulations implementing the provisions of the bill by January 1, 2027, and directs the Department of Health to publish its first report by December 31, 2027.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "employment",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-09"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-23",
+  "last_action": "2026-04-06",
+  "enacted": "2026-04-06",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Acts of Assembly Chapter text (CHAP0320)",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Kathy Tran",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-018"
+  },
+  {
+   "name": "Nicole Cole",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Karen Keys-Gamarra",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Destiny LeVere Bolling",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-080"
+  },
+  {
+   "name": "Virgil Thornton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-086"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-05",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends reporting (9-Y 0-N)",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB1489/20261/H24002V2611898"
+  },
+  {
+   "date": "2026-02-10",
+   "chamber": "lower",
+   "motion": "Reported from Health and Human Services (22-Y 0-N)",
+   "yes": 22,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB1489/20261/H24V2612443"
+  },
+  {
+   "date": "2026-02-16",
+   "chamber": "lower",
+   "motion": "Read third time and passed House (96-Y 0-N 0-A)",
+   "yes": 96,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB1489/20261/26110260"
+  },
+  {
+   "date": "2026-02-16",
+   "chamber": "lower",
+   "motion": "Passed House (97-Y 0-N 0-A)",
+   "yes": 97,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB1489/20261/26110286"
+  },
+  {
+   "date": "2026-02-26",
+   "chamber": "upper",
+   "motion": "Reported from Education and Health (15-Y 0-N)",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB1489/20261/S4V2165"
+  },
+  {
+   "date": "2026-02-27",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed Block Vote (on 2nd reading) (37-Y 0-N 0-A)",
+   "yes": 37,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB1489/20261/SV749"
+  },
+  {
+   "date": "2026-03-02",
+   "chamber": "upper",
+   "motion": "Passed Senate (40-Y 0-N 0-A)",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB1489/20261/SV758"
+  }
+ ],
+ "signals": {
+  "days_since_action": 247,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB1489/text/CHAP0320",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB1489/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

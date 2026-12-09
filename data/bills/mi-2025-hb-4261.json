@@ -1,0 +1,338 @@
+{
+ "id": "mi-2025-hb-4261",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "HB4261",
+ "title": "State management: funds; public safety and violence prevention fund; create. Amends title & sec. 2 of 2000 PA 489 (MCL 12.252) & adds secs. 11a & 11b. TIE BAR WITH: HB 4260'25",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "facial-recognition",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-18",
+  "last_action": "2025-04-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred To Committee On Appropriations",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Alabas Farhat",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-003"
+  },
+  {
+   "name": "Stephanie Young",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Angela Witwer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-076"
+  },
+  {
+   "name": "Jason Hoskins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Mike McFall",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Matt Koleszar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Joey Andrews",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Tonya Myers Phillips",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Donavan McKinney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Samantha Steckloff",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-019"
+  },
+  {
+   "name": "Veronica Paiz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Mai Xiong",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Morgan Foreman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Jennifer Conlin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-048"
+  },
+  {
+   "name": "Matt Longjohn",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Natalie Price",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Denise Mentzer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Reggie Miller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Rylee Linting",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Steve Frisbie",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Alicia St. Germaine",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-062"
+  },
+  {
+   "name": "Jason Morgan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Helena Scott",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  },
+  {
+   "name": "Peter Herzberg",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Tullio Liberati",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Penelope Tsernoglou",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-075"
+  },
+  {
+   "name": "Cynthia Neeley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Jimmie Wilson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Will Snyder",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-087"
+  },
+  {
+   "name": "Amos O'Neal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-094"
+  },
+  {
+   "name": "Jasper Martus",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-069"
+  },
+  {
+   "name": "Joseph Tate",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-009"
+  },
+  {
+   "name": "Carol Glanville",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-084"
+  },
+  {
+   "name": "Erin Byrnes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Regina Weiss",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-005"
+  },
+  {
+   "name": "Mike Mueller",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-072"
+  },
+  {
+   "name": "Jaime Greene",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-065"
+  },
+  {
+   "name": "Bill Schuette",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Douglas Wozniak",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-059"
+  },
+  {
+   "name": "William Bruck",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Angela Rigas",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-079"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-22",
+   "chamber": "lower",
+   "motion": "House Third Reading: Given Immediate Effect Roll Call #60",
+   "yes": 104,
+   "no": 4,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2025-HJ-04-22-037.htm"
+  },
+  {
+   "date": "2025-04-17",
+   "chamber": "lower",
+   "motion": "Reported With Recommendation With Substitute H-1",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2025-HJ-04-17-036.htm"
+  }
+ ],
+ "signals": {
+  "days_since_action": 589,
+  "bipartisan_share": 0.22,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/billengrossed/House/htm/2025-HEBH-4261.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/HB4261/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

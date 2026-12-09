@@ -1,0 +1,79 @@
+{
+ "id": "ny-2025-a-08788",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A08788",
+ "title": "Enacts the \"facial recognition technology study act\" to study privacy concerns and potential regulatory approaches to the development of facial recognition technology.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "facial-recognition",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-06-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-06-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-06-05",
+  "last_action": "2026-01-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to governmental operations",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Clyde Vanel",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-033"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 336,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A08788&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A08788",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A08788/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

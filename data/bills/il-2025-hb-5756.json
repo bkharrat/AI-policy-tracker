@@ -1,0 +1,103 @@
+{
+ "id": "il-2025-hb-5756",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB5756",
+ "title": "ALGORITHMIC PRICING DISCLOSURE",
+ "summary": {
+  "text": "Creates the Algorithmic Pricing Transparency Act. Provides that any person or entity that sells or offers to sell goods or services through an online platform to consumers in the State shall provide a clear and conspicuous disclosure if the baseline price for a specific consumer is personalized and generated using surveillance pricing. Provides that a consumer may opt out of surveillance pricing and a covered entity shall provide the consumer with a non-personalized baseline price for the goods or services. Prohibits a covered entity from using specified personal information to generate algorithmic pricing. Provides that price changes that are the result of specified allowable conduct are not prohibited under the Act. Exempts insurers and providers of financial services from the requirements of the Act. Provides that a violation of the Act is an unlawful practice under the Consumer Fraud and Deceptive Business Practices Act. Preempts home rule. Amends the Consumer Fraud and Deceptive Business Practices Act to make a conforming change. Restricts private rights of action to enforce the Algorithmic Pricing Transparency Act. Effective January 1, 2028.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "insurance",
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-27",
+  "last_action": "2026-05-15",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Added Chief Co-Sponsor Rep. Kam Buckner",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Maura Hirschauer",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-049"
+  },
+  {
+   "name": "Kambium Buckner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Rita Mayfield",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Eva Dina Delgado",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "Jay Hoffman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-113"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 208,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=210679&DocName=10400HB5756&DocNum=5756&DocTypeID=HB&LegID=168356&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB5756/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

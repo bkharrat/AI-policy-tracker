@@ -1,0 +1,195 @@
+{
+ "id": "hi-2026-hb-2458",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB2458",
+ "title": "Relating To Surveillance Pricing.",
+ "summary": {
+  "text": "Requires the Office of Consumer Protection of the Department of Commerce and Consumer Affairs to conduct a study to determine the extent to which companies operating in the State deploy surveillance pricing practices. Requires a report to the Legislature. Appropriates funds. Effective 1/1/2077. (SD1)",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-27",
+  "last_action": "2026-03-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Re-Referred to LBT, CPN/WAM.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Tina Grandinetti",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Terez Amato",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Della au Belatti",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-026"
+  },
+  {
+   "name": "Greggor Ilagan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-004"
+  },
+  {
+   "name": "Kim Iwamoto",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-025"
+  },
+  {
+   "name": "Sue Keohokapu-Lee Loy",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-002"
+  },
+  {
+   "name": "Matthias Kusch",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-001"
+  },
+  {
+   "name": "Trish La Chica",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-037"
+  },
+  {
+   "name": "Mike Lee",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-050"
+  },
+  {
+   "name": "Nicole Lowen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-007"
+  },
+  {
+   "name": "Lisa Marten",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-051"
+  },
+  {
+   "name": "Ikaika Olds",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-023"
+  },
+  {
+   "name": "Amy Perruso",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Mahina Poepoe",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Sean Quinlan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-047"
+  },
+  {
+   "name": "Adrian Tam",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-024"
+  },
+  {
+   "name": "David Tarnas",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-008"
+  },
+  {
+   "name": "Shirley Ann Templo",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-030"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-23",
+   "chamber": "upper",
+   "motion": "Senate Labor and Technology: Passed, With Amendments",
+   "yes": 3,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2458&year=2026"
+  }
+ ],
+ "signals": {
+  "days_since_action": 254,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2458_SD1_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/HB2458/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

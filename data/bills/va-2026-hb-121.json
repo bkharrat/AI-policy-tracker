@@ -1,0 +1,78 @@
+{
+ "id": "va-2026-hb-121",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB121",
+ "title": "Surveillance pricing; prohibited, civil penalties.",
+ "summary": {
+  "text": "Surveillance pricing; prohibited; civil penalties. Prohibits the use of surveillance pricing in connection with a consumer transaction. The bill defines \"surveillance pricing\" as the selling or offering for sale of a good or service at a customized price for a specific consumer or group of consumers that is based, in whole or in part, on personal data that is collected through electronic surveillance technology, regardless of whether the seller collected or purchased the personal data. The bill provides that a violation of its provisions constitutes a prohibited practice under the Virginia Consumer Protection Act.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-02"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-02",
+  "last_action": "2026-02-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Continued to next session in Labor and Commerce (Voice Vote)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Karen Keys-Gamarra",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-007"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 302,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB121/text/HB121",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB121/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

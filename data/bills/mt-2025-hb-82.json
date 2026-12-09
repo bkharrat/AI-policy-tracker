@@ -1,0 +1,172 @@
+{
+ "id": "mt-2025-hb-82",
+ "jurisdiction": {
+  "code": "MT",
+  "name": "Montana",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB82",
+ "title": "Generally revise laws related to crimes against children",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "employment",
+  "sexual-deepfakes",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-12-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2024-12-20"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-21"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-09-11",
+  "last_action": "2025-04-07",
+  "enacted": "2025-04-07",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chapter Number Assigned",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Kathy Love",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-085"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-13",
+   "chamber": "lower",
+   "motion": "(H) Judiciary--Do Pass As Amended",
+   "yes": 20,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0232?open_tab=status#16835"
+  },
+  {
+   "date": "2025-01-15",
+   "chamber": "lower",
+   "motion": "(H) 2nd Reading Passed",
+   "yes": 100,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0232?open_tab=status#17967"
+  },
+  {
+   "date": "2025-01-21",
+   "chamber": "lower",
+   "motion": "(H) Appropriations--Do Pass",
+   "yes": 22,
+   "no": 1,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0232?open_tab=status#23850"
+  },
+  {
+   "date": "2025-01-23",
+   "chamber": "lower",
+   "motion": "(H) 3rd Reading Passed",
+   "yes": 100,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0232?open_tab=status#25653"
+  },
+  {
+   "date": "2025-02-12",
+   "chamber": "upper",
+   "motion": "(S) Judiciary--Be Concurred In As Amended",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0232?open_tab=status#35803"
+  },
+  {
+   "date": "2025-02-26",
+   "chamber": "upper",
+   "motion": "(S) Finance and Claims--Be Concurred In",
+   "yes": 22,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0232?open_tab=status#46761"
+  },
+  {
+   "date": "2025-02-27",
+   "chamber": "upper",
+   "motion": "(S) 3rd Reading Concurred",
+   "yes": 50,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0232?open_tab=status#48162"
+  },
+  {
+   "date": "2025-03-20",
+   "chamber": "lower",
+   "motion": "(H) 2nd Reading Senate Amendments Concurred",
+   "yes": 99,
+   "no": 1,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0232?open_tab=status#58585"
+  },
+  {
+   "date": "2025-03-21",
+   "chamber": "lower",
+   "motion": "(H) 3rd Reading Passed as Amended by Senate",
+   "yes": 97,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC0232?open_tab=status#59214"
+  }
+ ],
+ "signals": {
+  "days_since_action": 611,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://docs.legmt.gov/download-ticket?ticketId=c2f29552-0f50-4781-8aba-1eaa4925245f",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MT/bill/HB82/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

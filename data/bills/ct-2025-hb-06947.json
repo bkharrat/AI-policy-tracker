@@ -1,0 +1,71 @@
+{
+ "id": "ct-2025-hb-06947",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2025 General Assembly",
+ "identifier": "HB06947",
+ "title": "An Act Prohibiting Residential Rental Property Owners From Using Pricing Algorithms And Competitors' Sensitive Data To Set Rental Prices.",
+ "summary": {
+  "text": "To prohibit residential rental property owners from using pricing algorithms and competitors' sensitive data to set rental prices.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-13",
+  "last_action": "2025-02-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Hearing 02/18",
+  "chamber": "lower"
+ },
+ "sponsors": [],
+ "votes": [],
+ "signals": {
+  "days_since_action": 663,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2025/TOB/H/PDF/2025HB-06947-R00-HB.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/HB06947/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

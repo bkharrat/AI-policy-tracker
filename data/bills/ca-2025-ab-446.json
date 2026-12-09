@@ -1,0 +1,145 @@
+{
+ "id": "ca-2025-ab-446",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB446",
+ "title": "Surveillance pricing.",
+ "summary": {
+  "text": "An act to add Part 5.6 (commencing with Section 7200) to Division 4 of the Civil Code, relating to consumer protection.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-06",
+  "last_action": "2025-09-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Ordered to inactive file at the request of Senator McNerney.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Chris Ward",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-078"
+  },
+  {
+   "name": "Liz Ortega",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Lori Wilson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-18",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Judiciary]",
+   "yes": 10,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB446"
+  },
+  {
+   "date": "2025-05-06",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 8,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB446"
+  },
+  {
+   "date": "2025-05-12",
+   "chamber": "lower",
+   "motion": "AB 446 Ward Assembly Third Reading",
+   "yes": 47,
+   "no": 20,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB446"
+  },
+  {
+   "date": "2025-07-15",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+   "yes": 10,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB446"
+  },
+  {
+   "date": "2025-08-18",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB446"
+  },
+  {
+   "date": "2025-08-29",
+   "chamber": "upper",
+   "motion": "Do pass as amended",
+   "yes": 4,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB446"
+  }
+ ],
+ "signals": {
+  "days_since_action": 455,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB446#95AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB446/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

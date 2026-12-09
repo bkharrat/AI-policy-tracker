@@ -1,0 +1,84 @@
+{
+ "id": "ct-2025-hb-06497",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2025 General Assembly",
+ "identifier": "HB06497",
+ "title": "An Act Prohibiting Residential Rental Property Owners From Using Pricing Algorithms And Competitors' Sensitive Data To Set Rental Prices.",
+ "summary": {
+  "text": "To prohibit residential rental property owners from using pricing algorithms and competitors' sensitive data to set rental prices.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-24",
+  "last_action": "2025-01-24",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Joint Committee on Housing",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jason Rojas",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-009"
+  },
+  {
+   "name": "Rebecca Martinez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 684,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2025/TOB/H/PDF/2025HB-06497-R00-HB.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/HB06497/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

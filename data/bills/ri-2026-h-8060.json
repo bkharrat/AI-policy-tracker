@@ -1,0 +1,103 @@
+{
+ "id": "ri-2026-h-8060",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "H8060",
+ "title": "Protects individuals and businesses from those who knowingly impersonate an entity with the intent of facilitating fraud. This act would also protect individuals and businesses from digital forgery.",
+ "summary": {
+  "text": "CRIMINAL OFFENSES -- IMPERSONATION AND IDENTITY FRAUD - Protects individuals and businesses from those who knowingly impersonate an entity with the intent of facilitating fraud. This act would also protect individuals and businesses from digital forgery.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-27"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-06-04"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-06-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-27",
+  "last_action": "2026-06-23",
+  "enacted": "2026-06-23",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Joseph Solomon",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-022"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-04",
+   "chamber": "lower",
+   "motion": "Passage",
+   "yes": 65,
+   "no": 0,
+   "result": "pass",
+   "url": "https://webserver.rilegislature.gov/HVotes/votereport.asp?id=22652"
+  },
+  {
+   "date": "2026-05-26",
+   "chamber": "lower",
+   "motion": "House Committee on Judiciary: Passage of Sub A",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://status.rilegislature.gov/committee_vote_detail.aspx?id=42805"
+  }
+ ],
+ "signals": {
+  "days_since_action": 169,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.531
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText26/HouseText26/H8060A.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/H8060/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

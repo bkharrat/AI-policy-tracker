@@ -1,0 +1,82 @@
+{
+ "id": "hi-2025-sb-785",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB785",
+ "title": "Relating To Dynamic Pricing.",
+ "summary": {
+  "text": "Prohibits retailers from using dynamic pricing in the sale of food that is sold, or qualifies to be sold, as part of the federal Supplemental Nutrition Assistance Program or Special Supplemental Foods Program for Women, Infants, and Children. Establishes fines.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-17",
+  "last_action": "2025-01-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to HHS, CPN/JDC.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Karl Rhoads",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-013"
+  },
+  {
+   "name": "Stanley Chang",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 685,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2025/bills/SB785_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/SB785/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

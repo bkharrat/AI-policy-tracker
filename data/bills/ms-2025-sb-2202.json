@@ -1,0 +1,106 @@
+{
+ "id": "ms-2025-sb-2202",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB2202",
+ "title": "Images or audio altered or created by digitization; criminalize dissemination of in certain circumstances.",
+ "summary": {
+  "text": "An Act To Criminalize The Unlawful Dissemination Or Publication Of An Intimate Or Nonintimate Image Or Audio Created Or Altered By Digitization Where The Image Or Audio Is Disseminated Or Published With Intent To Cause Harm To The Emotional, Financial Or Physical Welfare Of Another Person And The Actor Knew Or Reasonably Should Have Known That The Person Depicted Did Not Consent To Such Dissemination Or Publication; To Define Terms; To Provide That The Crimes Include The Use Of Images Or Audio Created Or Altered By Digitization, Where Such Person May Reasonably Be Identified From The Image Or Audio Itself Or From Information Displayed In Connection With The Image Or Audio; To Provide Criminal Penalties; To Provide Certain Exceptions To The Crime; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-20",
+  "last_action": "2025-03-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died In Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Chris Johnson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-045"
+  },
+  {
+   "name": "David Parker",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-002"
+  },
+  {
+   "name": "Bradford Blackmon",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-06",
+   "chamber": "upper",
+   "motion": "Senate Passed",
+   "yes": 50,
+   "no": 1,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2025/pdf/votes/senate/0310015.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 645,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2025/html/SB/2200-2299/SB2202PS.htm",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-03-04"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/SB2202/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

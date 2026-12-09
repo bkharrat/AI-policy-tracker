@@ -1,0 +1,90 @@
+{
+ "id": "ct-2025-sb-01440",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2025 General Assembly",
+ "identifier": "SB01440",
+ "title": "An Act Concerning Unlawful Dissemination Of An Intimate Synthetically Created Image.",
+ "summary": {
+  "text": "To criminalize unauthorized dissemination of intimate images that are digitally altered or created through the use of artificial intelligence.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-04"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-04",
+  "last_action": "2025-04-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "File Number 740",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "William Pizzuto",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-071"
+  },
+  {
+   "name": "Christie Carpino",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Hubert Delany",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-144"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 595,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2025/TOB/S/PDF/2025SB-01440-R01-SB.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/SB01440/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

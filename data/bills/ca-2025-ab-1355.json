@@ -1,0 +1,122 @@
+{
+ "id": "ca-2025-ab-1355",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB1355",
+ "title": "Location privacy.",
+ "summary": {
+  "text": "An act to amend Sections 1798.100 and 1798.121 of, to add Section 1798.14.5 to, and to add Title 1.81.24 (commencing with Section 1798.90.75) to Part 4 of Division 3 of, the Civil Code, relating to privacy.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "health-care",
+  "insurance",
+  "facial-recognition",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-21",
+  "last_action": "2026-02-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Chris Ward",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-078"
+  },
+  {
+   "name": "Cecilia Aguiar-Curry",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-004"
+  },
+  {
+   "name": "Mark Gonzalez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Liz Ortega",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Scott Wiener",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-22",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Judiciary]",
+   "yes": 9,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1355"
+  },
+  {
+   "date": "2025-04-29",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+   "yes": 7,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB1355"
+  }
+ ],
+ "signals": {
+  "days_since_action": 310,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1355#97AMD",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-02-02"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB1355/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

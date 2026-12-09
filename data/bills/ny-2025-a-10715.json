@@ -1,0 +1,109 @@
+{
+ "id": "ny-2025-a-10715",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A10715",
+ "title": "Prohibits distribution or publishing any political communication that was produced by or includes materially deceptive media.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-27"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-27",
+  "last_action": "2026-04-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "advanced to third reading cal.432",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Clyde Vanel",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-033"
+  },
+  {
+   "name": "Latrice Walker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-055"
+  },
+  {
+   "name": "Andrew Hevesi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-31",
+   "chamber": "lower",
+   "motion": "Assembly Election Law Committee: Favorable refer to committee Codes",
+   "yes": 10,
+   "no": 5,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10715&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  },
+  {
+   "date": "2026-04-28",
+   "chamber": "lower",
+   "motion": "Assembly Codes Committee: Favorable",
+   "yes": 12,
+   "no": 6,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10715&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC2"
+  }
+ ],
+ "signals": {
+  "days_since_action": 223,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10715&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A10715",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A10715/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

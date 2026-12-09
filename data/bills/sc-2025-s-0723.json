@@ -1,0 +1,130 @@
+{
+ "id": "sc-2025-s-0723",
+ "jurisdiction": {
+  "code": "SC",
+  "name": "South Carolina",
+  "level": "state"
+ },
+ "session": "126th General Assembly",
+ "identifier": "S0723",
+ "title": "CSAM penalties",
+ "summary": {
+  "text": "Amend The South Carolina Code Of Laws By Amending Section 16-15-395, Relating To First Degree Sexual Exploitation Of A Minor Defined; Presumptions; Defenses; Penalties, So As To Increase The Minimum Penalty To Five Years' Imprisonment; By Amending Section 16-15-405, Relating To Second Degree Sexual Exploitation Of A Minor Defined; Presumptions; Defenses; Penalties, So As To Increase The Minimum Penalty To Three Years' Imprisonment; And By Amending Section 16-15-410, Relating To Third Degree Sexual Exploitation Of A Minor Defined; Penalties; Exception, So As To Establish Penalties Based On The Number Of Images Possessed, Including A Penalty Of Up To Ten Years If There Are One To Twenty-five Images, One To Ten Years If There Are Twenty-six To Two Hundred Fifty Images, And A Penalty Of Two To Ten Years If There Are More Than Two Hundred Fifty Images; And To Establish That A Person Who Is Required To Register As A Sex Offender And Violates The Provisions Of The Section, Upon Conviction, Must Serve A Minimum Of Five Years.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-10",
+  "last_action": "2026-02-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Committee on Judiciary",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Allen Blackmon",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-027"
+  },
+  {
+   "name": "Wes Climer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Carlisle Kennedy",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-023"
+  },
+  {
+   "name": "Mike Reichenbach",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Rex Rice",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Jeff Zell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-036"
+  },
+  {
+   "name": "Billy Garrett",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Overture Walker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-24",
+   "chamber": "upper",
+   "motion": "Senate: 2nd Reading",
+   "yes": 44,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.scstatehouse.gov/votehistory.php?KEY=26524"
+  }
+ ],
+ "signals": {
+  "days_since_action": 286,
+  "bipartisan_share": 0.125,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/723_20260224.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/SC/bill/S0723/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

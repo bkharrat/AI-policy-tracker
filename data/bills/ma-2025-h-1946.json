@@ -1,0 +1,81 @@
+{
+ "id": "ma-2025-h-1946",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "H1946",
+ "title": "To implement the recommendations of the special commission on facial recognition technology",
+ "summary": {
+  "text": "For legislation to implement the recommendations of the special commission on facial recognition technology. The Judiciary.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "facial-recognition",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-27",
+  "last_action": "2025-10-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Accompanied a new draft, see H4640",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Orlando Ramos",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-09-HAM"
+  },
+  {
+   "name": "David Rogers",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-24-MID"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 412,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/H1946.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/H1946/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

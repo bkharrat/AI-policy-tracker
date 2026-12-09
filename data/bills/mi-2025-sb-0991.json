@@ -1,0 +1,148 @@
+{
+ "id": "mi-2025-sb-0991",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "SB0991",
+ "title": "Trade: consumer goods and services; use of certain algorithms and protected class data to set prices; prohibit. Amends sec. 3 of 1976 PA 331 (MCL 445.903) & adds sec. 3j.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "employment",
+  "health-care",
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-05-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-20",
+  "last_action": "2026-05-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred To Committee On Economic And Community Development",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Mallory McMorrow",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-008"
+  },
+  {
+   "name": "Jeff Irwin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Stephanie Chang",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Rosemary Bayer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Samir Singh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-028"
+  },
+  {
+   "name": "Sue Shink",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Darrin Camilleri",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Dayna Polehanki",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Erika Geiss",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "John Cherry",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Veronica Klinefelt",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Jeremy Moss",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-007"
+  },
+  {
+   "name": "Kevin Hertel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-012"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 203,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/billintroduced/Senate/htm/2026-SIB-0991.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/SB0991/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

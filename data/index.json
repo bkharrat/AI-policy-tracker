@@ -1,5 +1,19 @@
 [
 {
+"id": "il-2025-hb-4248",
+"identifier": "HB4248",
+"title": "ALGORITHMIC PRICE TRANSPARENCY",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "IL",
+"last_action": "2026-11-30",
+"momentum": 0.0
+},
+{
 "id": "il-2025-sb-4234",
 "identifier": "SB4234",
 "title": "ELEC CD-AI ADVERT DISCLOSURE",
@@ -37,6 +51,23 @@
 "cleared_committee": false,
 "state": "NY",
 "last_action": "2026-10-28",
+"momentum": 0.0
+},
+{
+"id": "il-2025-hb-5151",
+"identifier": "HB5151",
+"title": "AUTO LICENSE PLATE RECOGNITION",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care",
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "IL",
+"last_action": "2026-10-15",
 "momentum": 0.0
 },
 {
@@ -99,6 +130,20 @@
 "title": "Provides that each school district, charter school, and board of cooperative educational services shall adopt and implement a written policy governing the use of humanoid robots in schools and that such policy shall prohibit the use of an artificial intelligence-enabled humanoid robot in an instructional capacity; defines terms.",
 "tier": 1,
 "topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-09-02",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-11683",
+"identifier": "A11683",
+"title": "Requires disclosure for the entire duration that a synthetic performer is featured in an audiovisual advertisement; requires materially deceptive media disclosures in video political communications to be visible for the entire duration that materially deceptive media is shown.",
+"tier": 1,
+"topics": [
+"election-deepfakes"
+],
 "stage": "dead",
 "cleared_committee": false,
 "state": "NY",
@@ -172,6 +217,20 @@
 "cleared_committee": false,
 "state": "NY",
 "last_action": "2026-07-31",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-11646",
+"identifier": "A11646",
+"title": "Provides that any person, firm, association, corporation, campaign, committee, or organization found guilty of knowingly disseminating or publishing media without the consent of the person depicted and who knew or should have known that it was materially deceptive shall forfeit to the state board of elections a sum not exceeding ten thousand dollars for each and every offense and three times the total amount spent on creating and promoting the materially deceptive media.",
+"tier": 1,
+"topics": [
+"election-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-07-29",
 "momentum": 0.0
 },
 {
@@ -387,6 +446,50 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-s-08616",
+"identifier": "S08616",
+"title": "Prohibits the use of electronic shelving labels, digital shelf display technology, and surveillance pricing in food retail establishments and drug retail establishments; provides injunctive relief and civil penalties.",
+"tier": 1,
+"topics": [
+"disclosure-labeling",
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "NY",
+"last_action": "2026-06-05",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-s-08623",
+"identifier": "S08623",
+"title": "Prohibits the use of surveillance pricing, directly or indirectly; prohibits the collection, use, retention, or sharing of data to facilitate surveillance pricing; provides exceptions; provides for enforcement by the attorney general; makes related provisions.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-06-05",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-09396",
+"identifier": "A09396",
+"title": "Prohibits the use of electronic shelving labels, digital shelf display technology, and surveillance pricing in food retail establishments and drug retail establishments; provides injunctive relief and civil penalties.",
+"tier": 1,
+"topics": [
+"disclosure-labeling",
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "NY",
+"last_action": "2026-06-05",
+"momentum": 0.0
+},
+{
 "id": "ri-2026-s-2499",
 "identifier": "S2499",
 "title": "Creates a comprehensive statutory framework to address and regulate the use of artificial intelligence in the workplace, considering the interests of employers and employees.",
@@ -406,6 +509,20 @@
 "title": "Requires certification of filings produced using generative artificial intelligence; requires the brief of an appellant to contain a disclosure of the use of generative artificial intelligence in the drafting of the brief and certification that the content therein was reviewed and verified by a human.",
 "tier": 1,
 "topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-06-05",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-11599",
+"identifier": "A11599",
+"title": "Enacts the \"fair cart act\"; establishes safeguards against deceptive algorithmic pricing practices; outlines permitted pricing practices and safe harbors; requires consumer pricing transparency; provides for compliance guidance and enforcement and educational outreach.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
 "stage": "dead",
 "cleared_committee": false,
 "state": "NY",
@@ -450,6 +567,20 @@
 ],
 "stage": "dead",
 "cleared_committee": false,
+"state": "NY",
+"last_action": "2026-06-04",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-09349",
+"identifier": "A09349",
+"title": "Prohibits the use of surveillance pricing, directly or indirectly; prohibits the collection, use, retention, or sharing of data to facilitate surveillance pricing; provides exceptions; provides for enforcement by the attorney general; makes related provisions.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": true,
 "state": "NY",
 "last_action": "2026-06-04",
 "momentum": 0.0
@@ -557,6 +688,22 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-s-01891",
+"identifier": "S01891",
+"title": "Relates to owner liability for failure of an operator to comply with street cleaning parking rules; relates to access to records prepared pursuant to street cleaning parking rules.",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"insurance"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "NY",
+"last_action": "2026-06-01",
+"momentum": 0.0
+},
+{
 "id": "ny-2025-a-06545",
 "identifier": "A06545",
 "title": "Imposes liability for damages caused by a chatbot impersonating certain licensed professionals.",
@@ -603,11 +750,37 @@
 "momentum": 0.0
 },
 {
+"id": "wi-2025-sb-1171",
+"identifier": "SB1171",
+"title": "Prohibiting retail dynamic price gouging of consumer goods and providing a penalty.",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "WI",
+"last_action": "2026-06-01",
+"momentum": 0.0
+},
+{
 "id": "il-2025-sb-0416",
 "identifier": "SB0416",
 "title": "EDUCATION-TECH",
 "tier": 1,
 "topics": [],
+"stage": "dead",
+"cleared_committee": true,
+"state": "IL",
+"last_action": "2026-05-31",
+"momentum": 0.0
+},
+{
+"id": "il-2025-sb-0415",
+"identifier": "SB0415",
+"title": "EDUCATION-TECH",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
 "stage": "dead",
 "cleared_committee": true,
 "state": "IL",
@@ -695,6 +868,22 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "IL",
+"last_action": "2026-05-26",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-s-09008",
+"identifier": "S09008",
+"title": "Enacts into law major components of legislation necessary to implement the state transportation, economic development and environmental conservation budget for the 2026-2027 state fiscal year; extends provisions of law relating to increasing certain motor vehicle transaction fees (Part A); extends the accident prevention course internet technology pilot program (Part B); establishes a demonstration program in the city of New York for the installation and operation of intelligent speed assistance devices (Part D); extends provisions of law relating to motor vehicles equipped with autonomous vehicle technology (Part E); expands the automated work zone speed enforcement program utilizing photo speed violation monitoring systems to include all New York highways (Part G); extends provisions of law relating to certain tax increment financing provisions relating to the New York transit authority and the metropolitan transportation authority (Part H); authorizes the MTA to conduct environmental reviews under SEQRA for the crosstown extension of the Second Avenue subway project in two stages (Part I); enacts the dairy promotion act; enacts provisions related to the marketing of agricultural products in New York state; repeals certain provisions relating thereto (Part J); extends the refundability of the investment tax credit for farmers (Part K); authorizes the New York state energy research and development authority to finance a portion of its research, development and demonstration, policy and planning, and Fuel NY program from an assessment on gas and electric corporations (Part M); requires gas, electric, steam and water-works corporations to provide an executive compensation disclosure; requires such corporations to return all revenues derived from their actual return on equity in excess of the authorized rate of return to ratepayers; clarifies costs not to be included in rates (Part N); authorizes the public service commission to consider and approve multi-year changes in rates or charges for utilities (Part O); establishes an energy affordability index; permits the public service commission to implant affordability monitors in certain gas or electric corporations (Part P); makes reforms to the state environmental quality review act relating to sustainable housing and sprawl prevention (Part R); increases rebates for certain vehicles purchased by municipalities (Part S); extends the effectiveness of certain provisions of law relating to the powers and duties of the dormitory authority to establish subsidiaries (Part T); authorizes the trustees of the state university of New York to lease and contract to make available certain land on the state university of New York at Farmingdale's campus (Subpart A); authorizes the trustees of the state university of New York to lease and contract to make available certain land on the state university of New York at Stony Brook's campus (Subpart B); authorizes the commissioner of transportation to transfer and convey certain state-owned real property in the town of Babylon, county of Suffolk (Subpart C); authorizes the trustees of the state university of New York to lease and contract to make available grounds and facilities on the state university of New York College of Environmental Science and Forestry to the Abby Lane Housing Corporation (Part D)(Part U); extends the authority of the New York state urban development corporation to administer the empire state economic development fund (Part V); extends the loan powers of the New York state urban development corporation (Part W); enacts the \"safe by design act\" to authorize the attorney general to promulgate rules and regulations identifying methods for reasonable and technically feasible age assurance which may consider the size, financial resources, and technical capabilities of covered platforms, the costs and effectiveness of available age determination techniques for users of such platforms, the audience of such platforms, and prevalent practices of the industry of the operator (Part Y); relates to requiring insurers to provide written explanations for premium changes in certain covered policies (Part BB); places limitations on damages resulting from motor vehicle accidents (Part EE); requires insurers to file annual reports on insurance for multi-family buildings with the superintendent of financial services (Part GG); relates to the annual consumer guide of health insurers (Subpart A); relates to ongoing treatment by an out-of-network provider during pregnancy (Subpart B); relates to accessible formulary drug lists (Subpart C); relates to utilization reviews for treatment for a chronic health condition (Subpart D) (Part HH); extends the policy period for excess profit refunds or credits to motor vehicle insurance policyholders; requires insurers to submit reports demonstrating whether the insurer realized an excess profit and completed making any credits required (Part KK); relates to the effectiveness of the New York state health insurance continuation assistance demonstration project (Part LL); enacts the \"Long Island MacArthur Airport terminal and rail integration project act\" (Part NN); extends the effectiveness of certain provisions permitting videoconferencing and remote participation in public meetings under certain circumstances (Part OO); exempts major electric generating facilities that provide emergency back-up generation for manufacturing facilities that produce semiconductors from siting requirements set forth in article 10 of the public service law (Part PP); establishes the crime of criminal interference with access to a place of religious worship (Part QQ); extend provisions of law permitting NYC, Nassau and Suffolk to retain a portion of certain fines under the Cleaner, Greener NY Act of 2013 (Part RR); enacts the accelerate solar for affordable power (ASAP) act to direct the public service commission to advance reforms to the utility interconnection process to ensure timely and cost-effective integration of new distributed energy resources (Part SS); establishes a blue ribbon commission on residential affordability through energy savings (RATES commission) to study the causes and origins of rising utility rates and to recommend actions or reforms to reduce rates; provides for the repeal of such commission upon expiration thereof (Part TT); authorizes the creation of a traffic camera violations bureau to adjudicate owner liability for failure of operator to stop for a school bus displaying a red visual signal and stop-arm (Part UU); relates to climate change; requires the plan toward achieving the statewide greenhouse gas emissions limits to be updated in 2028 and every six years thereafter; outlines factors to include when developing a regulatory program or programs (Part VV); establishes a monitor team to oversee the Wyandanch union free school district (Part WW); relates to certain retirement benefit enhancements members of tier VI (Part XX); relation to the re-amortization and valuation methods used for contributions to the New York city employees retirement system, the New York city teachers' retirement system, the police pension fund, subchapter two, the fire department pension fund, subchapter two and the board of education retirement system of such city (Part YY); relates to service retirement benefits for uniformed members of the New York city fire department pension fund (Part ZZ); provides for longevity bonuses relating to first grade firefighters and promotions from the firefighter rank (Part AAA); requires certain pension systems to submit a self-report to the superintendent of the department of financial services; requires the superintendent of the department of financial services to submit a report on such reports (Part BBB); allows a beneficiary of a member whose death occurs on or after July 1, 2026 and who would have been entitled to a service credit at the time of such member's death to elect to receive a lump sum payment equal to the pension reserve that would have been established had the member retired on the date of such member's death (Part CCC); relates to certain retirement benefit enhancements for certain state law enforcement officers (Part DDD); relates to the treatment of prior service with certain agencies by the New York city police pension fund (Part EEE); relates to the restoration of 20 year service retirement for certain New York city corrections officers and sanitation workers (Part FFF); provides for the administration of certain funds and accounts related to the 2026--2027 budget (Part GGG); adds ten additional judges to the civil court of the city of New York (Part HHH); establishes the Excelsior power program designed to reduce peak energy demand (Part III); authorizes certain work in connection with the District Galleria project in the city of White Plains (Part JJJ).",
+"tier": 2,
+"topics": [
+"employment",
+"insurance",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
 "last_action": "2026-05-26",
 "momentum": 0.0
 },
@@ -1020,6 +1209,23 @@
 "momentum": 0.0
 },
 {
+"id": "il-2025-sb-3816",
+"identifier": "SB3816",
+"title": "AUTO LICENSE PLATE RECOGNITION",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care",
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
+"last_action": "2026-05-22",
+"momentum": 0.0
+},
+{
 "id": "nh-2026-sb-657",
 "identifier": "SB657",
 "title": "Relative to the use of information technology and artificial intelligence systems by state agencies.",
@@ -1031,6 +1237,20 @@
 "cleared_committee": true,
 "state": "NH",
 "last_action": "2026-05-21",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-10464",
+"identifier": "A10464",
+"title": "Relates to improving Medicaid accountability; verifies Medicaid enrollment data; audits certain Medicaid program areas; creates managed care payment safeguards; establishes a biometric verification pilot program.",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-05-19",
 "momentum": 0.0
 },
 {
@@ -1070,6 +1290,21 @@
 "cleared_committee": false,
 "state": "MN",
 "last_action": "2026-05-16",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-04523",
+"identifier": "A04523",
+"title": "Relates to owner liability for failure of an operator to comply with street cleaning parking rules; relates to access to records prepared pursuant to street cleaning parking rules.",
+"tier": 2,
+"topics": [
+"employment",
+"insurance"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-05-15",
 "momentum": 0.0
 },
 {
@@ -1145,6 +1380,18 @@
 "momentum": 0.0
 },
 {
+"id": "mo-2026-hb-3139",
+"identifier": "HB3139",
+"title": "Establishes additional requirements for computer science courses in schools",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MO",
+"last_action": "2026-05-15",
+"momentum": 0.0
+},
+{
 "id": "mo-2026-hb-3281",
 "identifier": "HB3281",
 "title": "Establishes provisions relating to software accountability for education",
@@ -1172,6 +1419,21 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "MO",
+"last_action": "2026-05-15",
+"momentum": 0.0
+},
+{
+"id": "il-2025-hb-5756",
+"identifier": "HB5756",
+"title": "ALGORITHMIC PRICING DISCLOSURE",
+"tier": 1,
+"topics": [
+"insurance",
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
 "last_action": "2026-05-15",
 "momentum": 0.0
 },
@@ -1298,6 +1560,18 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-s-08115",
+"identifier": "S08115",
+"title": "Relates to the use of automated lending decision-making tools by banks for the purposes of making lending decisions; allows loan applicants to consent to or opt out of such use.",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": true,
+"state": "NY",
+"last_action": "2026-05-12",
+"momentum": 0.0
+},
+{
 "id": "mo-2026-hb-2388",
 "identifier": "HB2388",
 "title": "Creates the \"Clear Skies Act\" prohibiting geoengineering, cloud seeding and other atmospheric interventions, and authorizing DNR to investigate violations, and includes penalty provisions",
@@ -1306,6 +1580,30 @@
 "stage": "dead",
 "cleared_committee": true,
 "state": "MO",
+"last_action": "2026-05-12",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-s-09144",
+"identifier": "S09144",
+"title": "Imposes a moratorium on the issuance of permits for new data centers; requires the public service commission to issue an order or orders to minimize the impact of new data centers on electricity and gas rates for residential, commercial, and industrial users; clarifies that certain provisions are applicable to the Long Island power authority.",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-05-12",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-10141",
+"identifier": "A10141",
+"title": "Imposes a moratorium on the issuance of permits for new data centers; requires the public service commission to issue an order or orders to minimize the impact of new data centers on electricity and gas rates for residential, commercial, and industrial users; clarifies that certain provisions are applicable to the Long Island power authority.",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
 "last_action": "2026-05-12",
 "momentum": 0.0
 },
@@ -1413,6 +1711,20 @@
 "momentum": 0.0
 },
 {
+"id": "ri-2026-s-2266",
+"identifier": "S2266",
+"title": "Prohibits the use of algorithmic pricing by landlords to determine the amount of rent to charge a residential tenant.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "RI",
+"last_action": "2026-05-07",
+"momentum": 0.0
+},
+{
 "id": "mo-2026-sb-1747",
 "identifier": "SB1747",
 "title": "Modifies provisions relating to cybercrimes, harassment, and stalking",
@@ -1452,6 +1764,22 @@
 "cleared_committee": false,
 "state": "MO",
 "last_action": "2026-05-07",
+"momentum": 0.0
+},
+{
+"id": "co-2026-sb-071",
+"identifier": "SB071",
+"title": "Use of Surveillance Technology by Law Enforcement",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "CO",
+"last_action": "2026-05-06",
 "momentum": 0.0
 },
 {
@@ -1539,6 +1867,32 @@
 "cleared_committee": false,
 "state": "NY",
 "last_action": "2026-05-01",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-00773",
+"identifier": "A00773",
+"title": "Relates to the use of automated lending decision-making tools by banks for the purposes of making lending decisions; allows loan applicants to consent to or opt out of such use.",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": true,
+"state": "NY",
+"last_action": "2026-04-30",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-10715",
+"identifier": "A10715",
+"title": "Prohibits distribution or publishing any political communication that was produced by or includes materially deceptive media.",
+"tier": 1,
+"topics": [
+"election-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "NY",
+"last_action": "2026-04-30",
 "momentum": 0.0
 },
 {
@@ -1701,6 +2055,20 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-a-11119",
+"identifier": "A11119",
+"title": "Requires legislative members to verify attendance on legislative session days via an identification card system and facial recognition technology.",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-04-24",
+"momentum": 0.0
+},
+{
 "id": "ny-2025-a-11048",
 "identifier": "A11048",
 "title": "Relates to the use of artificial intelligence by insurers and clinical peer reviewers for utilization review; establishes additional notice requirements for adverse determinations.",
@@ -1730,6 +2098,21 @@
 "momentum": 0.0
 },
 {
+"id": "mn-2025-hf-3408",
+"identifier": "HF3408",
+"title": "Surveillance-based price setting prohibited.",
+"tier": 2,
+"topics": [
+"disclosure-labeling",
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MN",
+"last_action": "2026-04-23",
+"momentum": 0.0
+},
+{
 "id": "mn-2025-hf-3794",
 "identifier": "HF3794",
 "title": "Surveillance-based price and wage discrimination prohibited.",
@@ -1738,6 +2121,35 @@
 "employment",
 "consequential-decisions",
 "insurance"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MN",
+"last_action": "2026-04-23",
+"momentum": 0.0
+},
+{
+"id": "mn-2025-hf-3990",
+"identifier": "HF3990",
+"title": "Public safety; policy provided for public safety, correctional facilities, investigations, Department of Public Safety data, controlled substances, crime victims, orders for protection, private detective and protective agent licensure, employment disqualifications, sentence adjustments, expungement relief, domestic abuse-related crimes and data, use of chemical irritants, crimes of coercion, retail theft, identity theft, and fraud; reimbursements provided; \"battered women\" term replaced in statute where it appears; criminal penalties provided; reports required; and rulemaking required.",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "MN",
+"last_action": "2026-04-23",
+"momentum": 0.0
+},
+{
+"id": "mn-2025-hf-4454",
+"identifier": "HF4454",
+"title": "Predatory pricing prohibited.",
+"tier": 2,
+"topics": [
+"disclosure-labeling",
+"algorithmic-pricing"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -1755,6 +2167,21 @@
 "cleared_committee": false,
 "state": "MN",
 "last_action": "2026-04-23",
+"momentum": 0.0
+},
+{
+"id": "mn-2025-hf-3826",
+"identifier": "HF3826",
+"title": "Identity theft crime; definitions modified and added, attorney general and county attorneys provided with additional subpoena authority, and statutes of limitation altered for fraud-related offenses.",
+"tier": 2,
+"topics": [
+"employment",
+"insurance"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "MN",
+"last_action": "2026-04-22",
 "momentum": 0.0
 },
 {
@@ -1886,6 +2313,21 @@
 "momentum": 0.0
 },
 {
+"id": "ne-2025-lb-172",
+"identifier": "LB172",
+"title": "Prohibit conduct involving computer-generated child pornography",
+"tier": 1,
+"topics": [
+"sexual-deepfakes",
+"health-care"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NE",
+"last_action": "2026-04-17",
+"momentum": 0.0
+},
+{
 "id": "ne-2025-lb-615",
 "identifier": "LB615",
 "title": "Prohibit distributing deepfakes under the Nebraska Political Accountability and Disclosure Act",
@@ -1937,6 +2379,22 @@
 "tier": 2,
 "topics": [
 "chatbots-minors"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NE",
+"last_action": "2026-04-17",
+"momentum": 0.0
+},
+{
+"id": "ne-2025-lb-1006",
+"identifier": "LB1006",
+"title": "Adopt the Protecting Consumers and Jobs from Predatory Pricing Act",
+"tier": 2,
+"topics": [
+"disclosure-labeling",
+"insurance",
+"algorithmic-pricing"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -2015,6 +2473,20 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-s-07033",
+"identifier": "S07033",
+"title": "Enacts the preventing algorithmic pricing discrimination act; requires the disclosure of algorithmically set prices.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-04-15",
+"momentum": 0.0
+},
+{
 "id": "il-2025-hb-4411",
 "identifier": "HB4411",
 "title": "SCH CD-COMPUTER SCIENCE REQ",
@@ -2088,6 +2560,34 @@
 "momentum": 0.0
 },
 {
+"id": "hi-2026-hb-2033",
+"identifier": "HB2033",
+"title": "Relating To Transportation.",
+"tier": 2,
+"topics": [
+"employment",
+"insurance",
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "HI",
+"last_action": "2026-04-14",
+"momentum": 0.0
+},
+{
+"id": "mn-2025-sf-5090",
+"identifier": "SF5090",
+"title": "Social media platforms implementation of an interoperability interface requirement and enforcement and penalties provisions",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MN",
+"last_action": "2026-04-13",
+"momentum": 0.0
+},
+{
 "id": "hi-2026-hcr-44",
 "identifier": "HCR44",
 "title": "Urging The Department Of Education To Co-develop A Sixth To Twelfth Grade Artificial Intelligence Literacy And Usage Curriculum With Teachers.",
@@ -2122,6 +2622,20 @@
 "stage": "dead",
 "cleared_committee": true,
 "state": "MO",
+"last_action": "2026-04-09",
+"momentum": 0.0
+},
+{
+"id": "il-2025-hb-5521",
+"identifier": "HB5521",
+"title": "BIOMETRIC SURVEILLANCE ACT",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
 "last_action": "2026-04-09",
 "momentum": 0.0
 },
@@ -2219,6 +2733,20 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "MO",
+"last_action": "2026-04-07",
+"momentum": 0.0
+},
+{
+"id": "tn-2025-sb-1807",
+"identifier": "SB1807",
+"title": "AN ACT to amend Tennessee Code Annotated, Title 29; Title 45; Title 47 and Title 66, relative to algorithmic pricing.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "TN",
 "last_action": "2026-04-07",
 "momentum": 0.0
 },
@@ -2411,6 +2939,18 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-s-09700",
+"identifier": "S09700",
+"title": "Prohibits the use of an algorithmic device by a landlord for the purpose of determining the amount of rent to charge a residential tenant; declares that such use is an unfair or deceptive trade practice.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-04-02",
+"momentum": 0.0
+},
+{
 "id": "ny-2025-s-01815",
 "identifier": "S01815",
 "title": "Requires publishers of books created wholly or partially with the use of generative artificial intelligence to disclose such use of generative artificial intelligence before the completion of such sale; applies to all printed and digital books consisting of text, pictures, audio, puzzles, games or any combination thereof.",
@@ -2541,6 +3081,21 @@
 "momentum": 0.0
 },
 {
+"id": "hi-2026-hb-2458",
+"identifier": "HB2458",
+"title": "Relating To Surveillance Pricing.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "HI",
+"last_action": "2026-03-30",
+"momentum": 0.0
+},
+{
 "id": "hi-2026-hb-2597",
 "identifier": "HB2597",
 "title": "Relating To Artificial Intelligence.",
@@ -2627,6 +3182,18 @@
 "momentum": 0.0
 },
 {
+"id": "il-2025-hb-1427",
+"identifier": "HB1427",
+"title": "ALGORITHMICS PROHIBITED-RENT",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
+"last_action": "2026-03-27",
+"momentum": 0.0
+},
+{
 "id": "il-2025-hb-1860",
 "identifier": "HB1860",
 "title": "ELEC CD-DECEPTIVE MATERIAL",
@@ -2655,6 +3222,22 @@
 "momentum": 0.0
 },
 {
+"id": "il-2025-hb-3041",
+"identifier": "HB3041",
+"title": "DATA PRIVACY AND PROTECTION",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
+"last_action": "2026-03-27",
+"momentum": 0.0
+},
+{
 "id": "il-2025-hb-3303",
 "identifier": "HB3303",
 "title": "ELEC CD-DECEPTIVE MATERIAL",
@@ -2676,6 +3259,20 @@
 "topics": [
 "consequential-decisions",
 "government-use"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
+"last_action": "2026-03-27",
+"momentum": 0.0
+},
+{
+"id": "il-2025-hb-4557",
+"identifier": "HB4557",
+"title": "DIGITAL FORGERIES IN POLITICS",
+"tier": 1,
+"topics": [
+"election-deepfakes"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -2837,6 +3434,21 @@
 "momentum": 0.0
 },
 {
+"id": "il-2025-hb-5323",
+"identifier": "HB5323",
+"title": "ALGORITHMIC PRICING DISCLOSURE",
+"tier": 1,
+"topics": [
+"disclosure-labeling",
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
+"last_action": "2026-03-27",
+"momentum": 0.0
+},
+{
 "id": "ri-2026-h-8052",
 "identifier": "H8052",
 "title": "Provides a civil cause of action for individuals injured by artificial intelligence.",
@@ -2912,6 +3524,21 @@
 "momentum": 0.0
 },
 {
+"id": "mn-2025-sf-4711",
+"identifier": "SF4711",
+"title": "Predatory pricing prohibition",
+"tier": 2,
+"topics": [
+"disclosure-labeling",
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MN",
+"last_action": "2026-03-25",
+"momentum": 0.0
+},
+{
 "id": "id-2026-h-0945",
 "identifier": "H0945",
 "title": "Adds to existing law to establish provisions regarding artifical intelligence medical services.",
@@ -2923,6 +3550,20 @@
 "cleared_committee": false,
 "state": "ID",
 "last_action": "2026-03-25",
+"momentum": 0.0
+},
+{
+"id": "ri-2026-s-2428",
+"identifier": "S2428",
+"title": "Prohibits any person from employing dynamic or surveillance pricing practices in the sale of goods or services to consumers in Rhode Island.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "RI",
+"last_action": "2026-03-24",
 "momentum": 0.0
 },
 {
@@ -2938,6 +3579,20 @@
 "cleared_committee": false,
 "state": "IA",
 "last_action": "2026-03-24",
+"momentum": 0.0
+},
+{
+"id": "wi-2025-ab-33",
+"identifier": "AB33",
+"title": "Representations depicting nudity and providing a penalty.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "WI",
+"last_action": "2026-03-23",
 "momentum": 0.0
 },
 {
@@ -3009,6 +3664,21 @@
 ],
 "stage": "dead",
 "cleared_committee": true,
+"state": "WI",
+"last_action": "2026-03-23",
+"momentum": 0.0
+},
+{
+"id": "wi-2025-ab-575",
+"identifier": "AB575",
+"title": "Prohibiting state agencies and local governmental units from using facial recognition technology or data generated from it.",
+"tier": 1,
+"topics": [
+"government-use",
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
 "state": "WI",
 "last_action": "2026-03-23",
 "momentum": 0.0
@@ -3126,6 +3796,30 @@
 "momentum": 0.0
 },
 {
+"id": "mn-2025-hf-4423",
+"identifier": "HF4423",
+"title": "Social media behavioral threat assessment reporting requirement created.",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MN",
+"last_action": "2026-03-23",
+"momentum": 0.0
+},
+{
+"id": "wi-2025-ab-1186",
+"identifier": "AB1186",
+"title": "Prohibiting retail dynamic price gouging of consumer goods and providing a penalty.",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "WI",
+"last_action": "2026-03-23",
+"momentum": 0.0
+},
+{
 "id": "mn-2025-sf-4636",
 "identifier": "SF4636",
 "title": "License establishment for artificial intelligence independent verification organizations",
@@ -3134,6 +3828,18 @@
 "employment",
 "task-forces-studies"
 ],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MN",
+"last_action": "2026-03-23",
+"momentum": 0.0
+},
+{
+"id": "mn-2025-sf-4674",
+"identifier": "SF4674",
+"title": "Social media behavioral threat assessment reporting requirement establishment",
+"tier": 2,
+"topics": [],
 "stage": "dead",
 "cleared_committee": false,
 "state": "MN",
@@ -3192,6 +3898,20 @@
 "cleared_committee": true,
 "state": "HI",
 "last_action": "2026-03-20",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-s-02437",
+"identifier": "S02437",
+"title": "Requires disclosure of social media posts that are paid for by a campaign; authorizes the state board of elections to promulgate certain regulations.",
+"tier": 2,
+"topics": [
+"election-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "NY",
+"last_action": "2026-03-19",
 "momentum": 0.0
 },
 {
@@ -3308,6 +4028,20 @@
 "momentum": 0.0
 },
 {
+"id": "tn-2025-hb-1468",
+"identifier": "HB1468",
+"title": "AN ACT to amend Tennessee Code Annotated, Title 29; Title 45; Title 47 and Title 66, relative to algorithmic pricing.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "TN",
+"last_action": "2026-03-18",
+"momentum": 0.0
+},
+{
 "id": "tn-2025-hb-2463",
 "identifier": "HB2463",
 "title": "AN ACT to amend Tennessee Code Annotated, Section 39-17-1002; Section 67-6-102 and Title 68, relative to the Bring Your Own Generation (BYOG) Act.",
@@ -3318,6 +4052,20 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "TN",
+"last_action": "2026-03-18",
+"momentum": 0.0
+},
+{
+"id": "ri-2026-h-7764",
+"identifier": "H7764",
+"title": "Prohibits the use of algorithmic pricing by landlords to determine the amount of rent to charge a residential tenant.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "RI",
 "last_action": "2026-03-18",
 "momentum": 0.0
 },
@@ -3447,6 +4195,21 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-s-03699",
+"identifier": "S03699",
+"title": "Enacts the \"facial recognition technology study act\" to study privacy concerns and potential regulatory approaches to the development of facial recognition technology.",
+"tier": 1,
+"topics": [
+"facial-recognition",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "NY",
+"last_action": "2026-03-16",
+"momentum": 0.0
+},
+{
 "id": "fl-2026-s-0146",
 "identifier": "S0146",
 "title": "Use of Artificial Intelligence by State Agencies",
@@ -3548,6 +4311,20 @@
 "momentum": 0.0
 },
 {
+"id": "fl-2026-h-0875",
+"identifier": "H0875",
+"title": "Eyewitness Identification",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "FL",
+"last_action": "2026-03-13",
+"momentum": 0.0
+},
+{
 "id": "fl-2026-h-0899",
 "identifier": "H0899",
 "title": "Task Force on Artificial Intelligence in Public Postsecondary Education",
@@ -3583,6 +4360,20 @@
 "topics": [
 "employment",
 "task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "FL",
+"last_action": "2026-03-13",
+"momentum": 0.0
+},
+{
+"id": "fl-2026-s-1202",
+"identifier": "S1202",
+"title": "Eyewitness Identification",
+"tier": 2,
+"topics": [
+"facial-recognition"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -3646,6 +4437,36 @@
 "momentum": 0.0
 },
 {
+"id": "fl-2026-s-1746",
+"identifier": "S1746",
+"title": "Pricing Based on Collection of Consumer Information",
+"tier": 2,
+"topics": [
+"disclosure-labeling",
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "FL",
+"last_action": "2026-03-13",
+"momentum": 0.0
+},
+{
+"id": "fl-2026-h-1499",
+"identifier": "H1499",
+"title": "Pricing Based on Collection of Consumer Information",
+"tier": 2,
+"topics": [
+"disclosure-labeling",
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "FL",
+"last_action": "2026-03-13",
+"momentum": 0.0
+},
+{
 "id": "fl-2026-s-0480",
 "identifier": "S0480",
 "title": "Information Technology",
@@ -3687,6 +4508,21 @@
 "stage": "dead",
 "cleared_committee": true,
 "state": "WA",
+"last_action": "2026-03-12",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-05440",
+"identifier": "A05440",
+"title": "Imposes owner liability for failure of an operator to comply with traffic control indicators within the city of New York through the use of traffic control indicator cameras.",
+"tier": 2,
+"topics": [
+"employment",
+"insurance"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
 "last_action": "2026-03-12",
 "momentum": 0.0
 },
@@ -3763,6 +4599,20 @@
 "momentum": 0.0
 },
 {
+"id": "va-2026-hb-548",
+"identifier": "HB548",
+"title": "Uniform Health Care Decisions Act; civil penalty.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2026-03-11",
+"momentum": 0.0
+},
+{
 "id": "az-2026-hb-2410",
 "identifier": "HB2410",
 "title": "Artificial intelligence; privileged communications",
@@ -3820,6 +4670,20 @@
 "tier": 2,
 "topics": [
 "government-use"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "TN",
+"last_action": "2026-03-10",
+"momentum": 0.0
+},
+{
+"id": "tn-2025-sb-1998",
+"identifier": "SB1998",
+"title": "AN ACT to amend Tennessee Code Annotated, Title 47 and Title 53, relative to consumer protection.",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -4106,6 +4970,35 @@
 "momentum": 0.0
 },
 {
+"id": "id-2026-s-1374",
+"identifier": "S1374",
+"title": "Amends and adds to existing law to establish the Idaho Child Care Program.",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "ID",
+"last_action": "2026-03-09",
+"momentum": 0.0
+},
+{
+"id": "mn-2025-sf-4199",
+"identifier": "SF4199",
+"title": "Prohibit surveillance-based price setting",
+"tier": 2,
+"topics": [
+"disclosure-labeling",
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MN",
+"last_action": "2026-03-09",
+"momentum": 0.0
+},
+{
 "id": "mn-2025-sf-4280",
 "identifier": "SF4280",
 "title": "Use regulation of artificial intelligence in psychotherapy services",
@@ -4156,6 +5049,38 @@
 "employment",
 "chatbots-minors",
 "government-use"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "UT",
+"last_action": "2026-03-06",
+"momentum": 0.0
+},
+{
+"id": "ut-2026-sb-0177",
+"identifier": "SB0177",
+"title": "Product Pricing Amendments",
+"tier": 2,
+"topics": [
+"health-care",
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "UT",
+"last_action": "2026-03-06",
+"momentum": 0.0
+},
+{
+"id": "ut-2026-hb-0327",
+"identifier": "HB0327",
+"title": "License Plate Reader Amendments",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care",
+"insurance"
 ],
 "stage": "dead",
 "cleared_committee": true,
@@ -4383,6 +5308,36 @@
 "momentum": 0.0
 },
 {
+"id": "mn-2025-hf-3146",
+"identifier": "HF3146",
+"title": "Acquisition and use of facial recognition technology by government entities prohibited.",
+"tier": 1,
+"topics": [
+"government-use",
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MN",
+"last_action": "2026-03-05",
+"momentum": 0.0
+},
+{
+"id": "mn-2025-hf-3661",
+"identifier": "HF3661",
+"title": "Acquisition and use of facial recognition technology by government entities prohibited.",
+"tier": 1,
+"topics": [
+"government-use",
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MN",
+"last_action": "2026-03-05",
+"momentum": 0.0
+},
+{
 "id": "ri-2026-h-7954",
 "identifier": "H7954",
 "title": "Regulates how certain large social media platforms utilize algorithms.",
@@ -4445,6 +5400,20 @@
 "title": "AN ACT to amend Tennessee Code Annotated, Title 7 and Title 65, relative to energy.",
 "tier": 1,
 "topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "TN",
+"last_action": "2026-03-04",
+"momentum": 0.0
+},
+{
+"id": "tn-2025-hb-2052",
+"identifier": "HB2052",
+"title": "AN ACT to amend Tennessee Code Annotated, Title 47 and Title 53, relative to consumer protection.",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
+],
 "stage": "dead",
 "cleared_committee": false,
 "state": "TN",
@@ -4542,6 +5511,18 @@
 "momentum": 0.0
 },
 {
+"id": "tn-2025-sb-1990",
+"identifier": "SB1990",
+"title": "AN ACT to amend Tennessee Code Annotated, Title 47 and Title 66, relative to manipulation of rental prices.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "TN",
+"last_action": "2026-03-03",
+"momentum": 0.0
+},
+{
 "id": "ms-2026-sb-2672",
 "identifier": "SB2672",
 "title": "Mississippi Department of Information Technology Services; bring forward code sections.",
@@ -4569,6 +5550,20 @@
 "stage": "dead",
 "cleared_committee": true,
 "state": "ID",
+"last_action": "2026-03-03",
+"momentum": 0.0
+},
+{
+"id": "ri-2026-h-7849",
+"identifier": "H7849",
+"title": "Creates the surveillance pricing and online retailing act that would prohibit algorithmic price increases for online purchases.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "RI",
 "last_action": "2026-03-03",
 "momentum": 0.0
 },
@@ -4612,6 +5607,23 @@
 "cleared_committee": false,
 "state": "MN",
 "last_action": "2026-03-02",
+"momentum": 0.0
+},
+{
+"id": "wa-2025-sb-6352",
+"identifier": "SB6352",
+"title": "Concerning transportation resources.",
+"tier": 2,
+"topics": [
+"government-use",
+"health-care",
+"facial-recognition",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "WA",
+"last_action": "2026-02-27",
 "momentum": 0.0
 },
 {
@@ -4739,6 +5751,21 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "RI",
+"last_action": "2026-02-26",
+"momentum": 0.0
+},
+{
+"id": "ga-2025-hb-1439",
+"identifier": "HB1439",
+"title": "Georgia Surveillance Pricing Act; enact",
+"tier": 1,
+"topics": [
+"disclosure-labeling",
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "GA",
 "last_action": "2026-02-26",
 "momentum": 0.0
 },
@@ -5113,6 +6140,35 @@
 "momentum": 0.0
 },
 {
+"id": "va-2026-hb-435",
+"identifier": "HB435",
+"title": "Palliative Care Info. & Ed. Prog. & Palliative Care & Quality of Life Advisory Council; established.",
+"tier": 2,
+"topics": [
+"health-care",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2026-02-18",
+"momentum": 0.0
+},
+{
+"id": "va-2026-hb-531",
+"identifier": "HB531",
+"title": "Abortion; born alive infant, treatment and care, penalty.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2026-02-18",
+"momentum": 0.0
+},
+{
 "id": "ia-2025-ssb-3011",
 "identifier": "SSB3011",
 "title": "A bill for an act establishing requirements and guidelines for chatbots, making appropriations, and providing civil penalties.(See SF 2417.)",
@@ -5240,6 +6296,22 @@
 "momentum": 0.0
 },
 {
+"id": "il-2025-hb-4544",
+"identifier": "HB4544",
+"title": "ALGORITHMIC PRICING",
+"tier": 1,
+"topics": [
+"disclosure-labeling",
+"insurance",
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
+"last_action": "2026-02-18",
+"momentum": 0.0
+},
+{
 "id": "va-2026-hb-1514",
 "identifier": "HB1514",
 "title": "Employment decisions; automated decision systems, civil penalty.",
@@ -5305,6 +6377,37 @@
 "cleared_committee": false,
 "state": "SD",
 "last_action": "2026-02-17",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-s-09219",
+"identifier": "S09219",
+"title": "Relates to improving Medicaid accountability; verifies Medicaid enrollment data; audits certain Medicaid program areas; creates managed care payment safeguards; establishes a biometric verification pilot program.",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-02-17",
+"momentum": 0.0
+},
+{
+"id": "in-2026-hb-1099",
+"identifier": "HB1099",
+"title": "Foreign adversaries.",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"insurance",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "IN",
+"last_action": "2026-02-16",
 "momentum": 0.0
 },
 {
@@ -5424,6 +6527,20 @@
 "momentum": 0.0
 },
 {
+"id": "va-2026-sb-548",
+"identifier": "SB548",
+"title": "Abortion; born alive infant, treatment and care, penalty.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2026-02-12",
+"momentum": 0.0
+},
+{
 "id": "sd-2026-sb-168",
 "identifier": "SB168",
 "title": "Regulate the use of chatbots by minors.",
@@ -5448,6 +6565,20 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "MO",
+"last_action": "2026-02-12",
+"momentum": 0.0
+},
+{
+"id": "ia-2025-sf-2278",
+"identifier": "SF2278",
+"title": "A bill for an act prohibiting personalized algorithmic pricing and surveillance pricing at certain food retail establishments, and providing civil penalties.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IA",
 "last_action": "2026-02-12",
 "momentum": 0.0
 },
@@ -5495,6 +6626,20 @@
 "momentum": 0.0
 },
 {
+"id": "hi-2026-sb-2036",
+"identifier": "SB2036",
+"title": "Relating To Consumer Protection.",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "HI",
+"last_action": "2026-02-11",
+"momentum": 0.0
+},
+{
 "id": "hi-2026-hb-1968",
 "identifier": "HB1968",
 "title": "Relating To Permitting.",
@@ -5515,6 +6660,21 @@
 "tier": 1,
 "topics": [
 "consequential-decisions"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "HI",
+"last_action": "2026-02-11",
+"momentum": 0.0
+},
+{
+"id": "hi-2026-hb-2611",
+"identifier": "HB2611",
+"title": "Relating To Antitrust.",
+"tier": 2,
+"topics": [
+"algorithmic-pricing",
+"task-forces-studies"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -5577,6 +6737,35 @@
 "cleared_committee": false,
 "state": "AZ",
 "last_action": "2026-02-11",
+"momentum": 0.0
+},
+{
+"id": "va-2026-hb-121",
+"identifier": "HB121",
+"title": "Surveillance pricing; prohibited, civil penalties.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2026-02-10",
+"momentum": 0.0
+},
+{
+"id": "az-2026-sb-1815",
+"identifier": "SB1815",
+"title": "Personal data; consumers; controllers; requirements",
+"tier": 2,
+"topics": [
+"health-care",
+"insurance"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "AZ",
+"last_action": "2026-02-10",
 "momentum": 0.0
 },
 {
@@ -5720,6 +6909,24 @@
 "momentum": 0.0
 },
 {
+"id": "wa-2025-hb-2481",
+"identifier": "HB2481",
+"title": "Prohibiting surveillance-based price discrimination and surge pricing for retail goods.",
+"tier": 2,
+"topics": [
+"employment",
+"disclosure-labeling",
+"insurance",
+"algorithmic-pricing",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "WA",
+"last_action": "2026-02-07",
+"momentum": 0.0
+},
+{
 "id": "wa-2025-hb-2144",
 "identifier": "HB2144",
 "title": "Requiring notices to employees when electronic monitoring is used to assist employers conducting performance evaluations.",
@@ -5818,6 +7025,21 @@
 "momentum": 0.0
 },
 {
+"id": "il-2025-hb-4717",
+"identifier": "HB4717",
+"title": "ALGORITHMIC PRICING DISCLOSURE",
+"tier": 1,
+"topics": [
+"disclosure-labeling",
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
+"last_action": "2026-02-06",
+"momentum": 0.0
+},
+{
 "id": "il-2025-hb-4799",
 "identifier": "HB4799",
 "title": "AI SAFETY MEASURES ACT",
@@ -5828,6 +7050,20 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "IL",
+"last_action": "2026-02-06",
+"momentum": 0.0
+},
+{
+"id": "ks-2025-sb-493",
+"identifier": "SB493",
+"title": "Adding an element to the crime of sexual exploitation of a child that involves communication through electronic means and social media and providing criminal penalties therefor.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "KS",
 "last_action": "2026-02-06",
 "momentum": 0.0
 },
@@ -5906,6 +7142,18 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "MO",
+"last_action": "2026-02-05",
+"momentum": 0.0
+},
+{
+"id": "tn-2025-hb-2234",
+"identifier": "HB2234",
+"title": "AN ACT to amend Tennessee Code Annotated, Title 47 and Title 66, relative to manipulation of rental prices.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "TN",
 "last_action": "2026-02-05",
 "momentum": 0.0
 },
@@ -5991,6 +7239,35 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-s-09132",
+"identifier": "S09132",
+"title": "Prohibits the use of a wage-fixing algorithm in combination with personal or behavioral data to set or recommend wages or compensation; defines terms; establishes penalties for violations of such prohibition.",
+"tier": 2,
+"topics": [
+"employment",
+"insurance"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-02-05",
+"momentum": 0.0
+},
+{
+"id": "il-2025-sb-3564",
+"identifier": "SB3564",
+"title": "POLICE-FACIAL RECOGNITION ACT",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
+"last_action": "2026-02-05",
+"momentum": 0.0
+},
+{
 "id": "mo-2026-sb-1117",
 "identifier": "SB1117",
 "title": "Establishes provisions relating to the civil and criminal liability of disclosure of digital depictions",
@@ -6045,6 +7322,20 @@
 "momentum": 0.0
 },
 {
+"id": "va-2026-sb-585",
+"identifier": "SB585",
+"title": "Virginia Fair Housing Law, et al.; personalized algorithmic pricing disclosures, prohibitions.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2026-02-04",
+"momentum": 0.0
+},
+{
 "id": "wa-2025-hb-2599",
 "identifier": "HB2599",
 "title": "Protecting the integrity of therapy and psychotherapy services.",
@@ -6069,6 +7360,38 @@
 "stage": "dead",
 "cleared_committee": true,
 "state": "SD",
+"last_action": "2026-02-04",
+"momentum": 0.0
+},
+{
+"id": "wa-2025-sb-6312",
+"identifier": "SB6312",
+"title": "Prohibiting surveillance-based price discrimination and surge pricing for retail goods.",
+"tier": 2,
+"topics": [
+"employment",
+"disclosure-labeling",
+"insurance",
+"algorithmic-pricing",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "WA",
+"last_action": "2026-02-04",
+"momentum": 0.0
+},
+{
+"id": "vt-2025-h-0875",
+"identifier": "H0875",
+"title": "An act relating to the possession and promotion of child sexual abuse materials to include computer-generated images",
+"tier": 1,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VT",
 "last_action": "2026-02-04",
 "momentum": 0.0
 },
@@ -6117,6 +7440,20 @@
 "momentum": 0.0
 },
 {
+"id": "ms-2026-sb-2075",
+"identifier": "SB2075",
+"title": "Images or audio altered or created by digitization; criminalize dissemination of in certain circumstances.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MS",
+"last_action": "2026-02-03",
+"momentum": 0.0
+},
+{
 "id": "ms-2026-hb-544",
 "identifier": "HB544",
 "title": "State institutions of higher learning; create grant program to assist with endowments to recruit and employ certain professors.",
@@ -6143,6 +7480,20 @@
 "momentum": 0.0
 },
 {
+"id": "va-2026-hb-1252",
+"identifier": "HB1252",
+"title": "Virginia Residential Landlord and Tenant Act; algorithmic pricing device use by certain landlords.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2026-02-03",
+"momentum": 0.0
+},
+{
 "id": "ok-2026-sb-1785",
 "identifier": "SB1785",
 "title": "State government; creating the Citizen's Bill of Rights. Emergency.",
@@ -6165,6 +7516,18 @@
 "topics": [
 "health-care"
 ],
+"stage": "dead",
+"cleared_committee": false,
+"state": "OK",
+"last_action": "2026-02-03",
+"momentum": 0.0
+},
+{
+"id": "ok-2026-sb-1861",
+"identifier": "SB1861",
+"title": "Railroads; providing for incorporation of certain systems at certain railroad crossings. Effective date.",
+"tier": 2,
+"topics": [],
 "stage": "dead",
 "cleared_committee": false,
 "state": "OK",
@@ -6635,6 +7998,20 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-a-10118",
+"identifier": "A10118",
+"title": "Enacts the \"food delivery worker safety and fair algorithms act\" to prohibit food delivery platforms from utilizing or deploying any algorithmic management system that requires or incentivizes delivery workers to complete deliveries within a fixed or rigid time window that cannot reasonably be met while complying with all applicable traffic laws and safety regulations; penalizes, deactivates, suspends, deprioritizes, or otherwise limits a delivery worker's access to work opportunities for failure to meet delivery time estimates that do not account for traffic patterns, traffic congestion, weather conditions, restaurant delays, or lawful compliance with traffic signals, signage, and rules of the road; directly or indirectly incentivizes speeding, unsafe operation of a vehicle or bicycle, or disregard of traffic control devices, signage, or pedestrian right-of-way; and reduces pay, tips, bonuses, or access to incentives based on a delivery worker's refusal or inability to engage in unsafe or unlawful conduct.",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-02-02",
+"momentum": 0.0
+},
+{
 "id": "wa-2025-hb-2503",
 "identifier": "HB2503",
 "title": "Regulating artificial intelligence training data.",
@@ -6746,6 +8123,20 @@
 "momentum": 0.0
 },
 {
+"id": "hi-2026-hb-2136",
+"identifier": "HB2136",
+"title": "Relating To Consumer Protection.",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "HI",
+"last_action": "2026-01-30",
+"momentum": 0.0
+},
+{
 "id": "hi-2026-hb-2211",
 "identifier": "HB2211",
 "title": "Relating To Technology Enablement.",
@@ -6783,6 +8174,36 @@
 "cleared_committee": false,
 "state": "NY",
 "last_action": "2026-01-30",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-s-09089",
+"identifier": "S09089",
+"title": "Enacts the \"food delivery worker safety and fair algorithms act\" to prohibit food delivery platforms from utilizing or deploying any algorithmic management system that requires or incentivizes delivery workers to complete deliveries within a fixed or rigid time window that cannot reasonably be met while complying with all applicable traffic laws and safety regulations; penalizes, deactivates, suspends, deprioritizes, or otherwise limits a delivery worker's access to work opportunities for failure to meet delivery time estimates that do not account for traffic patterns, traffic congestion, weather conditions, restaurant delays, or lawful compliance with traffic signals, signage, and rules of the road; directly or indirectly incentivizes speeding, unsafe operation of a vehicle or bicycle, or disregard of traffic control devices, signage, or pedestrian right-of-way; and reduces pay, tips, bonuses, or access to incentives based on a delivery worker's refusal or inability to engage in unsafe or unlawful conduct.",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-01-30",
+"momentum": 0.0
+},
+{
+"id": "vt-2025-h-0812",
+"identifier": "H0812",
+"title": "An act relating to data loyalty",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VT",
+"last_action": "2026-01-29",
 "momentum": 0.0
 },
 {
@@ -7133,6 +8554,21 @@
 "momentum": 0.0
 },
 {
+"id": "va-2026-sb-500",
+"identifier": "SB500",
+"title": "Health insurance; prior authorization for health care services.",
+"tier": 2,
+"topics": [
+"health-care",
+"insurance"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2026-01-26",
+"momentum": 0.0
+},
+{
 "id": "hi-2026-hb-1787",
 "identifier": "HB1787",
 "title": "Relating To Health Care.",
@@ -7241,6 +8677,20 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "IN",
+"last_action": "2026-01-22",
+"momentum": 0.0
+},
+{
+"id": "hi-2026-sb-2049",
+"identifier": "SB2049",
+"title": "Relating To Law Enforcement.",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "HI",
 "last_action": "2026-01-22",
 "momentum": 0.0
 },
@@ -7378,6 +8828,34 @@
 "momentum": 0.0
 },
 {
+"id": "az-2026-hb-2490",
+"identifier": "HB2490",
+"title": "Rental price fixing; algorithmic pricing",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "AZ",
+"last_action": "2026-01-21",
+"momentum": 0.0
+},
+{
+"id": "az-2026-hb-2489",
+"identifier": "HB2489",
+"title": "Difference in pricing; prohibition; penalty",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "AZ",
+"last_action": "2026-01-21",
+"momentum": 0.0
+},
+{
 "id": "ia-2025-ssb-3039",
 "identifier": "SSB3039",
 "title": "A bill for an act relating to the use of synthetic media in campaign materials, and making penalties applicable.",
@@ -7447,6 +8925,21 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-a-09638",
+"identifier": "A09638",
+"title": "Prohibits the use of a wage-fixing algorithm in combination with personal or behavioral data to set or recommend wages or compensation; defines terms; establishes penalties for violations of such prohibition.",
+"tier": 2,
+"topics": [
+"employment",
+"insurance"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-01-21",
+"momentum": 0.0
+},
+{
 "id": "ny-2025-a-09654",
 "identifier": "A09654",
 "title": "Enacts the New York Artificial Intelligence Civil Rights Act establishing protections for individual rights with respect to computational algorithms; establishes protections against the use of algorithms involved in consequential decisions, such as those that impact people's rights, civil liberties, and livelihoods, including employment, banking, health care, the criminal justice system, public accommodations, and government services; prohibits developers and deployers from offering, licensing, or using covered algorithms that discriminate based on protected characteristics or that cause a disparate impact; requires developers and deployers of covered algorithms to complete independently audited pre-deployment evaluations and post-deployment impact assessments to identify, evaluate, and mitigate any potential biased use or discriminatory outcomes; requires developers and deployers to mitigate any harms identified by the pre-deployment evaluations and impact assessments and ensure that any covered algorithm performs reasonably well and is consistent with its publicly-advertised purpose; increases transparency around the use of covered algorithms in consequential decisions, including providing individuals a right to appeal an algorithmic decision to a human decision-maker; provides remedies for violations.",
@@ -7460,6 +8953,32 @@
 "cleared_committee": false,
 "state": "NY",
 "last_action": "2026-01-21",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-09601",
+"identifier": "A09601",
+"title": "Prohibits the use of automated systems to make employment decisions unless there is a meaningful human review of the output of such automated system prior to the final employment decision; requires employers that use an automated system in the hiring process to notify applicants of the use of such system; provides that an applicant who has received an adverse employment decision may request a human-conducted review of such decision.",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-01-21",
+"momentum": 0.0
+},
+{
+"id": "ky-2026-hb-318",
+"identifier": "HB318",
+"title": "AN ACT relating to property rights in name, voice, and likeness.",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "KY",
+"last_action": "2026-01-20",
 "momentum": 0.0
 },
 {
@@ -7507,6 +9026,20 @@
 "tier": 1,
 "topics": [
 "disclosure-labeling"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "WV",
+"last_action": "2026-01-19",
+"momentum": 0.0
+},
+{
+"id": "wv-2026-sb-498",
+"identifier": "SB498",
+"title": "Relating to pornography access for minors",
+"tier": 2,
+"topics": [
+"facial-recognition"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -7585,6 +9118,22 @@
 "momentum": 0.0
 },
 {
+"id": "il-2025-hb-4199",
+"identifier": "HB4199",
+"title": "TEMP/NONCOMPLY DRIVERS LICENSE",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
+"last_action": "2026-01-14",
+"momentum": 0.0
+},
+{
 "id": "il-2025-hb-4228",
 "identifier": "HB4228",
 "title": "RESTORES PRE-P.A. 101-652",
@@ -7596,6 +9145,18 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "IL",
+"last_action": "2026-01-14",
+"momentum": 0.0
+},
+{
+"id": "ky-2026-hb-201",
+"identifier": "HB201",
+"title": "AN ACT relating to the use of algorithmic devices in setting the amount of rent to be charged to a residential tenant.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "KY",
 "last_action": "2026-01-14",
 "momentum": 0.0
 },
@@ -7955,6 +9516,20 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-a-01447",
+"identifier": "A01447",
+"title": "Prohibits the use of facial recognition and biometric information as the sole factor in determining the existence of probable cause to place in custody or arrest an individual.",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-01-07",
+"momentum": 0.0
+},
+{
 "id": "ny-2025-a-01342",
 "identifier": "A01342",
 "title": "Requires the collection of oaths of responsible use from users of certain generative or surveillance advanced artificial intelligence systems by the operators of such systems, and transmission of such oaths to the attorney general.",
@@ -8150,6 +9725,20 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-a-03929",
+"identifier": "A03929",
+"title": "Requires disclosure of social media posts that are paid for by a campaign; authorizes the state board of elections to promulgate certain regulations.",
+"tier": 2,
+"topics": [
+"election-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "NY",
+"last_action": "2026-01-07",
+"momentum": 0.0
+},
+{
 "id": "ny-2025-a-03914",
 "identifier": "A03914",
 "title": "Establishes criteria for the use of automated employment decision tools; provides for enforcement for violations of such criteria.",
@@ -8171,6 +9760,18 @@
 "topics": [
 "health-care"
 ],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-01-07",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-03924",
+"identifier": "A03924",
+"title": "Relates to privacy rights involving digitization; provides that such right of privacy and action for injunction and damages shall include a portrait, picture, likeness or voice created or altered by digitization.",
+"tier": 2,
+"topics": [],
 "stage": "dead",
 "cleared_committee": false,
 "state": "NY",
@@ -8225,6 +9826,18 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-a-04991",
+"identifier": "A04991",
+"title": "Prohibits the use of an algorithmic device by a landlord for the purpose of determining the amount of rent to charge a residential tenant; declares that such use is an unfair or deceptive trade practice.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-01-07",
+"momentum": 0.0
+},
+{
 "id": "ny-2025-a-04947",
 "identifier": "A04947",
 "title": "Enacts the NY privacy act to require companies to disclose their methods of de-identifying personal information, to place special safeguards around data sharing and to allow consumers to obtain the names of all entities with whom their information is shared.",
@@ -8268,6 +9881,21 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-a-05827",
+"identifier": "A05827",
+"title": "Establishes consumers' foundational data privacy rights; creates oversight mechanisms; establishes enforcement mechanisms; establishes the privacy and security victims relief fund.",
+"tier": 2,
+"topics": [
+"employment",
+"government-use"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-01-07",
+"momentum": 0.0
+},
+{
 "id": "ny-2025-a-06180",
 "identifier": "A06180",
 "title": "Excludes a production using artificial intelligence or autonomous vehicles in a manner which results in the displacement of employees whose salaries are qualified expenses from the definition of qualified film for the purposes of the empire state film production credit.",
@@ -8302,6 +9930,20 @@
 "tier": 1,
 "topics": [
 "sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-01-07",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-06363",
+"identifier": "A06363",
+"title": "Prohibits the use of a facial recognition system by a landlord on any residential premises.",
+"tier": 1,
+"topics": [
+"facial-recognition"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -8359,6 +10001,20 @@
 ],
 "stage": "dead",
 "cleared_committee": false,
+"state": "NY",
+"last_action": "2026-01-07",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-06765",
+"identifier": "A06765",
+"title": "Enacts the preventing algorithmic pricing discrimination act; requires the disclosure of algorithmically set prices.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": true,
 "state": "NY",
 "last_action": "2026-01-07",
 "momentum": 0.0
@@ -8581,12 +10237,41 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-s-08223",
+"identifier": "S08223",
+"title": "Prohibits the use of a facial recognition system by a landlord on any residential premises.",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-01-07",
+"momentum": 0.0
+},
+{
 "id": "ny-2025-s-08331",
 "identifier": "S08331",
 "title": "Enacts the \"New York artificial intelligence transparency for journalism act\"; requires developers of generative artificial intelligence systems or services to post certain information on the developer's website regarding video, audio, text and data from a covered publication used to train the generative artificial intelligence system or service; allows journalism providers to bring an action for damages or injunctive relief against developers.",
 "tier": 1,
 "topics": [
 "disclosure-labeling"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-01-07",
+"momentum": 0.0
+},
+{
+"id": "ny-2025-a-08788",
+"identifier": "A08788",
+"title": "Enacts the \"facial recognition technology study act\" to study privacy concerns and potential regulatory approaches to the development of facial recognition technology.",
+"tier": 1,
+"topics": [
+"facial-recognition",
+"task-forces-studies"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -8741,6 +10426,21 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-s-08665",
+"identifier": "S08665",
+"title": "Imposes owner liability for failure of an operator to comply with traffic control indicators within the city of New York through the use of traffic control indicator cameras.",
+"tier": 2,
+"topics": [
+"employment",
+"insurance"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2026-01-07",
+"momentum": 0.0
+},
+{
 "id": "ny-2025-s-08721",
 "identifier": "S08721",
 "title": "Creates penalties for likenesses altered or created by artificial intelligence being used for commercial gain; establishes a private right of action for the unlawful dissemination of still or video images generated by artificial intelligence.",
@@ -8781,6 +10481,34 @@
 "cleared_committee": false,
 "state": "VT",
 "last_action": "2026-01-06",
+"momentum": 0.0
+},
+{
+"id": "in-2026-hb-1182",
+"identifier": "HB1182",
+"title": "Digital sexual image abuse.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IN",
+"last_action": "2026-01-05",
+"momentum": 0.0
+},
+{
+"id": "in-2026-hb-1183",
+"identifier": "HB1183",
+"title": "Digital sexual image abuse.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IN",
+"last_action": "2026-01-05",
 "momentum": 0.0
 },
 {
@@ -8825,6 +10553,18 @@
 "momentum": 0.0
 },
 {
+"id": "hi-2026-sb-785",
+"identifier": "SB785",
+"title": "Relating To Dynamic Pricing.",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "HI",
+"last_action": "2025-12-08",
+"momentum": 0.0
+},
+{
 "id": "hi-2026-hb-726",
 "identifier": "HB726",
 "title": "Relating To A Statewide Data And Artificial Intelligence Governance And Decision Intelligence Center.",
@@ -8848,6 +10588,18 @@
 ],
 "stage": "dead",
 "cleared_committee": true,
+"state": "HI",
+"last_action": "2025-12-08",
+"momentum": 0.0
+},
+{
+"id": "hi-2026-hb-465",
+"identifier": "HB465",
+"title": "Relating To Dynamic Pricing.",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
 "state": "HI",
 "last_action": "2025-12-08",
 "momentum": 0.0
@@ -9123,11 +10875,39 @@
 "momentum": 0.0
 },
 {
+"id": "or-2025-sb-414",
+"identifier": "SB414",
+"title": "Relating to the unlawful dissemination of intimate images; declaring an emergency.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "OR",
+"last_action": "2025-06-27",
+"momentum": 0.0
+},
+{
 "id": "or-2025-hb-2230",
 "identifier": "HB2230",
 "title": "Relating to explicit digital forgeries.",
 "tier": 1,
 "topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "OR",
+"last_action": "2025-06-27",
+"momentum": 0.0
+},
+{
+"id": "or-2025-sb-626",
+"identifier": "SB626",
+"title": "Relating to encouraging child sexual abuse; declaring an emergency.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
 "stage": "dead",
 "cleared_committee": false,
 "state": "OR",
@@ -9159,6 +10939,20 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "OR",
+"last_action": "2025-06-27",
+"momentum": 0.0
+},
+{
+"id": "nj-2024-a-5892",
+"identifier": "A5892",
+"title": "Requires DEP to conduct study of short and long term effects of water use by large-scale data centers.",
+"tier": 2,
+"topics": [
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NJ",
 "last_action": "2025-06-27",
 "momentum": 0.0
 },
@@ -9445,6 +11239,18 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-a-01417",
+"identifier": "A01417",
+"title": "Prohibits a person or entity from knowingly or with reckless disregard facilitate an agreement between or among two or more residential rental property owners or managers to not compete with respect to residential rental dwelling units, including by operating or licensing a software, data analytics service, or algorithmic device that performs a coordinating function on behalf of or between and among such residential rental property owners or managers.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": true,
+"state": "NY",
+"last_action": "2025-06-10",
+"momentum": 0.0
+},
+{
 "id": "ri-2025-s-0013",
 "identifier": "S0013",
 "title": "Promotes transparency and accountability in the use of artificial intelligence by health insurers to manage coverage and claims.",
@@ -9471,6 +11277,21 @@
 "cleared_committee": false,
 "state": "ME",
 "last_action": "2025-06-09",
+"momentum": 0.0
+},
+{
+"id": "nv-2025-sb-174",
+"identifier": "SB174",
+"title": "Revises provisions relating to pupils with disabilities. (BDR 34-53)",
+"tier": 2,
+"topics": [
+"employment",
+"government-use"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "NV",
+"last_action": "2025-06-03",
 "momentum": 0.0
 },
 {
@@ -9667,6 +11488,18 @@
 "momentum": 0.0
 },
 {
+"id": "me-2025-ld-1597",
+"identifier": "LD1597",
+"title": "An Act to Prohibit the Use of Dynamic Pricing for Certain Consumer Goods",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "ME",
+"last_action": "2025-05-21",
+"momentum": 0.0
+},
+{
 "id": "mt-2025-hb-556",
 "identifier": "HB556",
 "title": "Generally revise usage of artificial intelligence in certain health insurance",
@@ -9765,6 +11598,18 @@
 "momentum": 0.0
 },
 {
+"id": "mo-2025-hb-1576",
+"identifier": "HB1576",
+"title": "Establishes additional requirements for computer science courses in schools",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MO",
+"last_action": "2025-05-15",
+"momentum": 0.0
+},
+{
 "id": "tx-2025-hb-5118",
 "identifier": "HB5118",
 "title": "Relating to a study on employer and state agency use of automated employment decision tools in assessing an applicant's suitability for a position.",
@@ -9817,6 +11662,20 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "ME",
+"last_action": "2025-05-13",
+"momentum": 0.0
+},
+{
+"id": "tx-2025-hb-4437",
+"identifier": "HB4437",
+"title": "Relating to a requirement that the Department of Information Resources implement and develop a system and database to authenticate and track certain digital content.",
+"tier": 2,
+"topics": [
+"disclosure-labeling"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "TX",
 "last_action": "2025-05-13",
 "momentum": 0.0
 },
@@ -9981,6 +11840,22 @@
 "momentum": 0.0
 },
 {
+"id": "ar-2025-hb-1726",
+"identifier": "HB1726",
+"title": "To Create The Arkansas Kids Online Safety Act.",
+"tier": 2,
+"topics": [
+"disclosure-labeling",
+"health-care",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "AR",
+"last_action": "2025-05-05",
+"momentum": 0.0
+},
+{
 "id": "ar-2025-hb-1823",
 "identifier": "HB1823",
 "title": "To Establish The Disrupt Explicit Forged Images And Nonconsensual Edits Act Of 2025; And To Clarify The Rights For An Individual Affected By Nonconsensual Activities Involving Intimate Digital Forgeries.",
@@ -10000,6 +11875,21 @@
 "title": "Requires AG to study use of artificial intelligence for certain law enforcement purposes and issue report.",
 "tier": 1,
 "topics": [
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2025-05-05",
+"momentum": 0.0
+},
+{
+"id": "nj-2024-a-5616",
+"identifier": "A5616",
+"title": "Requires AG to study law enforcement use of facial recognition technology and issue report with recommendations for Statewide policy.",
+"tier": 1,
+"topics": [
+"facial-recognition",
 "task-forces-studies"
 ],
 "stage": "dead",
@@ -10035,6 +11925,20 @@
 "cleared_committee": true,
 "state": "TX",
 "last_action": "2025-04-30",
+"momentum": 0.0
+},
+{
+"id": "fl-2025-s-1084",
+"identifier": "S1084",
+"title": "Sexual Cyberharassment",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "FL",
+"last_action": "2025-04-29",
 "momentum": 0.0
 },
 {
@@ -10132,6 +12036,34 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "FL",
+"last_action": "2025-04-23",
+"momentum": 0.0
+},
+{
+"id": "ct-2025-sb-01440",
+"identifier": "SB01440",
+"title": "An Act Concerning Unlawful Dissemination Of An Intimate Synthetically Created Image.",
+"tier": 1,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "CT",
+"last_action": "2025-04-23",
+"momentum": 0.0
+},
+{
+"id": "ct-2025-hb-07209",
+"identifier": "HB07209",
+"title": "An Act Concerning Legal Proceedings Involving Housing Matters And The Impermissible Use Of Pricing Algorithms And Competitors' Sensitive Data To Set Rental Prices.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "CT",
 "last_action": "2025-04-23",
 "momentum": 0.0
 },
@@ -10331,6 +12263,20 @@
 ],
 "stage": "dead",
 "cleared_committee": true,
+"state": "IL",
+"last_action": "2025-04-11",
+"momentum": 0.0
+},
+{
+"id": "il-2025-sb-1239",
+"identifier": "SB1239",
+"title": "SCH CD-STUDENT BIOMETRIC INFO",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
 "state": "IL",
 "last_action": "2025-04-11",
 "momentum": 0.0
@@ -10554,6 +12500,22 @@
 "tier": 1,
 "topics": [
 "election-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "MD",
+"last_action": "2025-04-07",
+"momentum": 0.0
+},
+{
+"id": "md-2025-sb-427",
+"identifier": "SB427",
+"title": "Economic Development - Delivering Economic Competitiveness and Advancing Development Efforts (DECADE) Act",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"task-forces-studies"
 ],
 "stage": "dead",
 "cleared_committee": true,
@@ -10885,6 +12847,21 @@
 "momentum": 0.0
 },
 {
+"id": "md-2025-sb-977",
+"identifier": "SB977",
+"title": "Enforcement of Federal Immigration Law - Restrictions on Access to Information (Maryland Data Privacy Act)",
+"tier": 2,
+"topics": [
+"employment",
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "MD",
+"last_action": "2025-03-26",
+"momentum": 0.0
+},
+{
 "id": "tx-2025-hb-3755",
 "identifier": "HB3755",
 "title": "Relating to biometric identifiers used in the performance of artificial intelligence.",
@@ -10979,6 +12956,36 @@
 "cleared_committee": false,
 "state": "ID",
 "last_action": "2025-03-25",
+"momentum": 0.0
+},
+{
+"id": "mn-2025-sf-1242",
+"identifier": "SF1242",
+"title": "Facial Recognition Technology Warrant Act of 2025",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MN",
+"last_action": "2025-03-24",
+"momentum": 0.0
+},
+{
+"id": "il-2025-hb-0031",
+"identifier": "HB0031",
+"title": "OMA-AUTOMATED REQUEST",
+"tier": 2,
+"topics": [
+"employment",
+"health-care",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
+"last_action": "2025-03-21",
 "momentum": 0.0
 },
 {
@@ -11197,6 +13204,18 @@
 "momentum": 0.0
 },
 {
+"id": "tx-2025-hb-2491",
+"identifier": "HB2491",
+"title": "Relating to the use of certain algorithmic devices in the determination of residential rental prices.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "TX",
+"last_action": "2025-03-17",
+"momentum": 0.0
+},
+{
 "id": "tx-2025-hb-2551",
 "identifier": "HB2551",
 "title": "Relating to sexually explicit visual material.",
@@ -11290,6 +13309,22 @@
 "cleared_committee": false,
 "state": "ID",
 "last_action": "2025-03-12",
+"momentum": 0.0
+},
+{
+"id": "ar-2025-hb-1083",
+"identifier": "HB1083",
+"title": "To Create The Arkansas Kids Online Safety Act.",
+"tier": 2,
+"topics": [
+"disclosure-labeling",
+"health-care",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "AR",
+"last_action": "2025-03-11",
 "momentum": 0.0
 },
 {
@@ -11537,6 +13572,34 @@
 "momentum": 0.0
 },
 {
+"id": "ms-2025-sb-2202",
+"identifier": "SB2202",
+"title": "Images or audio altered or created by digitization; criminalize dissemination of in certain circumstances.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "MS",
+"last_action": "2025-03-04",
+"momentum": 0.0
+},
+{
+"id": "ms-2025-sb-2309",
+"identifier": "SB2309",
+"title": "Child grooming and morphed images; criminalize and amend provisions related to.",
+"tier": 1,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "MS",
+"last_action": "2025-03-04",
+"momentum": 0.0
+},
+{
 "id": "ms-2025-sb-2535",
 "identifier": "SB2535",
 "title": "MS Future Innovators Act; enact to require high-school computer science or CTE with embedded computer science course.",
@@ -11649,6 +13712,20 @@
 "momentum": 0.0
 },
 {
+"id": "wv-2025-sb-633",
+"identifier": "SB633",
+"title": "Protecting Kids from Porn Act",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "WV",
+"last_action": "2025-02-28",
+"momentum": 0.0
+},
+{
 "id": "mo-2025-sb-509",
 "identifier": "SB509",
 "title": "Creates new provisions relating to the use of artificial intelligence in elections",
@@ -11742,6 +13819,20 @@
 "tier": 1,
 "topics": [
 "consequential-decisions"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VT",
+"last_action": "2025-02-26",
+"momentum": 0.0
+},
+{
+"id": "vt-2025-h-0371",
+"identifier": "H0371",
+"title": "An act relating to the use of dynamic pricing by retail establishments",
+"tier": 2,
+"topics": [
+"disclosure-labeling"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -12159,6 +14250,34 @@
 "momentum": 0.0
 },
 {
+"id": "ct-2025-hb-06947",
+"identifier": "HB06947",
+"title": "An Act Prohibiting Residential Rental Property Owners From Using Pricing Algorithms And Competitors' Sensitive Data To Set Rental Prices.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "CT",
+"last_action": "2025-02-14",
+"momentum": 0.0
+},
+{
+"id": "az-2025-hb-2847",
+"identifier": "HB2847",
+"title": "Rental price fixing; algorithmic pricing",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "AZ",
+"last_action": "2025-02-13",
+"momentum": 0.0
+},
+{
 "id": "ga-2025-sb-167",
 "identifier": "SB167",
 "title": "Commerce and Trade; private entities that employ certain AI systems to guard against discrimination caused by such systems; provide",
@@ -12169,6 +14288,32 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "GA",
+"last_action": "2025-02-13",
+"momentum": 0.0
+},
+{
+"id": "mn-2025-hf-560",
+"identifier": "HF560",
+"title": "Use of facial recognition technology as part of the driver's license and Minnesota identification card application process required.",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MN",
+"last_action": "2025-02-13",
+"momentum": 0.0
+},
+{
+"id": "vt-2025-h-0217",
+"identifier": "H0217",
+"title": "An act relating to prohibiting geoengineering",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VT",
 "last_action": "2025-02-13",
 "momentum": 0.0
 },
@@ -12339,6 +14484,20 @@
 "momentum": 0.0
 },
 {
+"id": "id-2025-h-0203",
+"identifier": "H0203",
+"title": "Amends and adds to existing law to provide for monopsonies and to establish provisions regarding the prohibition of pricing algorithms.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "ID",
+"last_action": "2025-02-11",
+"momentum": 0.0
+},
+{
 "id": "ny-2025-s-00823",
 "identifier": "S00823",
 "title": "Defines \"model management group\"; provides for the registration process for model management groups; provides for exemption from registration requirements for model management companies and groups.",
@@ -12395,6 +14554,20 @@
 "momentum": 0.0
 },
 {
+"id": "md-2025-hb-1431",
+"identifier": "HB1431",
+"title": "State and Local Agencies - Enforcement of Federal Immigration Law - Restrictions on Access to Information (Maryland Data Privacy Act)",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MD",
+"last_action": "2025-02-10",
+"momentum": 0.0
+},
+{
 "id": "id-2025-s-1067",
 "identifier": "S1067",
 "title": "Adds to existing law to establish limitations on regulation of artificial intelligence.",
@@ -12447,6 +14620,20 @@
 "momentum": 0.0
 },
 {
+"id": "md-2025-hb-498",
+"identifier": "HB498",
+"title": "Economic Development - Delivering Economic Competitiveness and Advancing Development Efforts (DECADE) Act",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MD",
+"last_action": "2025-02-07",
+"momentum": 0.0
+},
+{
 "id": "md-2025-hb-981",
 "identifier": "HB981",
 "title": "State Department of Education and Department of Information Technology - Evaluation on Artificial Intelligence in Public Schools",
@@ -12455,6 +14642,18 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "MD",
+"last_action": "2025-02-07",
+"momentum": 0.0
+},
+{
+"id": "ky-2025-hb-358",
+"identifier": "HB358",
+"title": "AN ACT relating to the use of algorithmic devices in setting the amount of rent to be charged to a residential tenant.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "KY",
 "last_action": "2025-02-07",
 "momentum": 0.0
 },
@@ -12573,6 +14772,33 @@
 "momentum": 0.0
 },
 {
+"id": "va-2025-hb-1870",
+"identifier": "HB1870",
+"title": "Virginia Residential Landlord and Tenant Act; algorithmic device services or products prohibited; civil penalty.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2025-02-05",
+"momentum": 0.0
+},
+{
+"id": "va-2025-hb-2047",
+"identifier": "HB2047",
+"title": "Virginia Residential Landlord and Tenant Act; algorithmic pricing devices, report.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2025-02-05",
+"momentum": 0.0
+},
+{
 "id": "va-2025-hb-2433",
 "identifier": "HB2433",
 "title": "Law-enforcement agencies; use of certain technologies and interrogation practices.",
@@ -12581,6 +14807,48 @@
 "employment",
 "government-use",
 "task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2025-02-05",
+"momentum": 0.0
+},
+{
+"id": "va-2025-hb-2183",
+"identifier": "HB2183",
+"title": "Abortion; born alive infant, treatment and care, penalty.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2025-02-05",
+"momentum": 0.0
+},
+{
+"id": "va-2025-hb-2398",
+"identifier": "HB2398",
+"title": "Abortion; born alive infant, treatment and care, penalty.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2025-02-05",
+"momentum": 0.0
+},
+{
+"id": "va-2025-hb-2535",
+"identifier": "HB2535",
+"title": "Uniform Health Care Decisions Act; created, repeals most provisions of Health Care Decisions Act.",
+"tier": 2,
+"topics": [
+"health-care"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -12632,6 +14900,20 @@
 "momentum": 0.0
 },
 {
+"id": "va-2025-hb-1818",
+"identifier": "HB1818",
+"title": "School Safety Firearm Detection Software Pilot Program; established.",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "dead",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2025-02-04",
+"momentum": 0.0
+},
+{
 "id": "va-2025-hb-2121",
 "identifier": "HB2121",
 "title": "Digital Content Authenticity and Transparency Act; established, civil penalty.",
@@ -12680,6 +14962,20 @@
 "employment",
 "disclosure-labeling",
 "task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2025-02-04",
+"momentum": 0.0
+},
+{
+"id": "va-2025-hb-2288",
+"identifier": "HB2288",
+"title": "Unlawful dissemination of intimate images of another; creates a tiered system of penalties.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -12751,6 +15047,20 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "OK",
+"last_action": "2025-02-04",
+"momentum": 0.0
+},
+{
+"id": "va-2025-hb-2654",
+"identifier": "HB2654",
+"title": "Unlawful dissemination of intimate images of another; creates a tiered system of penalties.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
 "last_action": "2025-02-04",
 "momentum": 0.0
 },
@@ -12991,6 +15301,18 @@
 "momentum": 0.0
 },
 {
+"id": "md-2025-sb-609",
+"identifier": "SB609",
+"title": "Residential Leases - Use of Algorithmic Device by Landlord to Determine Rent - Prohibition",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MD",
+"last_action": "2025-01-30",
+"momentum": 0.0
+},
+{
 "id": "co-2025-sb-022",
 "identifier": "SB022",
 "title": "Applying Artificial Intelligence to Fight Wildfire",
@@ -13001,6 +15323,30 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "CO",
+"last_action": "2025-01-29",
+"momentum": 0.0
+},
+{
+"id": "va-2025-sb-1400",
+"identifier": "SB1400",
+"title": "Va. Residential Landlord & Tenant Act; algorithmic device services or products prohibited.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2025-01-29",
+"momentum": 0.0
+},
+{
+"id": "md-2025-hb-817",
+"identifier": "HB817",
+"title": "Residential Leases - Use of Algorithmic Device by Landlord to Determine Rent - Prohibition",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "MD",
 "last_action": "2025-01-29",
 "momentum": 0.0
 },
@@ -13114,6 +15460,37 @@
 "momentum": 0.0
 },
 {
+"id": "ct-2025-hb-06497",
+"identifier": "HB06497",
+"title": "An Act Prohibiting Residential Rental Property Owners From Using Pricing Algorithms And Competitors' Sensitive Data To Set Rental Prices.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "CT",
+"last_action": "2025-01-24",
+"momentum": 0.0
+},
+{
+"id": "il-2025-sb-1252",
+"identifier": "SB1252",
+"title": "STANDARD ID-DOCUMENTATION",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care",
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "IL",
+"last_action": "2025-01-24",
+"momentum": 0.0
+},
+{
 "id": "nj-2024-a-4888",
 "identifier": "A4888",
 "title": "Establishes AI and Labor Market Study Commission to analyze impact of artificial intelligence on labor market.",
@@ -13138,6 +15515,18 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "NJ",
+"last_action": "2025-01-23",
+"momentum": 0.0
+},
+{
+"id": "hi-2025-sb-785",
+"identifier": "SB785",
+"title": "Relating To Dynamic Pricing.",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "HI",
 "last_action": "2025-01-23",
 "momentum": 0.0
 },
@@ -13192,6 +15581,18 @@
 "momentum": 0.0
 },
 {
+"id": "ny-2025-s-02697",
+"identifier": "S02697",
+"title": "Prohibits the use of an algorithmic device by a landlord for the purpose of determining the amount of rent to charge a residential tenant; declares that such use is an unfair or deceptive trade practice.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NY",
+"last_action": "2025-01-22",
+"momentum": 0.0
+},
+{
 "id": "nd-2025-hb-1320",
 "identifier": "HB1320",
 "title": "Prohibiting deepfake videos and images; and to provide a penalty.",
@@ -13229,6 +15630,30 @@
 "stage": "dead",
 "cleared_committee": false,
 "state": "HI",
+"last_action": "2025-01-21",
+"momentum": 0.0
+},
+{
+"id": "hi-2025-hb-465",
+"identifier": "HB465",
+"title": "Relating To Dynamic Pricing.",
+"tier": 2,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "HI",
+"last_action": "2025-01-21",
+"momentum": 0.0
+},
+{
+"id": "ct-2025-hb-05599",
+"identifier": "HB05599",
+"title": "An Act Prohibiting The Creation And Dissemination Of Synthetic Intimate Images And Simulated Child Pornography.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "CT",
 "last_action": "2025-01-21",
 "momentum": 0.0
 },
@@ -13451,6 +15876,18 @@
 "momentum": 0.0
 },
 {
+"id": "ct-2025-sb-00208",
+"identifier": "SB00208",
+"title": "An Act Prohibiting The Unauthorized Dissemination Of Synthetic Intimate Images Of Another Person.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "CT",
+"last_action": "2025-01-08",
+"momentum": 0.0
+},
+{
 "id": "ct-2025-hb-05045",
 "identifier": "HB05045",
 "title": "An Act Concerning Unlawful Dissemination Of Intimate Images That Are Digitally Altered Or Created Through The Use Of Artificial Intelligence.",
@@ -13492,6 +15929,20 @@
 "cleared_committee": false,
 "state": "NJ",
 "last_action": "2024-12-09",
+"momentum": 0.0
+},
+{
+"id": "va-2025-sb-579",
+"identifier": "SB579",
+"title": "Nursing homes and certified nursing facilities; professional liability insurance.",
+"tier": 2,
+"topics": [
+"insurance"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2024-11-19",
 "momentum": 0.0
 },
 {
@@ -13548,6 +15999,24 @@
 "cleared_committee": true,
 "state": "VA",
 "last_action": "2024-11-19",
+"momentum": 0.0
+},
+{
+"id": "va-2025-hb-886",
+"identifier": "HB886",
+"title": "Certified nursing facilities; administrative sanctions, facilities subject to minimum standards.",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care",
+"insurance",
+"task-forces-studies"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2024-11-18",
 "momentum": 0.0
 },
 {
@@ -13637,6 +16106,20 @@
 "momentum": 0.0
 },
 {
+"id": "nj-2024-s-3823",
+"identifier": "S3823",
+"title": "Creates separate crime for items depicting sexual exploitation or abuse of children; concerns computer generated or manipulated sexually explicit images.",
+"tier": 1,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2024-10-24",
+"momentum": 0.0
+},
+{
 "id": "nj-2024-a-4936",
 "identifier": "A4936",
 "title": "Requires school districts to provide instruction on artificial intelligence; requires Secretary of Higher Education to develop artificial intelligence model curricula.",
@@ -13648,6 +16131,18 @@
 "cleared_committee": false,
 "state": "NJ",
 "last_action": "2024-10-21",
+"momentum": 0.0
+},
+{
+"id": "nj-2024-a-4916",
+"identifier": "A4916",
+"title": "Prohibits use and sale of algorithmic devices for setting rent price or occupancy of residential dwelling units.",
+"tier": 1,
+"topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2024-10-17",
 "momentum": 0.0
 },
 {
@@ -13721,6 +16216,20 @@
 "momentum": 0.0
 },
 {
+"id": "nj-2024-a-1494",
+"identifier": "A1494",
+"title": "Prohibits use of biometric surveillance system by business entity under certain circumstances.",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2024-06-03",
+"momentum": 0.0
+},
+{
 "id": "nj-2024-s-3357",
 "identifier": "S3357",
 "title": "Establishes NJ Artificial Intelligence Advisory Council.",
@@ -13740,6 +16249,20 @@
 "title": "Establishes Deepfake Technology Unit in DLPS; appropriates $2 million.",
 "tier": 1,
 "topics": [],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2024-05-20",
+"momentum": 0.0
+},
+{
+"id": "nj-2024-s-3298",
+"identifier": "S3298",
+"title": "Requires collection of data by health insurers regarding health insurance claims and decisions made using automated utilization management systems.",
+"tier": 2,
+"topics": [
+"insurance"
+],
 "stage": "dead",
 "cleared_committee": false,
 "state": "NJ",
@@ -13830,6 +16353,20 @@
 "momentum": 0.0
 },
 {
+"id": "nj-2024-s-3182",
+"identifier": "S3182",
+"title": "Prohibits use of biometric surveillance system by business entity under certain circumstances.",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2024-05-09",
+"momentum": 0.0
+},
+{
 "id": "nj-2024-s-3015",
 "identifier": "S3015",
 "title": "Regulates use of artificial intelligence enabled video interview in hiring process.",
@@ -13870,6 +16407,20 @@
 "cleared_committee": false,
 "state": "NJ",
 "last_action": "2024-03-04",
+"momentum": 0.0
+},
+{
+"id": "nj-2024-a-3858",
+"identifier": "A3858",
+"title": "Requires collection of data by health insurers regarding health insurance claims and decisions made using automated utilization management systems.",
+"tier": 2,
+"topics": [
+"insurance"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2024-02-27",
 "momentum": 0.0
 },
 {
@@ -13948,6 +16499,20 @@
 "consequential-decisions",
 "government-use",
 "health-care"
+],
+"stage": "dead",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2024-01-09",
+"momentum": 0.0
+},
+{
+"id": "nj-2024-s-968",
+"identifier": "S968",
+"title": "Prohibits use of facial recognition technology on consumer except for legitimate safety purpose.",
+"tier": 1,
+"topics": [
+"facial-recognition"
 ],
 "stage": "dead",
 "cleared_committee": false,
@@ -14311,6 +16876,20 @@
 "momentum": 0.775
 },
 {
+"id": "ca-2025-ab-1792",
+"identifier": "AB1792",
+"title": "Pupil instruction: health framework: sexual health.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "CA",
+"last_action": "2026-09-18",
+"momentum": 0.772
+},
+{
 "id": "ca-2025-ab-2504",
 "identifier": "AB2504",
 "title": "Community colleges: artificial intelligence: pilot program.",
@@ -14469,23 +17048,6 @@
 "momentum": 0.697
 },
 {
-"id": "il-2025-sb-3731",
-"identifier": "SB3731",
-"title": "FIRST 2026 GENERAL REVISORY",
-"tier": 0,
-"topics": [
-"employment",
-"health-care",
-"insurance",
-"task-forces-studies"
-],
-"stage": "enacted",
-"cleared_committee": true,
-"state": "IL",
-"last_action": "2026-08-21",
-"momentum": 0.694
-},
-{
 "id": "il-2025-hb-5081",
 "identifier": "HB5081",
 "title": "VEH CD-ALTER SPEED LIMITS",
@@ -14517,6 +17079,21 @@
 "momentum": 0.656
 },
 {
+"id": "il-2025-hb-4843",
+"identifier": "HB4843",
+"title": "VEH CD-PLATES-REGISTRATION",
+"tier": 2,
+"topics": [
+"employment",
+"health-care"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "IL",
+"last_action": "2026-07-31",
+"momentum": 0.636
+},
+{
 "id": "mi-2025-sb-0878",
 "identifier": "SB0878",
 "title": "Appropriations: omnibus; supplemental appropriations for multiple departments and branches for the fiscal year 2026-2027 and supplemental appropriations for fiscal year 2025-2026; provide for. Creates appropriation act.",
@@ -14530,6 +17107,34 @@
 "state": "MI",
 "last_action": "2026-07-29",
 "momentum": 0.631
+},
+{
+"id": "nj-2026-a-4085",
+"identifier": "A4085",
+"title": "Establishes \"Fair Price Protection Act.\"",
+"tier": 2,
+"topics": [
+"disclosure-labeling",
+"algorithmic-pricing",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "NJ",
+"last_action": "2026-07-23",
+"momentum": 0.614
+},
+{
+"id": "nj-2026-a-3497",
+"identifier": "A3497",
+"title": "Establishes \"Forbidding the Algorithmic Inflation of Rent (FAIR) Act.\"",
+"tier": 2,
+"topics": [],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "NJ",
+"last_action": "2026-07-20",
+"momentum": 0.606
 },
 {
 "id": "hi-2026-sb-3001",
@@ -14650,6 +17255,21 @@
 "momentum": 0.553
 },
 {
+"id": "il-2025-sb-3019",
+"identifier": "SB3019",
+"title": "FINANCE-AGRICULTURAL BORROWER",
+"tier": 2,
+"topics": [
+"employment",
+"government-use"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "IL",
+"last_action": "2026-06-30",
+"momentum": 0.55
+},
+{
 "id": "va-2026-hb-30",
 "identifier": "HB30",
 "title": "Budget Bill.",
@@ -14666,6 +17286,34 @@
 "state": "VA",
 "last_action": "2026-06-29",
 "momentum": 0.547
+},
+{
+"id": "ri-2026-h-8060",
+"identifier": "H8060",
+"title": "Protects individuals and businesses from those who knowingly impersonate an entity with the intent of facilitating fraud. This act would also protect individuals and businesses from digital forgery.",
+"tier": 1,
+"topics": [
+"election-deepfakes"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "RI",
+"last_action": "2026-06-23",
+"momentum": 0.531
+},
+{
+"id": "ri-2026-s-3338",
+"identifier": "S3338",
+"title": "Protects individuals and businesses from those who knowingly impersonate an entity with the intent of facilitating fraud. This act would also protect individuals and businesses from digital forgery.",
+"tier": 1,
+"topics": [
+"election-deepfakes"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "RI",
+"last_action": "2026-06-23",
+"momentum": 0.531
 },
 {
 "id": "ri-2026-s-2195",
@@ -14869,6 +17517,49 @@
 "momentum": 0.5
 },
 {
+"id": "la-2026-hb-784",
+"identifier": "HB784",
+"title": "Provides relative to sex offender registration and notification requirements",
+"tier": 2,
+"topics": [
+"employment",
+"sexual-deepfakes",
+"health-care"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "LA",
+"last_action": "2026-06-09",
+"momentum": 0.5
+},
+{
+"id": "ct-2026-sb-00483",
+"identifier": "SB00483",
+"title": "An Act Establishing The Crime Of Digital Defrauding.",
+"tier": 2,
+"topics": [],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "CT",
+"last_action": "2026-06-04",
+"momentum": 0.5
+},
+{
+"id": "ct-2026-hb-05563",
+"identifier": "HB05563",
+"title": "An Act Concerning Various Criminal Law And Criminal Justice Proposals, Certificates Of Approval For Airports, Heliports, Vertiports, Restricted Landing Areas And Other Air Navigation Facilities, Police Collaboration With Social Workers, Surveillance Pricing, Education Cost Sharing And Withholding Of Taxes From Lump Sum Payments.",
+"tier": 1,
+"topics": [
+"employment",
+"algorithmic-pricing"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "CT",
+"last_action": "2026-06-04",
+"momentum": 0.5
+},
+{
 "id": "co-2026-hb-1195",
 "identifier": "HB1195",
 "title": "Psychotherapy Artificial Intelligence Restrictions",
@@ -14878,6 +17569,20 @@
 "cleared_committee": true,
 "state": "CO",
 "last_action": "2026-06-03",
+"momentum": 0.5
+},
+{
+"id": "sc-2025-h-4804",
+"identifier": "H4804",
+"title": "Sexual Exploitation of a Minor, penalties",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "SC",
+"last_action": "2026-06-02",
 "momentum": 0.5
 },
 {
@@ -14935,6 +17640,22 @@
 "cleared_committee": true,
 "state": "CT",
 "last_action": "2026-06-02",
+"momentum": 0.5
+},
+{
+"id": "md-2026-hb-711",
+"identifier": "HB711",
+"title": "Data Privacy - Consumer Data, Public Records, and Message Switching System (Data Privacy Act)",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"facial-recognition"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "MD",
+"last_action": "2026-05-31",
 "momentum": 0.5
 },
 {
@@ -15093,6 +17814,52 @@
 "momentum": 0.5
 },
 {
+"id": "ct-2026-sb-00004",
+"identifier": "SB00004",
+"title": "An Act Concerning Consumer Privacy And Protection.",
+"tier": 2,
+"topics": [
+"employment",
+"algorithmic-pricing",
+"facial-recognition"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "CT",
+"last_action": "2026-05-27",
+"momentum": 0.5
+},
+{
+"id": "sc-2025-h-3049",
+"identifier": "H3049",
+"title": "Uniform Civil Remedies for Unauthorized Disclosure of Intimate Images Act",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "SC",
+"last_action": "2026-05-26",
+"momentum": 0.5
+},
+{
+"id": "ny-2025-a-10008",
+"identifier": "A10008",
+"title": "Enacts into law major components of legislation necessary to implement the state transportation, economic development and environmental conservation budget for the 2026-2027 state fiscal year; extends provisions of law relating to increasing certain motor vehicle transaction fees (Part A); extends the accident prevention course internet technology pilot program (Part B); establishes a demonstration program in the city of New York for the installation and operation of intelligent speed assistance devices (Part D); extends provisions of law relating to motor vehicles equipped with autonomous vehicle technology (Part E); expands the automated work zone speed enforcement program utilizing photo speed violation monitoring systems to include all New York highways (Part G); extends provisions of law relating to certain tax increment financing provisions relating to the New York transit authority and the metropolitan transportation authority (Part H); authorizes the MTA to conduct environmental reviews under SEQRA for the crosstown extension of the Second Avenue subway project in two stages (Part I); enacts the dairy promotion act; enacts provisions related to the marketing of agricultural products in New York state; repeals certain provisions relating thereto (Part J); extends the refundability of the investment tax credit for farmers (Part K); authorizes the New York state energy research and development authority to finance a portion of its research, development and demonstration, policy and planning, and Fuel NY program from an assessment on gas and electric corporations (Part M); requires gas, electric, steam and water-works corporations to provide an executive compensation disclosure; requires such corporations to return all revenues derived from their actual return on equity in excess of the authorized rate of return to ratepayers; clarifies costs not to be included in rates (Part N); authorizes the public service commission to consider and approve multi-year changes in rates or charges for utilities (Part O); establishes an energy affordability index; permits the public service commission to implant affordability monitors in certain gas or electric corporations (Part P); makes reforms to the state environmental quality review act relating to sustainable housing and sprawl prevention (Part R); increases rebates for certain vehicles purchased by municipalities (Part S); extends the effectiveness of certain provisions of law relating to the powers and duties of the dormitory authority to establish subsidiaries (Part T); authorizes the trustees of the state university of New York to lease and contract to make available certain land on the state university of New York at Farmingdale's campus (Subpart A); authorizes the trustees of the state university of New York to lease and contract to make available certain land on the state university of New York at Stony Brook's campus (Subpart B); authorizes the commissioner of transportation to transfer and convey certain state-owned real property in the town of Babylon, county of Suffolk (Subpart C); authorizes the trustees of the state university of New York to lease and contract to make available grounds and facilities on the state university of New York College of Environmental Science and Forestry to the Abby Lane Housing Corporation (Part D)(Part U); extends the authority of the New York state urban development corporation to administer the empire state economic development fund (Part V); extends the loan powers of the New York state urban development corporation (Part W); enacts the \"safe by design act\" to authorize the attorney general to promulgate rules and regulations identifying methods for reasonable and technically feasible age assurance which may consider the size, financial resources, and technical capabilities of covered platforms, the costs and effectiveness of available age determination techniques for users of such platforms, the audience of such platforms, and prevalent practices of the industry of the operator (Part Y); relates to requiring insurers to provide written explanations for premium changes in certain covered policies (Part BB); places limitations on damages resulting from motor vehicle accidents (Part EE); requires insurers to file annual reports on insurance for multi-family buildings with the superintendent of financial services (Part GG); relates to the annual consumer guide of health insurers (Subpart A); relates to ongoing treatment by an out-of-network provider during pregnancy (Subpart B); relates to accessible formulary drug lists (Subpart C); relates to utilization reviews for treatment for a chronic health condition (Subpart D) (Part HH); extends the policy period for excess profit refunds or credits to motor vehicle insurance policyholders; requires insurers to submit reports demonstrating whether the insurer realized an excess profit and completed making any credits required (Part KK); relates to the effectiveness of the New York state health insurance continuation assistance demonstration project (Part LL); enacts the \"Long Island MacArthur Airport terminal and rail integration project act\" (Part NN); extends the effectiveness of certain provisions permitting videoconferencing and remote participation in public meetings under certain circumstances (Part OO); exempts major electric generating facilities that provide emergency back-up generation for manufacturing facilities that produce semiconductors from siting requirements set forth in article 10 of the public service law (Part PP); establishes the crime of criminal interference with access to a place of religious worship (Part QQ); extend provisions of law permitting NYC, Nassau and Suffolk to retain a portion of certain fines under the Cleaner, Greener NY Act of 2013 (Part RR); enacts the accelerate solar for affordable power (ASAP) act to direct the public service commission to advance reforms to the utility interconnection process to ensure timely and cost-effective integration of new distributed energy resources (Part SS); establishes a blue ribbon commission on residential affordability through energy savings (RATES commission) to study the causes and origins of rising utility rates and to recommend actions or reforms to reduce rates; provides for the repeal of such commission upon expiration thereof (Part TT); authorizes the creation of a traffic camera violations bureau to adjudicate owner liability for failure of operator to stop for a school bus displaying a red visual signal and stop-arm (Part UU); relates to climate change; requires the plan toward achieving the statewide greenhouse gas emissions limits to be updated in 2028 and every six years thereafter; outlines factors to include when developing a regulatory program or programs (Part VV); establishes a monitor team to oversee the Wyandanch union free school district (Part WW); relates to certain retirement benefit enhancements members of tier VI (Part XX); relation to the re-amortization and valuation methods used for contributions to the New York city employees retirement system, the New York city teachers' retirement system, the police pension fund, subchapter two, the fire department pension fund, subchapter two and the board of education retirement system of such city (Part YY); relates to service retirement benefits for uniformed members of the New York city fire department pension fund (Part ZZ); provides for longevity bonuses relating to first grade firefighters and promotions from the firefighter rank (Part AAA); requires certain pension systems to submit a self-report to the superintendent of the department of financial services; requires the superintendent of the department of financial services to submit a report on such reports (Part BBB); allows a beneficiary of a member whose death occurs on or after July 1, 2026 and who would have been entitled to a service credit at the time of such member's death to elect to receive a lump sum payment equal to the pension reserve that would have been established had the member retired on the date of such member's death (Part CCC); relates to certain retirement benefit enhancements for certain state law enforcement officers (Part DDD); relates to the treatment of prior service with certain agencies by the New York city police pension fund (Part EEE); relates to the restoration of 20 year service retirement for certain New York city corrections officers and sanitation workers (Part FFF); provides for the administration of certain funds and accounts related to the 2026--2027 budget (Part GGG); adds ten additional judges to the civil court of the city of New York (Part HHH); establishes the Excelsior power program designed to reduce peak energy demand (Part III); authorizes certain work in connection with the District Galleria project in the city of White Plains (Part JJJ).",
+"tier": 2,
+"topics": [
+"employment",
+"insurance",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "NY",
+"last_action": "2026-05-26",
+"momentum": 0.5
+},
+{
 "id": "ct-2026-sb-00001",
 "identifier": "SB00001",
 "title": "An Act Making Adjustments To The State Budget For The Biennium Ending June 30, 2027, Making Deficiency Appropriations For The Fiscal Year Ending June 30, 2026, Authorizing And Adjusting Bonds Of The State And Concerning Provisions Relating To Revenue, School Construction And Other Items To Implement The State Budget.",
@@ -15138,6 +17905,18 @@
 "momentum": 0.5
 },
 {
+"id": "ct-2026-hb-05312",
+"identifier": "HB05312",
+"title": "An Act Establishing A Civil Action For The Office Of The Attorney General And A Private Right Of Action For Victims Of Unlawful Dissemination Of A Synthetically Created Intimate Image.",
+"tier": 1,
+"topics": [],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "CT",
+"last_action": "2026-05-26",
+"momentum": 0.5
+},
+{
 "id": "vt-2025-h-0814",
 "identifier": "H0814",
 "title": "An act relating to neurological rights and the use of artificial intelligence technology in health and human services",
@@ -15151,6 +17930,22 @@
 "cleared_committee": true,
 "state": "VT",
 "last_action": "2026-05-19",
+"momentum": 0.5
+},
+{
+"id": "mn-2025-sf-4760",
+"identifier": "SF4760",
+"title": "Omnibus Public Safety policy bill",
+"tier": 2,
+"topics": [
+"employment",
+"health-care",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "MN",
+"last_action": "2026-05-18",
 "momentum": 0.5
 },
 {
@@ -15274,6 +18069,35 @@
 "momentum": 0.5
 },
 {
+"id": "md-2026-sb-770",
+"identifier": "SB770",
+"title": "Economic Development - Maryland's Future Board - Establishment",
+"tier": 2,
+"topics": [
+"government-use",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "MD",
+"last_action": "2026-05-12",
+"momentum": 0.5
+},
+{
+"id": "md-2026-hb-1473",
+"identifier": "HB1473",
+"title": "Economic Development - Maryland's Future Board - Establishment",
+"tier": 2,
+"topics": [
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "MD",
+"last_action": "2026-05-12",
+"momentum": 0.5
+},
+{
 "id": "fl-2026-h-0905",
 "identifier": "H0905",
 "title": "Foreign Influence",
@@ -15328,23 +18152,6 @@
 "cleared_committee": true,
 "state": "IA",
 "last_action": "2026-05-02",
-"momentum": 0.5
-},
-{
-"id": "vt-2025-h-0927",
-"identifier": "H0927",
-"title": "An act relating to technical corrections for the 2026 legislative session",
-"tier": 0,
-"topics": [
-"employment",
-"government-use",
-"insurance",
-"task-forces-studies"
-],
-"stage": "enacted",
-"cleared_committee": true,
-"state": "VT",
-"last_action": "2026-05-01",
 "momentum": 0.5
 },
 {
@@ -15441,6 +18248,20 @@
 "momentum": 0.5
 },
 {
+"id": "va-2026-hb-75",
+"identifier": "HB75",
+"title": "Medical marijuana; administration to terminally ill patients.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2026-04-13",
+"momentum": 0.5
+},
+{
 "id": "ok-2026-sb-1627",
 "identifier": "SB1627",
 "title": "Crimes and punishments; amending, merging, consolidating, and repealing multiple versions of statutes. Emergency.",
@@ -15461,6 +18282,20 @@
 "title": "Artificial intelligence; use of systems for student instruction.",
 "tier": 1,
 "topics": [],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2026-04-13",
+"momentum": 0.5
+},
+{
+"id": "va-2026-sb-332",
+"identifier": "SB332",
+"title": "Medical marijuana; administration to terminally ill patients.",
+"tier": 2,
+"topics": [
+"health-care"
+],
 "stage": "enacted",
 "cleared_committee": true,
 "state": "VA",
@@ -15554,6 +18389,20 @@
 "momentum": 0.5
 },
 {
+"id": "va-2026-sb-535",
+"identifier": "SB535",
+"title": "Nursing homes and certified nursing facilities; required liability insurance coverage.",
+"tier": 2,
+"topics": [
+"insurance"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2026-04-08",
+"momentum": 0.5
+},
+{
 "id": "ms-2026-sb-2294",
 "identifier": "SB2294",
 "title": "Education; institute initiatives to promote literacy in math, reading, finance, computer science, and civics.",
@@ -15610,6 +18459,103 @@
 "stage": "enacted",
 "cleared_committee": true,
 "state": "TN",
+"last_action": "2026-04-06",
+"momentum": 0.5
+},
+{
+"id": "va-2026-hb-456",
+"identifier": "HB456",
+"title": "Health, State Board of, regulations; standards for levels of neonatal care.",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care",
+"insurance",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2026-04-06",
+"momentum": 0.5
+},
+{
+"id": "va-2026-sb-291",
+"identifier": "SB291",
+"title": "Health, State Board of, regulations; standards for levels of neonatal care.",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care",
+"insurance",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2026-04-06",
+"momentum": 0.5
+},
+{
+"id": "va-2026-hb-1318",
+"identifier": "HB1318",
+"title": "Hospitals; emergency department physicians.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2026-04-06",
+"momentum": 0.5
+},
+{
+"id": "va-2026-sb-738",
+"identifier": "SB738",
+"title": "Hospitals; emergency department physicians.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2026-04-06",
+"momentum": 0.5
+},
+{
+"id": "va-2026-hb-1489",
+"identifier": "HB1489",
+"title": "Hospitals; reports of threats or acts of violence against health care providers.",
+"tier": 2,
+"topics": [
+"employment",
+"health-care"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2026-04-06",
+"momentum": 0.5
+},
+{
+"id": "va-2026-hb-1522",
+"identifier": "HB1522",
+"title": "Nursing homes and assisted living facilities; licensure, automated external defibrillators.",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care",
+"insurance",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
 "last_action": "2026-04-06",
 "momentum": 0.5
 },
@@ -15947,6 +18893,32 @@
 "momentum": 0.5
 },
 {
+"id": "ut-2026-sb-0139",
+"identifier": "SB0139",
+"title": "Notary Amendments",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "UT",
+"last_action": "2026-03-17",
+"momentum": 0.5
+},
+{
+"id": "wa-2025-sb-5886",
+"identifier": "SB5886",
+"title": "Revised for 1st substitute: Concerning personality rights.",
+"tier": 2,
+"topics": [],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "WA",
+"last_action": "2026-03-16",
+"momentum": 0.5
+},
+{
 "id": "vt-2025-s-0023",
 "identifier": "S0023",
 "title": "An act relating to the use of synthetic media in elections",
@@ -16016,6 +18988,22 @@
 "momentum": 0.5
 },
 {
+"id": "in-2026-sb-0256",
+"identifier": "SB0256",
+"title": "Foreign agent registration, foreign terrorist organizations, and foreign adversaries.",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "IN",
+"last_action": "2026-03-05",
+"momentum": 0.5
+},
+{
 "id": "in-2026-hb-1271",
 "identifier": "HB1271",
 "title": "Payment of health claims.",
@@ -16042,6 +19030,21 @@
 "cleared_committee": true,
 "state": "NY",
 "last_action": "2026-02-13",
+"momentum": 0.5
+},
+{
+"id": "ks-2025-hb-2183",
+"identifier": "HB2183",
+"title": "Modifying elements in the crimes of sexual exploitation of a child, unlawful transmission of a visual depiction of a child and breach of privacy to prohibit certain acts related to visual depictions in which the person depicted is indistinguishable from a real child, morphed from a real child's image or generated without any actual child involvement, provide an exception for cable services in the crime of breach of privacy and prohibit dissemination of certain items that appear to depict or purport to depict an identifiable person.",
+"tier": 2,
+"topics": [
+"employment",
+"sexual-deepfakes"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "KS",
+"last_action": "2026-02-06",
 "momentum": 0.5
 },
 {
@@ -16085,6 +19088,23 @@
 "cleared_committee": true,
 "state": "US",
 "last_action": "2025-12-18",
+"momentum": 0.5
+},
+{
+"id": "il-2025-hb-0576",
+"identifier": "HB0576",
+"title": "GOVERNMENT-TECH",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care",
+"insurance"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "IL",
+"last_action": "2025-12-12",
 "momentum": 0.5
 },
 {
@@ -16140,6 +19160,35 @@
 "cleared_committee": true,
 "state": "PA",
 "last_action": "2025-11-12",
+"momentum": 0.5
+},
+{
+"id": "ny-2025-s-07882",
+"identifier": "S07882",
+"title": "Prohibits a person or entity from knowingly or with reckless disregard facilitate an agreement between or among two or more residential rental property owners or managers to not compete with respect to residential rental dwelling units, including by operating or licensing a software, data analytics service, or algorithmic device that performs a coordinating function on behalf of or between and among such residential rental property owners or managers.",
+"tier": 1,
+"topics": [],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "NY",
+"last_action": "2025-10-16",
+"momentum": 0.5
+},
+{
+"id": "ut-2025-sb-1002",
+"identifier": "SB1002",
+"title": "Higher Education Recodification External References",
+"tier": 2,
+"topics": [
+"employment",
+"disclosure-labeling",
+"health-care",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "UT",
+"last_action": "2025-10-14",
 "momentum": 0.5
 },
 {
@@ -16211,6 +19260,18 @@
 "momentum": 0.5
 },
 {
+"id": "ca-2025-ab-723",
+"identifier": "AB723",
+"title": "Real estate: digitally altered images: disclosure.",
+"tier": 1,
+"topics": [],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "CA",
+"last_action": "2025-10-10",
+"momentum": 0.5
+},
+{
 "id": "ca-2025-sb-524",
 "identifier": "SB524",
 "title": "Law enforcement agencies: artificial intelligence.",
@@ -16239,6 +19300,35 @@
 "cleared_committee": true,
 "state": "CA",
 "last_action": "2025-10-08",
+"momentum": 0.5
+},
+{
+"id": "mi-2025-hb-4706",
+"identifier": "HB4706",
+"title": "Appropriations: omnibus; appropriations for multiple departments and branches for the fiscal year 2025-2026 and supplemental appropriations for fiscal year 2024-2025; provide for. Creates appropriation act.",
+"tier": 2,
+"topics": [
+"employment",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "MI",
+"last_action": "2025-10-08",
+"momentum": 0.5
+},
+{
+"id": "ca-2025-ab-325",
+"identifier": "AB325",
+"title": "Cartwright Act: violations.",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "CA",
+"last_action": "2025-10-06",
 "momentum": 0.5
 },
 {
@@ -16349,6 +19439,23 @@
 "momentum": 0.5
 },
 {
+"id": "il-2025-hb-2547",
+"identifier": "HB2547",
+"title": "VETERANS AFFAIRS",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care",
+"insurance"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "IL",
+"last_action": "2025-08-15",
+"momentum": 0.5
+},
+{
 "id": "il-2025-sb-1507",
 "identifier": "SB1507",
 "title": "VEH CD-SAFETY ZONES",
@@ -16389,23 +19496,6 @@
 "momentum": 0.5
 },
 {
-"id": "il-2025-sb-2394",
-"identifier": "SB2394",
-"title": "FIRST 2025 GENERAL REVISORY",
-"tier": 0,
-"topics": [
-"employment",
-"health-care",
-"insurance",
-"task-forces-studies"
-],
-"stage": "enacted",
-"cleared_committee": true,
-"state": "IL",
-"last_action": "2025-08-15",
-"momentum": 0.5
-},
-{
 "id": "il-2025-hb-3851",
 "identifier": "HB3851",
 "title": "SCH CD-CYBER-BULLYING",
@@ -16432,20 +19522,6 @@
 "cleared_committee": true,
 "state": "IL",
 "last_action": "2025-08-01",
-"momentum": 0.5
-},
-{
-"id": "ca-2025-ab-1170",
-"identifier": "AB1170",
-"title": "Maintenance of the codes.",
-"tier": 0,
-"topics": [
-"insurance"
-],
-"stage": "enacted",
-"cleared_committee": true,
-"state": "CA",
-"last_action": "2025-07-28",
 "momentum": 0.5
 },
 {
@@ -16548,6 +19624,37 @@
 "momentum": 0.5
 },
 {
+"id": "ct-2025-hb-07287",
+"identifier": "HB07287",
+"title": "An Act Concerning The State Budget For The Biennium Ending June 30, 2027, And Making Appropriations Therefor, And Provisions Related To Revenue And Other Items Implementing The State Budget.",
+"tier": 2,
+"topics": [
+"employment",
+"health-care",
+"insurance",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "CT",
+"last_action": "2025-06-30",
+"momentum": 0.5
+},
+{
+"id": "hi-2025-hb-1231",
+"identifier": "HB1231",
+"title": "Relating To Traffic Safety.",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "HI",
+"last_action": "2025-06-25",
+"momentum": 0.5
+},
+{
 "id": "tx-2025-hb-149",
 "identifier": "HB149",
 "title": "Relating to regulation of the use of artificial intelligence systems in this state; providing civil penalties.",
@@ -16645,6 +19752,18 @@
 "topics": [
 "sexual-deepfakes"
 ],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "TX",
+"last_action": "2025-06-20",
+"momentum": 0.5
+},
+{
+"id": "tx-2025-sb-20",
+"identifier": "SB20",
+"title": "Relating to the creation of the criminal offense of possession, promotion, or production of certain obscene visual material appearing to depict a child.",
+"tier": 2,
+"topics": [],
 "stage": "enacted",
 "cleared_committee": true,
 "state": "TX",
@@ -16763,6 +19882,20 @@
 "momentum": 0.5
 },
 {
+"id": "ne-2025-lb-383",
+"identifier": "LB383",
+"title": "Adopt the Parental Rights in Social Media Act, rename the Child Pornography Prevention Act, and prohibit conduct involving computer-generated child pornography",
+"tier": 1,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "NE",
+"last_action": "2025-06-06",
+"momentum": 0.5
+},
+{
 "id": "nv-2025-ab-406",
 "identifier": "AB406",
 "title": "Makes various changes relating to health. (BDR 34-674)",
@@ -16828,6 +19961,22 @@
 "cleared_committee": true,
 "state": "FL",
 "last_action": "2025-05-28",
+"momentum": 0.5
+},
+{
+"id": "sc-2025-s-0029",
+"identifier": "S0029",
+"title": "MPIC",
+"tier": 2,
+"topics": [
+"employment",
+"sexual-deepfakes",
+"health-care"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "SC",
+"last_action": "2025-05-27",
 "momentum": 0.5
 },
 {
@@ -16952,6 +20101,20 @@
 "momentum": 0.5
 },
 {
+"id": "sc-2025-h-3058",
+"identifier": "H3058",
+"title": "Disclosure of Intimate Images",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "SC",
+"last_action": "2025-05-19",
+"momentum": 0.5
+},
+{
 "id": "mt-2025-hb-514",
 "identifier": "HB514",
 "title": "Criminalize use of real and digitally fabricated sexually explicit images",
@@ -17034,6 +20197,36 @@
 "momentum": 0.5
 },
 {
+"id": "md-2025-sb-381",
+"identifier": "SB381",
+"title": "Motor Vehicles - Automated Enforcement Programs - Privacy Protections",
+"tier": 2,
+"topics": [
+"employment",
+"facial-recognition"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "MD",
+"last_action": "2025-05-13",
+"momentum": 0.5
+},
+{
+"id": "md-2025-hb-516",
+"identifier": "HB516",
+"title": "Motor Vehicles - Automated Enforcement Programs - Privacy Protections",
+"tier": 2,
+"topics": [
+"employment",
+"facial-recognition"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "MD",
+"last_action": "2025-05-13",
+"momentum": 0.5
+},
+{
 "id": "de-2025-hb-16",
 "identifier": "HB16",
 "title": "An Act To Amend Title 29 Of The Delaware Code Relating To The Artificial Intelligence Commission.",
@@ -17042,6 +20235,22 @@
 "stage": "enacted",
 "cleared_committee": true,
 "state": "DE",
+"last_action": "2025-05-13",
+"momentum": 0.5
+},
+{
+"id": "mt-2025-hb-532",
+"identifier": "HB532",
+"title": "Generally revise laws related to abuse, neglect, and exploitation of incapacitated persons and vulnerable adults",
+"tier": 2,
+"topics": [
+"employment",
+"health-care",
+"facial-recognition"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "MT",
 "last_action": "2025-05-13",
 "momentum": 0.5
 },
@@ -17121,6 +20330,36 @@
 "momentum": 0.5
 },
 {
+"id": "in-2025-sb-0141",
+"identifier": "SB0141",
+"title": "Eyewitness identification procedures.",
+"tier": 2,
+"topics": [
+"employment",
+"facial-recognition"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "IN",
+"last_action": "2025-05-01",
+"momentum": 0.5
+},
+{
+"id": "mt-2025-hb-267",
+"identifier": "HB267",
+"title": "Revise DUI laws related to enacting Bobby's law",
+"tier": 2,
+"topics": [
+"employment",
+"facial-recognition"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "MT",
+"last_action": "2025-04-25",
+"momentum": 0.5
+},
+{
 "id": "wv-2025-hb-3187",
 "identifier": "HB3187",
 "title": "Relating to the West Virginia Task Force on Artificial Intelligence",
@@ -17132,6 +20371,32 @@
 "cleared_committee": true,
 "state": "WV",
 "last_action": "2025-04-25",
+"momentum": 0.5
+},
+{
+"id": "nd-2025-hb-1386",
+"identifier": "HB1386",
+"title": "A prohibition on possessing certain computer-generated images; and to provide a penalty.",
+"tier": 1,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "ND",
+"last_action": "2025-04-24",
+"momentum": 0.5
+},
+{
+"id": "nd-2025-hb-1429",
+"identifier": "HB1429",
+"title": "Harassment and stalking with a robot; and to provide a penalty.",
+"tier": 2,
+"topics": [],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "ND",
+"last_action": "2025-04-24",
 "momentum": 0.5
 },
 {
@@ -17204,6 +20469,46 @@
 "cleared_committee": true,
 "state": "AR",
 "last_action": "2025-04-21",
+"momentum": 0.5
+},
+{
+"id": "az-2025-hb-2342",
+"identifier": "HB2342",
+"title": "Blockchain technology; regulation; computational power",
+"tier": 2,
+"topics": [],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "AZ",
+"last_action": "2025-04-18",
+"momentum": 0.5
+},
+{
+"id": "co-2025-sb-143",
+"identifier": "SB143",
+"title": "Extend Prohibition on School Facial Recognition",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "CO",
+"last_action": "2025-04-18",
+"momentum": 0.5
+},
+{
+"id": "ms-2025-hb-1308",
+"identifier": "HB1308",
+"title": "Grooming of a child; establish as a criminal offense.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "MS",
+"last_action": "2025-04-17",
 "momentum": 0.5
 },
 {
@@ -17319,6 +20624,22 @@
 "momentum": 0.5
 },
 {
+"id": "nm-2025-hb-20",
+"identifier": "HB20",
+"title": "Technology & Innovation Division",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "NM",
+"last_action": "2025-04-09",
+"momentum": 0.5
+},
+{
 "id": "nm-2025-hb-178",
 "identifier": "HB178",
 "title": "Nursing Practice Changes",
@@ -17331,6 +20652,22 @@
 "cleared_committee": true,
 "state": "NM",
 "last_action": "2025-04-08",
+"momentum": 0.5
+},
+{
+"id": "mt-2025-hb-82",
+"identifier": "HB82",
+"title": "Generally revise laws related to crimes against children",
+"tier": 2,
+"topics": [
+"employment",
+"sexual-deepfakes",
+"health-care"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "MT",
+"last_action": "2025-04-07",
 "momentum": 0.5
 },
 {
@@ -17353,6 +20690,18 @@
 "identifier": "HB1642",
 "title": "Artificial intelligence-based tool; definition, use of tool.",
 "tier": 1,
+"topics": [],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2025-04-02",
+"momentum": 0.5
+},
+{
+"id": "va-2025-hb-2692",
+"identifier": "HB2692",
+"title": "Custodial interrogations; false statements to a child prohibited, inauthentic replica documents.",
+"tier": 2,
 "topics": [],
 "stage": "enacted",
 "cleared_committee": true,
@@ -17423,18 +20772,32 @@
 "momentum": 0.5
 },
 {
-"id": "in-2025-hb-1050",
-"identifier": "HB1050",
-"title": "Technical corrections.",
-"tier": 0,
+"id": "ut-2025-hb-0207",
+"identifier": "HB0207",
+"title": "Sexual Offense Revisions",
+"tier": 2,
 "topics": [
 "employment",
-"government-use",
-"task-forces-studies"
+"sexual-deepfakes"
 ],
 "stage": "enacted",
 "cleared_committee": true,
-"state": "IN",
+"state": "UT",
+"last_action": "2025-03-25",
+"momentum": 0.5
+},
+{
+"id": "ut-2025-sb-0144",
+"identifier": "SB0144",
+"title": "Sexual Crimes Amendments",
+"tier": 2,
+"topics": [
+"employment",
+"sexual-deepfakes"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "UT",
 "last_action": "2025-03-25",
 "momentum": 0.5
 },
@@ -17482,6 +20845,64 @@
 "momentum": 0.5
 },
 {
+"id": "va-2025-hb-2124",
+"identifier": "HB2124",
+"title": "Synthetic digital content; definition, penalty, report, effective clause.",
+"tier": 1,
+"topics": [
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2025-03-24",
+"momentum": 0.5
+},
+{
+"id": "va-2025-hb-2269",
+"identifier": "HB2269",
+"title": "Hospitals; reports of threats or acts of violence against health care providers.",
+"tier": 2,
+"topics": [
+"employment",
+"health-care"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2025-03-24",
+"momentum": 0.5
+},
+{
+"id": "va-2025-sb-1053",
+"identifier": "SB1053",
+"title": "Synthetic digital content; definition, penalty, report, effective clause.",
+"tier": 1,
+"topics": [
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2025-03-24",
+"momentum": 0.5
+},
+{
+"id": "va-2025-sb-1260",
+"identifier": "SB1260",
+"title": "Hospitals; reports of threats or acts of violence against health care providers.",
+"tier": 2,
+"topics": [
+"employment",
+"health-care"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2025-03-24",
+"momentum": 0.5
+},
+{
 "id": "ky-2025-sb-4",
 "identifier": "SB4",
 "title": "AN ACT relating to protection of information and declaring an emergency.",
@@ -17494,6 +20915,84 @@
 "cleared_committee": true,
 "state": "KY",
 "last_action": "2025-03-24",
+"momentum": 0.5
+},
+{
+"id": "va-2025-hb-2468",
+"identifier": "HB2468",
+"title": "Advanced registered medication aides; administration of drugs.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2025-03-21",
+"momentum": 0.5
+},
+{
+"id": "va-2025-hb-2255",
+"identifier": "HB2255",
+"title": "Hospitals and nursing homes; licensure and inspection fees.",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care",
+"insurance",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2025-03-21",
+"momentum": 0.5
+},
+{
+"id": "va-2025-sb-1152",
+"identifier": "SB1152",
+"title": "Nursing homes and certified nursing facilities; professional liability insurance, proof of coverage.",
+"tier": 2,
+"topics": [
+"insurance"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2025-03-21",
+"momentum": 0.5
+},
+{
+"id": "va-2025-hb-2742",
+"identifier": "HB2742",
+"title": "Hospitals; urine drug screening to include testing for fentanyl.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2025-03-21",
+"momentum": 0.5
+},
+{
+"id": "va-2025-sb-1484",
+"identifier": "SB1484",
+"title": "Hospitals and nursing homes; licensure and inspection fees.",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"health-care",
+"insurance",
+"task-forces-studies"
+],
+"stage": "enacted",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2025-03-21",
 "momentum": 0.5
 },
 {
@@ -17610,6 +21109,21 @@
 "momentum": 0.403
 },
 {
+"id": "ca-2025-ab-2465",
+"identifier": "AB2465",
+"title": "State government: benefits.",
+"tier": 2,
+"topics": [
+"government-use",
+"health-care"
+],
+"stage": "vetoed",
+"cleared_committee": true,
+"state": "CA",
+"last_action": "2026-09-30",
+"momentum": 0.403
+},
+{
 "id": "ca-2025-ab-2575",
 "identifier": "AB2575",
 "title": "Health care services: artificial intelligence.",
@@ -17636,6 +21150,21 @@
 "state": "CA",
 "last_action": "2026-09-30",
 "momentum": 0.403
+},
+{
+"id": "az-2026-hb-2133",
+"identifier": "HB2133",
+"title": "Sexual material; consent; synthetic depiction",
+"tier": 2,
+"topics": [
+"sexual-deepfakes",
+"health-care"
+],
+"stage": "vetoed",
+"cleared_committee": true,
+"state": "AZ",
+"last_action": "2026-06-19",
+"momentum": 0.26
 },
 {
 "id": "az-2026-hb-2311",
@@ -17677,6 +21206,18 @@
 "state": "AZ",
 "last_action": "2026-06-19",
 "momentum": 0.26
+},
+{
+"id": "co-2026-hb-1210",
+"identifier": "HB1210",
+"title": "Prohibit Surveillance Price & Wage Setting",
+"tier": 1,
+"topics": [],
+"stage": "vetoed",
+"cleared_committee": true,
+"state": "CO",
+"last_action": "2026-06-02",
+"momentum": 0.25
 },
 {
 "id": "ca-2025-sb-11",
@@ -17799,11 +21340,37 @@
 "momentum": 0.25
 },
 {
+"id": "co-2025-hb-1004",
+"identifier": "HB1004",
+"title": "No Pricing Coordination Between Landlords",
+"tier": 1,
+"topics": [],
+"stage": "vetoed",
+"cleared_committee": true,
+"state": "CO",
+"last_action": "2025-05-29",
+"momentum": 0.25
+},
+{
 "id": "md-2025-sb-655",
 "identifier": "SB655",
 "title": "Courts - Artificial Intelligence Evidence Clinic Pilot Program - Establishment",
 "tier": 1,
 "topics": [],
+"stage": "vetoed",
+"cleared_committee": true,
+"state": "MD",
+"last_action": "2025-05-16",
+"momentum": 0.25
+},
+{
+"id": "md-2025-hb-1316",
+"identifier": "HB1316",
+"title": "Primary and Secondary Education - Youth-Centric Technology and Social Media Resource Guide",
+"tier": 2,
+"topics": [
+"health-care"
+],
 "stage": "vetoed",
 "cleared_committee": true,
 "state": "MD",
@@ -17968,6 +21535,20 @@
 "momentum": 0.4
 },
 {
+"id": "nj-2026-a-3966",
+"identifier": "A3966",
+"title": "Requires DEP to conduct study of short and long term effects of water use by large-scale data centers.",
+"tier": 2,
+"topics": [
+"task-forces-studies"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "NJ",
+"last_action": "2026-11-23",
+"momentum": 0.573
+},
+{
 "id": "va-2027-sb-586",
 "identifier": "SB586",
 "title": "Health carriers; use of artificial intelligence, disclosures.",
@@ -18009,6 +21590,18 @@
 "state": "VA",
 "last_action": "2026-11-17",
 "momentum": 0.563
+},
+{
+"id": "nj-2026-s-4304",
+"identifier": "S4304",
+"title": "Establishes certain notice requirements and prohibits agreements intended to conceal certain information concerning development of large-scale data centers under MLUL.",
+"tier": 2,
+"topics": [],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "NJ",
+"last_action": "2026-11-16",
+"momentum": 0.562
 },
 {
 "id": "us-119-s-3923",
@@ -18137,6 +21730,20 @@
 "state": "US",
 "last_action": "2026-09-14",
 "momentum": 0.457
+},
+{
+"id": "ca-2025-ab-2564",
+"identifier": "AB2564",
+"title": "Surveillance pricing.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "CA",
+"last_action": "2026-08-31",
+"momentum": 0.433
 },
 {
 "id": "ca-2025-sb-300",
@@ -18315,6 +21922,20 @@
 "momentum": 0.403
 },
 {
+"id": "va-2027-hb-548",
+"identifier": "HB548",
+"title": "Uniform Health Care Decisions Act; civil penalty.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "VA",
+"last_action": "2026-07-21",
+"momentum": 0.365
+},
+{
 "id": "us-119-hr-8168",
 "identifier": "H.R. 8168",
 "title": "Major Non-NATO Ally Terror Threat Assessment Act",
@@ -18339,6 +21960,34 @@
 "state": "US",
 "last_action": "2026-07-13",
 "momentum": 0.352
+},
+{
+"id": "mi-2025-hb-6098",
+"identifier": "HB6098",
+"title": "Consumer protection: other; use of surveillance pricing in the sale of certain goods and services; prohibit. Amends sec. 3 of 1976 PA 331 (MCL 445.903) & adds sec. 3q. TIE BAR WITH: HB 6099'26",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "MI",
+"last_action": "2026-07-01",
+"momentum": 0.332
+},
+{
+"id": "mi-2025-hb-6099",
+"identifier": "HB6099",
+"title": "Trade: consumer goods and services; use of surveillance pricing in the sale of certain consumer items; prohibit. Amends secs. 2, 7 & 12 of 2011 PA 15 (MCL 445.312 et seq.). TIE BAR WITH: HB 6098'26",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "MI",
+"last_action": "2026-07-01",
+"momentum": 0.332
 },
 {
 "id": "de-2025-hb-404",
@@ -18508,6 +22157,20 @@
 "momentum": 0.3
 },
 {
+"id": "nj-2026-a-3929",
+"identifier": "A3929",
+"title": "Prohibits use of biometric surveillance system by business entity under certain circumstances.",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "NJ",
+"last_action": "2026-05-04",
+"momentum": 0.3
+},
+{
 "id": "sc-2025-s-0788",
 "identifier": "S0788",
 "title": "Artificial Intelligence and Therapy or Psychotherapy",
@@ -18533,6 +22196,22 @@
 "cleared_committee": true,
 "state": "MI",
 "last_action": "2026-04-29",
+"momentum": 0.3
+},
+{
+"id": "md-2026-sb-504",
+"identifier": "SB504",
+"title": "Data Privacy - Consumer Data, Public Records, and Message Switching System (Data Privacy Act)",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"facial-recognition"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "MD",
+"last_action": "2026-04-13",
 "momentum": 0.3
 },
 {
@@ -18644,6 +22323,20 @@
 "cleared_committee": true,
 "state": "NJ",
 "last_action": "2026-03-02",
+"momentum": 0.3
+},
+{
+"id": "sc-2025-s-0723",
+"identifier": "S0723",
+"title": "CSAM penalties",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "SC",
+"last_action": "2026-02-26",
 "momentum": 0.3
 },
 {
@@ -18806,6 +22499,64 @@
 "momentum": 0.3
 },
 {
+"id": "ca-2025-sb-295",
+"identifier": "SB295",
+"title": "California Preventing Algorithmic Collusion Act of 2025.",
+"tier": 2,
+"topics": [
+"insurance",
+"algorithmic-pricing"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "CA",
+"last_action": "2025-09-13",
+"momentum": 0.3
+},
+{
+"id": "ca-2025-ab-446",
+"identifier": "AB446",
+"title": "Surveillance pricing.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "CA",
+"last_action": "2025-09-10",
+"momentum": 0.3
+},
+{
+"id": "ca-2025-sb-52",
+"identifier": "SB52",
+"title": "Housing rental terms: algorithmic devices.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "CA",
+"last_action": "2025-08-29",
+"momentum": 0.3
+},
+{
+"id": "ca-2025-ab-222",
+"identifier": "AB222",
+"title": "Data centers: power usage effectiveness: cost shifts.",
+"tier": 2,
+"topics": [
+"frontier-models",
+"task-forces-studies"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "CA",
+"last_action": "2025-08-29",
+"momentum": 0.3
+},
+{
 "id": "ca-2025-sb-69",
 "identifier": "SB69",
 "title": "Artificial intelligence program: Attorney General.",
@@ -18905,6 +22656,35 @@
 "momentum": 0.3
 },
 {
+"id": "mi-2025-hb-4261",
+"identifier": "HB4261",
+"title": "State management: funds; public safety and violence prevention fund; create. Amends title & sec. 2 of 2000 PA 489 (MCL 12.252) & adds secs. 11a & 11b. TIE BAR WITH: HB 4260'25",
+"tier": 2,
+"topics": [
+"facial-recognition",
+"task-forces-studies"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "MI",
+"last_action": "2025-04-29",
+"momentum": 0.3
+},
+{
+"id": "sc-2025-h-3046",
+"identifier": "H3046",
+"title": "Sexual Exploitation of a Minor, morphed images",
+"tier": 1,
+"topics": [
+"employment"
+],
+"stage": "passed_one_chamber",
+"cleared_committee": true,
+"state": "SC",
+"last_action": "2025-04-10",
+"momentum": 0.3
+},
+{
 "id": "nj-2026-a-3087",
 "identifier": "A3087",
 "title": "Directs DEP to establish flood prediction and mapping tool.",
@@ -18959,6 +22739,20 @@
 "state": "NJ",
 "last_action": "2026-12-07",
 "momentum": 0.199
+},
+{
+"id": "nj-2026-a-5396",
+"identifier": "A5396",
+"title": "Requires large-scale data centers to submit water supply emergency contingency plan to DEP and municipalities.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "in_committee",
+"cleared_committee": true,
+"state": "NJ",
+"last_action": "2026-12-03",
+"momentum": 0.197
 },
 {
 "id": "nj-2026-a-5864",
@@ -19063,12 +22857,55 @@
 "momentum": 0.191
 },
 {
+"id": "nj-2026-s-4887",
+"identifier": "S4887",
+"title": "Prohibits using facial recognition technology as sole basis for establishing probable cause for arrest warrant.",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-11-23",
+"momentum": 0.191
+},
+{
+"id": "nj-2026-s-4958",
+"identifier": "S4958",
+"title": "Requires AG to study law enforcement use of facial recognition technology and issue report with recommendations for Statewide policy.",
+"tier": 1,
+"topics": [
+"facial-recognition",
+"task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-11-23",
+"momentum": 0.191
+},
+{
 "id": "nj-2026-s-4959",
 "identifier": "S4959",
 "title": "Requires AG to study use of artificial intelligence for certain law enforcement purposes and issue report.",
 "tier": 1,
 "topics": [
 "task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-11-23",
+"momentum": 0.191
+},
+{
+"id": "nj-2026-s-4923",
+"identifier": "S4923",
+"title": "\"Fair Wage Protection Act\"; prohibits use of surveillance wage setting through use of wage setting algorithm.",
+"tier": 1,
+"topics": [
+"employment"
 ],
 "stage": "in_committee",
 "cleared_committee": false,
@@ -19219,12 +23056,40 @@
 "momentum": 0.188
 },
 {
+"id": "va-2027-hb-1252",
+"identifier": "HB1252",
+"title": "Virginia Residential Landlord and Tenant Act; algorithmic pricing device use by certain landlords.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2026-11-17",
+"momentum": 0.188
+},
+{
 "id": "va-2027-hb-1521",
 "identifier": "HB1521",
 "title": "Digital innovation & infrastructure; establishing rights in digital property & technology resources.",
 "tier": 1,
 "topics": [
 "government-use"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2026-11-17",
+"momentum": 0.188
+},
+{
+"id": "va-2027-hb-121",
+"identifier": "HB121",
+"title": "Surveillance pricing; prohibited, civil penalties.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
 ],
 "stage": "in_committee",
 "cleared_committee": false,
@@ -19311,6 +23176,33 @@
 "state": "US",
 "last_action": "2026-11-17",
 "momentum": 0.188
+},
+{
+"id": "nj-2026-a-2774",
+"identifier": "A2774",
+"title": "Establishes certain notice requirements and prohibits agreements intended to conceal certain information concerning development of large-scale data centers under MLUL.",
+"tier": 2,
+"topics": [],
+"stage": "in_committee",
+"cleared_committee": true,
+"state": "NJ",
+"last_action": "2026-11-16",
+"momentum": 0.187
+},
+{
+"id": "nj-2026-a-5224",
+"identifier": "A5224",
+"title": "Requires data center developers to disclose certain information to public and elected officials before preliminary site plan consideration under MLUL.",
+"tier": 2,
+"topics": [
+"disclosure-labeling",
+"government-use"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-11-16",
+"momentum": 0.187
 },
 {
 "id": "nj-2026-a-5496",
@@ -19576,6 +23468,35 @@
 "momentum": 0.172
 },
 {
+"id": "nj-2026-a-759",
+"identifier": "A759",
+"title": "Requires AG to study law enforcement use of facial recognition technology and issue report with recommendations for Statewide policy.",
+"tier": 1,
+"topics": [
+"facial-recognition",
+"task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": true,
+"state": "NJ",
+"last_action": "2026-10-19",
+"momentum": 0.172
+},
+{
+"id": "nj-2026-a-5423",
+"identifier": "A5423",
+"title": "Prohibits using facial recognition technology as sole basis for establishing probable cause for arrest warrant.",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "in_committee",
+"cleared_committee": true,
+"state": "NJ",
+"last_action": "2026-10-19",
+"momentum": 0.172
+},
+{
 "id": "nj-2026-a-5607",
 "identifier": "A5607",
 "title": "Establishes content and data privacy requirements for chatbot providers.",
@@ -19712,6 +23633,20 @@
 "momentum": 0.166
 },
 {
+"id": "nj-2026-s-4400",
+"identifier": "S4400",
+"title": "Requires DEP to conduct study of short and long term effects of water use by large-scale data centers.",
+"tier": 2,
+"topics": [
+"task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": true,
+"state": "NJ",
+"last_action": "2026-10-08",
+"momentum": 0.166
+},
+{
 "id": "pa-2025-hb-2637",
 "identifier": "HB2637",
 "title": "Providing for a temporary prohibition on artificial intelligence chatbots in children's toys and for Joint State Government Commission study; establishing an advisory committee; and imposing penalties.",
@@ -19839,6 +23774,18 @@
 "momentum": 0.164
 },
 {
+"id": "pa-2025-hb-2825",
+"identifier": "HB2825",
+"title": "Providing for automated license plate reader systems; imposing duties on the Pennsylvania State Police; and imposing penalties.",
+"tier": 2,
+"topics": [],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "PA",
+"last_action": "2026-10-05",
+"momentum": 0.164
+},
+{
 "id": "pa-2025-hb-2829",
 "identifier": "HB2829",
 "title": "Providing for the establishment of standards, protections and transparency of artificial intelligence frameworks developed by frontier developers; imposing duties on the Pennsylvania Emergency Management Agency and the Attorney General; and imposing penalties.",
@@ -19852,6 +23799,20 @@
 "state": "PA",
 "last_action": "2026-10-05",
 "momentum": 0.164
+},
+{
+"id": "va-2027-sb-838",
+"identifier": "SB838",
+"title": "Surveillance pricing practices; consumer transactions, civil penalties.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "VA",
+"last_action": "2026-10-02",
+"momentum": 0.162
 },
 {
 "id": "nj-2026-s-4075",
@@ -20376,6 +24337,20 @@
 "momentum": 0.152
 },
 {
+"id": "nj-2026-a-5502",
+"identifier": "A5502",
+"title": "\"Fair Wage Protection Act\"; prohibits use of surveillance wage setting through use of wage setting algorithm.",
+"tier": 1,
+"topics": [
+"employment"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-09-14",
+"momentum": 0.152
+},
+{
 "id": "us-119-hr-10362",
 "identifier": "H.R. 10362",
 "title": "Stop Rogue AI Act",
@@ -20537,6 +24512,20 @@
 "state": "US",
 "last_action": "2026-08-06",
 "momentum": 0.131
+},
+{
+"id": "ma-2025-h-4402",
+"identifier": "H4402",
+"title": "Authorizing automated curb enforcement and improving parking violation procedures",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MA",
+"last_action": "2026-08-04",
+"momentum": 0.129
 },
 {
 "id": "us-119-hr-10025",
@@ -20923,6 +24912,21 @@
 "momentum": 0.115
 },
 {
+"id": "pa-2025-sb-1401",
+"identifier": "SB1401",
+"title": "Further providing for definitions, for unlawful acts or practices and exclusions, for civil penalties and for private actions.",
+"tier": 2,
+"topics": [
+"insurance",
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "PA",
+"last_action": "2026-07-08",
+"momentum": 0.114
+},
+{
 "id": "us-119-hr-9566",
 "identifier": "H.R. 9566",
 "title": "To establish a pilot program for use by U.S. Customs and Border Protection at land ports of entry along the Arizona border to assess the use of artificial intelligence through an anomaly detection algorithm, and for other purposes.",
@@ -20947,6 +24951,34 @@
 "state": "US",
 "last_action": "2026-07-02",
 "momentum": 0.111
+},
+{
+"id": "nj-2026-s-451",
+"identifier": "S451",
+"title": "Establishes \"Forbidding the Algorithmic Inflation of Rent (FAIR) Act.\"",
+"tier": 2,
+"topics": [],
+"stage": "in_committee",
+"cleared_committee": true,
+"state": "NJ",
+"last_action": "2026-06-30",
+"momentum": 0.11
+},
+{
+"id": "nj-2026-s-3612",
+"identifier": "S3612",
+"title": "Establishes \"Fair Price Protection Act.\"",
+"tier": 2,
+"topics": [
+"disclosure-labeling",
+"algorithmic-pricing",
+"task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": true,
+"state": "NJ",
+"last_action": "2026-06-30",
+"momentum": 0.11
 },
 {
 "id": "us-119-hr-9546",
@@ -21297,6 +25329,20 @@
 "momentum": 0.103
 },
 {
+"id": "nj-2026-a-5292",
+"identifier": "A5292",
+"title": "Requires guidelines on use of instructional technology to be developed by DOE and policy to be adopted by governing body of public school.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-06-18",
+"momentum": 0.103
+},
+{
 "id": "us-119-hr-8671",
 "identifier": "H.R. 8671",
 "title": "Bank Fraud Technology Advancement Act of 2026",
@@ -21589,6 +25635,20 @@
 "momentum": 0.1
 },
 {
+"id": "nj-2026-s-4314",
+"identifier": "S4314",
+"title": "Prohibits personalized algorithmic pricing and surveillance-based pricing by certain retailers in online commerce.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-05-21",
+"momentum": 0.1
+},
+{
 "id": "pa-2025-sb-1332",
 "identifier": "SB1332",
 "title": "Providing for notice of use of artificial intelligence or generative artificial intelligence in political advertisements.",
@@ -21632,6 +25692,22 @@
 "cleared_committee": false,
 "state": "US",
 "last_action": "2026-05-21",
+"momentum": 0.1
+},
+{
+"id": "mi-2025-sb-0991",
+"identifier": "SB0991",
+"title": "Trade: consumer goods and services; use of certain algorithms and protected class data to set prices; prohibit. Amends sec. 3 of 1976 PA 331 (MCL 445.903) & adds sec. 3j.",
+"tier": 2,
+"topics": [
+"employment",
+"health-care",
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MI",
+"last_action": "2026-05-20",
 "momentum": 0.1
 },
 {
@@ -21795,6 +25871,21 @@
 "momentum": 0.1
 },
 {
+"id": "ca-2025-sb-1217",
+"identifier": "SB1217",
+"title": "Nonconsensual Intimate Image Clearinghouse.",
+"tier": 2,
+"topics": [
+"sexual-deepfakes",
+"task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": true,
+"state": "CA",
+"last_action": "2026-05-14",
+"momentum": 0.1
+},
+{
 "id": "ca-2025-sb-1248",
 "identifier": "SB1248",
 "title": "State agencies: automated decision systems.",
@@ -21802,6 +25893,21 @@
 "topics": [
 "consequential-decisions",
 "government-use"
+],
+"stage": "in_committee",
+"cleared_committee": true,
+"state": "CA",
+"last_action": "2026-05-14",
+"momentum": 0.1
+},
+{
+"id": "ca-2025-ab-2431",
+"identifier": "AB2431",
+"title": "Downcoding medical claims.",
+"tier": 2,
+"topics": [
+"health-care",
+"insurance"
 ],
 "stage": "in_committee",
 "cleared_committee": true,
@@ -22118,6 +26224,34 @@
 "momentum": 0.1
 },
 {
+"id": "nc-2025-s-835",
+"identifier": "S835",
+"title": "Surveillance Pricing Ban",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NC",
+"last_action": "2026-04-28",
+"momentum": 0.1
+},
+{
+"id": "nc-2025-s-839",
+"identifier": "S839",
+"title": "Price Transparency Act",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NC",
+"last_action": "2026-04-28",
+"momentum": 0.1
+},
+{
 "id": "us-119-hr-8516",
 "identifier": "H.R. 8516",
 "title": "American Leadership in AI Act",
@@ -22351,6 +26485,20 @@
 "momentum": 0.1
 },
 {
+"id": "mi-2025-hb-5771",
+"identifier": "HB5771",
+"title": "Consumer protection: other; surveillance pricing; prohibit. Amends secs. 3, 5 & 11 of 1976 PA 331 (MCL 445.903 et seq.) & adds sec. 3p.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MI",
+"last_action": "2026-04-14",
+"momentum": 0.1
+},
+{
 "id": "pa-2025-hb-2375",
 "identifier": "HB2375",
 "title": "In charter schools, further providing for definitions, for charter school requirements, for establishment of charter school, for causes for nonrenewal or termination, for powers and duties of department, for cyber charter school requirements and prohibitions and for establishment of cyber charter school; and, in the State Board of Education, further providing for powers and duties of the board.",
@@ -22431,6 +26579,20 @@
 "topics": [
 "sexual-deepfakes",
 "task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MA",
+"last_action": "2026-03-26",
+"momentum": 0.1
+},
+{
+"id": "ma-2025-h-1593",
+"identifier": "H1593",
+"title": "Protecting minors from the creation of computer-generated child sexual abuse visual materials",
+"tier": 1,
+"topics": [
+"sexual-deepfakes"
 ],
 "stage": "in_committee",
 "cleared_committee": false,
@@ -22557,6 +26719,20 @@
 "momentum": 0.1
 },
 {
+"id": "mi-2025-hb-4538",
+"identifier": "HB4538",
+"title": "Housing: landlord and tenants; use of certain software to share pricing information and set rent rates; prohibit. Amends title & sec. 1 of 1972 PA 348 (MCL 554.601) & adds sec. 1e.",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MI",
+"last_action": "2026-03-19",
+"momentum": 0.1
+},
+{
 "id": "mi-2025-hb-4668",
 "identifier": "HB4668",
 "title": "Trade: business regulation; requirements and safety standards for developers of certain artificial intelligence models; provide for. Creates new act.",
@@ -22618,6 +26794,24 @@
 "tier": 1,
 "topics": [
 "disclosure-labeling"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-03-19",
+"momentum": 0.1
+},
+{
+"id": "nj-2026-a-4742",
+"identifier": "A4742",
+"title": "Establishes \"Fair Pricing and Transparency Act.\"",
+"tier": 2,
+"topics": [
+"employment",
+"disclosure-labeling",
+"health-care",
+"insurance",
+"task-forces-studies"
 ],
 "stage": "in_committee",
 "cleared_committee": false,
@@ -22726,6 +26920,18 @@
 "momentum": 0.1
 },
 {
+"id": "nj-2026-a-4685",
+"identifier": "A4685",
+"title": "Prohibits use and sale of algorithmic devices that set sale price of goods or services.",
+"tier": 1,
+"topics": [],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-03-16",
+"momentum": 0.1
+},
+{
 "id": "nj-2026-a-4710",
 "identifier": "A4710",
 "title": "\"Clean Energy AI Incentivization Act\"; directs BPU to incentivize artificial intelligence centers to bring their own self-sufficient, clean energy.",
@@ -22752,6 +26958,24 @@
 "momentum": 0.1
 },
 {
+"id": "nj-2026-s-3952",
+"identifier": "S3952",
+"title": "Establishes \"Fair Pricing and Transparency Act.\"",
+"tier": 2,
+"topics": [
+"employment",
+"disclosure-labeling",
+"health-care",
+"insurance",
+"task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-03-16",
+"momentum": 0.1
+},
+{
 "id": "pa-2025-hb-2288",
 "identifier": "HB2288",
 "title": "Providing for artificial intelligence training disclosure.",
@@ -22764,6 +26988,20 @@
 "momentum": 0.1
 },
 {
+"id": "ma-2025-s-994",
+"identifier": "S994",
+"title": "Prohibiting algorithmic rent setting",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MA",
+"last_action": "2026-03-12",
+"momentum": 0.1
+},
+{
 "id": "nj-2026-s-3883",
 "identifier": "S3883",
 "title": "Requires boards of education to adopt policy on use of surveillance systems with artificial intelligence capabilities.",
@@ -22772,6 +27010,20 @@
 "stage": "in_committee",
 "cleared_committee": false,
 "state": "NJ",
+"last_action": "2026-03-12",
+"momentum": 0.1
+},
+{
+"id": "ma-2025-s-2983",
+"identifier": "S2983",
+"title": "Prohibiting algorithmic rent setting",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MA",
 "last_action": "2026-03-12",
 "momentum": 0.1
 },
@@ -22800,6 +27052,21 @@
 "momentum": 0.1
 },
 {
+"id": "md-2026-hb-268",
+"identifier": "HB268",
+"title": "Information Technology - Establishment of the Office of Enterprise Data and State Chief Data Officer and Collaboration With Agency Data Officers",
+"tier": 2,
+"topics": [
+"government-use",
+"task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MD",
+"last_action": "2026-03-09",
+"momentum": 0.1
+},
+{
 "id": "ma-2025-h-495",
 "identifier": "H495",
 "title": "Reducing emissions from artificial intelligence",
@@ -22814,6 +27081,20 @@
 "momentum": 0.1
 },
 {
+"id": "nj-2026-s-3732",
+"identifier": "S3732",
+"title": "Prohibits certain businesses from using dynamic, surveillance, or personalized algorithmic pricing when selling groceries to consumers.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-03-05",
+"momentum": 0.1
+},
+{
 "id": "us-119-hr-7826",
 "identifier": "H.R. 7826",
 "title": "HBCU AI Research Leadership Act",
@@ -22823,6 +27104,20 @@
 "cleared_committee": false,
 "state": "US",
 "last_action": "2026-03-05",
+"momentum": 0.1
+},
+{
+"id": "mi-2025-sb-0794",
+"identifier": "SB0794",
+"title": "Housing: landlord and tenants; use of certain software to share pricing information and set rent rates; prohibit. Amends title & sec. 1 of 1972 PA 348 (MCL 554.601) & adds sec. 1e.",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MI",
+"last_action": "2026-03-04",
 "momentum": 0.1
 },
 {
@@ -23079,6 +27374,32 @@
 "momentum": 0.1
 },
 {
+"id": "md-2026-sb-989",
+"identifier": "SB989",
+"title": "Child Exploitation Material - Civil and Criminal Actions (Safe Kids Act)",
+"tier": 2,
+"topics": [],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MD",
+"last_action": "2026-02-18",
+"momentum": 0.1
+},
+{
+"id": "md-2026-hb-314",
+"identifier": "HB314",
+"title": "Automation Technology Deployment Assessment and Displaced Employee Retraining Fund - Established",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MD",
+"last_action": "2026-02-17",
+"momentum": 0.1
+},
+{
 "id": "md-2026-hb-1399",
 "identifier": "HB1399",
 "title": "Consumer Protection - Consumer Reporting Agencies - Use of Algorithmic Systems",
@@ -23090,6 +27411,20 @@
 "cleared_committee": false,
 "state": "MD",
 "last_action": "2026-02-17",
+"momentum": 0.1
+},
+{
+"id": "md-2026-hb-1475",
+"identifier": "HB1475",
+"title": "Consumer Protection - Dynamic Pricing Disclosure and Prohibition on Rent-Setting",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MD",
+"last_action": "2026-02-16",
 "momentum": 0.1
 },
 {
@@ -23235,6 +27570,23 @@
 "momentum": 0.1
 },
 {
+"id": "sc-2025-s-0919",
+"identifier": "S0919",
+"title": "Protection of Minors from Pornography and Obscenities Act",
+"tier": 2,
+"topics": [
+"employment",
+"election-deepfakes",
+"sexual-deepfakes",
+"health-care"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "SC",
+"last_action": "2026-02-11",
+"momentum": 0.1
+},
+{
 "id": "sc-2025-h-5138",
 "identifier": "H5138",
 "title": "Chatbot Regulation",
@@ -23289,6 +27641,34 @@
 "momentum": 0.1
 },
 {
+"id": "ma-2025-s-1174",
+"identifier": "S1174",
+"title": "Protecting minors from the creation of computer-generated child sexual abuse visual materials",
+"tier": 1,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MA",
+"last_action": "2026-02-05",
+"momentum": 0.1
+},
+{
+"id": "md-2026-hb-719",
+"identifier": "HB719",
+"title": "Public Safety - Immigration Enforcement - Prohibition Against Sanctuary Policies",
+"tier": 2,
+"topics": [
+"employment"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MD",
+"last_action": "2026-02-05",
+"momentum": 0.1
+},
+{
 "id": "md-2026-hb-712",
 "identifier": "HB712",
 "title": "Civil Actions - Product Liability - Artificial Intelligence Systems",
@@ -23298,6 +27678,46 @@
 "consequential-decisions",
 "health-care"
 ],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MD",
+"last_action": "2026-02-05",
+"momentum": 0.1
+},
+{
+"id": "md-2026-hb-762",
+"identifier": "HB762",
+"title": "Law Enforcement – Use of Facial Recognition Technology – Images Captured by Camera Affixed to Dwelling Exterior",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MD",
+"last_action": "2026-02-05",
+"momentum": 0.1
+},
+{
+"id": "md-2026-hb-756",
+"identifier": "HB756",
+"title": "Law Enforcement - Use of Facial Recognition Technology - Images Captured in Dwelling Interior",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MD",
+"last_action": "2026-02-05",
+"momentum": 0.1
+},
+{
+"id": "md-2026-hb-924",
+"identifier": "HB924",
+"title": "Child Exploitation Material - Civil and Criminal Actions (Safe Kids Act)",
+"tier": 2,
+"topics": [],
 "stage": "in_committee",
 "cleared_committee": false,
 "state": "MD",
@@ -23402,6 +27822,23 @@
 "momentum": 0.1
 },
 {
+"id": "ca-2025-ab-1355",
+"identifier": "AB1355",
+"title": "Location privacy.",
+"tier": 2,
+"topics": [
+"health-care",
+"insurance",
+"facial-recognition",
+"task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": true,
+"state": "CA",
+"last_action": "2026-02-02",
+"momentum": 0.1
+},
+{
 "id": "pa-2025-sb-293",
 "identifier": "SB293",
 "title": "Providing for a report on artificial intelligence in the workforce; and imposing duties on the Department of Labor and Industry and Department of Community and Economic Development.",
@@ -23457,6 +27894,20 @@
 "momentum": 0.1
 },
 {
+"id": "nj-2026-s-3268",
+"identifier": "S3268",
+"title": "Prohibits use of facial recognition technology on consumer except for legitimate safety purpose.",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-02-02",
+"momentum": 0.1
+},
+{
 "id": "md-2026-hb-9",
 "identifier": "HB9",
 "title": "3-1-1 Systems - Expansion Program and Oversight Board - Establishment",
@@ -23465,6 +27916,18 @@
 "chatbots-minors",
 "government-use"
 ],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MD",
+"last_action": "2026-01-28",
+"momentum": 0.1
+},
+{
+"id": "md-2026-hb-434",
+"identifier": "HB434",
+"title": "Residential Leases - Use of Algorithmic Device by Landlord to Determine Rent, Occupancy, and Lease Terms - Prohibition",
+"tier": 1,
+"topics": [],
 "stage": "in_committee",
 "cleared_committee": false,
 "state": "MD",
@@ -23574,6 +28037,18 @@
 "stage": "in_committee",
 "cleared_committee": false,
 "state": "MA",
+"last_action": "2026-01-20",
+"momentum": 0.1
+},
+{
+"id": "ak-2025-hb-251",
+"identifier": "HB251",
+"title": "Definitions Of Person/life",
+"tier": 2,
+"topics": [],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "AK",
 "last_action": "2026-01-20",
 "momentum": 0.1
 },
@@ -23746,6 +28221,20 @@
 "momentum": 0.1
 },
 {
+"id": "nj-2026-s-1029",
+"identifier": "S1029",
+"title": "Requires collection of data by health insurers regarding health insurance claims and decisions made using automated utilization management systems.",
+"tier": 2,
+"topics": [
+"insurance"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-01-13",
+"momentum": 0.1
+},
+{
 "id": "nj-2026-s-2862",
 "identifier": "S2862",
 "title": "Requires school districts to provide instruction on artificial intelligence; requires Secretary of Higher Education to develop artificial intelligence model curricula.",
@@ -23782,6 +28271,34 @@
 "title": "Requires artificial intelligence companies to conduct safety tests and report results to Office of Information Technology.",
 "tier": 1,
 "topics": [],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-01-13",
+"momentum": 0.1
+},
+{
+"id": "nj-2026-s-2625",
+"identifier": "S2625",
+"title": "Creates separate crime for items depicting sexual exploitation or abuse of children; concerns computer generated or manipulated sexually explicit images.",
+"tier": 1,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-01-13",
+"momentum": 0.1
+},
+{
+"id": "nj-2026-s-1464",
+"identifier": "S1464",
+"title": "Prohibits use of biometric surveillance system by business entity under certain circumstances.",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
 "stage": "in_committee",
 "cleared_committee": false,
 "state": "NJ",
@@ -23985,6 +28502,18 @@
 "momentum": 0.1
 },
 {
+"id": "nj-2026-a-3989",
+"identifier": "A3989",
+"title": "Restricts use and sale of algorithmic devices for establishing rent price or occupancy of residential property.",
+"tier": 1,
+"topics": [],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-01-13",
+"momentum": 0.1
+},
+{
 "id": "nj-2026-a-2620",
 "identifier": "A2620",
 "title": "Establishes task force to research and report on potential sources of funding for artificial intelligence initiatives and appropriate tax incentives to support businesses impacted by expansion of use of artificial intelligence.",
@@ -24049,6 +28578,18 @@
 "topics": [
 "government-use"
 ],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NJ",
+"last_action": "2026-01-13",
+"momentum": 0.1
+},
+{
+"id": "nj-2026-a-2299",
+"identifier": "A2299",
+"title": "Prohibits use and sale of algorithmic devices for setting rent price or occupancy of residential dwelling units.",
+"tier": 1,
+"topics": [],
 "stage": "in_committee",
 "cleared_committee": false,
 "state": "NJ",
@@ -24401,6 +28942,20 @@
 "momentum": 0.1
 },
 {
+"id": "ma-2025-s-1731",
+"identifier": "S1731",
+"title": "To promote transparency of facial recognition and driver's license photos",
+"tier": 1,
+"topics": [
+"facial-recognition"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MA",
+"last_action": "2025-12-04",
+"momentum": 0.1
+},
+{
 "id": "us-119-hr-6371",
 "identifier": "H.R. 6371",
 "title": "No Robot Bosses Act",
@@ -24621,6 +29176,51 @@
 "momentum": 0.1
 },
 {
+"id": "ma-2025-h-1946",
+"identifier": "H1946",
+"title": "To implement the recommendations of the special commission on facial recognition technology",
+"tier": 1,
+"topics": [
+"facial-recognition",
+"task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MA",
+"last_action": "2025-10-23",
+"momentum": 0.1
+},
+{
+"id": "ma-2025-h-4640",
+"identifier": "H4640",
+"title": "To implement the recommendations of the special commission on facial recognition technology",
+"tier": 1,
+"topics": [
+"facial-recognition",
+"task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MA",
+"last_action": "2025-10-23",
+"momentum": 0.1
+},
+{
+"id": "ma-2025-s-1053",
+"identifier": "S1053",
+"title": "To implement the recommendations of the special commission on facial recognition technology",
+"tier": 1,
+"topics": [
+"facial-recognition",
+"task-forces-studies"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MA",
+"last_action": "2025-10-20",
+"momentum": 0.1
+},
+{
 "id": "ma-2025-h-1136",
 "identifier": "H1136",
 "title": "Improving the health insurance prior authorization process",
@@ -24717,6 +29317,20 @@
 "stage": "in_committee",
 "cleared_committee": false,
 "state": "MA",
+"last_action": "2025-10-16",
+"momentum": 0.1
+},
+{
+"id": "pa-2025-hb-1942",
+"identifier": "HB1942",
+"title": "Providing for prohibition on surveillance pricing; and imposing penalties.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "PA",
 "last_action": "2025-10-16",
 "momentum": 0.1
 },
@@ -24818,6 +29432,18 @@
 "cleared_committee": false,
 "state": "US",
 "last_action": "2025-09-18",
+"momentum": 0.1
+},
+{
+"id": "mi-2025-hb-4938",
+"identifier": "HB4938",
+"title": "State: other; distribution of certain material; prohibit. Creates new act.",
+"tier": 2,
+"topics": [],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MI",
+"last_action": "2025-09-16",
 "momentum": 0.1
 },
 {
@@ -24966,6 +29592,20 @@
 "momentum": 0.1
 },
 {
+"id": "ma-2025-h-99",
+"identifier": "H99",
+"title": "Relative to surveillance pricing in grocery stores",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MA",
+"last_action": "2025-08-18",
+"momentum": 0.1
+},
+{
 "id": "us-119-hr-1569",
 "identifier": "H.R. 1569",
 "title": "CATCH Fentanyl Act",
@@ -25015,6 +29655,20 @@
 "cleared_committee": false,
 "state": "US",
 "last_action": "2025-08-05",
+"momentum": 0.1
+},
+{
+"id": "pa-2025-hb-1779",
+"identifier": "HB1779",
+"title": "In preliminary provisions, providing for algorithmic pricing transparency and fairness; and imposing duties on the Office of Attorney General and Bureau of Consumer Protection.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "PA",
+"last_action": "2025-08-04",
 "momentum": 0.1
 },
 {
@@ -25343,12 +29997,40 @@
 "momentum": 0.1
 },
 {
+"id": "ma-2025-s-47",
+"identifier": "S47",
+"title": "Relative to surveillance pricing in grocery stores",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MA",
+"last_action": "2025-05-12",
+"momentum": 0.1
+},
+{
 "id": "ma-2025-s-49",
 "identifier": "S49",
 "title": "Relative to cybersecurity and artificial intelligence",
 "tier": 1,
 "topics": [
 "employment"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MA",
+"last_action": "2025-05-12",
+"momentum": 0.1
+},
+{
+"id": "ma-2025-s-2515",
+"identifier": "S2515",
+"title": "Relative to surveillance pricing in grocery stores",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
 ],
 "stage": "in_committee",
 "cleared_committee": false,
@@ -25420,6 +30102,20 @@
 "cleared_committee": true,
 "state": "US",
 "last_action": "2025-04-28",
+"momentum": 0.1
+},
+{
+"id": "nc-2025-h-970",
+"identifier": "H970",
+"title": "Preventing Algorithmic Rent Fixing",
+"tier": 2,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "NC",
+"last_action": "2025-04-14",
 "momentum": 0.1
 },
 {
@@ -25631,6 +30327,20 @@
 "momentum": 0.1
 },
 {
+"id": "mi-2025-hb-4232",
+"identifier": "HB4232",
+"title": "State management: funds; public safety and violence prevention fund; create. Amends title & sec. 2 of 2000 PA 489 (MCL 12.252) & adds secs. 11a & 11b. TIE BAR WITH: HB 4231'25",
+"tier": 2,
+"topics": [
+"facial-recognition"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "MI",
+"last_action": "2025-03-18",
+"momentum": 0.1
+},
+{
 "id": "nc-2025-h-375",
 "identifier": "H375",
 "title": "AI/Ban Deceptive Ads",
@@ -25673,6 +30383,22 @@
 "cleared_committee": false,
 "state": "US",
 "last_action": "2025-03-06",
+"momentum": 0.1
+},
+{
+"id": "sc-2025-h-3641",
+"identifier": "H3641",
+"title": "MPIC",
+"tier": 2,
+"topics": [
+"employment",
+"sexual-deepfakes",
+"health-care"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "SC",
+"last_action": "2025-03-05",
 "momentum": 0.1
 },
 {
@@ -25853,6 +30579,20 @@
 "momentum": 0.1
 },
 {
+"id": "sc-2025-s-0072",
+"identifier": "S0072",
+"title": "Distribution of Intimate Images",
+"tier": 2,
+"topics": [
+"sexual-deepfakes"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "SC",
+"last_action": "2025-01-14",
+"momentum": 0.1
+},
+{
 "id": "us-119-hr-334",
 "identifier": "H.R. 334",
 "title": "To amend the Communications Act of 1934 to establish technical and procedural standards for artificial or prerecorded voice systems created through generative artificial intelligence, and for other purposes.",
@@ -26012,6 +30752,23 @@
 "state": "WA",
 "last_action": "2026-12-08",
 "momentum": 0.1
+},
+{
+"id": "ut-2027-sb-0034",
+"identifier": "SB0034",
+"title": "Law Enforcement Technology Amendments",
+"tier": 2,
+"topics": [
+"employment",
+"government-use",
+"facial-recognition",
+"task-forces-studies"
+],
+"stage": "introduced",
+"cleared_committee": false,
+"state": "UT",
+"last_action": "2026-12-07",
+"momentum": 0.099
 },
 {
 "id": "ca-2027-ab-1",
@@ -26235,6 +30992,21 @@
 "momentum": 0.098
 },
 {
+"id": "mo-2027-hb-399",
+"identifier": "HB399",
+"title": "Establishes the Missouri Consumer Fair Pricing Protection Act",
+"tier": 2,
+"topics": [
+"employment",
+"algorithmic-pricing"
+],
+"stage": "introduced",
+"cleared_committee": false,
+"state": "MO",
+"last_action": "2026-12-03",
+"momentum": 0.098
+},
+{
 "id": "tx-2027-sb-485",
 "identifier": "SB485",
 "title": "Relating to the use of artificial intelligence systems by residential property and personal automobile insurers.",
@@ -26357,6 +31129,18 @@
 "employment",
 "government-use"
 ],
+"stage": "introduced",
+"cleared_committee": false,
+"state": "MO",
+"last_action": "2026-12-01",
+"momentum": 0.098
+},
+{
+"id": "mo-2027-hb-332",
+"identifier": "HB332",
+"title": "Establishes additional requirements for computer science courses in schools",
+"tier": 2,
+"topics": [],
 "stage": "introduced",
 "cleared_committee": false,
 "state": "MO",
@@ -26591,6 +31375,20 @@
 "momentum": 0.098
 },
 {
+"id": "tn-2027-hb-0021",
+"identifier": "HB0021",
+"title": "AN ACT to amend Tennessee Code Annotated, Title 47, Chapter 18, Part 1, relative to algorithmic pricing.",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "introduced",
+"cleared_committee": false,
+"state": "TN",
+"last_action": "2026-11-30",
+"momentum": 0.098
+},
+{
 "id": "us-119-s-5171",
 "identifier": "S. 5171",
 "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
@@ -26634,6 +31432,21 @@
 "state": "AZ",
 "last_action": "2026-11-23",
 "momentum": 0.096
+},
+{
+"id": "tx-2027-hb-1273",
+"identifier": "HB1273",
+"title": "Relating to the siting, construction, permitting, and operation of certain data centers; requiring local option elections; imposing a temporary moratorium; establishing an annual payments to county residents; repealing certain tax exemptions; providing civil penalties.",
+"tier": 2,
+"topics": [
+"government-use",
+"task-forces-studies"
+],
+"stage": "introduced",
+"cleared_committee": false,
+"state": "TX",
+"last_action": "2026-11-20",
+"momentum": 0.095
 },
 {
 "id": "us-119-s-5785",
@@ -26775,6 +31588,18 @@
 "momentum": 0.092
 },
 {
+"id": "tx-2027-sb-255",
+"identifier": "SB255",
+"title": "Relating to the use of certain algorithmic devices in the determination of residential rental prices.",
+"tier": 1,
+"topics": [],
+"stage": "introduced",
+"cleared_committee": false,
+"state": "TX",
+"last_action": "2026-11-09",
+"momentum": 0.092
+},
+{
 "id": "tx-2027-hb-605",
 "identifier": "HB605",
 "title": "Relating to the establishment of the Texas Department of Artificial Intelligence and oversight of artificial intelligence systems used by state agencies.",
@@ -26846,6 +31671,21 @@
 "momentum": 0.092
 },
 {
+"id": "tx-2027-sb-296",
+"identifier": "SB296",
+"title": "Relating to the siting, construction, permitting, and operation of certain data centers; requiring local option elections; imposing a temporary moratorium; establishing an annual payments to county residents; repealing certain tax exemptions; providing civil penalties.",
+"tier": 2,
+"topics": [
+"government-use",
+"task-forces-studies"
+],
+"stage": "introduced",
+"cleared_committee": false,
+"state": "TX",
+"last_action": "2026-11-09",
+"momentum": 0.092
+},
+{
 "id": "tx-2027-hb-248",
 "identifier": "HB248",
 "title": "Relating to the inclusion of provenance data on certain content created or posted on a social media platform.",
@@ -26904,6 +31744,18 @@
 "momentum": 0.092
 },
 {
+"id": "tx-2027-hb-950",
+"identifier": "HB950",
+"title": "Relating to the use of certain algorithmic devices in the determination of residential rental prices.",
+"tier": 1,
+"topics": [],
+"stage": "introduced",
+"cleared_committee": false,
+"state": "TX",
+"last_action": "2026-11-09",
+"momentum": 0.092
+},
+{
 "id": "tx-2027-hb-416",
 "identifier": "HB416",
 "title": "Relating to a restriction on state agency deployment and use of an artificial intelligence system regarding an employment decision or confidential information.",
@@ -26926,6 +31778,18 @@
 "topics": [
 "government-use"
 ],
+"stage": "introduced",
+"cleared_committee": false,
+"state": "TX",
+"last_action": "2026-11-09",
+"momentum": 0.092
+},
+{
+"id": "tx-2027-sb-156",
+"identifier": "SB156",
+"title": "Relating to the use of certain algorithmic devices in the determination of residential rental prices.",
+"tier": 1,
+"topics": [],
 "stage": "introduced",
 "cleared_committee": false,
 "state": "TX",
@@ -28296,6 +33160,20 @@
 "momentum": 0.05
 },
 {
+"id": "ca-2025-ab-1900",
+"identifier": "AB1900",
+"title": "Guaranteed Health Care for All.",
+"tier": 2,
+"topics": [
+"health-care"
+],
+"stage": "introduced",
+"cleared_committee": false,
+"state": "CA",
+"last_action": "2026-04-20",
+"momentum": 0.05
+},
+{
 "id": "us-119-s-3269",
 "identifier": "S. 3269",
 "title": "Liquid Cooling for AI Act of 2025",
@@ -28615,6 +33493,20 @@
 "tier": 1,
 "topics": [
 "task-forces-studies"
+],
+"stage": "introduced",
+"cleared_committee": false,
+"state": "OH",
+"last_action": "2026-02-04",
+"momentum": 0.05
+},
+{
+"id": "oh-2025-hb-665",
+"identifier": "HB665",
+"title": "Regulate the use of pricing algorithms",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
 ],
 "stage": "introduced",
 "cleared_committee": false,
@@ -29497,6 +34389,20 @@
 "cleared_committee": false,
 "state": "US",
 "last_action": "2025-02-25",
+"momentum": 0.05
+},
+{
+"id": "oh-2025-sb-79",
+"identifier": "SB79",
+"title": "Regulate the use of pricing algorithms",
+"tier": 1,
+"topics": [
+"algorithmic-pricing"
+],
+"stage": "introduced",
+"cleared_committee": false,
+"state": "OH",
+"last_action": "2025-02-12",
 "momentum": 0.05
 },
 {

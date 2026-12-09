@@ -1,0 +1,103 @@
+{
+ "id": "nj-2026-a-759",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A759",
+ "title": "Requires AG to study law enforcement use of facial recognition technology and issue report with recommendations for Statewide policy.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "facial-recognition",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-10-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported out of Assembly Committee, 2nd Reading",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Al Abdelaziz",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-035"
+  },
+  {
+   "name": "Verlina Reynolds-Jackson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-015"
+  },
+  {
+   "name": "Ellen Park",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-037"
+  },
+  {
+   "name": "Erik Peterson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-023"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-10-19",
+   "chamber": "lower",
+   "motion": "Assembly Public Safety and Preparedness Committee Committee: Reported Favorably",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A759"
+  }
+ ],
+ "signals": {
+  "days_since_action": 51,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.172
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A1000/759_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A759/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

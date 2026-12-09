@@ -1,0 +1,102 @@
+{
+ "id": "nj-2026-a-5396",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A5396",
+ "title": "Requires large-scale data centers to submit water supply emergency contingency plan to DEP and municipalities.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-09-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-09-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-09-10",
+  "last_action": "2026-12-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Heather Simmons",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-003"
+  },
+  {
+   "name": "Annette Quijano",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Michael Venezia",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-034"
+  },
+  {
+   "name": "Andrea Katz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-008"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-12-03",
+   "chamber": "lower",
+   "motion": "Assembly Telecommunications and Utilities Committee: Reported with Amendments",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5396"
+  }
+ ],
+ "signals": {
+  "days_since_action": 6,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.197
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A5500/5396_R1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5396/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

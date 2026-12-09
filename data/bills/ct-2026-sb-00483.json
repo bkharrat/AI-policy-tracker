@@ -1,0 +1,165 @@
+{
+ "id": "ct-2026-sb-00483",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2026 General Assembly",
+ "identifier": "SB00483",
+ "title": "An Act Establishing The Crime Of Digital Defrauding.",
+ "summary": {
+  "text": "To establish the crime of digital forgery.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-11"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-11"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-05"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-06"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-11",
+  "last_action": "2026-06-04",
+  "enacted": "2026-05-06",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by the Governor",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "John Kissel",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-007"
+  },
+  {
+   "name": "Paul Cicarella",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-034"
+  },
+  {
+   "name": "Hubert Delany",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-144"
+  },
+  {
+   "name": "Anthony Nolan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Tony Scott",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-112"
+  },
+  {
+   "name": "Henry Genga",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Kaitlyn Shake",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-120"
+  },
+  {
+   "name": "William Pizzuto",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-071"
+  },
+  {
+   "name": "Kathy Kennedy",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-119"
+  },
+  {
+   "name": "Heather Bond Somers",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "Stephen Harding",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-030"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-06",
+   "chamber": "upper",
+   "motion": "Senate Roll Call Vote 360 ",
+   "yes": 33,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00360-R00SB00483-SV.PDF"
+  },
+  {
+   "date": "2026-05-06",
+   "chamber": "lower",
+   "motion": "House Roll Call Vote 315 AS AMENDED ",
+   "yes": 149,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2026/VOTE/H/PDF/2026HV-00315-R00SB00483-HV.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 188,
+  "bipartisan_share": 0.364,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00119-R00SB-00483-PA.PDF",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/SB00483/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

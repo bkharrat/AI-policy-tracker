@@ -1,0 +1,80 @@
+{
+ "id": "nj-2026-s-4314",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "S4314",
+ "title": "Prohibits personalized algorithmic pricing and surveillance-based pricing by certain retailers in online commerce.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-05-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-21",
+  "last_action": "2026-05-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced in the Senate, Referred to Senate Commerce Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Joseph Cryan",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-020"
+  },
+  {
+   "name": "Patrick Diegnan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 202,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/S4500/4314_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S4314/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

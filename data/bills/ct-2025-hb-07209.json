@@ -1,0 +1,71 @@
+{
+ "id": "ct-2025-hb-07209",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2025 General Assembly",
+ "identifier": "HB07209",
+ "title": "An Act Concerning Legal Proceedings Involving Housing Matters And The Impermissible Use Of Pricing Algorithms And Competitors' Sensitive Data To Set Rental Prices.",
+ "summary": {
+  "text": "To provide additional legal protections to persons who are negatively impacted by housing discrimination, improper denials of affordable housing applications and the use of unfair business practices when calculating rental prices for residential dwelling units.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-10",
+  "last_action": "2025-04-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "File Number 753",
+  "chamber": "lower"
+ },
+ "sponsors": [],
+ "votes": [],
+ "signals": {
+  "days_since_action": 595,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2025/TOB/H/PDF/2025HB-07209-R01-HB.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/HB07209/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

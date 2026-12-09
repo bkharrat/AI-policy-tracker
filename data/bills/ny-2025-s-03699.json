@@ -1,0 +1,120 @@
+{
+ "id": "ny-2025-s-03699",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S03699",
+ "title": "Enacts the \"facial recognition technology study act\" to study privacy concerns and potential regulatory approaches to the development of facial recognition technology.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "facial-recognition",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-29",
+  "last_action": "2026-03-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to governmental operations",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "James Sanders",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-010"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-05",
+   "chamber": "upper",
+   "motion": "Senate Internet And Technology Committee Vote",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S3699#SC1"
+  },
+  {
+   "date": "2025-05-22",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 54,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S3699#SF1"
+  },
+  {
+   "date": "2026-02-25",
+   "chamber": "upper",
+   "motion": "Senate Internet And Technology Committee Vote",
+   "yes": 6,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S3699#SC2"
+  },
+  {
+   "date": "2026-03-16",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 60,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S3699#SF2"
+  }
+ ],
+ "signals": {
+  "days_since_action": 268,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S03699&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S03699",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S03699/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

@@ -1,0 +1,142 @@
+{
+ "id": "ri-2026-s-2428",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S2428",
+ "title": "Prohibits any person from employing dynamic or surveillance pricing practices in the sale of goods or services to consumers in Rhode Island.",
+ "summary": {
+  "text": "COMMERCIAL LAW -- GENERAL REGULATORY PROVISIONS -- DECEPTIVE TRADE PRACTICES - Prohibits any person from employing dynamic or surveillance pricing practices in the sale of goods or services to consumers in Rhode Island.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-06",
+  "last_action": "2026-03-24",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Committee recommended measure be held for further study",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Dawn Euer",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-013"
+  },
+  {
+   "name": "Ana Quezada",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Peter Appollonio",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-029"
+  },
+  {
+   "name": "Stefano Famiglietti",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Pamela Lauria",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-032"
+  },
+  {
+   "name": "Valarie Lawson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Todd Patalano",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-026"
+  },
+  {
+   "name": "Mark McKenney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-030"
+  },
+  {
+   "name": "Meghan Kallman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Thomas Paolino",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-017"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-24",
+   "chamber": "upper",
+   "motion": "Senate Committee on Commerce: Be held for further study",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://status.rilegislature.gov/committee_vote_detail.aspx?id=40953"
+  }
+ ],
+ "signals": {
+  "days_since_action": 260,
+  "bipartisan_share": 0.1,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText26/SenateText26/S2428.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/S2428/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

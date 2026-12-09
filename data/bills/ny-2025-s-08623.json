@@ -1,0 +1,126 @@
+{
+ "id": "ny-2025-s-08623",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S08623",
+ "title": "Prohibits the use of surveillance pricing, directly or indirectly; prohibits the collection, use, retention, or sharing of data to facilitate surveillance pricing; provides exceptions; provides for enforcement by the attorney general; makes related provisions.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-12-19"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-06-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-19",
+  "last_action": "2026-06-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "SUBSTITUTED BY A9349B",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Rachel May",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-048"
+  },
+  {
+   "name": "Samra Brouk",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-055"
+  },
+  {
+   "name": "Michael Gianaris",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Peter Harckham",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-040"
+  },
+  {
+   "name": "Brian Kavanagh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Gustavo Rivera",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-033"
+  },
+  {
+   "name": "Luis Sepulveda",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-032"
+  },
+  {
+   "name": "Jose Serrano",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-029"
+  },
+  {
+   "name": "Sam Sutton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 187,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S08623&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S08623B",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S08623/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

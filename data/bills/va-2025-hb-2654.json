@@ -1,0 +1,136 @@
+{
+ "id": "va-2025-hb-2654",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB2654",
+ "title": "Unlawful dissemination of intimate images of another; creates a tiered system of penalties.",
+ "summary": {
+  "text": "Unlawful dissemination of intimate images of another; penalties.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-14"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-14",
+  "last_action": "2025-02-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left in Courts of Justice",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Wren Williams",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-009"
+  },
+  {
+   "name": "Rae Cousins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-079"
+  },
+  {
+   "name": "Carrie Coyner",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-062"
+  },
+  {
+   "name": "Karrie Delaney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-067"
+  },
+  {
+   "name": "Jonathan Arnold",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Katrina Callsen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Ellen McLaughlin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Chad Green",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-069"
+  },
+  {
+   "name": "Joshua Thomas",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-31",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends laying on the table (5-Y 3-N)",
+   "yes": 5,
+   "no": 3,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2654/20251/H08001V2512212"
+  }
+ ],
+ "signals": {
+  "days_since_action": 673,
+  "bipartisan_share": 0.444,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20251/HB2654/text/HB2654HC1",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB2654/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

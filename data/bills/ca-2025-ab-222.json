@@ -1,0 +1,143 @@
+{
+ "id": "ca-2025-ab-222",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB222",
+ "title": "Data centers: power usage effectiveness: cost shifts.",
+ "summary": {
+  "text": "An act to add Section 25302.9 to the Public Resources Code, and to add and repeal Section 913.18 of the Public Utilities Code, relating to energy.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "frontier-models",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-08",
+  "last_action": "2025-08-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "In committee: Held under submission.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Rebecca Bauer-Kahan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-016"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-02",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Privacy and Consumer Protection]",
+   "yes": 13,
+   "no": 5,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB222"
+  },
+  {
+   "date": "2025-05-01",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+   "yes": 10,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB222"
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "lower",
+   "motion": "Do pass as amended",
+   "yes": 11,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB222"
+  },
+  {
+   "date": "2025-06-02",
+   "chamber": "lower",
+   "motion": "AB 222 Bauer-Kahan Assembly Third Reading",
+   "yes": 57,
+   "no": 18,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB222"
+  },
+  {
+   "date": "2025-07-01",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Judiciary]",
+   "yes": 13,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB222"
+  },
+  {
+   "date": "2025-07-15",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Appropriations]",
+   "yes": 11,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB222"
+  },
+  {
+   "date": "2025-08-18",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB222"
+  }
+ ],
+ "signals": {
+  "days_since_action": 467,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB222#95AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB222/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

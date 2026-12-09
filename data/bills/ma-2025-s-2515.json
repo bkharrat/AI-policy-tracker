@@ -1,0 +1,67 @@
+{
+ "id": "ma-2025-s-2515",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "S2515",
+ "title": "Relative to surveillance pricing in grocery stores",
+ "summary": {
+  "text": "For legislation to prohibit surveillance pricing based on the biometric data of individuals collected on the premises of a food store and food department, report the accompanying bill (Senate, No.2515).",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-05-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-05-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-12",
+  "last_action": "2025-05-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Bill reported favorably by committee and referred to the committee on Senate Ways and Means",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [],
+ "signals": {
+  "days_since_action": 576,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/S2515.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/S2515/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

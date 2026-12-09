@@ -1,0 +1,444 @@
+{
+ "id": "tn-2025-hb-1468",
+ "jurisdiction": {
+  "code": "TN",
+  "name": "Tennessee",
+  "level": "state"
+ },
+ "session": "114th General Assembly",
+ "identifier": "HB1468",
+ "title": "AN ACT to amend Tennessee Code Annotated, Title 29; Title 45; Title 47 and Title 66, relative to algorithmic pricing.",
+ "summary": {
+  "text": "As introduced, prohibits an entity from setting the price of a specific good or service using personalized algorithmic pricing; designates a violation as an unfair or deceptive act or practice affecting trade or commerce in violation of the Tennessee Consumer Protection Act of 1977. - Amends TCA Title 29; Title 45; Title 47 and Title 66.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-05",
+  "last_action": "2026-03-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Sponsor(s) withdrawn.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "John Clemmons",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-055"
+  },
+  {
+   "name": "Michele Reneau",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Harold Love",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-058"
+  },
+  {
+   "name": "Bud Hulsey",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Lowell Russell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Tom Leatherwood",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-099"
+  },
+  {
+   "name": "Rush Bricken",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Justin Lafferty",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-089"
+  },
+  {
+   "name": "Lee Reeves",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-065"
+  },
+  {
+   "name": "Ed Butler",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-041"
+  },
+  {
+   "name": "Rick Eldridge",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Greg Vital",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-029"
+  },
+  {
+   "name": "Chris Hurt",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-082"
+  },
+  {
+   "name": "Brock Martin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-079"
+  },
+  {
+   "name": "Bryan Terry",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-048"
+  },
+  {
+   "name": "Dan Howell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Timothy Hill",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-003"
+  },
+  {
+   "name": "Fred Atchley",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-012"
+  },
+  {
+   "name": "Renea Jones",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Esther Helton-Haynes",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Rusty Grills",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-077"
+  },
+  {
+   "name": "Susan Lynn",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Tim Rudd",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Kirk Haston",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-072"
+  },
+  {
+   "name": "Andrew Farmer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Johnny Shaw",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-080"
+  },
+  {
+   "name": "Jesse Chism",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-085"
+  },
+  {
+   "name": "Caleb Hemmer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-059"
+  },
+  {
+   "name": "Gloria Johnson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-090"
+  },
+  {
+   "name": "Ronnie Glynn",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-067"
+  },
+  {
+   "name": "Shaundelle Brooks",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Sam McKenzie",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Yusuf Hakeem",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Torrey Harris",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-091"
+  },
+  {
+   "name": "Bob Freeman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-056"
+  },
+  {
+   "name": "Larry Miller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-088"
+  },
+  {
+   "name": "Michael Lankford",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-075"
+  },
+  {
+   "name": "Scott Cepicky",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-064"
+  },
+  {
+   "name": "Jake McCalmon",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-063"
+  },
+  {
+   "name": "John Gillespie",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-097"
+  },
+  {
+   "name": "Tim Hicks",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Sabi Kumar",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Mike Sparks",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-049"
+  },
+  {
+   "name": "Rebecca Alexander",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Aron Maberry",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-068"
+  },
+  {
+   "name": "Paul Sherrell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-043"
+  },
+  {
+   "name": "Tom Stinnett",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Kevin Raper",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-024"
+  },
+  {
+   "name": "Elaine Davis",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Jody Barrett",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-069"
+  },
+  {
+   "name": "Monty Fritts",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Jason Powell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-053"
+  },
+  {
+   "name": "Greg Martin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-026"
+  },
+  {
+   "name": "Todd Warner",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Gabby Salinas",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Karen Camper",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-087"
+  },
+  {
+   "name": "John Crawford",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-001"
+  },
+  {
+   "name": "Iris Rudder",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Richard Scarbrough",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "William Slater",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Michele Carringer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Bo Mitchell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-050"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 266,
+  "bipartisan_share": 0.274,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.tn.gov/Bills/114/Bill/HB1468.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TN/bill/HB1468/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

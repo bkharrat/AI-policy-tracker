@@ -1,0 +1,152 @@
+{
+ "id": "va-2026-sb-535",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB535",
+ "title": "Nursing homes and certified nursing facilities; required liability insurance coverage.",
+ "summary": {
+  "text": "Nursing homes and certified nursing facilities; required liability insurance coverage. Provides that the regulations of the Board of Health shall require purchasers of licensed nursing homes or certified nursing facilities with claims-made policies of liability insurance coverage to purchase an extended reporting endorsement of two years after the date of sale or to purchase liability insurance coverage with dates that begin two years prior to the date the existing owner's policies end.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-09"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-09"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-04-08",
+  "enacted": "2026-04-08",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Acts of Assembly Chapter text (CHAP0505)",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Mark Obenshain",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-002"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-05",
+   "chamber": "upper",
+   "motion": "Reported from Education and Health with amendments (14-Y 0-N)",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB535/20261/S4V1175"
+  },
+  {
+   "date": "2026-02-06",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed (on 1st reading) (39-Y 0-N 0-A)",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB535/20261/SV261"
+  },
+  {
+   "date": "2026-02-10",
+   "chamber": "upper",
+   "motion": "Read third time and passed Senate (40-Y 0-N 0-A)",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB535/20261/SV303"
+  },
+  {
+   "date": "2026-02-19",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends reporting with amendment(s) (10-Y 0-N)",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB535/20261/H24002V2613386"
+  },
+  {
+   "date": "2026-02-24",
+   "chamber": "lower",
+   "motion": "Reported from Health and Human Services with amendment(s) (21-Y 1-N)",
+   "yes": 21,
+   "no": 1,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB535/20261/H24V2613549"
+  },
+  {
+   "date": "2026-02-27",
+   "chamber": "lower",
+   "motion": "Passed House with amendment (95-Y 0-N 0-A)",
+   "yes": 95,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB535/20261/26110630"
+  },
+  {
+   "date": "2026-03-03",
+   "chamber": "upper",
+   "motion": "House amendment agreed to by Senate (40-Y 0-N 0-A)",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB535/20261/SV849"
+  }
+ ],
+ "signals": {
+  "days_since_action": 245,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/SB535/text/CHAP0505",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/SB535/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

@@ -1,0 +1,154 @@
+{
+ "id": "mt-2025-hb-532",
+ "jurisdiction": {
+  "code": "MT",
+  "name": "Montana",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB532",
+ "title": "Generally revise laws related to abuse, neglect, and exploitation of incapacitated persons and vulnerable adults",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "health-care",
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-04"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-14"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-12-14",
+  "last_action": "2025-05-13",
+  "enacted": "2025-05-08",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chapter Number Assigned",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bill Mercer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-046"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-24",
+   "chamber": "lower",
+   "motion": "(H) Judiciary--Do Pass",
+   "yes": 20,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC3437?open_tab=status#44228"
+  },
+  {
+   "date": "2025-03-01",
+   "chamber": "lower",
+   "motion": "(H) 2nd Reading Motion to Amend Carried",
+   "yes": 100,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC3437?open_tab=status#49585"
+  },
+  {
+   "date": "2025-03-01",
+   "chamber": "lower",
+   "motion": "(H) 2nd Reading Passed as Amended",
+   "yes": 100,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC3437?open_tab=status#49587"
+  },
+  {
+   "date": "2025-03-04",
+   "chamber": "lower",
+   "motion": "(H) 3rd Reading Passed",
+   "yes": 99,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC3437?open_tab=status#51250"
+  },
+  {
+   "date": "2025-03-28",
+   "chamber": "upper",
+   "motion": "(S) Judiciary--Be Concurred In",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC3437?open_tab=status#63310"
+  },
+  {
+   "date": "2025-04-12",
+   "chamber": "upper",
+   "motion": "(S) 2nd Reading Concurred",
+   "yes": 50,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC3437?open_tab=status#75736"
+  },
+  {
+   "date": "2025-04-14",
+   "chamber": "upper",
+   "motion": "(S) 3rd Reading Concurred",
+   "yes": 48,
+   "no": 0,
+   "result": "pass",
+   "url": "https://bills.legmt.gov/#/laws/bill/2/LC3437?open_tab=status#76425"
+  }
+ ],
+ "signals": {
+  "days_since_action": 575,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://docs.legmt.gov/download-ticket?ticketId=97ad3b51-2b2a-4898-bf0c-ba8822191c08",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MT/bill/HB532/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

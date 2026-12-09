@@ -1,0 +1,118 @@
+{
+ "id": "mi-2025-hb-6099",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "HB6099",
+ "title": "Trade: consumer goods and services; use of surveillance pricing in the sale of certain consumer items; prohibit. Amends secs. 2, 7 & 12 of 2011 PA 15 (MCL 445.312 et seq.). TIE BAR WITH: HB 6098'26",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-06-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-06-16"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-06-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-06-16",
+  "last_action": "2026-07-01",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred To Committee On Economic And Community Development",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Rylee Linting",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-027"
+  },
+  {
+   "name": "Steve Frisbie",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Tom Kuhn",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Jay DeBoyer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-063"
+  },
+  {
+   "name": "Jason Woolford",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-050"
+  },
+  {
+   "name": "William Bruck",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-030"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-25",
+   "chamber": "lower",
+   "motion": "House Third Reading: Given Immediate Effect Roll Call #271",
+   "yes": 92,
+   "no": 15,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2026-HJ-06-25-052.htm"
+  }
+ ],
+ "signals": {
+  "days_since_action": 161,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.332
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/billengrossed/House/htm/2026-HEBH-6099.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/HB6099/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

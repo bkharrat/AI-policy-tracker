@@ -1,0 +1,150 @@
+{
+ "id": "ut-2025-hb-0207",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2025 General Session",
+ "identifier": "HB0207",
+ "title": "Sexual Offense Revisions",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "employment",
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-29"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-11"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-03-13"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-03-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-14",
+  "last_action": "2025-03-25",
+  "enacted": "2025-03-25",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Governor Signed in Lieutenant Governor's office for filing",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Stephen Whyte",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-063"
+  },
+  {
+   "name": "Mike McKell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-025"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-03",
+   "chamber": "lower",
+   "motion": "House Comm - Substitute Recommendation",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=34734"
+  },
+  {
+   "date": "2025-02-03",
+   "chamber": "lower",
+   "motion": "House Comm - Favorable Recommendation",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=34736"
+  },
+  {
+   "date": "2025-02-11",
+   "chamber": "lower",
+   "motion": "House/ passed 3rd reading",
+   "yes": 71,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2025GS&voteid=319&house=H"
+  },
+  {
+   "date": "2025-02-28",
+   "chamber": "upper",
+   "motion": "Senate Comm - Favorable Recommendation",
+   "yes": 5,
+   "no": 4,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=36877"
+  },
+  {
+   "date": "2025-03-05",
+   "chamber": "upper",
+   "motion": "Senate/ passed 2nd & 3rd readings/ suspension",
+   "yes": 16,
+   "no": 10,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2025GS&voteid=1736&house=S"
+  },
+  {
+   "date": "2025-03-05",
+   "chamber": "lower",
+   "motion": "House/ concurs with Senate amendment",
+   "yes": 64,
+   "no": 5,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2025GS&voteid=1275&house=H"
+  }
+ ],
+ "signals": {
+  "days_since_action": 624,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0207.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/HB0207/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "mi-2025-hb-4706",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "HB4706",
+ "title": "Appropriations: omnibus; appropriations for multiple departments and branches for the fiscal year 2025-2026 and supplemental appropriations for fiscal year 2024-2025; provide for. Creates appropriation act.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-07-01"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-07-01"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-08-26"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-10-03"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-10-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-07-01",
+  "last_action": "2025-10-08",
+  "enacted": "2025-10-08",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Assigned Pa 22'25 With Immediate Effect",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Ann Bollin",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-049"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-08-26",
+   "chamber": "lower",
+   "motion": "House Third Reading: Given Immediate Effect Roll Call #181",
+   "yes": 59,
+   "no": 45,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2025-HJ-08-26-075.htm"
+  },
+  {
+   "date": "2025-10-01",
+   "chamber": "upper",
+   "motion": "Senate Third Reading: Passed Roll Call # 255",
+   "yes": 21,
+   "no": 10,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/Senate/htm/2025-SJ-10-01-086.htm"
+  },
+  {
+   "date": "2025-10-01",
+   "chamber": "lower",
+   "motion": "House Third Reading: Roll Call #237",
+   "yes": 2,
+   "no": 107,
+   "result": "fail",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2025-HJ-10-01-091.htm"
+  },
+  {
+   "date": "2025-10-03",
+   "chamber": "upper",
+   "motion": "Senate Third Reading: Senate Adopted Conference Report With Immediate Effect Roll Call # 258",
+   "yes": 31,
+   "no": 5,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/Senate/htm/2025-SJ-10-03-088.htm"
+  },
+  {
+   "date": "2025-10-02",
+   "chamber": "lower",
+   "motion": "House Third Reading: Conference Report Adopted Roll Call #240",
+   "yes": 101,
+   "no": 8,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2025-HJ-10-02-092.htm"
+  }
+ ],
+ "signals": {
+  "days_since_action": 427,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/publicact/htm/2025-PA-0022.htm",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/HB4706/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

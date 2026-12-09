@@ -1,0 +1,156 @@
+{
+ "id": "md-2025-hb-516",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB516",
+ "title": "Motor Vehicles - Automated Enforcement Programs - Privacy Protections",
+ "summary": {
+  "text": "Requiring a custodian of recorded images produced by certain automated enforcement systems to deny inspection of the images, subject to certain exceptions; prohibiting certain State and local agencies from using a recorded image or associated data from an automated enforcement system subject to certain exceptions; and establishing certain requirements and authorizations for the removal and destruction of recorded images and associated data produced by an automated enforcement system.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "employment",
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-13"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-02"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-22",
+  "last_action": "2025-05-13",
+  "enacted": "2025-05-13",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by the Governor - Chapter 464",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Marc Korman",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-016"
+  },
+  {
+   "name": "Regina Boyce",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-043"
+  },
+  {
+   "name": "Linda Foley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Marvin Holmes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Mary Lehman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Robbyn Lewis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046"
+  },
+  {
+   "name": "Sheila Ruth",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-044"
+  },
+  {
+   "name": "Jen Terrasa",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-013"
+  },
+  {
+   "name": "Natalie Ziegler",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-009"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-13",
+   "chamber": "lower",
+   "motion": "Third Reading Passed",
+   "yes": 139,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/House/0491.pdf"
+  },
+  {
+   "date": "2025-04-02",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 46,
+   "no": 0,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/Senate/0827.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 575,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_464_hb0516t.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/HB516/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "oh-2025-sb-79",
+ "jurisdiction": {
+  "code": "OH",
+  "name": "Ohio",
+  "level": "state"
+ },
+ "session": "136th General Assembly",
+ "identifier": "SB79",
+ "title": "Regulate the use of pricing algorithms",
+ "summary": {
+  "text": "To amend sections 1331.01, 1331.04, and 1331.16 and to enact sections 1331.05 and 1331.50 of the Revised Code to regulate the use of pricing algorithms.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-04",
+  "last_action": "2025-02-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to committee: Financial Institutions, Insurance and Technology",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Louis Blessing",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-008"
+  },
+  {
+   "name": "Willis Blackshear",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-006"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 665,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb79/00_IN/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OH/bill/SB79/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

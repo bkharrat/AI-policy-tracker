@@ -1,0 +1,146 @@
+{
+ "id": "nj-2026-s-4304",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "S4304",
+ "title": "Establishes certain notice requirements and prohibits agreements intended to conceal certain information concerning development of large-scale data centers under MLUL.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-05-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-18"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-10-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-05-18",
+  "last_action": "2026-11-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Linda Greenstein",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-014"
+  },
+  {
+   "name": "Brian Stack",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-033"
+  },
+  {
+   "name": "Angela Mcknight",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Carmen Amato",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Patrick Diegnan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "Joseph Cryan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Teresa Ruiz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-029"
+  },
+  {
+   "name": "Shirley Turner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-10-01",
+   "chamber": "upper",
+   "motion": "Senate Community and Urban Affairs Committee: Reported Favorably",
+   "yes": 4,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4304"
+  },
+  {
+   "date": "2026-10-22",
+   "chamber": "upper",
+   "motion": "Senate Floor: Third Reading - Final Passage",
+   "yes": 38,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4304"
+  },
+  {
+   "date": "2026-11-16",
+   "chamber": "lower",
+   "motion": "Assembly Science, Innovation and Technology Committee: Reported with Amendments",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4304"
+  }
+ ],
+ "signals": {
+  "days_since_action": 23,
+  "bipartisan_share": 0.125,
+  "lobbying_filings": 0,
+  "momentum": 0.562
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/S4500/4304_R1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S4304/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "il-2025-hb-5323",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB5323",
+ "title": "ALGORITHMIC PRICING DISCLOSURE",
+ "summary": {
+  "text": "Amends the Personalized Algorithmic Pricing Disclosure Act. Provides that any entity that sets the price of goods or services using personalized algorithmic pricing, and that directly or indirectly advertises, promotes, labels, or publishes a statement, display, image, offer, or announcement of personalized algorithmic pricing to a consumer, using personal data specific to the consumer, shall include a specified disclosure. Sets forth exceptions to the provision. Provides that a violation of the Act constitutes an unlawful practice under the Consumer Fraud and Deceptive Business Practices Act. Amends the Consumer Fraud and Deceptive Business Practices Act to make a conforming change. Effective immediately.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling",
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-05",
+  "last_action": "2026-03-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 19(a) / Re-referred to Rules Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Abdelnasser Rashid",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-021"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 257,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=208431&DocName=10400HB5323&DocNum=5323&DocTypeID=HB&LegID=167085&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB5323/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

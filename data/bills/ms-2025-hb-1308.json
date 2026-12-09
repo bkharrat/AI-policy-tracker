@@ -1,0 +1,131 @@
+{
+ "id": "ms-2025-hb-1308",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB1308",
+ "title": "Grooming of a child; establish as a criminal offense.",
+ "summary": {
+  "text": "An Act To Create New Section 97-5-32, Mississippi Code Of 1972, To Create The Crime Of Grooming Of A Child; To Define Terms; To Provide Criminal Penalties For Violations; To Amend Section 97-5-31, Mississippi Code Of 1972, To Remove The Definition Of Identifiable Child And To Remove Identifiable Child In The Definition Of Child And Morphed Images; To Bring Forward Sections 97-5-33, 97-5-35 And 97-5-37, Mississippi Code Of 1972, Which Are The Provisions That Provide For The Offense Of Exploitation Of A Child, For The Purposes Of Possible Amendment; To Bring Forward Sections 97-5-5 And 97-5-7, Mississippi Code Of 1972, Which Are The Provisions That Provide For The Offenses Of Enticing A Child, For The Purpose Of Possible Amendment; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a definition that relies on AI",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-13"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-04-07"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-04-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-20",
+  "last_action": "2025-04-17",
+  "enacted": "2025-04-17",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by Governor",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Jansen Owen",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-106"
+  },
+  {
+   "name": "Rodney Hall",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-020"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-13",
+   "chamber": "lower",
+   "motion": "House Passed",
+   "yes": 110,
+   "no": 1,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2025/pdf/votes/house/0380015.pdf"
+  },
+  {
+   "date": "2025-03-11",
+   "chamber": "upper",
+   "motion": "Senate Passed As Amended",
+   "yes": 51,
+   "no": 0,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2025/pdf/votes/senate/0640028.pdf"
+  },
+  {
+   "date": "2025-04-01",
+   "chamber": "lower",
+   "motion": "House Conference Report Adopted",
+   "yes": 104,
+   "no": 3,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2025/pdf/votes/house/0850012.pdf"
+  },
+  {
+   "date": "2025-04-01",
+   "chamber": "upper",
+   "motion": "Senate Conference Report Adopted",
+   "yes": 49,
+   "no": 0,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2025/pdf/votes/senate/0850024.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 601,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2025/html/HB/1300-1399/HB1308SG.htm",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/HB1308/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

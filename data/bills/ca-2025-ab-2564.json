@@ -1,0 +1,145 @@
+{
+ "id": "ca-2025-ab-2564",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB2564",
+ "title": "Surveillance pricing.",
+ "summary": {
+  "text": "An act to add Part 5.6 (commencing with Section 7200) to Division 4 of the Civil Code, relating to consumer protection.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-09"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-20",
+  "last_action": "2026-08-31",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "In Assembly. Concurrence in Senate amendments pending.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Chris Ward",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-078"
+  },
+  {
+   "name": "Aisha Wahab",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Ash Kalra",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-25",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Judiciary]",
+   "yes": 10,
+   "no": 4,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2564"
+  },
+  {
+   "date": "2026-04-14",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+   "yes": 8,
+   "no": 3,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2564"
+  },
+  {
+   "date": "2026-05-14",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 10,
+   "no": 4,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2564"
+  },
+  {
+   "date": "2026-05-27",
+   "chamber": "lower",
+   "motion": "AB 2564 Ward Assembly Third Reading",
+   "yes": 42,
+   "no": 21,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2564"
+  },
+  {
+   "date": "2026-06-22",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Judiciary]",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2564"
+  },
+  {
+   "date": "2026-08-31",
+   "chamber": "upper",
+   "motion": "Assembly 3rd Reading AB2564 Ward et al. By Wiener",
+   "yes": 22,
+   "no": 14,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2564"
+  }
+ ],
+ "signals": {
+  "days_since_action": 100,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.433
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2564#94AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB2564/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

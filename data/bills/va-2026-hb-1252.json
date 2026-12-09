@@ -1,0 +1,78 @@
+{
+ "id": "va-2026-hb-1252",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1252",
+ "title": "Virginia Residential Landlord and Tenant Act; algorithmic pricing device use by certain landlords.",
+ "summary": {
+  "text": "Virginia Residential Landlord and Tenant Act; algorithmic pricing device use by certain landlords; civil penalties. Requires a landlord, defined in the bill as a landlord who owns more than 10 rental dwelling units or more than a 10 percent interest in more than 10 rental dwelling units, whether individually or through a business entity, in the Commonwealth, who uses an algorithmic pricing device, defined in the bill, to establish the advertised rent, renewal rent, or rent offered to a prospective tenant to disclose such use in writing to the tenant or the prospective tenant under the Virginia Residential Landlord and Tenant Act. The bill provides that, upon request, a landlord shall provide to the tenant or prospective tenant a plain-language summary of the general factors considered by the algorithmic pricing device in determining rent, and that a tenant or prospective tenant shall be entitled to a human review of any rent determination or renewal increase generated or recommended by an algorithmic pricing device. The bill allows the Attorney General to seek an injunction and civil penalties to restrain any violations of the bill.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-14",
+  "last_action": "2026-02-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Continued to next session in General Laws (Voice Vote)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bonita Anthony",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-092"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 309,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/HB1252/text/HB1252",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB1252/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

@@ -1,0 +1,149 @@
+{
+ "id": "ut-2026-sb-0139",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2026 General Session",
+ "identifier": "SB0139",
+ "title": "Notary Amendments",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-23"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-11"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-14",
+  "last_action": "2026-03-17",
+  "enacted": "2026-03-17",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Governor Signed in Lieutenant Governor's office for filing",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Calvin Musselman",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-004"
+  },
+  {
+   "name": "Jake Sawyer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-009"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-03",
+   "chamber": "upper",
+   "motion": "Senate Comm - Substitute Recommendation",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=39428"
+  },
+  {
+   "date": "2026-02-03",
+   "chamber": "upper",
+   "motion": "Senate Comm - Favorable Recommendation",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=39429"
+  },
+  {
+   "date": "2026-02-20",
+   "chamber": "upper",
+   "motion": "Senate/ passed 2nd reading",
+   "yes": 22,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=789&house=S"
+  },
+  {
+   "date": "2026-02-23",
+   "chamber": "upper",
+   "motion": "Senate/ passed 3rd reading",
+   "yes": 25,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=873&house=S"
+  },
+  {
+   "date": "2026-02-25",
+   "chamber": "lower",
+   "motion": "House Comm - Favorable Recommendation",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/mtgvotes.jsp?voteid=41038"
+  },
+  {
+   "date": "2026-03-05",
+   "chamber": "lower",
+   "motion": "House/ passed 3rd reading",
+   "yes": 65,
+   "no": 0,
+   "result": "pass",
+   "url": "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2026GS&voteid=1325&house=H"
+  }
+ ],
+ "signals": {
+  "days_since_action": 267,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0139.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/SB0139/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

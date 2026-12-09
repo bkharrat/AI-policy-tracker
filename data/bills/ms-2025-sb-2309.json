@@ -1,0 +1,100 @@
+{
+ "id": "ms-2025-sb-2309",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB2309",
+ "title": "Child grooming and morphed images; criminalize and amend provisions related to.",
+ "summary": {
+  "text": "An Act To Create New Section 97-5-32, Mississippi Code Of 1972, To Create The Crime Of Grooming Of A Child; To Define Terms; To Provide Criminal Penalties For Violations; To Amend Section 97-5-31, Mississippi Code Of 1972, To Remove The Definition Of Identifiable Child And To Remove Identifiable Child In The Definition Of Child And Morphed Images; To Bring Forward Sections 97-5-33, 97-5-35 And 97-5-37, Mississippi Code Of 1972, Which Are The Provisions That Provide For The Offense Of Exploitation Of A Child, For The Purposes Of Possible Amendment; To Bring Forward Sections 97-5-5 And 97-5-7, Mississippi Code Of 1972, Which Are The Provisions That Provide For The Offenses Of Enticing A Child, For The Purpose Of Possible Amendment; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-20",
+  "last_action": "2025-03-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died In Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Joey Fillingane",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-041"
+  },
+  {
+   "name": "Lydia Chassaniol",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-014"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-13",
+   "chamber": "upper",
+   "motion": "Senate Passed",
+   "yes": 51,
+   "no": 0,
+   "result": "pass",
+   "url": "https://billstatus.ls.state.ms.us/2025/pdf/votes/senate/0380026.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 645,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2025/html/SB/2300-2399/SB2309PS.htm",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-03-04"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/SB2309/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

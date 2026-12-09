@@ -1,0 +1,120 @@
+{
+ "id": "wv-2026-sb-498",
+ "jurisdiction": {
+  "code": "WV",
+  "name": "West Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB498",
+ "title": "Relating to pornography access for minors",
+ "summary": {
+  "text": "The purpose of this bill is to prohibit the distribution and display of pornographic material to minors through online platforms, to establish strict age verification protocols, and to impose severe penalties on entities that fail to comply.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-19"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-19",
+  "last_action": "2026-01-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "To Judiciary",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Patricia Rucker",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-016"
+  },
+  {
+   "name": "Amy Nichole Grady",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Brian Helton",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Rollan Roberts",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Chris Rose",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Tom Willis",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Darren Thorne",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Kevan Bartlett",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-008"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 324,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb498%20intr.htm&yr=2026&sesstype=RS&i=498",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WV/bill/SB498/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

@@ -1,0 +1,89 @@
+{
+ "id": "va-2025-hb-2047",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB2047",
+ "title": "Virginia Residential Landlord and Tenant Act; algorithmic pricing devices, report.",
+ "summary": {
+  "text": "Virginia Residential Landlord and Tenant Act; algorithmic pricing devices; study; report. Prohibits a landlord from, for the purpose of advising the landlord of the amount of rent to charge a prospective tenant for the occupancy of a dwelling unit, using, incorporating, or training an algorithmic pricing device, defined in the bill, to restrain the rental housing market in ways that constitute an unfair method of competition. The bill grants a tenant with a reasonable belief that his landlord has violated the prohibition an opportunity to file a written complaint with the Office of the Algorithmic Rent Pricing Ombudsman, created in the bill, or to bring an action against his landlord. The bill requires a landlord who uses an algorithmic pricing device to advise him of the amount of rent to charge a prospective tenant for the occupancy of a dwelling unit to disclose the same to a tenant. The bill also directs the Virginia Housing Commission to study the deployment of algorithmic pricing devices and similar predictive technologies for the sale of housing in the Commonwealth to determine whether such devices perpetuate systemic biases prevalent in the housing market. The Commission shall report its findings and any recommendations for legislation to the Chairmen of the House Committee on General Laws and the Senate Committee on General Laws and Technology by November 1, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "algorithmic-pricing",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-07",
+  "last_action": "2025-02-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left in General Laws",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bonita Anthony",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-092"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-30",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends laying on the table (8-Y 0-N)",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2047/20251/H11002V2511964"
+  }
+ ],
+ "signals": {
+  "days_since_action": 672,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20251/HB2047/text/HB2047",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB2047/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

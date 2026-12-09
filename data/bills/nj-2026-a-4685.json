@@ -1,0 +1,84 @@
+{
+ "id": "nj-2026-a-4685",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A4685",
+ "title": "Prohibits use and sale of algorithmic devices that set sale price of goods or services.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-16",
+  "last_action": "2026-03-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, Referred to Assembly Consumer Affairs Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "David Bailey",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-003"
+  },
+  {
+   "name": "Sterley Stanley",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-018"
+  },
+  {
+   "name": "Michael Venezia",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 268,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A5000/4685_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A4685/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

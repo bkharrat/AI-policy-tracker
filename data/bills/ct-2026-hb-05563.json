@@ -1,0 +1,135 @@
+{
+ "id": "ct-2026-hb-05563",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2026 General Assembly",
+ "identifier": "HB05563",
+ "title": "An Act Concerning Various Criminal Law And Criminal Justice Proposals, Certificates Of Approval For Airports, Heliports, Vertiports, Restricted Landing Areas And Other Air Navigation Facilities, Police Collaboration With Social Workers, Surveillance Pricing, Education Cost Sharing And Withholding Of Taxes From Lump Sum Payments.",
+ "summary": {
+  "text": "To (1) modify statutory provisions relating to the offenses of organized retail theft and accessory to organized retail theft, (2) establish fostering the sale of stolen property and gift card crime as forms of larceny, (3) modify statutory provisions relating to the civil liability of a person eighteen years of age or older or an emancipated minor who takes possession of certain goods, merchandise or produce without the consent of the owner and with a certain intention, or who alters the price indicia of such goods or merchandise, and (4) modify statutory provisions concerning to whom the Department of Public Health may release information concerning acknowledgment of parentage.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-12"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-04"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-06"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-12",
+  "last_action": "2026-06-04",
+  "enacted": "2026-05-06",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by the Governor",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Nick Menapace",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Jane Garibay",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Kenneth Gucker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-138"
+  },
+  {
+   "name": "Tom Delnicki",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-014"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-04",
+   "chamber": "lower",
+   "motion": "House Roll Call Vote 225 AS AMENDED ",
+   "yes": 149,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2026/VOTE/H/PDF/2026HV-00225-R00HB05563-HV.PDF"
+  },
+  {
+   "date": "2026-05-06",
+   "chamber": "lower",
+   "motion": "House Roll Call Vote 295 AS AMENDED ",
+   "yes": 150,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2026/VOTE/H/PDF/2026HV-00295-R00HB05563-HV.PDF"
+  },
+  {
+   "date": "2026-05-06",
+   "chamber": "upper",
+   "motion": "Senate Roll Call Vote 390 ",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00390-R00HB05563-SV.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 188,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00130-R00HB-05563-PA.PDF",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/HB05563/2026",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

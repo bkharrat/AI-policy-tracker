@@ -1,0 +1,82 @@
+{
+ "id": "ky-2025-hb-358",
+ "jurisdiction": {
+  "code": "KY",
+  "name": "Kentucky",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB358",
+ "title": "AN ACT relating to the use of algorithmic devices in setting the amount of rent to be charged to a residential tenant.",
+ "summary": {
+  "text": "Create a new section of KRS Chapter 383 to prohibit the use of algorithmic devices in setting the amount of rent to be charged to a residential tenant.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-05",
+  "last_action": "2025-02-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "to Local Government (H)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Nima Kulkarni",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-040"
+  },
+  {
+   "name": "George Brown",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-077"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 670,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://apps.legislature.ky.gov/recorddocuments/bill/25RS/hb358/orig_bill.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/KY/bill/HB358/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}

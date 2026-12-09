@@ -1,0 +1,114 @@
+{
+ "id": "me-2025-ld-1597",
+ "jurisdiction": {
+  "code": "ME",
+  "name": "Maine",
+  "level": "state"
+ },
+ "session": "132nd Legislature",
+ "identifier": "LD1597",
+ "title": "An Act to Prohibit the Use of Dynamic Pricing for Certain Consumer Goods",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-04-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-04-10",
+  "last_action": "2025-05-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Pursuant to Joint Rule 310.3 Placed in Legislative Files (DEAD)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Marc Malon",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-133"
+  },
+  {
+   "name": "Stephan Bunker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-075"
+  },
+  {
+   "name": "Sally Cluchey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-052"
+  },
+  {
+   "name": "Holly Eaton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Wayne Farrin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-047"
+  },
+  {
+   "name": "Parnell Terry",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-108"
+  },
+  {
+   "name": "Kilton Webb",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-098"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 567,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP1055&item=1&snum=132",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-05-21"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ME/bill/LD1597/2025",
+   "retrieved_at": "2026-12-09T10:59:18Z"
+  }
+ ],
+ "updated_at": "2026-12-09T10:59:18Z"
+}
