@@ -20,11 +20,11 @@ const ref = readData<{ laws_checked: number; on_site_with_right_status: number; 
       <>
         <h2>How accurate it is</h2>
         <p>Every night the site is compared with independent lists of AI laws that states enacted or vetoed in 2025 and 2026, compiled from official sources and other trackers. On the last run, {ref.on_site_with_right_status} of {ref.laws_checked} were on the site with the right status, {ref.wrong_status.length} had a different status, and {ref.missing.length} were not on the site. The laws that are missed are mostly deepfake and child-safety laws worded without any AI term.</p>
-        <p>Lobbying figures are recomputed from the filings themselves, and spot checks compare them with the official databases. Dollar amounts are what each report states for all issues, never an estimate of spending on one bill.</p>
+        <p>Lobbying figures are recomputed from the filings themselves, and spot checks compare them with the official databases. In December 2026, 30 sampled federal reports and 63 sampled state positions outside Texas were checked by hand; the errors found (reports matched to a same-numbered bill from the previous Congress, outdated California positions, people and legislators listed as organizations) were fixed in the rules. Texas records are incomplete at the moment: they have not yet been checked against the official witness lists. Dollar amounts are what each report states for all issues, never an estimate of spending on one bill.</p>
       </>
     )}
     <p>Every bill page has a "Report an error" link. Accepted corrections become permanent overrides and are used to test the rules.</p>
     <h2>Sources</h2>
-    <p>State bills: LegiScan (CC BY 4.0; data modified by classification) and Open States. Congress: Congress.gov and GovInfo. Executive actions: the Federal Register. All code and data are open on <a href="https://github.com/bkharrat/AI-policy-tracker">GitHub</a>.</p>
+    <p>State bills: LegiScan (CC BY 4.0; data modified by classification) and Open States. Congress: Congress.gov and GovInfo. Executive actions: the Federal Register, plus presidential memoranda the White House publishes but the Federal Register does not. All code and data are open on <a href="https://github.com/bkharrat/AI-policy-tracker">GitHub</a>.</p>
   </div>
 </Layout>

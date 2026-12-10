@@ -93,7 +93,7 @@ const totalFed = f?.total_by_year ? Object.values(f.total_by_year).reduce((a, b)
           ))}</ul>
         </div>
       ))}
-      <p class="quiet small">Source: <a href={data.states[s.code]?.source_url}>{data.states[s.code]?.source}</a>.</p>
+      <p class="quiet small">Source: <a href={data.states[s.code]?.source_url}>{data.states[s.code]?.source}</a>.{s.code === "TX" && " Texas records are incomplete at the moment."}</p>
     </section>
   ))}
 

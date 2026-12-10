@@ -7,7 +7,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1608.xml",
-  "note": "Tier: bill is a DHS report on vehicular terrorism; AI appears only as three sub-items of the report (AI-enabled software in autonomous vehicles, AI/ML threat-detection software, civil-liberties review of AI countermeasures). No AI section; passing mention under the site's labeling guide, and autonomous vehicles are excluded by scope.md. Judgment call, borderline. Official latest action 2025-11-18: Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Tier: bill is a DHS report on vehicular terrorism; AI appears only as three sub-items of the report (AI-enabled software in autonomous vehicles, AI/ML threat-detection software, civil-liberties review of AI countermeasures). No AI section; passing mention under the site's labeling guide, and autonomous vehicles are excluded by scope.md. Judgment call, borderline. Official latest action 2025-11-18: Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-4503",
@@ -21,7 +21,7 @@
    "government-use"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4503.xml",
-  "note": "Tier 2 supported: sec. on the permitting portal gives Congress access to data, fine-tuning procedures and prompt configurations of AI systems used in environmental review, and calls for AI-assisted analysis/comment tools. No AI task force or AI study in the bill (the keyword hits are 'study area' and a prior CEQ portal study), so task-forces-studies is wrong; the AI content is agency use of AI. Official latest action 2025-12-10: Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Tier 2 supported: sec. on the permitting portal gives Congress access to data, fine-tuning procedures and prompt configurations of AI systems used in environmental review, and calls for AI-assisted analysis/comment tools. No AI task force or AI study in the bill (the keyword hits are 'study area' and a prior CEQ portal study), so task-forces-studies is wrong; the AI content is agency use of AI. Official latest action 2025-12-10: Received in the Senate and Read twice and referred to the Committee on Environment and Public Works. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-146",
@@ -31,7 +31,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s146.xml",
-  "note": "Enacted as Pub. L. 119-12 on 2025-05-19. Tier 2 is defensible (act covers authentic and computer-generated intimate images equally; 'digital forgery' is one of two parallel offenses), but checks/reference_federal.json lists it as ai_role=main_subject and the site rates the structurally identical HONOR Act (H.R. 5090) tier 1. Borderline; not flagged. Official latest action 2025-05-19: Became Public Law No: 119-12.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Enacted as Pub. L. 119-12 on 2025-05-19. Tier 2 is defensible (act covers authentic and computer-generated intimate images equally; 'digital forgery' is one of two parallel offenses), but checks/reference_federal.json lists it as ai_role=main_subject and the site rates the structurally identical HONOR Act (H.R. 5090) tier 1. Borderline; not flagged. Official latest action 2025-05-19: Became Public Law No: 119-12. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-3679",
@@ -41,7 +41,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3679.xml",
-  "note": "Tier 1 correct: whole bill directs NIST to develop AI resources for small businesses. No listed topic fits; empty topics acceptable. Official latest action 2026-02-24: Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Tier 1 correct: whole bill directs NIST to develop AI resources for small businesses. No listed topic fits; empty topics acceptable. Official latest action 2026-02-24: Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-1770",
@@ -53,7 +53,7 @@
    "government-use"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1770.xml",
-  "note": "Tier 2 correct: Title I is an AI pilot program at the Consumer Product Safety Commission; Titles II-III are blockchain/token reports. The AI provision is an agency using AI (government-use missing). The bill's 'study' is the blockchain study, but the AI pilot ends in a findings report, so task-forces-studies is not flagged. Official latest action 2025-07-15: Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Tier 2 correct: Title I is an AI pilot program at the Consumer Product Safety Commission; Titles II-III are blockchain/token reports. The AI provision is an agency using AI (government-use missing). The bill's 'study' is the blockchain study, but the AI pilot ends in a findings report, so task-forces-studies is not flagged. Official latest action 2025-07-15: Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-2296",
@@ -65,7 +65,7 @@
    "task-forces-studies"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2296.xml",
-  "note": "Senate NDAA FY2026 passed Senate 2025-10-09 (77-20); never passed the House (the enacted vehicle was S. 1071), so passed_one_chamber is right. AI sections are DoD/intelligence use of AI (secs. 1621-1628, 607-610). Sec. 6621 (GAO review of DoD AI governance) and sec. 6032 (report on AI in anti-money-laundering investigations) are AI studies. Official latest action 2025-11-12: Held at the desk.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Senate NDAA FY2026 passed Senate 2025-10-09 (77-20); never passed the House (the enacted vehicle was S. 1071), so passed_one_chamber is right. AI sections are DoD/intelligence use of AI (secs. 1621-1628, 607-610). Sec. 6621 (GAO review of DoD AI governance) and sec. 6032 (report on AI in anti-money-laundering investigations) are AI studies. Official latest action 2025-11-12: Held at the desk. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-9339",
@@ -77,7 +77,7 @@
    "task-forces-studies"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9339.xml",
-  "note": "Tier: the entire 413-word bill is a DOE assessment and report on using AI and high-performance computing on the bulk-power system; AI is the main subject (reference_federal.json also says main_subject). It is an AI study, so task-forces-studies is missing. Official latest action 2026-09-16: Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Tier: the entire 413-word bill is a DOE assessment and report on using AI and high-performance computing on the bulk-power system; AI is the main subject (reference_federal.json also says main_subject). It is an AI study, so task-forces-studies is missing. Official latest action 2026-09-16: Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-5078",
@@ -89,7 +89,7 @@
    "government-use"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5078.xml",
-  "note": "Tier 2 supported: reauthorizes the State and Local Cybersecurity Grant Program, defines AI/AI system, extends coverage to state and local systems using AI, and adds a GAO review of AI adoption across grants. Topic government-use fits and is absent (moderate confidence). Official latest action 2025-11-18: Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Tier 2 supported: reauthorizes the State and Local Cybersecurity Grant Program, defines AI/AI system, extends coverage to state and local systems using AI, and adds a GAO review of AI adoption across grants. Topic government-use fits and is absent (moderate confidence). Official latest action 2025-11-18: Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-1736",
@@ -101,7 +101,7 @@
    "task-forces-studies"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1736.xml",
-  "note": "Tier 1 correct. The bill's core is a recurring DHS assessment of generative-AI terrorism threats, i.e. an AI study; task-forces-studies arguably missing (moderate confidence). Official latest action 2025-11-20: Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Tier 1 correct. The bill's core is a recurring DHS assessment of generative-AI terrorism threats, i.e. an AI study; task-forces-studies arguably missing (moderate confidence). Official latest action 2025-11-20: Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-8881",
@@ -113,7 +113,7 @@
    "government-use"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8881.xml",
-  "note": "Tier 1 correct. Bill requires annual reports on the SBA's own use of AI/ML and human involvement in AI-informed decisions: squarely government use of AI, yet topics are empty. Official latest action 2026-06-24: Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Tier 1 correct. Bill requires annual reports on the SBA's own use of AI/ML and human involvement in AI-informed decisions: squarely government use of AI, yet topics are empty. Official latest action 2026-06-24: Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-1837",
@@ -123,7 +123,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1837.xml",
-  "note": "Passed Senate by unanimous consent 2026-01-13; held at the desk in the House. Tier: the bill's stated purpose is relief for victims of 'intimate digital forgeries' (deepfakes) and the new cause of action is defined by AI/ML-generated depictions; AI-generated content is the main subject (reference_federal.json: main_subject). Topic sexual-deepfakes is right. Official latest action 2026-01-13: Held at the desk.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Passed Senate by unanimous consent 2026-01-13; held at the desk in the House. Tier: the bill's stated purpose is relief for victims of 'intimate digital forgeries' (deepfakes) and the new cause of action is defined by AI/ML-generated depictions; AI-generated content is the main subject (reference_federal.json: main_subject). Topic sexual-deepfakes is right. Official latest action 2026-01-13: Held at the desk. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-2347",
@@ -137,7 +137,7 @@
    "government-use"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml",
-  "note": "Enacted as Pub. L. 119-155 on 2026-12-03 (House agreed to Senate amendment 2026-12-01). Tier 2 supported by sec. 1121 (new NEPA sec. 209: AI-assisted review tools; Congress gets access to data, fine-tuning procedures and prompt configurations of agency AI systems) and sec. 2110 (FERC rulemaking on AI/ML in interconnection queue processing). No AI provision touches health care; health-care is wrong. Official latest action 2026-12-03: Became Public Law No: 119-155.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Enacted as Pub. L. 119-155 on 2026-12-03 (House agreed to Senate amendment 2026-12-01). Tier 2 supported by sec. 1121 (new NEPA sec. 209: AI-assisted review tools; Congress gets access to data, fine-tuning procedures and prompt configurations of agency AI systems) and sec. 2110 (FERC rulemaking on AI/ML in interconnection queue processing). No AI provision touches health care; health-care is wrong. Official latest action 2026-12-03: Became Public Law No: 119-155. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-3633",
@@ -151,7 +151,7 @@
   ],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3633.xml",
-  "note": "Passed House 2025-07-17; Senate cloture on motion to proceed failed 49-50 on 2026-09-15. Caveat on tier: the only AI provision (sec. 509, AI innovation labs at financial regulators) is in the Senate-reported substitute of 2026-06-01; the House-passed text (the version that 'passed one chamber') contains no AI language at all. Sec. 509 has nothing to do with employment, insurance ('insured depository institution' is the only hit) or task forces/studies. Official latest action 2026-09-15: Motion by Senator Tillis to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 23. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Passed House 2025-07-17; Senate cloture on motion to proceed failed 49-50 on 2026-09-15. Caveat on tier: the only AI provision (sec. 509, AI innovation labs at financial regulators) is in the Senate-reported substitute of 2026-06-01; the House-passed text (the version that 'passed one chamber') contains no AI language at all. Sec. 509 has nothing to do with employment, insurance ('insured depository institution' is the only hit) or task forces/studies. Official latest action 2026-09-15: Motion by Senator Tillis to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 234) entered in Senate. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-8800",
@@ -163,7 +163,7 @@
    "task-forces-studies"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8800.xml",
-  "note": "Passed House 2026-07-22 (216-212); received in Senate 2026-09-14. health-care is supported here: sec. 765 creates a working group on a digital health strategy using AI to treat traumatic brain injuries. That working group and sec. 258 (strategy for AI adoption) make task-forces-studies applicable. Official latest action 2026-09-14: Received in the Senate.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Passed House 2026-07-22 (216-212); received in Senate 2026-09-14. health-care is supported here: sec. 765 creates a working group on a digital health strategy using AI to treat traumatic brain injuries. That working group and sec. 258 (strategy for AI adoption) make task-forces-studies applicable. Official latest action 2026-09-14: Received in the Senate. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-8168",
@@ -173,7 +173,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8168.xml",
-  "note": "Tier: AI appears once in an operative clause (assessment must cover 'the extent to which' terrorist groups use 'artificial intelligence or critical and emerging technologies') plus a definition. Passing mention in a terrorism threat assessment about major non-NATO allies; no substantive AI provision. Judgment call, borderline. Official latest action 2026-07-14: Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Tier: AI appears once in an operative clause (assessment must cover 'the extent to which' terrorist groups use 'artificial intelligence or critical and emerging technologies') plus a definition. Passing mention in a terrorism threat assessment about major non-NATO allies; no substantive AI provision. Judgment call, borderline. Official latest action 2026-07-14: Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-5764",
@@ -183,7 +183,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5764.xml",
-  "note": "Tier 1 correct: SBDCs must help small businesses use AI. No listed topic fits. Official latest action 2026-01-26: Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Tier 1 correct: SBDCs must help small businesses use AI. No listed topic fits. Official latest action 2026-01-26: Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-1071",
@@ -197,7 +197,7 @@
    "task-forces-studies"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1071.xml",
-  "note": "Enacted as Pub. L. 119-60 on 2025-12-18. The enrolled text has no AI provision on health care (zero AI mentions near health/medical terms outside funding tables; the House bill's TBI digital-health/AI strategy, H.R. 3838 sec. 742, is not in the enacted text; sec. 245 'Biological data for AI' concerns DoD research data). AI sections are military/intelligence (secs. 1512-1535, 6601-6603). Sec. 1535 creates the Artificial Intelligence Futures Steering Committee, so task-forces-studies applies. Official latest action 2025-12-18: Became Public Law No: 119-60.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Enacted as Pub. L. 119-60 on 2025-12-18. The enrolled text has no AI provision on health care (zero AI mentions near health/medical terms outside funding tables; the House bill's TBI digital-health/AI strategy, H.R. 3838 sec. 742, is not in the enacted text; sec. 245 'Biological data for AI' concerns DoD research data). AI sections are military/intelligence (secs. 1512-1535, 6601-6603). Sec. 1535 creates the Artificial Intelligence Futures Steering Committee, so task-forces-studies applies. Official latest action 2025-12-18: Became Public Law No: 119-60. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-9086",
@@ -211,7 +211,7 @@
    "government-use"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9086.xml",
-  "note": "Passed House 2026-09-16 by voice vote. Tier 2 supported by sec. 615 (mandatory annual training on cybersecurity, technology and AI governance for the Foreign Service) and an AI governance/risk framework. That is agency AI governance, not AI used to hire, evaluate or manage workers; 'employment' comes from the bill being a personnel bill. Official latest action 2026-09-17: Received in the Senate and Read twice and referred to the Committee on Foreign Relations.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Passed House 2026-09-16 by voice vote. Tier 2 supported by sec. 615 (mandatory annual training on cybersecurity, technology and AI governance for the Foreign Service) and an AI governance/risk framework. That is agency AI governance, not AI used to hire, evaluate or manage workers; 'employment' comes from the bill being a personnel bill. Official latest action 2026-09-17: Received in the Senate and Read twice and referred to the Committee on Foreign Relations. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-2",
@@ -223,7 +223,7 @@
   ],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml",
-  "note": "Enacted as Pub. L. 119-98 on 2026-06-10 (Senate 52-47 on 2026-06-05, House 214-212 on 2026-06-09). Tier 2 is thin but defensible: sec. 103 funds CBP inspection technology 'including artificial intelligence, machine learning' and bars funds for surveillance towers not accepted as delivering AI-based 'autonomous' capabilities. That is government procurement (government-use fits); nothing concerns employment. Official latest action 2026-06-10: Became Public Law No: 119-98.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Enacted as Pub. L. 119-98 on 2026-06-10 (Senate 52-47 on 2026-06-05, House 214-212 on 2026-06-09). Tier 2 is thin but defensible: sec. 103 funds CBP inspection technology 'including artificial intelligence, machine learning' and bars funds for surveillance towers not accepted as delivering AI-based 'autonomous' capabilities. That is government procurement (government-use fits); nothing concerns employment. Official latest action 2026-06-10: Became Public Law No: 119-98. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-5784",
@@ -233,7 +233,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5784.xml",
-  "note": "Tier 1 correct; task-forces-studies fits (bill creates an Advisory Working Group on AI educational resources). Official latest action 2026-01-26: Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Tier 1 correct; task-forces-studies fits (bill creates an Advisory Working Group on AI educational resources). Official latest action 2026-01-26: Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-3923",
@@ -245,7 +245,7 @@
    "government-use"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3923.xml",
-  "note": "Passed Senate by unanimous consent 2026-11-10; held at the desk in the House 2026-11-12. Tier 2 supported by sec. 215 (AI for weather forecasting: NOAA AI weather models, public release plan, National Academies study). The AI content is chiefly NOAA's own development and use of AI, so government-use is missing; task-forces-studies is right. Official latest action 2026-11-12: Held at the desk.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Passed Senate by unanimous consent 2026-11-10; held at the desk in the House 2026-11-12. Tier 2 supported by sec. 215 (AI for weather forecasting: NOAA AI weather models, public release plan, National Academies study). The AI content is chiefly NOAA's own development and use of AI, so government-use is missing; task-forces-studies is right. Official latest action 2026-11-12: Held at the desk. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-7757",
@@ -258,7 +258,7 @@
    "task-forces-studies"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7757.xml",
-  "note": "Passed House 2026-06-29 (267-117). Tier 2 correct: Title IV (SAFE BOTs Act) regulates AI chatbots for minors. Sec. 404 requires disclosure that the chatbot is an AI and not a person (disclosure-labeling missing); secs. 517-519 require a 4-year NIH study on chatbots and minors' mental health (task-forces-studies missing). Official latest action 2026-07-13: Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Passed House 2026-06-29 (267-117). Tier 2 correct: Title IV (SAFE BOTs Act) regulates AI chatbots for minors. Sec. 404 requires disclosure that the chatbot is an AI and not a person (disclosure-labeling missing); secs. 517-519 require a 4-year NIH study on chatbots and minors' mental health (task-forces-studies missing). Official latest action 2026-07-13: Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-1",
@@ -273,7 +273,7 @@
   ],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1.xml",
-  "note": "Enacted as Pub. L. 119-21 on 2025-07-04. Tier 2 supported (sec. 50404 transformational AI models at DOE; specific DoD and NNSA AI appropriations in secs. 20002, 20005, 20006 and 20008; sec. 90004 CBP AI). No AI provision concerns employment, AI disclosure/labeling, insurance or an AI task force/study; those tags come from the bill's non-AI content. health-care rests only on one list mention (sec. 71401: rural health funds may support 'remote monitoring, robotics, artificial intelligence'), which is weak but not unrelated, so it is not flagged. Official latest action 2025-07-04: Became Public Law No: 119-21.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Enacted as Pub. L. 119-21 on 2025-07-04. Tier 2 supported (sec. 50404 transformational AI models at DOE; specific DoD and NNSA AI appropriations in secs. 20002, 20005, 20006 and 20008; sec. 90004 CBP AI). No AI provision concerns employment, AI disclosure/labeling, insurance or an AI task force/study; those tags come from the bill's non-AI content. health-care rests only on one list mention (sec. 71401: rural health funds may support 'remote monitoring, robotics, artificial intelligence'), which is weak but not unrelated, so it is not flagged. Official latest action 2025-07-04: Became Public Law No: 119-21. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-3838",
@@ -285,7 +285,7 @@
    "task-forces-studies"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3838.xml",
-  "note": "House NDAA FY2026 passed House 2025-09-10 (231-196); the enacted vehicle was S. 1071, so passed_one_chamber is right. health-care is supported in this version by sec. 742 (strategy for treating traumatic brain injuries through digital health and AI). Sec. 235 (initiative on studying advanced AI, national security and strategic competition) makes task-forces-studies applicable. Official latest action 2025-09-30: Received in the Senate.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "House NDAA FY2026 passed House 2025-09-10 (231-196); the enacted vehicle was S. 1071, so passed_one_chamber is right. health-care is supported in this version by sec. 742 (strategy for treating traumatic brain injuries through digital health and AI). Sec. 235 (initiative on studying advanced AI, national security and strategic competition) makes task-forces-studies applicable. Official latest action 2025-09-30: Received in the Senate. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-9125",
@@ -297,7 +297,7 @@
    "consequential-decisions"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9125.xml",
-  "note": "Tier 1 correct. The whole bill is agency rulemaking authority over 'algorithmic decision-making systems'; consequential-decisions (automated decisions) is the obvious topic and is missing because the keyword rule looks for 'automated decision', not 'algorithmic decision-making'. Official latest action 2026-06-03: Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subseque. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Tier 1 correct. The whole bill is agency rulemaking authority over 'algorithmic decision-making systems'; consequential-decisions (automated decisions) is the obvious topic and is missing because the keyword rule looks for 'automated decision', not 'algorithmic decision-making'. Official latest action 2026-06-03: Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the .... Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-7696",
@@ -307,7 +307,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7696.xml",
-  "note": "Tier 1 correct (grant program for AI cyber-physical testbeds). No listed topic fits. Official latest action 2026-02-26: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 1 correct (grant program for AI cyber-physical testbeds). No listed topic fits. Official latest action 2026-02-26: Referred to the Subcommittee on Cybersecurity and Infrastructure Protection. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-1792",
@@ -317,7 +317,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1792.xml",
-  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 1 correct. 'employment' is acceptable: the bill is an employment-retaliation protection for AI whistleblowers (not AI used in hiring, but squarely employment law about AI). Official latest action 2025-05-15: Read twice and referred to the Committee on Health, Education, Labor, and Pensions.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 1 correct. 'employment' is acceptable: the bill is an employment-retaliation protection for AI whistleblowers (not AI used in hiring, but squarely employment law about AI). Official latest action 2025-05-15: Read twice and referred to the Committee on Health, Education, Labor, and Pensions. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-4695",
@@ -327,7 +327,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4695.xml",
-  "note": "Tier 1 and facial-recognition correct. Official latest action 2025-07-23: Referred to the Committee on the Judiciary, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequen. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 1 and facial-recognition correct. Official latest action 2025-07-23: Referred to the Committee on the Judiciary, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the .... Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-5885",
@@ -337,7 +337,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5885.xml",
-  "note": "Tier 1 defensible: export licensing of advanced AI chips (GAIN AI Act). No listed topic fits. Official latest action 2025-10-31: Referred to the House Committee on Foreign Affairs.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 1 defensible: export licensing of advanced AI chips (GAIN AI Act). No listed topic fits. Official latest action 2025-10-31: Referred to the House Committee on Foreign Affairs. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-9546",
@@ -349,7 +349,7 @@
   ],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9546.xml",
-  "note": "Tier 2 defensible: bill lets cloud providers report to Commerce on specified foreign entities' use of 'covered cloud products', defined by reference to advanced AI models and AI chips. Nothing concerns employment (hit is 'officer, employee, or agent of the United States Government'). Official latest action 2026-06-30: Referred to the House Committee on the Judiciary.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 2 defensible: bill lets cloud providers report to Commerce on specified foreign entities' use of 'covered cloud products', defined by reference to advanced AI models and AI chips. Nothing concerns employment (hit is 'officer, employee, or agent of the United States Government'). Official latest action 2026-06-30: Referred to the House Committee on the Judiciary. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-4682",
@@ -361,7 +361,7 @@
    "government-use"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4682.xml",
-  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier: the whole bill sets human-judgment, design, oversight and certification requirements for DoD 'autonomous weapon system[s] or artificial intelligence capabilit[ies]' and requires AI use guidelines; AI in defense systems is the main subject, not a section of a broader bill. It governs an agency's use of AI, so government-use is missing. Official latest action 2026-06-04: Read twice and referred to the Committee on Armed Services.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier: the whole bill sets human-judgment, design, oversight and certification requirements for DoD 'autonomous weapon system[s] or artificial intelligence capabilit[ies]' and requires AI use guidelines; AI in defense systems is the main subject, not a section of a broader bill. It governs an agency's use of AI, so government-use is missing. Official latest action 2026-06-04: Read twice and referred to the Committee on Armed Services. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-2081",
@@ -371,7 +371,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2081.xml",
-  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier: long title is 'To establish immunity from civil liability for certain artificial intelligence developers'; the entire bill (RISE Act) is about AI developer liability and transparency. The comparable AI LEAD Act (S. 2937) is tier 1 on the site. Official latest action 2025-06-12: Read twice and referred to the Committee on Commerce, Science, and Transportation.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier: long title is 'To establish immunity from civil liability for certain artificial intelligence developers'; the entire bill (RISE Act) is about AI developer liability and transparency. The comparable AI LEAD Act (S. 2937) is tier 1 on the site. Official latest action 2025-06-12: Read twice and referred to the Committee on Commerce, Science, and Transportation. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-9619",
@@ -383,7 +383,7 @@
    "disclosure-labeling"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9619.xml",
-  "note": "Tier 1 correct; chatbots-minors is supported (under-18 data and design-feature rules). Sec. 2(b)(2) requires a clear notice that the user is interacting with an AI chatbot, and sec. 2(d) requires businesses to disclose AI use in customer service: disclosure-labeling is missing. Official latest action 2026-07-09: Referred to the House Committee on Energy and Commerce.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 1 correct; chatbots-minors is supported (under-18 data and design-feature rules). Sec. 2(b)(2) requires a clear notice that the user is interacting with an AI chatbot, and sec. 2(d) requires businesses to disclose AI use in customer service: disclosure-labeling is missing. Official latest action 2026-07-09: Referred to the House Committee on Energy and Commerce. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-11090",
@@ -395,7 +395,7 @@
   ],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11090.xml",
-  "note": "Tier: ocean science/technology bill in which AI and machine learning appear only as items in lists of technologies (e.g. sec. 503 lists AI among seven technologies to test and adopt; grant subject areas; workforce occupations). No AI-specific provision; passing mentions under the labeling guide. The task-force hits are ocean-mapping working groups and an ocean workforce advisory committee, unrelated to AI. Official latest action 2026-11-19: Referred to the Committee on Natural Resources, and in addition to the Committees on Science, Space, and Technology, Transportation and Infr. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier: ocean science/technology bill in which AI and machine learning appear only as items in lists of technologies (e.g. sec. 503 lists AI among seven technologies to test and adopt; grant subject areas; workforce occupations). No AI-specific provision; passing mentions under the labeling guide. The task-force hits are ocean-mapping working groups and an ocean workforce advisory committee, unrelated to AI. Official latest action 2026-11-19: Referred to the Committee on Natural Resources, and in addition to the Committees on Science, Space, and Technology, Transportation and Infrastructure, and Education and .... Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-5117",
@@ -409,7 +409,7 @@
    "disclosure-labeling"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5117.xml",
-  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 1 correct. Topic: the bill protects older adults using AI chatbots and never mentions minors, children or age under 18; the 'Chatbots and minors' label is a keyword hit on 'chatbot'. It does cover companion-style chatbot safeguards, so this is a labelling mismatch rather than an unrelated subject: consider a general chatbot topic. Sec. 3(a) requires disclosures that the chatbot is not a licensed professional/human, so disclosure-labeling is missing; mental-health crisis provisions could also support health-care. Official latest action 2026-07-23: Read twice and referred to the Committee on Commerce, Science, and Transportation.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 1 correct. Topic: the bill protects older adults using AI chatbots and never mentions minors, children or age under 18; the 'Chatbots and minors' label is a keyword hit on 'chatbot'. It does cover companion-style chatbot safeguards, so this is a labelling mismatch rather than an unrelated subject: consider a general chatbot topic. Sec. 3(a) requires disclosures that the chatbot is not a licensed professional/human, so disclosure-labeling is missing; mental-health crisis provisions could also support health-care. Official latest action 2026-07-23: Read twice and referred to the Committee on Commerce, Science, and Transportation. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
  },
  {
   "id": "us-119-hr-8283",
@@ -419,7 +419,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8283.xml",
-  "note": "Ordered reported 43-0 on 2026-04-22; not yet reported or passed. Tier 1 correct. No listed topic clearly fits. Official latest action 2026-04-22: Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 0.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Ordered reported 43-0 on 2026-04-22; not yet reported or passed. Tier 1 correct. No listed topic clearly fits. Official latest action 2026-04-22: Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 0. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-2495",
@@ -429,7 +429,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2495.xml",
-  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 2 correct: Title II requires businesses to disclose AI use in customer-service calls; disclosure-labeling is right. Official latest action 2025-07-29: Read twice and referred to the Committee on Commerce, Science, and Transportation.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 2 correct: Title II requires businesses to disclose AI use in customer-service calls; disclosure-labeling is right. Official latest action 2025-07-29: Read twice and referred to the Committee on Commerce, Science, and Transportation. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
  },
  {
   "id": "us-119-hr-6571",
@@ -444,7 +444,7 @@
    "government-use"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6571.xml",
-  "note": "Tier: the Responsible and Ethical AI Labeling (REAL) Act does one thing, requiring federal officials to label content created or manipulated with generative AI; AI is the main subject. 'employment' comes from 'Federal employee' discipline language and is wrong. The obvious topics, disclosure-labeling and government-use, are both missing. Official latest action 2025-12-10: Referred to the House Committee on Oversight and Government Reform.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier: the Responsible and Ethical AI Labeling (REAL) Act does one thing, requiring federal officials to label content created or manipulated with generative AI; AI is the main subject. 'employment' comes from 'Federal employee' discipline language and is wrong. The obvious topics, disclosure-labeling and government-use, are both missing. Official latest action 2025-12-10: Referred to the House Committee on Oversight and Government Reform. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-9477",
@@ -454,7 +454,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9477.xml",
-  "note": "Tier 1 and frontier-models correct (incident reporting by covered model developers). Official latest action 2026-06-25: Referred to the House Committee on Energy and Commerce.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 1 and frontier-models correct (incident reporting by covered model developers). Official latest action 2026-06-25: Referred to the House Committee on Energy and Commerce. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-5055",
@@ -466,7 +466,7 @@
   ],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5055.xml",
-  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier: long title and purpose are a National Workforce Transition Board and Fund responding to 'the adoption of artificial intelligence and emerging technology', financed by a mechanism 'tied to covered artificial intelligence infrastructure'; AI's labor impact is the main subject (the comparable H.R. 6621 is tier 1). Judgment call. 'insurance' is a hit on 'unemployment insurance claims' and is wrong; employment and task-forces-studies fit. Official latest action 2026-07-21: Read twice and referred to the Committee on Finance.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier: long title and purpose are a National Workforce Transition Board and Fund responding to 'the adoption of artificial intelligence and emerging technology', financed by a mechanism 'tied to covered artificial intelligence infrastructure'; AI's labor impact is the main subject (the comparable H.R. 6621 is tier 1). Judgment call. 'insurance' is a hit on 'unemployment insurance claims' and is wrong; employment and task-forces-studies fit. Official latest action 2026-07-21: Read twice and referred to the Committee on Finance. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
  },
  {
   "id": "us-119-hr-10146",
@@ -480,7 +480,7 @@
    "disclosure-labeling"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10146.xml",
-  "note": "Tier 1 correct. The bill requires AI chatbots and generative search to disclose sponsored content and bars instructing an AI to deny being AI; it has no provision on minors, age or companion chatbots, so chatbots-minors is a bare keyword hit. disclosure-labeling is the fitting topic and is missing. Official latest action 2026-08-24: Referred to the House Committee on Energy and Commerce.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 1 correct. The bill requires AI chatbots and generative search to disclose sponsored content and bars instructing an AI to deny being AI; it has no provision on minors, age or companion chatbots, so chatbots-minors is a bare keyword hit. disclosure-labeling is the fitting topic and is missing. Official latest action 2026-08-24: Referred to the House Committee on Energy and Commerce. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-4067",
@@ -490,7 +490,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4067.xml",
-  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 2 defensible but thin: one of four new USDA grant priorities is 'agricultural application of artificial intelligence research and extension'. No listed topic fits. Official latest action 2026-03-11: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 2 defensible but thin: one of four new USDA grant priorities is 'agricultural application of artificial intelligence research and extension'. No listed topic fits. Official latest action 2026-03-11: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
  },
  {
   "id": "us-119-sconres-30",
@@ -500,7 +500,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sconres/BILLSTATUS-119sconres30.xml",
-  "note": "Tier: non-binding concurrent resolution expressing the sense of Congress on the Ratepayer Protection Pledge and data-center electricity costs. scope.md excludes ceremonial resolutions and data-center siting/energy measures that do not regulate AI itself; it has no operative text at all. Stage in_committee is right (referred to Senate Energy and Natural Resources 2026-03-25). Official latest action 2026-03-25: Referred to the Committee on Energy and Natural Resources. (text: CR S1618-1619). Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier: non-binding concurrent resolution expressing the sense of Congress on the Ratepayer Protection Pledge and data-center electricity costs. scope.md excludes ceremonial resolutions and data-center siting/energy measures that do not regulate AI itself; it has no operative text at all. Stage in_committee is right (referred to Senate Energy and Natural Resources 2026-03-25). Official latest action 2026-03-25: Referred to the Committee on Energy and Natural Resources. (text: CR S1618-1619). Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-5050",
@@ -510,7 +510,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5050.xml",
-  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 1 correct (NSF awards to expand AI research capacity). No listed topic fits. Official latest action 2026-07-21: Read twice and referred to the Committee on Commerce, Science, and Transportation.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 1 correct (NSF awards to expand AI research capacity). No listed topic fits. Official latest action 2026-07-21: Read twice and referred to the Committee on Commerce, Science, and Transportation. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
  },
  {
   "id": "us-119-s-4952",
@@ -525,7 +525,7 @@
    "task-forces-studies"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4952.xml",
-  "note": "Stage 'introduced' is right: placed directly on the Senate calendar under Rule XIV (read the second time 2026-07-14, Calendar No. 452) and never referred to a committee. Tier 2 supported only by Division C Title I (Preventing Deep Fake Scams Act: Treasury report on AI/deepfake fraud against banks and credit unions). That report is an AI study (task-forces-studies missing); the employment and health-care hits come from unrelated contractor-whistleblower and Medicare-fraud titles. Official latest action 2026-07-14: Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 452.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Stage 'introduced' is right: placed directly on the Senate calendar under Rule XIV (read the second time 2026-07-14, Calendar No. 452) and never referred to a committee. Tier 2 supported only by Division C Title I (Preventing Deep Fake Scams Act: Treasury report on AI/deepfake fraud against banks and credit unions). That report is an AI study (task-forces-studies missing); the employment and health-care hits come from unrelated contractor-whistleblower and Medicare-fraud titles. Official latest action 2026-07-14: Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 452. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
  },
  {
   "id": "us-119-s-501",
@@ -535,7 +535,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s501.xml",
-  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 1 correct (HHS strategy on public-health threats from AI misuse). No listed topic clearly fits. Official latest action 2025-02-10: Read twice and referred to the Committee on Health, Education, Labor, and Pensions.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 1 correct (HHS strategy on public-health threats from AI misuse). No listed topic clearly fits. Official latest action 2025-02-10: Read twice and referred to the Committee on Health, Education, Labor, and Pensions. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
  },
  {
   "id": "us-119-hr-9624",
@@ -549,7 +549,7 @@
    "government-use"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9624.xml",
-  "note": "Reported by House Intelligence 2026-11-18 (H. Rept. 119-886), Union Calendar No. 781; reported bills stay in_committee on this site. AI sections (340, 401, 405, 423) concern intelligence-community use of AI: Chief AI Officer, AI Security Center, classified data in model training, agentic OSINT pilot. Nothing on employment; government-use is missing. task-forces-studies is acceptable for the AI offices. Official latest action 2026-11-18: Placed on the Union Calendar, Calendar No. 781.. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
+  "note": "Reported by House Intelligence 2026-11-18 (H. Rept. 119-886), Union Calendar No. 781; reported bills stay in_committee on this site. AI sections (340, 401, 405, 423) concern intelligence-community use of AI: Chief AI Officer, AI Security Center, classified data in model training, agentic OSINT pilot. Nothing on employment; government-use is missing. task-forces-studies is acceptable for the AI offices. Official latest action 2026-11-18: Placed on the Union Calendar, Calendar No. 781. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-2342",
@@ -561,7 +561,7 @@
   ],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2342.xml",
-  "note": "STAGE WRONG: site says introduced. Stage: original measure reported by the Senate Intelligence Committee 2025-07-17 and placed on the calendar (written report 119-51 filed 2025-07-29). By the site's convention (reported by committee = in_committee) it is in_committee, not introduced. AI sections 607-610 are intelligence-community AI use and oversight; nothing on employment. Official latest action 2025-07-29: By Senator Cotton from Select Committee on Intelligence filed written report. Report No. 119-51. Minority views filed.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "STAGE WRONG: site says introduced. Stage: original measure reported by the Senate Intelligence Committee 2025-07-17 and placed on the calendar (written report 119-51 filed 2025-07-29). By the site's convention (reported by committee = in_committee) it is in_committee, not introduced. AI sections 607-610 are intelligence-community AI use and oversight; nothing on employment. Official latest action 2025-07-29: By Senator Cotton from Select Committee on Intelligence filed written report. Report No. 119-51. Minority views filed. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
  },
  {
   "id": "us-119-hr-2246",
@@ -574,7 +574,7 @@
   ],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2246.xml",
-  "note": "Tier 2 defensible: outbound-investment restrictions name AI models and AI systems (compute thresholds, military/surveillance end uses) as covered technologies. Nothing concerns employment or how US agencies buy or use AI (the hit is AI 'designed for use by the Government of the People's Republic of China'). Official latest action 2025-03-21: Referred to the Committee on Foreign Affairs, and in addition to the Committee on Financial Services, for a period to be subsequently determ. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 2 defensible: outbound-investment restrictions name AI models and AI systems (compute thresholds, military/surveillance end uses) as covered technologies. Nothing concerns employment or how US agencies buy or use AI (the hit is AI 'designed for use by the Government of the People's Republic of China'). Official latest action 2025-03-21: Referred to the Committee on Foreign Affairs, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each .... Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-6621",
@@ -588,7 +588,7 @@
    "task-forces-studies"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6621.xml",
-  "note": "Tier 1 defensible (Title I: impact of AI on jobs; Title II: technology education grants). government-use is a hit on 'State agency' as a grant partner and is wrong. Sec. 103 requires a federal report on AI's impact on the workforce, so task-forces-studies is missing. employment is acceptable. Official latest action 2025-12-11: Referred to the Committee on Education and Workforce, and in addition to the Committee on Science, Space, and Technology, for a period to be. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 1 defensible (Title I: impact of AI on jobs; Title II: technology education grants). government-use is a hit on 'State agency' as a grant partner and is wrong. Sec. 103 requires a federal report on AI's impact on the workforce, so task-forces-studies is missing. employment is acceptable. Official latest action 2025-12-11: Referred to the Committee on Education and Workforce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by .... Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-2937",
@@ -610,7 +610,7 @@
   ],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8479.xml",
-  "note": "Tier 1 correct; disclosure-labeling and task-forces-studies fit. Election references appear only in the findings (New Hampshire robocall, Citizens United); no operative provision concerns elections or political ads, and scope.md says findings do not count. Official latest action 2026-04-23: Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be sub. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 1 correct; disclosure-labeling and task-forces-studies fit. Election references appear only in the findings (New Hampshire robocall, Citizens United); no operative provision concerns elections or political ads, and scope.md says findings do not count. Official latest action 2026-04-23: Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the .... Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-s-4154",
@@ -622,7 +622,7 @@
   ],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4154.xml",
-  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 1 correct (task force on AI speech-to-text in courts). 'employment' is a hit on task-force members 'employed by the Federal Government'. disclosure-labeling is thin but related (the task force must report on watermarking AI-made court records). Official latest action 2026-03-19: Read twice and referred to the Committee on the Judiciary.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "STAGE WRONG: site says introduced. Senate bill was read twice and referred to committee on introduction, so it is in committee; the site's federal stage rule only matches action text starting 'Referred to' and misses the Senate wording 'Read twice and referred to the Committee on ...'. Tier 1 correct (task force on AI speech-to-text in courts). 'employment' is a hit on task-force members 'employed by the Federal Government'. disclosure-labeling is thin but related (the task force must report on watermarking AI-made court records). Official latest action 2026-03-19: Read twice and referred to the Committee on the Judiciary. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
  },
  {
   "id": "us-119-hr-5090",
@@ -634,7 +634,7 @@
   ],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5090.xml",
-  "note": "Tier 1 defensible (UCMJ art. 117a rewritten to add digital forgeries). health-care is a hit on the exception for disclosures made for 'medical education, diagnosis, or treatment' and has nothing to do with the AI provisions. Official latest action 2025-09-02: Referred to the House Committee on Armed Services.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 1 defensible (UCMJ art. 117a rewritten to add digital forgeries). health-care is a hit on the exception for disclosures made for 'medical education, diagnosis, or treatment' and has nothing to do with the AI provisions. Official latest action 2025-09-02: Referred to the House Committee on Armed Services. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-8488",
@@ -646,7 +646,7 @@
   ],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8488.xml",
-  "note": "Tier: the bill requires developers of 'AI-focused data centers' to disclose siting, resource and environmental information before building. scope.md excludes 'data center siting and energy, unless the bill regulates AI itself'; this regulates facility siting, not AI systems. government-use is unrelated (hit on NDAs with a 'government entity'). Official latest action 2026-04-23: Referred to the House Committee on Energy and Commerce.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier: the bill requires developers of 'AI-focused data centers' to disclose siting, resource and environmental information before building. scope.md excludes 'data center siting and energy, unless the bill regulates AI itself'; this regulates facility siting, not AI systems. government-use is unrelated (hit on NDAs with a 'government entity'). Official latest action 2026-04-23: Referred to the House Committee on Energy and Commerce. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-6996",
@@ -656,7 +656,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6996.xml",
-  "note": "Ordered reported 37-7 on 2026-04-22; not yet reported or passed. Tier 1 correct; task-forces-studies supported by sec. 6 (study on global AI deployment). Official latest action 2026-04-22: Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 37 - 7.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Ordered reported 37-7 on 2026-04-22; not yet reported or passed. Tier 1 correct; task-forces-studies supported by sec. 6 (study on global AI deployment). Official latest action 2026-04-22: Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 37 - 7. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-6529",
@@ -666,7 +666,7 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6529.xml",
-  "note": "Ordered reported 44-0 on 2026-07-21; not yet reported or passed. Tier: the whole bill is a FERC technical conference and report on protecting ratepayers from costs of large electric loads; AI appears once ('data centers used for artificial intelligence models'). scope.md excludes data-center energy measures that do not regulate AI itself. Official latest action 2026-07-21: Ordered to be Reported by the Yeas and Nays: 44 - 0.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Ordered reported 44-0 on 2026-07-21; not yet reported or passed. Tier: the whole bill is a FERC technical conference and report on protecting ratepayers from costs of large electric loads; AI appears once ('data centers used for artificial intelligence models'). scope.md excludes data-center energy measures that do not regulate AI itself. Official latest action 2026-07-21: Ordered to be Reported by the Yeas and Nays: 44 - 0. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-4686",
@@ -678,7 +678,7 @@
    "government-use"
   ],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4686.xml",
-  "note": "Tier 2 supported: sec. 5 directs DOT to deploy AI tools to review drone waiver applications, consistent with OMB M-25-21. That is agency use of AI; government-use is missing. Official latest action 2025-07-24: Referred to the Subcommittee on Aviation.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 2 supported: sec. 5 directs DOT to deploy AI tools to review drone waiver applications, consistent with OMB M-25-21. That is agency use of AI; government-use is missing. Official latest action 2025-07-24: Referred to the Subcommittee on Aviation. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  },
  {
   "id": "us-119-hr-9686",
@@ -688,6 +688,6 @@
   "wrong_topics": [],
   "missing_topics": [],
   "evidence_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9686.xml",
-  "note": "Tier 1 correct (FARM AI Act: AI as a USDA research and extension priority). No listed topic fits. Official latest action 2026-07-14: Referred to the House Committee on Agriculture.. Checked against the govinfo bill status file; congress.gov API cross-check not completed (demo key rate limit)."
+  "note": "Tier 1 correct (FARM AI Act: AI as a USDA research and extension priority). No listed topic fits. Official latest action 2026-07-14: Referred to the House Committee on Agriculture. Checked against the govinfo bill status file and the congress.gov API (same latest action, 2026-12-10)."
  }
 ]

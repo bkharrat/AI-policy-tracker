@@ -6,7 +6,7 @@
  "kinds": [
   "positions"
  ],
- "note": "For, against or neutral (\"on\") as recorded by witnesses who testified or registered at a committee hearing.",
+ "note": "Texas records are incomplete at the moment: they come from the Legislature's committee witness lists and have not yet been checked by hand against them. For, against or neutral (\"on\") as recorded by witnesses who testified or registered at a committee hearing.",
  "by_bill": {
   "tx-2025-hb-149": [
    {
@@ -1187,5 +1187,6 @@
     "source_url": "ftp://ftp.legis.state.tx.us/bills/89R/witlistbill/html/senate_bills/SB00800_SB00899/SB00815H.htm"
    }
   ]
- }
+ },
+ "incomplete": true
 }

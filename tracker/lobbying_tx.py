@@ -145,7 +145,7 @@ def main(argv: list[str] | None = None) -> int:
     out = {"state": "TX", "source": "Texas Legislature committee witness lists",
            "source_url": f"ftp://{HOST}/bills/", "retrieved_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "kinds": ["positions"],
-           "note": "For, against or neutral (\"on\") as recorded by witnesses who testified or registered at a committee hearing.",
+           "note": "Texas records are incomplete at the moment: they come from the Legislature's committee witness lists and have not yet been checked by hand against them. For, against or neutral (\"on\") as recorded by witnesses who testified or registered at a committee hearing.",  # remove the first sentence once the sample check is done
            "by_bill": by_bill}
     args.out.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=args.out.parent, suffix=".tmp")
