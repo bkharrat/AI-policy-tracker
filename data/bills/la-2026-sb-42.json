@@ -396,7 +396,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 183,
+  "days_since_action": 184,
   "bipartisan_share": 0.283,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -406,13 +406,15 @@
  "headlines": [],
  "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1481251",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/LA/bill/SB42/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

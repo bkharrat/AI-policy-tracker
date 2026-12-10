@@ -14,11 +14,8 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
- "topics": [
-  "employment",
-  "government-use"
- ],
+ "inclusion_reason": "AI term in title; no text available yet",
+ "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -96,7 +93,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 190,
+  "days_since_action": 191,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -105,7 +102,7 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.cga.ct.gov/2026/ACT/SA/PDF/2026SA-00023-R00SB-00417-SA.PDF",
- "has_text": true,
+ "has_text": false,
  "flags": [
   "enacted on one source only; second source never carried the bill"
  ],
@@ -113,8 +110,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CT/bill/SB00417/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

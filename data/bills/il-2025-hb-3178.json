@@ -111,7 +111,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 481,
+  "days_since_action": 482,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -120,16 +120,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201405&DocName=10400HB3178enr&DocNum=3178&DocTypeID=HB&LegID=161617&GAID=18&SessionID=114&SpecSess=&Session=",
- "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "has_text": false,
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/HB3178/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

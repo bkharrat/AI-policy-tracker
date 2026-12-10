@@ -14,10 +14,8 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
- "topics": [
-  "health-care"
- ],
+ "inclusion_reason": "AI term in title; no text available yet",
+ "topics": [],
  "topics_overridden": false,
  "stage": "dead",
  "cleared_committee": true,
@@ -103,7 +101,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 629,
+  "days_since_action": 630,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.0
@@ -112,14 +110,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.capitol.hawaii.gov/sessions/session2025/bills/HB546_SD1_.HTM",
- "has_text": true,
+ "has_text": false,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/HI/bill/HB546/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

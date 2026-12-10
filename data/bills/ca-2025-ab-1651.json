@@ -15,10 +15,7 @@
  },
  "tier": 1,
  "inclusion_reason": "Reviewed individually: Requires State Bar disclosure of AI-generated content in bar exams and study materials",
- "topics": [
-  "sexual-deepfakes",
-  "task-forces-studies"
- ],
+ "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -120,23 +117,25 @@
   }
  ],
  "signals": {
-  "days_since_action": 109,
+  "days_since_action": 110,
   "bipartisan_share": null,
   "lobbying_filings": 0,
-  "momentum": 0.697
+  "momentum": 0.694
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1651#95CHP",
- "has_text": true,
- "flags": [],
+ "has_text": false,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/AB1651/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

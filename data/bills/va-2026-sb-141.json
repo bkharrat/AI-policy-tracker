@@ -1,0 +1,164 @@
+{
+ "id": "va-2026-sb-141",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB141",
+ "title": "Political campaign advertisements; synthetic media, penalty.",
+ "summary": {
+  "text": "Elections; political campaign advertisements; synthetic media; penalty. Prohibits electioneering communications containing synthetic media, as those terms are defined in the bill, from being published or broadcast without containing the following conspicuously displayed statement: \"This message contains synthetic media that has been altered from its original source or artificially generated and may present conduct or speech that did not occur.\" The bill creates a civil penalty not to exceed $25,000 for a violation of such prohibition and a Class 1 misdemeanor for a willful violation. The bill permits any registered voter who receives an electioneering communication in violation of this requirement to institute an action for preventative relief to prohibit the publication or dissemination of such electioneering communication, including an application for a permanent or temporary injunction.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title; no text available yet",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-06"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-06",
+  "last_action": "2026-03-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Failed to Pass from conference",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Saddam Salim",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-037"
+  },
+  {
+   "name": "Scott Surovell",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-034"
+  },
+  {
+   "name": "Russet Perry",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Kannan Srinivasan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-032"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-10",
+   "chamber": "upper",
+   "motion": "Reported from Privileges and Elections with substitute (9-Y 6-N)",
+   "yes": 9,
+   "no": 6,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB141/20261/S8V1395"
+  },
+  {
+   "date": "2026-02-12",
+   "chamber": "upper",
+   "motion": "Constitutional reading dispensed Block Vote (on 1st reading) (40-Y 0-N 0-A)",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB141/20261/SV372"
+  },
+  {
+   "date": "2026-02-16",
+   "chamber": "upper",
+   "motion": "Read third time and passed Senate (34-Y 4-N 0-A)",
+   "yes": 34,
+   "no": 4,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB141/20261/SV439"
+  },
+  {
+   "date": "2026-03-09",
+   "chamber": "lower",
+   "motion": "Reported from Communications, Technology and Innovation with substitute (15-Y 6-N)",
+   "yes": 15,
+   "no": 6,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB141/20261/H21V2614125"
+  },
+  {
+   "date": "2026-03-12",
+   "chamber": "lower",
+   "motion": "Passed House with substitute (62-Y 34-N 0-A)",
+   "yes": 62,
+   "no": 34,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB141/20261/26111103"
+  },
+  {
+   "date": "2026-03-12",
+   "chamber": "upper",
+   "motion": "House substitute rejected by Senate (0-Y 40-N 0-A)",
+   "yes": 0,
+   "no": 40,
+   "result": "fail",
+   "url": "https://lis.virginia.gov/vote-details/SB141/20261/SV1322"
+  },
+  {
+   "date": "2026-03-12",
+   "chamber": "upper",
+   "motion": "Senate acceded to request (40-Y 0-N 0-A)",
+   "yes": 40,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB141/20261/SV1336"
+  }
+ ],
+ "signals": {
+  "days_since_action": 271,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/SB141/text/SB141H1",
+ "has_text": false,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/SB141/2026",
+   "retrieved_at": "2026-12-10T01:46:58Z"
+  }
+ ],
+ "updated_at": "2026-12-10T01:46:58Z"
+}

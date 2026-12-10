@@ -13,8 +13,8 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "no core AI terms (weak terms only, or none)",
  "topics": [],
  "topics_overridden": false,
  "stage": "dead",
@@ -54,7 +54,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 681,
+  "days_since_action": 682,
   "bipartisan_share": null,
   "lobbying_filings": 0,
   "momentum": 0.0
@@ -63,14 +63,16 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.capitol.hawaii.gov/sessions/session2025/bills/SB1176_.HTM",
- "has_text": true,
- "flags": [],
+ "has_text": false,
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/HI/bill/SB1176/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

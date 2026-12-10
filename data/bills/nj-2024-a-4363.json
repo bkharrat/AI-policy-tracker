@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
+ "inclusion_reason": "AI term in title; no text available yet",
  "topics": [],
  "topics_overridden": false,
  "stage": "dead",
@@ -60,7 +60,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 940,
+  "days_since_action": 941,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.0
@@ -69,14 +69,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://pub.njleg.gov/Bills/2024/A4500/4363_I2.HTM",
- "has_text": true,
+ "has_text": false,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NJ/bill/A4363/2024",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

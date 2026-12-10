@@ -15,9 +15,7 @@
  },
  "tier": 2,
  "inclusion_reason": "Reviewed individually: Creates a CTC transcript-review service using technology-supported analysis that must meet AI governance standards, and requires guidance on AI safeguards in schools",
- "topics": [
-  "employment"
- ],
+ "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -94,16 +92,16 @@
   }
  ],
  "signals": {
-  "days_since_action": 153,
+  "days_since_action": 154,
   "bipartisan_share": null,
   "lobbying_filings": 0,
-  "momentum": 0.575
+  "momentum": 0.572
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB126#96CHP",
- "has_text": true,
+ "has_text": false,
  "flags": [
   "enacted on one source only; second source never carried the bill"
  ],
@@ -111,8 +109,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/AB126/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

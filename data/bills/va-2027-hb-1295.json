@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
+ "inclusion_reason": "AI term in title; no text available yet",
  "topics": [],
  "topics_overridden": false,
  "stage": "in_committee",
@@ -56,23 +56,23 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 22,
+  "days_since_action": 23,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.188
+  "momentum": 0.187
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://lis.virginia.gov/bill-details/20271/HB1295/text/HB1295",
- "has_text": true,
+ "has_text": false,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/VA/bill/HB1295/2027",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

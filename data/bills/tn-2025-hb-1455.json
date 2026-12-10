@@ -19,7 +19,7 @@
   "task-forces-studies"
  ],
  "topics_overridden": false,
- "stage": "passed_both",
+ "stage": "enacted",
  "cleared_committee": false,
  "stage_history": [
   {
@@ -38,7 +38,7 @@
  "dates": {
   "introduced": "2025-12-11",
   "last_action": "2026-05-27",
-  "enacted": null,
+  "enacted": "2026-05-27",
   "effective": null,
   "session_ends": null
  },
@@ -147,10 +147,10 @@
   }
  ],
  "signals": {
-  "days_since_action": 196,
+  "days_since_action": 197,
   "bipartisan_share": 0.154,
   "lobbying_filings": 0,
-  "momentum": 0.4
+  "momentum": 0.5
  },
  "lobbying": [],
  "similar_bills": [],
@@ -158,14 +158,14 @@
  "text_url": "https://publications.tnsosfiles.com/acts/114/pub/pc1066.pdf",
  "has_text": true,
  "flags": [
-  "enactment pending second-source confirmation"
+  "enacted on one source only; second source never carried the bill"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/TN/bill/HB1455/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

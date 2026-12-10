@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
+ "inclusion_reason": "AI term in title; no text available yet",
  "topics": [
   "health-care"
  ],
@@ -203,7 +203,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 424,
+  "days_since_action": 425,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -212,14 +212,16 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489#94CHP",
- "has_text": true,
- "flags": [],
+ "has_text": false,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/AB489/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

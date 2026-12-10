@@ -156,7 +156,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 546,
+  "days_since_action": 547,
   "bipartisan_share": 0.167,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -166,13 +166,15 @@
  "headlines": [],
  "text_url": "https://ndlegis.gov/assembly/69-2025/regular/documents/25-0883-05000.pdf",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/ND/bill/HB1448/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

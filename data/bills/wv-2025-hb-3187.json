@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
+ "inclusion_reason": "AI term in title; no text available yet",
  "topics": [
   "task-forces-studies"
  ],
@@ -137,7 +137,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 593,
+  "days_since_action": 594,
   "bipartisan_share": 0.1,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -146,14 +146,16 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb3187%20enr.htm&yr=2025&sesstype=RS&i=3187",
- "has_text": true,
- "flags": [],
+ "has_text": false,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/WV/bill/HB3187/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

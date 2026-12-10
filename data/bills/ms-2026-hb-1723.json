@@ -87,7 +87,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 275,
+  "days_since_action": 276,
   "bipartisan_share": 0.5,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -97,13 +97,15 @@
  "headlines": [],
  "text_url": "https://billstatus.ls.state.ms.us/documents/2026/html/HB/1700-1799/HB1723SG.htm",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/MS/bill/HB1723/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

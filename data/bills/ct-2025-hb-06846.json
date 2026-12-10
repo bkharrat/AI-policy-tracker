@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
+ "inclusion_reason": "AI term in title; no text available yet",
  "topics": [
   "election-deepfakes"
  ],
@@ -68,7 +68,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 590,
+  "days_since_action": 591,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.0
@@ -77,14 +77,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.cga.ct.gov/2025/TOB/H/PDF/2025HB-06846-R02-HB.PDF",
- "has_text": true,
+ "has_text": false,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CT/bill/HB06846/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

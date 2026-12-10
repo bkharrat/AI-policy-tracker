@@ -86,7 +86,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 254,
+  "days_since_action": 255,
   "bipartisan_share": 0.4,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -97,14 +97,15 @@
  "text_url": "https://publications.tnsosfiles.com/acts/114/pub/pc0625.pdf",
  "has_text": true,
  "flags": [
-  "enacted on one source only; second source never carried the bill"
+  "enactment pending second-source confirmation",
+  "source moved stage backward (enacted -> passed_both); held"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/TN/bill/SB1624/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }

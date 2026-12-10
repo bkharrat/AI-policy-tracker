@@ -221,7 +221,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 190,
+  "days_since_action": 191,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -231,13 +231,15 @@
  "headlines": [],
  "text_url": "https://leg.colorado.gov/bill_files/117025/download",
  "has_text": false,
- "flags": [],
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CO/bill/HB1139/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T01:46:58Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T01:46:58Z"
 }
