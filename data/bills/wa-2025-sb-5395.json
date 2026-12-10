@@ -16,7 +16,9 @@
  "tier": 2,
  "inclusion_reason": "Reviewed individually: Prior-authorization transparency law with a substantive new section barring AI as sole basis for denials and setting carrier AI standards",
  "topics": [
-  "health-care"
+  "frontier-models",
+  "health-care",
+  "insurance"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -158,7 +160,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 261,
+  "days_since_action": 262,
   "bipartisan_share": 0.167,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -173,8 +175,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/WA/bill/SB5395/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

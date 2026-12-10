@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "tier": 0,
+ "inclusion_reason": "no core AI terms (weak terms only, or none)",
  "topics": [
   "task-forces-studies"
  ],
@@ -23,8 +23,8 @@
  "cleared_committee": false,
  "stage_history": [],
  "dates": {
-  "introduced": "2026-12-09",
-  "last_action": "2026-12-09",
+  "introduced": "2026-12-10",
+  "last_action": "2026-12-10",
   "enacted": null,
   "effective": null,
   "session_ends": null
@@ -53,13 +53,15 @@
  "headlines": [],
  "text_url": null,
  "has_text": false,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NJ/bill/S5078/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

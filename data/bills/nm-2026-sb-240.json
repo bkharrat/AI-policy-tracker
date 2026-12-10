@@ -15,10 +15,7 @@
  },
  "tier": 2,
  "inclusion_reason": "Reviewed individually: Capital outlay bill appropriates $500,000 for a New Mexico Tech lab on AI-enabled threats and AI security research",
- "topics": [
-  "government-use",
-  "health-care"
- ],
+ "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -86,7 +83,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 273,
+  "days_since_action": 274,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -96,15 +93,13 @@
  "headlines": [],
  "text_url": "https://www.nmlegis.gov/Sessions/26%20Regular/final/SB0240.pdf",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NM/bill/SB240/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

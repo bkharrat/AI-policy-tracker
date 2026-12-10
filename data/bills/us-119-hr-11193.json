@@ -16,7 +16,11 @@
  "tier": 2,
  "inclusion_reason": "dense AI section inside a broader bill",
  "topics": [
-  "health-care"
+  "consequential-decisions",
+  "disclosure-labeling",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
  ],
  "topics_overridden": false,
  "stage": "in_committee",
@@ -70,7 +74,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 7,
+  "days_since_action": 8,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.196
@@ -85,8 +89,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11193",
-   "retrieved_at": "2026-12-09T19:18:21Z"
+   "retrieved_at": "2026-12-10T04:14:14Z"
   }
  ],
- "updated_at": "2026-12-09T19:18:21Z"
+ "updated_at": "2026-12-10T04:14:14Z"
 }

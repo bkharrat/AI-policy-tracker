@@ -15,12 +15,7 @@
  },
  "tier": 2,
  "inclusion_reason": "Reviewed individually: Appropriates $2M for an institute of artificial intelligence and machine learning",
- "topics": [
-  "employment",
-  "government-use",
-  "insurance",
-  "task-forces-studies"
- ],
+ "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -88,7 +83,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 607,
+  "days_since_action": 608,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -98,15 +93,13 @@
  "headlines": [],
  "text_url": "https://www.nmlegis.gov/Sessions/25%20Regular/final/HB0002.pdf",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NM/bill/HB2/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

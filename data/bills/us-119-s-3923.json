@@ -24,6 +24,10 @@
  "cleared_committee": true,
  "stage_history": [
   {
+   "stage": "in_committee",
+   "date": "2026-02-25"
+  },
+  {
    "stage": "introduced",
    "date": "2026-02-25"
   },
@@ -119,10 +123,10 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 27,
+  "days_since_action": 28,
   "bipartisan_share": 0.5,
   "lobbying_filings": 36,
-  "momentum": 0.555
+  "momentum": 0.553
  },
  "lobbying": [
   {
@@ -351,8 +355,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3923",
-   "retrieved_at": "2026-12-09T19:18:21Z"
+   "retrieved_at": "2026-12-10T04:14:14Z"
   }
  ],
- "updated_at": "2026-12-09T19:18:21Z"
+ "updated_at": "2026-12-10T04:14:14Z"
 }

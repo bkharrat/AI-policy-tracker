@@ -15,7 +15,10 @@
  },
  "tier": 1,
  "inclusion_reason": "Reviewed individually: Codifies a national AI action plan, regulatory-barrier review and NIST report on AI security risks and bias",
- "topics": [],
+ "topics": [
+  "government-use",
+  "health-care"
+ ],
  "topics_overridden": false,
  "stage": "in_committee",
  "cleared_committee": false,
@@ -62,7 +65,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 379,
+  "days_since_action": 380,
   "bipartisan_share": 0.0,
   "lobbying_filings": 5,
   "momentum": 0.1
@@ -108,8 +111,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6304",
-   "retrieved_at": "2026-12-09T19:18:21Z"
+   "retrieved_at": "2026-12-10T04:14:14Z"
   }
  ],
- "updated_at": "2026-12-09T19:18:21Z"
+ "updated_at": "2026-12-10T04:14:14Z"
 }

@@ -15,7 +15,9 @@
  },
  "tier": 1,
  "inclusion_reason": "Reviewed individually: Targets model-extraction attacks on closed-source US AI models via assessments, an attackers list and export-control measures",
- "topics": [],
+ "topics": [
+  "task-forces-studies"
+ ],
  "topics_overridden": false,
  "stage": "in_committee",
  "cleared_committee": true,
@@ -176,7 +178,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 231,
+  "days_since_action": 232,
   "bipartisan_share": 0.091,
   "lobbying_filings": 11,
   "momentum": 0.1
@@ -258,8 +260,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8283",
-   "retrieved_at": "2026-12-09T19:18:21Z"
+   "retrieved_at": "2026-12-10T04:14:14Z"
   }
  ],
- "updated_at": "2026-12-09T19:18:21Z"
+ "updated_at": "2026-12-10T04:14:14Z"
 }

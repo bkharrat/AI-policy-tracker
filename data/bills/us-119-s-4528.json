@@ -15,14 +15,15 @@
  },
  "tier": 2,
  "inclusion_reason": "dense AI section inside a broader bill",
- "topics": [
-  "employment",
-  "task-forces-studies"
- ],
+ "topics": [],
  "topics_overridden": false,
- "stage": "introduced",
+ "stage": "in_committee",
  "cleared_committee": false,
  "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-05-14"
+  },
   {
    "stage": "introduced",
    "date": "2026-05-14"
@@ -127,10 +128,10 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 209,
+  "days_since_action": 210,
   "bipartisan_share": 0.357,
   "lobbying_filings": 1,
-  "momentum": 0.05
+  "momentum": 0.1
  },
  "lobbying": [
   {
@@ -149,8 +150,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4528",
-   "retrieved_at": "2026-12-09T19:18:21Z"
+   "retrieved_at": "2026-12-10T04:14:14Z"
   }
  ],
- "updated_at": "2026-12-09T19:18:21Z"
+ "updated_at": "2026-12-10T04:14:14Z"
 }

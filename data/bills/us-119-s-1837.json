@@ -16,12 +16,17 @@
  "tier": 1,
  "inclusion_reason": "Reviewed individually: the whole bill creates a civil remedy for intimate digital forgeries (deepfakes)",
  "topics": [
-  "sexual-deepfakes"
+  "sexual-deepfakes",
+  "disclosure-labeling"
  ],
  "topics_overridden": false,
  "stage": "passed_one_chamber",
  "cleared_committee": true,
  "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-05-21"
+  },
   {
    "stage": "introduced",
    "date": "2025-05-21"
@@ -100,7 +105,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 330,
+  "days_since_action": 331,
   "bipartisan_share": 0.375,
   "lobbying_filings": 25,
   "momentum": 0.3
@@ -266,8 +271,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1837",
-   "retrieved_at": "2026-12-09T19:18:21Z"
+   "retrieved_at": "2026-12-10T04:14:14Z"
   }
  ],
- "updated_at": "2026-12-09T19:18:21Z"
+ "updated_at": "2026-12-10T04:14:14Z"
 }

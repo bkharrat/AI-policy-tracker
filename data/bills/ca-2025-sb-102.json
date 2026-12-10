@@ -16,12 +16,10 @@
  "tier": 2,
  "inclusion_reason": "dense AI section inside a broader bill",
  "topics": [
-  "employment",
-  "health-care",
-  "task-forces-studies"
+  "government-use"
  ],
  "topics_overridden": false,
- "stage": "passed_one_chamber",
+ "stage": "dead",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -35,6 +33,10 @@
   {
    "stage": "passed_one_chamber",
    "date": "2025-03-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-24"
   }
  ],
  "dates": {
@@ -68,10 +70,10 @@
   }
  ],
  "signals": {
-  "days_since_action": 533,
+  "days_since_action": 534,
   "bipartisan_share": null,
   "lobbying_filings": 0,
-  "momentum": 0.3
+  "momentum": 0.0
  },
  "lobbying": [],
  "similar_bills": [],
@@ -83,8 +85,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/SB102/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

@@ -17,13 +17,16 @@
  "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
   "employment",
-  "election-deepfakes",
-  "task-forces-studies"
+  "election-deepfakes"
  ],
  "topics_overridden": false,
- "stage": "introduced",
+ "stage": "in_committee",
  "cleared_committee": false,
  "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-06-11"
+  },
   {
    "stage": "introduced",
    "date": "2026-06-11"
@@ -80,10 +83,10 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 181,
+  "days_since_action": 182,
   "bipartisan_share": 0.0,
   "lobbying_filings": 2,
-  "momentum": 0.05
+  "momentum": 0.1
  },
  "lobbying": [
   {
@@ -108,8 +111,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4774",
-   "retrieved_at": "2026-12-09T19:18:21Z"
+   "retrieved_at": "2026-12-10T04:14:14Z"
   }
  ],
- "updated_at": "2026-12-09T19:18:21Z"
+ "updated_at": "2026-12-10T04:14:14Z"
 }

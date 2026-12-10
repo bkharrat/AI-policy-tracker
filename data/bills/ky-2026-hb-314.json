@@ -13,10 +13,11 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: Reorganizes the Kentucky Communications Network Authority; KRS 42.726 is amended only to add KCNA duties, so its AI policy-standards clause is reprinted existing law",
  "topics": [
-  "task-forces-studies"
+  "consequential-decisions",
+  "government-use"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -150,7 +151,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 274,
+  "days_since_action": 275,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -160,13 +161,15 @@
  "headlines": [],
  "text_url": "https://apps.legislature.ky.gov/law/acts/26RS/documents/0002.pdf",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/KY/bill/HB314/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

@@ -15,9 +15,7 @@
  },
  "tier": 1,
  "inclusion_reason": "AI term in title, confirmed by the text",
- "topics": [
-  "employment"
- ],
+ "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -125,7 +123,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 624,
+  "days_since_action": 625,
   "bipartisan_share": 0.5,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -135,15 +133,13 @@
  "headlines": [],
  "text_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0180.pdf",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/UT/bill/SB0180/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

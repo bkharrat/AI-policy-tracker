@@ -13,13 +13,14 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: S.3211 is the text of a floor amendment to S.3178, not a bill of its own",
  "topics": [
   "employment",
   "consequential-decisions",
-  "health-care",
-  "facial-recognition"
+  "government-use",
+  "facial-recognition",
+  "task-forces-studies"
  ],
  "topics_overridden": false,
  "stage": "introduced",
@@ -51,7 +52,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 139,
+  "days_since_action": 140,
   "bipartisan_share": null,
   "lobbying_filings": 0,
   "momentum": 0.061
@@ -61,13 +62,15 @@
  "headlines": [],
  "text_url": "https://malegislature.gov/Bills/194/S3211.pdf",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/MA/bill/S3211/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

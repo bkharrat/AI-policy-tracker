@@ -17,8 +17,6 @@
  "inclusion_reason": "Reviewed individually: Authorizes the oversight division to employ staff to use AI to examine state agency spending",
  "topics": [
   "government-use",
-  "health-care",
-  "insurance",
   "task-forces-studies"
  ],
  "topics_overridden": false,
@@ -194,7 +192,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 490,
+  "days_since_action": 491,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -204,15 +202,13 @@
  "headlines": [],
  "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/House/PDF/H125v5.pdf",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NC/bill/H125/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

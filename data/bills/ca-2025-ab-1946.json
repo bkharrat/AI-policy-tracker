@@ -14,9 +14,10 @@
   "url": null
  },
  "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "inclusion_reason": "Reviewed individually: Rewrites the social media CSAM reporting law so it newly covers digital forgeries and people depicted through AI, with damages for the depicted individual",
  "topics": [
-  "sexual-deepfakes"
+  "sexual-deepfakes",
+  "disclosure-labeling"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -197,25 +198,23 @@
   }
  ],
  "signals": {
-  "days_since_action": 90,
+  "days_since_action": 91,
   "bipartisan_share": 0.125,
   "lobbying_filings": 0,
-  "momentum": 0.75
+  "momentum": 0.747
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1946#90CHP",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/AB1946/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

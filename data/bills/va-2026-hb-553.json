@@ -15,9 +15,7 @@
  },
  "tier": 2,
  "inclusion_reason": "Reviewed individually: DOC language services may use machine-learning or AI translation only when certified or purpose-built, an operative condition on government AI use",
- "topics": [
-  "employment"
- ],
+ "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -179,7 +177,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 231,
+  "days_since_action": 232,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -189,15 +187,13 @@
  "headlines": [],
  "text_url": "https://lis.virginia.gov/bill-details/20261/HB553/text/CHAP1059",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/VA/bill/HB553/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

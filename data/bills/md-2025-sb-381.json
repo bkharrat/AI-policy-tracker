@@ -14,9 +14,8 @@
   "url": null
  },
  "tier": 2,
- "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "inclusion_reason": "Reviewed individually: New text bars automated traffic enforcement systems from using facial recognition or other biometric identification (cross-file of HB 516)",
  "topics": [
-  "employment",
   "facial-recognition"
  ],
  "topics_overridden": false,
@@ -123,7 +122,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 575,
+  "days_since_action": 576,
   "bipartisan_share": 0.333,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -133,15 +132,13 @@
  "headlines": [],
  "text_url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_463_sb0381e.pdf",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/MD/bill/SB381/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

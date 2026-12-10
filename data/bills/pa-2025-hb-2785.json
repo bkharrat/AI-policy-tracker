@@ -16,10 +16,14 @@
  "tier": 2,
  "inclusion_reason": "dense AI section inside a broader bill",
  "topics": [
-  "government-use"
+  "frontier-models",
+  "employment",
+  "chatbots-minors",
+  "government-use",
+  "facial-recognition"
  ],
  "topics_overridden": false,
- "stage": "in_committee",
+ "stage": "dead",
  "cleared_committee": false,
  "stage_history": [
   {
@@ -29,6 +33,10 @@
   {
    "stage": "in_committee",
    "date": "2026-09-24"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-10-06"
   }
  ],
  "dates": {
@@ -143,10 +151,10 @@
   }
  ],
  "signals": {
-  "days_since_action": 64,
+  "days_since_action": 65,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.164
+  "momentum": 0.0
  },
  "lobbying": [],
  "similar_bills": [],
@@ -158,8 +166,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/PA/bill/HB2785/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

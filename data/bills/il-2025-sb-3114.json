@@ -1,0 +1,497 @@
+{
+ "id": "il-2025-sb-3114",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB3114",
+ "title": "TRANSPARENCY IN DOWNCODING ACT",
+ "summary": {
+  "text": "Creates the Transparency in Downcoding Act. Provides that, subject to federal requirements, the Act applies to certain policies of health insurance amended, delivered, issued, or renewed on or after the effective date of the Act, except for employee or employer self-insured health benefit plans under the federal Employee Retirement Income Security Act of 1974 and health care provided pursuant to the Workers' Compensation Act or the Workers' Occupational Diseases Act. Prohibits home rule units from regulating downcoding of medical claims in policies issued, amended, delivered, or renewed on or after January 1, 2028. Prohibits a health care payor from implementing any policy or using any algorithm or other automated process, system, or tool that bypasses the evaluation of all information included by the billing health care professional to downcode a claim. Provides that a health care payor may use an automated process to identify claims that may justify a downcoding determination. Provides that all downcoding determinations must be made or reviewed by a natural person following American Medical Association Current Procedural Terminology coding guidelines in effect at the time. Prohibits a health care payor from downcoding a claim based solely on the reported diagnosis codes. Sets forth provisions concerning notification requirements and the dispute process for downcoded claims. Prohibits a health care payor from using downcoding practices in a targeted or discriminatory manner against health care professionals who routinely treat patients with complex or chronic conditions. Establishes administration and enforcement provisions. Amends the Illinois Public Aid Code. Provides that, notwithstanding any other provision of law to the contrary, all managed care organizations shall comply with the requirements of the Transparency in Downcoding Act. Effective January 1, 2028.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed against the official text: section 15 bars insurers from using an algorithm or other automated tool to downcode a claim and requires a person to make or review each decision",
+ "topics": [
+  "employment",
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-14"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-27"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-07-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-02",
+  "last_action": "2026-07-10",
+  "enacted": "2026-07-10",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Act . . . . . . . . . 104-0568",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "David Koehler",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-046"
+  },
+  {
+   "name": "Julie Morrison",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-029"
+  },
+  {
+   "name": "Cristina Castro",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "Robert Peters",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Laura Fine",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Andrew Chesney",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-045"
+  },
+  {
+   "name": "Christopher Belt",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-057"
+  },
+  {
+   "name": "Graciela Guzman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Paul Faraci",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-052"
+  },
+  {
+   "name": "Suzanne Glowiak Hilton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-023"
+  },
+  {
+   "name": "Linda Holmes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-042"
+  },
+  {
+   "name": "Ram Villivalam",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-008"
+  },
+  {
+   "name": "Mike Porfirio",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Meg Loughran Cappel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-049"
+  },
+  {
+   "name": "Doris Turner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-048"
+  },
+  {
+   "name": "Sally Turner",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-044"
+  },
+  {
+   "name": "Susan Rezin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-038"
+  },
+  {
+   "name": "Napoleon Harris",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Rachel Ventura",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-043"
+  },
+  {
+   "name": "Elgie Sims",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Lakesia Collins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Michael Halpin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-036"
+  },
+  {
+   "name": "Mike Simmons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-007"
+  },
+  {
+   "name": "Chris Balkema",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-053"
+  },
+  {
+   "name": "Emil Jones",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Sharon Chung",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-091"
+  },
+  {
+   "name": "William Hauter",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-087"
+  },
+  {
+   "name": "Jeff Keicher",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Katie Stuart",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-112"
+  },
+  {
+   "name": "Jawaharial Williams",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-010"
+  },
+  {
+   "name": "Nicolle Grasse",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-053"
+  },
+  {
+   "name": "Dagmara Avelar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-085"
+  },
+  {
+   "name": "Ryan Spain",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-073"
+  },
+  {
+   "name": "Dave Vella",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-068"
+  },
+  {
+   "name": "Rick Ryan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036"
+  },
+  {
+   "name": "Justin Cochran",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-055"
+  },
+  {
+   "name": "Anthony DeLuca",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-080"
+  },
+  {
+   "name": "Joyce Mason",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Mary Gill",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-035"
+  },
+  {
+   "name": "Michael Kelly",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Natalie Manley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-098"
+  },
+  {
+   "name": "Matt Hanson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-083"
+  },
+  {
+   "name": "Martha Deuter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-045"
+  },
+  {
+   "name": "Tracy Katz Muhl",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Harry Benton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-097"
+  },
+  {
+   "name": "Gregg Johnson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-072"
+  },
+  {
+   "name": "William Davis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030"
+  },
+  {
+   "name": "Jennifer Gong-Gershowitz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-017"
+  },
+  {
+   "name": "Kelly Cassidy",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Michelle Mussman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-056"
+  },
+  {
+   "name": "Maurice West",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-067"
+  },
+  {
+   "name": "Mary Canty",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Bob Morgan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-058"
+  },
+  {
+   "name": "Stephanie Kifowit",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-084"
+  },
+  {
+   "name": "Amy Briel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-076"
+  },
+  {
+   "name": "Sue Scherer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Lisa Davis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Rita Mayfield",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Michael Crawford",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Lawrence Walsh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-086"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-10",
+   "chamber": "upper",
+   "motion": "Senate Insurance Committee",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB3114_45358.pdf"
+  },
+  {
+   "date": "2026-04-14",
+   "chamber": "upper",
+   "motion": "Senate Insurance Committee",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB3114SFA1_46277.pdf"
+  },
+  {
+   "date": "2026-05-12",
+   "chamber": "upper",
+   "motion": "Senate Insurance Committee",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/committeevotes/10400SB3114SFA2_46951.pdf"
+  },
+  {
+   "date": "2026-05-26",
+   "chamber": "lower",
+   "motion": "House Insurance Committee",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400SB3114_47229.pdf"
+  },
+  {
+   "date": "2026-05-14",
+   "chamber": "upper",
+   "motion": "Senate Third Reading",
+   "yes": 59,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/senate/10400SB3114_05142026_001000T.pdf"
+  },
+  {
+   "date": "2026-05-27",
+   "chamber": "lower",
+   "motion": "House Third Reading",
+   "yes": 111,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400SB3114_05272026_016000T.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 153,
+  "bipartisan_share": 0.117,
+  "lobbying_filings": 0,
+  "momentum": 0.575
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207082&DocName=10400SB3114enr&DocNum=3114&DocTypeID=SB&LegID=165735&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB3114/2025",
+   "retrieved_at": "2026-12-10T04:15:31Z"
+  }
+ ],
+ "updated_at": "2026-12-10T04:15:31Z"
+}

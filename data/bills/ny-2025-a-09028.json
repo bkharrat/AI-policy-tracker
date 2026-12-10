@@ -19,7 +19,7 @@
   "chatbots-minors"
  ],
  "topics_overridden": false,
- "stage": "dead",
+ "stage": "in_committee",
  "cleared_committee": false,
  "stage_history": [
   {
@@ -29,10 +29,6 @@
   {
    "stage": "in_committee",
    "date": "2025-09-05"
-  },
-  {
-   "stage": "dead",
-   "date": "2026-01-07"
   }
  ],
  "dates": {
@@ -62,10 +58,10 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 336,
+  "days_since_action": 337,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.0
+  "momentum": 0.1
  },
  "lobbying": [],
  "similar_bills": [],
@@ -77,8 +73,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NY/bill/A09028/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

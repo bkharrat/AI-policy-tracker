@@ -16,7 +16,6 @@
  "tier": 2,
  "inclusion_reason": "Reviewed individually: Sexual offenses bill raises the penalty for creating generated (computer-made) CSAM and creates a new felony for transmitting it",
  "topics": [
-  "employment",
   "sexual-deepfakes",
   "health-care"
  ],
@@ -193,7 +192,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 252,
+  "days_since_action": 253,
   "bipartisan_share": 0.2,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -203,15 +202,13 @@
  "headlines": [],
  "text_url": "https://www.flsenate.gov/Session/Bill/2026/1159/BillText/er/PDF",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/FL/bill/H1159/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

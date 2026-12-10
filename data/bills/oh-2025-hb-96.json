@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "inclusion_reason": "Reviewed individually: Operating budget with specific AI provisions: a required model policy on AI use in schools and an AI Integration in Community Colleges grant program",
  "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
@@ -290,7 +290,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 434,
+  "days_since_action": 435,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -300,15 +300,13 @@
  "headlines": [],
  "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb96/07_EN/pdf/",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/OH/bill/HB96/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

@@ -14,10 +14,9 @@
   "url": null
  },
  "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "inclusion_reason": "Reviewed individually: School Code omnibus (Act 20 of 2026) that defines AI-generated or modified media in the bullying policy section and requires schools to report cyberbullying incidents involving it",
  "topics": [
-  "health-care",
-  "task-forces-studies"
+  "sexual-deepfakes"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -324,25 +323,23 @@
   }
  ],
  "signals": {
-  "days_since_action": 150,
+  "days_since_action": 151,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.583
+  "momentum": 0.581
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1505/PN3764",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/PA/bill/HB1505/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

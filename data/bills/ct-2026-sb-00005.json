@@ -19,7 +19,9 @@
   "frontier-models",
   "employment",
   "chatbots-minors",
+  "disclosure-labeling",
   "government-use",
+  "health-care",
   "insurance",
   "task-forces-studies"
  ],
@@ -41,17 +43,17 @@
   },
   {
    "stage": "enacted",
-   "date": "2026-05-01"
+   "date": "2026-05-27"
   },
   {
    "stage": "passed_both",
-   "date": "2026-05-14"
+   "date": "2026-05-27"
   }
  ],
  "dates": {
   "introduced": "2026-02-04",
   "last_action": "2026-05-27",
-  "enacted": "2026-05-01",
+  "enacted": "2026-05-27",
   "effective": null,
   "session_ends": null
  },
@@ -490,7 +492,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 196,
+  "days_since_action": 197,
   "bipartisan_share": 0.015,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -500,15 +502,13 @@
  "headlines": [],
  "text_url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CT/bill/SB00005/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

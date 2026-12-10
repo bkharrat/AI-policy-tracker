@@ -19,7 +19,7 @@
   "task-forces-studies"
  ],
  "topics_overridden": false,
- "stage": "passed_both",
+ "stage": "enacted",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -42,7 +42,7 @@
  "dates": {
   "introduced": "2026-03-31",
   "last_action": "2026-05-25",
-  "enacted": null,
+  "enacted": "2026-04-15",
   "effective": null,
   "session_ends": null
  },
@@ -94,25 +94,23 @@
   }
  ],
  "signals": {
-  "days_since_action": 198,
+  "days_since_action": 199,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.4
+  "momentum": 0.5
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1474446",
  "has_text": true,
- "flags": [
-  "enactment pending second-source confirmation"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/LA/bill/SCR23/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

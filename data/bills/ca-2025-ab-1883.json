@@ -16,7 +16,8 @@
  "tier": 1,
  "inclusion_reason": "Reviewed individually: Bans employers from using AI-based workplace surveillance tools to infer emotions or collect neural data",
  "topics": [
-  "employment"
+  "employment",
+  "government-use"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -155,25 +156,23 @@
   }
  ],
  "signals": {
-  "days_since_action": 70,
+  "days_since_action": 71,
   "bipartisan_share": null,
   "lobbying_filings": 0,
-  "momentum": 0.806
+  "momentum": 0.803
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1883#91CHP",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/AB1883/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

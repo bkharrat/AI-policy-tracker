@@ -14,11 +14,8 @@
   "url": null
  },
  "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
- "topics": [
-  "employment",
-  "health-care"
- ],
+ "inclusion_reason": "Reviewed individually: School security bill whose new text defines AI glasses (eyewear that processes sensor data with AI) and bans student use during classroom hours; a judgment call",
+ "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -144,7 +141,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 265,
+  "days_since_action": 266,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -154,15 +151,13 @@
  "headlines": [],
  "text_url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0044.pdf",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/UT/bill/HB0044/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

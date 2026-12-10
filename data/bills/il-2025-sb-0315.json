@@ -17,7 +17,8 @@
  "inclusion_reason": "AI term in official summary and an AI definition in the text",
  "topics": [
   "frontier-models",
-  "employment"
+  "employment",
+  "health-care"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -660,25 +661,23 @@
   }
  ],
  "signals": {
-  "days_since_action": 156,
+  "days_since_action": 157,
   "bipartisan_share": 0.121,
   "lobbying_filings": 0,
-  "momentum": 0.567
+  "momentum": 0.564
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197587&DocName=10400SB0315enr&DocNum=315&DocTypeID=SB&LegID=157797&GAID=18&SessionID=114&SpecSess=&Session=",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/SB0315/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

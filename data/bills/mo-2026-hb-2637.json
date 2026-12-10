@@ -16,9 +16,9 @@
  "tier": 2,
  "inclusion_reason": "Reviewed individually: Omnibus public safety bill enacts new section 573.570 criminalizing disclosure of digitally manipulated intimate depictions",
  "topics": [
-  "employment",
-  "health-care",
-  "task-forces-studies"
+  "election-deepfakes",
+  "sexual-deepfakes",
+  "facial-recognition"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -124,7 +124,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 180,
+  "days_since_action": 181,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -134,15 +134,13 @@
  "headlines": [],
  "text_url": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/6162H.09T.pdf",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/MO/bill/HB2637/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

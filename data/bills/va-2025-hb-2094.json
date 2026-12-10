@@ -16,7 +16,15 @@
  "tier": 1,
  "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
-  "consequential-decisions"
+  "consequential-decisions",
+  "election-deepfakes",
+  "sexual-deepfakes",
+  "disclosure-labeling",
+  "government-use",
+  "health-care",
+  "insurance",
+  "facial-recognition",
+  "task-forces-studies"
  ],
  "topics_overridden": false,
  "stage": "vetoed",
@@ -284,7 +292,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 616,
+  "days_since_action": 617,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.25
@@ -299,8 +307,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/VA/bill/HB2094/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

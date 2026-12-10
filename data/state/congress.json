@@ -1281,8 +1281,8 @@
 "title": "SAFE BOTs Act"
 },
 "us-119-hr-6529": {
-"reason": "AI term in title, confirmed by the text",
-"tier": 1,
+"reason": "no core AI terms (weak terms only, or none)",
+"tier": 0,
 "title": "Protecting Families from AI Data Center Energy Costs Act"
 },
 "us-119-hr-6530": {
@@ -1776,8 +1776,8 @@
 "title": "Data Driven Suicide Prevention and Outreach Act of 2026"
 },
 "us-119-hr-8488": {
-"reason": "AI term in title, confirmed by the text",
-"tier": 1,
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "AI Data Center Site Selection Transparency Act of 2026"
 },
 "us-119-hr-8495": {
@@ -2076,8 +2076,8 @@
 "title": "Voluntary Consumer AI Disclosure Pilot Act"
 },
 "us-119-hr-9442": {
-"reason": "AI term in title, confirmed by the text",
-"tier": 1,
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
 "title": "Artificial Intelligence Data Center Moratorium Act"
 },
 "us-119-hr-9477": {
@@ -2246,8 +2246,8 @@
 "title": "Emerging Innovative Border Technologies Act"
 },
 "us-119-hr-9939": {
-"reason": "AI term in title, confirmed by the text",
-"tier": 1,
+"reason": "scattered AI terms only",
+"tier": "review",
 "title": "No AI Data Centers on Federal Lands Act"
 },
 "us-119-hr-9948": {
@@ -3286,8 +3286,8 @@
 "title": "Youth AI Privacy Act"
 },
 "us-119-s-4214": {
-"reason": "AI term in title, confirmed by the text",
-"tier": 1,
+"reason": "AI term in official summary and a dense AI section",
+"tier": 2,
 "title": "Artificial Intelligence Data Center Moratorium Act"
 },
 "us-119-s-4216": {
@@ -4077,7 +4077,7 @@
 }
 },
 "listed": 20431,
-"rules": "426967a82b99",
+"rules": "987dd8190527",
 "seen_update": {
 "us-119-hconres-37": "2026-11-12",
 "us-119-hjres-143": "2026-09-08",

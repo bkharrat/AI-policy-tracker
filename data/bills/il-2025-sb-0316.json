@@ -16,10 +16,12 @@
  "tier": 1,
  "inclusion_reason": "AI term in official summary and an AI definition in the text",
  "topics": [
-  "chatbots-minors"
+  "chatbots-minors",
+  "disclosure-labeling",
+  "health-care"
  ],
  "topics_overridden": false,
- "stage": "dead",
+ "stage": "passed_one_chamber",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -33,10 +35,6 @@
   {
    "stage": "passed_one_chamber",
    "date": "2026-05-21"
-  },
-  {
-   "stage": "dead",
-   "date": "2026-06-15"
   }
  ],
  "dates": {
@@ -187,10 +185,10 @@
   }
  ],
  "signals": {
-  "days_since_action": 177,
+  "days_since_action": 178,
   "bipartisan_share": 0.188,
   "lobbying_filings": 0,
-  "momentum": 0.0
+  "momentum": 0.303
  },
  "lobbying": [],
  "similar_bills": [],
@@ -202,8 +200,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/SB0316/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

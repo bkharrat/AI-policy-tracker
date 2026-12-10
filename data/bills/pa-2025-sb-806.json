@@ -13,9 +13,11 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
- "topics": [],
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Artificial Intelligence Deceptive Advertising Act requiring clear disclosure of synthetic content in advertising",
+ "topics": [
+  "disclosure-labeling"
+ ],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -249,25 +251,23 @@
   }
  ],
  "signals": {
-  "days_since_action": 48,
+  "days_since_action": 49,
   "bipartisan_share": 0.294,
   "lobbying_filings": 0,
-  "momentum": 0.867
+  "momentum": 0.864
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/SB0806/PN1808",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/PA/bill/SB806/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

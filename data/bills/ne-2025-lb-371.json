@@ -1,0 +1,86 @@
+{
+ "id": "ne-2025-lb-371",
+ "jurisdiction": {
+  "code": "NE",
+  "name": "Nebraska",
+  "level": "state"
+ },
+ "session": "109th Legislature",
+ "identifier": "LB371",
+ "title": "Provide liability for computer-generated images under the Uniform Civil Remedies for Unauthorized Disclosure of Intimate Images Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed against the official text: the act extends the civil remedy for disclosing intimate images to images made by computer generation or digital manipulation",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-09"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-15"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-16",
+  "last_action": "2025-06-02",
+  "enacted": "2025-06-02",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved by Governor on May 30, 2025",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Wendy DeBoer",
+   "party": "Nonpartisan",
+   "role": "primary",
+   "district": "SD-010"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 556,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB371.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NE/bill/LB371/2025",
+   "retrieved_at": "2026-12-10T04:15:31Z"
+  }
+ ],
+ "updated_at": "2026-12-10T04:15:31Z"
+}

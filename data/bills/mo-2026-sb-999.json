@@ -14,10 +14,10 @@
   "url": null
  },
  "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "inclusion_reason": "Reviewed individually: Vulnerable persons omnibus that enacts new section 573.570 criminalizing disclosure of digitally manipulated intimate depictions (the revisor lists it as L. 2026)",
  "topics": [
-  "employment",
-  "health-care"
+  "election-deepfakes",
+  "sexual-deepfakes"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -84,25 +84,23 @@
   }
  ],
  "signals": {
-  "days_since_action": 149,
+  "days_since_action": 150,
   "bipartisan_share": null,
   "lobbying_filings": 0,
-  "momentum": 0.586
+  "momentum": 0.583
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.senate.mo.gov/26info/pdf-bill/tat/SB999.pdf",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/MO/bill/SB999/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

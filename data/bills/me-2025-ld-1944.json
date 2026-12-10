@@ -15,9 +15,7 @@
  },
  "tier": 1,
  "inclusion_reason": "AI term in title, confirmed by the text",
- "topics": [
-  "sexual-deepfakes"
- ],
+ "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -76,7 +74,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 541,
+  "days_since_action": 542,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -86,15 +84,13 @@
  "headlines": [],
  "text_url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP1303&item=3&snum=132",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/ME/bill/LD1944/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

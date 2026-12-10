@@ -13,10 +13,9 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "AI term in official summary and a dense AI section",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: Literacy omnibus; AI is named as an example topic that the required computer science course must teach, with no regulation, funding or study of AI; a judgment call",
  "topics": [
-  "health-care",
   "task-forces-studies"
  ],
  "topics_overridden": false,
@@ -108,7 +107,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 245,
+  "days_since_action": 246,
   "bipartisan_share": 0.5,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -118,13 +117,15 @@
  "headlines": [],
  "text_url": "https://billstatus.ls.state.ms.us/documents/2026/html/SB/2200-2299/SB2294SG.htm",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/MS/bill/SB2294/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

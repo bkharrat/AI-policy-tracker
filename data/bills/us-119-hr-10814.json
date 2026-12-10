@@ -15,7 +15,9 @@
  },
  "tier": 2,
  "inclusion_reason": "dense AI section inside a broader bill",
- "topics": [],
+ "topics": [
+  "disclosure-labeling"
+ ],
  "topics_overridden": false,
  "stage": "in_committee",
  "cleared_committee": false,
@@ -74,7 +76,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 55,
+  "days_since_action": 56,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.169
@@ -89,8 +91,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10814",
-   "retrieved_at": "2026-12-09T19:18:21Z"
+   "retrieved_at": "2026-12-10T04:14:14Z"
   }
  ],
- "updated_at": "2026-12-09T19:18:21Z"
+ "updated_at": "2026-12-10T04:14:14Z"
 }

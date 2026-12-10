@@ -15,7 +15,9 @@
  },
  "tier": 1,
  "inclusion_reason": "Reviewed individually: Amends the Digital Voice and Likeness Protection Act on contract terms for digital replicas",
- "topics": [],
+ "topics": [
+  "employment"
+ ],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -111,7 +113,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 481,
+  "days_since_action": 482,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -121,15 +123,13 @@
  "headlines": [],
  "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=201405&DocName=10400HB3178enr&DocNum=3178&DocTypeID=HB&LegID=161617&GAID=18&SessionID=114&SpecSess=&Session=",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/HB3178/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

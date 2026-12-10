@@ -14,14 +14,9 @@
   "url": null
  },
  "tier": 2,
- "inclusion_reason": "Reviewed individually: Data broker law (Act 138) adding a GenAI definition and requiring brokers to disclose at registration whether they sold or shared consumer data with GenAI developers",
+ "inclusion_reason": "Reviewed individually: Data broker law (Act 138) that adds a GenAI definition and makes brokers disclose at registration whether they sold or shared data with GenAI developers; a modest provision",
  "topics": [
-  "employment",
-  "election-deepfakes",
-  "sexual-deepfakes",
-  "government-use",
-  "health-care",
-  "insurance"
+  "sexual-deepfakes"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -381,7 +376,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 194,
+  "days_since_action": 195,
   "bipartisan_share": 0.082,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -391,15 +386,13 @@
  "headlines": [],
  "text_url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT138/ACT138%20As%20Enacted.pdf",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/VT/bill/H0211/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

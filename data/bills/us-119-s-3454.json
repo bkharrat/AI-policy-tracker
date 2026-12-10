@@ -15,11 +15,17 @@
  },
  "tier": 1,
  "inclusion_reason": "Reviewed individually: GUARD Act authorizes DoD National Security and Defense AI research institutes",
- "topics": [],
+ "topics": [
+  "government-use"
+ ],
  "topics_overridden": false,
- "stage": "introduced",
+ "stage": "in_committee",
  "cleared_committee": false,
  "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-12-11"
+  },
   {
    "stage": "introduced",
    "date": "2025-12-11"
@@ -52,10 +58,10 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 363,
+  "days_since_action": 364,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.05
+  "momentum": 0.1
  },
  "lobbying": [],
  "similar_bills": [],
@@ -67,8 +73,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3454",
-   "retrieved_at": "2026-12-09T19:18:21Z"
+   "retrieved_at": "2026-12-10T04:14:14Z"
   }
  ],
- "updated_at": "2026-12-09T19:18:21Z"
+ "updated_at": "2026-12-10T04:14:14Z"
 }

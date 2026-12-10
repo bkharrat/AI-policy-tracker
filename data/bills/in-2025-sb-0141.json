@@ -14,9 +14,8 @@
   "url": null
  },
  "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "inclusion_reason": "Reviewed individually: New eyewitness identification chapter that bars a lineup based on a facial recognition match unless there is other evidence",
  "topics": [
-  "employment",
   "facial-recognition"
  ],
  "topics_overridden": false,
@@ -147,7 +146,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 587,
+  "days_since_action": 588,
   "bipartisan_share": 0.3,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -157,15 +156,13 @@
  "headlines": [],
  "text_url": "https://iga.in.gov/pdf-documents/124/2025/senate/bills/SB0141/SB0141.05.ENRH.pdf",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IN/bill/SB0141/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

@@ -34,17 +34,17 @@
   },
   {
    "stage": "enacted",
-   "date": "2026-05-06"
+   "date": "2026-06-04"
   },
   {
    "stage": "passed_both",
-   "date": "2026-05-27"
+   "date": "2026-06-04"
   }
  ],
  "dates": {
   "introduced": "2026-03-11",
   "last_action": "2026-06-04",
-  "enacted": "2026-05-06",
+  "enacted": "2026-06-04",
   "effective": null,
   "session_ends": null
  },
@@ -141,7 +141,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 188,
+  "days_since_action": 189,
   "bipartisan_share": 0.364,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -151,15 +151,13 @@
  "headlines": [],
  "text_url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00119-R00SB-00483-PA.PDF",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CT/bill/SB00483/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

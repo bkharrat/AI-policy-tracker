@@ -16,7 +16,8 @@
  "tier": 2,
  "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
  "topics": [
-  "sexual-deepfakes"
+  "sexual-deepfakes",
+  "disclosure-labeling"
  ],
  "topics_overridden": false,
  "stage": "dead",
@@ -84,7 +85,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 589,
+  "days_since_action": 590,
   "bipartisan_share": null,
   "lobbying_filings": 0,
   "momentum": 0.0
@@ -94,13 +95,15 @@
  "headlines": [],
  "text_url": "https://www.flsenate.gov/Session/Bill/2025/1084/BillText/c1/HTML",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "Set aside because its companion bill passed"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/FL/bill/S1084/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

@@ -14,10 +14,9 @@
   "url": null
  },
  "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "inclusion_reason": "Reviewed individually: Electronic health record bill with a new section (183.005) allowing AI for diagnosis only with practitioner review and disclosure to patients",
  "topics": [
-  "health-care",
-  "insurance"
+  "health-care"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -234,7 +233,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 537,
+  "days_since_action": 538,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -244,15 +243,13 @@
  "headlines": [],
  "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/TX/bill/SB1188/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

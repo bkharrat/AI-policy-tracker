@@ -1,0 +1,174 @@
+{
+ "id": "nh-2025-sb-300",
+ "jurisdiction": {
+  "code": "NH",
+  "name": "New Hampshire",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB300",
+ "title": "Criminalizing the creation of child intimate visual representations.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed against the official text: the new felony for creating an intimate image of an identifiable child expressly covers synthetic and computer-generated images",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-25"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-25"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-28"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-07-08"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-07-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-25",
+  "last_action": "2025-07-22",
+  "enacted": "2025-07-22",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by the Governor on 07/15/2025; Chapter 0259; Effective 01/01/2026",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Daniel Innis",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-007"
+  },
+  {
+   "name": "Timothy Lang",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Kevin Avard",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Sharon Carson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Howard Pearl",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Mark McConkey",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Tim McGough",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Victoria Sullivan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "William Gannon",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-023"
+  },
+  {
+   "name": "David Rochefort",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "Patrick Long",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-20"
+  },
+  {
+   "name": "David Watters",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "James Thibault",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-25-MER"
+  },
+  {
+   "name": "John Sellers",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-10-GRA"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-27",
+   "chamber": "upper",
+   "motion": "Ought to Pass",
+   "yes": 24,
+   "no": 0,
+   "result": "pass",
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/Roll_Calls/billstatus_rcdetails.aspx?vs=44&sy=2025&lb=S&eb=SB0300&sortoption=&txtsessionyear=2025&txtbillnumber=SB300&ddlsponsors=&lsr=1164"
+  }
+ ],
+ "signals": {
+  "days_since_action": 506,
+  "bipartisan_share": 0.143,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2025&id=1182&txtFormat=html",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NH/bill/SB300/2025",
+   "retrieved_at": "2026-12-10T04:15:31Z"
+  }
+ ],
+ "updated_at": "2026-12-10T04:15:31Z"
+}

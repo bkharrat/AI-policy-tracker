@@ -16,7 +16,10 @@
  "tier": 1,
  "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
-  "employment"
+  "disclosure-labeling",
+  "government-use",
+  "algorithmic-pricing",
+  "facial-recognition"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -36,17 +39,17 @@
   },
   {
    "stage": "enacted",
-   "date": "2026-05-05"
+   "date": "2026-06-02"
   },
   {
    "stage": "passed_both",
-   "date": "2026-05-26"
+   "date": "2026-06-02"
   }
  ],
  "dates": {
   "introduced": "2026-02-18",
   "last_action": "2026-06-02",
-  "enacted": "2026-05-05",
+  "enacted": "2026-06-02",
   "effective": null,
   "session_ends": null
  },
@@ -101,7 +104,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 190,
+  "days_since_action": 191,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -111,15 +114,13 @@
  "headlines": [],
  "text_url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00100-R00HB-05222-PA.PDF",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CT/bill/HB05222/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

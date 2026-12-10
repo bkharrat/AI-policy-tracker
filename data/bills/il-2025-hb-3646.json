@@ -16,10 +16,11 @@
  "tier": 1,
  "inclusion_reason": "Reviewed individually: Amends the Generative AI and Natural Language Processing Task Force's meetings and reporting",
  "topics": [
+  "employment",
   "task-forces-studies"
  ],
  "topics_overridden": false,
- "stage": "dead",
+ "stage": "passed_one_chamber",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -33,10 +34,6 @@
   {
    "stage": "passed_one_chamber",
    "date": "2025-04-11"
-  },
-  {
-   "stage": "dead",
-   "date": "2025-06-02"
   }
  ],
  "dates": {
@@ -97,10 +94,10 @@
   }
  ],
  "signals": {
-  "days_since_action": 555,
+  "days_since_action": 556,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.0
+  "momentum": 0.3
  },
  "lobbying": [],
  "similar_bills": [],
@@ -112,8 +109,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/HB3646/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

@@ -17,12 +17,17 @@
  "inclusion_reason": "dense AI section inside a broader bill",
  "topics": [
   "employment",
+  "government-use",
   "task-forces-studies"
  ],
  "topics_overridden": false,
- "stage": "introduced",
+ "stage": "in_committee",
  "cleared_committee": false,
  "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-04-30"
+  },
   {
    "stage": "introduced",
    "date": "2026-04-30"
@@ -55,10 +60,10 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 223,
+  "days_since_action": 224,
   "bipartisan_share": 0.5,
   "lobbying_filings": 6,
-  "momentum": 0.05
+  "momentum": 0.1
  },
  "lobbying": [
   {
@@ -107,8 +112,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4476",
-   "retrieved_at": "2026-12-09T19:18:21Z"
+   "retrieved_at": "2026-12-10T04:14:14Z"
   }
  ],
- "updated_at": "2026-12-09T19:18:21Z"
+ "updated_at": "2026-12-10T04:14:14Z"
 }

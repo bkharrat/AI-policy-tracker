@@ -16,7 +16,10 @@
  "tier": 2,
  "inclusion_reason": "Reviewed individually: Online services and privacy bill adds automated-decision profiling rights and impact assessments and requires disclosure of whether personal data is used to train LLMs",
  "topics": [
-  "health-care"
+  "employment",
+  "consequential-decisions",
+  "health-care",
+  "insurance"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -36,17 +39,17 @@
   },
   {
    "stage": "enacted",
-   "date": "2025-06-03"
+   "date": "2025-06-24"
   },
   {
    "stage": "passed_both",
-   "date": "2025-06-23"
+   "date": "2025-06-24"
   }
  ],
  "dates": {
   "introduced": "2025-02-13",
   "last_action": "2025-06-24",
-  "enacted": "2025-06-03",
+  "enacted": "2025-06-24",
   "effective": null,
   "session_ends": null
  },
@@ -98,7 +101,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 533,
+  "days_since_action": 534,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -108,15 +111,13 @@
  "headlines": [],
  "text_url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00113-R00SB-01295-PA.PDF",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CT/bill/SB01295/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

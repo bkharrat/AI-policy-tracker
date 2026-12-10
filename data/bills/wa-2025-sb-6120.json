@@ -16,7 +16,16 @@
  "tier": 1,
  "inclusion_reason": "Reviewed individually: Regulates high-risk AI system development and deployment (algorithmic discrimination)",
  "topics": [
-  "consequential-decisions"
+  "frontier-models",
+  "consequential-decisions",
+  "election-deepfakes",
+  "sexual-deepfakes",
+  "disclosure-labeling",
+  "government-use",
+  "health-care",
+  "insurance",
+  "facial-recognition",
+  "task-forces-studies"
  ],
  "topics_overridden": false,
  "stage": "dead",
@@ -74,7 +83,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 329,
+  "days_since_action": 330,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.0
@@ -89,8 +98,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/WA/bill/SB6120/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

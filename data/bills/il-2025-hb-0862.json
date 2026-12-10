@@ -13,11 +13,10 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "defines an AI term inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: Omnibus that reprints the School Code bullying section; its AI and digital replica wording is not underlined, so it is existing law",
  "topics": [
-  "employment",
-  "government-use"
+  "employment"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -174,10 +173,10 @@
   }
  ],
  "signals": {
-  "days_since_action": 176,
+  "days_since_action": 177,
   "bipartisan_share": 0.143,
   "lobbying_filings": 0,
-  "momentum": 0.511
+  "momentum": 0.508
  },
  "lobbying": [],
  "similar_bills": [],
@@ -185,14 +184,14 @@
  "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=196306&DocName=10400HB0862enr&DocNum=862&DocTypeID=HB&LegID=156540&GAID=18&SessionID=114&SpecSess=&Session=",
  "has_text": true,
  "flags": [
-  "enacted on one source only; second source never carried the bill"
+  "AI provisions removed in a later version"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/HB0862/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

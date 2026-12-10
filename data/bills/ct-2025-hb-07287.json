@@ -14,13 +14,8 @@
   "url": null
  },
  "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
- "topics": [
-  "employment",
-  "health-care",
-  "insurance",
-  "task-forces-studies"
- ],
+ "inclusion_reason": "Reviewed individually: Budget implementer with a new section (Sec. 261) creating the crime of disseminating an intimate synthetically created image",
+ "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -35,17 +30,17 @@
   },
   {
    "stage": "enacted",
-   "date": "2025-06-03"
+   "date": "2025-06-30"
   },
   {
    "stage": "passed_both",
-   "date": "2025-06-27"
+   "date": "2025-06-30"
   }
  ],
  "dates": {
   "introduced": "2025-06-02",
   "last_action": "2025-06-30",
-  "enacted": "2025-06-03",
+  "enacted": "2025-06-30",
   "effective": null,
   "session_ends": null
  },
@@ -226,7 +221,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 527,
+  "days_since_action": 528,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -236,15 +231,13 @@
  "headlines": [],
  "text_url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00168-R00HB-07287-PA.PDF",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CT/bill/HB07287/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

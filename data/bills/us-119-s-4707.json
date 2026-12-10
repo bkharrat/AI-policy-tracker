@@ -16,13 +16,17 @@
  "tier": 1,
  "inclusion_reason": "Reviewed individually: Sets DoD policy and review requirements for AI capabilities and AI-enabled autonomous weapons",
  "topics": [
-  "employment",
+  "insurance",
   "task-forces-studies"
  ],
  "topics_overridden": false,
- "stage": "introduced",
+ "stage": "in_committee",
  "cleared_committee": false,
  "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-06-08"
+  },
   {
    "stage": "introduced",
    "date": "2026-06-08"
@@ -55,10 +59,10 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 184,
+  "days_since_action": 185,
   "bipartisan_share": 0.0,
   "lobbying_filings": 1,
-  "momentum": 0.05
+  "momentum": 0.1
  },
  "lobbying": [
   {
@@ -77,8 +81,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4707",
-   "retrieved_at": "2026-12-09T19:18:21Z"
+   "retrieved_at": "2026-12-10T04:14:14Z"
   }
  ],
- "updated_at": "2026-12-09T19:18:21Z"
+ "updated_at": "2026-12-10T04:14:14Z"
 }

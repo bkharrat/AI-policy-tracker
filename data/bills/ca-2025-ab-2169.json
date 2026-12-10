@@ -17,7 +17,7 @@
  "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [],
  "topics_overridden": false,
- "stage": "in_committee",
+ "stage": "dead",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -27,6 +27,10 @@
   {
    "stage": "in_committee",
    "date": "2026-03-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-14"
   }
  ],
  "dates": {
@@ -60,10 +64,10 @@
   }
  ],
  "signals": {
-  "days_since_action": 209,
+  "days_since_action": 210,
   "bipartisan_share": null,
   "lobbying_filings": 0,
-  "momentum": 0.1
+  "momentum": 0.0
  },
  "lobbying": [],
  "similar_bills": [],
@@ -75,8 +79,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/AB2169/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

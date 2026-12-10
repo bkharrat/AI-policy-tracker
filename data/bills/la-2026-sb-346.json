@@ -15,7 +15,9 @@
  },
  "tier": 1,
  "inclusion_reason": "Reviewed individually: Prohibits using deepfake material against K-12 students",
- "topics": [],
+ "topics": [
+  "election-deepfakes"
+ ],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -117,7 +119,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 194,
+  "days_since_action": 195,
   "bipartisan_share": 0.286,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -127,15 +129,13 @@
  "headlines": [],
  "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1480196",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/LA/bill/SB346/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

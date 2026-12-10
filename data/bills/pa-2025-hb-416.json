@@ -15,11 +15,7 @@
  },
  "tier": 2,
  "inclusion_reason": "Reviewed individually: Fiscal Code adds a ban on using stenography funds for AI-only transcripts of administrative proceedings (new text)",
- "topics": [
-  "government-use",
-  "insurance",
-  "task-forces-studies"
- ],
+ "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -232,7 +228,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 392,
+  "days_since_action": 393,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -242,15 +238,13 @@
  "headlines": [],
  "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0416/PN2576",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/PA/bill/HB416/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

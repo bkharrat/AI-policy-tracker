@@ -16,7 +16,8 @@
  "tier": 1,
  "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
-  "chatbots-minors"
+  "chatbots-minors",
+  "disclosure-labeling"
  ],
  "topics_overridden": false,
  "stage": "in_committee",
@@ -95,7 +96,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 212,
+  "days_since_action": 213,
   "bipartisan_share": 0.2,
   "lobbying_filings": 0,
   "momentum": 0.1
@@ -110,8 +111,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NJ/bill/A4729/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

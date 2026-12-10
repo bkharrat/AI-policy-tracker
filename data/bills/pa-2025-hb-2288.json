@@ -15,9 +15,11 @@
  },
  "tier": 1,
  "inclusion_reason": "AI term in title, confirmed by the text",
- "topics": [],
+ "topics": [
+  "disclosure-labeling"
+ ],
  "topics_overridden": false,
- "stage": "in_committee",
+ "stage": "dead",
  "cleared_committee": false,
  "stage_history": [
   {
@@ -26,6 +28,10 @@
   },
   {
    "stage": "in_committee",
+   "date": "2026-03-13"
+  },
+  {
+   "stage": "dead",
    "date": "2026-03-13"
   }
  ],
@@ -122,10 +128,10 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 271,
+  "days_since_action": 272,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.1
+  "momentum": 0.0
  },
  "lobbying": [],
  "similar_bills": [],
@@ -137,8 +143,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/PA/bill/HB2288/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

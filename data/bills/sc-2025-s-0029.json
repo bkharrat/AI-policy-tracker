@@ -13,12 +13,11 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "AI term in official summary and a dense AI section",
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Adds morphed (digitally altered) images of identifiable minors to the sexual exploitation offenses; synthetic CSAM is the main subject",
  "topics": [
-  "employment",
-  "sexual-deepfakes",
-  "health-care"
+  "election-deepfakes",
+  "sexual-deepfakes"
  ],
  "topics_overridden": false,
  "stage": "enacted",
@@ -241,7 +240,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 561,
+  "days_since_action": 562,
   "bipartisan_share": 0.238,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -251,15 +250,13 @@
  "headlines": [],
  "text_url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/29_20250508.htm",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/SC/bill/S0029/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

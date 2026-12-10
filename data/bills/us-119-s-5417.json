@@ -15,11 +15,17 @@
  },
  "tier": 1,
  "inclusion_reason": "AI term in title, confirmed by the text",
- "topics": [],
+ "topics": [
+  "government-use"
+ ],
  "topics_overridden": false,
- "stage": "introduced",
+ "stage": "in_committee",
  "cleared_committee": false,
  "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-09-16"
+  },
   {
    "stage": "introduced",
    "date": "2026-09-16"
@@ -46,10 +52,10 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 84,
+  "days_since_action": 85,
   "bipartisan_share": null,
   "lobbying_filings": 4,
-  "momentum": 0.077
+  "momentum": 0.153
  },
  "lobbying": [
   {
@@ -86,8 +92,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5417",
-   "retrieved_at": "2026-12-09T19:18:21Z"
+   "retrieved_at": "2026-12-10T04:14:14Z"
   }
  ],
- "updated_at": "2026-12-09T19:18:21Z"
+ "updated_at": "2026-12-10T04:14:14Z"
 }

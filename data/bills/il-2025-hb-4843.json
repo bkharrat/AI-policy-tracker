@@ -1,0 +1,124 @@
+{
+ "id": "il-2025-hb-4843",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB4843",
+ "title": "VEH CD-PLATES-REGISTRATION",
+ "summary": {
+  "text": "Amends the Illinois Vehicle Code. Provides that the design and color of registration plates shall be wholly within the discretion of the Secretary of State. Provides that plates for veterans with disabilities who have been approved for benefits under the Senior Citizens and Persons with Disabilities Property Tax Relief Act shall pay a specified fee (instead of $24). Authorizes the Secretary to suspend or revoke a certificate or the special plates issued to tow truck or wrecker operator upon determining that the person is not lawfully entitled thereto or has made or knowingly permitted any illegal use of the plates or has committed fraud in the registration of vehicles or failed to give notices of transfers. Prohibits a vehicle from being registered in the name of a person who is not an owner or lessee of that vehicle. Requires a vehicle owner seeking to register a vehicle in the State to register that vehicle to a State address. Provides that it is a violation for a person to alter, forge, or counterfeit a license plate or digital license plate. Provides that if no assignable title is available when auctioning a vehicle, the auctioneer or dealer must apply for Illinois title for the purpose of assigning title. Provides that the renewal fee for licenses and permits issued to 18, 19, and 20 year olds is $5. Provides that the Secretary shall issue a meter-exempt decal or device to the parent of a person with a disability who is under 18 years of age and incapable of driving or the legal guardian of a person with a disability incapable of driving. Makes other changes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Vehicle Code omnibus whose underlined new text adds AI smart glasses to the distracted-driving device ban and removes the hands-free exception for them; a judgment call",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-15"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-21"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-07-31"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-03",
+  "last_action": "2026-07-31",
+  "enacted": "2026-07-31",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Act . . . . . . . . . 104-0682",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Michael Kelly",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-015"
+  },
+  {
+   "name": "Angelica Guerrero-Cuellar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Ram Villivalam",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-008"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-25",
+   "chamber": "lower",
+   "motion": "House Transportation: Vehicles &amp; Safety Committee",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB4843_45893.pdf"
+  },
+  {
+   "date": "2026-04-15",
+   "chamber": "lower",
+   "motion": "House Transportation: Vehicles &amp; Safety Committee",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/committeevotes/10400HB4843HFA2_46326.pdf"
+  },
+  {
+   "date": "2026-04-15",
+   "chamber": "lower",
+   "motion": "House Third Reading",
+   "yes": 110,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.ilga.gov/Documents/legislation/votehistory/104/house/10400HB4843_04152026_012000T.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 132,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.633
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207453&DocName=10400HB4843enr&DocNum=4843&DocTypeID=HB&LegID=166107&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB4843/2025",
+   "retrieved_at": "2026-12-10T04:15:31Z"
+  }
+ ],
+ "updated_at": "2026-12-10T04:15:31Z"
+}

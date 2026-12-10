@@ -13,10 +13,9 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: Sexual crimes bill; the 'artificially generated' CSAM prong is existing law, and the only edit adds 'observing, or being used for' to every prong alike",
  "topics": [
-  "employment",
   "sexual-deepfakes"
  ],
  "topics_overridden": false,
@@ -135,7 +134,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 624,
+  "days_since_action": 625,
   "bipartisan_share": 0.5,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -146,14 +145,14 @@
  "text_url": "https://le.utah.gov/Session/2025/bills/enrolled/SB0144.pdf",
  "has_text": true,
  "flags": [
-  "enacted on one source only; second source never carried the bill"
+  "AI provisions removed in a later version"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/UT/bill/SB0144/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

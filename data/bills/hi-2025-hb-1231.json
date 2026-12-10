@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 2,
- "inclusion_reason": "AI term in official summary and a dense AI section",
+ "inclusion_reason": "Reviewed individually: Traffic safety bill that adds new sections banning facial recognition and biometric identification in red light and speed camera systems",
  "topics": [
   "facial-recognition"
  ],
@@ -194,7 +194,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 532,
+  "days_since_action": 533,
   "bipartisan_share": 0.2,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -204,15 +204,13 @@
  "headlines": [],
  "text_url": "https://www.capitol.hawaii.gov/sessions/session2025/bills/HB1231_CD1_.HTM",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/HI/bill/HB1231/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

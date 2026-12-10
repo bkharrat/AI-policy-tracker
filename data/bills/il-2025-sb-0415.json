@@ -19,7 +19,7 @@
   "facial-recognition"
  ],
  "topics_overridden": false,
- "stage": "dead",
+ "stage": "passed_one_chamber",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -33,10 +33,6 @@
   {
    "stage": "passed_one_chamber",
    "date": "2026-05-21"
-  },
-  {
-   "stage": "dead",
-   "date": "2026-05-31"
   }
  ],
  "dates": {
@@ -145,10 +141,10 @@
   }
  ],
  "signals": {
-  "days_since_action": 192,
+  "days_since_action": 193,
   "bipartisan_share": 0.111,
   "lobbying_filings": 0,
-  "momentum": 0.0
+  "momentum": 0.3
  },
  "lobbying": [],
  "similar_bills": [],
@@ -160,8 +156,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/SB0415/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

@@ -17,12 +17,11 @@
  "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
   "employment",
-  "disclosure-labeling",
-  "government-use",
-  "task-forces-studies"
+  "consequential-decisions",
+  "disclosure-labeling"
  ],
  "topics_overridden": false,
- "stage": "in_committee",
+ "stage": "dead",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -32,6 +31,10 @@
   {
    "stage": "in_committee",
    "date": "2026-03-19"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-07"
   }
  ],
  "dates": {
@@ -55,10 +58,10 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 246,
+  "days_since_action": 247,
   "bipartisan_share": null,
   "lobbying_filings": 0,
-  "momentum": 0.1
+  "momentum": 0.0
  },
  "lobbying": [],
  "similar_bills": [],
@@ -70,8 +73,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/AB2487/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }

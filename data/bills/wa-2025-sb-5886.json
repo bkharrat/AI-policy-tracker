@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "dense AI section inside a broader bill",
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Extends personality rights to forged digital likenesses, creating liability for deepfake use of a person's image or voice",
  "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
@@ -123,7 +123,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 268,
+  "days_since_action": 269,
   "bipartisan_share": 0.4,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -133,15 +133,13 @@
  "headlines": [],
  "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5886-S.SL.pdf",
  "has_text": true,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/WA/bill/SB5886/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-10T04:15:31Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-10T04:15:31Z"
 }
