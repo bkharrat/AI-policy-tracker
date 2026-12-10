@@ -124,6 +124,23 @@ def test_is_individual(name, org, want):
     assert md.is_individual(name, org) is want
 
 
+@pytest.mark.parametrize("org, want", [
+    ("Speaker, Maryland House of Delegates", True), ("Maryland Senate", True), ("Maryland State Senator", True),
+    ("Maryland House of Delegates", True), ("Delegate Solomon", True), ("Senator", True), ("State Delegate", True),
+    ("Maryland General Assembly", True), ("Office of Delegate Joe Vogel", True), ("Speaker's Staff", True),
+    ("House of Ruth Maryland", False), ("Maryland Legislative Coalition", False), ("Senate Park Neighbors", False),
+    ("Maryland Department of Health", False)])
+def test_is_legislator(org, want):
+    assert md.is_legislator(org) is want
+
+
+def test_legislators_are_not_organizations():
+    rows = [{"name": "A B", "organization": o, "code": "FAV", "committee": "JUD", "date": "2026-02-01"}
+            for o in ("Maryland Senate", "House of Ruth Maryland")]
+    got = md.positions(rows, "u", md.new_stats())
+    assert [r["organization"] for r in got] == ["House of Ruth Maryland"]
+
+
 def test_one_hearing_dates_every_committee_on_the_page():
     # A joint hearing (Appropriations with Ways and Means) has one heading and two committee codes.
     html = page().replace("<h5>Finance 3/20/2025 1:30:00 PM</h5>", "")

@@ -42,7 +42,7 @@ AGENT = "ai-policy-tracker"
 HEADERS = {"User-Agent": f"{AGENT} (+https://github.com/bkharrat/AI-policy-tracker)"}
 STANCES = ("support", "oppose", "neutral")  # the House form's boxes, left to right
 SENATE_SECTIONS = {"GIVING INFORMATION": "neutral", "FOR": "support", "AGAINST": "oppose"}
-NOT_ORG = re.compile(r"^(self|myself|none|n/?a|individual|citizen|private citizen|retired)\.?$", re.I)
+NOT_ORG = re.compile(r"^(self|myself|none|n/?a|individual|citizen|private citizen|retired|state public advoca(?:te|cy))\.?$", re.I)
 BOX, MOVE = re.compile(rb"([\d.]+) ([\d.]+) 9\.75 9\.75 re f\b"), re.compile(rb"(?<![\d.])([\d.]+) ([\d.]+) m\b")
 MDY = r"(\d{1,2})/(\d{1,2})/(\d{4})"
 
@@ -83,6 +83,11 @@ class Fetcher:
 
 def ymd(m: re.Match | None) -> str | None:
     return f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}" if m else None
+
+
+def organizations(field: str) -> list[str]:
+    """The organizations in one REPRESENTING or organization field: clients are separated by ";"."""
+    return [o for o in (" ".join(x.split()) for x in field.split(";")) if o and not NOT_ORG.match(o)]
 
 
 def house_forms(pdf: bytes, bill: str | None = None) -> tuple[list[tuple[str, str, str | None, str | None]], int]:
@@ -170,9 +175,11 @@ def build(bills_dir: Path, f: Fetcher) -> dict[str, list[dict]]:
         return r.content
 
     def add(rid: str, org: str, pos: str, date: str | None, lobbyist: str | None, url: str) -> None:
-        latest, k = found.setdefault(rid, {}), " ".join(org.lower().split())
-        if k not in latest or (date or "") >= (latest[k]["date"] or ""):
-            latest[k] = {"organization": org, "position": pos, "date": date, "lobbyist": lobbyist, "source_url": url}
+        latest = found.setdefault(rid, {})
+        for one in organizations(org):
+            k = one.lower()
+            if k not in latest or (date or "") >= (latest[k]["date"] or ""):
+                latest[k] = {"organization": one, "position": pos, "date": date, "lobbyist": lobbyist, "source_url": url}
 
     for year in sorted({y for y, _, _ in ids}):
         for num, (urls, dates) in house_bills(f, year, sorted(f"{t}{n}" for y, t, n in ids if y == year), past).items():

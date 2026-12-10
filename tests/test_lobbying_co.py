@@ -69,11 +69,11 @@ def test_parse_fixture(tmp_path):
         return {"organization": org, "lobbyist": lobbyist, "position": position, "date": date, "source_url": URL}
     assert parsed(tmp_path) == {
         "co-2025s1-hb-1008": [e("Aspen Ledger Software, Inc.", "Larkspur Public Affairs LLC", "monitor", "2025-08-21")],
-        "co-2025s1-sb-004": [e("Aspen Ledger Software, Inc.", "Larkspur Public Affairs LLC", "oppose", "2025-08-25"),
+        "co-2025s1-sb-004": [e("Aspen Ledger Software, Inc.", "Larkspur Public Affairs LLC", "oppose", "2025-08-21"),
                            e("Columbine Data Workers Union", "Okafor, Desmond", "support", "2025-08-21")],
         "co-2025-sb-288": [e("Columbine Data Workers Union", "Okafor, Desmond", "oppose", "2025-03-12"),
-                           e("Front Range Widget Guild", "Larkspur Public Affairs LLC", "support", "2025-04-01")],
-        "co-2026-hb-1139": [e("Gunnison Valley Clinics", "Quill, Harriet M (Larkspur Public Affairs LLC)", "amend", "2026-02-04")],
+                           e("Front Range Widget Guild", "Larkspur Public Affairs LLC", "support", "2025-02-20")],
+        "co-2026-hb-1139": [e("Gunnison Valley Clinics", "Quill, Harriet M (Larkspur Public Affairs LLC)", "amend", "2026-01-20")],
     }
 
 
@@ -99,7 +99,7 @@ def test_repeats_collapse_to_the_latest_position(tmp_path):
     assert len(lines) != len(set(lines))
     sb288 = parsed(tmp_path)["co-2025-sb-288"]
     assert [(x["organization"], x["position"], x["date"]) for x in sb288] == [
-        ("Columbine Data Workers Union", "oppose", "2025-03-12"), ("Front Range Widget Guild", "support", "2025-04-01")]
+        ("Columbine Data Workers Union", "oppose", "2025-03-12"), ("Front Range Widget Guild", "support", "2025-02-20")]
     hb1139 = parsed(tmp_path / "x")["co-2026-hb-1139"]
     assert len(hb1139) == 1 and hb1139[0]["organization"] == "Gunnison Valley Clinics" and hb1139[0]["position"] == "amend"
 
@@ -176,3 +176,26 @@ def test_main_keeps_previous_output_on_failure(tmp_path, monkeypatch, capsys, fa
     assert co.main(args) == 1
     assert out.read_text() == '{"previous": true}'
     assert "left as it was" in capsys.readouterr().err
+
+
+def test_client_name_drops_a_trailing_firm_bracket():
+    assert co.client_name("Ibotta Inc. (Political Advocacy Inc).") == "Ibotta Inc"
+    assert co.client_name("Jefferson County (Swift Strategies, LLC)") == "Jefferson County"
+    assert co.client_name("Consumer Technology Association (c/o MultiState Associates)") == "Consumer Technology Association"
+    assert co.client_name("Aspen Ledger Software, Inc.") == "Aspen Ledger Software, Inc."
+    assert co.client_name("Counties & Commissioners Acting Together (CCAT)") == "Counties & Commissioners Acting Together (CCAT)"
+    assert co.client_key("Ibotta Inc") == co.client_key("Ibotta, Inc.")
+
+
+def test_embedded_firm_and_later_lobbyist_make_one_row_with_the_first_date(tmp_path):
+    head = fixture_lines()[0]
+    cols = head.split("\t")
+
+    def line(client, position, lobbyist):
+        v = dict.fromkeys(cols, "")
+        v.update(lobbyistName=lobbyist, billNumber="SB25-288", clientName=client, position=position)
+        return "\t".join(v[c] for c in cols)
+    lines = [head, line("Ibotta, Inc", "Supporting 03/01/2025 to 05/07/2025", "A"),
+             line("Ibotta Inc. (Political Advocacy Inc).", "Supporting 04/10/2025 to 05/07/2025", "B")]
+    got = co.parse(lines, co.tracked(bills_dir(tmp_path, TRACKED)))["co-2025-sb-288"]
+    assert [(x["organization"], x["lobbyist"], x["date"]) for x in got] == [("Ibotta Inc", "B", "2025-03-01")]

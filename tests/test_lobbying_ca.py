@@ -147,14 +147,11 @@ def row(org, position, date, bill_id, lobbyist=None):
 
 
 EXPECTED = {
-    "ca-2025-ab-9001": [row("Cascade Insurance Group", "amend", "2025-04-19", "202520260AB9001"),
-                        row("Coastal Families for Safe Tech", "support", "2025-09-03", "202520260AB9001"),
+    "ca-2025-ab-9001": [row("Coastal Families for Safe Tech", "support", "2025-09-03", "202520260AB9001"),
                         row("Golden Poppy Tech Council", "support", "2025-09-03", "202520260AB9001"),
                         row("Harbor Light Workers Union", "support", "2025-09-03", "202520260AB9001"),
-                        row("Mariposa Civil Liberties Project", "amend", "2025-04-19", "202520260AB9001"),
                         row("Redwood Analytics Group", "support", "2025-09-03", "202520260AB9001"),
                         row("Sierra Data Brokers Association", "oppose", "2025-09-03", "202520260AB9001"),
-                        row("The Pacific Tidewater Alliance", "support", "2025-04-19", "202520260AB9001"),
                         row("Valley Retail Federation", "oppose", "2025-09-03", "202520260AB9001")],
     "ca-2025-ab-9004": [row("Harbor Light Workers Union", "support", "2026-04-18", "202520260AB9004"),
                         row("Redwood Analytics Group (RAG)", "amend", "2026-04-18", "202520260AB9004"),
@@ -371,15 +368,26 @@ def test_pick_positions_merges_every_analysis_newest_position_first(tmp_path):
         return docs[r["SOURCE_DOC"]]
     cache, tracked = {}, ca.tracked(bills_dir(tmp_path))
     by_bill, stats = ca.pick_positions(rows, tracked, read_doc, cache)
-    # A floor analysis lists fewer organizations than the committee analyses before it; all are kept, each
-    # with its newest position. The special-session and untracked analyses are never read.
+    # Each bill takes its rows from its newest analysis that has lists; older analyses are not read.
+    # The special-session and untracked analyses are never read.
     assert by_bill == {k: v for k, v in EXPECTED.items() if k != "ca-2027-sb-5"}
-    assert read[:2] == ["BILL_ANALYSIS_TBL_4.lob", "BILL_ANALYSIS_TBL_3.lob"] and len(read) == 10
-    assert stats == {"analyses": 10, "read": 10, "unreadable": 1, "cached": 0, "bills_with_analyses": 4}
+    assert read[:2] == ["BILL_ANALYSIS_TBL_4.lob", "BILL_ANALYSIS_TBL_3.lob"] and len(read) == 8
+    assert stats == {"analyses": 10, "read": 8, "unreadable": 1, "cached": 0, "bills_with_analyses": 4}
     # A second night reads nothing it has already parsed.
     read.clear()
     again, stats2 = ca.pick_positions(rows, tracked, read_doc, cache)
-    assert again == by_bill and read == ["BILL_ANALYSIS_TBL_10.lob"] and stats2["cached"] == 9
+    assert again == by_bill and read == ["BILL_ANALYSIS_TBL_10.lob"] and stats2["cached"] == 7
+
+
+def test_tidy_names():
+    def r(n):
+        return {"organization": n, "position": "support", "date": "2025-01-01", "lobbyist": None, "source_url": "u"}
+    names = ["California Public Defenders Association (CPDA)", "California Public Defenders Association",
+             "Merek Chang (hacienda LA Puente Unified)", "Jeff Share (UCLA)", "Art Directors Guild (ADG IATSE Local 800)",
+             "California Environmental Voters (formerly Clcv)", "Oakland Privacy (OP)", "Lone Org (LO)"]
+    got = [x["organization"] for x in ca.tidy_names([r(n) for n in names])]
+    assert got == ["California Public Defenders Association (CPDA)", "Art Directors Guild (ADG IATSE Local 800)",
+                   "California Environmental Voters (formerly Clcv)", "Oakland Privacy (OP)", "Lone Org (LO)"]
 
 
 def test_pick_positions_ignores_inactive_rows(tmp_path):
@@ -539,7 +547,7 @@ def test_main_writes_the_contract_shape(tmp_path, monkeypatch, capsys):
     urls = {r[1] for r in server.requests}
     assert ca.SESSION_ZIP.format(year=2027) not in urls
     assert not any(r[0] == "GET" and r[1] == ca.DAILY_ZIP.format(day="Mon") for r in server.requests)
-    assert "26 organizations' positions on 5 of 6 tracked bills" in capsys.readouterr().out
+    assert "23 organizations' positions on 5 of 6 tracked bills" in capsys.readouterr().out
 
 
 def test_main_without_spending(tmp_path, monkeypatch):

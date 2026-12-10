@@ -173,6 +173,17 @@ def is_individual(name: str, organization: str) -> bool:
     return not rest or (len(rest) > 1 and rest <= words(name))
 
 
+LEGISLATOR_RE = re.compile(
+    r"^(?:the\s+)?(?:office\s+of\s+)?(?:(?:maryland|state)\s+)*"
+    r"(?:(?:house\s+of\s+delegates|senate|general\s+assembly|house|legislature)\s*$"
+    r"|(?:delegates?|senators?|speaker|representative|president\s+of\s+the\s+senate)\b)", re.I)
+
+
+def is_legislator(organization: str) -> bool:
+    """True when the organization is a legislative chamber or a legislator's title or office, not a group."""
+    return bool(LEGISLATOR_RE.match(" ".join(organization.split())))
+
+
 def positions(rows: list[dict], source_url: str, stats: dict) -> list[dict]:
     """One entry per organization: its latest position, a tie going to the sign-up listed later."""
     best = {}
@@ -183,6 +194,8 @@ def positions(rows: list[dict], source_url: str, stats: dict) -> list[dict]:
         stats["positions read"] += 1
         if is_individual(r["name"], r["organization"]):
             stats["individuals"] += 1
+            continue
+        if is_legislator(r["organization"]):
             continue
         if r["date"] is None:
             stats["hearing not identified"] += 1

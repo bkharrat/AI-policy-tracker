@@ -65,6 +65,14 @@ def test_house_forms_reads_ticked_boxes_and_skips_individuals():
     assert mo.house_forms(UNTAGGED) == (rows, 1)
 
 
+def test_organizations_splits_clients_and_drops_the_state_public_advocate():
+    assert mo.organizations("MISSOURI CHAPTER OF THE AMERICAN ACADEMY OF PEDIATRICS; MISSOURI PSYCHOLOGICAL ASSOCIATION") == [
+        "MISSOURI CHAPTER OF THE AMERICAN ACADEMY OF PEDIATRICS", "MISSOURI PSYCHOLOGICAL ASSOCIATION"]
+    assert mo.organizations("Ozark Data Guild") == ["Ozark Data Guild"]
+    assert mo.organizations("STATE PUBLIC ADVOCACY") == [] and mo.organizations("State Public Advocate") == []
+    assert mo.organizations("A Group; STATE PUBLIC ADVOCACY;") == ["A Group"]
+
+
 def test_senate_report():
     text = "\n".join(p.extract_text() for p in PdfReader(io.BytesIO(REPORT)).pages)
     assert mo.senate_report(text) == ("2026-03-04", [

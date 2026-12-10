@@ -12,7 +12,7 @@ the legislature's SB25B-004); non-bills are OTHER26, RULES24 and so on. position
 e.g. "Monitoring 08/21/2025 to 08/25/2025, Supporting 08/25/2025 to Ongoing".
 
 Output: data/state_lobbying/co.json, by_bill keyed by record id (co-2025-sb-288), one entry per client with
-its latest position and the date that position began.
+its latest position and the date its first reported span began (the earliest across all lobbyists).
 Usage: python -m tracker.lobbying_co [--bills DIR] [--out FILE] [--input SAVED_COPY]
 """
 from __future__ import annotations
@@ -78,6 +78,31 @@ def clean(s: str | None) -> str:
     return " ".join((s or "").split())  # also turns the file's no-break spaces into plain spaces
 
 
+FIRM_BRACKET = re.compile(
+    r"\s*\((?=[^()]*(?:\b(?:inc|llc|lp|llp|corp|strategies|consulting|public affairs|government relations|associates|"
+    r"advocacy|partners|group|firm)\b|c/o))[^()]*\)[\s.,;]*$", re.I)
+
+
+def client_name(s: str | None) -> str:
+    """The client's name without a trailing bracketed firm ("Ibotta Inc. (Political Advocacy Inc)." gives
+    "Ibotta Inc") and without trailing punctuation."""
+    name = clean(s)
+    stripped, n = FIRM_BRACKET.subn("", name)
+    stripped = stripped.strip(" .,;") if n else name
+    return stripped or name
+
+
+def client_key(name: str) -> str:
+    """Case and punctuation-blind key, so "Ibotta, Inc" and "Ibotta Inc." are one client."""
+    return " ".join(re.sub(r"[.,;]", " ", name.casefold()).split())
+
+
+def first_start(position: str) -> str | None:
+    """Earliest span start in a position field, as an ISO date."""
+    starts = [f"{y}-{m}-{d}" for _, m, d, y, _ in SPAN_RE.findall(position)]
+    return min(starts) if starts else None
+
+
 def parse(lines, bills: dict[str, bool], source_url: str = URL) -> dict[str, list[dict]]:
     """by_bill from the file's lines, header first. Raises SourceError if the layout has changed."""
     rows = csv.DictReader(lines, delimiter="\t", quoting=csv.QUOTE_NONE)
@@ -101,18 +126,22 @@ def parse(lines, bills: dict[str, bool], source_url: str = URL) -> dict[str, lis
         if not span:
             unreadable += 1
             continue
-        org = clean(row["clientName"])
-        old = best.get((rid, org.casefold()))
+        org = client_name(row["clientName"])
+        key2, first = (rid, client_key(org)), first_start(row["position"] or "")
+        old = best.get(key2)
+        earliest = min(first, old[3]) if old else first
         if old is None or span[1:] > old[0][1:]:
-            best[(rid, org.casefold())] = (span, org, clean(row["lobbyistName"]))
+            best[key2] = (span, org, clean(row["lobbyistName"]), earliest)
+        else:
+            best[key2] = old[:3] + (earliest,)
     if not bill_rows:
         raise SourceError("no bill numbers recognized; the billNumber format may have changed")
     if seen and unreadable == len(seen):
         raise SourceError("no position could be read; the position format may have changed")
     by_bill: dict[str, list[dict]] = {}
-    for (rid, _), ((position, start, _end), org, lobbyist) in sorted(best.items()):
+    for (rid, _), ((position, _start, _end), org, lobbyist, first) in sorted(best.items()):
         by_bill.setdefault(rid, []).append({"organization": org, "lobbyist": lobbyist, "position": position,
-                                            "date": start, "source_url": source_url})
+                                            "date": first, "source_url": source_url})
     return by_bill
 
 

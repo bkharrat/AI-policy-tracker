@@ -34,6 +34,21 @@ LABELS = {"in support": "support", "pro": "support", "support": "support", "oppo
 NOT_ORG = re.compile(r"^(prime sponsor|sponsor|self|citizen|private citizen|none)$|^(senator|representative)\b", re.I)
 
 
+TITLE_RE = re.compile(
+    r"^(?:[\w&.'/-]+\s+){0,4}?(?:director|ceo|coo|cfo|president|vp|chair|chairman|chairwoman|chairperson|co-chair|"
+    r"counsel|manager|officer|advisor|adviser|founder|co-founder|owner|partner|professor|dr\.?|attorney|esq\.?|"
+    r"lobbyist|coordinator|executive|chief|principal|fellow|consultant|specialist|analyst)\s*,\s+", re.I)
+
+
+def strip_title(org: str) -> str:
+    """The organization without a leading job title ("Executive Director, Acme" gives "Acme")."""
+    while True:
+        m = TITLE_RE.match(org)
+        if not m or not org[m.end():].strip():
+            return org
+        org = org[m.end():].strip()
+
+
 def biennium(year: int) -> str:
     start = year if year % 2 else year - 1
     return f"{start}-{str(start + 1)[2:]}"
@@ -58,7 +73,7 @@ def parse(html: str) -> tuple[str | None, list[tuple[str, str]]]:
                 entry = re.sub(r"^and\s+", "", entry.strip())
                 if "," not in entry:
                     continue  # a person with no organization
-                org = entry.split(",", 1)[1].strip().rstrip(".")
+                org = strip_title(entry.split(",", 1)[1].strip()).rstrip(".")
                 if org and not NOT_ORG.search(org):
                     rows.append((org, pos))
     return date, rows

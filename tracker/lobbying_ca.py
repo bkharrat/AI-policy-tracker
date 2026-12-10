@@ -548,11 +548,49 @@ def _load_cache() -> dict:
         return {}
 
 
+_ORG_WORDS = re.compile(r"\b(?:guild|association|voters|institute|coalition|council|union|alliance|society|foundation|"
+                        r"center|network|league|project|action|fund|chamber|federation|inc|llc)\b", re.I)
+_PERSON = re.compile(r"^[A-Z][a-z]+(?: [A-Z][a-z.'-]+){1,2}$")
+_BRACKET = re.compile(r"^(.*?)[\s,]*\(([^()]*)\)$")
+
+
+def _is_acronym_of(short: str, name: str) -> bool:
+    """True if short starts with the name's first letter and its letters occur in order in the name."""
+    letters = re.sub(r"[^a-z]", "", short.lower())
+    rest = re.sub(r"[^a-z]", "", name.lower())
+    if not letters or not rest or letters[0] != rest[0]:
+        return False
+    it = iter(rest)
+    return all(ch in it for ch in letters)
+
+
+def tidy_names(rows: list[dict]) -> list[dict]:
+    """Drop a person named with an outside affiliation in brackets, and keep one row (the longer name) when two
+    names differ only by a trailing bracketed acronym."""
+    longer = set()
+    for r in rows:
+        m = _BRACKET.match(r["organization"])
+        if m and m[1] and m[2] == m[2].upper() and any(c.isalpha() for c in m[2]):
+            longer.add(m[1].casefold())
+    kept = []
+    for r in rows:
+        name = r["organization"]
+        m = _BRACKET.match(name)
+        if m and m[1]:
+            base, inner = m[1], m[2]
+            if _PERSON.match(base) and not _ORG_WORDS.search(name) and not _is_acronym_of(inner, base):
+                continue
+        if name.casefold() in longer:
+            continue
+        kept.append(r)
+    return kept
+
+
 def pick_positions(rows: list[dict], bills: dict, read_doc, cache: dict | None = None) -> tuple[dict, dict]:
-    """by_bill from analysis rows: every analysis of each tracked bill is read, and each organization keeps the
-    position from the newest analysis that names it. (A floor analysis often lists fewer organizations than
-    the committee analyses before it, so the newest list alone would drop many.) read_doc(row) returns the
-    document's bytes; cache maps analysis id and update time to already parsed lists."""
+    """by_bill from analysis rows: a bill's rows come only from its newest analysis that has support or
+    opposition lists (analyses are tried newest first, and the first with a non-empty list is used). An
+    organization an earlier analysis named and the newest list dropped is therefore not shown. read_doc(row)
+    returns the document's bytes; cache maps analysis id and update time to already parsed lists."""
     cache = {} if cache is None else cache
     per_bill: dict[str, list[dict]] = {}
     for row in rows:
@@ -578,14 +616,17 @@ def pick_positions(rows: list[dict], bills: dict, read_doc, cache: dict | None =
                     print(f"California lobbying: skipped {row['SOURCE_DOC']} ({row['BILL_ID']}): {e}", file=sys.stderr)
                     continue
                 cache[ck] = [list(x) for x in found]
-            url = url or ANALYSIS_PAGE.format(bill_id=row["BILL_ID"])
+            if not found:
+                continue
+            url = ANALYSIS_PAGE.format(bill_id=row["BILL_ID"])
             for org, pos in found:
-                k = org.casefold()
-                if k not in merged:  # newest analysis first, so the first position seen is the latest
-                    merged[k] = {"organization": org, "position": pos, "date": row["ANALYSIS_DATE"][:10],
-                                 "lobbyist": None, "source_url": url}
-        if merged:
-            by_bill[rid] = sorted(merged.values(), key=lambda x: (x["organization"].casefold(), x["organization"]))
+                merged.setdefault(org.casefold(), {"organization": org, "position": pos,
+                                                   "date": row["ANALYSIS_DATE"][:10], "lobbyist": None,
+                                                   "source_url": url})
+            break
+        rows_out = tidy_names(list(merged.values()))
+        if rows_out:
+            by_bill[rid] = sorted(rows_out, key=lambda x: (x["organization"].casefold(), x["organization"]))
     if stats["unreadable"] > max(3, (stats["read"] + stats["cached"]) // 10):
         raise SourceError(f"{stats['unreadable']} of {stats['read']} analyses could not be read as Word or HTML")
     if stats["read"] + stats["cached"] >= 20 and not by_bill:
