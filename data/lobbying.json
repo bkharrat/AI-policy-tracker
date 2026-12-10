@@ -2070,42 +2070,6 @@
    ],
    "latest": "2026 Q3"
   },
-  "AECOM": {
-   "name": "AECOM",
-   "names": [
-    "AECOM"
-   ],
-   "ai_reports": 2,
-   "ai_spend": 80000,
-   "ai_spend_by_period": {
-    "2025 Q3": 40000.0,
-    "2025 Q4": 40000.0
-   },
-   "total_by_year": {
-    "2025": 1210000,
-    "2026": 1450000
-   },
-   "bills": [],
-   "firms": [
-    "AMERICAN DEFENSE INTERNATIONAL",
-    "FIERCE GOVERNMENT RELATIONS"
-   ],
-   "activities": [
-    {
-     "period": "2025 Q4",
-     "registrant": "FIERCE GOVERNMENT RELATIONS",
-     "text": "AI Data Center Policies, Permitting Reform",
-     "url": "https://lda.gov/filings/public/filing/38693cee-542f-4254-b055-3ca1b2e02da0/print/"
-    },
-    {
-     "period": "2025 Q3",
-     "registrant": "FIERCE GOVERNMENT RELATIONS",
-     "text": "AI Data Center Policies, Permitting Reform",
-     "url": "https://lda.gov/filings/public/filing/61b8d78d-d8a9-40d7-ba6e-0f3cb88b1e4b/print/"
-    }
-   ],
-   "latest": "2025 Q4"
-  },
   "AEROVIRONMENT": {
    "name": "AEROVIRONMENT, INC.",
    "names": [
@@ -4453,11 +4417,11 @@
    },
    "bills": [
     {
-     "id": "us-119-hr-3434",
-     "reports": 9
+     "id": "us-119-hr-1",
+     "reports": 8
     },
     {
-     "id": "us-119-hr-1",
+     "id": "us-119-hr-3434",
      "reports": 8
     },
     {
@@ -4470,7 +4434,7 @@
     },
     {
      "id": "us-119-s-1775",
-     "reports": 6
+     "reports": 5
     },
     {
      "id": "us-119-hr-8800",
@@ -7834,33 +7798,16 @@
    "names": [
     "AMERICAN PETROLEUM INSTITUTE"
    ],
-   "ai_reports": 2,
-   "ai_spend": 4960000,
+   "ai_reports": 1,
+   "ai_spend": 2780000,
    "ai_spend_by_period": {
-    "2026 Q2": 2780000.0,
-    "2026 Q3": 2180000.0
+    "2026 Q2": 2780000.0
    },
    "total_by_year": {
     "2025": 7830000,
     "2026": 6870000
    },
    "bills": [
-    {
-     "id": "us-119-hr-8800",
-     "reports": 2
-    },
-    {
-     "id": "us-119-s-4784",
-     "reports": 2
-    },
-    {
-     "id": "us-119-s-5526",
-     "reports": 1
-    },
-    {
-     "id": "us-119-s-5653",
-     "reports": 1
-    },
     {
      "id": "us-119-hr-9339",
      "reports": 1
@@ -7870,21 +7817,8 @@
     "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
     "OGR"
    ],
-   "activities": [
-    {
-     "period": "2026 Q3",
-     "registrant": "AMERICAN PETROLEUM INSTITUTE",
-     "text": "HR 5301 PIPES Act of 2025; HR 6529 Protecting Families from AI Data Center Energy Costs Act; HR 6633 High-Capacity Grid Act; HR 7831 License to Drill Act; HR 8330 Stop Climate Shakedowns Act of 2026;",
-     "url": "https://lda.gov/filings/public/filing/35c1e8ac-d665-4da5-a200-7f3f47f206e1/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "AMERICAN PETROLEUM INSTITUTE",
-     "text": "Allocation of Interstate Rates Act; HR 6529 Protecting Families from AI Data Center Energy Costs Act; HR 6633 High-Capacity Grid Act; HR 7831 License to Drill Act; HR 8330 Stop Climate Shakedowns Act",
-     "url": "https://lda.gov/filings/public/filing/c7026a86-44fd-4412-9f7e-7de9162a6e4c/print/"
-    }
-   ],
-   "latest": "2026 Q3"
+   "activities": [],
+   "latest": "2026 Q2"
   },
   "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION": {
    "name": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
@@ -8145,10 +8079,9 @@
    "names": [
     "AMERICAN PUBLIC POWER ASSOCIATION"
    ],
-   "ai_reports": 3,
-   "ai_spend": 900000,
+   "ai_reports": 2,
+   "ai_spend": 600000,
    "ai_spend_by_period": {
-    "2026 Q1": 300000.0,
     "2026 Q2": 310000.0,
     "2026 Q3": 290000.0
    },
@@ -8157,10 +8090,6 @@
     "2026": 900000
    },
    "bills": [
-    {
-     "id": "us-119-hr-7786",
-     "reports": 3
-    },
     {
      "id": "us-119-hr-4503",
      "reports": 2
@@ -8264,10 +8193,6 @@
     "2026": 180000
    },
    "bills": [
-    {
-     "id": "us-119-s-2714",
-     "reports": 10
-    },
     {
      "id": "us-119-hr-3919",
      "reports": 6
@@ -9326,7 +9251,7 @@
     {
      "period": "2025 Q1",
      "registrant": "AMPERE COMPUTING EMPLOYER LLC",
-     "text": "Act (Pub. L. 116-283), general high tech R&D policy, general AI data center policy",
+     "text": "issues related to tariffs; trade and export control policy; AI export control policy",
      "url": "https://lda.gov/filings/public/filing/f7937741-108f-493c-ab03-947262ac1052/print/"
     }
    ],
@@ -12291,69 +12216,6 @@
      "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
      "text": "FAA issues Aviation safety Technology and AI in the aviation industry",
      "url": "https://lda.gov/filings/public/filing/8727f798-4332-447c-bf9d-f9ef01a05edd/print/"
-    }
-   ],
-   "latest": "2026 Q3"
-  },
-  "BEAR SVTP DEVELOPMENT": {
-   "name": "BEAR SVTP DEVELOPMENT LLC",
-   "names": [
-    "BEAR SVTP DEVELOPMENT LLC"
-   ],
-   "ai_reports": 6,
-   "ai_spend": 440000,
-   "ai_spend_by_period": {
-    "2025 Q2": 40000.0,
-    "2025 Q3": 80000.0,
-    "2025 Q4": 80000.0,
-    "2026 Q1": 80000.0,
-    "2026 Q2": 80000.0,
-    "2026 Q3": 80000.0
-   },
-   "total_by_year": {
-    "2025": 200000,
-    "2026": 240000
-   },
-   "bills": [],
-   "firms": [
-    "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)"
-   ],
-   "activities": [
-    {
-     "period": "2026 Q3",
-     "registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
-     "text": "Land development with respect to AI Data Centers and federal regulation",
-     "url": "https://lda.gov/filings/public/filing/c380137c-7e7e-44cd-abf7-000382fcc6b1/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
-     "text": "Land development with respect to AI Data Centers and federal regulation",
-     "url": "https://lda.gov/filings/public/filing/6bda8f37-0910-4ef9-971e-27d35ed9de01/print/"
-    },
-    {
-     "period": "2026 Q1",
-     "registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
-     "text": "Land development with respect to AI Data Centers and federal regulation",
-     "url": "https://lda.gov/filings/public/filing/6ce94d27-0cda-4a94-bf60-96ef052f6dc5/print/"
-    },
-    {
-     "period": "2025 Q4",
-     "registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
-     "text": "Land development with respect to AI Data Centers and federal regulation",
-     "url": "https://lda.gov/filings/public/filing/4194285d-f001-490e-a4ca-a38da173c421/print/"
-    },
-    {
-     "period": "2025 Q3",
-     "registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
-     "text": "Land development with respect to AI Data Centers and federal regulation",
-     "url": "https://lda.gov/filings/public/filing/8285ccaf-f579-46a1-b6fa-58dad7204a2b/print/"
-    },
-    {
-     "period": "2025 Q2",
-     "registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
-     "text": "Land development with respect to AI Data Centers and federal regulation",
-     "url": "https://lda.gov/filings/public/filing/7e31a0c7-e7cf-4ba7-9cc9-6507f04b9327/print/"
     }
    ],
    "latest": "2026 Q3"
@@ -16423,7 +16285,7 @@
     {
      "period": "2025 Q3",
      "registrant": "CAMPAIGN LEGAL CENTER, INC.",
-     "text": "securities, commodities, or futures; Protect Elections from Deceptive AI Act (S 1213) -prohibits the distribution of materially deceptive audio or visual media that is generated by AI relating to fede",
+     "text": "from Deceptive AI Act (S 1213) -prohibits the distribution of materially deceptive audio or visual media that is generated by AI relating to federal candidates; Climate Resilient Elections Act (HR 540",
      "url": "https://lda.gov/filings/public/filing/3efb49f6-e7ef-4014-8568-49abbfbcfcf8/print/"
     }
    ],
@@ -18785,60 +18647,6 @@
      "registrant": "AXADVOCACY GOVERNMENT RELATIONS",
      "text": "House Reconciliation budget bill related to coast guard issues. Facial recognition technology issues related to DHS HSI.",
      "url": "https://lda.gov/filings/public/filing/bec18b37-a765-4173-9b13-8730025aa782/print/"
-    }
-   ],
-   "latest": "2026 Q3"
-  },
-  "CLECO POWER": {
-   "name": "CLECO POWER LLC",
-   "names": [
-    "CLECO POWER LLC"
-   ],
-   "ai_reports": 4,
-   "ai_spend": 120000,
-   "ai_spend_by_period": {
-    "2025 Q4": 30000.0,
-    "2026 Q1": 30000.0,
-    "2026 Q2": 30000.0,
-    "2026 Q3": 30000.0
-   },
-   "total_by_year": {
-    "2025": 120000,
-    "2026": 90000
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-1",
-     "reports": 1
-    }
-   ],
-   "firms": [
-    "K&L GATES, LLP"
-   ],
-   "activities": [
-    {
-     "period": "2026 Q3",
-     "registrant": "K&L GATES, LLP",
-     "text": "programs. Executive orders on energy dominance, baseload energy, AI data centers, rate payer protection pledge, and permitting reform.",
-     "url": "https://lda.gov/filings/public/filing/a8e53e45-bba6-49f7-b542-d40fc37c64e6/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "K&L GATES, LLP",
-     "text": "programs. Executive orders on energy dominance, baseload energy, AI data centers, and permitting reform.",
-     "url": "https://lda.gov/filings/public/filing/e801a693-516c-448c-bb92-cc13eb0d17ba/print/"
-    },
-    {
-     "period": "2026 Q1",
-     "registrant": "K&L GATES, LLP",
-     "text": "programs. Executive orders on energy dominance, baseload energy, and AI data centers.",
-     "url": "https://lda.gov/filings/public/filing/69bdf2c1-2db4-4923-b7e4-2a8a5dc2ccb0/print/"
-    },
-    {
-     "period": "2025 Q4",
-     "registrant": "K&L GATES, LLP",
-     "text": "programs. Executive orders on energy dominance, baseload energy, and AI data centers.",
-     "url": "https://lda.gov/filings/public/filing/b27e7884-678e-4f21-afc1-50cb5d46ca3e/print/"
     }
    ],
    "latest": "2026 Q3"
@@ -22130,14 +21938,6 @@
      "reports": 14
     },
     {
-     "id": "us-119-hr-2794",
-     "reports": 12
-    },
-    {
-     "id": "us-119-s-1367",
-     "reports": 12
-    },
-    {
      "id": "us-119-hr-1941",
      "reports": 6
     },
@@ -22158,7 +21958,15 @@
      "reports": 6
     },
     {
+     "id": "us-119-hr-2794",
+     "reports": 5
+    },
+    {
      "id": "us-119-hr-7757",
+     "reports": 5
+    },
+    {
+     "id": "us-119-s-1367",
      "reports": 5
     },
     {
@@ -23045,7 +22853,7 @@
    "latest": "2026 Q3"
   },
   "CTIA THE WIRELESS ASSOCIATION": {
-   "name": "CTIA-THE WIRELESS ASSOCIATION",
+   "name": "CTIA THE WIRELESS ASSOCIATION",
    "names": [
     "CTIA - THE WIRELESS ASSOCIATION",
     "CTIA THE WIRELESS ASSOCIATION",
@@ -30725,7 +30533,7 @@
     {
      "period": "2026 Q3",
      "registrant": "FREE PRESS ACTION FUND",
-     "text": "legislative offices on the massive domestic expansion of hyperscale artificial intelligence data centers. It highlighted concerns regarding how this rapid buildout strains local resources, drives up c",
+     "text": "reform ethics and governance rules S. 4774: Support Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026, to combat AI-driven election misinformation and protect voter registrat",
      "url": "https://lda.gov/filings/public/filing/cfb0aa5c-5ffb-4c86-a17f-2ca91d967d39/print/"
     }
    ],
@@ -37366,25 +37174,10 @@
     {
      "id": "us-119-s-4214",
      "reports": 1
-    },
-    {
-     "id": "us-119-s-5526",
-     "reports": 1
-    },
-    {
-     "id": "us-119-s-5653",
-     "reports": 1
     }
    ],
    "firms": [],
-   "activities": [
-    {
-     "period": "2026 Q3",
-     "registrant": "INTERNATIONAL UNION OF OPERATING ENGINEERS",
-     "text": "-- Lobbied against the Artificial Intelligence Data Center Moratorium Act (S.4214 and H.R. 9442)",
-     "url": "https://lda.gov/filings/public/filing/9f038786-4346-46b7-ad47-1b85fbb362d0/print/"
-    }
-   ],
+   "activities": [],
    "latest": "2026 Q3"
   },
   "INTERNET WORKS": {
@@ -39586,26 +39379,17 @@
    "names": [
     "LEAGUE OF CONSERVATION VOTERS"
    ],
-   "ai_reports": 3,
-   "ai_spend": 800000,
+   "ai_reports": 2,
+   "ai_spend": 570000,
    "ai_spend_by_period": {
     "2025 Q2": 290000.0,
-    "2025 Q4": 280000.0,
-    "2026 Q2": 230000.0
+    "2025 Q4": 280000.0
    },
    "total_by_year": {
     "2025": 930000,
     "2026": 650000
    },
    "bills": [
-    {
-     "id": "us-119-hr-7977",
-     "reports": 1
-    },
-    {
-     "id": "us-119-s-2",
-     "reports": 1
-    },
     {
      "id": "us-119-s-2750",
      "reports": 1
@@ -39621,12 +39405,6 @@
    ],
    "activities": [
     {
-     "period": "2026 Q2",
-     "registrant": "LEAGUE OF CONSERVATION VOTERS",
-     "text": "Supported H.R.7977, the Energy Bills Relief Act. Supported H.R.8488, AI Data Center Site Selection Transparency Act. Supported H.R.8568, the Lowering Utility Bills Act. Supported S.4735, the Protectin",
-     "url": "https://lda.gov/filings/public/filing/969ab3f3-e91d-4aa6-ad79-fa233d7a0bef/print/"
-    },
-    {
      "period": "2025 Q4",
      "registrant": "LEAGUE OF CONSERVATION VOTERS",
      "text": "Opposed any weakening/preemption of federal or state regulation of artificial intelligence. Oppose S. 2750, the SANDBOX Act.",
@@ -39639,7 +39417,7 @@
      "url": "https://lda.gov/filings/public/filing/251e7717-27fe-4415-8fad-6d4983405789/print/"
     }
    ],
-   "latest": "2026 Q2"
+   "latest": "2025 Q4"
   },
   "LEGO SYSTEMS": {
    "name": "LEGO SYSTEMS INC",
@@ -43000,7 +42778,7 @@
     "META PLATFORMS, INC.",
     "META PLATFORMS, INC. AND VARIOUS SUBSIDIARIES"
    ],
-   "ai_reports": 63,
+   "ai_reports": 60,
    "ai_spend": 45240000,
    "ai_spend_by_period": {
     "2025 Q1": 7990000.0,
@@ -43113,12 +42891,6 @@
    "activities": [
     {
      "period": "2026 Q3",
-     "registrant": "STEWART STRATEGIES AND SOLUTIONS, LLC",
-     "text": "-Privacy -Online advertising and platform transparency -Artificial Intelligence -Data Centers",
-     "url": "https://lda.gov/filings/public/filing/96cb724c-30bb-4c15-83b3-b1021f7c67b1/print/"
-    },
-    {
-     "period": "2026 Q3",
      "registrant": "OFF HILL STRATEGIES L.L.C.",
      "text": "Privacy, cybersecurity, Section 230, Artificial Intelligence",
      "url": "https://lda.gov/filings/public/filing/ccb2f5b9-4098-43ae-bf32-d66e6ad49908/print/"
@@ -43173,15 +42945,21 @@
     },
     {
      "period": "2026 Q2",
-     "registrant": "STEWART STRATEGIES AND SOLUTIONS, LLC",
-     "text": "-Online advertising and platform transparency -Cybersecurity -Artificial Intelligence -Data Centers -H.R.3149 - App Store Accountability Act",
-     "url": "https://lda.gov/filings/public/filing/5b29371f-252a-4d72-a320-631a5e1e8bd5/print/"
-    },
-    {
-     "period": "2026 Q2",
      "registrant": "OFF HILL STRATEGIES L.L.C.",
      "text": "Privacy, cybersecurity, Section 230, Artificial Intelligence",
      "url": "https://lda.gov/filings/public/filing/35666d45-ddcb-4b00-8939-57527b26c059/print/"
+    },
+    {
+     "period": "2026 Q2",
+     "registrant": "SALINAS STRATEGIES LLC",
+     "text": "Issues related to AI, Intellectual Property",
+     "url": "https://lda.gov/filings/public/filing/686f1d2e-36fd-4393-aaeb-65eb9816987c/print/"
+    },
+    {
+     "period": "2026 Q2",
+     "registrant": "AVOQ, LLC",
+     "text": "Issues related to artificial intelligence",
+     "url": "https://lda.gov/filings/public/filing/8290a5ac-bf25-452c-826e-6c82ee6ee8c7/print/"
     }
    ],
    "latest": "2026 Q3"
@@ -43455,118 +43233,6 @@
      "registrant": "FORZA DC, LLC",
      "text": "Information technology, cloud computing, artificial intelligence, Integrated Visual Augmentation System (IVAS), quantum, government procurement, and transportation issues; FY2027 National Defense Auth",
      "url": "https://lda.gov/filings/public/filing/cc152088-7b3d-4881-836c-1c598e470539/print/"
-    }
-   ],
-   "latest": "2026 Q3"
-  },
-  "MIG CIG LPE 01 JV": {
-   "name": "MIG CIG LPE 01 JV LLC",
-   "names": [
-    "MIG CIG LPE 01 JV LLC"
-   ],
-   "ai_reports": 5,
-   "ai_spend": 170000,
-   "ai_spend_by_period": {
-    "2025 Q3": 30000.0,
-    "2025 Q4": 120000.0,
-    "2026 Q1": 10000.0,
-    "2026 Q2": 10000.0,
-    "2026 Q3": 0
-   },
-   "total_by_year": {
-    "2025": 150000,
-    "2026": 20000
-   },
-   "bills": [],
-   "firms": [
-    "BELLWETHER GOVERNMENT AFFAIRS LLC"
-   ],
-   "activities": [
-    {
-     "period": "2026 Q3",
-     "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-     "text": "Strategic advice re AI data center policy.",
-     "url": "https://lda.gov/filings/public/filing/35b7b160-798f-4ab5-81dc-897a76619ea0/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-     "text": "Strategic advice re AI data center policy.",
-     "url": "https://lda.gov/filings/public/filing/ae1c4063-2928-4a91-8ec0-1d7a2e6d2112/print/"
-    },
-    {
-     "period": "2026 Q1",
-     "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-     "text": "Strategic advice re AI data center policy.",
-     "url": "https://lda.gov/filings/public/filing/f9578f4b-f57e-452c-b9db-94c50d281536/print/"
-    },
-    {
-     "period": "2025 Q4",
-     "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-     "text": "Strategic advice re AI data center policy.",
-     "url": "https://lda.gov/filings/public/filing/9cdb8f4f-68a6-44d7-91e3-e54adaa3f8a9/print/"
-    },
-    {
-     "period": "2025 Q3",
-     "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-     "text": "Strategic advice re AI data center policy.",
-     "url": "https://lda.gov/filings/public/filing/d65c9e9f-06e2-4e64-8d03-997c6a973447/print/"
-    }
-   ],
-   "latest": "2026 Q3"
-  },
-  "MIG LANCASTER": {
-   "name": "MIG LANCASTER HOLDINGS, LLC",
-   "names": [
-    "MIG LANCASTER HOLDINGS, LLC"
-   ],
-   "ai_reports": 5,
-   "ai_spend": 170000,
-   "ai_spend_by_period": {
-    "2025 Q3": 30000.0,
-    "2025 Q4": 120000.0,
-    "2026 Q1": 10000.0,
-    "2026 Q2": 10000.0,
-    "2026 Q3": 0
-   },
-   "total_by_year": {
-    "2025": 150000,
-    "2026": 20000
-   },
-   "bills": [],
-   "firms": [
-    "BELLWETHER GOVERNMENT AFFAIRS LLC"
-   ],
-   "activities": [
-    {
-     "period": "2026 Q3",
-     "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-     "text": "Strategic advice re AI data center policy.",
-     "url": "https://lda.gov/filings/public/filing/e5f9a8e8-32e0-41d4-a523-3f5cfeed0fc0/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-     "text": "Strategic advice re AI data center policy.",
-     "url": "https://lda.gov/filings/public/filing/22cfff88-78c8-4ff6-83f1-142bfc8eadd1/print/"
-    },
-    {
-     "period": "2026 Q1",
-     "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-     "text": "Strategic advice re AI data center policy.",
-     "url": "https://lda.gov/filings/public/filing/371cc726-aa9b-43d9-81f3-af9fae0d8c36/print/"
-    },
-    {
-     "period": "2025 Q4",
-     "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-     "text": "Strategic advice re AI data center policy.",
-     "url": "https://lda.gov/filings/public/filing/ca4cdefd-de09-4ca8-b83e-056077099f54/print/"
-    },
-    {
-     "period": "2025 Q3",
-     "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-     "text": "Strategic advice re AI data center policy.",
-     "url": "https://lda.gov/filings/public/filing/7268f07d-5d56-4ab1-80a6-d52bb0430168/print/"
     }
    ],
    "latest": "2026 Q3"
@@ -44681,10 +44347,6 @@
     {
      "id": "us-119-hr-1",
      "reports": 3
-    },
-    {
-     "id": "us-119-hr-2794",
-     "reports": 2
     },
     {
      "id": "us-119-hr-8915",
@@ -46479,10 +46141,6 @@
      "reports": 4
     },
     {
-     "id": "us-119-s-232",
-     "reports": 3
-    },
-    {
      "id": "us-119-hr-2152",
      "reports": 2
     },
@@ -46504,6 +46162,10 @@
     },
     {
      "id": "us-119-s-4784",
+     "reports": 1
+    },
+    {
+     "id": "us-119-s-232",
      "reports": 1
     },
     {
@@ -46737,43 +46399,6 @@
    ],
    "latest": "2026 Q3"
   },
-  "NATIONAL PROPANE GAS ASSOCIATION": {
-   "name": "NATIONAL PROPANE GAS ASSOCIATION",
-   "names": [
-    "NATIONAL PROPANE GAS ASSOCIATION"
-   ],
-   "ai_reports": 1,
-   "ai_spend": 30000,
-   "ai_spend_by_period": {
-    "2026 Q2": 30000.0
-   },
-   "total_by_year": {
-    "2025": 710000,
-    "2026": 540000
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-8800",
-     "reports": 1
-    },
-    {
-     "id": "us-119-s-2296",
-     "reports": 1
-    }
-   ],
-   "firms": [
-    "THE SMITH-FREE GROUP, LLC"
-   ],
-   "activities": [
-    {
-     "period": "2026 Q2",
-     "registrant": "THE SMITH-FREE GROUP, LLC",
-     "text": "Discussions related to AI data centers",
-     "url": "https://lda.gov/filings/public/filing/8a964925-d30b-4ffa-8e02-73fdeb21a118/print/"
-    }
-   ],
-   "latest": "2026 Q2"
-  },
   "NATIONAL RESTAURANT ASSOCIATION": {
    "name": "NATIONAL RESTAURANT ASSOCIATION",
    "names": [
@@ -46938,52 +46563,6 @@
    ],
    "firms": [],
    "activities": [],
-   "latest": "2026 Q3"
-  },
-  "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION": {
-   "name": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION",
-   "names": [
-    "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION",
-    "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)"
-   ],
-   "ai_reports": 2,
-   "ai_spend": 2269734,
-   "ai_spend_by_period": {
-    "2026 Q2": 980000.0,
-    "2026 Q3": 1289734.0
-   },
-   "total_by_year": {
-    "2025": 3660144,
-    "2026": 3119734
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-1",
-     "reports": 2
-    },
-    {
-     "id": "us-119-hr-5166",
-     "reports": 2
-    }
-   ],
-   "firms": [
-    "AVOQ, LLC",
-    "CAPITOL TAX PARTNERS, LLP"
-   ],
-   "activities": [
-    {
-     "period": "2026 Q3",
-     "registrant": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
-     "text": "High-Capacity Grid Act - H.R. 6529: Protecting Families from AI Data Center Energy Costs Act - H.R. 9332: Load Forecasting Enhancement Act - H.R, 9339: Affordable Innovation for the Grid Act - H.R. 93",
-     "url": "https://lda.gov/filings/public/filing/bc514242-4837-4b90-ae72-2a3fed6a2ec9/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
-     "text": "High-Capacity Grid Act - H.R. 6529: Protecting Families from AI Data Center Energy Costs Act - H.R. 9332: Load Forecasting Enhancement Act - H.R, 9339: Affordable Innovation for the Grid Act - H.R. 93",
-     "url": "https://lda.gov/filings/public/filing/3fe06c2b-4c0c-44bd-865c-16734c501c43/print/"
-    }
-   ],
    "latest": "2026 Q3"
   },
   "NATIONAL SHERIFF S ASSOCIATION": {
@@ -47170,10 +46749,6 @@
     },
     {
      "id": "us-119-s-2296",
-     "reports": 1
-    },
-    {
-     "id": "us-119-hr-3816",
      "reports": 1
     }
    ],
@@ -47580,7 +47155,7 @@
    "latest": "2026 Q3"
   },
   "NCTA THE INTERNET AND TELEVISION ASSOCIATION": {
-   "name": "NCTA-THE INTERNET AND TELEVISION ASSOCIATION",
+   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
    "names": [
     "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
     "NCTA-THE INTERNET AND TELEVISION ASSOCIATION"
@@ -48569,7 +48144,7 @@
    "latest": "2026 Q3"
   },
   "NEWS MEDIA ALLIANCE": {
-   "name": "NEWS/MEDIA ALLIANCE",
+   "name": "NEWS MEDIA ALLIANCE",
    "names": [
     "NEWS MEDIA ALLIANCE",
     "NEWS/MEDIA ALLIANCE"
@@ -50004,48 +49579,6 @@
    ],
    "latest": "2026 Q3"
   },
-  "ONSEMI": {
-   "name": "ONSEMI (ON SEMICONDUCTOR CORPORATION)",
-   "names": [
-    "ONSEMI (ON SEMICONDUCTOR CORPORATION)"
-   ],
-   "ai_reports": 3,
-   "ai_spend": 330000,
-   "ai_spend_by_period": {
-    "2026 Q1": 110000.0,
-    "2026 Q2": 110000.0,
-    "2026 Q3": 110000.0
-   },
-   "total_by_year": {
-    "2025": 440000,
-    "2026": 550000
-   },
-   "bills": [],
-   "firms": [
-    "MAYER BROWN LLP"
-   ],
-   "activities": [
-    {
-     "period": "2026 Q3",
-     "registrant": "MAYER BROWN LLP",
-     "text": "Monitor and outreach on issues related to energy consumption of AI data centers.",
-     "url": "https://lda.gov/filings/public/filing/f0147a59-d2cf-4979-9480-4c1f73a7cba4/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "MAYER BROWN LLP",
-     "text": "Monitor and outreach on issues related to energy consumption of AI data centers.",
-     "url": "https://lda.gov/filings/public/filing/f0d91a6c-ded1-402d-8a1b-9bb866af8852/print/"
-    },
-    {
-     "period": "2026 Q1",
-     "registrant": "MAYER BROWN LLP",
-     "text": "Monitor and outreach on issues related to energy consumption of AI data centers.",
-     "url": "https://lda.gov/filings/public/filing/9dda3f7c-7088-4324-847f-093ff27060f5/print/"
-    }
-   ],
-   "latest": "2026 Q3"
-  },
   "OPENAI": {
    "name": "OPENAI",
    "names": [
@@ -50217,141 +49750,6 @@
    ],
    "latest": "2026 Q3"
   },
-  "ORACLE": {
-   "name": "ORACLE",
-   "names": [
-    "ORACLE",
-    "ORACLE CORPORATION"
-   ],
-   "ai_reports": 30,
-   "ai_spend": 16230000,
-   "ai_spend_by_period": {
-    "2025 Q1": 2070000.0,
-    "2025 Q2": 2520000.0,
-    "2025 Q3": 2310000.0,
-    "2025 Q4": 2320000.0,
-    "2026 Q1": 2120000.0,
-    "2026 Q2": 2000000.0,
-    "2026 Q3": 2890000.0
-   },
-   "total_by_year": {
-    "2025": 9220000,
-    "2026": 7010000
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-6875",
-     "reports": 4
-    },
-    {
-     "id": "us-119-s-2296",
-     "reports": 4
-    },
-    {
-     "id": "us-119-hr-5885",
-     "reports": 3
-    },
-    {
-     "id": "us-119-s-3150",
-     "reports": 3
-    },
-    {
-     "id": "us-119-hr-8800",
-     "reports": 2
-    },
-    {
-     "id": "us-119-hr-1",
-     "reports": 2
-    },
-    {
-     "id": "us-119-hr-3838",
-     "reports": 1
-    }
-   ],
-   "firms": [
-    "AVENUE SOLUTIONS",
-    "DUDDINGTON GLOBAL STRATEGIES LLC",
-    "FIERCE GOVERNMENT RELATIONS",
-    "RESOLUTION PUBLIC AFFAIRS, LLC",
-    "THE NICKLES GROUP, LLC",
-    "THEGROUP DC, LLC"
-   ],
-   "activities": [
-    {
-     "period": "2026 Q3",
-     "registrant": "RESOLUTION PUBLIC AFFAIRS, LLC",
-     "text": "AI data centers, generally",
-     "url": "https://lda.gov/filings/public/filing/3f899f14-b56c-4489-a4b1-ffd26eafdd82/print/"
-    },
-    {
-     "period": "2026 Q3",
-     "registrant": "AVENUE SOLUTIONS",
-     "text": "healthcare data privacy, cyber security, interoperability, and artificial intelligence",
-     "url": "https://lda.gov/filings/public/filing/0f4918cd-37bc-41f1-b5b9-716f06efd298/print/"
-    },
-    {
-     "period": "2026 Q3",
-     "registrant": "ORACLE CORPORATION",
-     "text": "health record systems Issues related to Genesis Mission and AI",
-     "url": "https://lda.gov/filings/public/filing/a2ea0747-61b3-4459-94aa-4c80380c8dcc/print/"
-    },
-    {
-     "period": "2026 Q3",
-     "registrant": "THEGROUP DC, LLC",
-     "text": "IT modernization, cloud computing, data and cyber security, AI, STEM education, and Electronic Health Record modernization and implementation.",
-     "url": "https://lda.gov/filings/public/filing/ca70aa86-f769-47c7-a2fc-47cf09cded19/print/"
-    },
-    {
-     "period": "2026 Q3",
-     "registrant": "DUDDINGTON GLOBAL STRATEGIES LLC",
-     "text": "IT modernization, cloud computing, data and cyber security, AI, STEM education, and Electronic Health Record modernization and implementation; no specific legislation.",
-     "url": "https://lda.gov/filings/public/filing/d8914f0f-dca9-4f73-a30f-265505fc54ac/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "RESOLUTION PUBLIC AFFAIRS, LLC",
-     "text": "Health Record Modernization Issues related to Genesis Mission and AI",
-     "url": "https://lda.gov/filings/public/filing/7ecdde9b-29bb-4755-bd0a-663c01e82c0c/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "THEGROUP DC, LLC",
-     "text": "IT modernization, cloud computing, data and cyber security, AI, STEM education, and Electronic Health Record modernization and implementation.",
-     "url": "https://lda.gov/filings/public/filing/0a04fba4-de0d-4d05-b35a-df7fa1239812/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "AVENUE SOLUTIONS",
-     "text": "healthcare data privacy, cyber security, interoperability, and artificial intelligence",
-     "url": "https://lda.gov/filings/public/filing/19679108-8043-4ae6-94af-600ad6a19e93/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "ORACLE CORPORATION",
-     "text": "health record systems. Issues related to Genesis Mission and AI",
-     "url": "https://lda.gov/filings/public/filing/2ae5a225-62f5-4d47-98c2-df701b39737b/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "DUDDINGTON GLOBAL STRATEGIES LLC",
-     "text": "IT modernization, cloud computing, data and cyber security, AI, STEM education, and Electronic Health Record modernization and implementation; no specific legislation.",
-     "url": "https://lda.gov/filings/public/filing/9b49cb20-564d-4f96-9a5a-2d86af6d1c32/print/"
-    },
-    {
-     "period": "2026 Q1",
-     "registrant": "AVENUE SOLUTIONS",
-     "text": "healthcare data privacy, cyber security, interoperability, and artificial intelligence",
-     "url": "https://lda.gov/filings/public/filing/0d1eae10-be2b-441e-9d0e-65d18c66bc35/print/"
-    },
-    {
-     "period": "2026 Q1",
-     "registrant": "DUDDINGTON GLOBAL STRATEGIES LLC",
-     "text": "IT modernization, cloud computing, data and cyber security, AI, STEM education, and Electronic Health Record modernization and implementation; no specific legislation.",
-     "url": "https://lda.gov/filings/public/filing/6095cc65-9a57-424d-83c9-a568d8790e03/print/"
-    }
-   ],
-   "latest": "2026 Q3"
-  },
   "ORACLE AMERICA": {
    "name": "ORACLE AMERICA, INC.",
    "names": [
@@ -50487,6 +49885,141 @@
      "registrant": "SIGHTLINE ADVOCACY, LLC",
      "text": "and cloud security, adoption, and migration; Issues related to Artificial Intelligence and machine learning innovation policy, research, development, and related export controls; S. 2296 - National De",
      "url": "https://lda.gov/filings/public/filing/d409d644-abf8-4359-afce-2e057e7a8d5a/print/"
+    }
+   ],
+   "latest": "2026 Q3"
+  },
+  "ORACLE": {
+   "name": "ORACLE",
+   "names": [
+    "ORACLE",
+    "ORACLE CORPORATION"
+   ],
+   "ai_reports": 29,
+   "ai_spend": 16230000,
+   "ai_spend_by_period": {
+    "2025 Q1": 2070000.0,
+    "2025 Q2": 2520000.0,
+    "2025 Q3": 2310000.0,
+    "2025 Q4": 2320000.0,
+    "2026 Q1": 2120000.0,
+    "2026 Q2": 2000000.0,
+    "2026 Q3": 2890000.0
+   },
+   "total_by_year": {
+    "2025": 9220000,
+    "2026": 7010000
+   },
+   "bills": [
+    {
+     "id": "us-119-hr-6875",
+     "reports": 4
+    },
+    {
+     "id": "us-119-s-2296",
+     "reports": 4
+    },
+    {
+     "id": "us-119-hr-5885",
+     "reports": 3
+    },
+    {
+     "id": "us-119-s-3150",
+     "reports": 3
+    },
+    {
+     "id": "us-119-hr-8800",
+     "reports": 2
+    },
+    {
+     "id": "us-119-hr-1",
+     "reports": 2
+    },
+    {
+     "id": "us-119-hr-3838",
+     "reports": 1
+    }
+   ],
+   "firms": [
+    "AVENUE SOLUTIONS",
+    "DUDDINGTON GLOBAL STRATEGIES LLC",
+    "FIERCE GOVERNMENT RELATIONS",
+    "RESOLUTION PUBLIC AFFAIRS, LLC",
+    "THE NICKLES GROUP, LLC",
+    "THEGROUP DC, LLC"
+   ],
+   "activities": [
+    {
+     "period": "2026 Q3",
+     "registrant": "AVENUE SOLUTIONS",
+     "text": "healthcare data privacy, cyber security, interoperability, and artificial intelligence",
+     "url": "https://lda.gov/filings/public/filing/0f4918cd-37bc-41f1-b5b9-716f06efd298/print/"
+    },
+    {
+     "period": "2026 Q3",
+     "registrant": "ORACLE CORPORATION",
+     "text": "health record systems Issues related to Genesis Mission and AI",
+     "url": "https://lda.gov/filings/public/filing/a2ea0747-61b3-4459-94aa-4c80380c8dcc/print/"
+    },
+    {
+     "period": "2026 Q3",
+     "registrant": "THEGROUP DC, LLC",
+     "text": "IT modernization, cloud computing, data and cyber security, AI, STEM education, and Electronic Health Record modernization and implementation.",
+     "url": "https://lda.gov/filings/public/filing/ca70aa86-f769-47c7-a2fc-47cf09cded19/print/"
+    },
+    {
+     "period": "2026 Q3",
+     "registrant": "DUDDINGTON GLOBAL STRATEGIES LLC",
+     "text": "IT modernization, cloud computing, data and cyber security, AI, STEM education, and Electronic Health Record modernization and implementation; no specific legislation.",
+     "url": "https://lda.gov/filings/public/filing/d8914f0f-dca9-4f73-a30f-265505fc54ac/print/"
+    },
+    {
+     "period": "2026 Q2",
+     "registrant": "RESOLUTION PUBLIC AFFAIRS, LLC",
+     "text": "Health Record Modernization Issues related to Genesis Mission and AI",
+     "url": "https://lda.gov/filings/public/filing/7ecdde9b-29bb-4755-bd0a-663c01e82c0c/print/"
+    },
+    {
+     "period": "2026 Q2",
+     "registrant": "THEGROUP DC, LLC",
+     "text": "IT modernization, cloud computing, data and cyber security, AI, STEM education, and Electronic Health Record modernization and implementation.",
+     "url": "https://lda.gov/filings/public/filing/0a04fba4-de0d-4d05-b35a-df7fa1239812/print/"
+    },
+    {
+     "period": "2026 Q2",
+     "registrant": "AVENUE SOLUTIONS",
+     "text": "healthcare data privacy, cyber security, interoperability, and artificial intelligence",
+     "url": "https://lda.gov/filings/public/filing/19679108-8043-4ae6-94af-600ad6a19e93/print/"
+    },
+    {
+     "period": "2026 Q2",
+     "registrant": "ORACLE CORPORATION",
+     "text": "health record systems. Issues related to Genesis Mission and AI",
+     "url": "https://lda.gov/filings/public/filing/2ae5a225-62f5-4d47-98c2-df701b39737b/print/"
+    },
+    {
+     "period": "2026 Q2",
+     "registrant": "DUDDINGTON GLOBAL STRATEGIES LLC",
+     "text": "IT modernization, cloud computing, data and cyber security, AI, STEM education, and Electronic Health Record modernization and implementation; no specific legislation.",
+     "url": "https://lda.gov/filings/public/filing/9b49cb20-564d-4f96-9a5a-2d86af6d1c32/print/"
+    },
+    {
+     "period": "2026 Q1",
+     "registrant": "AVENUE SOLUTIONS",
+     "text": "healthcare data privacy, cyber security, interoperability, and artificial intelligence",
+     "url": "https://lda.gov/filings/public/filing/0d1eae10-be2b-441e-9d0e-65d18c66bc35/print/"
+    },
+    {
+     "period": "2026 Q1",
+     "registrant": "DUDDINGTON GLOBAL STRATEGIES LLC",
+     "text": "IT modernization, cloud computing, data and cyber security, AI, STEM education, and Electronic Health Record modernization and implementation; no specific legislation.",
+     "url": "https://lda.gov/filings/public/filing/6095cc65-9a57-424d-83c9-a568d8790e03/print/"
+    },
+    {
+     "period": "2026 Q1",
+     "registrant": "ORACLE CORPORATION",
+     "text": "5885/S. 3150 - Guaranteeing Access and Innovation for National Artificial Intelligence Act of 2025 (GAIN AI Act of 2025) H.R. 2683 - Remote Access Security Act H.R. 6875 - AI Overwatch Issues related",
+     "url": "https://lda.gov/filings/public/filing/69ae1a3c-b5f0-45e3-b2a1-c638c5e3aaab/print/"
     }
    ],
    "latest": "2026 Q3"
@@ -52912,12 +52445,12 @@
    },
    "bills": [
     {
-     "id": "us-119-hr-1",
-     "reports": 4
-    },
-    {
      "id": "us-119-hr-4503",
      "reports": 3
+    },
+    {
+     "id": "us-119-hr-1",
+     "reports": 2
     },
     {
      "id": "us-119-s-1071",
@@ -53402,7 +52935,7 @@
    },
    "total_by_year": {
     "2025": 355335,
-    "2026": 252262
+    "2026": 277612
    },
    "bills": [],
    "firms": [
@@ -60425,12 +59958,9 @@
     "SIEMENS ENERGY, INC",
     "SIEMENS ENERGY, INC."
    ],
-   "ai_reports": 7,
-   "ai_spend": 730000,
+   "ai_reports": 3,
+   "ai_spend": 580000,
    "ai_spend_by_period": {
-    "2025 Q3": 50000.0,
-    "2025 Q4": 50000.0,
-    "2026 Q1": 50000.0,
     "2026 Q2": 290000.0,
     "2026 Q3": 290000.0
    },
@@ -60470,30 +60000,6 @@
      "registrant": "SIEMENS ENERGY, INC",
      "text": "Issues related to artificial intelligence, data centers, energy reliability, affordability, and security; permitting reform; nuclear energy; supply chain security; grid modernization and security, and",
      "url": "https://lda.gov/filings/public/filing/5fec2cd1-38cb-443e-a961-29f3720101e4/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "FIERCE GOVERNMENT RELATIONS",
-     "text": "industry issues; Energy permitting reform; Energy supply chains; AI data center policy; US manufacturing.",
-     "url": "https://lda.gov/filings/public/filing/66857ff9-bec9-4a6d-b51d-5fd314916025/print/"
-    },
-    {
-     "period": "2026 Q1",
-     "registrant": "FIERCE GOVERNMENT RELATIONS",
-     "text": "Industry Issues; Energy Permitting Reform; Energy Supply Chains; AI Data Center Policy; US Manufacturing.",
-     "url": "https://lda.gov/filings/public/filing/b9bac785-46cd-4a47-b6ee-19e2ec30cf58/print/"
-    },
-    {
-     "period": "2025 Q4",
-     "registrant": "FIERCE GOVERNMENT RELATIONS",
-     "text": "Permitting Reform, Energy Supply Chains, H.R.4776 - SPEED Act, AI Data Center Policy",
-     "url": "https://lda.gov/filings/public/filing/a7061eb4-f543-4ec1-97bf-d36eca25efee/print/"
-    },
-    {
-     "period": "2025 Q3",
-     "registrant": "FIERCE GOVERNMENT RELATIONS",
-     "text": "Permitting Reform, General Industry Issues, Energy Supply Chains, AI Data Center Policy",
-     "url": "https://lda.gov/filings/public/filing/e27a2bee-50d7-4299-977a-f8383503f72a/print/"
     }
    ],
    "latest": "2026 Q3"
@@ -63433,40 +62939,6 @@
      "registrant": "TODD STRATEGY GROUP",
      "text": "discussions around Medicare and Medicaid. Long term care issues. AI in healthcare. Data privacy and security.",
      "url": "https://lda.gov/filings/public/filing/08028148-9626-4084-81b4-67e36b6a4bb3/print/"
-    }
-   ],
-   "latest": "2026 Q3"
-  },
-  "SUPERMICRO": {
-   "name": "SUPERMICRO",
-   "names": [
-    "SUPERMICRO"
-   ],
-   "ai_reports": 2,
-   "ai_spend": 600000,
-   "ai_spend_by_period": {
-    "2026 Q2": 300000.0,
-    "2026 Q3": 300000.0
-   },
-   "total_by_year": {
-    "2026": 600000
-   },
-   "bills": [],
-   "firms": [
-    "BALLARD PARTNERS"
-   ],
-   "activities": [
-    {
-     "period": "2026 Q3",
-     "registrant": "BALLARD PARTNERS",
-     "text": "Advocacy regarding AI data center infrastructure policy; export control regulations affecting advanced computing hardware; & and federal initiatives to promote domestic investment in American semicond",
-     "url": "https://lda.gov/filings/public/filing/c6a62989-1863-4131-86ed-6bc320526b1b/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "BALLARD PARTNERS",
-     "text": "Advocacy regarding AI data center infrastructure policy; export control regulations affecting advanced computing hardware; & and federal initiatives to promote domestic investment in American semicond",
-     "url": "https://lda.gov/filings/public/filing/714a4e6d-2951-4783-a072-a2b7c3cc5a0c/print/"
     }
    ],
    "latest": "2026 Q3"
@@ -69534,23 +69006,12 @@
    },
    "bills": [
     {
-     "id": "us-119-hr-1",
-     "reports": 1
-    },
-    {
      "id": "us-119-s-4214",
      "reports": 1
     }
    ],
    "firms": [],
-   "activities": [
-    {
-     "period": "2026 Q1",
-     "registrant": "UNITED ASSN OF JOURNEYMEN & APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY",
-     "text": "Power for the People Act of 2026, all provisions. - S. 4214, Artificial Intelligence Data Center Moratorium Act, all provisions. - H.R. 7148, Consolidated Appropriations Act, 2026, specifically relati",
-     "url": "https://lda.gov/filings/public/filing/755df1e5-43cc-4c4e-b09b-2f23f90aa904/print/"
-    }
-   ],
+   "activities": [],
    "latest": "2026 Q1"
   },
   "UNITED AUTOMOBILE AEROSPACE AND AGRICULTURAL IMPLEMENT WORKERS": {
@@ -75271,32 +74732,6 @@
    ],
    "latest": "2026 Q2"
   },
-  "AMERICANS FOR THE ARTS": {
-   "name": "AMERICANS FOR THE ARTS",
-   "names": [
-    "AMERICANS FOR THE ARTS"
-   ],
-   "ai_reports": 3,
-   "ai_spend": 50458,
-   "ai_spend_by_period": {
-    "2025 Q4": 11446.77,
-    "2026 Q1": 16412.0,
-    "2026 Q2": 22599.0
-   },
-   "total_by_year": {
-    "2025": 16532,
-    "2026": 39011
-   },
-   "bills": [
-    {
-     "id": "us-119-s-3275",
-     "reports": 3
-    }
-   ],
-   "firms": [],
-   "activities": [],
-   "latest": "2026 Q2"
-  },
   "ARMAMENTS RESEARCH": {
    "name": "ARMAMENTS RESEARCH COMPANY",
    "names": [
@@ -76596,39 +76031,6 @@
     }
    ],
    "latest": "2025 Q2"
-  },
-  "LEHIGH UNIVERSITY": {
-   "name": "LEHIGH UNIVERSITY",
-   "names": [
-    "LEHIGH UNIVERSITY"
-   ],
-   "ai_reports": 2,
-   "ai_spend": 50000,
-   "ai_spend_by_period": {
-    "2026 Q1": 30000.0,
-    "2026 Q2": 20000.0
-   },
-   "total_by_year": {
-    "2025": 50000,
-    "2026": 100000
-   },
-   "bills": [],
-   "firms": [],
-   "activities": [
-    {
-     "period": "2026 Q2",
-     "registrant": "LEHIGH UNIVERSITY",
-     "text": "- Army. FY27 Congressional Community Project Funding (CPF); AI Data Center Innovation Testbed (NIST-STRS/CJS Appropriations). Fiscal Year 2027 U.S. Federal Budget; National Science Foundation; Discuss",
-     "url": "https://lda.gov/filings/public/filing/f2fb3dfb-c32d-4fd6-9a57-ec4733b05e97/print/"
-    },
-    {
-     "period": "2026 Q1",
-     "registrant": "LEHIGH UNIVERSITY",
-     "text": "- Army. ●FY27 Congressional Community Project Funding (CPF); AI Data Center Innovation Testbed (NIST-STRS/CJS Appropriations). ●Fiscal Year 2027 U.S. Federal Budget; National Science Foundation; Discu",
-     "url": "https://lda.gov/filings/public/filing/9928d70f-d9f1-4e0f-90f1-fc4383926ded/print/"
-    }
-   ],
-   "latest": "2026 Q2"
   },
   "LUMINA AI": {
    "name": "LUMINA AI",
@@ -85355,13 +84757,13 @@
  },
  "totals_complete": true,
  "spend_note": "Quarterly reports give one amount for all issues. An organization that lobbies in-house reports its own expenses, which include what it paid outside firms, so firms' fees from that organization are not added again. Amounts under $5,000 are reported as a range and counted as zero.",
- "retrieved_at": "2026-12-10T00:53:39Z",
+ "retrieved_at": "2026-12-10T01:36:26Z",
  "source": "Lobbying Disclosure Act LD-2 reports, https://lda.gov/api/v1/filings/",
  "disclaimer": "Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
  "amount_note": "reported for the whole filing, across all issues",
  "complete": true,
  "by_bill_counts": {
-  "us-119-hr-1": 9544,
+  "us-119-hr-1": 9532,
   "us-119-hr-10025": 2,
   "us-119-hr-10044": 4,
   "us-119-hr-10061": 4,
@@ -85394,20 +84796,20 @@
   "us-119-hr-238": 11,
   "us-119-hr-2385": 117,
   "us-119-hr-2770": 6,
-  "us-119-hr-2794": 218,
+  "us-119-hr-2794": 209,
   "us-119-hr-3086": 2,
   "us-119-hr-3210": 8,
   "us-119-hr-334": 1,
-  "us-119-hr-3434": 41,
+  "us-119-hr-3434": 40,
   "us-119-hr-3460": 12,
   "us-119-hr-3539": 18,
   "us-119-hr-3562": 19,
-  "us-119-hr-3633": 820,
+  "us-119-hr-3633": 818,
   "us-119-hr-3647": 11,
   "us-119-hr-3679": 7,
   "us-119-hr-3775": 12,
   "us-119-hr-3782": 8,
-  "us-119-hr-3816": 38,
+  "us-119-hr-3816": 37,
   "us-119-hr-3838": 1640,
   "us-119-hr-3919": 11,
   "us-119-hr-4107": 6,
@@ -85422,7 +84824,7 @@
   "us-119-hr-5045": 6,
   "us-119-hr-5078": 55,
   "us-119-hr-5079": 242,
-  "us-119-hr-5089": 60,
+  "us-119-hr-5089": 58,
   "us-119-hr-5166": 229,
   "us-119-hr-5167": 59,
   "us-119-hr-5227": 5,
@@ -85467,7 +84869,7 @@
   "us-119-hr-7576": 13,
   "us-119-hr-7757": 185,
   "us-119-hr-7783": 2,
-  "us-119-hr-7786": 10,
+  "us-119-hr-7786": 7,
   "us-119-hr-7826": 3,
   "us-119-hr-7896": 5,
   "us-119-hr-7907": 1,
@@ -85535,16 +84937,16 @@
   "us-119-s-1053": 45,
   "us-119-s-1071": 285,
   "us-119-s-1213": 11,
-  "us-119-s-1269": 21,
+  "us-119-s-1269": 20,
   "us-119-s-1290": 9,
-  "us-119-s-1367": 277,
+  "us-119-s-1367": 270,
   "us-119-s-1378": 9,
   "us-119-s-1396": 34,
   "us-119-s-146": 162,
   "us-119-s-1633": 10,
   "us-119-s-1638": 6,
   "us-119-s-1699": 19,
-  "us-119-s-1775": 12,
+  "us-119-s-1775": 11,
   "us-119-s-1792": 25,
   "us-119-s-1833": 18,
   "us-119-s-1837": 25,
@@ -85555,7 +84957,7 @@
   "us-119-s-2164": 10,
   "us-119-s-2177": 14,
   "us-119-s-2296": 1910,
-  "us-119-s-232": 10,
+  "us-119-s-232": 8,
   "us-119-s-2342": 90,
   "us-119-s-2367": 27,
   "us-119-s-2381": 12,
@@ -85565,7 +84967,7 @@
   "us-119-s-2528": 20,
   "us-119-s-2606": 1,
   "us-119-s-2615": 14,
-  "us-119-s-2714": 30,
+  "us-119-s-2714": 20,
   "us-119-s-2740": 8,
   "us-119-s-2750": 124,
   "us-119-s-2937": 23,
@@ -85578,7 +84980,7 @@
   "us-119-s-3150": 45,
   "us-119-s-321": 2,
   "us-119-s-3269": 7,
-  "us-119-s-3275": 11,
+  "us-119-s-3275": 8,
   "us-119-s-3308": 15,
   "us-119-s-3319": 6,
   "us-119-s-3339": 18,
@@ -90147,14 +89549,6 @@
     "amount": 45000.0
    },
    {
-    "client": "GOOGLE CLIENT SERVICES LLC",
-    "registrant": "GOOGLE CLIENT SERVICES LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "08837d92-519d-4607-b01a-9186702f755c",
-    "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/",
-    "amount": 3230000.0
-   },
-   {
     "client": "INTERNATIONAL TRADEMARK ASSOCIATION",
     "registrant": "INTERNATIONAL TRADEMARK ASSOCIATION",
     "period": "2026 Q3",
@@ -90419,14 +89813,6 @@
     "amount": 45000.0
    },
    {
-    "client": "GOOGLE CLIENT SERVICES LLC",
-    "registrant": "GOOGLE CLIENT SERVICES LLC",
-    "period": "2026 Q2",
-    "filing_uuid": "0676fd59-1d30-4323-aad2-83e03d2ff407",
-    "url": "https://lda.gov/filings/public/filing/0676fd59-1d30-4323-aad2-83e03d2ff407/print/",
-    "amount": 3570000.0
-   },
-   {
     "client": "INDEPENDENT FILM & TELEVISION ALLIANCE",
     "registrant": "COGENT STRATEGIES LLC",
     "period": "2026 Q2",
@@ -90449,14 +89835,6 @@
     "filing_uuid": "168a11f0-4d54-4ceb-a822-18f8aa4fea52",
     "url": "https://lda.gov/filings/public/filing/168a11f0-4d54-4ceb-a822-18f8aa4fea52/print/",
     "amount": 70000.0
-   },
-   {
-    "client": "NATIONAL ASSOCIATION OF BROADCASTERS",
-    "registrant": "NATIONAL ASSOCIATION OF BROADCASTERS",
-    "period": "2026 Q2",
-    "filing_uuid": "c14e1105-ef81-4e2d-b873-586e4b56ea23",
-    "url": "https://lda.gov/filings/public/filing/c14e1105-ef81-4e2d-b873-586e4b56ea23/print/",
-    "amount": 2620000.0
    },
    {
     "client": "OPERA AMERICA",
@@ -90723,14 +90101,6 @@
     "amount": 45000.0
    },
    {
-    "client": "GOOGLE CLIENT SERVICES LLC",
-    "registrant": "GOOGLE CLIENT SERVICES LLC",
-    "period": "2026 Q1",
-    "filing_uuid": "534610dc-d423-47a6-819e-26409b01ea6c",
-    "url": "https://lda.gov/filings/public/filing/534610dc-d423-47a6-819e-26409b01ea6c/print/",
-    "amount": 2860000.0
-   },
-   {
     "client": "INDEPENDENT FILM & TELEVISION ALLIANCE",
     "registrant": "COGENT STRATEGIES LLC",
     "period": "2026 Q1",
@@ -90753,14 +90123,6 @@
     "filing_uuid": "86f1371d-a6b4-4a33-a1ba-b56cb3944edf",
     "url": "https://lda.gov/filings/public/filing/86f1371d-a6b4-4a33-a1ba-b56cb3944edf/print/",
     "amount": 30000.0
-   },
-   {
-    "client": "NATIONAL ASSOCIATION OF BROADCASTERS",
-    "registrant": "NATIONAL ASSOCIATION OF BROADCASTERS",
-    "period": "2026 Q1",
-    "filing_uuid": "3f0a10df-65f0-4518-b52e-8b7b4a25d1cd",
-    "url": "https://lda.gov/filings/public/filing/3f0a10df-65f0-4518-b52e-8b7b4a25d1cd/print/",
-    "amount": 2910000.0
    },
    {
     "client": "OPERA AMERICA",
@@ -91035,14 +90397,6 @@
     "amount": 45000.0
    },
    {
-    "client": "GOOGLE CLIENT SERVICES LLC",
-    "registrant": "GOOGLE CLIENT SERVICES LLC",
-    "period": "2025 Q4",
-    "filing_uuid": "25432e67-591b-4e9f-85ae-4437532f7e7e",
-    "url": "https://lda.gov/filings/public/filing/25432e67-591b-4e9f-85ae-4437532f7e7e/print/",
-    "amount": 3350000.0
-   },
-   {
     "client": "INDEPENDENT FILM & TELEVISION ALLIANCE",
     "registrant": "COGENT STRATEGIES LLC",
     "period": "2025 Q4",
@@ -91193,6 +90547,54 @@
     "filing_uuid": "fed1c5df-ac24-4221-a5e8-42b58e11c133",
     "url": "https://lda.gov/filings/public/filing/fed1c5df-ac24-4221-a5e8-42b58e11c133/print/",
     "amount": 10000.0
+   },
+   {
+    "client": "AMERICAN ASSOCIATION FOR JUSTICE",
+    "registrant": "AMERICAN ASSOCIATION FOR JUSTICE",
+    "period": "2025 Q3",
+    "filing_uuid": "c331cf4f-c06e-441e-8c1e-0b115ea51ee7",
+    "url": "https://lda.gov/filings/public/filing/c331cf4f-c06e-441e-8c1e-0b115ea51ee7/print/",
+    "amount": 1360000.0
+   },
+   {
+    "client": "AMERICAN ASSOCIATION OF INDEPENDENT MUSIC",
+    "registrant": "NVG, LLC",
+    "period": "2025 Q3",
+    "filing_uuid": "37d3c0dc-b70f-4f21-abf9-bf47983584a3",
+    "url": "https://lda.gov/filings/public/filing/37d3c0dc-b70f-4f21-abf9-bf47983584a3/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "AMERICAN BAR ASSOCIATION",
+    "registrant": "CHRIS KATOPIS",
+    "period": "2025 Q3",
+    "filing_uuid": "3a995d31-d5e5-49bf-8e5e-8767a39be7fe",
+    "url": "https://lda.gov/filings/public/filing/3a995d31-d5e5-49bf-8e5e-8767a39be7fe/print/",
+    "amount": 33750.0
+   },
+   {
+    "client": "BRIA ARTIFICIAL INTELLIGENCE INC.",
+    "registrant": "RADIUS ADVOCACY, LLC",
+    "period": "2025 Q3",
+    "filing_uuid": "a8f338a6-0a61-451a-b80e-a25b40c7f8a7",
+    "url": "https://lda.gov/filings/public/filing/a8f338a6-0a61-451a-b80e-a25b40c7f8a7/print/",
+    "amount": 40000.0
+   },
+   {
+    "client": "BROADCAST MUSIC, INC.",
+    "registrant": "BROADCAST MUSIC, INC.",
+    "period": "2025 Q3",
+    "filing_uuid": "81074214-90b6-4c84-9f10-ff28ebed3c12",
+    "url": "https://lda.gov/filings/public/filing/81074214-90b6-4c84-9f10-ff28ebed3c12/print/",
+    "amount": 70000.0
+   },
+   {
+    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
+    "period": "2025 Q3",
+    "filing_uuid": "4c04ee95-5e4b-43e5-9a78-41a2504de0f6",
+    "url": "https://lda.gov/filings/public/filing/4c04ee95-5e4b-43e5-9a78-41a2504de0f6/print/",
+    "amount": 13650000.0
    }
   ],
   "us-119-hr-3086": [
@@ -91537,14 +90939,6 @@
     "filing_uuid": "5e4102f8-825b-4512-b8c1-486b1c6cc142",
     "url": "https://lda.gov/filings/public/filing/5e4102f8-825b-4512-b8c1-486b1c6cc142/print/",
     "amount": 50000.0
-   },
-   {
-    "client": "AMAZON.COM SERVICES LLC",
-    "registrant": "AMAZON.COM SERVICES LLC",
-    "period": "2025 Q2",
-    "filing_uuid": "78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f",
-    "url": "https://lda.gov/filings/public/filing/78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f/print/",
-    "amount": 4460000.0
    },
    {
     "client": "BAE SYSTEMS, INC.",
@@ -93787,14 +93181,6 @@
     "filing_uuid": "7e010a24-3485-4d36-878d-1070705030b8",
     "url": "https://lda.gov/filings/public/filing/7e010a24-3485-4d36-878d-1070705030b8/print/",
     "amount": 435663.0
-   },
-   {
-    "client": "NATIONAL TAXPAYERS UNION",
-    "registrant": "NATIONAL TAXPAYERS UNION",
-    "period": "2025 Q2",
-    "filing_uuid": "a7afdce7-7ca6-4f71-9864-1adc10c62061",
-    "url": "https://lda.gov/filings/public/filing/a7afdce7-7ca6-4f71-9864-1adc10c62061/print/",
-    "amount": 30000.0
    },
    {
     "client": "SOFAR OCEAN TECHNOLOGIES",
@@ -99073,22 +98459,6 @@
     "filing_uuid": "a4825224-cf09-4357-8feb-727708c2811a",
     "url": "https://lda.gov/filings/public/filing/a4825224-cf09-4357-8feb-727708c2811a/print/",
     "amount": 840000.0
-   },
-   {
-    "client": "NATIONAL CORN GROWERS ASSN",
-    "registrant": "NATIONAL CORN GROWERS ASSN",
-    "period": "2025 Q2",
-    "filing_uuid": "dacf6ec1-69c1-493f-ad72-3934bcc1e5bd",
-    "url": "https://lda.gov/filings/public/filing/dacf6ec1-69c1-493f-ad72-3934bcc1e5bd/print/",
-    "amount": 170000.0
-   },
-   {
-    "client": "NATIONAL CORN GROWERS ASSN",
-    "registrant": "NATIONAL CORN GROWERS ASSN",
-    "period": "2025 Q1",
-    "filing_uuid": "ae0b2c4c-52de-4e1c-8f35-72d7291db28d",
-    "url": "https://lda.gov/filings/public/filing/ae0b2c4c-52de-4e1c-8f35-72d7291db28d/print/",
-    "amount": 190000.0
    }
   ],
   "us-119-hr-5166": [
@@ -108525,14 +107895,6 @@
   ],
   "us-119-hr-7786": [
    {
-    "client": "AMERICAN PUBLIC POWER ASSOCIATION",
-    "registrant": "AMERICAN PUBLIC POWER ASSOCIATION",
-    "period": "2026 Q3",
-    "filing_uuid": "80c66835-e1f8-43ec-a3e7-45ce9f664647",
-    "url": "https://lda.gov/filings/public/filing/80c66835-e1f8-43ec-a3e7-45ce9f664647/print/",
-    "amount": 290000.0
-   },
-   {
     "client": "MICROSOFT CORPORATION",
     "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
     "period": "2026 Q3",
@@ -108547,14 +107909,6 @@
     "filing_uuid": "e764845a-1601-496b-88f4-0606ff8b5298",
     "url": "https://lda.gov/filings/public/filing/e764845a-1601-496b-88f4-0606ff8b5298/print/",
     "amount": 90000.0
-   },
-   {
-    "client": "AMERICAN PUBLIC POWER ASSOCIATION",
-    "registrant": "AMERICAN PUBLIC POWER ASSOCIATION",
-    "period": "2026 Q2",
-    "filing_uuid": "49ca5240-954a-41db-bae0-3fd4d8cb3c63",
-    "url": "https://lda.gov/filings/public/filing/49ca5240-954a-41db-bae0-3fd4d8cb3c63/print/",
-    "amount": 310000.0
    },
    {
     "client": "MICROSOFT CORPORATION",
@@ -108579,14 +107933,6 @@
     "filing_uuid": "5e947cad-7bb7-4291-bb48-85856b0c8c27",
     "url": "https://lda.gov/filings/public/filing/5e947cad-7bb7-4291-bb48-85856b0c8c27/print/",
     "amount": 3830000.0
-   },
-   {
-    "client": "AMERICAN PUBLIC POWER ASSOCIATION",
-    "registrant": "AMERICAN PUBLIC POWER ASSOCIATION",
-    "period": "2026 Q1",
-    "filing_uuid": "4f2e15ca-0dc1-407e-836e-302c32903359",
-    "url": "https://lda.gov/filings/public/filing/4f2e15ca-0dc1-407e-836e-302c32903359/print/",
-    "amount": 300000.0
    },
    {
     "client": "MICROSOFT CORPORATION",
@@ -115931,14 +115277,6 @@
     "filing_uuid": "7e010a24-3485-4d36-878d-1070705030b8",
     "url": "https://lda.gov/filings/public/filing/7e010a24-3485-4d36-878d-1070705030b8/print/",
     "amount": 435663.0
-   },
-   {
-    "client": "T1INTERNATIONAL USA",
-    "registrant": "T1INTERNATIONAL USA",
-    "period": "2025 Q1",
-    "filing_uuid": "92b65e33-4aa9-441c-be76-12467ae25778",
-    "url": "https://lda.gov/filings/public/filing/92b65e33-4aa9-441c-be76-12467ae25778/print/",
-    "amount": null
    }
   ],
   "us-119-s-1290": [
@@ -116199,14 +115537,6 @@
     "filing_uuid": "d59aaef4-ef42-4809-a12a-36d882a4d2ea",
     "url": "https://lda.gov/filings/public/filing/d59aaef4-ef42-4809-a12a-36d882a4d2ea/print/",
     "amount": 45000.0
-   },
-   {
-    "client": "GOOGLE CLIENT SERVICES LLC",
-    "registrant": "GOOGLE CLIENT SERVICES LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "08837d92-519d-4607-b01a-9186702f755c",
-    "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/",
-    "amount": 3230000.0
    },
    {
     "client": "INTERNATIONAL TRADEMARK ASSOCIATION",
@@ -116583,14 +115913,6 @@
     "filing_uuid": "4e6f2d55-b300-450f-bba8-e7474fdb39b0",
     "url": "https://lda.gov/filings/public/filing/4e6f2d55-b300-450f-bba8-e7474fdb39b0/print/",
     "amount": 45000.0
-   },
-   {
-    "client": "GOOGLE CLIENT SERVICES LLC",
-    "registrant": "GOOGLE CLIENT SERVICES LLC",
-    "period": "2026 Q2",
-    "filing_uuid": "0676fd59-1d30-4323-aad2-83e03d2ff407",
-    "url": "https://lda.gov/filings/public/filing/0676fd59-1d30-4323-aad2-83e03d2ff407/print/",
-    "amount": 3570000.0
    },
    {
     "client": "INDEPENDENT FILM & TELEVISION ALLIANCE",
@@ -116977,14 +116299,6 @@
     "amount": 45000.0
    },
    {
-    "client": "GOOGLE CLIENT SERVICES LLC",
-    "registrant": "GOOGLE CLIENT SERVICES LLC",
-    "period": "2026 Q1",
-    "filing_uuid": "534610dc-d423-47a6-819e-26409b01ea6c",
-    "url": "https://lda.gov/filings/public/filing/534610dc-d423-47a6-819e-26409b01ea6c/print/",
-    "amount": 2860000.0
-   },
-   {
     "client": "INDEPENDENT FILM & TELEVISION ALLIANCE",
     "registrant": "COGENT STRATEGIES LLC",
     "period": "2026 Q1",
@@ -117215,6 +116529,30 @@
     "filing_uuid": "30d5029e-9413-413a-93f8-4db5252cf69d",
     "url": "https://lda.gov/filings/public/filing/30d5029e-9413-413a-93f8-4db5252cf69d/print/",
     "amount": 1770000.0
+   },
+   {
+    "client": "AMERICAN ASSOCIATION OF INDEPENDENT MUSIC",
+    "registrant": "NVG, LLC",
+    "period": "2025 Q4",
+    "filing_uuid": "0540cefc-abee-4c41-ac2a-6ed73a3a191c",
+    "url": "https://lda.gov/filings/public/filing/0540cefc-abee-4c41-ac2a-6ed73a3a191c/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "AMERICAN BAR ASSOCIATION",
+    "registrant": "CHRIS KATOPIS",
+    "period": "2025 Q4",
+    "filing_uuid": "316a6519-1409-4738-813f-e26f259b2ffa",
+    "url": "https://lda.gov/filings/public/filing/316a6519-1409-4738-813f-e26f259b2ffa/print/",
+    "amount": 34875.0
+   },
+   {
+    "client": "AMERICAN INTELLECTUAL PROPERTY LAW ASSOCIATION (AIPLA)",
+    "registrant": "AMERICAN INTELLECTUAL PROPERTY LAW ASSOCIATION (AIPLA)",
+    "period": "2025 Q4",
+    "filing_uuid": "e552b3de-a434-4115-a3e4-e581fab8902c",
+    "url": "https://lda.gov/filings/public/filing/e552b3de-a434-4115-a3e4-e581fab8902c/print/",
+    "amount": 10000.0
    }
   ],
   "us-119-s-1378": [
@@ -119117,14 +118455,6 @@
     "filing_uuid": "959b0fd4-3638-44f5-a405-d848296ad720",
     "url": "https://lda.gov/filings/public/filing/959b0fd4-3638-44f5-a405-d848296ad720/print/",
     "amount": 70000.0
-   },
-   {
-    "client": "AMAZON.COM SERVICES LLC",
-    "registrant": "AMAZON.COM SERVICES LLC",
-    "period": "2025 Q2",
-    "filing_uuid": "78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f",
-    "url": "https://lda.gov/filings/public/filing/78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f/print/",
-    "amount": 4460000.0
    },
    {
     "client": "ECONOMIC SECURITY PROJECT ACTION, INC. AND ITS AFFILIATES",
@@ -121973,28 +121303,12 @@
     "amount": 5030000.0
    },
    {
-    "client": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
-    "registrant": "NATIONAL MULTIFAMILY HOUSING COUNCIL, INC.",
-    "period": "2025 Q2",
-    "filing_uuid": "05e8b618-a2b6-4c40-8fc7-e911fbae1183",
-    "url": "https://lda.gov/filings/public/filing/05e8b618-a2b6-4c40-8fc7-e911fbae1183/print/",
-    "amount": 2720000.0
-   },
-   {
     "client": "AMERICAN MEDICAL ASSOCIATION",
     "registrant": "AMERICAN MEDICAL ASSOCIATION",
     "period": "2025 Q1",
     "filing_uuid": "0fcc85c0-4c5c-450c-9709-988b02544a2b",
     "url": "https://lda.gov/filings/public/filing/0fcc85c0-4c5c-450c-9709-988b02544a2b/print/",
     "amount": 8000000.0
-   },
-   {
-    "client": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
-    "registrant": "NATIONAL MULTIFAMILY HOUSING COUNCIL, INC.",
-    "period": "2025 Q1",
-    "filing_uuid": "f1b0dad4-b4e9-4d5f-a6fe-dac90c0649f0",
-    "url": "https://lda.gov/filings/public/filing/f1b0dad4-b4e9-4d5f-a6fe-dac90c0649f0/print/",
-    "amount": 1820000.0
    }
   ],
   "us-119-s-2342": [
@@ -124265,22 +123579,6 @@
   ],
   "us-119-s-2714": [
    {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "UPTOWN STRATEGIES INC. (FKA UPTOWN SOLUTIONS LLC)",
-    "period": "2026 Q3",
-    "filing_uuid": "be936ef6-0961-440a-ae91-dba20687b67f",
-    "url": "https://lda.gov/filings/public/filing/be936ef6-0961-440a-ae91-dba20687b67f/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "ALLEGIANCE STRATEGIES, LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "c3c85631-d04b-4aff-be88-b6cb9451cae1",
-    "url": "https://lda.gov/filings/public/filing/c3c85631-d04b-4aff-be88-b6cb9451cae1/print/",
-    "amount": 30000.0
-   },
-   {
     "client": "AT&T SERVICES INC AND ITS AFFILIATES",
     "registrant": "AT&T SERVICES, INC. AND ITS AFFILIATES",
     "period": "2026 Q3",
@@ -124311,22 +123609,6 @@
     "filing_uuid": "08837d92-519d-4607-b01a-9186702f755c",
     "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/",
     "amount": 3230000.0
-   },
-   {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "UPTOWN STRATEGIES INC. (FKA UPTOWN SOLUTIONS LLC)",
-    "period": "2026 Q2",
-    "filing_uuid": "9e120cd1-3f3f-49b7-90e4-54710ce912f9",
-    "url": "https://lda.gov/filings/public/filing/9e120cd1-3f3f-49b7-90e4-54710ce912f9/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "ALLEGIANCE STRATEGIES, LLC",
-    "period": "2026 Q2",
-    "filing_uuid": "f0f851b0-7e4e-4e1a-9405-fa81b95b037c",
-    "url": "https://lda.gov/filings/public/filing/f0f851b0-7e4e-4e1a-9405-fa81b95b037c/print/",
-    "amount": 30000.0
    },
    {
     "client": "AT&T SERVICES INC AND ITS AFFILIATES",
@@ -124361,22 +123643,6 @@
     "amount": 3570000.0
    },
    {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "ALLEGIANCE STRATEGIES, LLC",
-    "period": "2026 Q1",
-    "filing_uuid": "671082a0-5c40-4c78-8006-6531d6f495aa",
-    "url": "https://lda.gov/filings/public/filing/671082a0-5c40-4c78-8006-6531d6f495aa/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "UPTOWN STRATEGIES INC. (FKA UPTOWN SOLUTIONS LLC)",
-    "period": "2026 Q1",
-    "filing_uuid": "80af8a52-babd-42c7-a339-03d7f833ecd0",
-    "url": "https://lda.gov/filings/public/filing/80af8a52-babd-42c7-a339-03d7f833ecd0/print/",
-    "amount": 30000.0
-   },
-   {
     "client": "AT&T SERVICES INC AND ITS AFFILIATES",
     "registrant": "AT&T SERVICES, INC. AND ITS AFFILIATES",
     "period": "2026 Q1",
@@ -124409,22 +123675,6 @@
     "amount": 2860000.0
    },
    {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "ALLEGIANCE STRATEGIES, LLC",
-    "period": "2025 Q4",
-    "filing_uuid": "c03b4b0f-a5bd-4133-8549-e828e811a3d9",
-    "url": "https://lda.gov/filings/public/filing/c03b4b0f-a5bd-4133-8549-e828e811a3d9/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "UPTOWN STRATEGIES INC. (FKA UPTOWN SOLUTIONS LLC)",
-    "period": "2025 Q4",
-    "filing_uuid": "dd7c6454-3e8a-48f0-affd-87ca6df538d0",
-    "url": "https://lda.gov/filings/public/filing/dd7c6454-3e8a-48f0-affd-87ca6df538d0/print/",
-    "amount": 30000.0
-   },
-   {
     "client": "AT&T SERVICES INC AND ITS AFFILIATES",
     "registrant": "MERCURY STRATEGIES, LLC",
     "period": "2025 Q4",
@@ -124455,22 +123705,6 @@
     "filing_uuid": "25432e67-591b-4e9f-85ae-4437532f7e7e",
     "url": "https://lda.gov/filings/public/filing/25432e67-591b-4e9f-85ae-4437532f7e7e/print/",
     "amount": 3350000.0
-   },
-   {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "UPTOWN STRATEGIES INC. (FKA UPTOWN SOLUTIONS LLC)",
-    "period": "2025 Q3",
-    "filing_uuid": "13f7137b-92f6-4a3d-9ed7-9b2e83a73a16",
-    "url": "https://lda.gov/filings/public/filing/13f7137b-92f6-4a3d-9ed7-9b2e83a73a16/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "ALLEGIANCE STRATEGIES, LLC",
-    "period": "2025 Q3",
-    "filing_uuid": "cb6ba0b6-4f60-49dc-a5d5-e32634efa39e",
-    "url": "https://lda.gov/filings/public/filing/cb6ba0b6-4f60-49dc-a5d5-e32634efa39e/print/",
-    "amount": 30000.0
    },
    {
     "client": "AT&T SERVICES INC AND ITS AFFILIATES",
@@ -127371,14 +126605,6 @@
     "amount": 240000.0
    },
    {
-    "client": "AMERICANS FOR THE ARTS",
-    "registrant": "AMERICANS FOR THE ARTS",
-    "period": "2026 Q2",
-    "filing_uuid": "be2c4976-14e4-4aef-ae79-e3f434da68b7",
-    "url": "https://lda.gov/filings/public/filing/be2c4976-14e4-4aef-ae79-e3f434da68b7/print/",
-    "amount": 22599.0
-   },
-   {
     "client": "APPTRONIK INC.",
     "registrant": "APPTRONIK INC.",
     "period": "2026 Q2",
@@ -127403,14 +126629,6 @@
     "amount": 270000.0
    },
    {
-    "client": "AMERICANS FOR THE ARTS",
-    "registrant": "AMERICANS FOR THE ARTS",
-    "period": "2026 Q1",
-    "filing_uuid": "2c84620c-4a9d-4c78-a729-62efd57a6055",
-    "url": "https://lda.gov/filings/public/filing/2c84620c-4a9d-4c78-a729-62efd57a6055/print/",
-    "amount": 16412.0
-   },
-   {
     "client": "ASSOCIATION FOR UNCREWED VEHICLE SYSTEMS INTERNATIONAL",
     "registrant": "ASSOCIATION FOR UNCREWED VEHICLE SYSTEMS INTERNATIONAL",
     "period": "2026 Q1",
@@ -127425,14 +126643,6 @@
     "filing_uuid": "b2108922-8f4a-4980-b01a-bfd2825e680a",
     "url": "https://lda.gov/filings/public/filing/b2108922-8f4a-4980-b01a-bfd2825e680a/print/",
     "amount": 240000.0
-   },
-   {
-    "client": "AMERICANS FOR THE ARTS",
-    "registrant": "AMERICANS FOR THE ARTS",
-    "period": "2025 Q4",
-    "filing_uuid": "2746d770-94f3-40d6-9371-8e534ba0acdd",
-    "url": "https://lda.gov/filings/public/filing/2746d770-94f3-40d6-9371-8e534ba0acdd/print/",
-    "amount": 11446.77
    }
   ],
   "us-119-s-3308": [
@@ -138331,15 +137541,6 @@
    "filing_uuid": "9a9cd742-e8b2-436a-bfcb-83cdfbadd4cd",
    "url": "https://lda.gov/filings/public/filing/9a9cd742-e8b2-436a-bfcb-83cdfbadd4cd/print/",
    "amount": 420000.0,
-   "snippet": "following: S.3682, The Power for the People Act H.R.8488, The AI Data Center Site Selection Transparency Act Housing for Homeless Students Act, Entirety S.788, HOPE for Homeownership Act H.R.2038/S.93"
-  },
-  {
-   "client": "AMERICAN FEDERATION OF TEACHERS",
-   "registrant": "AMERICAN FEDERATION OF TEACHERS",
-   "period": "2026 Q3",
-   "filing_uuid": "9a9cd742-e8b2-436a-bfcb-83cdfbadd4cd",
-   "url": "https://lda.gov/filings/public/filing/9a9cd742-e8b2-436a-bfcb-83cdfbadd4cd/print/",
-   "amount": 420000.0,
    "snippet": "legislation H.R.7937/S.4083, Working Americans Tax Cut Act, Entirety Artificial Intelligence, Taxation DRAFTs Artificial Intelligence Tax and Worker Protection Act H.R.10357, Digital Asset Tax Certain"
   },
   {
@@ -138593,15 +137794,6 @@
    "url": "https://lda.gov/filings/public/filing/3d177c3c-e662-45ac-aa45-034758ff384f/print/",
    "amount": 210000.0,
    "snippet": "for Hospital Patient Safety and Quality Act Issues surrounding artificial intelligence and nursing workforce/practice Dr. Lorna Breen Health Care Provider Protection Act funding (H.R. 10056/S. 5319) N"
-  },
-  {
-   "client": "AMERICAN PETROLEUM INSTITUTE",
-   "registrant": "AMERICAN PETROLEUM INSTITUTE",
-   "period": "2026 Q3",
-   "filing_uuid": "35c1e8ac-d665-4da5-a200-7f3f47f206e1",
-   "url": "https://lda.gov/filings/public/filing/35c1e8ac-d665-4da5-a200-7f3f47f206e1/print/",
-   "amount": 2180000.0,
-   "snippet": "HR 5301 PIPES Act of 2025; HR 6529 Protecting Families from AI Data Center Energy Costs Act; HR 6633 High-Capacity Grid Act; HR 7831 License to Drill Act; HR 8330 Stop Climate Shakedowns Act of 2026;"
   },
   {
    "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
@@ -139502,15 +138694,6 @@
    "url": "https://lda.gov/filings/public/filing/bef887ad-7da1-4556-a81c-249ffbb2f069/print/",
    "amount": 50000.0,
    "snippet": "FAA issues Aviation safety Technology and AI in the aviation industry"
-  },
-  {
-   "client": "BEAR SVTP DEVELOPMENT LLC",
-   "registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
-   "period": "2026 Q3",
-   "filing_uuid": "c380137c-7e7e-44cd-abf7-000382fcc6b1",
-   "url": "https://lda.gov/filings/public/filing/c380137c-7e7e-44cd-abf7-000382fcc6b1/print/",
-   "amount": 80000.0,
-   "snippet": "Land development with respect to AI Data Centers and federal regulation"
   },
   {
    "client": "BIGBEAR.AI (FORMERLY ASK SAGE)",
@@ -140834,15 +140017,6 @@
    "url": "https://lda.gov/filings/public/filing/32cd26d1-1fc7-4901-bb9f-266a1193a7d5/print/",
    "amount": 30000.0,
    "snippet": "21 the One Big Beautiful Bill, issues related to Coast Guard. Facial recognition technology issues related to DHS HSI. Monitor issues associated with automated license plate readers (ALPR) and law enf"
-  },
-  {
-   "client": "CLECO POWER LLC",
-   "registrant": "K&L GATES, LLP",
-   "period": "2026 Q3",
-   "filing_uuid": "a8e53e45-bba6-49f7-b542-d40fc37c64e6",
-   "url": "https://lda.gov/filings/public/filing/a8e53e45-bba6-49f7-b542-d40fc37c64e6/print/",
-   "amount": 30000.0,
-   "snippet": "programs. Executive orders on energy dominance, baseload energy, AI data centers, rate payer protection pledge, and permitting reform."
   },
   {
    "client": "CLOUD SOFTWARE GROUP, INC.",
@@ -143173,15 +142347,6 @@
    "filing_uuid": "cfb0aa5c-5ffb-4c86-a17f-2ca91d967d39",
    "url": "https://lda.gov/filings/public/filing/cfb0aa5c-5ffb-4c86-a17f-2ca91d967d39/print/",
    "amount": 10000.0,
-   "snippet": "legislative offices on the massive domestic expansion of hyperscale artificial intelligence data centers. It highlighted concerns regarding how this rapid buildout strains local resources, drives up c"
-  },
-  {
-   "client": "FREE PRESS ACTION FUND",
-   "registrant": "FREE PRESS ACTION FUND",
-   "period": "2026 Q3",
-   "filing_uuid": "cfb0aa5c-5ffb-4c86-a17f-2ca91d967d39",
-   "url": "https://lda.gov/filings/public/filing/cfb0aa5c-5ffb-4c86-a17f-2ca91d967d39/print/",
-   "amount": 10000.0,
    "snippet": "reform ethics and governance rules S. 4774: Support Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026, to combat AI-driven election misinformation and protect voter registrat"
   },
   {
@@ -144661,15 +143826,6 @@
    "snippet": "enforcement issues. Customs and border patrol information sharing. Artificial intelligence issues, including digital replicas. H.R.2794/S.1367 - NO FAKES Act of 2025. H.R.4930/S.2677 - To expand the s"
   },
   {
-   "client": "INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "registrant": "INTERNATIONAL UNION OF OPERATING ENGINEERS",
-   "period": "2026 Q3",
-   "filing_uuid": "9f038786-4346-46b7-ad47-1b85fbb362d0",
-   "url": "https://lda.gov/filings/public/filing/9f038786-4346-46b7-ad47-1b85fbb362d0/print/",
-   "amount": 170000.0,
-   "snippet": "-- Lobbied against the Artificial Intelligence Data Center Moratorium Act (S.4214 and H.R. 9442)"
-  },
-  {
    "client": "INTERNET WORKS",
    "registrant": "INTERNET WORKS",
    "period": "2026 Q3",
@@ -145930,15 +145086,6 @@
    "snippet": "Educate policymakers on issues related to artificial intelligence."
   },
   {
-   "client": "META PLATFORMS INC (FORMERLY FACEBOOK INC & VARIOUS SUBSIDIARIES)",
-   "registrant": "STEWART STRATEGIES AND SOLUTIONS, LLC",
-   "period": "2026 Q3",
-   "filing_uuid": "96cb724c-30bb-4c15-83b3-b1021f7c67b1",
-   "url": "https://lda.gov/filings/public/filing/96cb724c-30bb-4c15-83b3-b1021f7c67b1/print/",
-   "amount": 60000.0,
-   "snippet": "-Privacy -Online advertising and platform transparency -Artificial Intelligence -Data Centers"
-  },
-  {
    "client": "META PLATFORMS INC (FORMERLY FACEBOOK INC AND VARIOUS SUBSIDIARIES)",
    "registrant": "OFF HILL STRATEGIES L.L.C.",
    "period": "2026 Q3",
@@ -146297,24 +145444,6 @@
    "url": "https://lda.gov/filings/public/filing/ed9c9b47-68bf-4b53-89a3-f602a250615d/print/",
    "amount": 70000.0,
    "snippet": "Workforce related issues H.R.8170, MATCH Act, Entirety Monitor Artificial Intelligence (AI), Workforce related issues"
-  },
-  {
-   "client": "MIG CIG LPE 01 JV LLC",
-   "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-   "period": "2026 Q3",
-   "filing_uuid": "35b7b160-798f-4ab5-81dc-897a76619ea0",
-   "url": "https://lda.gov/filings/public/filing/35b7b160-798f-4ab5-81dc-897a76619ea0/print/",
-   "amount": null,
-   "snippet": "Strategic advice re AI data center policy."
-  },
-  {
-   "client": "MIG LANCASTER HOLDINGS, LLC",
-   "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-   "period": "2026 Q3",
-   "filing_uuid": "e5f9a8e8-32e0-41d4-a523-3f5cfeed0fc0",
-   "url": "https://lda.gov/filings/public/filing/e5f9a8e8-32e0-41d4-a523-3f5cfeed0fc0/print/",
-   "amount": null,
-   "snippet": "Strategic advice re AI data center policy."
   },
   {
    "client": "MODEL EVALUATION AND THREAT RESEARCH, INC. (METR)",
@@ -146972,15 +146101,6 @@
    "url": "https://lda.gov/filings/public/filing/d4c6c5c6-b711-480e-854d-de4aed074129/print/",
    "amount": 30000.0,
    "snippet": "General Issues related to technology and artificial intelligence."
-  },
-  {
-   "client": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
-   "registrant": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
-   "period": "2026 Q3",
-   "filing_uuid": "bc514242-4837-4b90-ae72-2a3fed6a2ec9",
-   "url": "https://lda.gov/filings/public/filing/bc514242-4837-4b90-ae72-2a3fed6a2ec9/print/",
-   "amount": 1289734.0,
-   "snippet": "High-Capacity Grid Act - H.R. 6529: Protecting Families from AI Data Center Energy Costs Act - H.R. 9332: Load Forecasting Enhancement Act - H.R, 9339: Affordable Innovation for the Grid Act - H.R. 93"
   },
   {
    "client": "NATIONAL SHERIFF'S ASSOCIATION",
@@ -147712,15 +146832,6 @@
    "snippet": "FY26/FY27 legislative cycle initiatives associated with AI and data recording software technology"
   },
   {
-   "client": "ONSEMI (ON SEMICONDUCTOR CORPORATION)",
-   "registrant": "MAYER BROWN LLP",
-   "period": "2026 Q3",
-   "filing_uuid": "f0147a59-d2cf-4979-9480-4c1f73a7cba4",
-   "url": "https://lda.gov/filings/public/filing/f0147a59-d2cf-4979-9480-4c1f73a7cba4/print/",
-   "amount": 110000.0,
-   "snippet": "Monitor and outreach on issues related to energy consumption of AI data centers."
-  },
-  {
    "client": "OPEN AI",
    "registrant": "MERCURY PUBLIC AFFAIRS, LLC",
    "period": "2026 Q3",
@@ -147809,15 +146920,6 @@
    "url": "https://lda.gov/filings/public/filing/3a555569-0f6f-402e-8de0-141a0cbb3d56/print/",
    "amount": 15000.0,
    "snippet": "Artificial Intelligence in aviation, transportation/Federal Aviation Administration funding bill"
-  },
-  {
-   "client": "ORACLE",
-   "registrant": "RESOLUTION PUBLIC AFFAIRS, LLC",
-   "period": "2026 Q3",
-   "filing_uuid": "3f899f14-b56c-4489-a4b1-ffd26eafdd82",
-   "url": "https://lda.gov/filings/public/filing/3f899f14-b56c-4489-a4b1-ffd26eafdd82/print/",
-   "amount": 80000.0,
-   "snippet": "AI data centers, generally"
   },
   {
    "client": "ORACLE AMERICA, INC.",
@@ -150680,15 +149782,6 @@
    "url": "https://lda.gov/filings/public/filing/08028148-9626-4084-81b4-67e36b6a4bb3/print/",
    "amount": 50000.0,
    "snippet": "discussions around Medicare and Medicaid. Long term care issues. AI in healthcare. Data privacy and security."
-  },
-  {
-   "client": "SUPERMICRO",
-   "registrant": "BALLARD PARTNERS",
-   "period": "2026 Q3",
-   "filing_uuid": "c6a62989-1863-4131-86ed-6bc320526b1b",
-   "url": "https://lda.gov/filings/public/filing/c6a62989-1863-4131-86ed-6bc320526b1b/print/",
-   "amount": 300000.0,
-   "snippet": "Advocacy regarding AI data center infrastructure policy; export control regulations affecting advanced computing hardware; & and federal initiatives to promote domestic investment in American semicond"
   },
   {
    "client": "SUTTER HEALTH",
@@ -154504,15 +153597,6 @@
    "filing_uuid": "2671c81b-6bd7-45be-ab6b-0e91e943e629",
    "url": "https://lda.gov/filings/public/filing/2671c81b-6bd7-45be-ab6b-0e91e943e629/print/",
    "amount": 410000.0,
-   "snippet": "S.3682, The Power for the People Act H.R.8488, The AI Data Center Site Selection Transparency Act Monitor the following: Housing for Homeless Students Act, Entirety S.788, HOPE for Homeownership Act H"
-  },
-  {
-   "client": "AMERICAN FEDERATION OF TEACHERS",
-   "registrant": "AMERICAN FEDERATION OF TEACHERS",
-   "period": "2026 Q2",
-   "filing_uuid": "2671c81b-6bd7-45be-ab6b-0e91e943e629",
-   "url": "https://lda.gov/filings/public/filing/2671c81b-6bd7-45be-ab6b-0e91e943e629/print/",
-   "amount": 410000.0,
    "snippet": "H.R.1054, Educators Tax Deduction Modernization Act, Entirety Artificial Intelligence, Taxation DRAFTs Monitor the following: Capital gains and estate tax related issues Medicare and Social Security F"
   },
   {
@@ -154721,15 +153805,6 @@
    "url": "https://lda.gov/filings/public/filing/dbdde1bb-13e3-44a8-a13a-54754336ce9e/print/",
    "amount": 270000.0,
    "snippet": "for Hospital Patient Safety and Quality Act Issues surrounding artificial intelligence and nursing workforce/practice"
-  },
-  {
-   "client": "AMERICAN PETROLEUM INSTITUTE",
-   "registrant": "AMERICAN PETROLEUM INSTITUTE",
-   "period": "2026 Q2",
-   "filing_uuid": "c7026a86-44fd-4412-9f7e-7de9162a6e4c",
-   "url": "https://lda.gov/filings/public/filing/c7026a86-44fd-4412-9f7e-7de9162a6e4c/print/",
-   "amount": 2780000.0,
-   "snippet": "Allocation of Interstate Rates Act; HR 6529 Protecting Families from AI Data Center Energy Costs Act; HR 6633 High-Capacity Grid Act; HR 7831 License to Drill Act; HR 8330 Stop Climate Shakedowns Act"
   },
   {
    "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
@@ -155585,15 +154660,6 @@
    "url": "https://lda.gov/filings/public/filing/5c319442-fbbc-40b1-a738-bd4cdfe78756/print/",
    "amount": 50000.0,
    "snippet": "FAA issues Aviation safety Technology and AI in the aviation industry"
-  },
-  {
-   "client": "BEAR SVTP DEVELOPMENT LLC",
-   "registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
-   "period": "2026 Q2",
-   "filing_uuid": "6bda8f37-0910-4ef9-971e-27d35ed9de01",
-   "url": "https://lda.gov/filings/public/filing/6bda8f37-0910-4ef9-971e-27d35ed9de01/print/",
-   "amount": 80000.0,
-   "snippet": "Land development with respect to AI Data Centers and federal regulation"
   },
   {
    "client": "BIGBEAR.AI (FORMERLY ASK SAGE)",
@@ -156863,15 +155929,6 @@
    "url": "https://lda.gov/filings/public/filing/4328e324-ef1b-4d65-87c1-0a7befcdeb09/print/",
    "amount": 30000.0,
    "snippet": "21 the One Big Beautiful Bill, issues related to Coast Guard. Facial recognition technology issues related to DHS HSI. Facial recognition technology funding issues in S.2 , the Secure America Act, P.L"
-  },
-  {
-   "client": "CLECO POWER LLC",
-   "registrant": "K&L GATES, LLP",
-   "period": "2026 Q2",
-   "filing_uuid": "e801a693-516c-448c-bb92-cc13eb0d17ba",
-   "url": "https://lda.gov/filings/public/filing/e801a693-516c-448c-bb92-cc13eb0d17ba/print/",
-   "amount": 30000.0,
-   "snippet": "programs. Executive orders on energy dominance, baseload energy, AI data centers, and permitting reform."
   },
   {
    "client": "CLOUD SOFTWARE GROUP",
@@ -161095,15 +160152,6 @@
    "snippet": "Consideration of technology policy, inlcuding AI, facial recognition, privacy and data use Oversight of AI Procurement Support civil rights protections in data privacy legislation Support H.R. 7826; H"
   },
   {
-   "client": "LEAGUE OF CONSERVATION VOTERS",
-   "registrant": "LEAGUE OF CONSERVATION VOTERS",
-   "period": "2026 Q2",
-   "filing_uuid": "969ab3f3-e91d-4aa6-ad79-fa233d7a0bef",
-   "url": "https://lda.gov/filings/public/filing/969ab3f3-e91d-4aa6-ad79-fa233d7a0bef/print/",
-   "amount": 230000.0,
-   "snippet": "Supported H.R.7977, the Energy Bills Relief Act. Supported H.R.8488, AI Data Center Site Selection Transparency Act. Supported H.R.8568, the Lowering Utility Bills Act. Supported S.4735, the Protectin"
-  },
-  {
    "client": "LEGO SYSTEMS INC",
    "registrant": "BOSE PUBLIC AFFAIRS GROUP",
    "period": "2026 Q2",
@@ -161111,15 +160159,6 @@
    "url": "https://lda.gov/filings/public/filing/9b40963f-adcb-4381-b6e3-ff3277882398/print/",
    "amount": 5000.0,
    "snippet": "federal STEM education and AI literacy programs"
-  },
-  {
-   "client": "LEHIGH UNIVERSITY",
-   "registrant": "LEHIGH UNIVERSITY",
-   "period": "2026 Q2",
-   "filing_uuid": "f2fb3dfb-c32d-4fd6-9a57-ec4733b05e97",
-   "url": "https://lda.gov/filings/public/filing/f2fb3dfb-c32d-4fd6-9a57-ec4733b05e97/print/",
-   "amount": 20000.0,
-   "snippet": "- Army. FY27 Congressional Community Project Funding (CPF); AI Data Center Innovation Testbed (NIST-STRS/CJS Appropriations). Fiscal Year 2027 U.S. Federal Budget; National Science Foundation; Discuss"
   },
   {
    "client": "LEIDOS INC",
@@ -161779,15 +160818,6 @@
    "snippet": "Issues related to artificial intelligence."
   },
   {
-   "client": "META PLATFORMS INC (FORMERLY FACEBOOK INC & VARIOUS SUBSIDIARIES)",
-   "registrant": "STEWART STRATEGIES AND SOLUTIONS, LLC",
-   "period": "2026 Q2",
-   "filing_uuid": "5b29371f-252a-4d72-a320-631a5e1e8bd5",
-   "url": "https://lda.gov/filings/public/filing/5b29371f-252a-4d72-a320-631a5e1e8bd5/print/",
-   "amount": 60000.0,
-   "snippet": "-Online advertising and platform transparency -Cybersecurity -Artificial Intelligence -Data Centers -H.R.3149 - App Store Accountability Act"
-  },
-  {
    "client": "META PLATFORMS INC (FORMERLY FACEBOOK INC AND VARIOUS SUBSIDIARIES)",
    "registrant": "OFF HILL STRATEGIES L.L.C.",
    "period": "2026 Q2",
@@ -162119,24 +161149,6 @@
    "url": "https://lda.gov/filings/public/filing/fd01eda1-172c-48c7-ab2c-aee722fc2676/print/",
    "amount": 50000.0,
    "snippet": "Security, Bulk Data collection, Surveillance, ECPA, Lawful Access, AI"
-  },
-  {
-   "client": "MIG CIG LPE 01 JV LLC",
-   "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-   "period": "2026 Q2",
-   "filing_uuid": "ae1c4063-2928-4a91-8ec0-1d7a2e6d2112",
-   "url": "https://lda.gov/filings/public/filing/ae1c4063-2928-4a91-8ec0-1d7a2e6d2112/print/",
-   "amount": 10000.0,
-   "snippet": "Strategic advice re AI data center policy."
-  },
-  {
-   "client": "MIG LANCASTER HOLDINGS, LLC",
-   "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-   "period": "2026 Q2",
-   "filing_uuid": "22cfff88-78c8-4ff6-83f1-142bfc8eadd1",
-   "url": "https://lda.gov/filings/public/filing/22cfff88-78c8-4ff6-83f1-142bfc8eadd1/print/",
-   "amount": 10000.0,
-   "snippet": "Strategic advice re AI data center policy."
   },
   {
    "client": "MOODY'S CORPORATION",
@@ -162733,15 +161745,6 @@
    "snippet": "safeguards, parental control requirements, and rules for AI chatbots interacting with children, the duty of care provision was taken out of the bill, which is why we opposed it. Worked with the House"
   },
   {
-   "client": "NATIONAL PROPANE GAS ASSOCIATION",
-   "registrant": "THE SMITH-FREE GROUP, LLC",
-   "period": "2026 Q2",
-   "filing_uuid": "8a964925-d30b-4ffa-8e02-73fdeb21a118",
-   "url": "https://lda.gov/filings/public/filing/8a964925-d30b-4ffa-8e02-73fdeb21a118/print/",
-   "amount": 30000.0,
-   "snippet": "Discussions related to AI data centers"
-  },
-  {
    "client": "NATIONAL RETAIL FEDERATION",
    "registrant": "FEROX STRATEGIES",
    "period": "2026 Q2",
@@ -162767,15 +161770,6 @@
    "url": "https://lda.gov/filings/public/filing/229c9e31-578c-41b1-907a-baf8b9132bab/print/",
    "amount": 2246000.0,
    "snippet": "Issues related to artificial intelligence (AI) and cybersecurity."
-  },
-  {
-   "client": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
-   "registrant": "NATIONAL RURAL ELECTRIC COOPERATIVE ASSOCIATION (NRECA)",
-   "period": "2026 Q2",
-   "filing_uuid": "3fe06c2b-4c0c-44bd-865c-16734c501c43",
-   "url": "https://lda.gov/filings/public/filing/3fe06c2b-4c0c-44bd-865c-16734c501c43/print/",
-   "amount": 980000.0,
-   "snippet": "High-Capacity Grid Act - H.R. 6529: Protecting Families from AI Data Center Energy Costs Act - H.R. 9332: Load Forecasting Enhancement Act - H.R, 9339: Affordable Innovation for the Grid Act - H.R. 93"
   },
   {
    "client": "NATIONAL SHERIFF'S ASSOCIATION",
@@ -163397,15 +162391,6 @@
    "url": "https://lda.gov/filings/public/filing/1f2404e0-8f2c-4ab5-995f-bcf21f4704bf/print/",
    "amount": 34000.0,
    "snippet": "FY26/FY27 legislative cycle initiatives associated with AI and data recording software technology"
-  },
-  {
-   "client": "ONSEMI (ON SEMICONDUCTOR CORPORATION)",
-   "registrant": "MAYER BROWN LLP",
-   "period": "2026 Q2",
-   "filing_uuid": "f0d91a6c-ded1-402d-8a1b-9bb866af8852",
-   "url": "https://lda.gov/filings/public/filing/f0d91a6c-ded1-402d-8a1b-9bb866af8852/print/",
-   "amount": 110000.0,
-   "snippet": "Monitor and outreach on issues related to energy consumption of AI data centers."
   },
   {
    "client": "OPEN AI",
@@ -165802,15 +164787,6 @@
    "snippet": "Issues related to artificial intelligence, data centers, energy reliability, affordability, and security; permitting reform; nuclear energy; supply chain security; grid modernization and security, and"
   },
   {
-   "client": "SIEMENS ENERGY, INC.",
-   "registrant": "FIERCE GOVERNMENT RELATIONS",
-   "period": "2026 Q2",
-   "filing_uuid": "66857ff9-bec9-4a6d-b51d-5fd314916025",
-   "url": "https://lda.gov/filings/public/filing/66857ff9-bec9-4a6d-b51d-5fd314916025/print/",
-   "amount": 50000.0,
-   "snippet": "industry issues; Energy permitting reform; Energy supply chains; AI data center policy; US manufacturing."
-  },
-  {
    "client": "SIEMENS HEALTHINEERS",
    "registrant": "TIBER CREEK GROUP",
    "period": "2026 Q2",
@@ -166304,15 +165280,6 @@
    "url": "https://lda.gov/filings/public/filing/04822343-2826-4e94-b1f7-f5b5fe75a54b/print/",
    "amount": 50000.0,
    "snippet": "Issues related to online ticket sales and the ticketing industry; Artificial intelligence"
-  },
-  {
-   "client": "SUPERMICRO",
-   "registrant": "BALLARD PARTNERS",
-   "period": "2026 Q2",
-   "filing_uuid": "714a4e6d-2951-4783-a072-a2b7c3cc5a0c",
-   "url": "https://lda.gov/filings/public/filing/714a4e6d-2951-4783-a072-a2b7c3cc5a0c/print/",
-   "amount": 300000.0,
-   "snippet": "Advocacy regarding AI data center infrastructure policy; export control regulations affecting advanced computing hardware; & and federal initiatives to promote domestic investment in American semicond"
   },
   {
    "client": "SUTTER HEALTH",
@@ -170119,15 +169086,6 @@
    "filing_uuid": "a77cd267-5028-4b74-aeb5-b18e9139475d",
    "url": "https://lda.gov/filings/public/filing/a77cd267-5028-4b74-aeb5-b18e9139475d/print/",
    "amount": 490000.0,
-   "snippet": "H.R.6529, Protecting Families from AI Data Center Energy Costs Act S.3904, American Homeownership Act H.R.6124, End Rent Fixing Act H.R.6771, Housing Crisis Response Act Opposing a proposed rule from"
-  },
-  {
-   "client": "AMERICAN FEDERATION OF TEACHERS",
-   "registrant": "AMERICAN FEDERATION OF TEACHERS",
-   "period": "2026 Q1",
-   "filing_uuid": "a77cd267-5028-4b74-aeb5-b18e9139475d",
-   "url": "https://lda.gov/filings/public/filing/a77cd267-5028-4b74-aeb5-b18e9139475d/print/",
-   "amount": 490000.0,
    "snippet": "2.0), Entirety S.1748, Kids Online Safety Act (KOSA), Entirety Artificial Intelligence, Education, Healthcare and Workforce related issues S.278, Kids Off Social Media Act Monitor the following: Educa"
   },
   {
@@ -171065,15 +170023,6 @@
    "url": "https://lda.gov/filings/public/filing/81618a22-51d7-4790-9e0f-fb615ec6f365/print/",
    "amount": 50000.0,
    "snippet": "FAA issues Aviation safety Technology and AI in the aviation industry"
-  },
-  {
-   "client": "BEAR SVTP DEVELOPMENT LLC",
-   "registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
-   "period": "2026 Q1",
-   "filing_uuid": "6ce94d27-0cda-4a94-bf60-96ef052f6dc5",
-   "url": "https://lda.gov/filings/public/filing/6ce94d27-0cda-4a94-bf60-96ef052f6dc5/print/",
-   "amount": 80000.0,
-   "snippet": "Land development with respect to AI Data Centers and federal regulation"
   },
   {
    "client": "BIGBEAR.AI (FORMERLY ASK SAGE)",
@@ -172235,15 +171184,6 @@
    "url": "https://lda.gov/filings/public/filing/d8bd9aae-a452-47e6-92f5-bbe79351593d/print/",
    "amount": 30000.0,
    "snippet": "FY27 State and Foreign Ops and FY27 Defense Appropriations facial recognition technology issues. (no bill)"
-  },
-  {
-   "client": "CLECO POWER LLC",
-   "registrant": "K&L GATES, LLP",
-   "period": "2026 Q1",
-   "filing_uuid": "69bdf2c1-2db4-4923-b7e4-2a8a5dc2ccb0",
-   "url": "https://lda.gov/filings/public/filing/69bdf2c1-2db4-4923-b7e4-2a8a5dc2ccb0/print/",
-   "amount": 30000.0,
-   "snippet": "programs. Executive orders on energy dominance, baseload energy, and AI data centers."
   },
   {
    "client": "CLOUD SOFTWARE GROUP, INC.",
@@ -176215,15 +175155,6 @@
    "snippet": "federal STEM education and AI literacy programs"
   },
   {
-   "client": "LEHIGH UNIVERSITY",
-   "registrant": "LEHIGH UNIVERSITY",
-   "period": "2026 Q1",
-   "filing_uuid": "9928d70f-d9f1-4e0f-90f1-fc4383926ded",
-   "url": "https://lda.gov/filings/public/filing/9928d70f-d9f1-4e0f-90f1-fc4383926ded/print/",
-   "amount": 30000.0,
-   "snippet": "- Army. ●FY27 Congressional Community Project Funding (CPF); AI Data Center Innovation Testbed (NIST-STRS/CJS Appropriations). ●Fiscal Year 2027 U.S. Federal Budget; National Science Foundation; Discu"
-  },
-  {
    "client": "LENOVO (UNITED STATES) INC.",
    "registrant": "LENOVO (UNITED STATES) INC.",
    "period": "2026 Q1",
@@ -176827,15 +175758,6 @@
    "snippet": "Issues related to artificial intelligence."
   },
   {
-   "client": "META PLATFORMS INC (FORMERLY FACEBOOK INC & VARIOUS SUBSIDIARIES)",
-   "registrant": "STEWART STRATEGIES AND SOLUTIONS, LLC",
-   "period": "2026 Q1",
-   "filing_uuid": "bc10d750-52e2-4302-8d5c-926d1990a751",
-   "url": "https://lda.gov/filings/public/filing/bc10d750-52e2-4302-8d5c-926d1990a751/print/",
-   "amount": 60000.0,
-   "snippet": "-Online advertising and platform transparency -Cybersecurity -Artificial Intelligence -Data Centers -H.R.3149 - App Store Accountability Act"
-  },
-  {
    "client": "META PLATFORMS INC (FORMERLY FACEBOOK INC AND VARIOUS SUBSIDIARIES)",
    "registrant": "OFF HILL STRATEGIES L.L.C.",
    "period": "2026 Q1",
@@ -177158,24 +176080,6 @@
    "url": "https://lda.gov/filings/public/filing/e785e604-62ef-45b0-a4b2-e6f3a83ff6e9/print/",
    "amount": 70000.0,
    "snippet": "procurement of software and software services. Issues related to artificial intelligence development and deployment, including issues related to Executive Order 14179 (Removing Barriers to American Le"
-  },
-  {
-   "client": "MIG CIG LPE 01 JV LLC",
-   "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-   "period": "2026 Q1",
-   "filing_uuid": "f9578f4b-f57e-452c-b9db-94c50d281536",
-   "url": "https://lda.gov/filings/public/filing/f9578f4b-f57e-452c-b9db-94c50d281536/print/",
-   "amount": 10000.0,
-   "snippet": "Strategic advice re AI data center policy."
-  },
-  {
-   "client": "MIG LANCASTER HOLDINGS, LLC",
-   "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-   "period": "2026 Q1",
-   "filing_uuid": "371cc726-aa9b-43d9-81f3-af9fae0d8c36",
-   "url": "https://lda.gov/filings/public/filing/371cc726-aa9b-43d9-81f3-af9fae0d8c36/print/",
-   "amount": 10000.0,
-   "snippet": "Strategic advice re AI data center policy."
   },
   {
    "client": "MOODY'S CORPORATION",
@@ -178301,15 +177205,6 @@
    "url": "https://lda.gov/filings/public/filing/04be4d6c-35f7-4baa-9076-a01c1c621529/print/",
    "amount": 34000.0,
    "snippet": "FY26/FY27 legislative cycle initiatives associated with AI and data recording software technology"
-  },
-  {
-   "client": "ONSEMI (ON SEMICONDUCTOR CORPORATION)",
-   "registrant": "MAYER BROWN LLP",
-   "period": "2026 Q1",
-   "filing_uuid": "9dda3f7c-7088-4324-847f-093ff27060f5",
-   "url": "https://lda.gov/filings/public/filing/9dda3f7c-7088-4324-847f-093ff27060f5/print/",
-   "amount": 110000.0,
-   "snippet": "Monitor and outreach on issues related to energy consumption of AI data centers."
   },
   {
    "client": "OPEN AI",
@@ -180553,15 +179448,6 @@
    "snippet": "Shipbuilding; Digital Industries; Advanced Manufacturing; Industrial AI; Maritime Action Plan; General Manufacturing Issues; Smart Infrastructure; AI Exports Program."
   },
   {
-   "client": "SIEMENS ENERGY, INC.",
-   "registrant": "FIERCE GOVERNMENT RELATIONS",
-   "period": "2026 Q1",
-   "filing_uuid": "b9bac785-46cd-4a47-b6ee-19e2ec30cf58",
-   "url": "https://lda.gov/filings/public/filing/b9bac785-46cd-4a47-b6ee-19e2ec30cf58/print/",
-   "amount": 50000.0,
-   "snippet": "Industry Issues; Energy Permitting Reform; Energy Supply Chains; AI Data Center Policy; US Manufacturing."
-  },
-  {
    "client": "SIEMENS HEALTHINEERS",
    "registrant": "TIBER CREEK GROUP",
    "period": "2026 Q1",
@@ -182308,15 +181194,6 @@
    "snippet": "Artificial Intelligence Legislation"
   },
   {
-   "client": "UNITED ASSN OF JOURNEYMEN & APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY",
-   "registrant": "UNITED ASSN OF JOURNEYMEN & APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY",
-   "period": "2026 Q1",
-   "filing_uuid": "755df1e5-43cc-4c4e-b09b-2f23f90aa904",
-   "url": "https://lda.gov/filings/public/filing/755df1e5-43cc-4c4e-b09b-2f23f90aa904/print/",
-   "amount": 240000.0,
-   "snippet": "Power for the People Act of 2026, all provisions. - S. 4214, Artificial Intelligence Data Center Moratorium Act, all provisions. - H.R. 7148, Consolidated Appropriations Act, 2026, specifically relati"
-  },
-  {
    "client": "UNITED FOOD & COMMERCIAL WORKERS INTERNATIONAL UNION",
    "registrant": "UNITED FOOD & COMMERCIAL WORKERS INTERNATIONAL UNION",
    "period": "2026 Q1",
@@ -184009,15 +182886,6 @@
    "snippet": "Program; Alternative Payment Models; Anti-Kickback Statute Reform; Artificial Intelligence; Behavioral Health; COVID-19; Drug Pricing; Emergency Provider Relief Fund; FY 2026 Appropriations; Graduate"
   },
   {
-   "client": "AECOM",
-   "registrant": "FIERCE GOVERNMENT RELATIONS",
-   "period": "2025 Q4",
-   "filing_uuid": "38693cee-542f-4254-b055-3ca1b2e02da0",
-   "url": "https://lda.gov/filings/public/filing/38693cee-542f-4254-b055-3ca1b2e02da0/print/",
-   "amount": 40000.0,
-   "snippet": "AI Data Center Policies, Permitting Reform"
-  },
-  {
    "client": "AEROVIRONMENT, INC.",
    "registrant": "DLA PIPER LLP (US)",
    "period": "2025 Q4",
@@ -185593,15 +184461,6 @@
    "snippet": "FAA issues Aviation safety Technology and AI in the aviation industry"
   },
   {
-   "client": "BEAR SVTP DEVELOPMENT LLC",
-   "registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
-   "period": "2025 Q4",
-   "filing_uuid": "4194285d-f001-490e-a4ca-a38da173c421",
-   "url": "https://lda.gov/filings/public/filing/4194285d-f001-490e-a4ca-a38da173c421/print/",
-   "amount": 80000.0,
-   "snippet": "Land development with respect to AI Data Centers and federal regulation"
-  },
-  {
    "client": "BENTLEY SYSTEMS, INC. ON BEHALF OF BLYNCSY INC.",
    "registrant": "COZEN O'CONNOR PUBLIC STRATEGIES",
    "period": "2025 Q4",
@@ -186752,15 +185611,6 @@
    "url": "https://lda.gov/filings/public/filing/c7085e49-c05b-43d2-8d62-a3dbee618c71/print/",
    "amount": 30000.0,
    "snippet": "Facial recognition technology issues"
-  },
-  {
-   "client": "CLECO POWER LLC",
-   "registrant": "K&L GATES, LLP",
-   "period": "2025 Q4",
-   "filing_uuid": "b27e7884-678e-4f21-afc1-50cb5d46ca3e",
-   "url": "https://lda.gov/filings/public/filing/b27e7884-678e-4f21-afc1-50cb5d46ca3e/print/",
-   "amount": 30000.0,
-   "snippet": "programs. Executive orders on energy dominance, baseload energy, and AI data centers."
   },
   {
    "client": "CLOUD SOFTWARE GROUP, INC.",
@@ -191380,24 +190230,6 @@
    "snippet": "Act (H.R.3838/S.2296): issues related to the development of artificial intelligence, quantum computing, and general issues related to the technology industry."
   },
   {
-   "client": "MIG CIG LPE 01 JV LLC",
-   "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-   "period": "2025 Q4",
-   "filing_uuid": "9cdb8f4f-68a6-44d7-91e3-e54adaa3f8a9",
-   "url": "https://lda.gov/filings/public/filing/9cdb8f4f-68a6-44d7-91e3-e54adaa3f8a9/print/",
-   "amount": 120000.0,
-   "snippet": "Strategic advice re AI data center policy."
-  },
-  {
-   "client": "MIG LANCASTER HOLDINGS, LLC",
-   "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-   "period": "2025 Q4",
-   "filing_uuid": "ca4cdefd-de09-4ca8-b83e-056077099f54",
-   "url": "https://lda.gov/filings/public/filing/ca4cdefd-de09-4ca8-b83e-056077099f54/print/",
-   "amount": 120000.0,
-   "snippet": "Strategic advice re AI data center policy."
-  },
-  {
    "client": "MILE TWO",
    "registrant": "INNOVATIVE FEDERAL STRATEGIES, LLC",
    "period": "2025 Q4",
@@ -194593,15 +193425,6 @@
    "snippet": "Issues involving industrial artificial intelligence"
   },
   {
-   "client": "SIEMENS ENERGY, INC.",
-   "registrant": "FIERCE GOVERNMENT RELATIONS",
-   "period": "2025 Q4",
-   "filing_uuid": "a7061eb4-f543-4ec1-97bf-d36eca25efee",
-   "url": "https://lda.gov/filings/public/filing/a7061eb4-f543-4ec1-97bf-d36eca25efee/print/",
-   "amount": 50000.0,
-   "snippet": "Permitting Reform, Energy Supply Chains, H.R.4776 - SPEED Act, AI Data Center Policy"
-  },
-  {
    "client": "SIEMENS HEALTHINEERS",
    "registrant": "TIBER CREEK GROUP",
    "period": "2025 Q4",
@@ -197563,15 +196386,6 @@
    "snippet": "Program; Alternative Payment Models; Anti-Kickback Statute Reform; Artificial Intelligence; Behavioral Health; Drug Pricing; Emergency Provider Relief Fund; FY 2026 Appropriations; Graduate Medical Ed"
   },
   {
-   "client": "AECOM",
-   "registrant": "FIERCE GOVERNMENT RELATIONS",
-   "period": "2025 Q3",
-   "filing_uuid": "61b8d78d-d8a9-40d7-ba6e-0f3cb88b1e4b",
-   "url": "https://lda.gov/filings/public/filing/61b8d78d-d8a9-40d7-ba6e-0f3cb88b1e4b/print/",
-   "amount": 40000.0,
-   "snippet": "AI Data Center Policies, Permitting Reform"
-  },
-  {
    "client": "AEROVIRONMENT, INC.",
    "registrant": "DLA PIPER LLP (US)",
    "period": "2025 Q3",
@@ -199102,15 +197916,6 @@
    "snippet": "FAA issues Aviation safety Technology and AI in the aviation industry"
   },
   {
-   "client": "BEAR SVTP DEVELOPMENT LLC",
-   "registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
-   "period": "2025 Q3",
-   "filing_uuid": "8285ccaf-f579-46a1-b6fa-58dad7204a2b",
-   "url": "https://lda.gov/filings/public/filing/8285ccaf-f579-46a1-b6fa-58dad7204a2b/print/",
-   "amount": 80000.0,
-   "snippet": "Land development with respect to AI Data Centers and federal regulation"
-  },
-  {
    "client": "BENTLEY SYSTEMS, INC. ON BEHALF OF BLYNCSY INC.",
    "registrant": "COZEN O'CONNOR PUBLIC STRATEGIES",
    "period": "2025 Q3",
@@ -199729,7 +198534,7 @@
    "filing_uuid": "3efb49f6-e7ef-4014-8568-49abbfbcfcf8",
    "url": "https://lda.gov/filings/public/filing/3efb49f6-e7ef-4014-8568-49abbfbcfcf8/print/",
    "amount": 20000.0,
-   "snippet": "securities, commodities, or futures; Protect Elections from Deceptive AI Act (S 1213) -prohibits the distribution of materially deceptive audio or visual media that is generated by AI relating to fede"
+   "snippet": "from Deceptive AI Act (S 1213) -prohibits the distribution of materially deceptive audio or visual media that is generated by AI relating to federal candidates; Climate Resilient Elections Act (HR 540"
   },
   {
    "client": "CAPITAL INVESTMENT ADVISORS",
@@ -204466,24 +203271,6 @@
    "snippet": "Act (H.R.3838/S.2296): issues related to the development of artificial intelligence, quantum computing, and general issues related to the technology industry."
   },
   {
-   "client": "MIG CIG LPE 01 JV LLC",
-   "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-   "period": "2025 Q3",
-   "filing_uuid": "d65c9e9f-06e2-4e64-8d03-997c6a973447",
-   "url": "https://lda.gov/filings/public/filing/d65c9e9f-06e2-4e64-8d03-997c6a973447/print/",
-   "amount": 30000.0,
-   "snippet": "Strategic advice re AI data center policy."
-  },
-  {
-   "client": "MIG LANCASTER HOLDINGS, LLC",
-   "registrant": "BELLWETHER GOVERNMENT AFFAIRS LLC",
-   "period": "2025 Q3",
-   "filing_uuid": "7268f07d-5d56-4ab1-80a6-d52bb0430168",
-   "url": "https://lda.gov/filings/public/filing/7268f07d-5d56-4ab1-80a6-d52bb0430168/print/",
-   "amount": 30000.0,
-   "snippet": "Strategic advice re AI data center policy."
-  },
-  {
    "client": "MILE TWO",
    "registrant": "INNOVATIVE FEDERAL STRATEGIES, LLC",
    "period": "2025 Q3",
@@ -207416,15 +206203,6 @@
    "url": "https://lda.gov/filings/public/filing/f78dbd6e-e563-4de6-be4e-598c48024d16/print/",
    "amount": 60000.0,
    "snippet": "Electronic Design Automation (EDA), Mobility, Smart Infrastructure, Artificial Intelligence, General Manufacturing Issues, Advanced Manufacturing, Energy Policy"
-  },
-  {
-   "client": "SIEMENS ENERGY, INC.",
-   "registrant": "FIERCE GOVERNMENT RELATIONS",
-   "period": "2025 Q3",
-   "filing_uuid": "e27a2bee-50d7-4299-977a-f8383503f72a",
-   "url": "https://lda.gov/filings/public/filing/e27a2bee-50d7-4299-977a-f8383503f72a/print/",
-   "amount": 50000.0,
-   "snippet": "Permitting Reform, General Industry Issues, Energy Supply Chains, AI Data Center Policy"
   },
   {
    "client": "SIEMENS HEALTHINEERS",
@@ -211511,15 +210289,6 @@
    "url": "https://lda.gov/filings/public/filing/7d2f376e-9fe5-4697-9f6a-99432e819304/print/",
    "amount": 50000.0,
    "snippet": "FAA issues Aviation safety Technology and AI in the aviation industry"
-  },
-  {
-   "client": "BEAR SVTP DEVELOPMENT LLC",
-   "registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
-   "period": "2025 Q2",
-   "filing_uuid": "7e31a0c7-e7cf-4ba7-9cc9-6507f04b9327",
-   "url": "https://lda.gov/filings/public/filing/7e31a0c7-e7cf-4ba7-9cc9-6507f04b9327/print/",
-   "amount": 40000.0,
-   "snippet": "Land development with respect to AI Data Centers and federal regulation"
   },
   {
    "client": "BIGBEAR.AI",
@@ -217540,15 +216309,6 @@
    "filing_uuid": "945b7fe7-4811-475d-aed0-bcd7dddb30a3",
    "url": "https://lda.gov/filings/public/filing/945b7fe7-4811-475d-aed0-bcd7dddb30a3/print/",
    "amount": 2520000.0,
-   "snippet": "Issues related to power generation for Artificial Intelligence data centers"
-  },
-  {
-   "client": "ORACLE CORPORATION",
-   "registrant": "ORACLE CORPORATION",
-   "period": "2025 Q2",
-   "filing_uuid": "945b7fe7-4811-475d-aed0-bcd7dddb30a3",
-   "url": "https://lda.gov/filings/public/filing/945b7fe7-4811-475d-aed0-bcd7dddb30a3/print/",
-   "amount": 2520000.0,
    "snippet": "EO Advancing Artificial Intelligence for American Youth Issues relating to Artificial Intelligence, STEM, and computer science. Issues related to promoting excellence in technology, education, standar"
   },
   {
@@ -222536,15 +221296,6 @@
    "url": "https://lda.gov/filings/public/filing/579f0209-4eac-4933-b277-3978e56896a8/print/",
    "amount": 1180000.0,
    "snippet": "requirements for credit unions Support regulatory framework for artificial intelligence that allows responsible innovation and recognizes compliance with existing regulations Support mandatory arbitra"
-  },
-  {
-   "client": "AMPERE COMPUTING EMPLOYER LLC",
-   "registrant": "AMPERE COMPUTING EMPLOYER LLC",
-   "period": "2025 Q1",
-   "filing_uuid": "f7937741-108f-493c-ab03-947262ac1052",
-   "url": "https://lda.gov/filings/public/filing/f7937741-108f-493c-ab03-947262ac1052/print/",
-   "amount": 60000.0,
-   "snippet": "Act (Pub. L. 116-283), general high tech R&D policy, general AI data center policy"
   },
   {
    "client": "AMPERE COMPUTING EMPLOYER LLC",
@@ -228316,15 +227067,6 @@
    "snippet": "intellectual property policy in trade agreements. Issues relating to Artificial Intelligence and related export controls."
   },
   {
-   "client": "ORACLE CORPORATION",
-   "registrant": "ORACLE CORPORATION",
-   "period": "2025 Q1",
-   "filing_uuid": "bced6658-da9d-4845-b8c7-ed57cab2974c",
-   "url": "https://lda.gov/filings/public/filing/bced6658-da9d-4845-b8c7-ed57cab2974c/print/",
-   "amount": 2070000.0,
-   "snippet": "Issues related to power generation for Artificial Intelligence data centers"
-  },
-  {
    "client": "OSMO LABS PBC FKA OSMO LABS",
    "registrant": "INVARIANT LLC",
    "period": "2025 Q1",
@@ -229538,15 +228280,6 @@
    "url": "https://lda.gov/filings/public/filing/2c5939bf-cd36-48f2-86af-548de3d7e811/print/",
    "amount": 230000.0,
    "snippet": "security -Nuclear energy security and resiliency -Hydrogen hubs -AI/data centers -Permitting reform"
-  },
-  {
-   "client": "SCHNEIDER ELECTRIC",
-   "registrant": "SCHNEIDER ELECTRIC",
-   "period": "2025 Q1",
-   "filing_uuid": "2c5939bf-cd36-48f2-86af-548de3d7e811",
-   "url": "https://lda.gov/filings/public/filing/2c5939bf-cd36-48f2-86af-548de3d7e811/print/",
-   "amount": 230000.0,
-   "snippet": "and resiliency issues - CHIPS Act - Innovative technology - AI - Data centers - Data protection and privacy"
   },
   {
    "client": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
@@ -233176,12 +231909,10 @@
    ]
   },
   "AECOM": {
-   "filings": 4,
+   "filings": 2,
    "periods": [
     "2026 Q3",
-    "2026 Q2",
-    "2025 Q4",
-    "2025 Q3"
+    "2026 Q2"
    ],
    "bills": [
     "us-119-hr-8800",
@@ -233946,7 +232677,6 @@
     "us-119-hr-2592",
     "us-119-hr-2653",
     "us-119-hr-300",
-    "us-119-hr-3026",
     "us-119-hr-3085",
     "us-119-hr-311",
     "us-119-hr-3137",
@@ -234063,7 +232793,6 @@
     "us-119-s-2869",
     "us-119-s-29",
     "us-119-s-2975",
-    "us-119-s-2983",
     "us-119-s-3031",
     "us-119-s-3109",
     "us-119-s-3257",
@@ -234587,7 +233316,6 @@
     "us-119-hr-6291",
     "us-119-hr-6292",
     "us-119-hr-6333",
-    "us-119-hr-6372",
     "us-119-hr-6484",
     "us-119-hr-6489",
     "us-119-hr-650",
@@ -235173,7 +233901,6 @@
     "us-119-s-3519",
     "us-119-s-4281",
     "us-119-s-4456",
-    "us-119-s-4496",
     "us-119-s-4615",
     "us-119-s-4668",
     "us-119-s-4784",
@@ -235630,7 +234357,6 @@
     "us-119-hr-1",
     "us-119-hr-10476",
     "us-119-hr-2433",
-    "us-119-hr-2527",
     "us-119-hr-3277",
     "us-119-hr-3514",
     "us-119-hr-7520",
@@ -236597,10 +235323,8 @@
     "us-119-hr-1954",
     "us-119-hr-1958",
     "us-119-hr-1968",
-    "us-119-hr-2",
     "us-119-hr-2029",
     "us-119-hr-2056",
-    "us-119-hr-2096",
     "us-119-hr-22",
     "us-119-hr-2240",
     "us-119-hr-2456",
@@ -236614,7 +235338,6 @@
     "us-119-hr-2853",
     "us-119-hr-2870",
     "us-119-hr-29",
-    "us-119-hr-2918",
     "us-119-hr-3149",
     "us-119-hr-32",
     "us-119-hr-3218",
@@ -236677,14 +235400,12 @@
     "us-119-hr-5415",
     "us-119-hr-5507",
     "us-119-hr-5604",
-    "us-119-hr-561",
     "us-119-hr-59",
     "us-119-hr-5973",
     "us-119-hr-6090",
     "us-119-hr-6091",
     "us-119-hr-6092",
     "us-119-hr-6155",
-    "us-119-hr-6262",
     "us-119-hr-6291",
     "us-119-hr-6371",
     "us-119-hr-6397",
@@ -236693,12 +235414,9 @@
     "us-119-hr-6570",
     "us-119-hr-6617",
     "us-119-hr-6703",
-    "us-119-hr-6881",
     "us-119-hr-6886",
     "us-119-hr-6890",
-    "us-119-hr-6943",
     "us-119-hr-7008",
-    "us-119-hr-7120",
     "us-119-hr-7147",
     "us-119-hr-7148",
     "us-119-hr-7161",
@@ -236706,7 +235424,6 @@
     "us-119-hr-7296",
     "us-119-hr-7300",
     "us-119-hr-7423",
-    "us-119-hr-7520",
     "us-119-hr-7531",
     "us-119-hr-7534",
     "us-119-hr-7621",
@@ -236740,7 +235457,6 @@
     "us-119-hr-8781",
     "us-119-hr-8800",
     "us-119-hr-881",
-    "us-119-hr-8818",
     "us-119-hr-8825",
     "us-119-hr-8884",
     "us-119-hr-9022",
@@ -236770,7 +235486,6 @@
     "us-119-hres-238",
     "us-119-hres-965",
     "us-119-s-1",
-    "us-119-s-1031",
     "us-119-s-1071",
     "us-119-s-1080",
     "us-119-s-1148",
@@ -236796,7 +235511,6 @@
     "us-119-s-1809",
     "us-119-s-1829",
     "us-119-s-188",
-    "us-119-s-1939",
     "us-119-s-1957",
     "us-119-s-2",
     "us-119-s-2070",
@@ -236816,10 +235530,8 @@
     "us-119-s-2523",
     "us-119-s-2528",
     "us-119-s-2556",
-    "us-119-s-2646",
     "us-119-s-278",
     "us-119-s-2803",
-    "us-119-s-2892",
     "us-119-s-2902",
     "us-119-s-2975",
     "us-119-s-3054",
@@ -236830,12 +235542,10 @@
     "us-119-s-3187",
     "us-119-s-3206",
     "us-119-s-3211",
-    "us-119-s-3234",
     "us-119-s-3308",
     "us-119-s-331",
     "us-119-s-3326",
     "us-119-s-3348",
-    "us-119-s-3361",
     "us-119-s-3385",
     "us-119-s-3386",
     "us-119-s-3396",
@@ -236851,7 +235561,6 @@
     "us-119-s-3869",
     "us-119-s-3893",
     "us-119-s-3961",
-    "us-119-s-4",
     "us-119-s-4081",
     "us-119-s-4082",
     "us-119-s-4143",
@@ -236872,7 +235581,6 @@
     "us-119-s-5",
     "us-119-s-5022",
     "us-119-s-51",
-    "us-119-s-5152",
     "us-119-s-5179",
     "us-119-s-5189",
     "us-119-s-5238",
@@ -236881,7 +235589,6 @@
     "us-119-s-5544",
     "us-119-s-558",
     "us-119-s-6",
-    "us-119-s-701",
     "us-119-s-836",
     "us-119-s-867",
     "us-119-s-894",
@@ -237752,12 +236459,10 @@
     "us-119-hr-14",
     "us-119-hr-1570",
     "us-119-hr-1578",
-    "us-119-hr-1666",
     "us-119-hr-1810",
     "us-119-hr-1834",
     "us-119-hr-1886",
     "us-119-hr-1909",
-    "us-119-hr-2038",
     "us-119-hr-2151",
     "us-119-hr-22",
     "us-119-hr-2333",
@@ -237771,7 +236476,6 @@
     "us-119-hr-28",
     "us-119-hr-3063",
     "us-119-hr-3069",
-    "us-119-hr-3140",
     "us-119-hr-3262",
     "us-119-hr-3267",
     "us-119-hr-3633",
@@ -237798,13 +236502,11 @@
     "us-119-hr-5399",
     "us-119-hr-5427",
     "us-119-hr-5476",
-    "us-119-hr-5484",
     "us-119-hr-5505",
     "us-119-hr-5527",
     "us-119-hr-5557",
     "us-119-hr-5843",
     "us-119-hr-593",
-    "us-119-hr-6124",
     "us-119-hr-6224",
     "us-119-hr-6359",
     "us-119-hr-6361",
@@ -237819,7 +236521,6 @@
     "us-119-hr-6677",
     "us-119-hr-6703",
     "us-119-hr-6718",
-    "us-119-hr-6771",
     "us-119-hr-6806",
     "us-119-hr-6984",
     "us-119-hr-7032",
@@ -237891,7 +236592,6 @@
     "us-119-s-1538",
     "us-119-s-1558",
     "us-119-s-1562",
-    "us-119-s-1576",
     "us-119-s-163",
     "us-119-s-1748",
     "us-119-s-2024",
@@ -237907,7 +236607,6 @@
     "us-119-s-278",
     "us-119-s-2818",
     "us-119-s-2819",
-    "us-119-s-2822",
     "us-119-s-2845",
     "us-119-s-292",
     "us-119-s-3010",
@@ -237919,10 +236618,8 @@
     "us-119-s-3480",
     "us-119-s-356",
     "us-119-s-3589",
-    "us-119-s-3682",
     "us-119-s-3747",
     "us-119-s-383",
-    "us-119-s-3904",
     "us-119-s-3956",
     "us-119-s-4056",
     "us-119-s-4083",
@@ -237959,10 +236656,8 @@
     "us-119-s-5634",
     "us-119-s-740",
     "us-119-s-745",
-    "us-119-s-788",
     "us-119-s-836",
     "us-119-s-9",
-    "us-119-s-934",
     "us-119-s-986",
     "us-119-s-994",
     "us-119-sjres-182",
@@ -238753,7 +237448,6 @@
     "us-119-hr-1614",
     "us-119-hr-1909",
     "us-119-hr-1968",
-    "us-119-hr-2",
     "us-119-hr-2002",
     "us-119-hr-2028",
     "us-119-hr-21",
@@ -239067,28 +237761,12 @@
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-161",
     "us-119-hr-2246",
-    "us-119-hr-3699",
-    "us-119-hr-4305",
-    "us-119-hr-5301",
-    "us-119-hr-6336",
     "us-119-hr-6529",
-    "us-119-hr-6633",
-    "us-119-hr-7831",
-    "us-119-hr-8330",
     "us-119-hr-8800",
-    "us-119-hr-8870",
-    "us-119-hr-9332",
-    "us-119-hr-9335",
-    "us-119-hr-9338",
     "us-119-hr-9339",
-    "us-119-hr-9340",
     "us-119-s-2296",
-    "us-119-s-4340",
-    "us-119-s-4475",
     "us-119-s-4784",
-    "us-119-s-4944",
     "us-119-s-5526",
     "us-119-s-5653"
    ]
@@ -239514,7 +238192,6 @@
     "us-119-hr-5079",
     "us-119-hr-6633",
     "us-119-hr-7266",
-    "us-119-hr-7786",
     "us-119-hr-7977",
     "us-119-hr-8308",
     "us-119-hr-9332",
@@ -239525,7 +238202,6 @@
     "us-119-s-2296",
     "us-119-s-3034",
     "us-119-s-3518",
-    "us-119-s-4753",
     "us-119-s-5008",
     "us-119-s-5028",
     "us-119-s-5048",
@@ -239682,18 +238358,10 @@
     "us-119-s-2177",
     "us-119-s-2296",
     "us-119-s-2399",
-    "us-119-s-2502",
-    "us-119-s-2714",
     "us-119-s-2770",
-    "us-119-s-3050",
-    "us-119-s-3162",
-    "us-119-s-3205",
-    "us-119-s-3312",
-    "us-119-s-3696",
     "us-119-s-3897",
     "us-119-s-4407",
     "us-119-s-4456",
-    "us-119-s-4638",
     "us-119-s-4784",
     "us-119-s-5252",
     "us-119-s-687"
@@ -240130,15 +238798,11 @@
     "2025 Q1"
    ],
    "bills": [
-    "us-119-hr-1165",
-    "us-119-hr-2891",
     "us-119-hr-3633",
     "us-119-hr-4346",
     "us-119-hr-4763",
-    "us-119-hr-4766",
     "us-119-hr-5078",
     "us-119-hr-5079",
-    "us-119-s-1323",
     "us-119-s-394",
     "us-119-s-5242"
    ]
@@ -240425,17 +239089,6 @@
    "bills": [
     "us-119-hr-1",
     "us-119-hr-3633"
-   ]
-  },
-  "AMERICANS FOR THE ARTS": {
-   "filings": 3,
-   "periods": [
-    "2026 Q2",
-    "2026 Q1",
-    "2025 Q4"
-   ],
-   "bills": [
-    "us-119-s-3275"
    ]
   },
   "AMERICANS UNITED FOR SEPARATION OF CHURCH AND STATE": {
@@ -241050,11 +239703,10 @@
    ]
   },
   "ANTORA ENERGY": {
-   "filings": 3,
+   "filings": 2,
    "periods": [
     "2025 Q4",
-    "2025 Q3",
-    "2025 Q2"
+    "2025 Q3"
    ],
    "bills": [
     "us-119-hr-1"
@@ -242266,13 +240918,10 @@
     "us-119-hr-8800",
     "us-119-s-1071",
     "us-119-s-1296",
-    "us-119-s-1351",
-    "us-119-s-1368",
     "us-119-s-2296",
     "us-119-s-2333",
     "us-119-s-3392",
     "us-119-s-3558",
-    "us-119-s-4207",
     "us-119-s-4638",
     "us-119-s-5187"
    ]
@@ -243892,7 +242541,6 @@
     "us-119-hr-2509",
     "us-119-hr-2528",
     "us-119-hr-2571",
-    "us-119-hr-3120",
     "us-119-hr-3237",
     "us-119-hr-3277",
     "us-119-hr-3302",
@@ -243903,13 +242551,11 @@
     "us-119-hr-4231",
     "us-119-hr-4262",
     "us-119-hr-4710",
-    "us-119-hr-5378",
     "us-119-hr-5629",
     "us-119-hr-6033",
     "us-119-hr-6248",
     "us-119-s-1004",
     "us-119-s-1261",
-    "us-119-s-1451",
     "us-119-s-1677",
     "us-119-s-1851",
     "us-119-s-1874",
@@ -243947,18 +242593,6 @@
     "2025 Q3",
     "2025 Q2",
     "2025 Q1"
-   ],
-   "bills": []
-  },
-  "BEAR SVTP DEVELOPMENT LLC": {
-   "filings": 6,
-   "periods": [
-    "2026 Q3",
-    "2026 Q2",
-    "2026 Q1",
-    "2025 Q4",
-    "2025 Q3",
-    "2025 Q2"
    ],
    "bills": []
   },
@@ -244792,7 +243426,6 @@
     "us-119-hr-2528",
     "us-119-hr-2571",
     "us-119-hr-2630",
-    "us-119-hr-3029",
     "us-119-hr-3120",
     "us-119-hr-3237",
     "us-119-hr-3277",
@@ -244834,7 +243467,6 @@
     "us-119-s-1869",
     "us-119-s-1874",
     "us-119-s-1973",
-    "us-119-s-2016",
     "us-119-s-2121",
     "us-119-s-2301",
     "us-119-s-2355",
@@ -244884,7 +243516,6 @@
     "us-119-hr-2528",
     "us-119-hr-2571",
     "us-119-hr-2630",
-    "us-119-hr-3029",
     "us-119-hr-3120",
     "us-119-hr-3237",
     "us-119-hr-3277",
@@ -244926,7 +243557,6 @@
     "us-119-s-1869",
     "us-119-s-1874",
     "us-119-s-1973",
-    "us-119-s-2016",
     "us-119-s-2121",
     "us-119-s-2301",
     "us-119-s-2355",
@@ -244975,7 +243605,6 @@
     "us-119-hr-2528",
     "us-119-hr-2571",
     "us-119-hr-2630",
-    "us-119-hr-3029",
     "us-119-hr-3120",
     "us-119-hr-3237",
     "us-119-hr-3312",
@@ -245010,7 +243639,6 @@
     "us-119-s-1869",
     "us-119-s-1874",
     "us-119-s-1973",
-    "us-119-s-2016",
     "us-119-s-2121",
     "us-119-s-2301",
     "us-119-s-2355",
@@ -245096,7 +243724,6 @@
     "us-119-hr-2509",
     "us-119-hr-2528",
     "us-119-hr-2571",
-    "us-119-hr-3029",
     "us-119-hr-3237",
     "us-119-hr-3302",
     "us-119-hr-3312",
@@ -245129,7 +243756,6 @@
     "us-119-s-1851",
     "us-119-s-1869",
     "us-119-s-1973",
-    "us-119-s-2016",
     "us-119-s-2121",
     "us-119-s-2301",
     "us-119-s-2355",
@@ -245167,9 +243793,7 @@
    "bills": [
     "us-119-hr-10044",
     "us-119-hr-6281",
-    "us-119-hr-8718",
-    "us-119-hr-913",
-    "us-119-s-2130"
+    "us-119-hr-8718"
    ]
   },
   "BLUE ORIGIN": {
@@ -248580,7 +247204,6 @@
     "us-119-hr-1085",
     "us-119-hr-1109",
     "us-119-hr-1140",
-    "us-119-hr-1152",
     "us-119-hr-1190",
     "us-119-hr-1335",
     "us-119-hr-1343",
@@ -248613,17 +247236,12 @@
     "us-119-hr-2548",
     "us-119-hr-2571",
     "us-119-hr-2582",
-    "us-119-hr-2590",
-    "us-119-hr-2607",
     "us-119-hr-261",
-    "us-119-hr-2617",
     "us-119-hr-2622",
     "us-119-hr-2635",
-    "us-119-hr-2651",
     "us-119-hr-2665",
     "us-119-hr-2675",
     "us-119-hr-2794",
-    "us-119-hr-2799",
     "us-119-hr-2869",
     "us-119-hr-2958",
     "us-119-hr-2986",
@@ -248681,7 +247299,6 @@
     "us-119-hr-5166",
     "us-119-hr-5197",
     "us-119-hr-5334",
-    "us-119-hr-5376",
     "us-119-hr-5463",
     "us-119-hr-5484",
     "us-119-hr-5551",
@@ -248733,7 +247350,6 @@
     "us-119-hr-8673",
     "us-119-hr-8790",
     "us-119-hr-8800",
-    "us-119-hr-8818",
     "us-119-hr-8998",
     "us-119-hr-919",
     "us-119-hr-9194",
@@ -248744,7 +247360,6 @@
     "us-119-hr-9340",
     "us-119-hr-9385",
     "us-119-hr-953",
-    "us-119-hr-9551",
     "us-119-hr-9925",
     "us-119-s-1053",
     "us-119-s-1071",
@@ -248754,7 +247369,6 @@
     "us-119-s-1272",
     "us-119-s-1337",
     "us-119-s-1367",
-    "us-119-s-1416",
     "us-119-s-146",
     "us-119-s-1705",
     "us-119-s-1748",
@@ -248766,7 +247380,6 @@
     "us-119-s-199",
     "us-119-s-2005",
     "us-119-s-2068",
-    "us-119-s-2228",
     "us-119-s-2276",
     "us-119-s-2296",
     "us-119-s-2342",
@@ -248779,7 +247392,6 @@
     "us-119-s-2750",
     "us-119-s-2827",
     "us-119-s-2828",
-    "us-119-s-2836",
     "us-119-s-2875",
     "us-119-s-2924",
     "us-119-s-2934",
@@ -248805,10 +247417,8 @@
     "us-119-s-4395",
     "us-119-s-4615",
     "us-119-s-4639",
-    "us-119-s-4753",
     "us-119-s-4784",
     "us-119-s-4815",
-    "us-119-s-4875",
     "us-119-s-5025",
     "us-119-s-5105",
     "us-119-s-5139",
@@ -249598,7 +248208,6 @@
     "us-119-hr-5078",
     "us-119-hr-8800",
     "us-119-s-2296",
-    "us-119-s-3312",
     "us-119-s-4784"
    ]
   },
@@ -250571,21 +249180,14 @@
    ]
   },
   "CLECO POWER LLC": {
-   "filings": 6,
+   "filings": 3,
    "periods": [
-    "2026 Q3",
-    "2026 Q2",
-    "2026 Q1",
     "2025 Q4",
     "2025 Q3",
     "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1",
-    "us-119-hr-4553",
-    "us-119-hr-6938",
-    "us-119-hr-9022",
-    "us-119-s-3293"
+    "us-119-hr-1"
    ]
   },
   "CLEVELAND CLINIC FOUNDATION": {
@@ -251276,8 +249878,7 @@
     "us-119-hr-5269",
     "us-119-hr-6371",
     "us-119-hr-7148",
-    "us-119-s-2761",
-    "us-119-s-4338"
+    "us-119-s-2761"
    ]
   },
   "COLLEGE OF HEALTHCARE INFORMATION MANAGEMENT EXECUTIVES": {
@@ -251708,14 +250309,12 @@
     "us-119-s-3191",
     "us-119-s-4134",
     "us-119-s-4814",
-    "us-119-s-4822",
     "us-119-s-5076",
     "us-119-s-51",
     "us-119-s-5135",
     "us-119-s-5136",
     "us-119-s-5196",
     "us-119-s-5238",
-    "us-119-s-5315",
     "us-119-s-538",
     "us-119-s-5481",
     "us-119-s-588",
@@ -252954,7 +251553,6 @@
     "2025 Q1"
    ],
    "bills": [
-    "us-119-hr-5077",
     "us-119-hr-9340",
     "us-119-s-5028"
    ]
@@ -254609,7 +253207,6 @@
     "us-119-hr-3944",
     "us-119-hr-4747",
     "us-119-hr-5100",
-    "us-119-hr-5453",
     "us-119-hr-8800",
     "us-119-hr-8946",
     "us-119-s-2296",
@@ -255336,8 +253933,7 @@
     "us-119-hr-8818",
     "us-119-s-1094",
     "us-119-s-2033",
-    "us-119-s-2153",
-    "us-119-s-2710"
+    "us-119-s-2153"
    ]
   },
   "DIGITAL CURRENCY GROUP": {
@@ -256423,7 +255019,6 @@
     "us-119-hr-1",
     "us-119-hr-3149",
     "us-119-hr-6266",
-    "us-119-hr-6484",
     "us-119-hr-6489",
     "us-119-hr-7757",
     "us-119-hr-7890",
@@ -256432,7 +255027,6 @@
     "us-119-hr-9057",
     "us-119-s-1409",
     "us-119-s-1586",
-    "us-119-s-1748",
     "us-119-s-294",
     "us-119-s-4591",
     "us-119-s-836"
@@ -256535,8 +255129,7 @@
     "us-119-hr-2696",
     "us-119-hr-6644",
     "us-119-s-1526",
-    "us-119-s-2031",
-    "us-119-s-5644"
+    "us-119-s-2031"
    ]
   },
   "ECONOMIC INVESTMENT ALLIANCE, INC.": {
@@ -256716,7 +255309,6 @@
     "us-119-hr-6633",
     "us-119-hr-6747",
     "us-119-hr-6983",
-    "us-119-hr-7171",
     "us-119-hr-7258",
     "us-119-hr-7624",
     "us-119-hr-7729",
@@ -256741,7 +255333,6 @@
     "us-119-s-3034",
     "us-119-s-3192",
     "us-119-s-3585",
-    "us-119-s-3627",
     "us-119-s-3682",
     "us-119-s-3852",
     "us-119-s-3918",
@@ -256750,8 +255341,6 @@
     "us-119-s-4559",
     "us-119-s-465",
     "us-119-s-4664",
-    "us-119-s-4719",
-    "us-119-s-4753",
     "us-119-s-4784",
     "us-119-s-5028",
     "us-119-s-5653",
@@ -257489,14 +256078,8 @@
     "2025 Q1"
    ],
    "bills": [
-    "us-119-hr-6722",
-    "us-119-hr-7293",
-    "us-119-hr-9764",
-    "us-119-hr-9765",
     "us-119-s-1707",
-    "us-119-s-1831",
-    "us-119-s-5148",
-    "us-119-s-5149"
+    "us-119-s-1831"
    ]
   },
   "ENBRIDGE (U.S.) INC": {
@@ -257516,7 +256099,6 @@
     "us-119-hr-7900",
     "us-119-hr-8348",
     "us-119-s-1337",
-    "us-119-s-3600",
     "us-119-s-5653"
    ]
   },
@@ -258392,7 +256974,6 @@
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-s-4753",
     "us-119-s-5653"
    ]
   },
@@ -259233,7 +257814,6 @@
     "us-119-hr-5304",
     "us-119-hr-5342",
     "us-119-hr-730",
-    "us-119-hr-9211",
     "us-119-s-1602",
     "us-119-s-2296",
     "us-119-s-2354",
@@ -259696,7 +258276,6 @@
     "us-119-s-3947",
     "us-119-s-4559",
     "us-119-s-465",
-    "us-119-s-4753",
     "us-119-s-5653"
    ]
   },
@@ -260333,7 +258912,6 @@
     "2026 Q3"
    ],
    "bills": [
-    "us-119-hr-8771",
     "us-119-hr-9372",
     "us-119-s-4774",
     "us-119-s-5238"
@@ -260410,7 +258988,6 @@
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-2894",
     "us-119-hr-3838",
     "us-119-hr-4076",
     "us-119-hr-4685",
@@ -260420,7 +258997,6 @@
     "us-119-hr-669",
     "us-119-hr-7977",
     "us-119-hr-8800",
-    "us-119-s-1394",
     "us-119-s-2",
     "us-119-s-2070",
     "us-119-s-2198",
@@ -261915,7 +260491,6 @@
     "us-119-hr-2583",
     "us-119-hr-2657",
     "us-119-hr-2683",
-    "us-119-hr-2794",
     "us-119-hr-3149",
     "us-119-hr-3209",
     "us-119-hr-3210",
@@ -261979,7 +260554,6 @@
     "us-119-s-1235",
     "us-119-s-1269",
     "us-119-s-1290",
-    "us-119-s-1367",
     "us-119-s-146",
     "us-119-s-1462",
     "us-119-s-1586",
@@ -262616,7 +261190,6 @@
     "us-119-s-4784",
     "us-119-s-5043",
     "us-119-s-5244",
-    "us-119-s-5459",
     "us-119-s-652",
     "us-119-s-705",
     "us-119-s-708",
@@ -262840,7 +261413,6 @@
    "bills": [
     "us-119-hconres-14",
     "us-119-hr-1",
-    "us-119-hr-4189",
     "us-119-hr-5371",
     "us-119-s-2882",
     "us-119-sconres-7"
@@ -263028,7 +261600,6 @@
     "us-119-hr-7128",
     "us-119-hr-8800",
     "us-119-hr-900",
-    "us-119-s-245",
     "us-119-s-4784"
    ]
   },
@@ -263369,7 +261940,6 @@
     "us-119-hr-1",
     "us-119-hr-3237",
     "us-119-hr-4710",
-    "us-119-hr-5378",
     "us-119-hr-5463",
     "us-119-hr-5972",
     "us-119-hr-6232",
@@ -264724,9 +263294,7 @@
     "2025 Q2",
     "2025 Q1"
    ],
-   "bills": [
-    "us-119-s-4178"
-   ]
+   "bills": []
   },
   "HUMAN RIGHTS CAMPAIGN": {
    "filings": 6,
@@ -265611,10 +264179,9 @@
    ]
   },
   "INDIANA CONSERVATION VOTERS": {
-   "filings": 2,
+   "filings": 1,
    "periods": [
-    "2025 Q3",
-    "2025 Q2"
+    "2025 Q3"
    ],
    "bills": [
     "us-119-hr-1"
@@ -266184,7 +264751,6 @@
     "us-119-s-5040",
     "us-119-s-5156",
     "us-119-s-5204",
-    "us-119-s-5271",
     "us-119-s-852"
    ]
   },
@@ -266411,12 +264977,10 @@
     "us-119-hr-4754",
     "us-119-hr-7209",
     "us-119-hr-721",
-    "us-119-hr-7913",
     "us-119-s-1071",
     "us-119-s-1121",
     "us-119-s-2431",
     "us-119-s-2455",
-    "us-119-s-2691",
     "us-119-s-3813",
     "us-119-s-4915",
     "us-119-s-5379",
@@ -266748,8 +265312,7 @@
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-8800",
-    "us-119-s-5611"
+    "us-119-hr-8800"
    ]
   },
   "INTERNATIONAL LONGSHOREMEN'S ASSOCIATION": {
@@ -266846,21 +265409,17 @@
     "2025 Q1"
    ],
    "bills": [
-    "us-119-hr-1505",
     "us-119-hr-2670",
     "us-119-hr-2794",
     "us-119-hr-4930",
     "us-119-hr-6943",
     "us-119-hr-7548",
     "us-119-hr-8684",
-    "us-119-hr-9551",
     "us-119-s-1367",
     "us-119-s-2612",
     "us-119-s-2677",
     "us-119-s-2934",
-    "us-119-s-3431",
-    "us-119-s-3774",
-    "us-119-s-4875"
+    "us-119-s-3774"
    ]
   },
   "INTERNATIONAL UNION OF OPERATING ENGINEERS": {
@@ -268734,7 +267293,6 @@
     "2025 Q1"
    ],
    "bills": [
-    "us-119-hr-1165",
     "us-119-hr-1770",
     "us-119-hr-8800",
     "us-119-s-4784",
@@ -269211,22 +267769,12 @@
     "us-119-hjres-24",
     "us-119-hjres-75",
     "us-119-hr-1",
-    "us-119-hr-3009",
-    "us-119-hr-4592",
-    "us-119-hr-4690",
-    "us-119-hr-5104",
-    "us-119-hr-5862",
-    "us-119-hr-6851",
-    "us-119-hr-7348",
     "us-119-hr-7977",
     "us-119-hr-8488",
-    "us-119-hr-8568",
     "us-119-hr-8800",
     "us-119-s-2",
     "us-119-s-2296",
     "us-119-s-2750",
-    "us-119-s-4721",
-    "us-119-s-4735",
     "us-119-s-5526",
     "us-119-sjres-4"
    ]
@@ -269325,18 +267873,12 @@
    "bills": []
   },
   "LEHIGH UNIVERSITY": {
-   "filings": 3,
+   "filings": 1,
    "periods": [
-    "2026 Q2",
-    "2026 Q1",
     "2025 Q3"
    ],
    "bills": [
-    "us-119-hr-1",
-    "us-119-hr-8845",
-    "us-119-hr-9022",
-    "us-119-hr-9260",
-    "us-119-hr-9495"
+    "us-119-hr-1"
    ]
   },
   "LEHR UPFITTERS, LLC": {
@@ -270595,7 +269137,6 @@
     "2025 Q1"
    ],
    "bills": [
-    "us-119-hr-1165",
     "us-119-s-3892"
    ]
   },
@@ -271564,19 +270105,14 @@
    ]
   },
   "META PLATFORMS INC (FORMERLY FACEBOOK INC & VARIOUS SUBSIDIARIES)": {
-   "filings": 7,
+   "filings": 4,
    "periods": [
-    "2026 Q3",
-    "2026 Q2",
-    "2026 Q1",
     "2025 Q4",
     "2025 Q3",
     "2025 Q2",
     "2025 Q1"
    ],
-   "bills": [
-    "us-119-hr-3149"
-   ]
+   "bills": []
   },
   "META PLATFORMS INC (FORMERLY FACEBOOK INC AND VARIOUS SUBSIDIARIES)": {
    "filings": 7,
@@ -272087,28 +270623,6 @@
    "bills": [
     "us-119-hr-1"
    ]
-  },
-  "MIG CIG LPE 01 JV LLC": {
-   "filings": 5,
-   "periods": [
-    "2026 Q3",
-    "2026 Q2",
-    "2026 Q1",
-    "2025 Q4",
-    "2025 Q3"
-   ],
-   "bills": []
-  },
-  "MIG LANCASTER HOLDINGS, LLC": {
-   "filings": 5,
-   "periods": [
-    "2026 Q3",
-    "2026 Q2",
-    "2026 Q1",
-    "2025 Q4",
-    "2025 Q3"
-   ],
-   "bills": []
   },
   "MIGHTY THERAPEUTICS (FMRLY STEALTH BIOTHERAPEUTICS INC.)": {
    "filings": 2,
@@ -273191,11 +271705,7 @@
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-2441",
-    "us-119-hr-3383",
-    "us-119-hr-4119",
-    "us-119-hr-6623",
-    "us-119-s-2597"
+    "us-119-hr-3383"
    ]
   },
   "NASDAQ OMX GROUP (FORMERLY \"THE NASDAQ STOCK MARKET\")": {
@@ -273576,12 +272086,10 @@
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-2794",
     "us-119-hr-861",
     "us-119-hr-8915",
     "us-119-s-1367",
     "us-119-s-326",
-    "us-119-s-4875",
     "us-119-sconres-8"
    ]
   },
@@ -274526,7 +273034,6 @@
    "bills": [
     "us-119-hr-3921",
     "us-119-hr-633",
-    "us-119-s-1199",
     "us-119-s-146",
     "us-119-s-1829"
    ]
@@ -274637,19 +273144,17 @@
    ]
   },
   "NATIONAL CORN GROWERS ASSN": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-5089",
     "us-119-s-5526"
    ]
   },
@@ -275204,10 +273709,8 @@
     "us-119-hr-3684",
     "us-119-hr-3746",
     "us-119-hr-5376",
-    "us-119-hr-6747",
     "us-119-hr-7624",
-    "us-119-s-3918",
-    "us-119-s-4753"
+    "us-119-s-3918"
    ]
   },
   "NATIONAL GRID USA": {
@@ -275839,29 +274342,8 @@
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-10302",
-    "us-119-hr-1047",
-    "us-119-hr-161",
-    "us-119-hr-3062",
-    "us-119-hr-3616",
-    "us-119-hr-3632",
-    "us-119-hr-3699",
-    "us-119-hr-3843",
-    "us-119-hr-4338",
-    "us-119-hr-4669",
     "us-119-hr-5166",
-    "us-119-hr-5600",
-    "us-119-hr-6336",
-    "us-119-hr-6529",
-    "us-119-hr-6633",
-    "us-119-hr-7258",
-    "us-119-hr-7266",
-    "us-119-hr-7305",
-    "us-119-hr-9332",
-    "us-119-hr-9335",
-    "us-119-hr-9340",
-    "us-119-s-5008",
-    "us-119-s-5199"
+    "us-119-hr-6529"
    ]
   },
   "NATIONAL RURAL LETTER CARRIERS' ASSOCIATION": {
@@ -275954,7 +274436,6 @@
     "us-119-hr-1163",
     "us-119-hr-1816",
     "us-119-hr-1968",
-    "us-119-hr-2513",
     "us-119-hr-2804",
     "us-119-hr-2853",
     "us-119-hr-2966",
@@ -275980,7 +274461,6 @@
     "us-119-s-100",
     "us-119-s-1210",
     "us-119-s-1211",
-    "us-119-s-1978",
     "us-119-s-202",
     "us-119-s-213",
     "us-119-s-2777",
@@ -276084,11 +274564,9 @@
     "us-119-hr-2347",
     "us-119-hr-2678",
     "us-119-hr-2978",
-    "us-119-hr-2988",
     "us-119-hr-3507",
     "us-119-hr-3534",
     "us-119-hr-3642",
-    "us-119-hr-3816",
     "us-119-hr-3838",
     "us-119-hr-3988",
     "us-119-hr-5853",
@@ -276103,22 +274581,17 @@
     "us-119-hr-890",
     "us-119-hr-9501",
     "us-119-hres-5",
-    "us-119-s-108",
-    "us-119-s-111",
     "us-119-s-1112",
     "us-119-s-1171",
-    "us-119-s-135",
     "us-119-s-1524",
     "us-119-s-1688",
     "us-119-s-1725",
     "us-119-s-1748",
     "us-119-s-219",
-    "us-119-s-225",
     "us-119-s-2296",
     "us-119-s-2685",
     "us-119-s-4199",
     "us-119-s-4378",
-    "us-119-s-4822",
     "us-119-s-537",
     "us-119-s-666",
     "us-119-s-780",
@@ -277365,7 +275838,6 @@
    "bills": [
     "us-119-hr-1",
     "us-119-hr-10293",
-    "us-119-hr-10540",
     "us-119-hr-1623",
     "us-119-hr-1753",
     "us-119-hr-2657",
@@ -279057,15 +277529,6 @@
     "us-119-s-2296"
    ]
   },
-  "ONSEMI (ON SEMICONDUCTOR CORPORATION)": {
-   "filings": 3,
-   "periods": [
-    "2026 Q3",
-    "2026 Q2",
-    "2026 Q1"
-   ],
-   "bills": []
-  },
   "OPAL FUELS INC.": {
    "filings": 6,
    "periods": [
@@ -279232,9 +277695,8 @@
    ]
   },
   "ORACLE": {
-   "filings": 2,
+   "filings": 1,
    "periods": [
-    "2026 Q3",
     "2026 Q2"
    ],
    "bills": []
@@ -280063,13 +278525,11 @@
    "bills": [
     "us-119-hr-3838",
     "us-119-hr-4016",
-    "us-119-hr-8774",
     "us-119-hr-8800",
     "us-119-hr-9495",
     "us-119-s-2296",
     "us-119-s-2572",
-    "us-119-s-4784",
-    "us-119-s-4921"
+    "us-119-s-4784"
    ]
   },
   "PARALYZED VETERANS OF AMERICA": {
@@ -280944,16 +279404,6 @@
     "us-119-s-2296"
    ]
   },
-  "PEOPLE FOR THE AMERICAN WAY": {
-   "filings": 2,
-   "periods": [
-    "2025 Q3",
-    "2025 Q2"
-   ],
-   "bills": [
-    "us-119-hr-1"
-   ]
-  },
   "PEOPLE INC.": {
    "filings": 1,
    "periods": [
@@ -281428,7 +279878,6 @@
     "us-119-s-4784",
     "us-119-s-5043",
     "us-119-s-5244",
-    "us-119-s-5459",
     "us-119-s-652",
     "us-119-s-705",
     "us-119-s-708",
@@ -281620,12 +280069,10 @@
    "bills": [
     "us-119-hr-3838",
     "us-119-hr-4016",
-    "us-119-hr-8774",
     "us-119-hr-8800",
     "us-119-s-2296",
     "us-119-s-2572",
-    "us-119-s-4784",
-    "us-119-s-4921"
+    "us-119-s-4784"
    ]
   },
   "PHOTONIS DEFENSE INC.": {
@@ -284084,14 +282531,12 @@
     "us-119-hr-7209",
     "us-119-hr-791",
     "us-119-hr-8915",
-    "us-119-hr-9551",
     "us-119-hr-9915",
     "us-119-s-1367",
     "us-119-s-2455",
     "us-119-s-253",
     "us-119-s-3813",
     "us-119-s-4591",
-    "us-119-s-4875",
     "us-119-s-5379",
     "us-119-sconres-5"
    ]
@@ -287400,18 +285845,13 @@
    ]
   },
   "SIEMENS ENERGY, INC.": {
-   "filings": 6,
+   "filings": 2,
    "periods": [
     "2026 Q3",
-    "2026 Q2",
-    "2026 Q1",
-    "2025 Q4",
-    "2025 Q3",
     "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1",
-    "us-119-hr-4776"
+    "us-119-hr-1"
    ]
   },
   "SIEMENS HEALTHINEERS": {
@@ -287535,7 +285975,6 @@
     "us-119-hjres-75",
     "us-119-hr-1",
     "us-119-hr-10061",
-    "us-119-hr-10207",
     "us-119-hr-1047",
     "us-119-hr-10489",
     "us-119-hr-1355",
@@ -288487,7 +286926,6 @@
     "us-119-hr-7757",
     "us-119-hr-8342",
     "us-119-hr-8398",
-    "us-119-hr-8818",
     "us-119-s-1991",
     "us-119-s-2117"
    ]
@@ -289585,12 +288023,10 @@
     "us-119-hr-10550",
     "us-119-hr-2794",
     "us-119-hr-6028",
-    "us-119-hr-9551",
     "us-119-s-1367",
     "us-119-s-1396",
     "us-119-s-4199",
-    "us-119-s-4591",
-    "us-119-s-4875"
+    "us-119-s-4591"
    ]
   },
   "SPRING CARE, INC.": {
@@ -290599,14 +289035,6 @@
     "us-119-hr-1"
    ]
   },
-  "SUPERMICRO": {
-   "filings": 2,
-   "periods": [
-    "2026 Q3",
-    "2026 Q2"
-   ],
-   "bills": []
-  },
   "SUPIMA": {
    "filings": 2,
    "periods": [
@@ -290974,9 +289402,6 @@
     "us-119-hr-3361",
     "us-119-hr-3362",
     "us-119-hr-3430",
-    "us-119-hr-3557",
-    "us-119-hr-3565",
-    "us-119-hr-4227",
     "us-119-hr-4505",
     "us-119-hr-4510",
     "us-119-hr-5061",
@@ -290989,11 +289414,9 @@
     "us-119-s-1409",
     "us-119-s-1418",
     "us-119-s-146",
-    "us-119-s-1642",
     "us-119-s-1648",
     "us-119-s-2226",
     "us-119-s-2238",
-    "us-119-s-3909",
     "us-119-s-4049",
     "us-119-s-4207",
     "us-119-s-916",
@@ -291037,15 +289460,13 @@
    ]
   },
   "T1INTERNATIONAL USA": {
-   "filings": 3,
+   "filings": 2,
    "periods": [
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1",
-    "us-119-s-1269"
+    "us-119-hr-1"
    ]
   },
   "TACO BELL FRANCHISE MANAGEMENT ADVISORY COUNCIL": {
@@ -292454,9 +290875,7 @@
    ],
    "bills": [
     "us-119-hr-2385",
-    "us-119-hr-9125",
-    "us-119-hr-9497",
-    "us-119-s-4178"
+    "us-119-hr-9125"
    ]
   },
   "THE ASSOCIATION OF CLINICIANS FOR THE UNDERSERVED": {
@@ -296002,11 +294421,7 @@
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-2550",
-    "us-119-hr-7148",
-    "us-119-hr-7613",
     "us-119-s-1071",
-    "us-119-s-3682",
     "us-119-s-4214",
     "us-119-s-5653"
    ]
@@ -297010,10 +295425,8 @@
     "us-119-hr-6213",
     "us-119-hr-8462",
     "us-119-hr-8800",
-    "us-119-hr-9671",
     "us-119-s-2296",
     "us-119-s-3597",
-    "us-119-s-4664",
     "us-119-s-4784",
     "us-119-s-4932",
     "us-119-s-579"
@@ -299197,12 +297610,11 @@
    ]
   },
   "WEC ENERGY GROUP": {
-   "filings": 4,
+   "filings": 3,
    "periods": [
     "2026 Q1",
     "2025 Q4",
-    "2025 Q3",
-    "2025 Q2"
+    "2025 Q3"
    ],
    "bills": [
     "us-119-hr-1"
@@ -299964,7 +298376,6 @@
     "us-119-hr-8345",
     "us-119-hr-8413",
     "us-119-hr-8800",
-    "us-119-hr-8818",
     "us-119-hr-8819",
     "us-119-s-4046",
     "us-119-s-4382",
