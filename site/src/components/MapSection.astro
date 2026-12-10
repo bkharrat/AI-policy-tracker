@@ -48,14 +48,6 @@ const legendLabels = (m: Metric) => {
   return ["None", r(1, t[1] - 1), r(t[1], t[2] - 1), r(t[2], t[3] - 1), `${t[3]} or more`];
 };
 const ranked = (m: Metric) => Object.keys(STATES).map((c) => ({ code: c, name: STATES[c], n: v(m, c) })).sort((a, b) => b.n - a.n);
-const titles: Record<Metric, string> = (() => {
-  const [l1, l2] = ranked("enacted"), [a1, a2] = ranked("alive"), [t1] = ranked("total");
-  return {
-    enacted: l1.n >= 2 * l2.n ? `${l1.name} has passed ${fmtNum(l1.n)} AI laws, more than twice as many as any other state.` : `${l1.name} has passed ${fmtNum(l1.n)} AI laws, the most of any state.`,
-    alive: `${a1.name} and ${a2.name} have the most AI bills still in play.`,
-    total: `${t1.name} has taken up ${fmtNum(t1.n)} AI bills since 2025, the most of any state.`,
-  };
-})();
 const lead = ranked("enacted")[0];
 
 const topo = presimplify(us as any);
@@ -75,7 +67,7 @@ const states = shapes.map((f: any) => {
 const Heading = headingLevel;
 ---
 <section class="where" data-metric="enacted" id={id} aria-labelledby={`${id}-title`}>
-  <Heading class="map-title" id={`${id}-title`}>{METRICS.map((m) => <span class={`map-title-v mt-${m.key}`}>{titles[m.key]}</span>)}</Heading>
+  <Heading class="map-title" id={`${id}-title`}>Click your state to see its proposed and passed AI bills.</Heading>
   <div class="seg" role="radiogroup" aria-label="What the map shows">
     {METRICS.map((m, i) => <button type="button" role="radio" aria-checked={i === 0 ? "true" : "false"} data-m={m.key}>{m.label}</button>)}
   </div>
@@ -142,7 +134,7 @@ const Heading = headingLevel;
       ))}
     </aside>
   </div>
-  <p class="note">Point at or tab to a state to see its numbers; select it for its bills. Small Northeastern states are labeled at the right.</p>
+  <p class="note">Point at or tab to a state to see its numbers. Small Northeastern states are labeled at the right.</p>
 </section>
 <script is:inline define:vars={{ id }}>
 (() => {

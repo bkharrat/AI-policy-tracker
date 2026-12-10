@@ -172,8 +172,6 @@ main.bleed { padding-bottom: 0; }
 .card-nums span { font-size: 0.75rem; color: var(--ink-3); }
 .rank-table { margin-top: 28px; display: none; }
 .where[data-metric="enacted"] .rk-enacted, .where[data-metric="alive"] .rk-alive, .where[data-metric="total"] .rk-total { display: table; }
-.map-title-v { display: none; }
-.where[data-metric="enacted"] .mt-enacted, .where[data-metric="alive"] .mt-alive, .where[data-metric="total"] .mt-total { display: block; }
 
 /* tables */
 .table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 0.9rem; }
