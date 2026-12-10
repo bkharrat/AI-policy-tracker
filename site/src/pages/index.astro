@@ -54,6 +54,9 @@ const fedSorted = [...fed].sort((a, b) => fedOrder.indexOf(bucket(a)) - fedOrder
 const fedTop = [...fed].filter((b) => alive(b) || b.stage === "enacted").sort((a, b) => b.signals.momentum - a.signals.momentum).slice(0, 4);
 const eos = actions().filter((a) => a.type === "Presidential Document").sort((a, b) => b.published.localeCompare(a.published));
 const rules = actions().filter((a) => a.type !== "Presidential Document");
+// Presidential documents include memoranda (e.g. NSPM-11) as well as executive orders: count them apart.
+const eoCount = eos.filter((a) => a.subtype === "Executive Order").length;
+const memoCount = eos.length - eoCount;
 const lobbyTop = orgs().filter((o) => o.rank_spend > 0).slice(0, 8);
 const lobbyMax = Math.max(...lobbyTop.map((o) => o.rank_spend), 1);
 const lobbyCount = orgs().filter((o) => (o.federal?.ai_reports ?? 0) > 0 || o.state_count > 0).length;
@@ -185,7 +188,7 @@ const lobbyCount = orgs().filter((o) => (o.federal?.ai_reports ?? 0) > 0 || o.st
       </div>
       <div>
         <h3>White House and agencies</h3>
-        <p class="dc-stat"><b>{eos.length}</b> executive orders on AI and <b>{rules.length}</b> agency rules and notices since January 2025.</p>
+        <p class="dc-stat"><b>{eoCount}</b> executive orders{memoCount > 0 && <> and <b>{memoCount}</b> {memoCount === 1 ? "presidential memorandum" : "presidential memoranda"}</>} on AI, and <b>{rules.length}</b> agency rules and notices since January 2025.</p>
         <ol class="rail">
           {eos.map((a) => (
             <li><time datetime={a.published}>{fmtDate(a.published)}</time><a href={a.url}>{a.title}</a>{a.executive_order_number && <span class="eo">Executive Order {a.executive_order_number}</span>}</li>

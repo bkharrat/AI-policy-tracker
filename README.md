@@ -2,7 +2,7 @@
 
 An open-source tracker of where US AI regulation stands, in Congress and all 50 states. It runs itself: a nightly job pulls official records, decides which policies are about AI using fixed, published rules, and rebuilds the site. Nothing is written by hand and nothing costs money to run.
 
-Status: building the data pipeline. No site yet.
+Live at **https://bkharrat.github.io/AI-policy-tracker/**. The Method page there explains how bills are found and sorted, and reports how accurate the tracker measured on its last checks.
 
 ## How a policy gets included
 
@@ -18,6 +18,13 @@ The rules live in [`scope.md`](scope.md) and the vocabulary in [`terms.yaml`](te
 | `tracker/classify.py` | Tier decision for each bill |
 | `tracker/stage.py` | Stage from official action histories |
 | `tracker/federal_register.py` | Federal executive orders, rules and notices |
+| `tracker/legiscan.py`, `tracker/congress.py` | State bills (all 50 states) and bills in Congress |
+| `tracker/lobbying*.py`, `tracker/orgs.py` | Who lobbies on AI bills: lda.gov plus state witness and lobbying records |
+| `tracker/build.py` | Builds every bill record the site reads |
+| `tracker/review.py` | Review batches, held-out accuracy sample and scoring |
+| `data/overrides.json` | Documented decisions from bill-by-bill review |
+| `checks/` | Independent lists of known AI laws, used to measure recall |
+| `site/` | The website (Astro, deployed to GitHub Pages) |
 | `data/` | Output, updated nightly |
 | `tests/` | Checks every rule against known cases |
 

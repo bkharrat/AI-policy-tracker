@@ -432,7 +432,9 @@ def main() -> None:
         records[rid] = record
 
     new = [r for r in records if r not in previous_published]
-    # A jump in new bills is suspicious unless the published rules themselves changed tonight.
+    # A jump in new bills is suspicious unless the published rules themselves changed tonight. Bills a
+    # reviewer put in scope (data/overrides.json) are documented decisions and never count toward it.
+    new = [r for r in new if (overrides.get(r) or {}).get("tier") not in (1, 2)]
     build_state = _load(STATE / "build.json", {})
     rules_changed = build_state.get("rules") != rules_version()
     guard = not backfill and not rules_changed and len(new) > VOLUME_GUARD

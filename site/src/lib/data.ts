@@ -30,7 +30,7 @@ export type Bill = {
   updated_at: string;
 };
 export type Stage = "introduced" | "in_committee" | "passed_one_chamber" | "passed_both" | "enacted" | "vetoed" | "dead";
-export type Action = { id: string; type: string; title: string; abstract: string | null; agencies: string[]; date: string; published: string; url: string; executive_order_number?: number | null; comments_count?: number | null };
+export type Action = { id: string; type: string; title: string; abstract: string | null; agencies: string[]; date: string; published: string; url: string; executive_order_number?: number | null; comments_count?: number | null; subtype?: string | null };
 
 function readJSON<T>(rel: string, fallback: T): T {
   const p = path.join(DATA, rel);

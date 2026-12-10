@@ -26,6 +26,8 @@ A policy counts if its operative text regulates, funds, studies or restricts AI 
 - Government use of AI
 - AI in health care, insurance and employment
 - AI task forces, studies and offices
+- Export controls and security requirements for advanced AI chips and model weights
+- Legal personhood for AI
 - Federal executive orders, rules and notices with AI in the title or official abstract
 
 ## Excluded

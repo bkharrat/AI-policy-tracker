@@ -172,14 +172,34 @@ def fetch_history(c: Client, item: dict, bundle: dict) -> dict:
     return bundle
 
 
-def build(c: Client, item: dict, previous: dict | None, today: date) -> tuple[dict | None, int | str, str]:
+def load_overrides() -> dict:
+    path = ROOT / "data" / "overrides.json"
+    return {k: v for k, v in (json.loads(path.read_text()) if path.exists() else {}).items() if k.startswith("us-")}
+
+
+def reviewed_tier(rid: str, title: str, overrides: dict) -> tuple[int, str] | None:
+    """A person's documented decision on this bill (data/overrides.json), if its title still matches."""
+    o = overrides.get(rid)
+    if not o or o.get("tier") not in (0, 1, 2):
+        return None
+    if o.get("title") and not (title or "").lower().startswith(o["title"].lower()[:60]):
+        return None
+    return o["tier"], o.get("note") or "manual correction"
+
+
+def build(c: Client, item: dict, previous: dict | None, today: date, overrides: dict | None = None) -> tuple[dict | None, int | str, str]:
     btype, num = item["type"].upper(), str(item["number"])
     b = fetch_bundle(c, item)
     detail, summaries, text = b["detail"], b["summaries"], b["text"]
     crs = html.unescape(re.sub(r"<[^>]+>", " ", sorted(summaries, key=lambda s: s.get("updateDate") or "")[-1]["text"])).strip() if summaries else None
     decision = classify(detail.get("title") or item.get("title"), crs, text, "resolution" if btype in EXCLUDED_TYPES else None)
-    if decision.tier not in (1, 2):
-        return None, decision.tier, decision.reason
+    tier, reason = decision.tier, decision.reason
+    # A reviewed bill keeps the reviewer's call, so a bill the rules hold for review can still be published.
+    reviewed = reviewed_tier(f"us-{CONGRESS}-{btype.lower()}-{num}", detail.get("title") or item.get("title"), overrides or {})
+    if reviewed:
+        tier, reason = reviewed
+    if tier not in (1, 2):
+        return None, tier, reason
 
     b = fetch_history(c, item, b)
     actions = b["actions"]
@@ -200,9 +220,9 @@ def build(c: Client, item: dict, previous: dict | None, today: date) -> tuple[di
         "identifier": {"HR": "H.R.", "S": "S.", "HJRES": "H.J.Res.", "SJRES": "S.J.Res.", "HCONRES": "H.Con.Res.", "SCONRES": "S.Con.Res."}.get(btype, btype) + " " + num,
         "title": detail.get("title") or item.get("title") or "",
         "summary": {"text": crs, "source": "crs" if crs else "title_only", "url": url + "/summary" if crs else None},
-        "tier": decision.tier,
-        "inclusion_reason": decision.reason,
-        "topics": topic_rules.assign(detail.get("title") or "", crs, text, decision.tier),
+        "tier": tier,
+        "inclusion_reason": reason,
+        "topics": topic_rules.assign(detail.get("title") or "", crs, text, tier),
         "topics_overridden": False,
         "stage": stage,
         "cleared_committee": st.cleared_committee,
@@ -222,7 +242,7 @@ def build(c: Client, item: dict, previous: dict | None, today: date) -> tuple[di
         "sources": [{"name": "Congress.gov", "url": url, "retrieved_at": NOW}],
         "updated_at": NOW,
     }
-    return record, decision.tier, decision.reason
+    return record, tier, reason
 
 
 def main() -> None:
@@ -247,13 +267,16 @@ def main() -> None:
         if terms.core.search(head) or terms.strong.search(head) or terms.standalone_ai.search(head) or k in text_hits:
             cands.append(b)
     built = 0
+    overrides = load_overrides()
     for b in cands:
         rid = f"us-{CONGRESS}-{b['type'].lower()}-{b['number']}"
         out = BILLS / f"{rid}.json"
-        if seen_update.get(rid) == b.get("updateDate") and (out.exists() or rid in state["candidates"]):
+        # A bill a reviewer put in scope gets its record even when the bill itself has not changed.
+        newly_reviewed_in = overrides.get(rid, {}).get("tier") in (1, 2) and not out.exists()
+        if seen_update.get(rid) == b.get("updateDate") and (out.exists() or rid in state["candidates"]) and not newly_reviewed_in:
             continue  # unchanged since the last run
         previous = json.loads(out.read_text()) if out.exists() else None
-        record, tier, reason = build(c, b, previous, today)
+        record, tier, reason = build(c, b, previous, today, overrides)
         built += 1
         state["candidates"][rid] = {"tier": tier, "reason": reason, "title": (b.get("title") or "")[:200]}
         seen_update[rid] = b.get("updateDate")
