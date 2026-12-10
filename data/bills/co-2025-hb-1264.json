@@ -1,0 +1,110 @@
+{
+ "id": "co-2025-hb-1264",
+ "jurisdiction": {
+  "code": "CO",
+  "name": "Colorado",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB1264",
+ "title": "Prohibit Surveillance Data to Set Prices and Wages",
+ "summary": {
+  "text": "Concerning limiting the use of automated analysis of intimate personal data to make inferences that impact a person's financial position.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-18",
+  "last_action": "2025-04-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Committee on Judiciary Postpone Indefinitely",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Lorena Garcia",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-035"
+  },
+  {
+   "name": "Javier Mabrey",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-001"
+  },
+  {
+   "name": "Iman Jodeh",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-029"
+  },
+  {
+   "name": "Michael Weissman",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-028"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-22",
+   "chamber": "lower",
+   "motion": "House Judiciary: Postpone House Bill 25-1264 indefinitely.",
+   "yes": 7,
+   "no": 4,
+   "result": "pass",
+   "url": "https://leg.colorado.gov/content/a695b5fe8606894a87258c7500130dbc-hb25-1264-0-activity-vote-summary"
+  }
+ ],
+ "signals": {
+  "days_since_action": 596,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leg.colorado.gov/sites/default/files/documents/2025A/bills/2025a_1264_01.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-04-22"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CO/bill/HB1264/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

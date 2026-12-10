@@ -1,0 +1,155 @@
+{
+ "id": "ca-2025-sb-928",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB928",
+ "title": "California State University: faculty employees.",
+ "summary": {
+  "text": "An act to add Section 89500.3 to the Education Code, relating to public postsecondary education.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Requires CSU faculty to be a qualified person and expressly limits AI tools to assisting employees, an operative AI-use provision",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-11"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-23"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-08-13"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-08-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-29",
+  "last_action": "2026-08-27",
+  "enacted": "2026-08-27",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State. Chapter 149, Statutes of 2026.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sabrina Cervantes",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "Mike Fong",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-049"
+  },
+  {
+   "name": "Mark Gonzalez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Al Muratsuchi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-066"
+  },
+  {
+   "name": "Darshana Patel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-076"
+  },
+  {
+   "name": "LaShae Sharp-Collins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-079"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-15",
+   "chamber": "upper",
+   "motion": "Do pass and be ordered to the Consent Calendar",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB928"
+  },
+  {
+   "date": "2026-04-23",
+   "chamber": "upper",
+   "motion": "Consent Calendar 2nd SB928 Cervantes",
+   "yes": 37,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB928"
+  },
+  {
+   "date": "2026-06-09",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB928"
+  },
+  {
+   "date": "2026-08-13",
+   "chamber": "lower",
+   "motion": "SB 928 Cervantes Senate Third Reading By Fong",
+   "yes": 74,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260SB928"
+  }
+ ],
+ "signals": {
+  "days_since_action": 104,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.711
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB928#96CHP",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/SB928/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

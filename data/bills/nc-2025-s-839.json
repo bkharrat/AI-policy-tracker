@@ -1,0 +1,80 @@
+{
+ "id": "nc-2025-s-839",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "S839",
+ "title": "Price Transparency Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-04-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-27",
+  "last_action": "2026-04-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Re-ref to Appropriations/Base Budget. If fav, re-ref to Rules and Operations of the Senate",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Woodson Bradley",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-042"
+  },
+  {
+   "name": "DeAndrea Salvador",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-039"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 225,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S839v1.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/S839/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

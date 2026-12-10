@@ -1,0 +1,142 @@
+{
+ "id": "wa-2025-hb-2606",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB2606",
+ "title": "Concerning performance measures, duties, and reporting requirements for the office of privacy and data protection.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Expands the privacy office's duties to review major state agency projects using AI (per the bill report)",
+ "topics": [
+  "employment",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-11"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-03-03"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-21",
+  "last_action": "2026-03-09",
+  "enacted": "2026-03-09",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date 6/11/2026.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Stephanie Barnard",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-008A"
+  },
+  {
+   "name": "Cindy Ryu",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032A"
+  },
+  {
+   "name": "Greg Nance",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023B"
+  },
+  {
+   "name": "Joe Timmons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042B"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-03",
+   "chamber": "lower",
+   "motion": "House Committee on Technology, Economic Development, & Veterans: do pass",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=136262&actionText=TEDV%20-%20Majority%3B%20do%20pass.&mId=33849&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-02-11",
+   "chamber": "lower",
+   "motion": "House 3rd Reading & Final Passage",
+   "yes": 89,
+   "no": 6,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=136262&chamber=House&actionHistoryDate=02-11-2026&indexOnDayByChamber=1&billNumber=2606&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-02-20",
+   "chamber": "upper",
+   "motion": "Senate Committee on Environment, Energy & Technology: do pass",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=136262&actionText=ENET%20-%20Majority%3B%20do%20pass.&mId=33995&isInit=False&biennium=2025-26"
+  },
+  {
+   "date": "2026-02-28",
+   "chamber": "upper",
+   "motion": "Senate 3rd Reading & Final Passage",
+   "yes": 49,
+   "no": 0,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/rollcall/vote?legId=136262&chamber=Senate&actionHistoryDate=02-28-2026&indexOnDayByChamber=1&billNumber=2606&isInit=False&biennium=2025-26"
+  }
+ ],
+ "signals": {
+  "days_since_action": 275,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/House/2606.SL.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/HB2606/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

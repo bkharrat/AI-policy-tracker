@@ -1,0 +1,154 @@
+{
+ "id": "hi-2026-hb-2607",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB2607",
+ "title": "Relating To Publicity Rights.",
+ "summary": {
+  "text": "Protects a person's right to publicity from artificial intelligence deepfakes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in official summary and an AI definition in the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-28",
+  "last_action": "2026-02-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "The committee(s) on ECD recommend(s) that the measure be deferred.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Trish La Chica",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-037"
+  },
+  {
+   "name": "Della au Belatti",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-026"
+  },
+  {
+   "name": "Tina Grandinetti",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-020"
+  },
+  {
+   "name": "Kirstin Kahaloa",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-006"
+  },
+  {
+   "name": "Matthias Kusch",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-001"
+  },
+  {
+   "name": "Nicole Lowen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-007"
+  },
+  {
+   "name": "Lisa Marten",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-051"
+  },
+  {
+   "name": "Ikaika Olds",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-023"
+  },
+  {
+   "name": "Amy Perruso",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Elijah Pierick",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-039"
+  },
+  {
+   "name": "Julie Reyes Oda",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-040"
+  },
+  {
+   "name": "Garner Shimizu",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-032"
+  },
+  {
+   "name": "Kanani Souza",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-043"
+  },
+  {
+   "name": "Adrian Tam",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-024"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 306,
+  "bipartisan_share": 0.286,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2607_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/HB2607/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

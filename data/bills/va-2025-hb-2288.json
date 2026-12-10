@@ -13,9 +13,11 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 0,
- "inclusion_reason": "no core AI terms (weak terms only, or none)",
- "topics": [],
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "sexual-deepfakes"
+ ],
  "topics_overridden": false,
  "stage": "dead",
  "cleared_committee": false,
@@ -135,16 +137,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://lis.virginia.gov/bill-details/20251/HB2288/text/HB2288",
- "has_text": false,
- "flags": [
-  "AI provisions removed in a later version"
- ],
+ "has_text": true,
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/VA/bill/HB2288/2025",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

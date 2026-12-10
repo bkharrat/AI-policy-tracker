@@ -1,0 +1,97 @@
+{
+ "id": "hi-2026-sb-2669",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB2669",
+ "title": "Relating To Human Services.",
+ "summary": {
+  "text": "Establishes the Hawaii Benefits Hub within the Office of Enterprise Technology Services. Appropriates funds.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-23",
+  "last_action": "2026-01-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to GVO/HHS, WAM.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Troy Hashimoto",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-005"
+  },
+  {
+   "name": "Chris Lee",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-025"
+  },
+  {
+   "name": "Angus McKelvey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-006"
+  },
+  {
+   "name": "Joy San Buenaventura",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-002"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 315,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB2669_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/SB2669/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

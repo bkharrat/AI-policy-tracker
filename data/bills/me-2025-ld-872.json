@@ -14,8 +14,11 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
- "topics": [],
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "government-use"
+ ],
  "topics_overridden": false,
  "stage": "dead",
  "cleared_committee": false,
@@ -63,7 +66,7 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP0558&item=1&snum=132",
- "has_text": false,
+ "has_text": true,
  "flags": [
   "failed a recorded step on 2025-06-09"
  ],
@@ -71,8 +74,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/ME/bill/LD872/2025",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

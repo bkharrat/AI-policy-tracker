@@ -313,7 +313,7 @@ def main() -> None:
     # Fail safe: if the raw cache was lost, publish nothing new and keep last night's records.
     wanted = list(ls_state.get("candidates", {}))
     present = sum((LS_BILLS / f"{b}.json").exists() for b in wanted)
-    if wanted and present < 0.5 * len(wanted):
+    if wanted and present < 0.95 * len(wanted):
         print(f"Raw cache incomplete ({present}/{len(wanted)} candidate bills present); keeping existing records.")
         return
 
@@ -429,6 +429,14 @@ def main() -> None:
         (STATE / "volume_guard.json").write_text(json.dumps(new, indent=0))
         for rid in new:
             records.pop(rid)
+
+    # Drop guard: a rule change moves a few percent of bills, never a tenth. A bigger fall means missing
+    # source data (an emptied cache, an API quota), so last night's records stay up and nothing is written.
+    before = sum(1 for r in previous_published.values() if r and r.get("tier") in (1, 2))
+    if before >= 200 and len(records) < 0.9 * before:
+        print(f"DROP GUARD: only {len(records)} state bills would be published, down from {before}; keeping existing records.")
+        (STATE / "drop_guard.json").write_text(json.dumps({"at": NOW, "would_publish": len(records), "published": before}))
+        return
 
     # Rewrite the published set: drop files that are no longer published (e.g. old ID formats).
     for p in BILLS.glob("*.json"):

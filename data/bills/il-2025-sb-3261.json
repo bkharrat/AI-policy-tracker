@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
   "frontier-models",
   "chatbots-minors"
@@ -132,14 +132,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207377&DocName=10400SB3261&DocNum=3261&DocTypeID=SB&LegID=166031&GAID=18&SessionID=114&SpecSess=&Session=",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/SB3261/2025",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

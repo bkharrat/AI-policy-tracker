@@ -1,0 +1,78 @@
+{
+ "id": "ny-2025-s-08589",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S08589",
+ "title": "Requires covered employers to provide notice to certain affected employees prior to any technological displacement; requires reporting; requires a workforce transition period; makes related provisions.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-11-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-11-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-14"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-11-21",
+  "last_action": "2026-05-14",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "PRINT NUMBER 8589C",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Rachel May",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-048"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 209,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S08589&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S08589C",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S08589/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

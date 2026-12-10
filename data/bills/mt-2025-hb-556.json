@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
   "insurance"
  ],
@@ -75,7 +75,7 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://docs.legmt.gov/download-ticket?ticketId=fd87a297-d91d-44e8-a44c-ed5e86d4287a",
- "has_text": false,
+ "has_text": true,
  "flags": [
   "failed a recorded step on 2025-05-20"
  ],
@@ -83,8 +83,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/MT/bill/HB556/2025",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

@@ -14,8 +14,11 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
- "topics": [],
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "sexual-deepfakes"
+ ],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -105,7 +108,7 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb198%20sub1%20enr.htm&yr=2025&sesstype=RS&i=198",
- "has_text": false,
+ "has_text": true,
  "flags": [
   "enacted on one source only; second source never carried the bill"
  ],
@@ -113,8 +116,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/WV/bill/SB198/2025",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

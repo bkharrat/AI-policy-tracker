@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
   "task-forces-studies"
  ],
@@ -170,16 +170,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://lis.virginia.gov/bill-details/20261/HB797/text/CHAP0425",
- "has_text": false,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "has_text": true,
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/VA/bill/HB797/2026",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

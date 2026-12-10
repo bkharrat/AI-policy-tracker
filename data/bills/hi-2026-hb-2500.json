@@ -14,8 +14,10 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
- "topics": [],
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment"
+ ],
  "topics_overridden": false,
  "stage": "dead",
  "cleared_committee": false,
@@ -153,14 +155,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2500_.HTM",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/HI/bill/HB2500/2026",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

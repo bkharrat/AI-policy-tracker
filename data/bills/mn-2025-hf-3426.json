@@ -1,0 +1,108 @@
+{
+ "id": "mn-2025-hf-3426",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "HF3426",
+ "title": "Environment and natural resources trust fund finance bill.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Trust fund bill appropriates $375,000 to develop and validate machine-learning software for karst aquifer modeling, a specific AI development item",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-17"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-04"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-15"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-17",
+  "last_action": "2026-05-18",
+  "enacted": "2026-05-18",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Secretary of State Chapter 104 ",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sydney Jordan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-060A"
+  },
+  {
+   "name": "Rick Hansen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-053B"
+  },
+  {
+   "name": "Aaron Repinski",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-026A"
+  },
+  {
+   "name": "Natalie Zeleznikar",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-003B"
+  },
+  {
+   "name": "Foung Hawj",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-067"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 205,
+  "bipartisan_share": 0.4,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3426/versions/2/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/HF3426/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

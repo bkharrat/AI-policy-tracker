@@ -1,0 +1,115 @@
+{
+ "id": "mo-2026-hb-3068",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB3068",
+ "title": "Modifies and establishes provisions relating to public safety",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-29"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-21",
+  "last_action": "2026-05-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "SCS Voted Do Pass (S)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jeff Myers",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-042"
+  },
+  {
+   "name": "Mike Steinmeyer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Bill Irwin",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-055"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-20",
+   "chamber": "lower",
+   "motion": "House: HBs PERFECTION - INFORMAL HS HCS HBS 3068 & 3049, A.A.",
+   "yes": 92,
+   "no": 44,
+   "result": "pass",
+   "url": "https://documents.house.mo.gov/billtracking/bills261/rollcalls/054.018.pdf"
+  },
+  {
+   "date": "2026-04-22",
+   "chamber": "lower",
+   "motion": "House: HBs FOR THIRD READING HS HCS HBs 3068 & 3049",
+   "yes": 117,
+   "no": 10,
+   "result": "pass",
+   "url": "https://documents.house.mo.gov/billtracking/bills261/rollcalls/056.001.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 216,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/6771H.03P.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/HB3068/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

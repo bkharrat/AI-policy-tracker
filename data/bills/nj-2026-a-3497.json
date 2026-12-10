@@ -1,0 +1,261 @@
+{
+ "id": "nj-2026-a-3497",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A3497",
+ "title": "Establishes \"Forbidding the Algorithmic Inflation of Rent (FAIR) Act.\"",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-06-30"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-06-30"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-07-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-07-20",
+  "enacted": "2026-07-20",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Approved P.L.2026, c.43.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Yvonne Lopez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-019"
+  },
+  {
+   "name": "Margie Donlon",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Chigozie Onyema",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-028"
+  },
+  {
+   "name": "Katie Brennan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-032"
+  },
+  {
+   "name": "Brian Stack",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-033"
+  },
+  {
+   "name": "Teresa Ruiz",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-029"
+  },
+  {
+   "name": "Luanne Peterpaul",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "William Sampson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Shama Haider",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Balvir Singh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Vincent Kearney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-021"
+  },
+  {
+   "name": "Annette Quijano",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Anthony Verrelli",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Sterley Stanley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Shanique Speight",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-029"
+  },
+  {
+   "name": "Rosy Bagolie",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Angela Mcknight",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Raj Mukherji",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-032"
+  },
+  {
+   "name": "Benjie Wimberly",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-035"
+  },
+  {
+   "name": "Joseph Cryan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "John McKeon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-09",
+   "chamber": "lower",
+   "motion": "Assembly Housing and Community Development Committee: Reported with Amendments",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3497"
+  },
+  {
+   "date": "2026-06-08",
+   "chamber": "lower",
+   "motion": "Assembly Appropriations Committee: Reported with Substitution",
+   "yes": 10,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3497"
+  },
+  {
+   "date": "2026-06-23",
+   "chamber": "lower",
+   "motion": "Assembly State and Local Government Committee: Reported with Amendments",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3497"
+  },
+  {
+   "date": "2026-06-30",
+   "chamber": "upper",
+   "motion": "Senate Floor: Substitute for S451 (Voice Vote)",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3497"
+  },
+  {
+   "date": "2026-06-30",
+   "chamber": "lower",
+   "motion": "Assembly Floor: Third Reading - Final Passage",
+   "yes": 57,
+   "no": 22,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3497"
+  },
+  {
+   "date": "2026-06-30",
+   "chamber": "upper",
+   "motion": "Senate Floor: Third Reading - Final Passage",
+   "yes": 33,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3497"
+  }
+ ],
+ "signals": {
+  "days_since_action": 142,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.606
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/PL26/43_.HTM",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A3497/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

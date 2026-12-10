@@ -15,7 +15,10 @@
  },
  "tier": 1,
  "inclusion_reason": "Reviewed individually: Amends the California AI Transparency Act's provenance and AI-detection requirements",
- "topics": [],
+ "topics": [
+  "election-deepfakes",
+  "disclosure-labeling"
+ ],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -144,7 +147,7 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000#94CHP",
- "has_text": false,
+ "has_text": true,
  "flags": [
   "enacted on one source only; second source never carried the bill"
  ],
@@ -152,8 +155,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/SB1000/2025",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

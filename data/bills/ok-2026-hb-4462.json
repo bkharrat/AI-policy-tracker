@@ -1,0 +1,79 @@
+{
+ "id": "ok-2026-hb-4462",
+ "jurisdiction": {
+  "code": "OK",
+  "name": "Oklahoma",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB4462",
+ "title": "Health insurance; prior authorization; utilization review organizations; insurers; exemptions; effective date.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-02",
+  "last_action": "2026-02-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Second Reading referred to Rules",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Carl Newton",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-058"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 309,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20INT/hB/HB4462%20INT.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OK/bill/HB4462/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

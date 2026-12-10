@@ -1,0 +1,166 @@
+{
+ "id": "ca-2025-ab-512",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB512",
+ "title": "Health care coverage: prior authorization.",
+ "summary": {
+  "text": "An act to amend Section 1367.01 of the Health and Safety Code, and to amend Section 10123.135 of the Insurance Code, relating to health care coverage.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "vetoed",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-24"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-02"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-09-10"
+  },
+  {
+   "stage": "vetoed",
+   "date": "2025-10-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-10",
+  "last_action": "2026-01-22",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Consideration of Governor's veto stricken from file.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "John Harabedian",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-041"
+  },
+  {
+   "name": "Darshana Patel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-076"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-22",
+   "chamber": "lower",
+   "motion": "Do pass as amended and be re-referred to the Committee on [Appropriations]",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB512"
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB512"
+  },
+  {
+   "date": "2025-06-02",
+   "chamber": "lower",
+   "motion": "AB 512 Harabedian Assembly Third Reading",
+   "yes": 68,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB512"
+  },
+  {
+   "date": "2025-07-09",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB512"
+  },
+  {
+   "date": "2025-08-18",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB512"
+  },
+  {
+   "date": "2025-08-29",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB512"
+  },
+  {
+   "date": "2025-09-09",
+   "chamber": "upper",
+   "motion": "Assembly 3rd Reading AB512 Harabedian et al. By Becker",
+   "yes": 30,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB512"
+  },
+  {
+   "date": "2025-09-10",
+   "chamber": "lower",
+   "motion": "AB 512 Harabedian Concurrence in Senate Amendments",
+   "yes": 67,
+   "no": 2,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB512"
+  }
+ ],
+ "signals": {
+  "days_since_action": 321,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.25
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB512#93ENR",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB512/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

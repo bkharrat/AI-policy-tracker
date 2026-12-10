@@ -1,0 +1,114 @@
+{
+ "id": "hi-2026-sb-2036",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB2036",
+ "title": "Relating To Consumer Protection.",
+ "summary": {
+  "text": "Prohibits surveillance pricing, or differential pricing based on information collected with electronic surveillance technology. Deems surveillance pricing an unfair and deceptive practice. Provides certain exemptions.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-14",
+  "last_action": "2026-02-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "The committee on LBT deferred the measure.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jarrett Keohokalole",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-024"
+  },
+  {
+   "name": "Stanley Chang",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Carol Fukunaga",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "Troy Hashimoto",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-005"
+  },
+  {
+   "name": "Michelle Kidani",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Joy San Buenaventura",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-002"
+  },
+  {
+   "name": "Dru Kanuha",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 301,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB2036_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/SB2036/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

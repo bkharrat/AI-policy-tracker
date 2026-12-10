@@ -1,0 +1,485 @@
+{
+ "id": "oh-2025-sb-315",
+ "jurisdiction": {
+  "code": "OH",
+  "name": "Ohio",
+  "level": "state"
+ },
+ "session": "136th General Assembly",
+ "identifier": "SB315",
+ "title": "Enact the Enhanced Cybersecurity for SNAP Act",
+ "summary": {
+  "text": "To amend sections 109.85, 117.10, 2903.216, 2913.40, 2923.31, 4113.52, 5101.542, 5164.32, 5164.33, 5164.36, 5164.57, 5167.03, and 5167.18 and to enact sections 103.413, 3901.93, 5101.5411, 5162.138, 5162.139, 5162.1311, 5162.17, 5162.19, 5162.90, 5163.05, 5164.11, 5164.12, 5164.13, 5164.292, 5164.302, 5164.303, 5164.304, 5164.305, 5164.331, 5164.332, 5164.40, 5164.401, 5164.402, 5164.403, 5164.404, 5164.405, 5164.406, 5164.41, 5164.42, 5164.421, 5164.43, and 5167.23 of the Revised Code regarding program integrity for certain components of the Medicaid program, regarding the authority of the Attorney General and Auditor of State, to require Ohio's SNAP program to begin using chip-enabled EBT cards, and to name section 5101.542 of the Revised Code as amended in this act and section 5101.5411 of the Revised Code as enacted in this act the Enhanced Cybersecurity for SNAP Act and to name the remainder of this act the Ohio Medicaid Program Integrity and Fraud Prevention Act.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Enacts sections requiring human review before Medicaid acts on AI or automated review tool findings",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-11-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-20"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-06-10"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-07-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-11-04",
+  "last_action": "2026-10-06",
+  "enacted": "2026-07-07",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective ",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Timothy Schaffer",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-020"
+  },
+  {
+   "name": "Hearcel Craig",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-015"
+  },
+  {
+   "name": "Nickie Antonio",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-023"
+  },
+  {
+   "name": "Willis Blackshear",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Andrew Brenner",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-019"
+  },
+  {
+   "name": "Jerry Cirino",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "William DeMora",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-025"
+  },
+  {
+   "name": "Paula Hicks-Hudson",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "Catherine Ingram",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Terry Johnson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-014"
+  },
+  {
+   "name": "Kyle Koehler",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-010"
+  },
+  {
+   "name": "George Lang",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-004"
+  },
+  {
+   "name": "Beth Liston",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-016"
+  },
+  {
+   "name": "Sandra O'Brien",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-032"
+  },
+  {
+   "name": "Thomas Patton",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-017"
+  },
+  {
+   "name": "Bill Reineke",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-026"
+  },
+  {
+   "name": "Michele Reynolds",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-003"
+  },
+  {
+   "name": "Kristina Roegner",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-027"
+  },
+  {
+   "name": "Mark Romanchuk",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-022"
+  },
+  {
+   "name": "Kent Smith",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "Jane Timken",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-029"
+  },
+  {
+   "name": "Casey Weinstein",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-028"
+  },
+  {
+   "name": "Cindy Abrams",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-029"
+  },
+  {
+   "name": "Tim Barhorst",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-085"
+  },
+  {
+   "name": "Sean Brennan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-014"
+  },
+  {
+   "name": "Gary Click",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-088"
+  },
+  {
+   "name": "Meredith Craig",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-077"
+  },
+  {
+   "name": "Rodney Creech",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-040"
+  },
+  {
+   "name": "Michael Dovilla",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-007"
+  },
+  {
+   "name": "Tex Fischer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-059"
+  },
+  {
+   "name": "Haraz Ghanbari",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-075"
+  },
+  {
+   "name": "Jennifer Gross",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-045"
+  },
+  {
+   "name": "Thomas Hall",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Mark Hiner",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-098"
+  },
+  {
+   "name": "James Hoops",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-081"
+  },
+  {
+   "name": "Marilyn John",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-076"
+  },
+  {
+   "name": "Mark Johnson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-092"
+  },
+  {
+   "name": "Angela King",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-084"
+  },
+  {
+   "name": "Matthew Kishman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-050"
+  },
+  {
+   "name": "Beth Lear",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-061"
+  },
+  {
+   "name": "Adam Mathews",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-056"
+  },
+  {
+   "name": "Ty Mathews",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-083"
+  },
+  {
+   "name": "Riordan McClain",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-087"
+  },
+  {
+   "name": "Kevin Miller",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-069"
+  },
+  {
+   "name": "Melanie Miller",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-067"
+  },
+  {
+   "name": "Johnathan Newman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-080"
+  },
+  {
+   "name": "Phil Plummer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-039"
+  },
+  {
+   "name": "Tracy Richardson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-086"
+  },
+  {
+   "name": "Kevin Ritter",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-094"
+  },
+  {
+   "name": "Monica Robb Blasdel",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-079"
+  },
+  {
+   "name": "Bill Roemer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-031"
+  },
+  {
+   "name": "Jodi Salvo",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-051"
+  },
+  {
+   "name": "Nick Santucci",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-064"
+  },
+  {
+   "name": "Jean Schmidt",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-062"
+  },
+  {
+   "name": "Brian Stewart",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-012"
+  },
+  {
+   "name": "David Thomas",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-065"
+  },
+  {
+   "name": "Josh Williams",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-044"
+  },
+  {
+   "name": "Bernard Willis",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-074"
+  },
+  {
+   "name": "Heidi Workman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-072"
+  },
+  {
+   "name": "Tom Young",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-037"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-20",
+   "chamber": "upper",
+   "motion": "Senate Favorable Passage",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb315/votes"
+  },
+  {
+   "date": "2026-05-20",
+   "chamber": "upper",
+   "motion": "Senate Passed",
+   "yes": 30,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb315/votes"
+  },
+  {
+   "date": "2026-06-10",
+   "chamber": "upper",
+   "motion": "Senate Passed",
+   "yes": 33,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb315/votes"
+  },
+  {
+   "date": "2026-06-10",
+   "chamber": "lower",
+   "motion": "House Favorable Passage",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb315/votes"
+  },
+  {
+   "date": "2026-06-10",
+   "chamber": "lower",
+   "motion": "House Passed",
+   "yes": 88,
+   "no": 10,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb315/votes"
+  }
+ ],
+ "signals": {
+  "days_since_action": 64,
+  "bipartisan_share": 0.167,
+  "lobbying_filings": 0,
+  "momentum": 0.822
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb315/05_EN/pdf/",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OH/bill/SB315/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

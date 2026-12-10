@@ -1,0 +1,88 @@
+{
+ "id": "wv-2026-hb-5513",
+ "jurisdiction": {
+  "code": "WV",
+  "name": "West Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB5513",
+ "title": "To prohibit cloud seeding in WV",
+ "summary": {
+  "text": "The purpose of this bill is to protect the environment and humans from geoengineering experiments.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-13",
+  "last_action": "2026-02-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "To House Government Organization",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Chris Anders",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-097"
+  },
+  {
+   "name": "Ian Masters",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-091"
+  },
+  {
+   "name": "Laura Kimble",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-071"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 299,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb5513%20intr.htm&yr=2026&sesstype=RS&i=5513",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WV/bill/HB5513/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

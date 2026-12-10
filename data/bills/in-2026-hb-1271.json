@@ -1,0 +1,159 @@
+{
+ "id": "in-2026-hb-1271",
+ "jurisdiction": {
+  "code": "IN",
+  "name": "Indiana",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1271",
+ "title": "Payment of health claims.",
+ "summary": {
+  "text": "Payment of health claims. Requires a hospital to: (1) disclose information concerning payment assistance programs; (2) post signs concerning the programs in specified locations of the hospital; and (3) make information concerning the programs available to individuals through the hospital's patient portal. Requires a hospital to make a reasonable effort to notify individuals of available payment assistance programs before beginning a collection action against the individual. Prohibits the use of downcoding in a specified manner. Prohibits a provider from using an automated process, system, or tool to submit a health benefits claim without the review of a provider or other person involved in the development of the claim for submission. Prohibits an insurer that issues a policy of accident and sickness insurance (insurer) and a health maintenance organization from retroactively reducing the reimbursement rate for any CPT code. Sets forth limitations on the time frame in which an insurer and a health maintenance organization: (1) may request repayment of an overpayment, adjust a subsequent claim, recoup a paid claim, or retroactively audit a paid claim; and (2) is required to correct a payment error to a provider. Provides that if an insurer or a health maintenance organization recoups payment from a provider due to an error in coordination of benefits, the provider may submit a claim for the same services to the appropriate insurer or health maintenance organization.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Bars insurers from using AI or automated tools as the sole basis to downcode claims and requires them to disclose AI use in adverse determinations",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-06"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-02-25"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-03-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-06",
+  "last_action": "2026-03-04",
+  "enacted": "2026-03-04",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Law 88",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Julie McGuire",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-093"
+  },
+  {
+   "name": "Lori Goss-Reaves",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Martin Carbaugh",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-081"
+  },
+  {
+   "name": "Victoria Garcia Wilburn",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Elizabeth Brown",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Michael Crider",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-028"
+  },
+  {
+   "name": "Tyler Johnson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Lonnie Randolph",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-002"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-02",
+   "chamber": "lower",
+   "motion": "House - Third reading",
+   "yes": 85,
+   "no": 0,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1271/rollcalls/HB1271.179_H.pdf"
+  },
+  {
+   "date": "2026-02-24",
+   "chamber": "upper",
+   "motion": "Senate - Third reading",
+   "yes": 46,
+   "no": 1,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1271/rollcalls/HB1271.248_S.pdf"
+  },
+  {
+   "date": "2026-02-26",
+   "chamber": "lower",
+   "motion": "House - House concurred with Senate amendments",
+   "yes": 87,
+   "no": 0,
+   "result": "pass",
+   "url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1271/rollcalls/HB1271.391_H.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 280,
+  "bipartisan_share": 0.25,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1271/HB1271.07.ENRS.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IN/bill/HB1271/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

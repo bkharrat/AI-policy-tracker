@@ -1,0 +1,160 @@
+{
+ "id": "md-2026-sb-387",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB387",
+ "title": "Food Retailers and Third-Party Food Delivery Service Providers - Dynamic Pricing and Personal Data (Protection From Predatory Pricing Act)",
+ "summary": {
+  "text": "Prohibiting a food retailer and a third-party food delivery service provider from engaging in the practice of dynamic pricing or using consumer data to set a price for consumer goods or services; prohibiting a food retailer and a third-party food delivery service provider from using protected class data to offer, advertise, or sell a consumer good or service under certain circumstances; making a violation of the Act an unfair, abusive, or deceptive trade practice that is subject to certain enforcement and penalties; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-27"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-27",
+  "last_action": "2026-03-24",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 3/31 at 1:00 p.m.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Malcolm Augustine",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-047"
+  },
+  {
+   "name": "Benjamin Brooks",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-010"
+  },
+  {
+   "name": "Nick Charles",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "Kevin Harris",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Shelly Hettleman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Cheryl Kagan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Nancy King",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-039"
+  },
+  {
+   "name": "Clarence Lam",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Karen Lewis Young",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Sara Love",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-016"
+  },
+  {
+   "name": "Katie Hester",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Charles Sydnor",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-044"
+  },
+  {
+   "name": "Craig Zucker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-23",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 31,
+   "no": 12,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2026RS/votes/Senate/0635.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 260,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0387t.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/SB387/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

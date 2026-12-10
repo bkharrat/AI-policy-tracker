@@ -15,7 +15,10 @@
  },
  "tier": 2,
  "inclusion_reason": "Reviewed individually: Budget Act of 2026 provides up to $2.2M for CDCR to deploy AI notetaking in its health records, with quarterly reporting and patient-consent and accuracy policies",
- "topics": [],
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -108,7 +111,7 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB109#95CHP",
- "has_text": false,
+ "has_text": true,
  "flags": [
   "enacted on one source only; second source never carried the bill"
  ],
@@ -116,8 +119,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/AB109/2025",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

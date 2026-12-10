@@ -13,9 +13,12 @@
   "source": "title_only",
   "url": null
  },
- "tier": 0,
- "inclusion_reason": "no core AI terms (weak terms only, or none)",
- "topics": [],
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -240,17 +243,16 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm",
- "has_text": false,
+ "has_text": true,
  "flags": [
-  "enacted on one source only; second source never carried the bill",
-  "AI provisions removed in a later version"
+  "enacted on one source only; second source never carried the bill"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/TX/bill/SB1188/2025",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

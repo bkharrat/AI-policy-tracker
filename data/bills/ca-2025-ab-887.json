@@ -1,0 +1,149 @@
+{
+ "id": "ca-2025-ab-887",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB887",
+ "title": "Pupil instruction: high schools: computer science courses: California Computer Science Demonstration Grant Program: reporting.",
+ "summary": {
+  "text": "An act to add Section 51220.9 to, and to add and repeal Section 51220.8 of, the Education Code, relating to pupil instruction.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-19",
+  "last_action": "2025-08-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "In committee: Held under submission.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Marc Berman",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-023"
+  },
+  {
+   "name": "Josh Becker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Lori Wilson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Steve Bennett",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Juan Carrillo",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-26",
+   "chamber": "lower",
+   "motion": "Do pass and be re-referred to the Committee on [Appropriations]",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB887"
+  },
+  {
+   "date": "2025-05-23",
+   "chamber": "lower",
+   "motion": "Do pass",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB887"
+  },
+  {
+   "date": "2025-06-02",
+   "chamber": "lower",
+   "motion": "AB 887 Berman Assembly Third Reading",
+   "yes": 77,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB887"
+  },
+  {
+   "date": "2025-07-16",
+   "chamber": "upper",
+   "motion": "Do pass as amended, but first amend, and re-refer to the Committee on [Appropriations]",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB887"
+  },
+  {
+   "date": "2025-08-18",
+   "chamber": "upper",
+   "motion": "Placed on suspense file",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB887"
+  }
+ ],
+ "signals": {
+  "days_since_action": 467,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB887#97AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB887/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

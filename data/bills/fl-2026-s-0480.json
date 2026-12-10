@@ -1,0 +1,97 @@
+{
+ "id": "fl-2026-s-0480",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S0480",
+ "title": "Information Technology",
+ "summary": {
+  "text": "Providing for a type two transfer of the duties and functions of the Florida Digital Service from the Department of Management Services to the Division of Integrated Government Innovation and Technology; creating the Division of Integrated Government Innovation and Technology (DIGIT) within the Executive Office of the Governor; requiring DIGIT to operate as the state enterprise organization for information technology governance and as the lead entity responsible for understanding needs and environments, creating standards and strategy, supporting state agency technology efforts, and reporting on the state of information technology in this state, etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-12",
+  "last_action": "2026-03-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died on Calendar",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Gayle Harrell",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-031"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-04",
+   "chamber": "upper",
+   "motion": "Senate Appropriations Committee on Agriculture, Environment, and General Government",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/480/Vote/2026-02-04%200345PM~S00480%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2026-02-12",
+   "chamber": "upper",
+   "motion": "Senate Appropriations",
+   "yes": 18,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/480/Vote/2026-02-12%200900AM~S00480%20Vote%20Record.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 271,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/480/BillText/c2/HTML",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/S0480/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

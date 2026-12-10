@@ -1,0 +1,149 @@
+{
+ "id": "ca-2025-ab-2071",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB2071",
+ "title": "Pupil instruction: digital wellness.",
+ "summary": {
+  "text": "An act to amend Sections 51928 and 51929 of the Education Code, relating to pupil instruction.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-02"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-28"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-08-31"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-09-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-18",
+  "last_action": "2026-09-10",
+  "enacted": "2026-09-10",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Chaptered by Secretary of State - Chapter 186, Statutes of 2026.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Josh Hoover",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-007"
+  },
+  {
+   "name": "Tom Umberg",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-034"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-08",
+   "chamber": "lower",
+   "motion": "Do pass as amended, and be re-referred to the Committee on [Appropriations] with recommendation: To Consent Calendar",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2071"
+  },
+  {
+   "date": "2026-05-06",
+   "chamber": "lower",
+   "motion": "Do pass. To Consent Calendar",
+   "yes": 14,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2071"
+  },
+  {
+   "date": "2026-05-28",
+   "chamber": "lower",
+   "motion": "AB 2071 Hoover Assembly Third Reading",
+   "yes": 75,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2071"
+  },
+  {
+   "date": "2026-07-01",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Appropriations] with the recommendation: To Consent Calendar",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2071"
+  },
+  {
+   "date": "2026-08-10",
+   "chamber": "upper",
+   "motion": "Consent Calendar 2nd AB2071 Hoover et al",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2071"
+  },
+  {
+   "date": "2026-08-31",
+   "chamber": "lower",
+   "motion": "AB 2071 Hoover Concurrence in Senate Amendments",
+   "yes": 77,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2071"
+  }
+ ],
+ "signals": {
+  "days_since_action": 90,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.75
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2071#94CHP",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB2071/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

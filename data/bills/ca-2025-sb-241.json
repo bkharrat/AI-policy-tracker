@@ -15,7 +15,9 @@
  },
  "tier": 2,
  "inclusion_reason": "Reviewed individually: Requires community college positions to be held by a qualified person and expressly limits AI tools to assisting staff, an operative AI-use provision",
- "topics": [],
+ "topics": [
+  "employment"
+ ],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -117,16 +119,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB241#96CHP",
- "has_text": false,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "has_text": true,
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/SB241/2025",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

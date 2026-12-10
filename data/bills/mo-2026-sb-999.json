@@ -1,0 +1,108 @@
+{
+ "id": "mo-2026-sb-999",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB999",
+ "title": "Modifies provisions relating to vulnerable persons",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-08"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-06"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-13"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-07-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-01",
+  "last_action": "2026-07-13",
+  "enacted": "2026-07-13",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by Governor",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Brad Hudson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-033"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-06",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading",
+   "yes": 18,
+   "no": 14,
+   "result": "pass",
+   "url": "https://www.senate.mo.gov/26info/Journals/RDay6205061522-1559.pdf#1552.2"
+  },
+  {
+   "date": "2026-05-13",
+   "chamber": "lower",
+   "motion": "House: SBs FOR THIRD READING SS#2 SB 999",
+   "yes": 102,
+   "no": 46,
+   "result": "pass",
+   "url": "https://documents.house.mo.gov/billtracking/bills261/rollcalls/069.012.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 149,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.586
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.senate.mo.gov/26info/pdf-bill/tat/SB999.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/SB999/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

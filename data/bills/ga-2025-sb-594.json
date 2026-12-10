@@ -1,0 +1,145 @@
+{
+ "id": "ga-2025-sb-594",
+ "jurisdiction": {
+  "code": "GA",
+  "name": "Georgia",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB594",
+ "title": "Internet and E-mail Fraud; the criminal offense of digital identity fraud; establish",
+ "summary": {
+  "text": "A BILL to be entitled an Act to amend Part 4 of Article 6 of Chapter 9 of Title 16 of the Official Code of Georgia Annotated, relating to internet and e-mail fraud, so as to establish the criminal offense of digital identity fraud; to provide for criminal penalties; to require social media platform operators to evaluate claims of digital identify fraud; to provide for civil penalties; to provide for enforcement; to provide for a cause of action and damages; to provide for definitions; to provide for related matters; to provide for an effective date and applicability; to repeal conflicting laws; and for other purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "election-deepfakes",
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-25"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-25",
+  "last_action": "2026-03-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Passed/Adopted By Substitute",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Timothy Bearden",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-030"
+  },
+  {
+   "name": "Brian Strickland",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-042"
+  },
+  {
+   "name": "Bo Hatchett",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-050"
+  },
+  {
+   "name": "Jason Anavitarte",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "Clint Dixon",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-045"
+  },
+  {
+   "name": "Matt Brass",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Shawn Still",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-048"
+  },
+  {
+   "name": "Tyler Smith",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-018"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-06",
+   "chamber": "upper",
+   "motion": "Passage: Senate Vote #662",
+   "yes": 50,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.legis.ga.gov/legislation/73658#26127"
+  },
+  {
+   "date": "2026-03-25",
+   "chamber": "lower",
+   "motion": "Passage: House Vote #766",
+   "yes": 159,
+   "no": 6,
+   "result": "pass",
+   "url": "https://www.legis.ga.gov/legislation/73658#26339"
+  }
+ ],
+ "signals": {
+  "days_since_action": 259,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/247525",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/GA/bill/SB594/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

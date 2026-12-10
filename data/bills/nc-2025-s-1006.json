@@ -1,0 +1,98 @@
+{
+ "id": "nc-2025-s-1006",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "S1006",
+ "title": "K-12 Innovation and Transformation Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-30"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-30",
+  "last_action": "2026-06-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Re-ref Com On Appropriations/Base Budget",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Michael Lee",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-007"
+  },
+  {
+   "name": "Dana Jones",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "Kevin Corbin",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-050"
+  },
+  {
+   "name": "Timothy Moffitt",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-048"
+  },
+  {
+   "name": "Brad Overcash",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-043"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 189,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S1006v2.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/S1006/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

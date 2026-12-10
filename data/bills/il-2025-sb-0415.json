@@ -13,9 +13,11 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 0,
- "inclusion_reason": "no core AI terms (weak terms only, or none)",
- "topics": [],
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "facial-recognition"
+ ],
  "topics_overridden": false,
  "stage": "dead",
  "cleared_committee": true,
@@ -152,16 +154,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=197850&DocName=10400SB0415eng&DocNum=415&DocTypeID=SB&LegID=158060&GAID=18&SessionID=114&SpecSess=&Session=",
- "has_text": false,
- "flags": [
-  "AI provisions removed in a later version"
- ],
+ "has_text": true,
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/SB0415/2025",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

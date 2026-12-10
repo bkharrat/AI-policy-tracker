@@ -1,0 +1,86 @@
+{
+ "id": "nc-2025-s-1046",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "S1046",
+ "title": "A.I. in Environmental Permitting",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-30"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-05-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-30",
+  "last_action": "2026-05-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Ref To Com On Rules and Operations of the Senate",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Steve Jarvis",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-030"
+  },
+  {
+   "name": "Michael Lee",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-007"
+  },
+  {
+   "name": "Timothy Moffitt",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-048"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 219,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S1046v1.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/S1046/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

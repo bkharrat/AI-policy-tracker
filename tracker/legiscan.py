@@ -72,6 +72,9 @@ class Client:
             r.raise_for_status()
             data = r.json()
             if data.get("status") != "OK":
+                if "maximum query count" in str(data):  # the month's quota is used up: every further call fails
+                    self.calls = self.max_calls
+                    raise Budget("monthly query limit reached")
                 raise RuntimeError(f"LegiScan {op} error: {str(data)[:300]}")
             return data
         r.raise_for_status()

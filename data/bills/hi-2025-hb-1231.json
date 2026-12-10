@@ -1,0 +1,218 @@
+{
+ "id": "hi-2025-hb-1231",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB1231",
+ "title": "Relating To Traffic Safety.",
+ "summary": {
+  "text": "Establish a safe routes to school program vehicle registration surcharge on certain motor vehicle registrations to be imposed and collected no later than 12/31/2025. Prohibits the use of facial recognition software in the operation of any photo red light imaging detector systems or automated speed enforcement systems. Clarifies the citations and summons procedures for the Automated Speed Enforcement Detector Systems Program. (CD1)",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-27"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-28"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-01"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-22",
+  "last_action": "2025-06-25",
+  "enacted": "2025-06-25",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Act 212, on 06/25/2025 (Gov. Msg. No. 1314).",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Trish La Chica",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-037"
+  },
+  {
+   "name": "David Alcos",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-041"
+  },
+  {
+   "name": "Terez Amato",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Sue Keohokapu-Lee Loy",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-002"
+  },
+  {
+   "name": "Darius Kila",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-044"
+  },
+  {
+   "name": "Matthias Kusch",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-001"
+  },
+  {
+   "name": "Mike Lee",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-050"
+  },
+  {
+   "name": "Lauren Matsumoto",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Tyson Miyake",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-010"
+  },
+  {
+   "name": "Ikaika Olds",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-023"
+  },
+  {
+   "name": "Amy Perruso",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Elijah Pierick",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-039"
+  },
+  {
+   "name": "Sean Quinlan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-047"
+  },
+  {
+   "name": "Adrian Tam",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-024"
+  },
+  {
+   "name": "Chris Todd",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-003"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-18",
+   "chamber": "upper",
+   "motion": "Senate Transportation and Culture and the Arts: Passed, With Amendments",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1231&year=2025"
+  },
+  {
+   "date": "2025-04-01",
+   "chamber": "upper",
+   "motion": "Senate Ways and Means: Passed, Unamended",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1231&year=2025"
+  },
+  {
+   "date": "2025-04-01",
+   "chamber": "upper",
+   "motion": "Senate Judiciary: Passed, Unamended",
+   "yes": 4,
+   "no": 1,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1231&year=2025"
+  },
+  {
+   "date": "2025-04-25",
+   "chamber": "lower",
+   "motion": "House Conference: Passed, With Amendments",
+   "yes": 3,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1231&year=2025"
+  },
+  {
+   "date": "2025-04-25",
+   "chamber": "upper",
+   "motion": "Senate Conference: Passed, With Amendments",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1231&year=2025"
+  }
+ ],
+ "signals": {
+  "days_since_action": 532,
+  "bipartisan_share": 0.2,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2025/bills/HB1231_CD1_.HTM",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/HB1231/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

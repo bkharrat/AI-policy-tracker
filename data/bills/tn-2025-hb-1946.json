@@ -20,7 +20,7 @@
   "task-forces-studies"
  ],
  "topics_overridden": false,
- "stage": "enacted",
+ "stage": "passed_both",
  "cleared_committee": false,
  "stage_history": [
   {
@@ -39,7 +39,7 @@
  "dates": {
   "introduced": "2026-01-22",
   "last_action": "2026-05-27",
-  "enacted": "2026-05-27",
+  "enacted": null,
   "effective": null,
   "session_ends": null
  },
@@ -124,7 +124,7 @@
   "days_since_action": 196,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.5
+  "momentum": 0.4
  },
  "lobbying": [],
  "similar_bills": [],
@@ -132,14 +132,14 @@
  "text_url": "https://publications.tnsosfiles.com/acts/114/pub/pc1082.pdf",
  "has_text": true,
  "flags": [
-  "enacted on one source only; second source never carried the bill"
+  "enactment pending second-source confirmation"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/TN/bill/HB1946/2025",
-   "retrieved_at": "2026-12-09T23:34:13Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-09T23:34:13Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

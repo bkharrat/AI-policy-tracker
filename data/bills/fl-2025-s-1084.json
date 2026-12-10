@@ -1,0 +1,106 @@
+{
+ "id": "fl-2025-s-1084",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "S1084",
+ "title": "Sexual Cyberharassment",
+ "summary": {
+  "text": "Providing criminal penalties for persons who sexually cyberharass other persons with specified intent or purpose; authorizing an aggrieved person to initiate a civil action to recover punitive damages; providing time limitations for commencing prosecution for violations of sexual cyberharassment, etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "a definition in the bill relies on AI (e.g. AI-generated images)",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-24",
+  "last_action": "2025-04-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Laid on Table, companion bill(s) passed, see CS/CS/HB 1451 (Ch. 2025-84)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jonathan Martin",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-033"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-18",
+   "chamber": "upper",
+   "motion": "Senate Criminal Justice",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2025/1084/Vote/2025-03-18%200330PM~S01084%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2025-04-10",
+   "chamber": "upper",
+   "motion": "Senate Appropriations Committee on Criminal and Civil Justice",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2025/1084/Vote/2025-04-10%201100AM~S01084%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2025-04-22",
+   "chamber": "upper",
+   "motion": "Senate Fiscal Policy",
+   "yes": 18,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2025/1084/Vote/2025-04-22%201100AM~S01084%20Vote%20Record.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 589,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2025/1084/BillText/c1/HTML",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/S1084/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}
