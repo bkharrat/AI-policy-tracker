@@ -65,6 +65,9 @@ BILL_RE = re.compile(
     r"(?!\d|[.,]\d| ?- ?\d)"                                # not 123456, 3.5, 1,000 or 119-21
     r"(?:(?!\w)|(?=[A-Z][a-z]))"                            # not "5G"; allows "H.R. 2866No Visas Act"
 )
+# Wording right after a bill number that places it in an earlier Congress. Reports for 2025 and 2026 still
+# name bills of the 118th Congress, and the same number belongs to a different bill in the 119th.
+EARLIER_CONGRESS = re.compile(r"11[0-8]th|(previous|prior|last) congress|\bAct,? (of )?20(1\d|2[0-4])\b", re.I)
 NOT_AI = re.compile(r"\bAI/ANs?\b")  # American Indian/Alaska Native, common in health filings
 
 
@@ -123,7 +126,7 @@ def bill_refs(text: str | None, year: int | None) -> list[str]:
     text = " ".join(text.split())
     out = []
     for m in BILL_RE.finditer(text):
-        if "118th" in text[m.end():m.end() + 20]:  # "H.R. 4366 (118th Congress)"
+        if EARLIER_CONGRESS.search(text[m.end():m.end() + 90].split(";")[0]):  # "H.R. 4366 (118th Congress)", "S.2714, CREATE AI Act of 2023"
             continue
         if m["res"]:
             if m["hr"]:
@@ -355,8 +358,22 @@ def org_summaries(current: list[tuple[str, dict]], state: dict) -> dict:
     return out
 
 
+def drop_later_bills(filings: dict, introduced: dict[str, str]) -> dict:
+    """A report cannot have lobbied on a bill introduced after the report was filed: the number it names
+    belongs to an earlier Congress's bill ("H.R.10515 American Relief Act, 2025" in a report signed in
+    October 2025). The filing date is used, not the quarter's end, because reports filed in July for the
+    second quarter properly name bills that received their number in early July."""
+    out = {}
+    for uuid, r in filings.items():
+        filed = (r.get("posted") or "")[:10] or "9999"
+        keep = [b for b in r["bills"] if not (introduced.get(b) and introduced[b] > filed)]
+        out[uuid] = r if len(keep) == len(r["bills"]) else {**r, "bills": keep}
+    return out
+
+
 def build_output(state: dict) -> dict:
-    current = sorted(latest(state["filings"]).items(), key=lambda kv: kv[1]["client"])
+    introduced = {p.stem: (json.loads(p.read_text()).get("dates") or {}).get("introduced") or "" for p in BILLS.glob("us-119-*.json")}
+    current = sorted(drop_later_bills(latest(state["filings"]), introduced).items(), key=lambda kv: kv[1]["client"])
     current.sort(key=lambda kv: kv[1]["period"], reverse=True)  # newest quarter first, then client
     by_bill, ai_general, clients = {}, [], {}
     for uuid, r in current:
@@ -442,16 +459,24 @@ def main() -> None:
                     help="API requests allowed this run (about 1.5 s each); the next run continues from the cursor")
     ap.add_argument("--full", action="store_true", help="forget the cursor and saved filings; read both years again")
     ap.add_argument("--attach-only", action="store_true", help="copy data/lobbying.json into the bill records; no API calls")
+    ap.add_argument("--reread", action="store_true", help="read both years again, keeping the saved reports in place meanwhile")
+    ap.add_argument("--rebuild", action="store_true", help="rebuild data/lobbying.json from the saved filings; no API calls")
     ap.add_argument("--no-attach", action="store_true", help="update data/lobbying.json only; the nightly run copies it into bill records")
     args = ap.parse_args()
     if args.attach_only:
         print(f"Lobbying: {attach(BILLS)} bill records updated from {OUT.name}")
+        return
+    if args.rebuild:
+        OUT.write_text(json.dumps(build_output(load_state()), indent=1, ensure_ascii=False))
+        print(f"Lobbying: {OUT.name} rebuilt from saved filings; {attach(BILLS)} bill records updated")
         return
     key = os.environ.get("LDA_API_KEY")
     if not key:
         raise SystemExit("LDA_API_KEY is not set")
     c, terms = Client(key, args.max_pages), load_terms()
     state = new_state() if args.full else load_state()
+    if args.reread:  # read every report again with today's rules; saved reports stay published until each is re-read
+        state["cursor"], state["cursor_at_start"] = {}, {}
     tracked = {p.stem for p in BILLS.glob("us-119-*.json")}
     if not state["cursor"]:
         state["tracked"] = sorted(tracked)  # a fresh backfill checks every filing against today's bills

@@ -3073,10 +3073,6 @@
      "reports": 5
     },
     {
-     "id": "us-119-hr-6529",
-     "reports": 2
-    },
-    {
      "id": "us-119-hr-9339",
      "reports": 2
     }
@@ -4678,7 +4674,7 @@
     },
     {
      "id": "us-119-hr-5584",
-     "reports": 6
+     "reports": 5
     },
     {
      "id": "us-119-hr-6361",
@@ -4911,7 +4907,7 @@
     },
     {
      "id": "us-119-hr-5166",
-     "reports": 6
+     "reports": 5
     },
     {
      "id": "us-119-hr-7757",
@@ -5172,10 +5168,6 @@
      "reports": 3
     },
     {
-     "id": "us-119-s-5238",
-     "reports": 3
-    },
-    {
      "id": "us-119-hr-8800",
      "reports": 2
     },
@@ -5189,6 +5181,10 @@
     },
     {
      "id": "us-119-hr-9619",
+     "reports": 1
+    },
+    {
+     "id": "us-119-s-5238",
      "reports": 1
     },
     {
@@ -6205,7 +6201,7 @@
    "bills": [
     {
      "id": "us-119-hr-5360",
-     "reports": 7
+     "reports": 5
     },
     {
      "id": "us-119-s-2750",
@@ -6676,32 +6672,6 @@
    ],
    "latest": "2026 Q3"
   },
-  "AMERICAN FARM BUREAU FED": {
-   "name": "AMERICAN FARM BUREAU FED",
-   "names": [
-    "AMERICAN FARM BUREAU FED"
-   ],
-   "ai_reports": 3,
-   "ai_spend": 930000,
-   "ai_spend_by_period": {
-    "2025 Q1": 320000.0,
-    "2025 Q2": 340000.0,
-    "2025 Q3": 270000.0
-   },
-   "total_by_year": {
-    "2025": 1180000,
-    "2026": 780683
-   },
-   "bills": [
-    {
-     "id": "us-119-s-4069",
-     "reports": 3
-    }
-   ],
-   "firms": [],
-   "activities": [],
-   "latest": "2025 Q3"
-  },
   "AMERICAN FED OF GOVERNMENT EMPLOYEES": {
    "name": "AMERICAN FED OF GOVERNMENT EMPLOYEES AFL-CIO",
    "names": [
@@ -6932,10 +6902,6 @@
      "reports": 4
     },
     {
-     "id": "us-119-hr-6529",
-     "reports": 3
-    },
-    {
      "id": "us-119-hr-7985",
      "reports": 3
     },
@@ -6949,10 +6915,6 @@
     },
     {
      "id": "us-119-hr-8210",
-     "reports": 2
-    },
-    {
-     "id": "us-119-hr-8488",
      "reports": 2
     },
     {
@@ -7595,10 +7557,6 @@
    },
    "bills": [
     {
-     "id": "us-119-hr-1608",
-     "reports": 1
-    },
-    {
      "id": "us-119-hr-8398",
      "reports": 1
     }
@@ -7888,10 +7846,6 @@
    },
    "bills": [
     {
-     "id": "us-119-hr-6529",
-     "reports": 2
-    },
-    {
      "id": "us-119-hr-8800",
      "reports": 2
     },
@@ -8103,16 +8057,16 @@
    },
    "bills": [
     {
-     "id": "us-119-hr-4954",
-     "reports": 7
-    },
-    {
      "id": "us-119-hr-633",
      "reports": 7
     },
     {
      "id": "us-119-s-146",
      "reports": 7
+    },
+    {
+     "id": "us-119-hr-4954",
+     "reports": 5
     },
     {
      "id": "us-119-hr-7985",
@@ -8191,11 +8145,9 @@
    "names": [
     "AMERICAN PUBLIC POWER ASSOCIATION"
    ],
-   "ai_reports": 5,
-   "ai_spend": 1430000,
+   "ai_reports": 3,
+   "ai_spend": 900000,
    "ai_spend_by_period": {
-    "2025 Q3": 290000.0,
-    "2025 Q4": 240000.0,
     "2026 Q1": 300000.0,
     "2026 Q2": 310000.0,
     "2026 Q3": 290000.0
@@ -8207,7 +8159,7 @@
    "bills": [
     {
      "id": "us-119-hr-7786",
-     "reports": 5
+     "reports": 3
     },
     {
      "id": "us-119-hr-4503",
@@ -8314,7 +8266,7 @@
    "bills": [
     {
      "id": "us-119-s-2714",
-     "reports": 12
+     "reports": 10
     },
     {
      "id": "us-119-hr-3919",
@@ -10305,10 +10257,6 @@
     {
      "id": "us-119-s-2296",
      "reports": 1
-    },
-    {
-     "id": "us-119-hr-9183",
-     "reports": 1
     }
    ],
    "firms": [
@@ -10843,12 +10791,7 @@
     "2025": 530483,
     "2026": 346199
    },
-   "bills": [
-    {
-     "id": "us-119-s-2750",
-     "reports": 1
-    }
-   ],
+   "bills": [],
    "firms": [
     "DLA PIPER LLP (US)"
    ],
@@ -11001,6 +10944,30 @@
     }
    ],
    "latest": "2026 Q3"
+  },
+  "ASSOCIATION OF EQUIPMENT MANUFACTURERS": {
+   "name": "ASSOCIATION OF EQUIPMENT MANUFACTURERS",
+   "names": [
+    "ASSOCIATION OF EQUIPMENT MANUFACTURERS"
+   ],
+   "ai_reports": 1,
+   "ai_spend": 980000,
+   "ai_spend_by_period": {
+    "2025 Q4": 980000.0
+   },
+   "total_by_year": {
+    "2025": 3430000,
+    "2026": 3310000
+   },
+   "bills": [
+    {
+     "id": "us-119-hr-6571",
+     "reports": 1
+    }
+   ],
+   "firms": [],
+   "activities": [],
+   "latest": "2025 Q4"
   },
   "ASSOCIATION OF INTERNATIONAL CERTIFIED PROFESSIONAL ACCOUNTANTS": {
    "name": "ASSOCIATION OF INTERNATIONAL CERTIFIED PROFESSIONAL ACCOUNTANTS (AICPA)",
@@ -11200,10 +11167,9 @@
    "names": [
     "ASTRAZENECA PHARMACEUTICALS LP"
    ],
-   "ai_reports": 3,
-   "ai_spend": 3260000,
+   "ai_reports": 2,
+   "ai_spend": 2020000,
    "ai_spend_by_period": {
-    "2025 Q1": 1240000.0,
     "2025 Q3": 1350000.0,
     "2025 Q4": 670000.0
    },
@@ -11215,10 +11181,6 @@
     {
      "id": "us-119-hr-1",
      "reports": 2
-    },
-    {
-     "id": "us-119-hr-4695",
-     "reports": 1
     }
    ],
    "firms": [
@@ -12423,6 +12385,32 @@
    ],
    "activities": [],
    "latest": "2025 Q4"
+  },
+  "BERKSHIRE HATHAWAY ENERGY": {
+   "name": "BERKSHIRE HATHAWAY ENERGY",
+   "names": [
+    "BERKSHIRE HATHAWAY ENERGY"
+   ],
+   "ai_reports": 1,
+   "ai_spend": 260000,
+   "ai_spend_by_period": {
+    "2026 Q2": 260000.0
+   },
+   "total_by_year": {
+    "2025": 1100000,
+    "2026": 880000
+   },
+   "bills": [
+    {
+     "id": "us-119-hr-9339",
+     "reports": 1
+    }
+   ],
+   "firms": [
+    "THE WASHINGTON TAX & PUBLIC POLICY GROUP"
+   ],
+   "activities": [],
+   "latest": "2026 Q2"
   },
   "BIGBEAR AI": {
    "name": "BIGBEAR.AI",
@@ -13632,10 +13620,6 @@
    "bills": [
     {
      "id": "us-119-hr-10044",
-     "reports": 1
-    },
-    {
-     "id": "us-119-hr-9334",
      "reports": 1
     }
    ],
@@ -15577,6 +15561,34 @@
    ],
    "latest": "2026 Q3"
   },
+  "BUMBLE TRADING": {
+   "name": "BUMBLE TRADING LLC",
+   "names": [
+    "BUMBLE TRADING LLC"
+   ],
+   "ai_reports": 3,
+   "ai_spend": 150000,
+   "ai_spend_by_period": {
+    "2026 Q1": 50000.0,
+    "2026 Q2": 50000.0,
+    "2026 Q3": 50000.0
+   },
+   "total_by_year": {
+    "2025": 200000,
+    "2026": 150000
+   },
+   "bills": [
+    {
+     "id": "us-119-s-1837",
+     "reports": 3
+    }
+   ],
+   "firms": [
+    "AVOQ, LLC"
+   ],
+   "activities": [],
+   "latest": "2026 Q3"
+  },
   "BURRELL INTERNATIONAL GROUP": {
    "name": "BURRELL INTERNATIONAL GROUP LLC (ON BEHALF OF SENTRY VIEW SYSTEMS, INC.)",
    "names": [
@@ -17465,18 +17477,6 @@
    },
    "bills": [
     {
-     "id": "us-119-hr-6461",
-     "reports": 7
-    },
-    {
-     "id": "us-119-s-2714",
-     "reports": 7
-    },
-    {
-     "id": "us-119-s-2750",
-     "reports": 7
-    },
-    {
      "id": "us-119-hr-2794",
      "reports": 6
     },
@@ -17493,11 +17493,23 @@
      "reports": 5
     },
     {
+     "id": "us-119-s-2714",
+     "reports": 5
+    },
+    {
+     "id": "us-119-s-2750",
+     "reports": 5
+    },
+    {
      "id": "us-119-hr-5764",
      "reports": 4
     },
     {
      "id": "us-119-hr-5784",
+     "reports": 4
+    },
+    {
+     "id": "us-119-hr-6461",
      "reports": 4
     },
     {
@@ -17529,10 +17541,6 @@
      "reports": 3
     },
     {
-     "id": "us-119-hr-1",
-     "reports": 3
-    },
-    {
      "id": "us-119-hr-8800",
      "reports": 2
     },
@@ -17550,6 +17558,10 @@
     },
     {
      "id": "us-119-s-2342",
+     "reports": 2
+    },
+    {
+     "id": "us-119-hr-1",
      "reports": 2
     },
     {
@@ -17582,10 +17594,6 @@
     },
     {
      "id": "us-119-s-3800",
-     "reports": 1
-    },
-    {
-     "id": "us-119-hr-6159",
      "reports": 1
     },
     {
@@ -18371,15 +18379,15 @@
    },
    "bills": [
     {
-     "id": "us-119-s-2381",
-     "reports": 9
-    },
-    {
      "id": "us-119-hr-2246",
      "reports": 7
     },
     {
      "id": "us-119-s-1053",
+     "reports": 7
+    },
+    {
+     "id": "us-119-s-2381",
      "reports": 7
     },
     {
@@ -18535,6 +18543,30 @@
      "url": "https://lda.gov/filings/public/filing/39c69117-e3e4-4c5a-80db-8d5e537c2318/print/"
     }
    ],
+   "latest": "2026 Q3"
+  },
+  "CITY OF SANTA CLARA": {
+   "name": "CITY OF SANTA CLARA",
+   "names": [
+    "CITY OF SANTA CLARA"
+   ],
+   "ai_reports": 1,
+   "ai_spend": 10000,
+   "ai_spend_by_period": {
+    "2026 Q3": 10000.0
+   },
+   "total_by_year": {
+    "2025": 83175,
+    "2026": 30000
+   },
+   "bills": [
+    {
+     "id": "us-119-hr-9339",
+     "reports": 1
+    }
+   ],
+   "firms": [],
+   "activities": [],
    "latest": "2026 Q3"
   },
   "CITY OF TUCSON": {
@@ -19938,12 +19970,12 @@
    },
    "bills": [
     {
-     "id": "us-119-hr-6371",
-     "reports": 7
-    },
-    {
      "id": "us-119-hr-1",
      "reports": 6
+    },
+    {
+     "id": "us-119-hr-6371",
+     "reports": 4
     }
    ],
    "firms": [],
@@ -21267,7 +21299,7 @@
    "names": [
     "CONSUMER TECHNOLOGY ASSOCIATION"
    ],
-   "ai_reports": 17,
+   "ai_reports": 16,
    "ai_spend": 7090000,
    "ai_spend_by_period": {
     "2025 Q1": 730000.0,
@@ -21288,10 +21320,6 @@
      "reports": 4
     },
     {
-     "id": "us-119-s-1699",
-     "reports": 3
-    },
-    {
      "id": "us-119-hr-3633",
      "reports": 2
     },
@@ -21301,6 +21329,10 @@
     },
     {
      "id": "us-119-hr-1",
+     "reports": 2
+    },
+    {
+     "id": "us-119-s-1699",
      "reports": 2
     },
     {
@@ -21905,10 +21937,6 @@
    "bills": [
     {
      "id": "us-119-s-5054",
-     "reports": 1
-    },
-    {
-     "id": "us-119-s-2714",
      "reports": 1
     }
    ],
@@ -22547,10 +22575,6 @@
     },
     {
      "id": "us-119-hr-4503",
-     "reports": 2
-    },
-    {
-     "id": "us-119-hr-6529",
      "reports": 2
     }
    ],
@@ -25922,10 +25946,6 @@
    },
    "bills": [
     {
-     "id": "us-119-hr-6529",
-     "reports": 4
-    },
-    {
      "id": "us-119-hr-9339",
      "reports": 2
     },
@@ -25939,10 +25959,6 @@
     },
     {
      "id": "us-119-s-5653",
-     "reports": 1
-    },
-    {
-     "id": "us-119-s-4678",
      "reports": 1
     }
    ],
@@ -26732,7 +26748,7 @@
    "bills": [
     {
      "id": "us-119-hr-1",
-     "reports": 15
+     "reports": 14
     },
     {
      "id": "us-119-hr-4503",
@@ -26989,10 +27005,6 @@
     "2026": 90000
    },
    "bills": [
-    {
-     "id": "us-119-hr-6529",
-     "reports": 2
-    },
     {
      "id": "us-119-hr-9339",
      "reports": 2
@@ -29260,10 +29272,6 @@
      "reports": 3
     },
     {
-     "id": "us-119-hr-8168",
-     "reports": 2
-    },
-    {
      "id": "us-119-hr-8800",
      "reports": 2
     },
@@ -30023,7 +30031,7 @@
    "bills": [
     {
      "id": "us-119-hr-1",
-     "reports": 7
+     "reports": 6
     },
     {
      "id": "us-119-hr-4503",
@@ -30039,10 +30047,6 @@
     },
     {
      "id": "us-119-s-5653",
-     "reports": 1
-    },
-    {
-     "id": "us-119-hr-3210",
      "reports": 1
     }
    ],
@@ -30112,10 +30116,9 @@
    "names": [
     "FIRSTENERGY SERVICES COMPANY"
    ],
-   "ai_reports": 7,
-   "ai_spend": 350000,
+   "ai_reports": 6,
+   "ai_spend": 300000,
    "ai_spend_by_period": {
-    "2025 Q1": 50000.0,
     "2025 Q2": 50000.0,
     "2025 Q3": 50000.0,
     "2025 Q4": 50000.0,
@@ -30130,7 +30133,7 @@
    "bills": [
     {
      "id": "us-119-hr-3210",
-     "reports": 7
+     "reports": 6
     }
    ],
    "firms": [
@@ -30472,6 +30475,10 @@
     "2026": 0
    },
    "bills": [
+    {
+     "id": "us-119-hr-9339",
+     "reports": 1
+    },
     {
      "id": "us-119-hr-9442",
      "reports": 1
@@ -31317,10 +31324,6 @@
    "bills": [
     {
      "id": "us-119-hr-2385",
-     "reports": 1
-    },
-    {
-     "id": "us-119-s-2714",
      "reports": 1
     }
    ],
@@ -37098,32 +37101,6 @@
    ],
    "latest": "2026 Q3"
   },
-  "INTERNATIONAL DAIRY FOODS ASSOCIATION": {
-   "name": "INTERNATIONAL DAIRY FOODS ASSOCIATION",
-   "names": [
-    "INTERNATIONAL DAIRY FOODS ASSOCIATION"
-   ],
-   "ai_reports": 2,
-   "ai_spend": 250000,
-   "ai_spend_by_period": {
-    "2025 Q1": 250000.0
-   },
-   "total_by_year": {
-    "2025": 990000,
-    "2026": 680345
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-10515",
-     "reports": 2
-    }
-   ],
-   "firms": [
-    "THE PETERSON GROUP INC"
-   ],
-   "activities": [],
-   "latest": "2025 Q1"
-  },
   "INTERNATIONAL LONGSHORE AND WAREHOUSE UNION": {
    "name": "INTERNATIONAL LONGSHORE & WAREHOUSE UNION",
    "names": [
@@ -39626,10 +39603,6 @@
      "reports": 1
     },
     {
-     "id": "us-119-hr-8488",
-     "reports": 1
-    },
-    {
      "id": "us-119-s-2",
      "reports": 1
     },
@@ -40224,10 +40197,6 @@
     "2026": 400000
    },
    "bills": [
-    {
-     "id": "us-119-hr-6529",
-     "reports": 2
-    },
     {
      "id": "us-119-hr-7757",
      "reports": 1
@@ -41712,10 +41681,6 @@
     "2026": 420000
    },
    "bills": [
-    {
-     "id": "us-119-hr-9183",
-     "reports": 3
-    },
     {
      "id": "us-119-hr-8800",
      "reports": 2
@@ -45408,11 +45373,11 @@
    "names": [
     "NATIONAL ASSOCIATION OF SOCIAL WORKERS"
    ],
-   "ai_reports": 14,
-   "ai_spend": 161536,
+   "ai_reports": 12,
+   "ai_spend": 228005,
    "ai_spend_by_period": {
-    "2025 Q1": 17037.0,
-    "2025 Q2": 26494.0,
+    "2025 Q1": 60000.0,
+    "2025 Q2": 50000.0,
     "2025 Q3": 18005.0,
     "2025 Q4": 20000.0,
     "2026 Q1": 20000.0,
@@ -45427,10 +45392,6 @@
     {
      "id": "us-119-hr-1",
      "reports": 11
-    },
-    {
-     "id": "us-119-hr-10515",
-     "reports": 4
     }
    ],
    "firms": [
@@ -47003,10 +46964,6 @@
     {
      "id": "us-119-hr-5166",
      "reports": 2
-    },
-    {
-     "id": "us-119-hr-6529",
-     "reports": 2
     }
    ],
    "firms": [
@@ -47098,30 +47055,6 @@
     }
    ],
    "latest": "2026 Q3"
-  },
-  "NATIONAL SHOOTING SPORTS FOUNDATION": {
-   "name": "NATIONAL SHOOTING SPORTS FOUNDATION",
-   "names": [
-    "NATIONAL SHOOTING SPORTS FOUNDATION"
-   ],
-   "ai_reports": 1,
-   "ai_spend": 1850000,
-   "ai_spend_by_period": {
-    "2025 Q1": 1850000.0
-   },
-   "total_by_year": {
-    "2025": 7030000,
-    "2026": 6790000
-   },
-   "bills": [
-    {
-     "id": "us-119-s-2938",
-     "reports": 1
-    }
-   ],
-   "firms": [],
-   "activities": [],
-   "latest": "2025 Q1"
   },
   "NATIONAL SMALL BUSINESS ASSOCIATION": {
    "name": "NATIONAL SMALL BUSINESS ASSOCIATION",
@@ -47220,22 +47153,6 @@
      "reports": 3
     },
     {
-     "id": "us-119-s-5066",
-     "reports": 3
-    },
-    {
-     "id": "us-119-hr-3816",
-     "reports": 2
-    },
-    {
-     "id": "us-119-hr-7783",
-     "reports": 2
-    },
-    {
-     "id": "us-119-hr-8915",
-     "reports": 2
-    },
-    {
      "id": "us-119-hr-8800",
      "reports": 1
     },
@@ -47253,6 +47170,10 @@
     },
     {
      "id": "us-119-s-2296",
+     "reports": 1
+    },
+    {
+     "id": "us-119-hr-3816",
      "reports": 1
     }
    ],
@@ -47450,7 +47371,7 @@
    "bills": [
     {
      "id": "us-119-hr-1",
-     "reports": 9
+     "reports": 8
     },
     {
      "id": "us-119-hr-3633",
@@ -47659,7 +47580,7 @@
    "latest": "2026 Q3"
   },
   "NCTA THE INTERNET AND TELEVISION ASSOCIATION": {
-   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
+   "name": "NCTA-THE INTERNET AND TELEVISION ASSOCIATION",
    "names": [
     "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
     "NCTA-THE INTERNET AND TELEVISION ASSOCIATION"
@@ -48648,7 +48569,7 @@
    "latest": "2026 Q3"
   },
   "NEWS MEDIA ALLIANCE": {
-   "name": "NEWS MEDIA ALLIANCE",
+   "name": "NEWS/MEDIA ALLIANCE",
    "names": [
     "NEWS MEDIA ALLIANCE",
     "NEWS/MEDIA ALLIANCE"
@@ -49551,10 +49472,9 @@
    "names": [
     "NOVELIS INC."
    ],
-   "ai_reports": 5,
-   "ai_spend": 1290000,
+   "ai_reports": 4,
+   "ai_spend": 1050000,
    "ai_spend_by_period": {
-    "2025 Q3": 240000.0,
     "2025 Q4": 310000.0,
     "2026 Q1": 320000.0,
     "2026 Q2": 230000.0,
@@ -49567,7 +49487,7 @@
    "bills": [
     {
      "id": "us-119-hr-6159",
-     "reports": 5
+     "reports": 4
     }
    ],
    "firms": [],
@@ -50894,10 +50814,6 @@
     {
      "id": "us-119-hr-5079",
      "reports": 5
-    },
-    {
-     "id": "us-119-hr-6529",
-     "reports": 2
     },
     {
      "id": "us-119-hr-8800",
@@ -54768,10 +54684,6 @@
     {
      "id": "us-119-s-2937",
      "reports": 1
-    },
-    {
-     "id": "us-119-s-4749",
-     "reports": 1
     }
    ],
    "firms": [
@@ -55813,11 +55725,9 @@
    "names": [
     "REAL ESTATE ROUNDTABLE"
    ],
-   "ai_reports": 7,
-   "ai_spend": 8690769,
+   "ai_reports": 5,
+   "ai_spend": 6514926,
    "ai_spend_by_period": {
-    "2025 Q1": 1222530.0,
-    "2025 Q2": 953313.0,
     "2025 Q3": 1531560.0,
     "2025 Q4": 1484644.0,
     "2026 Q1": 1011072.0,
@@ -55831,7 +55741,7 @@
    "bills": [
     {
      "id": "us-119-hr-4640",
-     "reports": 7
+     "reports": 5
     }
    ],
    "firms": [
@@ -62531,10 +62441,9 @@
    "names": [
     "SOUTHERN CALIFORNIA PUBLIC POWER AUTHORITY (SCPPA)"
    ],
-   "ai_reports": 7,
-   "ai_spend": 230000,
+   "ai_reports": 6,
+   "ai_spend": 200000,
    "ai_spend_by_period": {
-    "2025 Q1": 30000.0,
     "2025 Q2": 30000.0,
     "2025 Q3": 30000.0,
     "2025 Q4": 30000.0,
@@ -62549,7 +62458,7 @@
    "bills": [
     {
      "id": "us-119-s-1699",
-     "reports": 7
+     "reports": 6
     }
    ],
    "firms": [
@@ -66308,36 +66217,6 @@
    ],
    "latest": "2026 Q3"
   },
-  "CIGNA GROUP": {
-   "name": "THE CIGNA GROUP AND SUBSIDIARIES",
-   "names": [
-    "THE CIGNA GROUP AND SUBSIDIARIES",
-    "THE CIGNA GROUP AND SUBSIDIARIES (FKA CIGNA CORPORATION AND SUBSIDIARIES)",
-    "THE CIGNA GROUP AND SUBSIDIARIES (FORMERLY CIGNA CORPORATION AND SUBSIDIARIES)"
-   ],
-   "ai_reports": 2,
-   "ai_spend": 40000,
-   "ai_spend_by_period": {
-    "2025 Q1": 20000.0,
-    "2025 Q2": 20000.0
-   },
-   "total_by_year": {
-    "2025": 8430000,
-    "2026": 8260000
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-10362",
-     "reports": 2
-    }
-   ],
-   "firms": [
-    "ATLAS CROSSING LLC",
-    "BANNER PUBLIC AFFAIRS, LLC"
-   ],
-   "activities": [],
-   "latest": "2025 Q2"
-  },
   "DIGITAL CHAMBER": {
    "name": "THE DIGITAL CHAMBER (FORMERLY KNOWN AS CHAMBER OF DIGITAL COMMERCE)",
    "names": [
@@ -68026,11 +67905,7 @@
    "bills": [
     {
      "id": "us-119-hr-1",
-     "reports": 3
-    },
-    {
-     "id": "us-119-hr-4695",
-     "reports": 1
+     "reports": 2
     }
    ],
    "firms": [
@@ -69857,9 +69732,10 @@
    "names": [
     "UNITED STATES TELECOM ASSN"
    ],
-   "ai_reports": 1,
-   "ai_spend": 610000,
+   "ai_reports": 2,
+   "ai_spend": 1230000,
    "ai_spend_by_period": {
+    "2026 Q2": 620000.0,
     "2026 Q3": 610000.0
    },
    "total_by_year": {
@@ -69867,6 +69743,10 @@
     "2026": 1840000
    },
    "bills": [
+    {
+     "id": "us-119-s-1837",
+     "reports": 2
+    },
     {
      "id": "us-119-hr-1027",
      "reports": 1
@@ -69885,10 +69765,6 @@
     },
     {
      "id": "us-119-s-1396",
-     "reports": 1
-    },
-    {
-     "id": "us-119-s-1837",
      "reports": 1
     },
     {
@@ -75400,12 +75276,9 @@
    "names": [
     "AMERICANS FOR THE ARTS"
    ],
-   "ai_reports": 6,
-   "ai_spend": 55543,
+   "ai_reports": 3,
+   "ai_spend": 50458,
    "ai_spend_by_period": {
-    "2025 Q1": 0,
-    "2025 Q2": 0,
-    "2025 Q3": 5085.0,
     "2025 Q4": 11446.77,
     "2026 Q1": 16412.0,
     "2026 Q2": 22599.0
@@ -75417,7 +75290,7 @@
    "bills": [
     {
      "id": "us-119-s-3275",
-     "reports": 6
+     "reports": 3
     }
    ],
    "firms": [],
@@ -81288,10 +81161,6 @@
     {
      "id": "us-119-s-2296",
      "reports": 2
-    },
-    {
-     "id": "us-119-hr-9402",
-     "reports": 1
     }
    ],
    "firms": [
@@ -83928,30 +83797,6 @@
    ],
    "latest": "2025 Q2"
   },
-  "AMERICAN CLEANING INSTITUTE": {
-   "name": "AMERICAN CLEANING INSTITUTE (FORMERLY KNOWN AS THE SOAP & DETERGENT ASSOCIATION)",
-   "names": [
-    "AMERICAN CLEANING INSTITUTE (FORMERLY KNOWN AS THE SOAP & DETERGENT ASSOCIATION)"
-   ],
-   "ai_reports": 1,
-   "ai_spend": 90000,
-   "ai_spend_by_period": {
-    "2025 Q1": 90000.0
-   },
-   "total_by_year": {
-    "2025": 340000,
-    "2026": 260000
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-6159",
-     "reports": 1
-    }
-   ],
-   "firms": [],
-   "activities": [],
-   "latest": "2025 Q1"
-  },
   "APOLLO RESEARCH": {
    "name": "APOLLO RESEARCH PBC",
    "names": [
@@ -84224,28 +84069,29 @@
    ],
    "latest": "2025 Q2"
   },
-  "ENERGY FREEDOM FUND": {
-   "name": "ENERGY FREEDOM FUND",
+  "ENTOMOLOGICAL SOCIETY OF AMERICA": {
+   "name": "ENTOMOLOGICAL SOCIETY OF AMERICA",
    "names": [
-    "ENERGY FREEDOM FUND"
+    "ENTOMOLOGICAL SOCIETY OF AMERICA"
    ],
-   "ai_reports": 2,
-   "ai_spend": 10000,
+   "ai_reports": 1,
+   "ai_spend": 30000,
    "ai_spend_by_period": {
-    "2025 Q1": 0,
-    "2025 Q2": 10000.0
+    "2025 Q2": 30000.0
    },
    "total_by_year": {
-    "2025": 10000,
-    "2026": 130000
+    "2025": 120000,
+    "2026": 90000
    },
    "bills": [
     {
-     "id": "us-119-hr-10519",
-     "reports": 2
+     "id": "us-119-s-1837",
+     "reports": 1
     }
    ],
-   "firms": [],
+   "firms": [
+    "LEWIS-BURKE ASSOCIATES, LLC"
+   ],
    "activities": [],
    "latest": "2025 Q2"
   },
@@ -84414,60 +84260,6 @@
      "url": "https://lda.gov/filings/public/filing/3b1779d3-28c8-40b3-939d-774f8b6c3f78/print/"
     }
    ],
-   "latest": "2025 Q2"
-  },
-  "MIDWEST COUNCIL ON AGRICULTURE": {
-   "name": "MIDWEST COUNCIL ON AGRICULTURE",
-   "names": [
-    "MIDWEST COUNCIL ON AGRICULTURE"
-   ],
-   "ai_reports": 2,
-   "ai_spend": 75000,
-   "ai_spend_by_period": {
-    "2025 Q1": 37500.0,
-    "2025 Q2": 37500.0
-   },
-   "total_by_year": {
-    "2025": 150000,
-    "2026": 112500
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-10515",
-     "reports": 2
-    }
-   ],
-   "firms": [
-    "THE PETERSON GROUP INC"
-   ],
-   "activities": [],
-   "latest": "2025 Q2"
-  },
-  "NATIONAL ASSOCIATION OF LONG TERM HOSPITALS": {
-   "name": "NATIONAL ASSOCIATION OF LONG TERM HOSPITALS",
-   "names": [
-    "NATIONAL ASSOCIATION OF LONG TERM HOSPITALS"
-   ],
-   "ai_reports": 2,
-   "ai_spend": 10000,
-   "ai_spend_by_period": {
-    "2025 Q1": 0,
-    "2025 Q2": 10000.0
-   },
-   "total_by_year": {
-    "2025": 120000,
-    "2026": 80000
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-9125",
-     "reports": 2
-    }
-   ],
-   "firms": [
-    "KNG HEALTH CONSULTING, LLC"
-   ],
-   "activities": [],
    "latest": "2025 Q2"
   },
   "NATIONAL CENTER FOR MISSING AND EXPLOITED CHILDREN": {
@@ -85150,83 +84942,6 @@
    ],
    "latest": "2025 Q1"
   },
-  "AMERICAN FACTORING ASSOCIATION": {
-   "name": "AMERICAN FACTORING ASSOCIATION",
-   "names": [
-    "AMERICAN FACTORING ASSOCIATION"
-   ],
-   "ai_reports": 2,
-   "ai_spend": 50000,
-   "ai_spend_by_period": {
-    "2025 Q1": 50000.0
-   },
-   "total_by_year": {
-    "2025": 220000,
-    "2026": 180000
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-9632",
-     "reports": 2
-    }
-   ],
-   "firms": [
-    "HOLLAND & KNIGHT LLP",
-    "JONES WALKER, LLP"
-   ],
-   "activities": [],
-   "latest": "2025 Q1"
-  },
-  "AMERICAN INVESTMENT COUNCIL F K A PEGCC": {
-   "name": "AMERICAN INVESTMENT COUNCIL F/K/A PEGCC",
-   "names": [
-    "AMERICAN INVESTMENT COUNCIL F/K/A PEGCC"
-   ],
-   "ai_reports": 1,
-   "ai_spend": 710000,
-   "ai_spend_by_period": {
-    "2025 Q1": 710000.0
-   },
-   "total_by_year": {
-    "2025": 3014260,
-    "2026": 1980000
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-9985",
-     "reports": 1
-    }
-   ],
-   "firms": [],
-   "activities": [],
-   "latest": "2025 Q1"
-  },
-  "BALL": {
-   "name": "BALL CORPORATION",
-   "names": [
-    "BALL CORPORATION"
-   ],
-   "ai_reports": 1,
-   "ai_spend": 60000,
-   "ai_spend_by_period": {
-    "2025 Q1": 60000.0
-   },
-   "total_by_year": {
-    "2025": 560000,
-    "2026": 510000
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-6159",
-     "reports": 1
-    }
-   ],
-   "firms": [
-    "LOT SIXTEEN LLC"
-   ],
-   "activities": [],
-   "latest": "2025 Q1"
-  },
   "CAIS AF": {
    "name": "CAIS AF (CENTER FOR AI SAFETY ACTION FUND)",
    "names": [
@@ -85252,31 +84967,6 @@
      "url": "https://lda.gov/filings/public/filing/3cc0de82-667f-4fc1-8b49-92fc7ff781f8/print/"
     }
    ],
-   "latest": "2025 Q1"
-  },
-  "CARBONFUTURE GMBH": {
-   "name": "CARBONFUTURE GMBH",
-   "names": [
-    "CARBONFUTURE GMBH"
-   ],
-   "ai_reports": 1,
-   "ai_spend": 78970,
-   "ai_spend_by_period": {
-    "2025 Q1": 78970.0
-   },
-   "total_by_year": {
-    "2025": 321236
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-7434",
-     "reports": 1
-    }
-   ],
-   "firms": [
-    "MR. SEBASTIAN MANHART"
-   ],
-   "activities": [],
    "latest": "2025 Q1"
   },
   "CONSUMER DATA INDUSTRY ASSOCIATION": {
@@ -85498,32 +85188,6 @@
    ],
    "latest": "2025 Q1"
   },
-  "MUNICH AMERICAN REASSURANCE": {
-   "name": "MUNICH AMERICAN REASSURANCE COMPANY",
-   "names": [
-    "MUNICH AMERICAN REASSURANCE COMPANY"
-   ],
-   "ai_reports": 1,
-   "ai_spend": 20000,
-   "ai_spend_by_period": {
-    "2025 Q1": 20000.0
-   },
-   "total_by_year": {
-    "2025": 80000,
-    "2026": 60000
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-4695",
-     "reports": 1
-    }
-   ],
-   "firms": [
-    "TIBER CREEK GROUP"
-   ],
-   "activities": [],
-   "latest": "2025 Q1"
-  },
   "NATIONAL GRID": {
    "name": "NATIONAL GRID",
    "names": [
@@ -85538,12 +85202,7 @@
     "2025": 95000,
     "2026": 60000
    },
-   "bills": [
-    {
-     "id": "us-119-hr-1",
-     "reports": 1
-    }
-   ],
+   "bills": [],
    "firms": [
     "KEARNEY, DONOVAN & MCGEE"
    ],
@@ -85666,32 +85325,6 @@
    ],
    "latest": "2025 Q1"
   },
-  "UNITED STATES CAPITOL POLICE LABOR COMMITTEE": {
-   "name": "UNITED STATES CAPITOL POLICE LABOR COMMITTEE",
-   "names": [
-    "UNITED STATES CAPITOL POLICE LABOR COMMITTEE"
-   ],
-   "ai_reports": 1,
-   "ai_spend": 10000,
-   "ai_spend_by_period": {
-    "2025 Q1": 10000.0
-   },
-   "total_by_year": {
-    "2025": 40000,
-    "2026": 30000
-   },
-   "bills": [
-    {
-     "id": "us-119-s-4678",
-     "reports": 1
-    }
-   ],
-   "firms": [
-    "MCALLISTER & QUINN, LLC"
-   ],
-   "activities": [],
-   "latest": "2025 Q1"
-  },
   "VEDA DATA SOLUTIONS": {
    "name": "VEDA DATA SOLUTIONS, INC.",
    "names": [
@@ -85722,13 +85355,13 @@
  },
  "totals_complete": true,
  "spend_note": "Quarterly reports give one amount for all issues. An organization that lobbies in-house reports its own expenses, which include what it paid outside firms, so firms' fees from that organization are not added again. Amounts under $5,000 are reported as a range and counted as zero.",
- "retrieved_at": "2026-12-09T20:02:20Z",
+ "retrieved_at": "2026-12-10T00:53:39Z",
  "source": "Lobbying Disclosure Act LD-2 reports, https://lda.gov/api/v1/filings/",
  "disclaimer": "Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
  "amount_note": "reported for the whole filing, across all issues",
  "complete": true,
  "by_bill_counts": {
-  "us-119-hr-1": 9569,
+  "us-119-hr-1": 9544,
   "us-119-hr-10025": 2,
   "us-119-hr-10044": 4,
   "us-119-hr-10061": 4,
@@ -85737,13 +85370,13 @@
   "us-119-hr-10210": 5,
   "us-119-hr-1027": 41,
   "us-119-hr-10315": 2,
-  "us-119-hr-10362": 8,
+  "us-119-hr-10362": 6,
   "us-119-hr-10370": 1,
   "us-119-hr-10417": 1,
   "us-119-hr-10418": 1,
   "us-119-hr-10474": 1,
-  "us-119-hr-10515": 10,
-  "us-119-hr-10519": 3,
+  "us-119-hr-10515": 2,
+  "us-119-hr-10519": 1,
   "us-119-hr-10538": 3,
   "us-119-hr-10563": 2,
   "us-119-hr-10670": 1,
@@ -85763,63 +85396,61 @@
   "us-119-hr-2770": 6,
   "us-119-hr-2794": 218,
   "us-119-hr-3086": 2,
-  "us-119-hr-3210": 10,
+  "us-119-hr-3210": 8,
   "us-119-hr-334": 1,
   "us-119-hr-3434": 41,
   "us-119-hr-3460": 12,
-  "us-119-hr-3539": 19,
+  "us-119-hr-3539": 18,
   "us-119-hr-3562": 19,
   "us-119-hr-3633": 820,
   "us-119-hr-3647": 11,
   "us-119-hr-3679": 7,
   "us-119-hr-3775": 12,
   "us-119-hr-3782": 8,
-  "us-119-hr-3816": 39,
-  "us-119-hr-3838": 1641,
+  "us-119-hr-3816": 38,
+  "us-119-hr-3838": 1640,
   "us-119-hr-3919": 11,
   "us-119-hr-4107": 6,
   "us-119-hr-4141": 6,
   "us-119-hr-4142": 20,
   "us-119-hr-4321": 1,
   "us-119-hr-4503": 120,
-  "us-119-hr-4640": 11,
-  "us-119-hr-4695": 3,
+  "us-119-hr-4640": 9,
   "us-119-hr-4801": 29,
-  "us-119-hr-4954": 27,
+  "us-119-hr-4954": 25,
   "us-119-hr-4974": 5,
   "us-119-hr-5045": 6,
   "us-119-hr-5078": 55,
   "us-119-hr-5079": 242,
-  "us-119-hr-5089": 61,
-  "us-119-hr-5166": 231,
+  "us-119-hr-5089": 60,
+  "us-119-hr-5166": 229,
   "us-119-hr-5167": 59,
   "us-119-hr-5227": 5,
   "us-119-hr-5247": 3,
   "us-119-hr-5272": 11,
   "us-119-hr-5300": 74,
-  "us-119-hr-5315": 1,
   "us-119-hr-5332": 20,
   "us-119-hr-5351": 20,
-  "us-119-hr-5360": 39,
+  "us-119-hr-5360": 37,
   "us-119-hr-5388": 5,
   "us-119-hr-5466": 5,
-  "us-119-hr-5584": 17,
+  "us-119-hr-5584": 16,
   "us-119-hr-5764": 17,
   "us-119-hr-5784": 27,
   "us-119-hr-5885": 48,
   "us-119-hr-6077": 1,
-  "us-119-hr-6159": 8,
+  "us-119-hr-6159": 4,
   "us-119-hr-6275": 3,
   "us-119-hr-6304": 5,
   "us-119-hr-633": 143,
   "us-119-hr-6334": 10,
   "us-119-hr-6356": 12,
   "us-119-hr-6361": 16,
-  "us-119-hr-6371": 23,
-  "us-119-hr-6461": 13,
+  "us-119-hr-6371": 15,
+  "us-119-hr-6461": 10,
   "us-119-hr-6489": 42,
   "us-119-hr-6529": 21,
-  "us-119-hr-6571": 7,
+  "us-119-hr-6571": 4,
   "us-119-hr-6621": 14,
   "us-119-hr-6646": 12,
   "us-119-hr-6875": 99,
@@ -85833,11 +85464,10 @@
   "us-119-hr-7218": 1,
   "us-119-hr-7270": 4,
   "us-119-hr-7294": 12,
-  "us-119-hr-7434": 1,
   "us-119-hr-7576": 13,
   "us-119-hr-7757": 185,
-  "us-119-hr-7783": 4,
-  "us-119-hr-7786": 12,
+  "us-119-hr-7783": 2,
+  "us-119-hr-7786": 10,
   "us-119-hr-7826": 3,
   "us-119-hr-7896": 5,
   "us-119-hr-7907": 1,
@@ -85850,7 +85480,7 @@
   "us-119-hr-8283": 11,
   "us-119-hr-8306": 2,
   "us-119-hr-8345": 8,
-  "us-119-hr-8398": 53,
+  "us-119-hr-8398": 52,
   "us-119-hr-8407": 4,
   "us-119-hr-8479": 10,
   "us-119-hr-8486": 5,
@@ -85865,23 +85495,22 @@
   "us-119-hr-8819": 5,
   "us-119-hr-8881": 1,
   "us-119-hr-8893": 2,
-  "us-119-hr-8915": 28,
+  "us-119-hr-8915": 23,
   "us-119-hr-8936": 2,
   "us-119-hr-8994": 2,
   "us-119-hr-9086": 2,
   "us-119-hr-9112": 10,
-  "us-119-hr-9125": 8,
+  "us-119-hr-9125": 6,
   "us-119-hr-9155": 3,
-  "us-119-hr-9183": 4,
   "us-119-hr-9279": 2,
   "us-119-hr-9307": 2,
-  "us-119-hr-9334": 3,
+  "us-119-hr-9334": 2,
   "us-119-hr-9339": 31,
   "us-119-hr-9352": 2,
   "us-119-hr-9363": 6,
   "us-119-hr-9372": 2,
   "us-119-hr-9381": 6,
-  "us-119-hr-9402": 6,
+  "us-119-hr-9402": 5,
   "us-119-hr-9442": 8,
   "us-119-hr-9477": 4,
   "us-119-hr-9501": 3,
@@ -85889,7 +85518,7 @@
   "us-119-hr-9578": 1,
   "us-119-hr-9619": 6,
   "us-119-hr-9624": 38,
-  "us-119-hr-9632": 4,
+  "us-119-hr-9632": 2,
   "us-119-hr-9734": 3,
   "us-119-hr-9757": 1,
   "us-119-hr-9862": 2,
@@ -85902,7 +85531,7 @@
   "us-119-hr-9948": 2,
   "us-119-hr-9963": 1,
   "us-119-hr-9965": 1,
-  "us-119-hr-9985": 2,
+  "us-119-hr-9985": 1,
   "us-119-s-1053": 45,
   "us-119-s-1071": 285,
   "us-119-s-1213": 11,
@@ -85914,10 +85543,10 @@
   "us-119-s-146": 162,
   "us-119-s-1633": 10,
   "us-119-s-1638": 6,
-  "us-119-s-1699": 21,
+  "us-119-s-1699": 19,
   "us-119-s-1775": 12,
   "us-119-s-1792": 25,
-  "us-119-s-1833": 19,
+  "us-119-s-1833": 18,
   "us-119-s-1837": 25,
   "us-119-s-2": 76,
   "us-119-s-2081": 17,
@@ -85929,18 +85558,18 @@
   "us-119-s-232": 10,
   "us-119-s-2342": 90,
   "us-119-s-2367": 27,
-  "us-119-s-2381": 14,
+  "us-119-s-2381": 12,
   "us-119-s-2455": 59,
-  "us-119-s-2488": 19,
+  "us-119-s-2488": 18,
   "us-119-s-2495": 40,
   "us-119-s-2528": 20,
   "us-119-s-2606": 1,
   "us-119-s-2615": 14,
-  "us-119-s-2714": 36,
+  "us-119-s-2714": 30,
   "us-119-s-2740": 8,
-  "us-119-s-2750": 127,
+  "us-119-s-2750": 124,
   "us-119-s-2937": 23,
-  "us-119-s-2938": 8,
+  "us-119-s-2938": 7,
   "us-119-s-2997": 4,
   "us-119-s-3062": 77,
   "us-119-s-3063": 3,
@@ -85949,7 +85578,7 @@
   "us-119-s-3150": 45,
   "us-119-s-321": 2,
   "us-119-s-3269": 7,
-  "us-119-s-3275": 14,
+  "us-119-s-3275": 11,
   "us-119-s-3308": 15,
   "us-119-s-3319": 6,
   "us-119-s-3339": 18,
@@ -85958,7 +85587,7 @@
   "us-119-s-3468": 2,
   "us-119-s-3495": 11,
   "us-119-s-3557": 4,
-  "us-119-s-3565": 42,
+  "us-119-s-3565": 39,
   "us-119-s-3586": 2,
   "us-119-s-3800": 15,
   "us-119-s-3813": 24,
@@ -85968,12 +85597,12 @@
   "us-119-s-3957": 8,
   "us-119-s-3982": 15,
   "us-119-s-4046": 25,
-  "us-119-s-4069": 7,
+  "us-119-s-4069": 4,
   "us-119-s-4098": 7,
   "us-119-s-4113": 10,
   "us-119-s-4199": 16,
   "us-119-s-4214": 14,
-  "us-119-s-4216": 9,
+  "us-119-s-4216": 8,
   "us-119-s-4251": 4,
   "us-119-s-4378": 7,
   "us-119-s-4407": 46,
@@ -85983,21 +85612,20 @@
   "us-119-s-4476": 6,
   "us-119-s-4528": 1,
   "us-119-s-4559": 19,
-  "us-119-s-4570": 4,
+  "us-119-s-4570": 3,
   "us-119-s-4591": 61,
-  "us-119-s-4592": 3,
+  "us-119-s-4592": 2,
   "us-119-s-4615": 67,
-  "us-119-s-4635": 7,
+  "us-119-s-4635": 2,
   "us-119-s-4656": 1,
-  "us-119-s-4678": 2,
   "us-119-s-4683": 2,
-  "us-119-s-4695": 3,
+  "us-119-s-4695": 2,
   "us-119-s-4697": 1,
   "us-119-s-4707": 1,
-  "us-119-s-4728": 12,
+  "us-119-s-4728": 11,
   "us-119-s-4742": 1,
   "us-119-s-4743": 4,
-  "us-119-s-4749": 13,
+  "us-119-s-4749": 12,
   "us-119-s-4770": 1,
   "us-119-s-4774": 2,
   "us-119-s-4784": 1512,
@@ -86013,15 +85641,15 @@
   "us-119-s-5051": 5,
   "us-119-s-5054": 7,
   "us-119-s-5061": 2,
-  "us-119-s-5066": 10,
+  "us-119-s-5066": 6,
   "us-119-s-5105": 4,
   "us-119-s-5117": 3,
   "us-119-s-5135": 1,
   "us-119-s-5154": 1,
-  "us-119-s-5157": 3,
+  "us-119-s-5157": 2,
   "us-119-s-5171": 2,
   "us-119-s-5187": 2,
-  "us-119-s-5238": 9,
+  "us-119-s-5238": 7,
   "us-119-s-5252": 5,
   "us-119-s-5382": 1,
   "us-119-s-5417": 4,
@@ -86031,7 +85659,6 @@
   "us-119-s-5544": 2,
   "us-119-s-5576": 1,
   "us-119-s-5594": 1,
-  "us-119-s-5601": 1,
   "us-119-s-5653": 144,
   "us-119-s-703": 14
  },
@@ -87806,22 +87433,6 @@
     "filing_uuid": "e53ba9d1-33c2-46f4-a0dd-bc8af036ae57",
     "url": "https://lda.gov/filings/public/filing/e53ba9d1-33c2-46f4-a0dd-bc8af036ae57/print/",
     "amount": 2820000.0
-   },
-   {
-    "client": "THE CIGNA GROUP AND SUBSIDIARIES (FKA CIGNA CORPORATION AND SUBSIDIARIES)",
-    "registrant": "BANNER PUBLIC AFFAIRS, LLC",
-    "period": "2025 Q2",
-    "filing_uuid": "e0dfe20d-e307-4ee6-871b-7749218fff96",
-    "url": "https://lda.gov/filings/public/filing/e0dfe20d-e307-4ee6-871b-7749218fff96/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "THE CIGNA GROUP AND SUBSIDIARIES (FKA CIGNA CORPORATION AND SUBSIDIARIES)",
-    "registrant": "BANNER PUBLIC AFFAIRS, LLC",
-    "period": "2025 Q1",
-    "filing_uuid": "1573668d-bf81-4f7d-a93a-5dbdfb77ca89",
-    "url": "https://lda.gov/filings/public/filing/1573668d-bf81-4f7d-a93a-5dbdfb77ca89/print/",
-    "amount": 20000.0
    }
   ],
   "us-119-hr-10370": [
@@ -87880,70 +87491,6 @@
     "filing_uuid": "be681663-d2f3-4454-b5fc-2880f3255e85",
     "url": "https://lda.gov/filings/public/filing/be681663-d2f3-4454-b5fc-2880f3255e85/print/",
     "amount": 240000.0
-   },
-   {
-    "client": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
-    "registrant": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
-    "period": "2025 Q4",
-    "filing_uuid": "e5375445-1fc8-4d71-9f8f-ed5e66270052",
-    "url": "https://lda.gov/filings/public/filing/e5375445-1fc8-4d71-9f8f-ed5e66270052/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
-    "registrant": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
-    "period": "2025 Q3",
-    "filing_uuid": "9a69fc3c-6717-48f9-8f92-49bb5a03416a",
-    "url": "https://lda.gov/filings/public/filing/9a69fc3c-6717-48f9-8f92-49bb5a03416a/print/",
-    "amount": 18005.0
-   },
-   {
-    "client": "MIDWEST COUNCIL ON AGRICULTURE",
-    "registrant": "THE PETERSON GROUP INC",
-    "period": "2025 Q2",
-    "filing_uuid": "031e91f6-2fd2-4e31-85e1-4059124352dc",
-    "url": "https://lda.gov/filings/public/filing/031e91f6-2fd2-4e31-85e1-4059124352dc/print/",
-    "amount": 37500.0
-   },
-   {
-    "client": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
-    "registrant": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
-    "period": "2025 Q2",
-    "filing_uuid": "a5e6eca2-a566-46c1-92e1-e579dbb7c097",
-    "url": "https://lda.gov/filings/public/filing/a5e6eca2-a566-46c1-92e1-e579dbb7c097/print/",
-    "amount": 26494.0
-   },
-   {
-    "client": "INTERNATIONAL DAIRY FOODS ASSOCIATION",
-    "registrant": "THE PETERSON GROUP INC",
-    "period": "2025 Q1",
-    "filing_uuid": "1a222830-f78d-4a6a-938f-fa407e5bf634",
-    "url": "https://lda.gov/filings/public/filing/1a222830-f78d-4a6a-938f-fa407e5bf634/print/",
-    "amount": 45000.0
-   },
-   {
-    "client": "INTERNATIONAL DAIRY FOODS ASSOCIATION",
-    "registrant": "INTERNATIONAL DAIRY FOODS ASSOCIATION",
-    "period": "2025 Q1",
-    "filing_uuid": "2098e192-8380-4e4f-902f-7b9b1e335b38",
-    "url": "https://lda.gov/filings/public/filing/2098e192-8380-4e4f-902f-7b9b1e335b38/print/",
-    "amount": 250000.0
-   },
-   {
-    "client": "MIDWEST COUNCIL ON AGRICULTURE",
-    "registrant": "THE PETERSON GROUP INC",
-    "period": "2025 Q1",
-    "filing_uuid": "a81a7aa8-2f14-4449-b834-2ec62714b4aa",
-    "url": "https://lda.gov/filings/public/filing/a81a7aa8-2f14-4449-b834-2ec62714b4aa/print/",
-    "amount": 37500.0
-   },
-   {
-    "client": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
-    "registrant": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
-    "period": "2025 Q1",
-    "filing_uuid": "c1959eef-5ac4-43d1-905c-a2c8592952fe",
-    "url": "https://lda.gov/filings/public/filing/c1959eef-5ac4-43d1-905c-a2c8592952fe/print/",
-    "amount": 17037.0
    }
   ],
   "us-119-hr-10519": [
@@ -87954,22 +87501,6 @@
     "filing_uuid": "35cb5334-ad28-411a-91a1-577b50731f4f",
     "url": "https://lda.gov/filings/public/filing/35cb5334-ad28-411a-91a1-577b50731f4f/print/",
     "amount": 520000.0
-   },
-   {
-    "client": "ENERGY FREEDOM FUND",
-    "registrant": "ENERGY FREEDOM FUND",
-    "period": "2025 Q2",
-    "filing_uuid": "9d366982-85fc-41a6-9877-4d9f2bd2df56",
-    "url": "https://lda.gov/filings/public/filing/9d366982-85fc-41a6-9877-4d9f2bd2df56/print/",
-    "amount": 10000.0
-   },
-   {
-    "client": "ENERGY FREEDOM FUND",
-    "registrant": "ENERGY FREEDOM FUND",
-    "period": "2025 Q1",
-    "filing_uuid": "28385ba8-f3b7-47a9-94af-e6f065142a26",
-    "url": "https://lda.gov/filings/public/filing/28385ba8-f3b7-47a9-94af-e6f065142a26/print/",
-    "amount": null
    }
   ],
   "us-119-hr-10538": [
@@ -91746,22 +91277,6 @@
     "filing_uuid": "c8ad056f-2324-4efa-9c6a-b34eaf1f72f4",
     "url": "https://lda.gov/filings/public/filing/c8ad056f-2324-4efa-9c6a-b34eaf1f72f4/print/",
     "amount": 50000.0
-   },
-   {
-    "client": "FIRSTENERGY CORP",
-    "registrant": "FIRSTENERGY CORP",
-    "period": "2025 Q1",
-    "filing_uuid": "e302a309-b594-41ab-9f55-26b2eef1aa00",
-    "url": "https://lda.gov/filings/public/filing/e302a309-b594-41ab-9f55-26b2eef1aa00/print/",
-    "amount": 550000.0
-   },
-   {
-    "client": "FIRSTENERGY SERVICES COMPANY",
-    "registrant": "SBL STRATEGIES, LLC",
-    "period": "2025 Q1",
-    "filing_uuid": "94f82c80-442b-434c-8baa-6bbdeea9b177",
-    "url": "https://lda.gov/filings/public/filing/94f82c80-442b-434c-8baa-6bbdeea9b177/print/",
-    "amount": 50000.0
    }
   ],
   "us-119-hr-334": [
@@ -92346,14 +91861,6 @@
     "filing_uuid": "d696cbea-4042-4cb8-b3a3-8b87f551cd8f",
     "url": "https://lda.gov/filings/public/filing/d696cbea-4042-4cb8-b3a3-8b87f551cd8f/print/",
     "amount": 500000.0
-   },
-   {
-    "client": "ALASKA AIRLINES, INC.",
-    "registrant": "KADESH & ASSOCIATES, LLC",
-    "period": "2025 Q1",
-    "filing_uuid": "a8b34758-603a-45ab-8c0d-6ac1aa0bb884",
-    "url": "https://lda.gov/filings/public/filing/a8b34758-603a-45ab-8c0d-6ac1aa0bb884/print/",
-    "amount": 24000.0
    }
   ],
   "us-119-hr-3562": [
@@ -94328,14 +93835,6 @@
     "filing_uuid": "dcbd2978-b423-42f0-9a87-adcb74320038",
     "url": "https://lda.gov/filings/public/filing/dcbd2978-b423-42f0-9a87-adcb74320038/print/",
     "amount": 20000.0
-   },
-   {
-    "client": "NATIONAL TAXPAYERS UNION",
-    "registrant": "NATIONAL TAXPAYERS UNION",
-    "period": "2025 Q1",
-    "filing_uuid": "3ce0637e-2d97-4eb0-af2f-46a4149cd811",
-    "url": "https://lda.gov/filings/public/filing/3ce0637e-2d97-4eb0-af2f-46a4149cd811/print/",
-    "amount": 30000.0
    }
   ],
   "us-119-hr-3838": [
@@ -96936,48 +96435,6 @@
     "filing_uuid": "2e4fed14-5955-4c98-a901-b55a3139f01a",
     "url": "https://lda.gov/filings/public/filing/2e4fed14-5955-4c98-a901-b55a3139f01a/print/",
     "amount": 1531560.0
-   },
-   {
-    "client": "REAL ESTATE ROUNDTABLE",
-    "registrant": "REAL ESTATE ROUNDTABLE",
-    "period": "2025 Q2",
-    "filing_uuid": "9dbfc48a-a11f-42ba-89b4-c4002dc9e295",
-    "url": "https://lda.gov/filings/public/filing/9dbfc48a-a11f-42ba-89b4-c4002dc9e295/print/",
-    "amount": 953313.0
-   },
-   {
-    "client": "REAL ESTATE ROUNDTABLE",
-    "registrant": "REAL ESTATE ROUNDTABLE",
-    "period": "2025 Q1",
-    "filing_uuid": "6b1e6c85-efed-4811-83e8-6800f4d9f471",
-    "url": "https://lda.gov/filings/public/filing/6b1e6c85-efed-4811-83e8-6800f4d9f471/print/",
-    "amount": 1222530.0
-   }
-  ],
-  "us-119-hr-4695": [
-   {
-    "client": "ASTRAZENECA PHARMACEUTICALS LP",
-    "registrant": "ASTRAZENECA PHARMACEUTICALS LP",
-    "period": "2025 Q1",
-    "filing_uuid": "a43c85d9-4b63-49c4-b7e8-6ed2582b07b1",
-    "url": "https://lda.gov/filings/public/filing/a43c85d9-4b63-49c4-b7e8-6ed2582b07b1/print/",
-    "amount": 1240000.0
-   },
-   {
-    "client": "MUNICH AMERICAN REASSURANCE COMPANY",
-    "registrant": "TIBER CREEK GROUP",
-    "period": "2025 Q1",
-    "filing_uuid": "a5677b3d-ec14-4511-9826-74cc72dd1a90",
-    "url": "https://lda.gov/filings/public/filing/a5677b3d-ec14-4511-9826-74cc72dd1a90/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "TOYOTA MOTOR NORTH AMERICA INC (TMA)",
-    "registrant": "TOYOTA MOTOR NORTH AMERICA, INC. (TMA)",
-    "period": "2025 Q1",
-    "filing_uuid": "04c5d722-18c0-44ba-85a1-88bf5a3ee588",
-    "url": "https://lda.gov/filings/public/filing/04c5d722-18c0-44ba-85a1-88bf5a3ee588/print/",
-    "amount": 1235360.0
    }
   ],
   "us-119-hr-4801": [
@@ -97414,22 +96871,6 @@
     "filing_uuid": "6ea935be-d2e4-4635-801d-7d9837d2ac6d",
     "url": "https://lda.gov/filings/public/filing/6ea935be-d2e4-4635-801d-7d9837d2ac6d/print/",
     "amount": 430000.0
-   },
-   {
-    "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
-    "registrant": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
-    "period": "2025 Q2",
-    "filing_uuid": "4e3e3fe3-e8a2-4d2b-b71d-a0d109619c61",
-    "url": "https://lda.gov/filings/public/filing/4e3e3fe3-e8a2-4d2b-b71d-a0d109619c61/print/",
-    "amount": 400000.0
-   },
-   {
-    "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
-    "registrant": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
-    "period": "2025 Q1",
-    "filing_uuid": "3d3b82c3-97e2-4bd8-9427-aab107e86f3b",
-    "url": "https://lda.gov/filings/public/filing/3d3b82c3-97e2-4bd8-9427-aab107e86f3b/print/",
-    "amount": 400000.0
    }
   ],
   "us-119-hr-4974": [
@@ -99632,14 +99073,6 @@
     "filing_uuid": "a4825224-cf09-4357-8feb-727708c2811a",
     "url": "https://lda.gov/filings/public/filing/a4825224-cf09-4357-8feb-727708c2811a/print/",
     "amount": 840000.0
-   },
-   {
-    "client": "AGRICULTURAL RETAILERS ASSOCIATION",
-    "registrant": "AGRICULTURAL RETAILERS ASSOCIATION",
-    "period": "2025 Q2",
-    "filing_uuid": "a61d68d8-3aae-4a00-b760-7786113fe471",
-    "url": "https://lda.gov/filings/public/filing/a61d68d8-3aae-4a00-b760-7786113fe471/print/",
-    "amount": 190000.0
    },
    {
     "client": "NATIONAL CORN GROWERS ASSN",
@@ -102086,16 +101519,6 @@
     "amount": 12000.0
    }
   ],
-  "us-119-hr-5315": [
-   {
-    "client": "ASSOCIATION FOR UNCREWED VEHICLE SYSTEMS INTERNATIONAL",
-    "registrant": "ASSOCIATION FOR UNCREWED VEHICLE SYSTEMS INTERNATIONAL",
-    "period": "2025 Q1",
-    "filing_uuid": "dc8f67ac-e564-4743-8369-dff092208986",
-    "url": "https://lda.gov/filings/public/filing/dc8f67ac-e564-4743-8369-dff092208986/print/",
-    "amount": 29250.0
-   }
-  ],
   "us-119-hr-5332": [
    {
     "client": "AI SUPPLY CHAIN ALLIANCE (INFORMAL COALITION)",
@@ -102716,22 +102139,6 @@
     "filing_uuid": "969fa4f8-9843-49f5-bcff-4cd7aa75caa7",
     "url": "https://lda.gov/filings/public/filing/969fa4f8-9843-49f5-bcff-4cd7aa75caa7/print/",
     "amount": 40000.0
-   },
-   {
-    "client": "AMERICAN COUNCIL OF LIFE INSURERS",
-    "registrant": "AMERICAN COUNCIL OF LIFE INSURERS",
-    "period": "2025 Q2",
-    "filing_uuid": "40e65d7b-ce88-422d-a150-377369c9d629",
-    "url": "https://lda.gov/filings/public/filing/40e65d7b-ce88-422d-a150-377369c9d629/print/",
-    "amount": 2238097.0
-   },
-   {
-    "client": "AMERICAN COUNCIL OF LIFE INSURERS",
-    "registrant": "AMERICAN COUNCIL OF LIFE INSURERS",
-    "period": "2025 Q1",
-    "filing_uuid": "b490957f-c9e9-4157-acbf-b707328e7ad4",
-    "url": "https://lda.gov/filings/public/filing/b490957f-c9e9-4157-acbf-b707328e7ad4/print/",
-    "amount": 1746717.0
    }
   ],
   "us-119-hr-5388": [
@@ -102946,14 +102353,6 @@
     "filing_uuid": "320df092-66de-4f60-9824-ecf504db3baf",
     "url": "https://lda.gov/filings/public/filing/320df092-66de-4f60-9824-ecf504db3baf/print/",
     "amount": 720000.0
-   },
-   {
-    "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
-    "registrant": "AMERICA'S HEALTH INSURANCE PLANS, INC. (AHIP)",
-    "period": "2025 Q2",
-    "filing_uuid": "9a192528-753d-45f7-b75f-4a3492edfd0d",
-    "url": "https://lda.gov/filings/public/filing/9a192528-753d-45f7-b75f-4a3492edfd0d/print/",
-    "amount": 4050000.0
    }
   ],
   "us-119-hr-5764": [
@@ -103740,38 +103139,6 @@
     "filing_uuid": "7f9e064a-99d1-454a-9b3f-d9282f903a85",
     "url": "https://lda.gov/filings/public/filing/7f9e064a-99d1-454a-9b3f-d9282f903a85/print/",
     "amount": 310000.0
-   },
-   {
-    "client": "NOVELIS INC.",
-    "registrant": "NOVELIS INC.",
-    "period": "2025 Q3",
-    "filing_uuid": "10bb784f-d1f2-4690-9ce9-bd082ceff0a6",
-    "url": "https://lda.gov/filings/public/filing/10bb784f-d1f2-4690-9ce9-bd082ceff0a6/print/",
-    "amount": 240000.0
-   },
-   {
-    "client": "AMERICAN CLEANING INSTITUTE (FORMERLY KNOWN AS THE SOAP & DETERGENT ASSOCIATION)",
-    "registrant": "AMERICAN CLEANING INSTITUTE",
-    "period": "2025 Q1",
-    "filing_uuid": "11fdbc57-9b26-4008-b3f8-24e7b92be259",
-    "url": "https://lda.gov/filings/public/filing/11fdbc57-9b26-4008-b3f8-24e7b92be259/print/",
-    "amount": 90000.0
-   },
-   {
-    "client": "BALL CORPORATION",
-    "registrant": "LOT SIXTEEN LLC",
-    "period": "2025 Q1",
-    "filing_uuid": "ca9159d7-3b52-4380-8e01-eafc7ff4b0eb",
-    "url": "https://lda.gov/filings/public/filing/ca9159d7-3b52-4380-8e01-eafc7ff4b0eb/print/",
-    "amount": 60000.0
-   },
-   {
-    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "period": "2025 Q1",
-    "filing_uuid": "cd77f510-f0d8-416b-a11c-b304e8653c7d",
-    "url": "https://lda.gov/filings/public/filing/cd77f510-f0d8-416b-a11c-b304e8653c7d/print/",
-    "amount": 19340000.0
    }
   ],
   "us-119-hr-6275": [
@@ -105418,70 +104785,6 @@
     "filing_uuid": "39a02ece-ba4f-4845-90b7-f23d26261777",
     "url": "https://lda.gov/filings/public/filing/39a02ece-ba4f-4845-90b7-f23d26261777/print/",
     "amount": 350000.0
-   },
-   {
-    "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
-    "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
-    "period": "2025 Q3",
-    "filing_uuid": "a58f8386-f1d3-41d6-9289-d7d75edb92e6",
-    "url": "https://lda.gov/filings/public/filing/a58f8386-f1d3-41d6-9289-d7d75edb92e6/print/",
-    "amount": 124816.0
-   },
-   {
-    "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
-    "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
-    "period": "2025 Q2",
-    "filing_uuid": "eeafab51-76a5-4161-84ca-a1d9a4b03505",
-    "url": "https://lda.gov/filings/public/filing/eeafab51-76a5-4161-84ca-a1d9a4b03505/print/",
-    "amount": 149447.0
-   },
-   {
-    "client": "MASSACHUSETTS MEDICAL SOCIETY",
-    "registrant": "MASSACHUSETTS MEDICAL SOCIETY",
-    "period": "2025 Q2",
-    "filing_uuid": "79d611f3-05a8-418b-8fde-33cee4d53d9c",
-    "url": "https://lda.gov/filings/public/filing/79d611f3-05a8-418b-8fde-33cee4d53d9c/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "MINNESOTA SOCIETY OF ANESTHESIOLOGISTS",
-    "registrant": "PRIMACY STRATEGY GROUP",
-    "period": "2025 Q2",
-    "filing_uuid": "727af6ab-93be-4a74-89cf-6dfb07fa1e22",
-    "url": "https://lda.gov/filings/public/filing/727af6ab-93be-4a74-89cf-6dfb07fa1e22/print/",
-    "amount": 10000.0
-   },
-   {
-    "client": "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION",
-    "registrant": "FORBES-TATE",
-    "period": "2025 Q1",
-    "filing_uuid": "6eeda123-db9e-418d-9ec0-332738387cd4",
-    "url": "https://lda.gov/filings/public/filing/6eeda123-db9e-418d-9ec0-332738387cd4/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
-    "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
-    "period": "2025 Q1",
-    "filing_uuid": "832ae8da-b7ff-48b8-85ae-ac3c3c593cfb",
-    "url": "https://lda.gov/filings/public/filing/832ae8da-b7ff-48b8-85ae-ac3c3c593cfb/print/",
-    "amount": 217588.0
-   },
-   {
-    "client": "MASSACHUSETTS MEDICAL SOCIETY",
-    "registrant": "MASSACHUSETTS MEDICAL SOCIETY",
-    "period": "2025 Q1",
-    "filing_uuid": "eab10a25-427e-4845-88a2-e4a198249c98",
-    "url": "https://lda.gov/filings/public/filing/eab10a25-427e-4845-88a2-e4a198249c98/print/",
-    "amount": 80000.0
-   },
-   {
-    "client": "MINNESOTA SOCIETY OF ANESTHESIOLOGISTS",
-    "registrant": "PRIMACY STRATEGY GROUP",
-    "period": "2025 Q1",
-    "filing_uuid": "64c4d384-028e-4493-bc4d-74c1477be9ad",
-    "url": "https://lda.gov/filings/public/filing/64c4d384-028e-4493-bc4d-74c1477be9ad/print/",
-    "amount": 10000.0
    }
   ],
   "us-119-hr-6461": [
@@ -105564,30 +104867,6 @@
     "filing_uuid": "96338377-b266-4f3c-9cc7-bb1e0b8f4024",
     "url": "https://lda.gov/filings/public/filing/96338377-b266-4f3c-9cc7-bb1e0b8f4024/print/",
     "amount": 17960000.0
-   },
-   {
-    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "period": "2025 Q3",
-    "filing_uuid": "4c04ee95-5e4b-43e5-9a78-41a2504de0f6",
-    "url": "https://lda.gov/filings/public/filing/4c04ee95-5e4b-43e5-9a78-41a2504de0f6/print/",
-    "amount": 13650000.0
-   },
-   {
-    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "period": "2025 Q2",
-    "filing_uuid": "9540c35a-5726-45ad-aa09-89283b86b0c0",
-    "url": "https://lda.gov/filings/public/filing/9540c35a-5726-45ad-aa09-89283b86b0c0/print/",
-    "amount": 19340000.0
-   },
-   {
-    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "period": "2025 Q1",
-    "filing_uuid": "cd77f510-f0d8-416b-a11c-b304e8653c7d",
-    "url": "https://lda.gov/filings/public/filing/cd77f510-f0d8-416b-a11c-b304e8653c7d/print/",
-    "amount": 19340000.0
    }
   ],
   "us-119-hr-6489": [
@@ -106130,30 +105409,6 @@
     "filing_uuid": "1f2e6283-d846-4f7a-ad9d-61661bae92ea",
     "url": "https://lda.gov/filings/public/filing/1f2e6283-d846-4f7a-ad9d-61661bae92ea/print/",
     "amount": 980000.0
-   },
-   {
-    "client": "ASSOCIATION OF EQUIPMENT MANUFACTURERS",
-    "registrant": "ASSOCIATION OF EQUIPMENT MANUFACTURERS",
-    "period": "2025 Q3",
-    "filing_uuid": "c416b317-58fc-4a07-9e1b-f37e06c17149",
-    "url": "https://lda.gov/filings/public/filing/c416b317-58fc-4a07-9e1b-f37e06c17149/print/",
-    "amount": 850000.0
-   },
-   {
-    "client": "ASSOCIATION OF EQUIPMENT MANUFACTURERS",
-    "registrant": "ASSOCIATION OF EQUIPMENT MANUFACTURERS",
-    "period": "2025 Q2",
-    "filing_uuid": "b36dc527-2588-4b52-aac6-37f1a2b6e894",
-    "url": "https://lda.gov/filings/public/filing/b36dc527-2588-4b52-aac6-37f1a2b6e894/print/",
-    "amount": 760000.0
-   },
-   {
-    "client": "ASSOCIATION OF EQUIPMENT MANUFACTURERS",
-    "registrant": "ASSOCIATION OF EQUIPMENT MANUFACTURERS",
-    "period": "2025 Q1",
-    "filing_uuid": "d2b0a100-d2d0-40b7-9005-bab4d534e418",
-    "url": "https://lda.gov/filings/public/filing/d2b0a100-d2d0-40b7-9005-bab4d534e418/print/",
-    "amount": 840000.0
    }
   ],
   "us-119-hr-6621": [
@@ -107942,16 +107197,6 @@
     "amount": 3400000.0
    }
   ],
-  "us-119-hr-7434": [
-   {
-    "client": "CARBONFUTURE GMBH",
-    "registrant": "MR. SEBASTIAN MANHART",
-    "period": "2025 Q1",
-    "filing_uuid": "9bcafa5f-93a1-4d31-b7c4-677fe877d73f",
-    "url": "https://lda.gov/filings/public/filing/9bcafa5f-93a1-4d31-b7c4-677fe877d73f/print/",
-    "amount": 78970.0
-   }
-  ],
   "us-119-hr-7576": [
    {
     "client": "ALASKA POWER ASSOCIATION",
@@ -109276,22 +108521,6 @@
     "filing_uuid": "b7faad89-f645-40af-82bb-fd2591dee247",
     "url": "https://lda.gov/filings/public/filing/b7faad89-f645-40af-82bb-fd2591dee247/print/",
     "amount": 3190000.0
-   },
-   {
-    "client": "NATIONAL TAXPAYERS UNION",
-    "registrant": "NATIONAL TAXPAYERS UNION",
-    "period": "2025 Q2",
-    "filing_uuid": "a7afdce7-7ca6-4f71-9864-1adc10c62061",
-    "url": "https://lda.gov/filings/public/filing/a7afdce7-7ca6-4f71-9864-1adc10c62061/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "NATIONAL TAXPAYERS UNION",
-    "registrant": "NATIONAL TAXPAYERS UNION",
-    "period": "2025 Q1",
-    "filing_uuid": "3ce0637e-2d97-4eb0-af2f-46a4149cd811",
-    "url": "https://lda.gov/filings/public/filing/3ce0637e-2d97-4eb0-af2f-46a4149cd811/print/",
-    "amount": 30000.0
    }
   ],
   "us-119-hr-7786": [
@@ -109374,22 +108603,6 @@
     "filing_uuid": "454ab303-ec4c-4e85-b027-2c747e5c6886",
     "url": "https://lda.gov/filings/public/filing/454ab303-ec4c-4e85-b027-2c747e5c6886/print/",
     "amount": 50000.0
-   },
-   {
-    "client": "AMERICAN PUBLIC POWER ASSOCIATION",
-    "registrant": "AMERICAN PUBLIC POWER ASSOCIATION",
-    "period": "2025 Q4",
-    "filing_uuid": "2ec0dc7c-28e7-496f-9f20-876778bac071",
-    "url": "https://lda.gov/filings/public/filing/2ec0dc7c-28e7-496f-9f20-876778bac071/print/",
-    "amount": 240000.0
-   },
-   {
-    "client": "AMERICAN PUBLIC POWER ASSOCIATION",
-    "registrant": "AMERICAN PUBLIC POWER ASSOCIATION",
-    "period": "2025 Q3",
-    "filing_uuid": "c853666e-af93-467e-9c90-22dace58b8f9",
-    "url": "https://lda.gov/filings/public/filing/c853666e-af93-467e-9c90-22dace58b8f9/print/",
-    "amount": 290000.0
    }
   ],
   "us-119-hr-7826": [
@@ -111208,14 +110421,6 @@
     "filing_uuid": "5c7abc8b-d25c-4a90-bad1-c91770b1858f",
     "url": "https://lda.gov/filings/public/filing/5c7abc8b-d25c-4a90-bad1-c91770b1858f/print/",
     "amount": 520000.0
-   },
-   {
-    "client": "BASF CORPORATION",
-    "registrant": "BASF CORPORATION",
-    "period": "2025 Q1",
-    "filing_uuid": "b87c293c-60f8-4310-8067-749c4aa99e96",
-    "url": "https://lda.gov/filings/public/filing/b87c293c-60f8-4310-8067-749c4aa99e96/print/",
-    "amount": 1050000.0
    }
   ],
   "us-119-hr-8407": [
@@ -113166,46 +112371,6 @@
     "filing_uuid": "38703e27-54f8-4655-9d6c-5576ccb444f3",
     "url": "https://lda.gov/filings/public/filing/38703e27-54f8-4655-9d6c-5576ccb444f3/print/",
     "amount": 660000.0
-   },
-   {
-    "client": "CHEGG, INC.",
-    "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
-    "period": "2025 Q3",
-    "filing_uuid": "ead73452-79a2-4734-9670-4f29d45628af",
-    "url": "https://lda.gov/filings/public/filing/ead73452-79a2-4734-9670-4f29d45628af/print/",
-    "amount": 10000.0
-   },
-   {
-    "client": "CHEGG, INC.",
-    "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
-    "period": "2025 Q2",
-    "filing_uuid": "5a2db3d7-a799-41b5-b2af-590f10722190",
-    "url": "https://lda.gov/filings/public/filing/5a2db3d7-a799-41b5-b2af-590f10722190/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "NATIONAL TAXPAYERS UNION",
-    "registrant": "NATIONAL TAXPAYERS UNION",
-    "period": "2025 Q2",
-    "filing_uuid": "a7afdce7-7ca6-4f71-9864-1adc10c62061",
-    "url": "https://lda.gov/filings/public/filing/a7afdce7-7ca6-4f71-9864-1adc10c62061/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "CHEGG, INC.",
-    "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
-    "period": "2025 Q1",
-    "filing_uuid": "2a329da8-cbc6-4a81-bf62-b5dbfd8ec12f",
-    "url": "https://lda.gov/filings/public/filing/2a329da8-cbc6-4a81-bf62-b5dbfd8ec12f/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "NATIONAL TAXPAYERS UNION",
-    "registrant": "NATIONAL TAXPAYERS UNION",
-    "period": "2025 Q1",
-    "filing_uuid": "3ce0637e-2d97-4eb0-af2f-46a4149cd811",
-    "url": "https://lda.gov/filings/public/filing/3ce0637e-2d97-4eb0-af2f-46a4149cd811/print/",
-    "amount": 30000.0
    }
   ],
   "us-119-hr-8936": [
@@ -113392,22 +112557,6 @@
     "filing_uuid": "17fca6de-8623-48af-b8c6-ef12c4ec6ff4",
     "url": "https://lda.gov/filings/public/filing/17fca6de-8623-48af-b8c6-ef12c4ec6ff4/print/",
     "amount": 40000.0
-   },
-   {
-    "client": "NATIONAL ASSOCIATION OF LONG TERM HOSPITALS",
-    "registrant": "KNG HEALTH CONSULTING, LLC",
-    "period": "2025 Q2",
-    "filing_uuid": "644de74b-6f07-490e-95df-2164164dc5e1",
-    "url": "https://lda.gov/filings/public/filing/644de74b-6f07-490e-95df-2164164dc5e1/print/",
-    "amount": 10000.0
-   },
-   {
-    "client": "NATIONAL ASSOCIATION OF LONG TERM HOSPITALS",
-    "registrant": "KNG HEALTH CONSULTING, LLC",
-    "period": "2025 Q1",
-    "filing_uuid": "6d088b46-6978-45be-87c7-3fb0a4bb7ae9",
-    "url": "https://lda.gov/filings/public/filing/6d088b46-6978-45be-87c7-3fb0a4bb7ae9/print/",
-    "amount": null
    }
   ],
   "us-119-hr-9155": [
@@ -113434,40 +112583,6 @@
     "filing_uuid": "910b00c0-3e34-4b49-8e99-45e7d6b8536e",
     "url": "https://lda.gov/filings/public/filing/910b00c0-3e34-4b49-8e99-45e7d6b8536e/print/",
     "amount": 75000.0
-   }
-  ],
-  "us-119-hr-9183": [
-   {
-    "client": "MARVELL TECHNOLOGY INC.",
-    "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
-    "period": "2025 Q3",
-    "filing_uuid": "7263ddc2-8880-421f-b4b5-003d449581b0",
-    "url": "https://lda.gov/filings/public/filing/7263ddc2-8880-421f-b4b5-003d449581b0/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "MARVELL TECHNOLOGY INC.",
-    "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
-    "period": "2025 Q2",
-    "filing_uuid": "5cf324be-12ed-42ef-b26d-db134b9ec968",
-    "url": "https://lda.gov/filings/public/filing/5cf324be-12ed-42ef-b26d-db134b9ec968/print/",
-    "amount": 60000.0
-   },
-   {
-    "client": "ARM INC",
-    "registrant": "ARM INC.",
-    "period": "2025 Q1",
-    "filing_uuid": "c44a65da-3186-4a67-b16a-a51e54e52e9b",
-    "url": "https://lda.gov/filings/public/filing/c44a65da-3186-4a67-b16a-a51e54e52e9b/print/",
-    "amount": 80000.0
-   },
-   {
-    "client": "MARVELL TECHNOLOGY INC.",
-    "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
-    "period": "2025 Q1",
-    "filing_uuid": "c6765ece-859a-4614-a2fd-b012396d2a3b",
-    "url": "https://lda.gov/filings/public/filing/c6765ece-859a-4614-a2fd-b012396d2a3b/print/",
-    "amount": 60000.0
    }
   ],
   "us-119-hr-9279": [
@@ -113522,14 +112637,6 @@
     "filing_uuid": "2e6af2de-88d5-4077-9b11-34ec566ce451",
     "url": "https://lda.gov/filings/public/filing/2e6af2de-88d5-4077-9b11-34ec566ce451/print/",
     "amount": 280000.0
-   },
-   {
-    "client": "BLUE GREEN ALLIANCE",
-    "registrant": "BLUE GREEN ALLIANCE",
-    "period": "2025 Q1",
-    "filing_uuid": "886d7601-4240-4731-8c47-79a1ef9e997a",
-    "url": "https://lda.gov/filings/public/filing/886d7601-4240-4731-8c47-79a1ef9e997a/print/",
-    "amount": 40000.0
    }
   ],
   "us-119-hr-9339": [
@@ -113958,14 +113065,6 @@
     "filing_uuid": "e96722f1-6d28-49ab-ad04-160376d554ec",
     "url": "https://lda.gov/filings/public/filing/e96722f1-6d28-49ab-ad04-160376d554ec/print/",
     "amount": 340000.0
-   },
-   {
-    "client": "FEDERATION OF AMERICAN SCIENTISTS - DBA ALLIANCE FOR LEARNING INNOVATION",
-    "registrant": "LEWIS-BURKE ASSOCIATES, LLC",
-    "period": "2025 Q1",
-    "filing_uuid": "24e3ff9c-1a82-4392-babd-d3c9f21a9f81",
-    "url": "https://lda.gov/filings/public/filing/24e3ff9c-1a82-4392-babd-d3c9f21a9f81/print/",
-    "amount": 20000.0
    }
   ],
   "us-119-hr-9442": [
@@ -114494,22 +113593,6 @@
     "filing_uuid": "065276cd-2fca-46bc-b95d-c23d2220e290",
     "url": "https://lda.gov/filings/public/filing/065276cd-2fca-46bc-b95d-c23d2220e290/print/",
     "amount": 590000.0
-   },
-   {
-    "client": "AMERICAN FACTORING ASSOCIATION",
-    "registrant": "HOLLAND & KNIGHT LLP",
-    "period": "2025 Q1",
-    "filing_uuid": "0dcc4fab-13e6-4d0f-aabe-626d4e59ba47",
-    "url": "https://lda.gov/filings/public/filing/0dcc4fab-13e6-4d0f-aabe-626d4e59ba47/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "AMERICAN FACTORING ASSOCIATION",
-    "registrant": "JONES WALKER, LLP",
-    "period": "2025 Q1",
-    "filing_uuid": "68531b99-2d1f-4449-b0c7-e490d9b0accd",
-    "url": "https://lda.gov/filings/public/filing/68531b99-2d1f-4449-b0c7-e490d9b0accd/print/",
-    "amount": 20000.0
    }
   ],
   "us-119-hr-9734": [
@@ -115032,14 +114115,6 @@
     "filing_uuid": "fb948efd-d4eb-4a26-bd30-4ceb728e66da",
     "url": "https://lda.gov/filings/public/filing/fb948efd-d4eb-4a26-bd30-4ceb728e66da/print/",
     "amount": 30000.0
-   },
-   {
-    "client": "AMERICAN INVESTMENT COUNCIL F/K/A PEGCC",
-    "registrant": "AMERICAN INVESTMENT COUNCIL F/K/A PEGCC",
-    "period": "2025 Q1",
-    "filing_uuid": "673f20c6-9e7b-4587-aa3b-d1d17969a865",
-    "url": "https://lda.gov/filings/public/filing/673f20c6-9e7b-4587-aa3b-d1d17969a865/print/",
-    "amount": 710000.0
    }
   ],
   "us-119-s-1053": [
@@ -119976,22 +119051,6 @@
     "filing_uuid": "8437b9e4-fa76-44ca-ba54-ec93967d3e9b",
     "url": "https://lda.gov/filings/public/filing/8437b9e4-fa76-44ca-ba54-ec93967d3e9b/print/",
     "amount": 30000.0
-   },
-   {
-    "client": "CONSUMER TECHNOLOGY ASSOCIATION",
-    "registrant": "H&M STRATEGIES LLP",
-    "period": "2025 Q1",
-    "filing_uuid": "c6d1a014-de98-4bb6-aa61-4a66597bd090",
-    "url": "https://lda.gov/filings/public/filing/c6d1a014-de98-4bb6-aa61-4a66597bd090/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "SOUTHERN CALIFORNIA PUBLIC POWER AUTHORITY (SCPPA)",
-    "registrant": "THE FERGUSON GROUP, LLC",
-    "period": "2025 Q1",
-    "filing_uuid": "9f1d5a07-0dea-447d-bd75-414ca3ed053b",
-    "url": "https://lda.gov/filings/public/filing/9f1d5a07-0dea-447d-bd75-414ca3ed053b/print/",
-    "amount": 30000.0
    }
   ],
   "us-119-s-1775": [
@@ -120438,14 +119497,6 @@
     "filing_uuid": "d696cbea-4042-4cb8-b3a3-8b87f551cd8f",
     "url": "https://lda.gov/filings/public/filing/d696cbea-4042-4cb8-b3a3-8b87f551cd8f/print/",
     "amount": 500000.0
-   },
-   {
-    "client": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
-    "registrant": "NATIONAL MARINE MANUFACTURERS ASSOCIATION",
-    "period": "2025 Q1",
-    "filing_uuid": "bacec554-22d8-475b-af86-038d9d8e9b5d",
-    "url": "https://lda.gov/filings/public/filing/bacec554-22d8-475b-af86-038d9d8e9b5d/print/",
-    "amount": 270000.0
    }
   ],
   "us-119-s-1837": [
@@ -123982,22 +123033,6 @@
     "filing_uuid": "289972fc-977b-4357-a330-f3589a1cb786",
     "url": "https://lda.gov/filings/public/filing/289972fc-977b-4357-a330-f3589a1cb786/print/",
     "amount": 3570000.0
-   },
-   {
-    "client": "CITIGROUP WASHINGTON, INC.",
-    "registrant": "CITIGROUP WASHINGTON, INC.",
-    "period": "2025 Q2",
-    "filing_uuid": "d4c6a1f6-ad2b-4519-bbb4-6da01cc30cd8",
-    "url": "https://lda.gov/filings/public/filing/d4c6a1f6-ad2b-4519-bbb4-6da01cc30cd8/print/",
-    "amount": 1250000.0
-   },
-   {
-    "client": "CITIGROUP WASHINGTON, INC.",
-    "registrant": "CITIGROUP WASHINGTON, INC.",
-    "period": "2025 Q1",
-    "filing_uuid": "3a7abc53-8035-4d37-8971-7b9756f1862f",
-    "url": "https://lda.gov/filings/public/filing/3a7abc53-8035-4d37-8971-7b9756f1862f/print/",
-    "amount": 1420000.0
    }
   ],
   "us-119-s-2455": [
@@ -124618,14 +123653,6 @@
     "filing_uuid": "bac8076d-e911-40e8-8d2b-f201d4e12106",
     "url": "https://lda.gov/filings/public/filing/bac8076d-e911-40e8-8d2b-f201d4e12106/print/",
     "amount": 75000.0
-   },
-   {
-    "client": "AMERICAN MULTI-CINEMA, INC",
-    "registrant": "AMERICAN MULTI-CINEMA, INC.",
-    "period": "2025 Q1",
-    "filing_uuid": "4f8a1440-e1b0-4eed-ac7c-912b7e87cd80",
-    "url": "https://lda.gov/filings/public/filing/4f8a1440-e1b0-4eed-ac7c-912b7e87cd80/print/",
-    "amount": 40000.0
    }
   ],
   "us-119-s-2495": [
@@ -125476,54 +124503,6 @@
     "filing_uuid": "289972fc-977b-4357-a330-f3589a1cb786",
     "url": "https://lda.gov/filings/public/filing/289972fc-977b-4357-a330-f3589a1cb786/print/",
     "amount": 3570000.0
-   },
-   {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "ALLEGIANCE STRATEGIES, LLC",
-    "period": "2025 Q2",
-    "filing_uuid": "3806e311-8f28-4f35-8747-551c33e41115",
-    "url": "https://lda.gov/filings/public/filing/3806e311-8f28-4f35-8747-551c33e41115/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "period": "2025 Q2",
-    "filing_uuid": "9540c35a-5726-45ad-aa09-89283b86b0c0",
-    "url": "https://lda.gov/filings/public/filing/9540c35a-5726-45ad-aa09-89283b86b0c0/print/",
-    "amount": 19340000.0
-   },
-   {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "ALLEGIANCE STRATEGIES, LLC",
-    "period": "2025 Q1",
-    "filing_uuid": "28676dc9-01f3-4276-ada3-83f915e1f6f6",
-    "url": "https://lda.gov/filings/public/filing/28676dc9-01f3-4276-ada3-83f915e1f6f6/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "period": "2025 Q1",
-    "filing_uuid": "cd77f510-f0d8-416b-a11c-b304e8653c7d",
-    "url": "https://lda.gov/filings/public/filing/cd77f510-f0d8-416b-a11c-b304e8653c7d/print/",
-    "amount": 19340000.0
-   },
-   {
-    "client": "COREWEAVE",
-    "registrant": "FORBES-TATE",
-    "period": "2025 Q1",
-    "filing_uuid": "3b7a7019-8d9e-4008-8aa9-76f98dbb8077",
-    "url": "https://lda.gov/filings/public/filing/3b7a7019-8d9e-4008-8aa9-76f98dbb8077/print/",
-    "amount": 80000.0
-   },
-   {
-    "client": "GENERAL ATOMICS",
-    "registrant": "FORBES-TATE",
-    "period": "2025 Q1",
-    "filing_uuid": "d2c1698b-8cd0-4371-80eb-2799eefd0b4a",
-    "url": "https://lda.gov/filings/public/filing/d2c1698b-8cd0-4371-80eb-2799eefd0b4a/print/",
-    "amount": 100000.0
    }
   ],
   "us-119-s-2740": [
@@ -126584,30 +125563,6 @@
     "filing_uuid": "a6e19308-fef6-447b-a5fe-edf685c2786b",
     "url": "https://lda.gov/filings/public/filing/a6e19308-fef6-447b-a5fe-edf685c2786b/print/",
     "amount": 50000.0
-   },
-   {
-    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "period": "2025 Q2",
-    "filing_uuid": "9540c35a-5726-45ad-aa09-89283b86b0c0",
-    "url": "https://lda.gov/filings/public/filing/9540c35a-5726-45ad-aa09-89283b86b0c0/print/",
-    "amount": 19340000.0
-   },
-   {
-    "client": "ASSOCIATION OF AMERICAN UNIVERSITIES",
-    "registrant": "ASSOCIATION OF AMERICAN UNIVERSITIES",
-    "period": "2025 Q1",
-    "filing_uuid": "9fe19163-d622-4565-aec4-a0d91660c524",
-    "url": "https://lda.gov/filings/public/filing/9fe19163-d622-4565-aec4-a0d91660c524/print/",
-    "amount": 70413.0
-   },
-   {
-    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "period": "2025 Q1",
-    "filing_uuid": "cd77f510-f0d8-416b-a11c-b304e8653c7d",
-    "url": "https://lda.gov/filings/public/filing/cd77f510-f0d8-416b-a11c-b304e8653c7d/print/",
-    "amount": 19340000.0
    }
   ],
   "us-119-s-2937": [
@@ -126852,14 +125807,6 @@
     "filing_uuid": "6c550e18-7629-4d50-8601-325974fcdb64",
     "url": "https://lda.gov/filings/public/filing/6c550e18-7629-4d50-8601-325974fcdb64/print/",
     "amount": 124000.0
-   },
-   {
-    "client": "NATIONAL SHOOTING SPORTS FOUNDATION",
-    "registrant": "NATIONAL SHOOTING SPORTS FOUNDATION",
-    "period": "2025 Q1",
-    "filing_uuid": "57e152e0-ea1f-468d-8490-eb4be5d58272",
-    "url": "https://lda.gov/filings/public/filing/57e152e0-ea1f-468d-8490-eb4be5d58272/print/",
-    "amount": 1850000.0
    }
   ],
   "us-119-s-2997": [
@@ -128486,30 +127433,6 @@
     "filing_uuid": "2746d770-94f3-40d6-9371-8e534ba0acdd",
     "url": "https://lda.gov/filings/public/filing/2746d770-94f3-40d6-9371-8e534ba0acdd/print/",
     "amount": 11446.77
-   },
-   {
-    "client": "AMERICANS FOR THE ARTS",
-    "registrant": "AMERICANS FOR THE ARTS",
-    "period": "2025 Q3",
-    "filing_uuid": "8e8b30d7-e414-4fc8-90d4-f231839ec0f8",
-    "url": "https://lda.gov/filings/public/filing/8e8b30d7-e414-4fc8-90d4-f231839ec0f8/print/",
-    "amount": 5085.0
-   },
-   {
-    "client": "AMERICANS FOR THE ARTS",
-    "registrant": "AMERICANS FOR THE ARTS",
-    "period": "2025 Q2",
-    "filing_uuid": "c7820a50-e67c-4079-9e45-5ee04f5f4964",
-    "url": "https://lda.gov/filings/public/filing/c7820a50-e67c-4079-9e45-5ee04f5f4964/print/",
-    "amount": null
-   },
-   {
-    "client": "AMERICANS FOR THE ARTS",
-    "registrant": "AMERICANS FOR THE ARTS",
-    "period": "2025 Q1",
-    "filing_uuid": "ee92547e-207f-4a4b-8995-40d67c753453",
-    "url": "https://lda.gov/filings/public/filing/ee92547e-207f-4a4b-8995-40d67c753453/print/",
-    "amount": null
    }
   ],
   "us-119-s-3308": [
@@ -129456,30 +128379,6 @@
     "filing_uuid": "5b5c14f5-cfa9-43d2-99c9-1551934257e4",
     "url": "https://lda.gov/filings/public/filing/5b5c14f5-cfa9-43d2-99c9-1551934257e4/print/",
     "amount": 720000.0
-   },
-   {
-    "client": "NATAT (NATIONAL ASSN OF TOWNS AND TOWNSHIPS",
-    "registrant": "THE FERGUSON GROUP, LLC",
-    "period": "2025 Q3",
-    "filing_uuid": "7b9449b3-5419-43b7-8471-0bac31453d78",
-    "url": "https://lda.gov/filings/public/filing/7b9449b3-5419-43b7-8471-0bac31453d78/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "NATAT (NATIONAL ASSN OF TOWNS AND TOWNSHIPS",
-    "registrant": "THE FERGUSON GROUP, LLC",
-    "period": "2025 Q2",
-    "filing_uuid": "2aab255d-e873-46ad-8d41-6bd74ed1cc63",
-    "url": "https://lda.gov/filings/public/filing/2aab255d-e873-46ad-8d41-6bd74ed1cc63/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "NATAT (NATIONAL ASSN OF TOWNS AND TOWNSHIPS",
-    "registrant": "THE FERGUSON GROUP, LLC",
-    "period": "2025 Q1",
-    "filing_uuid": "4ac0b4e1-41ee-4785-9efc-8d9e88d5f0eb",
-    "url": "https://lda.gov/filings/public/filing/4ac0b4e1-41ee-4785-9efc-8d9e88d5f0eb/print/",
-    "amount": 50000.0
    }
   ],
   "us-119-s-3586": [
@@ -130612,30 +129511,6 @@
     "filing_uuid": "8bd79731-b675-454d-bcef-8738b546af35",
     "url": "https://lda.gov/filings/public/filing/8bd79731-b675-454d-bcef-8738b546af35/print/",
     "amount": 506440.0
-   },
-   {
-    "client": "AMERICAN FARM BUREAU FED",
-    "registrant": "AMERICAN FARM BUREAU FED",
-    "period": "2025 Q3",
-    "filing_uuid": "37da8373-add9-4e06-934c-1c00e7807d37",
-    "url": "https://lda.gov/filings/public/filing/37da8373-add9-4e06-934c-1c00e7807d37/print/",
-    "amount": 270000.0
-   },
-   {
-    "client": "AMERICAN FARM BUREAU FED",
-    "registrant": "AMERICAN FARM BUREAU FED",
-    "period": "2025 Q2",
-    "filing_uuid": "b37f53c8-e24a-4255-89c3-95657d532a5e",
-    "url": "https://lda.gov/filings/public/filing/b37f53c8-e24a-4255-89c3-95657d532a5e/print/",
-    "amount": 340000.0
-   },
-   {
-    "client": "AMERICAN FARM BUREAU FED",
-    "registrant": "AMERICAN FARM BUREAU FED",
-    "period": "2025 Q1",
-    "filing_uuid": "4eba0091-0a4d-4103-a349-f7e04afa4070",
-    "url": "https://lda.gov/filings/public/filing/4eba0091-0a4d-4103-a349-f7e04afa4070/print/",
-    "amount": 320000.0
    }
   ],
   "us-119-s-4098": [
@@ -131086,14 +129961,6 @@
     "filing_uuid": "e4a3ee49-e8ca-48cc-b58f-90872aea4959",
     "url": "https://lda.gov/filings/public/filing/e4a3ee49-e8ca-48cc-b58f-90872aea4959/print/",
     "amount": 110000.0
-   },
-   {
-    "client": "NATIONAL PARKS CONSERVATION ASSOCIATION",
-    "registrant": "NATIONAL PARKS CONSERVATION ASSOCIATION",
-    "period": "2025 Q1",
-    "filing_uuid": "99c575fb-4013-46d4-ac05-09922a75f071",
-    "url": "https://lda.gov/filings/public/filing/99c575fb-4013-46d4-ac05-09922a75f071/print/",
-    "amount": 127257.0
    }
   ],
   "us-119-s-4251": [
@@ -132034,14 +130901,6 @@
     "filing_uuid": "7f892462-d586-4f79-a9fa-8025deea583d",
     "url": "https://lda.gov/filings/public/filing/7f892462-d586-4f79-a9fa-8025deea583d/print/",
     "amount": 240000.0
-   },
-   {
-    "client": "CONSUMER BANKERS ASSOCIATION",
-    "registrant": "CONSUMER BANKERS ASSOCIATION",
-    "period": "2025 Q1",
-    "filing_uuid": "ba7237eb-ea0b-4384-92b2-2eff69518428",
-    "url": "https://lda.gov/filings/public/filing/ba7237eb-ea0b-4384-92b2-2eff69518428/print/",
-    "amount": 850000.0
    }
   ],
   "us-119-s-4591": [
@@ -132550,14 +131409,6 @@
     "filing_uuid": "3421d00f-8a38-4e4a-85fc-60466004c281",
     "url": "https://lda.gov/filings/public/filing/3421d00f-8a38-4e4a-85fc-60466004c281/print/",
     "amount": 170000.0
-   },
-   {
-    "client": "COMPASSION AND CHOICES",
-    "registrant": "COMPASSION AND CHOICES",
-    "period": "2025 Q4",
-    "filing_uuid": "792cbd50-fb31-48a1-9516-bf2fcc06b2b6",
-    "url": "https://lda.gov/filings/public/filing/792cbd50-fb31-48a1-9516-bf2fcc06b2b6/print/",
-    "amount": 200000.0
    }
   ],
   "us-119-s-4615": [
@@ -133114,46 +131965,6 @@
     "filing_uuid": "f62eb5da-8032-4f32-8ed3-9d4242952a5b",
     "url": "https://lda.gov/filings/public/filing/f62eb5da-8032-4f32-8ed3-9d4242952a5b/print/",
     "amount": 10000.0
-   },
-   {
-    "client": "THE DUAL ELIGIBLE COALITION",
-    "registrant": "LEAVITT PARTNERS, LLC",
-    "period": "2026 Q1",
-    "filing_uuid": "c7741e6a-60ab-4f0d-8e79-771c02d2285d",
-    "url": "https://lda.gov/filings/public/filing/c7741e6a-60ab-4f0d-8e79-771c02d2285d/print/",
-    "amount": 10000.0
-   },
-   {
-    "client": "THE DUAL ELIGIBLE COALITION",
-    "registrant": "LEAVITT PARTNERS, LLC",
-    "period": "2025 Q4",
-    "filing_uuid": "43308bbc-30b8-45c5-9005-21d302f14a70",
-    "url": "https://lda.gov/filings/public/filing/43308bbc-30b8-45c5-9005-21d302f14a70/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "THE DUAL ELIGIBLE COALITION",
-    "registrant": "LEAVITT PARTNERS, LLC",
-    "period": "2025 Q3",
-    "filing_uuid": "8340cec0-b410-4896-b0cf-5e54a00a73af",
-    "url": "https://lda.gov/filings/public/filing/8340cec0-b410-4896-b0cf-5e54a00a73af/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "THE DUAL ELIGIBLE COALITION",
-    "registrant": "LEAVITT PARTNERS, LLC",
-    "period": "2025 Q2",
-    "filing_uuid": "18693953-dac3-4f32-ae0e-4eaa7a2154df",
-    "url": "https://lda.gov/filings/public/filing/18693953-dac3-4f32-ae0e-4eaa7a2154df/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "THE DUAL ELIGIBLE COALITION",
-    "registrant": "LEAVITT PARTNERS, LLC",
-    "period": "2025 Q1",
-    "filing_uuid": "e8215732-95cb-4fd1-abc7-b45594a077ac",
-    "url": "https://lda.gov/filings/public/filing/e8215732-95cb-4fd1-abc7-b45594a077ac/print/",
-    "amount": 20000.0
    }
   ],
   "us-119-s-4656": [
@@ -133164,24 +131975,6 @@
     "filing_uuid": "812e5787-90df-48ef-a801-500468d63047",
     "url": "https://lda.gov/filings/public/filing/812e5787-90df-48ef-a801-500468d63047/print/",
     "amount": 1970000.0
-   }
-  ],
-  "us-119-s-4678": [
-   {
-    "client": "DUKE ENERGY CORPORATION",
-    "registrant": "DUKE ENERGY CORPORATION",
-    "period": "2025 Q1",
-    "filing_uuid": "f3cce25b-5acc-4ddd-a524-05b4ad98cb12",
-    "url": "https://lda.gov/filings/public/filing/f3cce25b-5acc-4ddd-a524-05b4ad98cb12/print/",
-    "amount": 2790000.0
-   },
-   {
-    "client": "UNITED STATES CAPITOL POLICE LABOR COMMITTEE",
-    "registrant": "MCALLISTER & QUINN, LLC",
-    "period": "2025 Q1",
-    "filing_uuid": "937a5b11-e28e-4a6a-a932-b6fe3dc7dcb1",
-    "url": "https://lda.gov/filings/public/filing/937a5b11-e28e-4a6a-a932-b6fe3dc7dcb1/print/",
-    "amount": 10000.0
    }
   ],
   "us-119-s-4683": [
@@ -133218,14 +132011,6 @@
     "filing_uuid": "b6b08254-47aa-4bab-b294-26907282eda6",
     "url": "https://lda.gov/filings/public/filing/b6b08254-47aa-4bab-b294-26907282eda6/print/",
     "amount": 50000.0
-   },
-   {
-    "client": "COMPASSION AND CHOICES",
-    "registrant": "COMPASSION AND CHOICES",
-    "period": "2025 Q4",
-    "filing_uuid": "792cbd50-fb31-48a1-9516-bf2fcc06b2b6",
-    "url": "https://lda.gov/filings/public/filing/792cbd50-fb31-48a1-9516-bf2fcc06b2b6/print/",
-    "amount": 200000.0
    }
   ],
   "us-119-s-4697": [
@@ -133336,14 +132121,6 @@
     "filing_uuid": "5892e365-0bf8-43f8-ab50-e215ddbdadc7",
     "url": "https://lda.gov/filings/public/filing/5892e365-0bf8-43f8-ab50-e215ddbdadc7/print/",
     "amount": 3050000.0
-   },
-   {
-    "client": "BIOSTL",
-    "registrant": "VAN SCOYOC ASSOCIATES",
-    "period": "2025 Q1",
-    "filing_uuid": "2b2d3e41-b4f9-4983-b526-fabdc04ed282",
-    "url": "https://lda.gov/filings/public/filing/2b2d3e41-b4f9-4983-b526-fabdc04ed282/print/",
-    "amount": 20000.0
    }
   ],
   "us-119-s-4742": [
@@ -133486,14 +132263,6 @@
     "filing_uuid": "f1399dc8-762c-4e60-b338-d48ab6dddc84",
     "url": "https://lda.gov/filings/public/filing/f1399dc8-762c-4e60-b338-d48ab6dddc84/print/",
     "amount": 30000.0
-   },
-   {
-    "client": "PUBLIC CITIZEN",
-    "registrant": "PUBLIC CITIZEN",
-    "period": "2025 Q1",
-    "filing_uuid": "5bef0670-8d38-40ec-b45b-5a06061e61a8",
-    "url": "https://lda.gov/filings/public/filing/5bef0670-8d38-40ec-b45b-5a06061e61a8/print/",
-    "amount": 76570.0
    }
   ],
   "us-119-s-4770": [
@@ -135238,38 +134007,6 @@
     "filing_uuid": "feaf1aae-b08e-4d0c-963e-f7d9f15eae80",
     "url": "https://lda.gov/filings/public/filing/feaf1aae-b08e-4d0c-963e-f7d9f15eae80/print/",
     "amount": 270000.0
-   },
-   {
-    "client": "NATIONAL TAXPAYERS UNION",
-    "registrant": "NATIONAL TAXPAYERS UNION",
-    "period": "2025 Q4",
-    "filing_uuid": "58648d7d-4d29-4876-9583-db68eb6fd8cf",
-    "url": "https://lda.gov/filings/public/filing/58648d7d-4d29-4876-9583-db68eb6fd8cf/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "NATIONAL TAXPAYERS UNION",
-    "registrant": "NATIONAL TAXPAYERS UNION",
-    "period": "2025 Q3",
-    "filing_uuid": "bfb1f19d-2dc2-45d1-9a64-f50cacce00a7",
-    "url": "https://lda.gov/filings/public/filing/bfb1f19d-2dc2-45d1-9a64-f50cacce00a7/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "NATIONAL TAXPAYERS UNION",
-    "registrant": "NATIONAL TAXPAYERS UNION",
-    "period": "2025 Q2",
-    "filing_uuid": "a7afdce7-7ca6-4f71-9864-1adc10c62061",
-    "url": "https://lda.gov/filings/public/filing/a7afdce7-7ca6-4f71-9864-1adc10c62061/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "NATIONAL TAXPAYERS UNION",
-    "registrant": "NATIONAL TAXPAYERS UNION",
-    "period": "2025 Q1",
-    "filing_uuid": "3ce0637e-2d97-4eb0-af2f-46a4149cd811",
-    "url": "https://lda.gov/filings/public/filing/3ce0637e-2d97-4eb0-af2f-46a4149cd811/print/",
-    "amount": 30000.0
    }
   ],
   "us-119-s-5105": [
@@ -135368,14 +134105,6 @@
     "filing_uuid": "137b4372-ae06-45b3-b48a-4de3329f40fc",
     "url": "https://lda.gov/filings/public/filing/137b4372-ae06-45b3-b48a-4de3329f40fc/print/",
     "amount": 10000.0
-   },
-   {
-    "client": "NUCLEAR ENERGY INSTITUTE, INC",
-    "registrant": "NUCLEAR ENERGY INSTITUTE, INC.",
-    "period": "2025 Q1",
-    "filing_uuid": "6d93e080-d1e0-4cb6-9ddd-7f0491af1bf3",
-    "url": "https://lda.gov/filings/public/filing/6d93e080-d1e0-4cb6-9ddd-7f0491af1bf3/print/",
-    "amount": 450000.0
    }
   ],
   "us-119-s-5171": [
@@ -135470,22 +134199,6 @@
     "filing_uuid": "1ab054cb-b2d5-4ddd-b677-5d926e6b99fc",
     "url": "https://lda.gov/filings/public/filing/1ab054cb-b2d5-4ddd-b677-5d926e6b99fc/print/",
     "amount": 310000.0
-   },
-   {
-    "client": "AMERICAN ASSOCIATION FOR JUSTICE",
-    "registrant": "AMERICAN ASSOCIATION FOR JUSTICE",
-    "period": "2026 Q2",
-    "filing_uuid": "dde35be7-3c36-4789-bb68-1a726433b537",
-    "url": "https://lda.gov/filings/public/filing/dde35be7-3c36-4789-bb68-1a726433b537/print/",
-    "amount": 1840000.0
-   },
-   {
-    "client": "AMERICAN ASSOCIATION FOR JUSTICE",
-    "registrant": "AMERICAN ASSOCIATION FOR JUSTICE",
-    "period": "2026 Q1",
-    "filing_uuid": "2853d596-6f96-411d-ba3e-8d652b8d46a4",
-    "url": "https://lda.gov/filings/public/filing/2853d596-6f96-411d-ba3e-8d652b8d46a4/print/",
-    "amount": 1480000.0
    }
   ],
   "us-119-s-5252": [
@@ -136872,16 +135585,6 @@
     "filing_uuid": "0b8efeda-47a0-4274-a489-f5edb3189edb",
     "url": "https://lda.gov/filings/public/filing/0b8efeda-47a0-4274-a489-f5edb3189edb/print/",
     "amount": 160000.0
-   }
-  ],
-  "us-119-s-5601": [
-   {
-    "client": "UNIVERSITY OF CALIFORNIA",
-    "registrant": "UNIVERSITY OF CALIFORNIA",
-    "period": "2025 Q2",
-    "filing_uuid": "897a3f2a-70a5-4109-861e-4d33a7e5ff77",
-    "url": "https://lda.gov/filings/public/filing/897a3f2a-70a5-4109-861e-4d33a7e5ff77/print/",
-    "amount": 970000.0
    }
   ],
   "us-119-s-5653": [
@@ -233530,15 +232233,14 @@
    ]
   },
   "ABBVIE INC.": {
-   "filings": 10,
+   "filings": 9,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1"
@@ -235598,15 +234300,14 @@
    ]
   },
   "ALASKA AIRLINES, INC.": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
@@ -237514,11 +236215,10 @@
    ]
   },
   "AMERICAN BAKERS ASSOCIATION": {
-   "filings": 3,
+   "filings": 2,
    "periods": [
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1"
@@ -238217,14 +236917,12 @@
    ]
   },
   "AMERICAN CLEANING INSTITUTE (FORMERLY KNOWN AS THE SOAP & DETERGENT ASSOCIATION)": {
-   "filings": 2,
+   "filings": 1,
    "periods": [
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1",
-    "us-119-hr-6159"
+    "us-119-hr-1"
    ]
   },
   "AMERICAN CLINICAL LABORATORY ASSN": {
@@ -238439,14 +237137,12 @@
    ]
   },
   "AMERICAN COLLEGE OF RADIOLOGY ASSOCIATION": {
-   "filings": 2,
+   "filings": 1,
    "periods": [
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1",
-    "us-119-hr-6371"
+    "us-119-hr-1"
    ]
   },
   "AMERICAN COLLEGE OF RHEUMATOLOGY": {
@@ -238835,15 +237531,6 @@
     "us-119-hr-1"
    ]
   },
-  "AMERICAN FACTORING ASSOCIATION": {
-   "filings": 2,
-   "periods": [
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-hr-9632"
-   ]
-  },
   "AMERICAN FAMILY MUTUAL INSURANCE COMPANY, S.I.": {
    "filings": 4,
    "periods": [
@@ -238857,19 +237544,17 @@
    ]
   },
   "AMERICAN FARM BUREAU FED": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1",
-    "us-119-s-4069"
+    "us-119-hr-1"
    ]
   },
   "AMERICAN FED OF GOVERNMENT EMPLOYEES AFL-CIO": {
@@ -239883,15 +238568,6 @@
     "us-119-hr-1"
    ]
   },
-  "AMERICAN INVESTMENT COUNCIL F/K/A PEGCC": {
-   "filings": 1,
-   "periods": [
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-hr-9985"
-   ]
-  },
   "AMERICAN ISRAEL PUBLIC AFFAIRS COMMITTEE": {
    "filings": 5,
    "periods": [
@@ -240290,15 +238966,6 @@
    ],
    "bills": [
     "us-119-hr-3838"
-   ]
-  },
-  "AMERICAN MULTI-CINEMA, INC": {
-   "filings": 1,
-   "periods": [
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-s-2488"
    ]
   },
   "AMERICAN NATIONAL RED CROSS": {
@@ -241761,14 +240428,11 @@
    ]
   },
   "AMERICANS FOR THE ARTS": {
-   "filings": 6,
+   "filings": 3,
    "periods": [
     "2026 Q2",
     "2026 Q1",
-    "2025 Q4",
-    "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q4"
    ],
    "bills": [
     "us-119-s-3275"
@@ -242983,15 +241647,6 @@
     "us-119-hr-1"
    ]
   },
-  "ARKANSAS OIL MARKETERS ASSOCIATION": {
-   "filings": 1,
-   "periods": [
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-hr-1"
-   ]
-  },
   "ARKANSAS STATE UNIVERSITY": {
    "filings": 3,
    "periods": [
@@ -243045,7 +241700,6 @@
     "us-119-hr-3447",
     "us-119-hr-5885",
     "us-119-hr-6875",
-    "us-119-hr-9183",
     "us-119-s-1705",
     "us-119-s-2296",
     "us-119-s-2750",
@@ -243487,20 +242141,18 @@
    ]
   },
   "ASSOCIATION FOR UNCREWED VEHICLE SYSTEMS INTERNATIONAL": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
     "us-119-hr-3838",
-    "us-119-hr-5315",
     "us-119-hr-8800",
     "us-119-s-2296",
     "us-119-s-3275",
@@ -243618,7 +242270,6 @@
     "us-119-s-1368",
     "us-119-s-2296",
     "us-119-s-2333",
-    "us-119-s-2750",
     "us-119-s-3392",
     "us-119-s-3558",
     "us-119-s-4207",
@@ -243722,14 +242373,13 @@
    ]
   },
   "ASSOCIATION OF EQUIPMENT MANUFACTURERS": {
-   "filings": 6,
+   "filings": 5,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
@@ -243771,15 +242421,6 @@
    ],
    "bills": [
     "us-119-hr-1"
-   ]
-  },
-  "ASSOCIATION OF MATERNAL & CHILD HEALTH PROGRAMS": {
-   "filings": 1,
-   "periods": [
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-hr-3838"
    ]
   },
   "ASSOCIATION OF METROPOLITAN WATER AGENCIES": {
@@ -243966,19 +242607,17 @@
    ]
   },
   "ASTRAZENECA PHARMACEUTICALS LP": {
-   "filings": 6,
+   "filings": 5,
    "periods": [
     "2026 Q3",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
     "us-119-hr-1262",
     "us-119-hr-4132",
-    "us-119-hr-4695",
     "us-119-hr-6166",
     "us-119-hr-946",
     "us-119-s-1862",
@@ -244221,11 +242860,10 @@
    ]
   },
   "ATLANTIC SHORES OFFSHORE WIND, LLC": {
-   "filings": 3,
+   "filings": 2,
    "periods": [
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1"
@@ -244925,15 +243563,6 @@
     "us-119-s-2296"
    ]
   },
-  "BALL CORPORATION": {
-   "filings": 1,
-   "periods": [
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-hr-6159"
-   ]
-  },
   "BALLAD HEALTH": {
    "filings": 3,
    "periods": [
@@ -245057,20 +243686,18 @@
    ]
   },
   "BASF CORPORATION": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
     "us-119-hr-5079",
-    "us-119-hr-8398",
     "us-119-hr-8800"
    ]
   },
@@ -245661,15 +244288,6 @@
    ],
    "bills": [
     "us-119-hr-1"
-   ]
-  },
-  "BIOSTL": {
-   "filings": 1,
-   "periods": [
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-s-4728"
    ]
   },
   "BIOTECHNOLOGY INNOVATION ORGANIZATION": {
@@ -246551,7 +245169,6 @@
     "us-119-hr-6281",
     "us-119-hr-8718",
     "us-119-hr-913",
-    "us-119-hr-9334",
     "us-119-s-2130"
    ]
   },
@@ -248440,15 +247057,14 @@
    ]
   },
   "CALPORTLAND COMPANY": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1"
@@ -248873,15 +247489,6 @@
     "us-119-hr-1"
    ]
   },
-  "CARBONFUTURE GMBH": {
-   "filings": 1,
-   "periods": [
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-hr-7434"
-   ]
-  },
   "CARDIOVASCULAR COALITION": {
    "filings": 2,
    "periods": [
@@ -248921,12 +247528,11 @@
    ]
   },
   "CAREER EDUCATION COLLEGES & UNIVERSITIES (FKA ASS'N OF PRIVATE SECTOR COLLEGES A": {
-   "filings": 4,
+   "filings": 3,
    "periods": [
     "2026 Q1",
     "2025 Q4",
-    "2025 Q3",
-    "2025 Q1"
+    "2025 Q3"
    ],
    "bills": [
     "us-119-hr-1"
@@ -250084,7 +248690,6 @@
     "us-119-hr-5784",
     "us-119-hr-5926",
     "us-119-hr-6129",
-    "us-119-hr-6159",
     "us-119-hr-6194",
     "us-119-hr-6291",
     "us-119-hr-633",
@@ -250489,17 +249094,6 @@
    ],
    "bills": [
     "us-119-hr-1"
-   ]
-  },
-  "CHEGG, INC.": {
-   "filings": 3,
-   "periods": [
-    "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-hr-8915"
    ]
   },
   "CHENEGA CORPORATION": {
@@ -253312,9 +251906,7 @@
     "2025 Q4"
    ],
    "bills": [
-    "us-119-hr-5166",
-    "us-119-s-4592",
-    "us-119-s-4695"
+    "us-119-hr-5166"
    ]
   },
   "COMPETITIVE CARRIERS ASSOCIATION": {
@@ -253987,20 +252579,18 @@
    ]
   },
   "CONSUMER BANKERS ASSOCIATION": {
-   "filings": 6,
+   "filings": 5,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
     "us-119-hr-8398",
-    "us-119-hr-8671",
-    "us-119-s-4570"
+    "us-119-hr-8671"
    ]
   },
   "CONSUMER DATA INDUSTRY ASSOCIATION": {
@@ -254025,7 +252615,7 @@
    ]
   },
   "CONSUMER TECHNOLOGY ASSOCIATION": {
-   "filings": 17,
+   "filings": 16,
    "periods": [
     "2026 Q3",
     "2026 Q2",
@@ -254366,7 +252956,6 @@
    "bills": [
     "us-119-hr-5077",
     "us-119-hr-9340",
-    "us-119-s-2714",
     "us-119-s-5028"
    ]
   },
@@ -256153,15 +254742,14 @@
    ]
   },
   "DEFENDERS OF WILDLIFE": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
@@ -257541,7 +256129,6 @@
     "us-119-s-3814",
     "us-119-s-3947",
     "us-119-s-465",
-    "us-119-s-4678",
     "us-119-s-5653"
    ]
   },
@@ -258913,15 +257500,14 @@
    ]
   },
   "ENBRIDGE (U.S.) INC": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
@@ -259039,16 +257625,6 @@
    ],
    "bills": [
     "us-119-hr-1"
-   ]
-  },
-  "ENERGY FREEDOM FUND": {
-   "filings": 2,
-   "periods": [
-    "2025 Q2",
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-hr-10519"
    ]
   },
   "ENERGY FUELS RESOURCES INC.": {
@@ -259245,14 +257821,13 @@
    ]
   },
   "ENTERPRISE PRODUCTS PARTNERS LP (FORMERLY KNOWN AS ENTERPRISE PRODUCTS COMPANY O": {
-   "filings": 6,
+   "filings": 5,
    "periods": [
     "2026 Q3",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
@@ -259505,15 +258080,14 @@
    ]
   },
   "EQUINOR US OPERATIONS LLC": {
-   "filings": 8,
+   "filings": 7,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
@@ -260660,7 +259234,6 @@
     "us-119-hr-5342",
     "us-119-hr-730",
     "us-119-hr-9211",
-    "us-119-hr-9402",
     "us-119-s-1602",
     "us-119-s-2296",
     "us-119-s-2354",
@@ -261105,7 +259678,6 @@
     "us-119-hr-1047",
     "us-119-hr-3015",
     "us-119-hr-3157",
-    "us-119-hr-3210",
     "us-119-hr-3616",
     "us-119-hr-3628",
     "us-119-hr-3632",
@@ -261129,15 +259701,14 @@
    ]
   },
   "FIRSTENERGY SERVICES COMPANY": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
@@ -262452,7 +261023,6 @@
     "us-119-hr-8800",
     "us-119-s-1071",
     "us-119-s-2296",
-    "us-119-s-2714",
     "us-119-s-4784"
    ]
   },
@@ -262752,15 +261322,14 @@
    ]
   },
   "GENWORTH FINANCIAL, INC.": {
-   "filings": 13,
+   "filings": 12,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1"
@@ -262817,15 +261386,14 @@
    ]
   },
   "GEOSYNTHETIC MATERIALS ASSOCIATION - ATA (FORMERLY KNOWN AS GMA - IFAI)": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1"
@@ -268051,17 +266619,15 @@
    ]
   },
   "INTERNATIONAL DAIRY FOODS ASSOCIATION": {
-   "filings": 9,
+   "filings": 7,
    "periods": [
     "2026 Q3",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-10515",
     "us-119-s-5526"
    ]
   },
@@ -268113,15 +266679,14 @@
    ]
   },
   "INTERNATIONAL FRESH PRODUCE ASSOCIATION (FKA UNITED FRESH PRODUCE ASSOCIATION)": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1"
@@ -272167,8 +270732,7 @@
     "2025 Q1"
    ],
    "bills": [
-    "us-119-hr-1",
-    "us-119-hr-9183"
+    "us-119-hr-1"
    ]
   },
   "MASS GENERAL BRIGHAM": {
@@ -272221,19 +270785,17 @@
    "bills": []
   },
   "MASSACHUSETTS MEDICAL SOCIETY": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1",
-    "us-119-hr-6371"
+    "us-119-hr-1"
    ]
   },
   "MASSACHUSETTS MUTUAL LIFE INSURANCE COMPANY (MASSMUTUAL FINANCIAL GROUP)": {
@@ -273501,16 +272063,6 @@
     "us-119-hr-1"
    ]
   },
-  "MIDWEST COUNCIL ON AGRICULTURE": {
-   "filings": 2,
-   "periods": [
-    "2025 Q2",
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-hr-10515"
-   ]
-  },
   "MIDWEST DRY BEAN COALITION": {
    "filings": 6,
    "periods": [
@@ -273720,16 +272272,6 @@
    "bills": [
     "us-119-hr-1",
     "us-119-s-5526"
-   ]
-  },
-  "MINNESOTA SOCIETY OF ANESTHESIOLOGISTS": {
-   "filings": 2,
-   "periods": [
-    "2025 Q2",
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-hr-6371"
    ]
   },
   "MISSIONSQUARE RETIREMENT": {
@@ -274464,15 +273006,6 @@
     "us-119-hr-1"
    ]
   },
-  "MUNICH AMERICAN REASSURANCE COMPANY": {
-   "filings": 1,
-   "periods": [
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-hr-4695"
-   ]
-  },
   "MUSCULAR DYSTROPHY ASSOCIATION, INC.": {
    "filings": 3,
    "periods": [
@@ -274703,15 +273236,12 @@
    ]
   },
   "NATAT (NATIONAL ASSN OF TOWNS AND TOWNSHIPS": {
-   "filings": 7,
+   "filings": 4,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
-    "2025 Q4",
-    "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q4"
    ],
    "bills": [
     "us-119-s-3565"
@@ -275400,16 +273930,6 @@
     "us-119-hr-1"
    ]
   },
-  "NATIONAL ASSOCIATION OF LONG TERM HOSPITALS": {
-   "filings": 2,
-   "periods": [
-    "2025 Q2",
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-hr-9125"
-   ]
-  },
   "NATIONAL ASSOCIATION OF MANUFACTURERS": {
    "filings": 7,
    "periods": [
@@ -275722,7 +274242,6 @@
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-10515",
     "us-119-hr-1149",
     "us-119-hr-2223",
     "us-119-hr-2509",
@@ -276682,7 +275201,6 @@
     "2025 Q1"
    ],
    "bills": [
-    "us-119-hr-1",
     "us-119-hr-3684",
     "us-119-hr-3746",
     "us-119-hr-5376",
@@ -276870,15 +275388,14 @@
    ]
   },
   "NATIONAL MARINE MANUFACTURERS ASSOCIATION": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
@@ -277114,19 +275631,17 @@
    ]
   },
   "NATIONAL PARKS CONSERVATION ASSOCIATION": {
-   "filings": 5,
+   "filings": 4,
    "periods": [
     "2026 Q2",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
     "us-119-hr-4503",
-    "us-119-hr-8800",
-    "us-119-s-4216"
+    "us-119-hr-8800"
    ]
   },
   "NATIONAL PAYROLL REPORTING CONSORTIUM": {
@@ -277380,13 +275895,12 @@
    ]
   },
   "NATIONAL SEAFOOD ASSOCIATION, F/K/A NATIONAL FISHERIES INSTITUTE": {
-   "filings": 5,
+   "filings": 4,
    "periods": [
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1"
@@ -277406,22 +275920,20 @@
    "bills": []
   },
   "NATIONAL SHOOTING SPORTS FOUNDATION": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
     "us-119-hr-3838",
     "us-119-hr-8800",
     "us-119-s-2296",
-    "us-119-s-2938",
     "us-119-s-4784"
    ]
   },
@@ -277584,13 +276096,11 @@
     "us-119-hr-7598",
     "us-119-hr-7676",
     "us-119-hr-77",
-    "us-119-hr-7783",
     "us-119-hr-788",
     "us-119-hr-8754",
     "us-119-hr-877",
     "us-119-hr-8800",
     "us-119-hr-890",
-    "us-119-hr-8915",
     "us-119-hr-9501",
     "us-119-hres-5",
     "us-119-s-108",
@@ -277609,7 +276119,6 @@
     "us-119-s-4199",
     "us-119-s-4378",
     "us-119-s-4822",
-    "us-119-s-5066",
     "us-119-s-537",
     "us-119-s-666",
     "us-119-s-780",
@@ -279833,16 +278342,14 @@
    ]
   },
   "NUCLEAR ENERGY INSTITUTE, INC": {
-   "filings": 3,
+   "filings": 2,
    "periods": [
     "2026 Q3",
-    "2026 Q2",
-    "2025 Q1"
+    "2026 Q2"
    ],
    "bills": [
     "us-119-hr-8800",
-    "us-119-s-2296",
-    "us-119-s-5157"
+    "us-119-s-2296"
    ]
   },
   "NUCLEAR THREAT INITIATIVE": {
@@ -282280,13 +280787,12 @@
    ]
   },
   "PEABODY INVESTMENTS CORP": {
-   "filings": 5,
+   "filings": 4,
    "periods": [
     "2026 Q3",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
@@ -284613,7 +283119,6 @@
     "us-119-s-4226",
     "us-119-s-4299",
     "us-119-s-4545",
-    "us-119-s-4749",
     "us-119-sjres-69"
    ]
   },
@@ -285445,15 +283950,14 @@
    ]
   },
   "REAL ESTATE ROUNDTABLE": {
-   "filings": 16,
+   "filings": 15,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
@@ -290592,15 +289096,14 @@
    ]
   },
   "SOUTHERN CALIFORNIA PUBLIC POWER AUTHORITY (SCPPA)": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-s-1699"
@@ -290621,15 +289124,14 @@
    ]
   },
   "SOUTHERN COMPANY": {
-   "filings": 15,
+   "filings": 14,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1"
@@ -291767,10 +290269,9 @@
    ]
   },
   "STRATA PRODUCTION COMPANY": {
-   "filings": 2,
+   "filings": 1,
    "periods": [
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1"
@@ -292591,15 +291092,14 @@
    ]
   },
   "TAKEDA PHARMACEUTICALS AMERICA INC": {
-   "filings": 7,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1"
@@ -294198,16 +292698,14 @@
    ]
   },
   "THE CIGNA GROUP AND SUBSIDIARIES (FKA CIGNA CORPORATION AND SUBSIDIARIES)": {
-   "filings": 4,
+   "filings": 3,
    "periods": [
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-10362",
     "us-119-hr-3838",
     "us-119-s-2296"
    ]
@@ -294367,15 +292865,10 @@
    ]
   },
   "THE DUAL ELIGIBLE COALITION": {
-   "filings": 7,
+   "filings": 2,
    "periods": [
     "2026 Q3",
-    "2026 Q2",
-    "2026 Q1",
-    "2025 Q4",
-    "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2026 Q2"
    ],
    "bills": [
     "us-119-s-4635"
@@ -296008,7 +294501,6 @@
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-4695",
     "us-119-hr-7390",
     "us-119-hr-8413"
    ]
@@ -297712,15 +296204,6 @@
     "us-119-s-2296"
    ]
   },
-  "UNITED STATES CAPITOL POLICE LABOR COMMITTEE": {
-   "filings": 1,
-   "periods": [
-    "2025 Q1"
-   ],
-   "bills": [
-    "us-119-s-4678"
-   ]
-  },
   "UNITED STATES CHAMBER OF COMMERCE/CENTER FOR CAPITAL MARKETS COMPETITIVENESS": {
    "filings": 2,
    "periods": [
@@ -298139,7 +296622,6 @@
     "us-119-s-4949",
     "us-119-s-5332",
     "us-119-s-5526",
-    "us-119-s-5601",
     "us-119-s-5611"
    ]
   },

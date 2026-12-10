@@ -93,6 +93,7 @@ def _bill(rid, **extra):
     _, congress, kind, num = rid.split("-")
     rec.update(id=rid, jurisdiction={"code": "US", "name": "Congress", "level": "federal"}, session="119th Congress",
                identifier=f"{kind.upper()} {num}", **extra)
+    rec["dates"] = {**rec["dates"], "introduced": "2025-01-15"}  # before every fixture filing's quarter
     return rec
 
 
@@ -266,3 +267,18 @@ def test_backfill_stops_at_page_budget_and_resumes(env):
     assert api.calls[0][0]["filing_dt_posted_after"] == "2026-08-03"
     assert _load(env.dir / "lobbying.json")["complete"] is True
     assert "us-119-s-2938" in _load(env.dir / "lobbying.json")["by_bill"]
+
+
+@pytest.mark.parametrize("text", ["H.R. 4366 (118th Congress)", "S.2714, CREATE AI Act of 2023", "H.R. 6655 (Previous Congress)",
+                                  "H.R. 7 (prior Congress)"])
+def test_bill_refs_skips_bills_of_an_earlier_congress(text):
+    assert lb.bill_refs(text, 2026) == []
+    assert lb.bill_refs(text + "; H.R. 1 One Big Beautiful Bill Act", 2026) == ["us-119-hr-1"]
+
+
+def test_a_report_is_not_attached_to_a_bill_introduced_after_its_quarter():
+    filings = {"a": {"period": "2025 Q3", "posted": "2025-10-10T09:00:00-04:00", "bills": ["us-119-hr-10515", "us-119-hr-1"]},
+               "b": {"period": "2026 Q3", "posted": "2026-10-19T09:00:00-04:00", "bills": ["us-119-hr-10515"]},
+               "c": {"period": "2025 Q2", "posted": "2025-07-18T09:00:00-04:00", "bills": ["us-119-s-2296"]}}  # numbered July 15, named in the Q2 report
+    out = lb.drop_later_bills(filings, {"us-119-hr-10515": "2026-09-21", "us-119-hr-1": "2025-05-20", "us-119-s-2296": "2025-07-15"})
+    assert out["a"]["bills"] == ["us-119-hr-1"] and out["b"]["bills"] == ["us-119-hr-10515"] and out["c"]["bills"] == ["us-119-s-2296"]
