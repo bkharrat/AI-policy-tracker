@@ -7,5 +7,12 @@ import { url } from "../lib/data";
   <div id="search"></div>
   <link href={url("/pagefind/pagefind-ui.css")} rel="stylesheet" />
   <script is:inline src={url("/pagefind/pagefind-ui.js")}></script>
-  <script is:inline>window.addEventListener("DOMContentLoaded", () => new PagefindUI({ element: "#search", showSubResults: false, showImages: false }));</script>
+  <script is:inline>
+    window.addEventListener("DOMContentLoaded", () => {
+      const ui = new PagefindUI({ element: "#search", showSubResults: false, showImages: false });
+      // A link like /search/?q=deepfake opens with that search already run.
+      const q = new URLSearchParams(location.search).get("q");
+      if (q) ui.triggerSearch(q);
+    });
+  </script>
 </Layout>
