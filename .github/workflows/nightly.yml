@@ -66,12 +66,15 @@ jobs:
       - name: State lobbying records on tracked bills (one module per state with bill-level data)
         id: lobbying_states
         continue-on-error: true
+        # A slow state source must not hold up the bill update: each state gets 15 minutes and keeps its
+        # last saved records if it runs out, and the whole step stops after 75 minutes.
+        timeout-minutes: 75
         run: |
           failed=""
           for m in tracker/lobbying_??.py; do
             st=$(basename "$m" .py)
             echo "::group::$st"
-            python -m "tracker.$st" || failed="$failed $st"
+            timeout 900 python -m "tracker.$st" || failed="$failed $st"
             echo "::endgroup::"
           done
           if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
