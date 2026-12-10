@@ -223,9 +223,15 @@ export const fmtDate = (d: string | null | undefined) =>
 export const plural = (n: number, one: string, many = one + "s") => `${n} ${n === 1 ? one : many}`;
 
 /** The six groups used everywhere a bill's progress is shown (hero squares, legends, badges). */
-export type Bucket = "enacted" | "passed" | "advancing" | "pending" | "vetoed" | "dead";
+export type Bucket = "enacted" | "adopted" | "passed" | "advancing" | "pending" | "vetoed" | "dead";
+/** Joint and concurrent resolutions (HJR, SCR, HJ, AJR, HJM ...) are adopted, not enacted as statutes. */
+export const isResolution = (b: Bill) => b.jurisdiction.level === "state" && /^[A-Z]*(JR|CR|JM|CM|J|JRCA)\s*\d/i.test(b.identifier.replace(/\s+/g, ""));
+/** A bill that became law. An adopted resolution is shown as adopted and is not counted as a law. */
+export const isLaw = (b: Bill) => b.stage === "enacted" && !isResolution(b);
+export const stageLabel = (b: Bill) => (b.stage === "enacted" && isResolution(b) ? "Adopted" : STAGE_LABEL[b.stage]);
 export const BUCKETS: { key: Bucket; label: string; note: string }[] = [
   { key: "enacted", label: "Enacted", note: "signed or otherwise became law" },
+  { key: "adopted", label: "Resolution adopted", note: "a joint or concurrent resolution adopted by the legislature; not a statute" },
   { key: "passed", label: "Passed the legislature", note: "awaiting the governor" },
   { key: "advancing", label: "Advancing", note: "out of committee or past one chamber" },
   { key: "pending", label: "Pending", note: "introduced, not yet out of committee" },
@@ -233,7 +239,7 @@ export const BUCKETS: { key: Bucket; label: string; note: string }[] = [
   { key: "dead", label: "Died", note: "session ended without passage" },
 ];
 export function bucket(b: Bill): Bucket {
-  if (b.stage === "enacted") return "enacted";
+  if (b.stage === "enacted") return isResolution(b) ? "adopted" : "enacted";
   if (b.stage === "passed_both") return "passed";
   if (b.stage === "vetoed") return "vetoed";
   if (b.stage === "dead") return "dead";

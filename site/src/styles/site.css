@@ -71,7 +71,7 @@ main.wrap { padding-bottom: 72px; }
 .squares-grid i { width: 9px; height: 9px; border-radius: 1.5px; transition: opacity 0.2s; }
 .squares-grid i:hover { outline: 2px solid var(--ink); outline-offset: 1px; }
 .squares[data-focus] .squares-grid i { opacity: 0.1; }
-.squares[data-focus="enacted"] i.enacted, .squares[data-focus="passed"] i.passed, .squares[data-focus="advancing"] i.advancing,
+.squares[data-focus="enacted"] i.enacted, .squares[data-focus="adopted"] i.adopted, .squares[data-focus="passed"] i.passed, .squares[data-focus="advancing"] i.advancing,
 .squares[data-focus="pending"] i.pending, .squares[data-focus="vetoed"] i.vetoed, .squares[data-focus="dead"] i.dead { opacity: 1 !important; }
 .squares figcaption { font-size: 0.85rem; color: var(--ink-3); margin-top: 14px; }
 .squares-tip, .geomap-tip { position: absolute; z-index: 5; background: var(--ink); color: #fff; padding: 10px 12px; border-radius: 4px; font-size: 0.85rem; line-height: 1.35; pointer-events: none; box-shadow: 0 6px 20px rgba(18, 22, 29, 0.18); }
@@ -347,3 +347,5 @@ details > summary { cursor: pointer; color: var(--ink-2); padding: 10px 0; }
   .spend .amt { grid-column: 2; }
   .lobby-find input { min-width: 0; width: 100%; }
 }
+
+.sq.adopted, .squares-grid i.adopted { background: var(--paper); box-shadow: inset 0 0 0 2px var(--enacted); }

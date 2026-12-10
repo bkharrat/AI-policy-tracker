@@ -11,7 +11,7 @@ const b = stateBills().filter((x) => x.jurisdiction.code === code).sort(byImport
 const groups = BUCKETS.map((k) => ({ ...k, list: b.filter((x) => bucket(x) === k.key) }));
 const enacted = groups[0].list.length;
 const alive = groups.filter((g) => ["passed", "advancing", "pending"].includes(g.key)).reduce((n, g) => n + g.list.length, 0);
-const topicCounts = Object.entries(TOPICS).map(([slug, t]) => ({ slug, label: t.label, n: b.filter((x) => x.topics.includes(slug) && x.stage === "enacted").length })).filter((t) => t.n > 0);
+const topicCounts = Object.entries(TOPICS).map(([slug, t]) => ({ slug, label: t.label, n: b.filter((x) => x.topics.includes(slug) && bucket(x) === "enacted").length })).filter((t) => t.n > 0);
 ---
 <Layout title={name} description={`AI bills and enacted AI laws in ${name}.`}>
   <header class="page-head">

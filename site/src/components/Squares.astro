@@ -9,7 +9,7 @@ const sorted = [...all].sort((a, b) => order.indexOf(bucket(a)) - order.indexOf(
 const counts = Object.fromEntries(order.map((k) => [k, 0])) as Record<Bucket, number>;
 for (const b of sorted) counts[bucket(b)]++;
 const GROUPS: { title: string; keys: Bucket[] }[] = [
-  { title: "Became law", keys: ["enacted"] },
+  { title: "Became law", keys: ["enacted", "adopted"] },
   { title: "Still in play", keys: ["passed", "advancing", "pending"] },
   { title: "Stopped", keys: ["vetoed", "dead"] },
 ];
@@ -25,7 +25,7 @@ const label = (k: Bucket) => BUCKETS.find((b) => b.key === k)!.label;
           <span class="block-t">{g.title}</span>
         </div>
         <div class="block-keys">
-          {g.keys.map((k) => (
+          {g.keys.filter((k) => k !== "adopted" || counts[k] > 0).map((k) => (
             <button type="button" data-k={k} aria-pressed="false" title={BUCKETS.find((b) => b.key === k)!.note}>
               <i class={`sq ${k}`}></i>{label(k)} <span class="tabular">{fmtNum(counts[k])}</span>
             </button>

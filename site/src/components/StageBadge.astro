@@ -1,7 +1,7 @@
 ---
-import { STAGE_LABEL, bucket, type Bill, type Stage } from "../lib/data";
+import { STAGE_LABEL, bucket, stageLabel, type Bill, type Stage } from "../lib/data";
 interface Props { stage: Stage; bill?: Bill }
 const { stage, bill } = Astro.props;
 const b = bill ? bucket(bill) : ({ enacted: "enacted", passed_both: "passed", passed_one_chamber: "advancing", in_committee: "pending", introduced: "pending", vetoed: "vetoed", dead: "dead" } as const)[stage];
 ---
-<span class="stage"><i class={`sq ${b}`}></i>{STAGE_LABEL[stage]}</span>
+<span class="stage"><i class={`sq ${b}`}></i>{bill ? stageLabel(bill) : STAGE_LABEL[stage]}</span>

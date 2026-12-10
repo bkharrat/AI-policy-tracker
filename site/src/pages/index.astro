@@ -4,10 +4,10 @@ import Squares from "../components/Squares.astro";
 import GeoMap from "../components/GeoMap.astro";
 import BillRow from "../components/BillRow.astro";
 import StageBadge from "../components/StageBadge.astro";
-import { stateBills, federalBills, actions, recentChanges, bucket, url, fmtDate, fmtNum, plural, TOPICS, TOPIC_GROUPS, STATES, BUCKETS, orgs, fmtMoney } from "../lib/data";
+import { stateBills, federalBills, actions, recentChanges, bucket, url, fmtDate, fmtNum, plural, TOPICS, TOPIC_GROUPS, STATES, BUCKETS, orgs, fmtMoney, isLaw } from "../lib/data";
 
 const sb = stateBills();
-const enacted = sb.filter((b) => b.stage === "enacted");
+const enacted = sb.filter(isLaw);
 const alive = (b: any) => ["pending", "advancing", "passed"].includes(bucket(b));
 
 // Map values per state
@@ -16,7 +16,7 @@ const topicByState: Record<string, Record<string, number>> = {};
 for (const b of sb) {
   const c = b.jurisdiction.code;
   values.total[c] = (values.total[c] ?? 0) + 1;
-  if (b.stage === "enacted") {
+  if (isLaw(b)) {
     values.enacted[c] = (values.enacted[c] ?? 0) + 1;
     for (const t of b.topics) ((topicByState[c] ??= {})[t] = (topicByState[c][t] ?? 0) + 1);
   }
@@ -35,8 +35,8 @@ const leader = rankings[0].rows[0];
 // Topics, batched into broader questions
 const topicStat = (slug: string) => {
   const inT = sb.filter((b) => b.topics.includes(slug));
-  return { slug, label: TOPICS[slug].label, enacted: inT.filter((b) => b.stage === "enacted").length, alive: inT.filter(alive).length,
-           states: new Set(inT.filter((b) => b.stage === "enacted").map((b) => b.jurisdiction.code)).size };
+  return { slug, label: TOPICS[slug].label, enacted: inT.filter(isLaw).length, alive: inT.filter(alive).length,
+           states: new Set(inT.filter(isLaw).map((b) => b.jurisdiction.code)).size };
 };
 const groups = TOPIC_GROUPS.map((g) => ({ ...g, rows: g.topics.map(topicStat).sort((a, b) => b.enacted - a.enacted) }));
 const topMax = Math.max(1, ...groups.flatMap((g) => g.rows.map((r) => r.enacted + r.alive)));
@@ -63,7 +63,7 @@ const lobbyCount = orgs().filter((o) => (o.federal?.ai_reports ?? 0) > 0 || o.st
     <div class="hero-head">
       <h1 class="statement">States have taken up {fmtNum(sb.length)} AI bills since January 2025. {fmtNum(enacted.length)} are law.</h1>
       <p class="lede">
-        {statesWithLaws > 0 && `${statesWithLaws} states have passed at least one. `}Congress has {plural(fed.length, "AI bill")} this session and {fedCounts.enacted === 0 ? "has passed none" : `has passed ${fedCounts.enacted}`}.
+        {statesWithLaws > 0 && `${statesWithLaws} states have passed at least one. `}Congress has {plural(fed.length, "AI bill")} this session; {fedCounts.enacted === 0 ? "none has become law" : `${fedCounts.enacted} ${fedCounts.enacted === 1 ? "has" : "have"} become law`}.
         Everything here comes from official legislative records and is updated every night.
       </p>
     </div>

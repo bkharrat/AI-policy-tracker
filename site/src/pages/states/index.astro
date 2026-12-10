@@ -5,7 +5,7 @@ import { stateBills, bucket, url, STATES } from "../../lib/data";
 const sb = stateBills();
 const rows = Object.entries(STATES).map(([code, name]) => {
   const b = sb.filter((x) => x.jurisdiction.code === code);
-  return { code, name, enacted: b.filter((x) => x.stage === "enacted").length, pending: b.filter((x) => ["pending", "advancing", "passed"].includes(bucket(x))).length, total: b.length };
+  return { code, name, enacted: b.filter((x) => bucket(x) === "enacted").length, pending: b.filter((x) => ["pending", "advancing", "passed"].includes(bucket(x))).length, total: b.length };
 });
 const counts = Object.fromEntries(rows.map((r) => [r.code, r.enacted]));
 const pending = Object.fromEntries(rows.map((r) => [r.code, r.pending]));

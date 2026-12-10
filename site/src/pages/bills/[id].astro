@@ -1,7 +1,7 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
-import { bills, url, fmtDate, fmtNum, TOPICS, STAGE_LABEL, lobbying, statePositions, orgHref, type Bill } from "../../lib/data";
+import { bills, url, fmtDate, fmtNum, TOPICS, STAGE_LABEL, lobbying, statePositions, orgHref, isResolution, stageLabel, type Bill } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
@@ -14,7 +14,7 @@ const steps = [
   { label: "Out of committee", on: !!bill.cleared_committee || at >= 2, date: null },
   { label: bill.jurisdiction.code === "NE" ? "Passed first round" : "Passed one chamber", on: at >= 2, date: hist.passed_one_chamber },
   { label: "Passed both chambers", on: at >= 3, date: hist.passed_both },
-  { label: "Enacted", on: at >= 4 && bill.stage === "enacted", date: hist.enacted, done: true },
+  { label: isResolution(bill) ? "Adopted" : "Enacted", on: at >= 4 && bill.stage === "enacted", date: hist.enacted, done: true },
 ];
 const sponsorsBy = bill.sponsors.reduce((m: Record<string, number>, s) => ((m[s.party ?? "Unknown"] = (m[s.party ?? "Unknown"] ?? 0) + 1), m), {});
 const where = bill.jurisdiction.level === "federal" ? "Congress" : bill.jurisdiction.name;
@@ -37,7 +37,7 @@ const POS_ORDER = ["support", "oppose", "amend", "neutral", "lobbied", "monitor"
 const POS_LABEL = { support: "Supported", oppose: "Opposed", amend: "Sought changes", neutral: "Neutral or other", lobbied: "Lobbied on it", monitor: "Monitored" };
 const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.position === p) })).filter((g) => g.orgs.length);
 ---
-<Layout title={`${bill.jurisdiction.code} ${bill.identifier}: ${bill.title}`} description={`${STAGE_LABEL[bill.stage]}. ${bill.title}`}>
+<Layout title={`${bill.jurisdiction.code} ${bill.identifier}: ${bill.title}`} description={`${stageLabel(bill)}. ${bill.title}`}>
   <header class="page-head">
     <p class="crumbs"><a href={whereHref}>{where}</a>, {bill.session}</p>
     <div class="bill-id">{bill.jurisdiction.level === "state" ? `${bill.jurisdiction.code} ` : ""}{bill.identifier} <StageBadge stage={bill.stage} bill={bill} /></div>
@@ -48,7 +48,7 @@ const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.positio
     </p>
   </header>
 
-  <ol class="track" aria-label={`Progress: ${STAGE_LABEL[bill.stage]}`}>
+  <ol class="track" aria-label={`Progress: ${stageLabel(bill)}`}>
     {steps.map((s) => <li class={`${s.on ? "on" : ""} ${s.done && s.on ? "done" : ""}`}>{s.label}{s.date && <small>{fmtDate(s.date)}</small>}</li>)}
   </ol>
   {bill.stage === "vetoed" && <p class="ended">Vetoed {fmtDate(hist.vetoed)}.</p>}
