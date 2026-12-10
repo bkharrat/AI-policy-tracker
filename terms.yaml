@@ -66,6 +66,10 @@ core:
   - synthetic performer
   - surveillance price
   - surveillance wage
+  - materially deceptive audio or visual media
+  - synthetic image
+  - synthetic video
+  - synthetic audio
 
 # Strong: count toward a match, and qualify a bill alongside any core term or a definition.
 strong:
@@ -76,6 +80,9 @@ strong:
   - covered model
   - predictive algorithm
   - computer-generated
+  - computer generation
+  - digital manipulation
+  - digitally created
 
 # Weak: never qualify a bill alone.
 weak:
@@ -105,6 +112,12 @@ excluded_phrases:
   - automated teller machine
   - voting machine
   - ballot tabulator
+  # scope.md leaves out data-center siting and energy; "AI data center" names a building, not an AI policy
+  - AI data center
+  - AI-focused data center
+  - artificial intelligence data center
+  - data centers used for artificial intelligence
+  - data centers used for AI
 
 # Excluded topics: if one of these is in the title and no core term is, the bill is out.
 excluded_title_topics:

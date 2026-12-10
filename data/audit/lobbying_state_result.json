@@ -1,0 +1,562 @@
+[
+ {
+  "state": "CA",
+  "bill_id": "ca-2025-ab-1979",
+  "organization": "California Medical Association (CMA)",
+  "verdict": "correct",
+  "source_says": "Assembly Privacy & Consumer Protection analysis of AB 1979 (2025-26), dated 2026-04-19, lists 'California Medical Association (CMA)' under Opposition; the Assembly Health analysis (2026-04-03) does too.",
+  "note": "STALE: CMA is absent from every later list on the bill: Senate Privacy (2026-06-12), Senate Health (2026-06-29) and the Senate floor analyses (lists verified 8/13/2026 and 8/20/2026). True as dated, but the site's note says positions come from the newest analysis; the code instead keeps each organization's last appearance."
+ },
+ {
+  "state": "CA",
+  "bill_id": "ca-2025-sb-1074",
+  "organization": "Corvera",
+  "verdict": "correct",
+  "source_says": "Senate Privacy, Digital Technologies & Consumer Protection analysis of SB 1074 (hearing 4/20/2026, dated 2026-04-17) lists 'Corvera' under SUPPORT; so does the Senate Judiciary analysis (2026-04-13).",
+  "note": "Newest analysis with lists. Corvera is one of several hundred companies on a coalition support list."
+ },
+ {
+  "state": "CA",
+  "bill_id": "ca-2025-ab-1331",
+  "organization": "California Association of School Business Officials",
+  "verdict": "correct",
+  "source_says": "Senate floor analysis of AB 1331 dated 2026-08-28 lists 'California Association of School Business Officials' under OPPOSITION (Verified 8/27/26); also in the opposition lists of 7/11/2025, 9/2/2025, 9/8/2025 and 8/24/2026.",
+  "note": ""
+ },
+ {
+  "state": "CA",
+  "bill_id": "ca-2025-sb-524",
+  "organization": "California Public Defenders Association (CPDA)",
+  "verdict": "correct",
+  "source_says": "Assembly Public Safety analysis of SB 524 dated 2025-06-30 lists 'California Public Defenders Association (CPDA)' under Support. CPDA is the bill's sponsor/source.",
+  "note": "Position right. The newest list naming it is the Senate floor analysis of 2025-09-08 ('California Public Defenders Association (source)', Verified 9/8/25); the site keeps the 6/30 spelling as a separate organization because names are matched exactly, so the same body can appear twice on the bill."
+ },
+ {
+  "state": "CA",
+  "bill_id": "ca-2025-ab-412",
+  "organization": "San Diego Regional Chamber of Commerce",
+  "verdict": "correct",
+  "source_says": "Senate Judiciary analysis of AB 412 dated 2026-06-19 lists 'San Diego Regional Chamber of Commerce' under OPPOSITION (also in Senate Privacy analysis of 2026-06-05).",
+  "note": "Newest analysis with lists (the later Senate Appropriations analysis has none)."
+ },
+ {
+  "state": "CA",
+  "bill_id": "ca-2025-ab-621",
+  "organization": "Consumer Attorneys of California",
+  "verdict": "correct",
+  "source_says": "Assembly Judiciary analysis of AB 621 dated 2025-04-04 lists 'Consumer Attorneys of California' under Support.",
+  "note": "STALE: not in any later list on the bill: Senate Judiciary (2025-07-11) and Senate floor analyses (Verified 8/29/25 and 9/8/25) name six supporters and it is not among them. True as dated."
+ },
+ {
+  "state": "CA",
+  "bill_id": "ca-2025-ab-2071",
+  "organization": "Merek Chang (hacienda LA Puente Unified)",
+  "verdict": "not_an_organization",
+  "source_says": "Assembly Education analysis of AB 2071 dated 2026-04-06 lists 'Merek Chang (hacienda LA Puente Unified)' under Support, next to 'Jeff Share (UCLA)'.",
+  "note": "A named individual with an employer in brackets (Hacienda La Puente Unified School District), not an organization. Also dropped from the later lists (Senate Education 2026-06-29, Senate floor Verified 8/3/26)."
+ },
+ {
+  "state": "CO",
+  "bill_id": "co-2026-sb-189",
+  "organization": "Ibotta Inc. (Political Advocacy Inc).",
+  "verdict": "correct",
+  "source_says": "prof_bills_5_years.txt: SB26-189 'Automated Decision-Making Technology', clientName 'Ibotta Inc. (Political Advocacy Inc).', lobbyist Jason L. Hopfer (JLH Consulting & Public Affairs), 'Monitoring 05/04/2026 to 06/30/2026'.",
+  "note": "Name is verbatim from the file but carries the intermediary firm in brackets; the same company also appears on the bill as 'Ibotta, Inc' (Monitoring from 05/05/2026), so it is likely listed twice."
+ },
+ {
+  "state": "CO",
+  "bill_id": "co-2026-hb-1139",
+  "organization": "Colorado Society of Oral & Maxillofacial Surgeons (CSOMS)",
+  "verdict": "correct",
+  "source_says": "HB26-1139 'Use of Artificial Intelligence in Health Care', client 'Colorado Society of Oral & Maxillofacial Surgeons (CSOMS)', Aponte Busam Public Affairs: 'Monitoring 02/06/2026 to 06/30/2026'.",
+  "note": ""
+ },
+ {
+  "state": "CO",
+  "bill_id": "co-2026-hb-1139",
+  "organization": "Vivent Health",
+  "verdict": "correct",
+  "source_says": "HB26-1139, client 'Vivent Health', lobbyist Joshua Bogen (Bogen Public Affairs): 'Supporting 03/11/2026 to 06/30/2026'.",
+  "note": ""
+ },
+ {
+  "state": "CO",
+  "bill_id": "co-2025-sb-011",
+  "organization": "Colorado Professional Fire Fighters",
+  "verdict": "correct",
+  "source_says": "SB25-011 'Detection Components for Wildfire Mitigation', client 'Colorado Professional Fire Fighters': Stephen Clapham 'Supporting 01/08/2025 to 05/12/2025', Dennis Eulberg 'Supporting 01/30/2025 to 06/09/2025'.",
+  "note": "Position right. Date is off: the client's support began 2025-01-08 (first lobbyist); the site shows 2025-01-30, the start of the second lobbyist's span."
+ },
+ {
+  "state": "CO",
+  "bill_id": "co-2026-sb-189",
+  "organization": "ACLU of Colorado",
+  "verdict": "correct",
+  "source_says": "SB26-189, client 'ACLU of Colorado' (Carrick Strategies and in-house lobbyists): 'Supporting 05/04/2026 to 06/30/2026'.",
+  "note": ""
+ },
+ {
+  "state": "CO",
+  "bill_id": "co-2026-hb-1210",
+  "organization": "Capitol Focus, LLC",
+  "verdict": "correct",
+  "source_says": "HB26-1210 'Prohibit Surveillance Price & Wage Setting', clientName 'Capitol Focus, LLC', lobbyist Sara E Orrange (Orrange Political Strategies): 'Amending 02/19/2026 to 06/30/2026'.",
+  "note": "Matches the file, but Capitol Focus, LLC is itself a lobbying firm, recorded here as the client of a subcontracted lobbyist. On the same bill Capitol Focus reports its own client DoorDash, Inc. as 'Opposing' from 04/24/2026. Showing the firm as an organization with a position may mislead."
+ },
+ {
+  "state": "CO",
+  "bill_id": "co-2025-sb-011",
+  "organization": "American International Group",
+  "verdict": "correct",
+  "source_says": "SB25-011, client 'American International Group', lobbyist Larry G. Hudson Jr. (The Fulcrum Group US): 'Monitoring 01/10/2025 to 06/30/2025'.",
+  "note": ""
+ },
+ {
+  "state": "CT",
+  "bill_id": "ct-2026-hb-05003",
+  "organization": "University of New Haven",
+  "verdict": "correct",
+  "source_says": "CGA testimony list for HB-05003 (2026): 'DeCalro, John, Dir Mast Prog in Crim Just-University of New Haven-' with a blank stance, Labor committee, hearing 3/3/2026. The PDF is written on behalf of the University of New Haven and asks for changes (a portable tuition benefit).",
+  "note": "Blank stance, so 'lobbied' is what the list supports."
+ },
+ {
+  "state": "CT",
+  "bill_id": "ct-2025-sb-00002",
+  "organization": "CT Conf of Ind Colleges",
+  "verdict": "correct",
+  "source_says": "CGA testimony list for SB-00002 (2025): 'Widness, Jennifer, President-CT Conf of Ind Colleges-' with a blank stance, General Law, 2/26/2025. The PDF (Connecticut Conference of Independent Colleges) raises concerns about the regulatory sections and supports the investment sections.",
+  "note": "Abbreviated name is the list's own."
+ },
+ {
+  "state": "CT",
+  "bill_id": "ct-2026-sb-00435",
+  "organization": "CSEA SEIU Local 2001",
+  "verdict": "correct",
+  "source_says": "CGA testimony list for SB-00435 (2026): 'Woodward, Travis, President-CSEA SEIU Local 2001-Supports', Labor, 3/10/2026. PDF: 'Senate Bill 435 ... - Support'.",
+  "note": ""
+ },
+ {
+  "state": "CT",
+  "bill_id": "ct-2026-sb-00086",
+  "organization": "Connecticut Hospital Association",
+  "verdict": "correct",
+  "source_says": "CGA testimony list for SB-00086 (2026): 'CHA, CHA-Connecticut Hospital Association-Supports', General Law, 3/4/2026. PDF: 'CHA supports the bill.'",
+  "note": ""
+ },
+ {
+  "state": "CT",
+  "bill_id": "ct-2026-sb-00005",
+  "organization": "CWA Local 1298",
+  "verdict": "correct",
+  "source_says": "CGA testimony list for SB-00005 (2026): 'Weidlich Jr., David-CWA Local 1298-' with a blank stance, General Law, 3/4/2026. The PDF itself is headed 'Testimony in Support of SB 5, An Act Concerning Online Safety, and in Opposition to SB 86'.",
+  "note": "'lobbied' matches the blank stance field, but the testimony states support for SB 5 in its first line, so the site undersells a known position. The same letter opposes SB 86."
+ },
+ {
+  "state": "CT",
+  "bill_id": "ct-2025-sb-00002",
+  "organization": "APCIA",
+  "verdict": "correct",
+  "source_says": "CGA testimony list for SB-00002 (2025): 'Baldwin, Kristina, Vice President-APCIA-' with a blank stance, General Law, 2/26/2025. PDF is a joint statement of the Insurance Association of Connecticut, APCIA and NAMIC offering comments on SB 2.",
+  "note": ""
+ },
+ {
+  "state": "CT",
+  "bill_id": "ct-2025-sb-01249",
+  "organization": "CT Association of Health Plans",
+  "verdict": "correct",
+  "source_says": "CGA testimony list for SB-01249 (2025): 'Halpin, Susan, Executive Director-CT Association of Health Plans-Supports', General Law, 2/14/2025. PDF: 'Testimony ... In Support of Senate Bill 1249'.",
+  "note": ""
+ },
+ {
+  "state": "HI",
+  "bill_id": "hi-2025-hb-1231",
+  "organization": "PATH- People for Active Transportation Hawaii",
+  "verdict": "correct",
+  "source_says": "HB1231 SD1 testimony for WAM/JDC, 4/1/2025, PDF page 11: Submitted by Kelly Hudik, Organization 'Testifying for PATH-People for Active Transportation Hawaii', Testifier Position 'Support'.",
+  "note": ""
+ },
+ {
+  "state": "HI",
+  "bill_id": "hi-2026-hb-1782",
+  "organization": "Office of Wellness and Resilience",
+  "verdict": "correct",
+  "source_says": "Senate Stand. Com. Rep. No. 3785 on H.B. No. 1782 H.D. 3 S.D. 2 (2026): testimony in support from '... Office of Wellness and Resilience ...'.",
+  "note": ""
+ },
+ {
+  "state": "HI",
+  "bill_id": "hi-2026-hb-1676",
+  "organization": "University of Hawaii Professional Assembly",
+  "verdict": "correct",
+  "source_says": "House Stand. Com. Rep. No. 813-26 on H.B. No. 1676 H.D. 1 (2026): testimony in support from '... University of Hawaii Professional Assembly ...'.",
+  "note": ""
+ },
+ {
+  "state": "HI",
+  "bill_id": "hi-2025-sb-742",
+  "organization": "HawaiiKidsCAN",
+  "verdict": "correct",
+  "source_says": "House Stand. Com. Rep. No. 1901 on S.B. No. 742 S.D. 2 H.D. 1 (2025): testimony in support from '... HawaiiKidsCAN ...'.",
+  "note": ""
+ },
+ {
+  "state": "HI",
+  "bill_id": "hi-2026-sb-2908",
+  "organization": "Chamber of Commerce Hawaii",
+  "verdict": "correct",
+  "source_says": "House Stand. Com. Rep. No. 1275-26 on S.B. No. 2908 S.D. 1 H.D. 1 (2026): testimony in support from '... Chamber of Commerce Hawaii ...'.",
+  "note": ""
+ },
+ {
+  "state": "HI",
+  "bill_id": "hi-2026-hb-2137",
+  "organization": "State Commission on the Status of Women",
+  "verdict": "correct",
+  "source_says": "Senate Stand. Com. Rep. No. 3355 on H.B. No. 2137 H.D. 3 S.D. 1 (2026): 'testimony in support of this measure from the State Commission on the Status of Women and one individual'.",
+  "note": ""
+ },
+ {
+  "state": "HI",
+  "bill_id": "hi-2026-hb-2137",
+  "organization": "SAG-AFTRA",
+  "verdict": "correct",
+  "source_says": "HB2137 testimony for ECD, 2/6/2026, PDF page 27: Submitted by Malik Haynes, Organization 'SAG-AFTRA', Testifier Position 'Support'. Page 1 of the same file is SAG-AFTRA's own letter 'in SUPPORT of HB 2137'.",
+  "note": "The cited page is a member's personal submission; the union's own letter in the same file confirms the position."
+ },
+ {
+  "state": "IA",
+  "bill_id": "ia-2025-hf-2153",
+  "organization": "Urban Education Network of Iowa",
+  "verdict": "correct",
+  "source_says": "Iowa declarations, HF 2153 (91st GA): Margaret Buckton, 'Undecided', client 'Urban Education Network of Iowa', 03/14/2026 11:55 AM. Only declaration for this client.",
+  "note": ""
+ },
+ {
+  "state": "IA",
+  "bill_id": "ia-2025-hf-2609",
+  "organization": "Google LLC and its Affiliates",
+  "verdict": "correct",
+  "source_says": "HF 2609 (91st GA): three lobbyists, 'Undecided', client 'Google LLC and its Affiliates', 02/20/2026 11:52 AM.",
+  "note": ""
+ },
+ {
+  "state": "IA",
+  "bill_id": "ia-2025-hsb-611",
+  "organization": "Technology Association of Iowa",
+  "verdict": "correct",
+  "source_says": "HSB 611 (91st GA): three lobbyists, 'Undecided', client 'Technology Association of Iowa', 01/27/2026 09:36 AM.",
+  "note": ""
+ },
+ {
+  "state": "IA",
+  "bill_id": "ia-2025-hf-2507",
+  "organization": "Iowa Psychological Association",
+  "verdict": "correct",
+  "source_says": "HF 2507 (91st GA): Amy Campbell and Craig Patterson, 'For', client 'Iowa Psychological Association', 02/17/2026 09:58 AM.",
+  "note": ""
+ },
+ {
+  "state": "IA",
+  "bill_id": "ia-2025-ssb-3014",
+  "organization": "Smithfield Foods, Inc.",
+  "verdict": "correct",
+  "source_says": "SSB 3014 (91st GA): three lobbyists, 'Undecided', client 'Smithfield Foods, Inc.', 01/14/2026 10:11 AM.",
+  "note": ""
+ },
+ {
+  "state": "IA",
+  "bill_id": "ia-2025-hsb-294",
+  "organization": "Iowa State Bar Association",
+  "verdict": "correct",
+  "source_says": "HSB 294 (91st GA): four lobbyists, 'Undecided', client 'Iowa State Bar Association', 03/09/2025 09:43 AM.",
+  "note": ""
+ },
+ {
+  "state": "IA",
+  "bill_id": "ia-2025-ssb-3118",
+  "organization": "United Healthcare Services, Inc.",
+  "verdict": "correct",
+  "source_says": "SSB 3118 (91st GA): 'Against', client 'United Healthcare Services, Inc.', Scott Newhard 02/20/2026 and Karla Ashenhurst 02/25/2026 03:22 PM.",
+  "note": ""
+ },
+ {
+  "state": "IL",
+  "bill_id": "il-2025-hb-4248",
+  "organization": "Chicagoland Chamber of Commerce",
+  "verdict": "correct",
+  "source_says": "Witness slip export, HB4248 (104th GA, legdocid 206068): Megan Broderick, Chicagoland Chamber of Commerce, 'Opponent', Consumer Protection, 2026-03-24 16:00 (and 2026-03-18). No slips from it on the amendments.",
+  "note": ""
+ },
+ {
+  "state": "IL",
+  "bill_id": "il-2025-hb-4705",
+  "organization": "Future of Life Institute",
+  "verdict": "correct",
+  "source_says": "HB4705 (104th GA): Anthony Aguirre, Future of Life Institute, 'Proponent', Consumer Protection, 2026-05-04 12:00.",
+  "note": ""
+ },
+ {
+  "state": "IL",
+  "bill_id": "il-2025-hb-3646",
+  "organization": "Chamber of Progress",
+  "verdict": "correct",
+  "source_says": "HB3646 (104th GA): Kouri Marshall, Chamber of Progress, 'Proponent', Cybersecurity, Data Analytics, & IT, 2025-03-20 10:00.",
+  "note": ""
+ },
+ {
+  "state": "IL",
+  "bill_id": "il-2025-hb-5323",
+  "organization": "Illinois Retail Merchants Association",
+  "verdict": "correct",
+  "source_says": "HB5323 (104th GA): Alec Laird, Illinois Retail Merchants Association, 'Opponent', Consumer Protection, 2026-03-24 16:00 (and 2026-03-18).",
+  "note": ""
+ },
+ {
+  "state": "IL",
+  "bill_id": "il-2025-sb-3735",
+  "organization": "IASB",
+  "verdict": "correct",
+  "source_says": "SB3735 (104th GA): Sarah Miller, Firm 'Illinois Association of School Boards', Representation 'IASB', 'Opponent', AI and Social Media, 2026-04-10 12:00.",
+  "note": "The site shows the acronym from the Representation field; the Firm field has the full name."
+ },
+ {
+  "state": "IL",
+  "bill_id": "il-2025-sb-0317",
+  "organization": "Software & Information Industry Association",
+  "verdict": "correct",
+  "source_says": "SB0317 (104th GA): Abigail Wilson, Software & Information Industry Association, 'Opponent', Executive, 2026-05-26 08:00. No slips from it on the two amendments.",
+  "note": ""
+ },
+ {
+  "state": "IL",
+  "bill_id": "il-2025-sb-0416",
+  "organization": "Teach Plus Illinois",
+  "verdict": "correct",
+  "source_says": "SB0416 (104th GA): Bill Curtin, Teach Plus Illinois, 'Opponent', Executive, 2026-05-28 15:00.",
+  "note": ""
+ },
+ {
+  "state": "MD",
+  "bill_id": "md-2026-hb-711",
+  "organization": "We Are CASA",
+  "verdict": "correct",
+  "source_says": "HB0711 (2026RS) witness sign-up, Economic Matters 2/24/2026: 'Gonzalez, Earvin | We Are CASA | FAV'.",
+  "note": "Two other witnesses signed up as 'CASA' (FAV), so the same group likely appears twice."
+ },
+ {
+  "state": "MD",
+  "bill_id": "md-2025-hb-981",
+  "organization": "Maryland State Education Association",
+  "verdict": "correct",
+  "source_says": "HB0981 (2025RS), Ways and Means 2/24/2025: 'Lamb, Lauren | Maryland State Education Association | FAV'.",
+  "note": ""
+ },
+ {
+  "state": "MD",
+  "bill_id": "md-2025-hb-5",
+  "organization": "Women's Law Center",
+  "verdict": "correct",
+  "source_says": "HB0005 (2025RS), Judiciary 2/4/2025: 'OMalley, Catherine | Women's Law Center | FAV'.",
+  "note": ""
+ },
+ {
+  "state": "MD",
+  "bill_id": "md-2026-sb-720",
+  "organization": "Montgomery County Counseling Center",
+  "verdict": "correct",
+  "source_says": "SB0720 (2026RS), Education, Energy, and the Environment 2/26/2026: 'Goldstein, Laura | Montgomery County Counseling Center | FAV | No Testimony'.",
+  "note": ""
+ },
+ {
+  "state": "MD",
+  "bill_id": "md-2026-hb-1563",
+  "organization": "Speaker, Maryland House of Delegates",
+  "verdict": "not_an_organization",
+  "source_says": "HB1563 (2026RS): 'Peña-Melnyk, Joseline | Speaker, Maryland House of Delegates | FAV', at Health 3/4/2026 and Finance 3/25/2026.",
+  "note": "The witness is the Speaker of the House of Delegates signing up under her own office: a legislator, not an organization. Position (FAV) and date are as recorded."
+ },
+ {
+  "state": "MD",
+  "bill_id": "md-2026-sb-504",
+  "organization": "CANDLE",
+  "verdict": "correct",
+  "source_says": "SB0504 (2026RS), Finance 2/26/2026: 'Sharp, Birgit | CANDLE | FAV'. The testimony PDF is 'submitted on behalf of CANDLE'.",
+  "note": ""
+ },
+ {
+  "state": "MD",
+  "bill_id": "md-2025-hb-823",
+  "organization": "Chamber of Progress",
+  "verdict": "correct",
+  "source_says": "HB0823 (2025RS), Economic Matters 2/18/2025: 'January, Brianna | Chamber of Progress | FWA' (favorable with amendments).",
+  "note": ""
+ },
+ {
+  "state": "MO",
+  "bill_id": "mo-2026-hb-2637",
+  "organization": "FAMM",
+  "verdict": "correct",
+  "source_says": "HB 2637 witness forms, Judiciary 1/28/2026, page 12: BUSINESS/ORGANIZATION, Matthew Charles, FAMM; the 'IN OPPOSITION TO' box is ticked and the text asks for a 'no' vote.",
+  "note": ""
+ },
+ {
+  "state": "MO",
+  "bill_id": "mo-2026-hb-2318",
+  "organization": "MISSOURI CHAPTER OF THE AMERICAN ACADEMY OF PEDIATRICS; MISSOURI PSYCHOLOGICAL ASSOCIATION",
+  "verdict": "not_an_organization",
+  "source_says": "HB 2318 witness forms, Health and Mental Health 3/12/2026, page 15: REGISTERED LOBBYIST Garrett Webb, REPRESENTING 'MISSOURI CHAPTER OF THE AMERICAN ACADEMY OF PEDIATRICS; MISSOURI PSYCHOLOGICAL ASSOCIATION'; 'IN SUPPORT OF' is ticked.",
+  "note": "Position is right, but the string is two real organizations joined by a semicolon, not one organization. It should be two rows. (Judgment call: if a verbatim compound counts as acceptable, this row is otherwise correct.)"
+ },
+ {
+  "state": "MO",
+  "bill_id": "mo-2026-sb-999",
+  "organization": "Liberty Link Missouri",
+  "verdict": "correct",
+  "source_says": "Senate committee minutes, SB 999, Families, Seniors and Health, 1/28/2026: WITNESSES FOR includes 'Bev Ehlen - Liberty Link Missouri'.",
+  "note": ""
+ },
+ {
+  "state": "MO",
+  "bill_id": "mo-2026-hb-1747",
+  "organization": "STATE PUBLIC ADVOCACY",
+  "verdict": "not_an_organization",
+  "source_says": "HB 1747 witness forms, Emerging Issues 3/30/2026, page 1: BUSINESS/ORGANIZATION, witness Arnie C. AC \"Honest-Abe\" Dienoff, organization 'STATE PUBLIC ADVOCACY', title 'STATE PUBLIC ADVOCATE'; 'IN SUPPORT OF' is ticked.",
+  "note": "Position matches the form, but 'State Public Advocacy' is this one witness's self-given label, not an identifiable organization: he filed as INDIVIDUAL with no organization on HB 2637 (1/28/2026), the Senate minutes for SB 1444 list him as 'DIENOFF-State Public Advocate - State Public Advocate', and a Patch candidate profile of him names no organization. The name also reads like a state office, which it is not. Not proven beyond that evidence."
+ },
+ {
+  "state": "MO",
+  "bill_id": "mo-2026-hb-2388",
+  "organization": "MISSOURI FARM BUREAU",
+  "verdict": "correct",
+  "source_says": "HB 2388 witness forms, Special Committee on Intergovernmental Affairs 3/30/2026, page 43: REGISTERED LOBBYIST Mark Fiegenbaum, REPRESENTING 'MISSOURI FARM BUREAU'; 'IN SUPPORT OF' is ticked.",
+  "note": ""
+ },
+ {
+  "state": "MO",
+  "bill_id": "mo-2026-sb-999",
+  "organization": "MISSOURI EQUITY EDUCATION PARTNERSHIP",
+  "verdict": "correct",
+  "source_says": "SB 999 House witness forms, Children and Families 5/11/2026, page 44: BUSINESS/ORGANIZATION, Dava-Leigh Brush, 'MISSOURI EQUITY EDUCATION PARTNERSHIP'; 'IN OPPOSITION TO' is ticked; text begins 'We oppose SB 999'.",
+  "note": "The testimony opposes the bill's abortion-related provisions, not anything about AI."
+ },
+ {
+  "state": "MO",
+  "bill_id": "mo-2026-sb-1444",
+  "organization": "St Louis Behavioral Medicine Institute",
+  "verdict": "correct",
+  "source_says": "Senate committee minutes, SB 1444, General Laws, 3/4/2026: WITNESSES FOR includes 'Jessica Gervin - St Louis Behavioral Medicine Institute'.",
+  "note": ""
+ },
+ {
+  "state": "TX",
+  "bill_id": "tx-2025-hb-421",
+  "organization": "Texas Council on Family Violence",
+  "verdict": "unverified",
+  "source_says": "",
+  "note": "Not checked against the source. The Texas FTP site refused the connection from this sandbox, the same host has no HTTP/HTTPS service (HTTP 503 / no TLS), and the only other official copies (capitol.texas.gov/tlodocs/89R/witlistbill/html/<BILL>H.htm, and the Legislative Reference Library) are barred to automated agents by robots.txt (capitol.texas.gov disallows /TLODOCS/; lrl.texas.gov disallows Claude/anthropic agents), so they were not fetched. The organization named is a real organization."
+ },
+ {
+  "state": "TX",
+  "bill_id": "tx-2025-hb-4503",
+  "organization": "Texas Values Action",
+  "verdict": "unverified",
+  "source_says": "",
+  "note": "Not checked against the source. The Texas FTP site refused the connection from this sandbox, the same host has no HTTP/HTTPS service (HTTP 503 / no TLS), and the only other official copies (capitol.texas.gov/tlodocs/89R/witlistbill/html/<BILL>H.htm, and the Legislative Reference Library) are barred to automated agents by robots.txt (capitol.texas.gov disallows /TLODOCS/; lrl.texas.gov disallows Claude/anthropic agents), so they were not fetched. The organization named is a real organization."
+ },
+ {
+  "state": "TX",
+  "bill_id": "tx-2025-hb-149",
+  "organization": "Cicero Action",
+  "verdict": "unverified",
+  "source_says": "",
+  "note": "Not checked against the source. The Texas FTP site refused the connection from this sandbox, the same host has no HTTP/HTTPS service (HTTP 503 / no TLS), and the only other official copies (capitol.texas.gov/tlodocs/89R/witlistbill/html/<BILL>H.htm, and the Legislative Reference Library) are barred to automated agents by robots.txt (capitol.texas.gov disallows /TLODOCS/; lrl.texas.gov disallows Claude/anthropic agents), so they were not fetched. The organization named is a real organization."
+ },
+ {
+  "state": "TX",
+  "bill_id": "tx-2025-hb-2874",
+  "organization": "EFF-Austin",
+  "verdict": "unverified",
+  "source_says": "",
+  "note": "Not checked against the source. The Texas FTP site refused the connection from this sandbox, the same host has no HTTP/HTTPS service (HTTP 503 / no TLS), and the only other official copies (capitol.texas.gov/tlodocs/89R/witlistbill/html/<BILL>H.htm, and the Legislative Reference Library) are barred to automated agents by robots.txt (capitol.texas.gov disallows /TLODOCS/; lrl.texas.gov disallows Claude/anthropic agents), so they were not fetched. The organization named is a real organization."
+ },
+ {
+  "state": "TX",
+  "bill_id": "tx-2025-hb-449",
+  "organization": "Children at Risk",
+  "verdict": "unverified",
+  "source_says": "",
+  "note": "Not checked against the source. The Texas FTP site refused the connection from this sandbox, the same host has no HTTP/HTTPS service (HTTP 503 / no TLS), and the only other official copies (capitol.texas.gov/tlodocs/89R/witlistbill/html/<BILL>H.htm, and the Legislative Reference Library) are barred to automated agents by robots.txt (capitol.texas.gov disallows /TLODOCS/; lrl.texas.gov disallows Claude/anthropic agents), so they were not fetched. The organization named is a real organization."
+ },
+ {
+  "state": "TX",
+  "bill_id": "tx-2025-sb-1964",
+  "organization": "TechNet",
+  "verdict": "unverified",
+  "source_says": "",
+  "note": "Not checked against the source. The Texas FTP site refused the connection from this sandbox, the same host has no HTTP/HTTPS service (HTTP 503 / no TLS), and the only other official copies (capitol.texas.gov/tlodocs/89R/witlistbill/html/<BILL>H.htm, and the Legislative Reference Library) are barred to automated agents by robots.txt (capitol.texas.gov disallows /TLODOCS/; lrl.texas.gov disallows Claude/anthropic agents), so they were not fetched. The organization named is a real organization."
+ },
+ {
+  "state": "TX",
+  "bill_id": "tx-2025-hb-3512",
+  "organization": "TechNet",
+  "verdict": "unverified",
+  "source_says": "",
+  "note": "Not checked against the source. The Texas FTP site refused the connection from this sandbox, the same host has no HTTP/HTTPS service (HTTP 503 / no TLS), and the only other official copies (capitol.texas.gov/tlodocs/89R/witlistbill/html/<BILL>H.htm, and the Legislative Reference Library) are barred to automated agents by robots.txt (capitol.texas.gov disallows /TLODOCS/; lrl.texas.gov disallows Claude/anthropic agents), so they were not fetched. The organization named is a real organization."
+ },
+ {
+  "state": "WA",
+  "bill_id": "wa-2025-hb-1168",
+  "organization": "Transparency Coalition.ai",
+  "verdict": "correct",
+  "source_says": "House Bill Report HB 1168 (TEDV, hearing 1/17/25): Persons Testifying (In support) '... Jai Jaisimha, Transparency Coalition.ai ...'.",
+  "note": ""
+ },
+ {
+  "state": "WA",
+  "bill_id": "wa-2025-sb-5105",
+  "organization": "WA State Sentencing Guidelines Commission",
+  "verdict": "correct",
+  "source_says": "House Bill Report 2ESSB 5105 (Community Safety, 2026 report): Persons Testifying (Opposed) '... Keri-Anne Jetzer, WA State Sentencing Guidelines Commission'. The 2025 report (ESSB 5105, hearing 3/17/25) lists the same witness as opposed.",
+  "note": "Position right. Date and link do not agree: the linked 2026 report describes the 2/19/26 hearing, but the site dates the row 2025-03-17, the first date on the report's 'Committee Activity' line."
+ },
+ {
+  "state": "WA",
+  "bill_id": "wa-2025-hb-2144",
+  "organization": "Associated General Contractors (AGC)",
+  "verdict": "correct",
+  "source_says": "House Bill Report HB 2144 (Labor & Workplace Standards, hearing 1/14/26): Persons Testifying (Other) '... Jerry VanderWood, Associated General Contractors (AGC) ...'.",
+  "note": "Source category is 'Other', which the site shows as neutral."
+ },
+ {
+  "state": "WA",
+  "bill_id": "wa-2025-hb-1170",
+  "organization": "Washington Technology Industry Association",
+  "verdict": "correct",
+  "source_says": "House Bill Report HB 1170 (TEDV, hearing 1/17/25): Persons Testifying (Opposed) '... Kelly Fukai, Washington Technology Industry Association ...'.",
+  "note": ""
+ },
+ {
+  "state": "WA",
+  "bill_id": "wa-2025-hb-2144",
+  "organization": "Association of Washington Cities",
+  "verdict": "correct",
+  "source_says": "House Bill Report HB 2144 (hearing 1/14/26): Persons Testifying (Other) 'Candice Bock, Association of Washington Cities ...'.",
+  "note": "Source category is 'Other', which the site shows as neutral."
+ },
+ {
+  "state": "WA",
+  "bill_id": "wa-2025-sb-5956",
+  "organization": "Black Education Strategy Roundtable",
+  "verdict": "correct",
+  "source_says": "House Bill Report SSB 5956 (Education, hearing 2/18/26): Persons Testifying (In support) '... Derick Harris, Black Education Strategy Roundtable; Jarad Legard, Esq., Black Education Strategy Roundtable ...'.",
+  "note": ""
+ },
+ {
+  "state": "WA",
+  "bill_id": "wa-2025-hb-2225",
+  "organization": "Association of Washington Business",
+  "verdict": "correct",
+  "source_says": "House Bill Report ESHB 2225 as amended by the Senate (TEDV hearing 1/14/26): Persons Testifying (Opposed) '... Max Martin, Association of Washington Business ...'.",
+  "note": ""
+ }
+]

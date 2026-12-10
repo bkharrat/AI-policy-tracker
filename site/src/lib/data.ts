@@ -169,7 +169,7 @@ export const STAGE_ORDER: Stage[] = ["enacted", "passed_both", "passed_one_chamb
 
 export const TOPICS: Record<string, { label: string; blurb: string }> = {
   "frontier-models": { label: "Frontier model safety", blurb: "Safety, testing and incident reporting for the most capable AI models." },
-  "chatbots-minors": { label: "Chatbots and minors", blurb: "Companion chatbots, age checks and protections for young users." },
+  "chatbots-minors": { label: "Chatbots", blurb: "Companion and customer-facing chatbots, including age checks and protections for young users." },
   "election-deepfakes": { label: "Election deepfakes", blurb: "AI-generated media in political ads and elections." },
   "sexual-deepfakes": { label: "Sexual deepfakes", blurb: "Non-consensual intimate images and AI-generated abuse material." },
   "employment": { label: "Employment and hiring", blurb: "AI used to hire, evaluate or manage workers." },

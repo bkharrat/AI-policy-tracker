@@ -1,0 +1,236 @@
+[
+  {
+    "state": "AK",
+    "bill": "HB 239",
+    "session_year": 2026,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2026-06-18",
+    "label": 2,
+    "title": "Crime/Controlled Substances/Address Confidentiality (SCS CSHB 239(FIN)); Chapter 9, SLA 2026",
+    "ai_wording": [
+      "generated obscene child sexual abuse material",
+      "by manipulation, creation, or modification, appears to be engaged in conduct",
+      "regardless of whether an actual child was used",
+      "production, generation, manipulation, or modification of the material"
+    ],
+    "official_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20239",
+    "why": "Crime omnibus that became law without the governor's signature; sec. 25 adds new offenses AS 11.61.121 and 11.61.122 (distribution and possession of generated obscene child sexual abuse material, 'regardless of whether an actual child was used'), a real new provision in a much broader bill, though the statute never says 'artificial intelligence' or 'computer-generated' (the Department of Law fiscal note calls it 'computer-generated imagery')."
+  },
+  {
+    "state": "CA",
+    "bill": "SB 857",
+    "session_year": 2025,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2025-10-01",
+    "label": 0,
+    "title": "Public safety omnibus (Chapter 241, Statutes of 2025)",
+    "ai_wording": [
+      "digitally altered or artificial-intelligence-generated matter",
+      "digitally altered or artificial-intelligence-generated depiction",
+      "computer-generated image"
+    ],
+    "official_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB857",
+    "why": "Committee omnibus whose only AI text is Penal Code 311.2 reprinted from existing law (added in 2024): the bill's change markup shows a single inserted word ('of') in that section and the Legislative Counsel's digest lists no AI change, only 'technical changes, both conforming and nonsubstantive', so it is a technical correction with no new AI policy."
+  },
+  {
+    "state": "CA",
+    "bill": "AB 686",
+    "session_year": 2026,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2026-09-19",
+    "label": 1,
+    "title": "Elections: deceptive audio or visual media (Chapter 334, Statutes of 2026)",
+    "ai_wording": [
+      "materially deceptive audio or visual media",
+      "intentionally manipulated",
+      "This _____ has been manipulated."
+    ],
+    "official_url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB686",
+    "why": "The whole bill extends the repeal date of California's election deepfake statute (Elections Code 20010, with Code of Civil Procedure 35) from January 1, 2027 to January 1, 2031, keeping the prohibition and disclosure rule in force; it adds no new substantive wording, and the statute says 'intentionally manipulated' rather than AI or computer-generated."
+  },
+  {
+    "state": "IL",
+    "bill": "SB 3114",
+    "session_year": 2026,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2026-07-10",
+    "label": 2,
+    "title": "Transparency in Downcoding Act (Public Act 104-0568)",
+    "ai_wording": [
+      "any algorithm or other automated process, system, or tool",
+      "automated process",
+      "must be made or reviewed by a natural person",
+      "Prohibition of automatic downcoding"
+    ],
+    "official_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3114&GAID=18&DocTypeID=SB&SessionID=114",
+    "why": "Health-insurance claims act whose Section 15 bars a payor from using 'any algorithm or other automated process, system, or tool' that bypasses the submitted information to downcode a claim and requires every downcoding determination to be made or reviewed by a natural person, an operative automated-decision provision inside a broader downcoding law that never uses the words 'artificial intelligence'."
+  },
+  {
+    "state": "KS",
+    "bill": "HB 2518",
+    "session_year": 2026,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2026-04-09",
+    "label": 0,
+    "title": "Enacting the Kansas transparency in consumer legal funding act",
+    "ai_wording": [],
+    "official_url": "https://www.kslegislature.gov/li/b2025_26/measures/hb2518/",
+    "why": "The conference committee removed the breach-of-privacy contents (including images 'altered or modified by artificial intelligence or any digital means') and replaced them with the consumer legal funding act of SB 426, so the enrolled HB 2518 has no AI text; the removed contents were enacted in HB 2479, approved the same day and already on the site."
+  },
+  {
+    "state": "ND",
+    "bill": "HB 1351",
+    "session_year": 2025,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2025-04-21",
+    "label": 1,
+    "title": "AN ACT to amend and reenact subsection 13 of section 12.1-27.1-01 and section 12.1-27.1-03.3 of the North Dakota Century Code, relating to sexually expressive images; and to provide a penalty",
+    "ai_wording": [
+      "real, altered, or computer-generated photograph or visual representation",
+      "sexually expressive image"
+    ],
+    "official_url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1351.html",
+    "why": "Introduced as a 'sexually explicit deep fake videos or images' bill and enacted as an amendment that redefines 'sexually expressive image' to cover 'a real, altered, or computer-generated photograph or visual representation' and adds a civil action for depicted individuals, so computer-generated sexual images are its main subject."
+  },
+  {
+    "state": "NE",
+    "bill": "LB 371",
+    "session_year": 2025,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2025-05-30",
+    "label": 1,
+    "title": "Provide liability for computer-generated images under the Uniform Civil Remedies for Unauthorized Disclosure of Intimate Images Act",
+    "ai_wording": [
+      "by means of computer generation or digital manipulation",
+      "images created by computer generation or digital manipulation",
+      "computer-generated images"
+    ],
+    "official_url": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=59604",
+    "why": "The bill's only changes extend the civil remedy for disclosing intimate images to depictions 'created by means of computer generation or digital manipulation without the consent of the depicted individual'."
+  },
+  {
+    "state": "NH",
+    "bill": "HB 143",
+    "session_year": 2025,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2025-08-01",
+    "label": 1,
+    "title": "criminalizing and creating a private right of action for the facilitation, encouragement, offer, solicitation, or recommendation of certain acts or actions through a responsive generative communication to a child (Chapter 270, Laws of 2025)",
+    "ai_wording": [
+      "responsive generative communication",
+      "responsive open-ended generative communication through the use of artificial intelligence",
+      "artificial intelligence (AI) chat program",
+      "large language model artificial intelligence bot",
+      "chat bot, character AI, or other computer application",
+      "AI chat program or character"
+    ],
+    "official_url": "https://gc.nh.gov/bill_status/billinfo.aspx?id=339",
+    "why": "Creates a child-endangerment offense (RSA 639:3, III-a) and a civil action (RSA 507:8-k) against owners or operators of AI chat services that direct communications encouraging a child toward sexual conduct, drugs, self-harm or violence, so AI chatbots are the whole subject."
+  },
+  {
+    "state": "NH",
+    "bill": "SB 300",
+    "session_year": 2025,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2025-07-15",
+    "label": 2,
+    "title": "criminalizing the creation of child intimate visual representations (Chapter 259, Laws of 2025)",
+    "ai_wording": [
+      "synthetic image",
+      "an image that has been altered or created depicting an individual's image in a realistic but false representation of the individual",
+      "computer or computer-generated image or picture",
+      "intimate visual representation"
+    ],
+    "official_url": "https://gc.nh.gov/bill_status/billinfo.aspx?id=1182",
+    "why": "New class B felony (RSA 649-A:3-c) for creating an intimate visual representation of an identifiable child by any medium, whose definition expressly reaches a 'synthetic image' (an altered or created realistic but false image) and computer-generated images, so synthetic content is a real new provision in a crime that also covers ordinary photographs and video."
+  },
+  {
+    "state": "OR",
+    "bill": "HB 2299",
+    "session_year": 2025,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2025-05-22",
+    "label": 1,
+    "title": "Relating to the unlawful dissemination of intimate images (2025 Oregon Laws, Chapter 116)",
+    "ai_wording": [
+      "digitally created, manipulated or altered depiction that is reasonably realistic",
+      "digitally created, manipulated or altered images"
+    ],
+    "official_url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2299",
+    "why": "The enrolled bill's one substantive change to ORS 163.472 is to make 'image' include 'a digitally created, manipulated or altered depiction that is reasonably realistic', extending the intimate-image crime to deepfakes."
+  },
+  {
+    "state": "OR",
+    "bill": "HB 2748",
+    "session_year": 2025,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2025-06-24",
+    "label": 1,
+    "title": "Relating to the use of nursing titles (2025 Oregon Laws, Chapter 378)",
+    "ai_wording": [
+      "nonhuman entity, including but not limited to an agent powered by artificial intelligence",
+      "nonhuman entity"
+    ],
+    "official_url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2748",
+    "why": "The entire act is one operative section barring 'a nonhuman entity, including but not limited to an agent powered by artificial intelligence' from using nursing titles such as RN, LPN, NP and CNA."
+  },
+  {
+    "state": "RI",
+    "bill": "H 5046",
+    "session_year": 2025,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2025-07-02",
+    "label": 1,
+    "title": "An Act Relating to Criminal Offenses -- Electronic Imaging Devices (Public Laws 2025, Chapter 430)",
+    "ai_wording": [
+      "any image created by a digital device or altered by digitization",
+      "created without the consent of the person"
+    ],
+    "official_url": "https://status.rilegislature.gov/bill_history_report.aspx?year=2025&bills=5046",
+    "why": "The only additions to R.I. Gen. Laws 11-64-3 extend the intimate-image dissemination crime to 'any image created by a digital device or altered by digitization' that was 'created without the consent of the person', which the General Assembly's own press release describes as prohibiting deepfake sexual exploitation, including content generated with artificial intelligence."
+  },
+  {
+    "state": "RI",
+    "bill": "S 136",
+    "session_year": 2025,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2025-07-02",
+    "label": 1,
+    "title": "An Act Relating to Criminal Offenses -- Electronic Imaging Devices (Public Laws 2025, Chapter 429)",
+    "ai_wording": [
+      "any image created by a digital device or altered by digitization",
+      "created without the consent of the person"
+    ],
+    "official_url": "https://status.rilegislature.gov/bill_history_report.aspx?year=2025&bills=136",
+    "why": "Senate companion with text identical to H 5046: its only additions to R.I. Gen. Laws 11-64-3 extend the intimate-image dissemination crime to 'any image created by a digital device or altered by digitization' that was 'created without the consent of the person', the deepfake measure described in the General Assembly's press release."
+  },
+  {
+    "state": "TN",
+    "bill": "SB 741",
+    "session_year": 2025,
+    "verified": true,
+    "status": "enacted",
+    "status_date": "2025-04-24",
+    "label": 1,
+    "title": "AN ACT to amend Tennessee Code Annotated, Title 39, relative to criminal offenses (Public Chapter 257; companion HB 769)",
+    "ai_wording": [
+      "technology, software, or digital tools designed for the purpose of creating material",
+      "artificial technology, software, or digital tools"
+    ],
+    "official_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB0741&GA=114",
+    "why": "The whole act creates felonies for possessing, distributing or producing 'technology, software, or digital tools designed for the purpose of creating material' showing a minor in sexual activity, which regulates content-generating software itself, though the enacted text never names artificial intelligence (the official caption says 'artificial technology' and the existing definition of 'material' covers images created by artificial intelligence)."
+  }
+]

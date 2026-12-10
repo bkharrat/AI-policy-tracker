@@ -35,10 +35,13 @@ def test_full_record_is_valid_and_correct():
     assert rec["sponsors"][0]["role"] == "primary" and rec["sponsors"][1]["role"] == "cosponsor"
 
 
-def test_recent_enactment_waits_for_confirmation():
+def test_enactment_follows_the_official_record_and_logs_a_second_source_gap():
+    import tracker.build as b
+
+    b.DISAGREEMENTS.clear()
     rec, _, _ = build_record(BILL, TEXT, None, {}, date(2025, 10, 3))
-    assert rec["stage"] == "passed_both"
-    assert any("pending" in f for f in rec["flags"])
+    assert rec["stage"] == "enacted"
+    assert not any("pending" in f for f in rec["flags"])
 
 
 def test_simple_resolution_type_is_excluded():
@@ -53,3 +56,27 @@ def test_non_state_jurisdictions_are_skipped():
     assert state_code({"jurisdiction": {"id": "ocd-jurisdiction/country:us/state:ca/government"}}) == "ca"
     assert state_code({"jurisdiction": {"id": "ocd-jurisdiction/country:us/government"}}) is None
     assert state_code({"jurisdiction": {"id": "ocd-jurisdiction/country:us/district:dc/government"}}) is None
+
+
+def _b(bid, state, number, title, actions, sasts=()):
+    bill = {"bill_id": bid, "state": state, "bill_number": number, "title": title, "session": {"session_id": 9, "year_start": 2025, "year_end": 2026},
+            "history": [{"date": d, "action": a} for d, a in actions], "sasts": [{"sast_bill_id": s} for s in sasts]}
+    return bill, record_id(bill)
+
+
+def test_a_bill_replaced_by_its_companion_is_folded_into_it():
+    from tracker.build import fold_companions
+
+    loaded = {
+        "1": _b(1, "NY", "A08884", "Relates to synthetic performers", [("2025-06-01", "referred to codes"), ("2025-06-12", "substituted by s8420a")]),
+        "2": _b(2, "NY", "S08420", "Relates to synthetic performers", [("2025-12-11", "SIGNED CHAP.632")]),
+        "3": _b(3, "TN", "HB1181", "AN ACT to amend Tennessee Code Annotated, relative to artificial intelligence.", [("2025-05-09", "Comp. became Pub. Ch. 310")]),
+        "4": _b(4, "TN", "SB1295", "AN ACT to amend Tennessee Code Annotated, relative to artificial intelligence.", [("2025-05-09", "Effective date(s) 07/01/2025"), ("2025-05-09", "Pub. Ch. 310")]),
+        "5": _b(5, "TN", "SB0811", "AN ACT to amend Tennessee Code Annotated, relative to artificial intelligence.", [("2025-05-02", "Pub. Ch. 31")]),
+        "6": _b(6, "FL", "SB0794", "Mammogram reports", [("2025-04-29", "Laid on Table, companion bill(s) passed, see CS/HB 1161 (Ch. 2025-88)")]),
+        "7": _b(7, "FL", "HB0200", "Something else", [("2025-04-29", "Approved by Governor")]),
+    }
+    skip, aliases = set(), {}
+    fold_companions(loaded, skip, aliases)
+    assert aliases == {loaded["1"][1]: loaded["2"][1], loaded["3"][1]: loaded["4"][1]}  # the Florida companion is not tracked
+    assert skip == {"1", "3"}

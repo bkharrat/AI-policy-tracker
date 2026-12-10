@@ -1,6 +1,6 @@
 from datetime import date
 
-from tracker.stage import confirm_enacted, federal_stage, guard_regression, state_stage
+from tracker.stage import confirm_enacted, federal_stage, guard_regression, legiscan_stage, state_stage
 
 
 def act(d, kinds, chamber="upper", text=""):
@@ -117,3 +117,90 @@ def test_substituted_bill_is_closed_with_a_note():
                         "session": {"sine_die": 0}})
     assert r.stage == "dead" and r.superseded == "Replaced by its companion bill, S7882"
     assert superseded_note("Signed by Governor") is None
+
+
+def _ls(state, actions, progress=(), session=None):
+    return {"state": state, "bill_number": "HB1", "session": session or {"year_start": 2025, "year_end": 2026, "sine_die": 0},
+            "progress": [{"date": d, "event": e} for d, e in progress],
+            "history": [{"date": d, "action": a, "chamber": "H"} for d, a in actions]}
+
+
+def test_referral_in_action_text_counts_as_in_committee():
+    r = legiscan_stage(_ls("OH", [("2025-02-01", "Introduced"), ("2025-02-12", "Referred to committee: Technology and Innovation")]), date(2026, 6, 1))
+    assert r.stage == "in_committee"
+
+
+def test_year_round_legislature_bills_live_until_the_term_ends():
+    from tracker.stage import session_over
+
+    s = {"year_start": 2025, "year_end": 2026, "sine_die": 1}
+    assert not session_over(s, "NY", date(2026, 12, 10))  # New York's term runs through December 31
+    assert session_over(s, "NY", date(2027, 1, 1))
+    assert session_over({"year_start": 2025, "year_end": 2026, "sine_die": 0}, "CA", date(2026, 12, 1))  # ended November 30
+    assert not session_over({"year_start": 2025, "year_end": 2026, "sine_die": 0}, "CA", date(2026, 11, 29))
+    assert not session_over(s, "IL", date(2026, 12, 10)) and session_over(s, "IL", date(2027, 1, 14))
+    bill = _ls("CA", [("2025-02-01", "Introduced"), ("2025-03-01", "Referred to Com. on P. & C.P.")], [("2025-03-01", 9)])
+    assert legiscan_stage(bill, date(2026, 12, 10)).stage == "dead"
+    assert legiscan_stage(dict(bill, state="NY"), date(2026, 12, 10)).stage == "in_committee"
+
+
+def test_recorded_defeat_ends_a_bill_before_its_session_does():
+    bill = _ls("CA", [("2025-02-01", "Introduced"), ("2026-02-02", "Returned to Secretary of Senate pursuant to Joint Rule 56.")], [("2025-03-01", 9)])
+    assert legiscan_stage(bill, date(2026, 3, 1)).stage == "dead"
+    va = _ls("VA", [("2026-01-10", "Referred to Committee on Appropriations"), ("2026-02-17", "Left in Appropriations")], [("2026-01-10", 9)],
+             {"year_start": 2026, "year_end": 2026, "sine_die": 0})
+    assert legiscan_stage(va, date(2026, 2, 20)).stage == "dead"
+
+
+def test_enacted_date_is_the_signature_date():
+    bill = _ls("SD", [("2025-01-20", "First read in Senate"), ("2025-03-12", "Signed by the Governor on March 12, 2025 S.J. 512"),
+                      ("2025-03-18", "Senate Journal entry")], [("2025-01-20", 1), ("2025-02-10", 2), ("2025-03-01", 3), ("2025-03-18", 8)])
+    r = legiscan_stage(bill, date(2026, 1, 1))
+    assert r.stage == "enacted"
+    assert next(h["date"] for h in r.history if h["stage"] == "enacted") == "2025-03-12"
+
+
+def test_line_item_veto_leaves_the_rest_law():
+    bill = _ls("MO", [("2026-01-08", "Read First Time (H)"), ("2026-05-08", "Truly Agreed To and Finally Passed"), ("2026-06-30", "Vetoed in Part by Governor (G)"),
+                      ("2026-06-30", "Delivered to Secretary of State (G)")], [("2026-01-08", 1), ("2026-04-01", 2), ("2026-05-08", 3)],
+               {"year_start": 2026, "year_end": 2026, "sine_die": 1})
+    r = legiscan_stage(bill, date(2026, 12, 10))
+    assert r.stage == "enacted" and r.history[-1] == {"stage": "enacted", "date": "2026-06-30"}
+
+
+def test_veto_overridden_at_a_later_session_is_law():
+    acts = [("2025-01-20", "First Reading Finance"), ("2025-05-16", "Vetoed by the Governor (Policy)"),
+            ("2025-12-16", "Veto Overridden (45-0)"), ("2025-12-16", "Veto Overridden (127-4)")]
+    bill = _ls("MD", acts, [("2025-01-20", 1), ("2025-03-01", 2), ("2025-04-01", 3), ("2025-05-16", 5)], {"year_start": 2025, "year_end": 2025, "sine_die": 1})
+    bill["history"][2]["chamber"] = "S"
+    r = legiscan_stage(bill, date(2026, 12, 10))
+    assert r.stage == "enacted" and r.history[-1]["date"] == "2025-12-16"
+    bill["history"][3]["action"] = "Motion to override veto failed (60-70)"
+    assert legiscan_stage(bill, date(2026, 12, 10)).stage == "vetoed"
+    bill["history"] = bill["history"][:2] + [{"date": "2025-12-16", "action": "Gubernatorial Veto Override - Chapter 17", "chamber": "S"}]
+    assert legiscan_stage(bill, date(2026, 12, 10)).stage == "enacted"
+
+
+def test_enacted_date_follows_a_later_signature_too():
+    bill = _ls("ME", [("2025-04-01", "Referred to the Committee on Judiciary"), ("2025-06-16", "PASSED TO BE ENACTED"), ("2025-06-20", "Signed by the Governor")],
+               [("2025-04-01", 9), ("2025-06-10", 2), ("2025-06-16", 3), ("2025-06-16", 4)], {"year_start": 2025, "year_end": 2026, "sine_die": 0})
+    r = legiscan_stage(bill, date(2026, 1, 1))
+    assert next(h["date"] for h in r.history if h["stage"] == "enacted") == "2025-06-20"
+
+
+def test_delaware_bills_die_with_the_general_assembly():
+    bill = _ls("DE", [("2026-03-01", "Introduced and Assigned to Technology Committee in House"), ("2026-05-05", "Assigned to Banking Committee in Senate")],
+               [("2026-03-01", 9), ("2026-04-20", 2)])
+    assert legiscan_stage(bill, date(2026, 12, 10)).stage == "dead"
+
+
+def test_senate_referral_and_original_measures_count_as_in_committee():
+    acts = [{"actionDate": "2025-05-15", "text": "Introduced in Senate"},
+            {"actionDate": "2025-05-15", "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."}]
+    assert federal_stage(acts, date(2027, 1, 3), date(2026, 12, 10)).stage == "in_committee"
+    acts = [{"actionDate": "2025-07-17", "text": "Committee on Intelligence. Original measure reported to Senate by Senator Cotton. Without written report."},
+            {"actionDate": "2025-07-17", "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 123."}]
+    assert federal_stage(acts, date(2027, 1, 3), date(2026, 12, 10)).stage == "in_committee"
+    held = [{"actionDate": "2026-07-13", "text": "Introduced in Senate"},
+            {"actionDate": "2026-07-14", "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 452."}]
+    assert federal_stage(held, date(2027, 1, 3), date(2026, 12, 10)).stage == "introduced"

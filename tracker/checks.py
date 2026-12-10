@@ -61,6 +61,13 @@ def reference_check() -> dict:
         r = json.loads(p.read_text())
         if r.get("tier") in (1, 2) and r["jurisdiction"]["level"] == "state":
             published.setdefault((r["jurisdiction"]["code"], _ref_key(r["identifier"])), []).append(r)
+    # A bill folded into its companion or carry-over copy answers to both numbers.
+    by_id = {r["id"]: r for rs in published.values() for r in rs}
+    for old_id, kept in (json.loads(aliases_path.read_text()) if aliases_path.exists() else {}).items():
+        m = re.match(r"([a-z]{2})-\d{4}[a-z0-9]*-([a-z]+)-0*(\d+)", old_id)
+        if m and kept in by_id:
+            published.setdefault((m.group(1).upper(), (m.group(2)[0].upper(), m.group(3))), []).append(by_id[kept])
+    ref = [e for e in ref if not e.get("not_ai")]  # reviewed and found to hold no new AI provision
     ok, wrong, missing = 0, [], []
     for e in ref:
         hits = [r for r in published.get((e["state"], _ref_key(e["bill"])), [])

@@ -1,0 +1,212 @@
+[
+ {
+  "bill_id": "us-119-hr-8094",
+  "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+  "period": "2026 Q3",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($520,000); no amendment exists for this registrant/client/quarter (LDA API). SCI issue text: 'H.R.8094 - To direct the Federal Trade Commission to establish requirements for making information available to the public about the training data and algorithms used in artificial intelligence foundation models' — the official title of 119th H.R. 8094. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-5885",
+  "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+  "period": "2026 Q2",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($540,000); no amendment exists for this registrant/client/quarter (LDA API). SCI issue text: 'H.R.5885 - GAIN AI Act of 2025'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-s-4407",
+  "client": "CTIA: THE WIRELESS ASSOCIATION",
+  "period": "2026 Q2",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's income line 12 ($50,000); no amendment exists for this registrant/client/quarter (LDA API). TEC issue text: 'S. 4407 - CHATBOT Act'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-6875",
+  "client": "CONSUMER TECHNOLOGY ASSOCIATION",
+  "period": "2026 Q3",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($810,000); no amendment exists for this registrant/client/quarter (LDA API). TRD issue text: 'H.R. 6875/S. 4456 - AI Overwatch Act'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-3782",
+  "client": "AIR TRANSPORT ASSOCIATION OF AMERICA, INC. (D/B/A AIRLINES FOR AMERICA)",
+  "period": "2025 Q3",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($1,346,500); no amendment exists for this registrant/client/quarter (LDA API). AVI issue text: 'H.R. 3782 To prohibit the Federal Government from using facial recognition technology as a means of identity verification, and for other purposes.' Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-9125",
+  "client": "AFL-CIO",
+  "period": "2026 Q3",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($920,000); no amendment exists for this registrant/client/quarter (LDA API). SCI issue text: 'H.R.9125 - Sectoral AI Governance Act of 2026'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-5227",
+  "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+  "period": "2025 Q3",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($442,147); no amendment exists for this registrant/client/quarter (LDA API). SCI issue text: 'H.R.5227 - To conduct a study on the impact of artificial intelligence and data center site growth on energy supply resources in the United States' — the official title of 119th H.R. 5227 (Unleashing Low-Cost Rural AI Act). Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-8283",
+  "client": "DEMAND PROGRESS ACTION, INC",
+  "period": "2026 Q2",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($70,000); no amendment exists for this registrant/client/quarter (LDA API). TRD issue text: 'H.R. 8283 Deterring American AI Model Theft Act of 2026 AI model export controls'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-s-3339",
+  "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+  "period": "2026 Q1",
+  "verdict": "different_bill",
+  "note": "The number is in the report, but with another bill's title. EDU issue text, in full for this number: 'S. 3339/H.R. 6621 - Workforce of the Future Act'. In the 119th Congress the Workforce of the Future Act of 2025 is H.R. 6621 and its Senate companion is S. 3319; S. 3339 is the AI Workforce PREPARE Act (Sen. Banks). The filer evidently mistyped S. 3319. The AI Workforce PREPARE Act is not named anywhere in this report. (SHRM's 2025 Q4 report lists 'H.R. 6621/S. 3319 - Workforce of the Future Act' and S. 3339 separately.) Parties, period and amount ($360,000 expenses) match the form."
+ },
+ {
+  "bill_id": "us-119-hr-5784",
+  "client": "INTUIT, INC. AND AFFILIATES",
+  "period": "2025 Q4",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's income line 12 ($50,000); no amendment exists for this registrant/client/quarter (LDA API). SMB issue text: 'HR 5784 - AI WISE Act'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-s-4916",
+  "client": "THE ALLIANCE FOR SECURE AI ACTION",
+  "period": "2026 Q2",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($10,000); no amendment exists for this registrant/client/quarter (LDA API). SCI issue text: 'S. 4916, Aging with Artificial Intelligence Act of 2026'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-s-1792",
+  "client": "GOOGLE CLIENT SERVICES LLC",
+  "period": "2025 Q3",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($3,570,000); no amendment exists for this registrant/client/quarter (LDA API). CSP issue text: 'S. 1792 - AI Whistleblower Protection Act'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-3919",
+  "client": "AMERICAN SECURITY FUND",
+  "period": "2026 Q2",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's income line 12 ($30,000); no amendment exists for this registrant/client/quarter (LDA API). SCI issue text: 'H.R. 3919 Advanced AI Security Readiness Act'. (The same list also cites many 118th Congress bills by number, e.g. 'S.2714, CREATE AI Act of 2023'; this one is the 119th bill.) Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-s-3150",
+  "client": "INTEL CORPORATION",
+  "period": "2026 Q3",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($1,070,000); no amendment exists for this registrant/client/quarter (LDA API). FOR and TRD issue text: 'H.R. 5885 and S. 3150, Guaranteeing Access and Innovation for National Artificial Intelligence Act of 2025'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-2385",
+  "client": "BSA THE SOFTWARE ALLIANCE (FORMERLY BSA BUSINESS SOFTWARE ALLIANCE INC)",
+  "period": "2025 Q2",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's income line 12 ($30,000); no amendment exists for this registrant/client/quarter (LDA API). CPI issue text: 'H.R. 2385 - CREATE AI Act'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-10515",
+  "client": "NATIONAL ASSOCIATION OF SOCIAL WORKERS",
+  "period": "2025 Q3",
+  "verdict": "different_bill",
+  "note": "MMM issue text: 'H.R.10515 American Relief Act, 2025'. That is the 118th Congress bill (introduced 2024-12-19). The 119th Congress H.R. 10515, the Artificial Intelligence Education and Workforce Readiness Act of 2026, was introduced 2026-09-21, eleven months after this 2025 Q3 report was signed (2025-10-10), so the report cannot mean it. Parties, period and amount ($18,005 expenses) match the form."
+ },
+ {
+  "bill_id": "us-119-s-4407",
+  "client": "CTIA-THE WIRELESS ASSOCIATION",
+  "period": "2026 Q2",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($3,640,000); no amendment exists for this registrant/client/quarter (LDA API). TEC issue text: 'S. 4407 - CHATBOT Act'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-s-4407",
+  "client": "VERIZON COMMUNICATIONS INC AND VARIOUS SUBSIDIARIES",
+  "period": "2026 Q2",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($3,050,000); no amendment exists for this registrant/client/quarter (LDA API). TEC issue text: 'S. 4407: CHATBOT Act; all provisions'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-5227",
+  "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+  "period": "2025 Q4",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($465,758); no amendment exists for this registrant/client/quarter (LDA API). SCI issue text: 'H.R.5227 - To conduct a study on the impact of artificial intelligence and data center site growth on energy supply resources in the United States' — official title of 119th H.R. 5227. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-4801",
+  "client": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+  "period": "2026 Q2",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($2,140,000); no amendment exists for this registrant/client/quarter (LDA API). INS issue text lists bills by number and topic: 'H.R. 4801 Artificial Intelligence' (and its Senate companion 'S. 2528 Artificial Intelligence'). No title given; the topic and the 2026 filing fit 119th H.R. 4801. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-5045",
+  "client": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
+  "period": "2026 Q1",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($10,000); no amendment exists for this registrant/client/quarter (LDA API). TEC issue text: 'H.R. 5045: Health AI Act establishes a grant program to fund research on generative AI in health care.' Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-2385",
+  "client": "BUSINESS SOFTWARE ALLIANCE",
+  "period": "2025 Q4",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($530,000); no amendment exists for this registrant/client/quarter (LDA API). CPI issue text: 'H.R. 2385 - CREATE AI Act'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-2385",
+  "client": "HARVARD UNIVERSITY--PRESIDENT AND FELLOWS OF HARVARD COLLEGE",
+  "period": "2026 Q3",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($200,000); no amendment exists for this registrant/client/quarter (LDA API). SCI issue text: 'HR 2385, CREATE AI Act'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-1736",
+  "client": "AMERICAN SECURITY FUND",
+  "period": "2026 Q2",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's income line 12 ($30,000); no amendment exists for this registrant/client/quarter (LDA API). SCI issue text: 'H.R.1736 Generative AI Terrorism Risk Assessment Act'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-s-4098",
+  "client": "PHARMACEUTICAL RESEARCH & MANUFACTURERS OF AMERICA INC",
+  "period": "2026 Q1",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's income line 12 ($450,000); no amendment exists for this registrant/client/quarter (LDA API). HCR issue text: 'Artificial Intelligence-Ready Data Act (S.4098)'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-9619",
+  "client": "AMERICAN SECURITY FUND",
+  "period": "2026 Q3",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's income line 12 ($30,000); no amendment exists for this registrant/client/quarter (LDA API). SCI issue text: 'H.R. 9619, People-First Chatbot Act'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-s-3150",
+  "client": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
+  "period": "2026 Q1",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($450,000); no amendment exists for this registrant/client/quarter (LDA API). DEF issue text: 'GAIN AI Act (S. 3150/H.R. 5885)'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-s-4742",
+  "client": "AFL-CIO",
+  "period": "2026 Q3",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($920,000); no amendment exists for this registrant/client/quarter (LDA API). HCR issue text: 'S.4742 - AI DATA Act'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-hr-4801",
+  "client": "AMERICANS FOR FINANCIAL REFORM",
+  "period": "2025 Q4",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($150,000); no amendment exists for this registrant/client/quarter (LDA API). FIN issue text: 'HR 4801 Unleashing AI Innovation in Financial Services Act'. Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ },
+ {
+  "bill_id": "us-119-s-1699",
+  "client": "AARP",
+  "period": "2025 Q2",
+  "verdict": "correct",
+  "note": "Client, registrant, year and quarter match the LD-2; amount equals the form's expenses line 13 ($5,120,000); no amendment exists for this registrant/client/quarter (LDA API). CSP issue text: 'S. 1699, the Artificial Intelligence Public Awareness and Education Campaign Act.' Bill title checked against govinfo BILLSTATUS for the 119th Congress."
+ }
+]

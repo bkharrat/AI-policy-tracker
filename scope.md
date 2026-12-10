@@ -31,7 +31,7 @@ A policy counts if its operative text regulates, funds, studies or restricts AI 
 ## Excluded
 
 - Autonomous vehicles and drones
-- Data center siting and energy, unless the bill regulates AI itself
+- Data center siting and energy, unless the bill regulates AI itself. A presidential order that sets national policy for AI infrastructure is listed with the executive actions.
 - General privacy or cybersecurity bills with no AI section
 - Automation that is not AI: traffic and speed cameras, license plate readers, voting machines, ATMs, defibrillators
 - "AI" meaning artificial insemination
@@ -41,7 +41,7 @@ A policy counts if its operative text regulates, funds, studies or restricts AI 
 
 ## Status rules
 
-- Enacted only on a signature, became-law or veto-override action, confirmed by a second source.
+- Enacted only on a signature, became-law or veto-override action in the official record. The second source is compared nightly; an enactment it does not show is logged to data/state/enactment_disagreements.json for review and does not hold the status back (an audit found every such hold was the second source missing a signature).
 - Vetoed only on a recorded veto action.
 - Dead only after the session's official end date, with no enacting action, and never in carryover sessions.
 - Stages never move backward without a recorded action.

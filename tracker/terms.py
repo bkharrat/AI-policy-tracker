@@ -75,6 +75,7 @@ def clean(text: str | None, terms: Terms) -> str:
     if not text:
         return ""
     text = unicodedata.normalize("NFKC", text).replace("\u00ad", "")  # PDF ligatures (ﬁ) and soft hyphens
+    text = re.sub("[\u2010-\u2015\u2212]", "-", text)  # typeset hyphens and dashes ("artificial‑intelligence‑generated")
     text = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", text)  # words hyphenated across a line break
     text = text.translate(_QUOTES)
     text = _WHEREAS.sub(" ", text)

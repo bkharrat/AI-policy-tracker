@@ -1,0 +1,402 @@
+[
+  {
+    "id": "ca-2025-sb-1106",
+    "verdict": "wrong",
+    "true_stage": "dead",
+    "true_date": "2026-11-30",
+    "evidence_url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1106",
+    "note": "Last action is still the 8/13/2026 hold in Assembly Appropriations, and the 2025-26 session adjourned sine die on 11/30/2026, so the bill is dead."
+  },
+  {
+    "id": "az-2026-hb-2592",
+    "verdict": "correct",
+    "true_stage": "vetoed",
+    "true_date": "2026-06-19",
+    "evidence_url": "https://apps.azleg.gov/BillStatus/BillOverview/84376",
+    "note": "Governor vetoed 6/19/2026; no override recorded."
+  },
+  {
+    "id": "ny-2025-s-10241",
+    "verdict": "wrong",
+    "true_stage": "in_committee",
+    "true_date": "2026-05-08",
+    "evidence_url": "https://www.assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=S10241&term=2025&Actions=Y",
+    "note": "Official status is still In Senate Committee (Insurance); the 2025-26 term does not expire until 12/31/2026, so dead is premature (it will be right on 1/1/2027)."
+  },
+  {
+    "id": "tx-2027-hb-929",
+    "verdict": "correct",
+    "true_stage": "introduced",
+    "true_date": "2026-11-09",
+    "evidence_url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB929",
+    "note": "Prefiled 11/9/2026 for the 90th session; no other action."
+  },
+  {
+    "id": "hi-2026-hb-1968",
+    "verdict": "correct",
+    "true_stage": "dead",
+    "true_date": null,
+    "evidence_url": "https://legiscan.com/HI/bill/HB1968/2026",
+    "note": "No action after 2/11/2026 and the 2026 session (second year of the biennium) adjourned sine die in May 2026; exact sine die date not confirmed, official site blocked."
+  },
+  {
+    "id": "pa-2025-hb-811",
+    "verdict": "wrong",
+    "true_stage": "dead",
+    "true_date": "2026-11-30",
+    "evidence_url": "https://www.palegis.us/legislation/bills/2025/hb811",
+    "note": "Passed House 6/23/2025 and never left Senate committee; the 2025-26 session expired 11/30/2026, so the bill is dead."
+  },
+  {
+    "id": "ms-2026-hb-1605",
+    "verdict": "correct",
+    "true_stage": "dead",
+    "true_date": "2026-02-03",
+    "evidence_url": "https://billstatus.ls.state.ms.us/2026/pdf/history/HB/HB1605.xml",
+    "note": "Died in committee 2/3/2026."
+  },
+  {
+    "id": "pa-2025-hb-518",
+    "verdict": "wrong",
+    "true_stage": "dead",
+    "true_date": "2026-11-30",
+    "evidence_url": "https://www.palegis.us/legislation/bills/2025/hb518",
+    "note": "Never left House committee; the 2025-26 session expired 11/30/2026, so the bill is dead."
+  },
+  {
+    "id": "ny-2025-a-03361",
+    "verdict": "wrong",
+    "true_stage": "passed_one_chamber",
+    "true_date": "2026-01-28",
+    "evidence_url": "https://www.assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=A03361&term=2025&Actions=Y",
+    "note": "Passed the Assembly again 1/28/2026 and sits in Senate Internet and Technology; the term does not expire until 12/31/2026, so dead is premature."
+  },
+  {
+    "id": "ga-2025-hb-1351",
+    "verdict": "correct",
+    "true_stage": "dead",
+    "true_date": null,
+    "evidence_url": "https://legiscan.com/GA/bill/HB1351/2025",
+    "note": "No action after second reading 2/19/2026; the 2025-26 General Assembly adjourned sine die in April 2026 (exact date not confirmed, official site not machine-readable)."
+  },
+  {
+    "id": "ca-2025-sb-11",
+    "verdict": "correct",
+    "true_stage": "vetoed",
+    "true_date": "2025-10-13",
+    "evidence_url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB11",
+    "note": "Vetoed 10/13/2025; veto sustained 3/2/2026."
+  },
+  {
+    "id": "az-2026-hb-2133",
+    "verdict": "correct",
+    "true_stage": "vetoed",
+    "true_date": "2026-06-19",
+    "evidence_url": "https://apps.azleg.gov/BillStatus/BillOverview/83779",
+    "note": "Governor vetoed 6/19/2026; no override recorded."
+  },
+  {
+    "id": "nd-2025-hb-1320",
+    "verdict": "correct",
+    "true_stage": "dead",
+    "true_date": "2025-01-21",
+    "evidence_url": "https://ndlegis.gov/assembly/69-2025/regular/bill-overview/bo1320.html",
+    "note": "Failed House second reading 17-69 on 1/21/2025."
+  },
+  {
+    "id": "hi-2025-sb-1622",
+    "verdict": "correct",
+    "true_stage": "dead",
+    "true_date": null,
+    "evidence_url": "https://legiscan.com/HI/bill/SB1622/2026",
+    "note": "Carried over to 2026 with no further action and died at the May 2026 sine die; the site's dead date of 3/6/2025 was premature, since the bill was alive through the 2026 session."
+  },
+  {
+    "id": "ky-2026-hb-757",
+    "verdict": "correct",
+    "true_stage": "enacted",
+    "true_date": "2026-04-14",
+    "evidence_url": "https://apps.legislature.ky.gov/record/26rs/hb757.html",
+    "note": "Line-item vetoes of 4/13/2026 overridden by both chambers 4/14/2026; Acts Ch. 161."
+  },
+  {
+    "id": "ca-2025-sb-579",
+    "verdict": "wrong",
+    "true_stage": "dead",
+    "true_date": "2026-02-02",
+    "evidence_url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB579",
+    "note": "Returned to Secretary of Senate under Joint Rule 56 on 2/2/2026, which kills a two-year bill; official status is Died."
+  },
+  {
+    "id": "pa-2025-hb-1942",
+    "verdict": "wrong",
+    "true_stage": "dead",
+    "true_date": "2026-11-30",
+    "evidence_url": "https://www.palegis.us/legislation/bills/2025/hb1942",
+    "note": "Never left House committee; the 2025-26 session expired 11/30/2026, so the bill is dead."
+  },
+  {
+    "id": "nj-2026-s-4304",
+    "verdict": "correct",
+    "true_stage": "passed_one_chamber",
+    "true_date": "2026-10-22",
+    "evidence_url": "https://www.njleg.state.nj.us/bill-search/2026/S4304",
+    "note": "Passed Senate 38-0 on 10/22/2026; reported from Assembly committee 11/16/2026, no Assembly floor vote yet."
+  },
+  {
+    "id": "nj-2026-a-5643",
+    "verdict": "correct",
+    "true_stage": "in_committee",
+    "true_date": "2026-10-19",
+    "evidence_url": "https://www.njleg.state.nj.us/bill-search/2026/A5643",
+    "note": "Introduced and referred to Assembly Science, Innovation and Technology 10/19/2026; no further action."
+  },
+  {
+    "id": "sd-2025-sb-164",
+    "verdict": "wrong",
+    "true_stage": "enacted",
+    "true_date": "2025-03-25",
+    "evidence_url": "https://sdlegislature.gov/Session/Bill/26046",
+    "note": "Stage is right but the enacted date is not: the governor signed on 3/25/2025, and 3/31/2025 is only the date the Senate journal recorded it."
+  },
+  {
+    "id": "oh-2025-hb-579",
+    "verdict": "wrong",
+    "true_stage": "in_committee",
+    "true_date": "2025-11-12",
+    "evidence_url": "https://ohiohouse.gov/legislation/136/hb579/status",
+    "note": "Referred to House Insurance Committee 11/12/2025, so it is in committee, not merely introduced."
+  },
+  {
+    "id": "mn-2025-hf-2452",
+    "verdict": "correct",
+    "true_stage": "dead",
+    "true_date": "2026-05-18",
+    "evidence_url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2452&ssn=0&y=2025",
+    "note": "Never left House committee and the 94th Legislature adjourned sine die 5/18/2026; the site's dead date of 3/20/2025 was premature."
+  },
+  {
+    "id": "tn-2025-hb-1470",
+    "verdict": "wrong",
+    "true_stage": "enacted",
+    "true_date": "2026-04-01",
+    "evidence_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB1470&GA=114",
+    "note": "Companion SB1580 was substituted, signed by the governor 4/1/2026 and became Pub. Ch. 647, so the measure is law."
+  },
+  {
+    "id": "wi-2025-ab-959",
+    "verdict": "correct",
+    "true_stage": "dead",
+    "true_date": "2026-03-23",
+    "evidence_url": "https://fastdemocracy.com/bill/wi/2025-2026/bills/WIB00015991",
+    "note": "Failed to pass pursuant to Senate Joint Resolution 1 on 3/23/2026 (official WI site unreachable; tracker copy of the official history)."
+  },
+  {
+    "id": "oh-2025-hb-96",
+    "verdict": "correct",
+    "true_stage": "enacted",
+    "true_date": "2025-06-30",
+    "evidence_url": "https://ohiohouse.gov/legislation/136/hb96/status",
+    "note": "Signed 6/30/2025 with line-item vetoes; some items later overridden (7/21 and 10/1/2025)."
+  },
+  {
+    "id": "fl-2026s4-s-0004",
+    "verdict": "correct",
+    "true_stage": "dead",
+    "true_date": "2026-04-29",
+    "evidence_url": "https://www.flsenate.gov/Session/Bill/2026D/4",
+    "note": "SB 4-D passed the Senate 4/28/2026 and died in a House subcommittee 4/29/2026 when Special Session D ended."
+  },
+  {
+    "id": "tn-2025-hb-1455",
+    "verdict": "wrong",
+    "true_stage": "enacted",
+    "true_date": "2026-05-22",
+    "evidence_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB1455&GA=114",
+    "note": "Companion SB1493 was substituted, signed by the governor 5/22/2026 and became Pub. Ch. 1066, so the measure is law."
+  },
+  {
+    "id": "ca-2025-sb-102",
+    "verdict": "wrong",
+    "true_stage": "dead",
+    "true_date": "2026-11-30",
+    "evidence_url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB102",
+    "note": "Passed Senate 3/20/2025 and stayed in Assembly Budget Committee; the 2025-26 session adjourned sine die 11/30/2026, so the bill is dead."
+  },
+  {
+    "id": "oh-2025-hb-1032",
+    "verdict": "wrong",
+    "true_stage": "in_committee",
+    "true_date": "2026-11-10",
+    "evidence_url": "https://ohiohouse.gov/legislation/136/hb1032/status",
+    "note": "Referred to House Technology and Innovation Committee 11/10/2026, so it is in committee, not merely introduced."
+  },
+  {
+    "id": "tx-2025-hb-3950",
+    "verdict": "correct",
+    "true_stage": "dead",
+    "true_date": "2025-06-02",
+    "evidence_url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB3950",
+    "note": "Never left House committee; the 89th regular session adjourned sine die 6/2/2025."
+  },
+  {
+    "id": "wi-2025-ab-456",
+    "verdict": "correct",
+    "true_stage": "enacted",
+    "true_date": "2025-12-09",
+    "evidence_url": "https://legiscan.com/WI/bill/AB456/2025",
+    "note": "Approved by the governor 12/9/2025 as 2025 Wisconsin Act 69, published 12/10/2025; the site date is one day late."
+  },
+  {
+    "id": "ok-2026-sb-1734",
+    "verdict": "correct",
+    "true_stage": "enacted",
+    "true_date": "2026-05-12",
+    "evidence_url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB1734&Session=2600",
+    "note": "Approved by the governor 5/12/2026; the site date of 5/13 is the journal date, one day late."
+  },
+  {
+    "id": "fl-2025-h-0491",
+    "verdict": "correct",
+    "true_stage": "dead",
+    "true_date": "2025-06-16",
+    "evidence_url": "https://www.flsenate.gov/Session/Bill/2025/491",
+    "note": "Passed House 4/24/2025; died in Senate Rules 6/16/2025."
+  },
+  {
+    "id": "nc-2025-s-738",
+    "verdict": "correct",
+    "true_stage": "in_committee",
+    "true_date": "2025-03-26",
+    "evidence_url": "https://www.ncleg.gov/BillLookUp/2025/S738",
+    "note": "Re-referred to Senate Appropriations/Base Budget 3/26/2025; the 2025-26 session has not adjourned sine die (both chambers convene 12/10/2026)."
+  },
+  {
+    "id": "wi-2025-ab-415",
+    "verdict": "correct",
+    "true_stage": "vetoed",
+    "true_date": "2026-03-20",
+    "evidence_url": "https://legiscan.com/WI/bill/AB415/2025",
+    "note": "Vetoed 3/20/2026; the override attempt failed 5/13/2026."
+  },
+  {
+    "id": "tn-2025-sb-1431",
+    "verdict": "wrong",
+    "true_stage": "enacted",
+    "true_date": "2025-05-21",
+    "evidence_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB1431&GA=114",
+    "note": "Companion HB1409 was substituted, signed by the governor 5/21/2025 and became Pub. Ch. 530, so the appropriations act is law."
+  },
+  {
+    "id": "mo-2026-hb-2011",
+    "verdict": "wrong",
+    "true_stage": "enacted",
+    "true_date": "2026-06-30",
+    "evidence_url": "https://house.mo.gov/Bill.aspx?bill=HB2011&year=2026&code=R",
+    "note": "Governor acted 6/30/2026 with a partial (line-item) veto and the bill went to the Secretary of State, so it became law."
+  },
+  {
+    "id": "ny-2025-a-11048",
+    "verdict": "wrong",
+    "true_stage": "in_committee",
+    "true_date": "2026-04-24",
+    "evidence_url": "https://www.assembly.state.ny.us/leg/?default_fld=&leg_video=&bn=A11048&term=2025&Actions=Y",
+    "note": "Official record shows it still referred to Assembly Insurance; the 2025-26 term does not expire until 12/31/2026, so dead is premature (it will be right on 1/1/2027)."
+  },
+  {
+    "id": "va-2026-sb-269",
+    "verdict": "correct",
+    "true_stage": "dead",
+    "true_date": "2026-11-17",
+    "evidence_url": "https://lis.virginia.gov/bill-details/20261/SB269",
+    "note": "Continued to 2027 on 3/2/2026 (still alive then), but left in House Communications, Technology and Innovation on 11/17/2026, which killed it; the site's dead date of 3/2/2026 is wrong."
+  },
+  {
+    "id": "ca-2025-sb-384",
+    "verdict": "wrong",
+    "true_stage": "dead",
+    "true_date": "2026-11-30",
+    "evidence_url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB384",
+    "note": "Held in Assembly Appropriations since 8/29/2025; the 2025-26 session adjourned sine die 11/30/2026, so the bill is dead."
+  },
+  {
+    "id": "oh-2025-sb-393",
+    "verdict": "correct",
+    "true_stage": "passed_one_chamber",
+    "true_date": "2026-05-20",
+    "evidence_url": "https://ohiohouse.gov/legislation/136/sb393/status",
+    "note": "Passed Senate 5/20/2026; referred to House Judiciary 5/27/2026 with no further action."
+  },
+  {
+    "id": "il-2025-sb-3027",
+    "verdict": "wrong",
+    "true_stage": "in_committee",
+    "true_date": "2026-05-22",
+    "evidence_url": "https://legiscan.com/IL/bill/SB3027/2025",
+    "note": "Re-referral to Assignments under Rule 3-9(a) is a missed deadline, not a defeat, and the 104th General Assembly runs until January 2027, so dead is premature (official ILGA site unreachable; LegiScan used)."
+  },
+  {
+    "id": "ca-2025-sb-951",
+    "verdict": "correct",
+    "true_stage": "enacted",
+    "true_date": "2026-09-30",
+    "evidence_url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB951",
+    "note": "Approved by the governor and chaptered 9/30/2026 (Chapter 860, Statutes of 2026)."
+  },
+  {
+    "id": "or-2025-hb-3936",
+    "verdict": "correct",
+    "true_stage": "enacted",
+    "true_date": "2025-06-24",
+    "evidence_url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3936",
+    "note": "Governor signed 6/24/2025; Chapter 396 (2025 Laws)."
+  },
+  {
+    "id": "mo-2026-sb-999",
+    "verdict": "correct",
+    "true_stage": "enacted",
+    "true_date": "2026-07-13",
+    "evidence_url": "https://house.mo.gov/Bill.aspx?bill=SB999&year=2026&code=R",
+    "note": "Approved by the governor 7/13/2026."
+  },
+  {
+    "id": "md-2026-hb-895",
+    "verdict": "correct",
+    "true_stage": "enacted",
+    "true_date": "2026-04-28",
+    "evidence_url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0895?ys=2026RS",
+    "note": "Approved by the governor 4/28/2026, Chapter 154."
+  },
+  {
+    "id": "ca-2027-sb-6",
+    "verdict": "correct",
+    "true_stage": "introduced",
+    "true_date": "2026-12-07",
+    "evidence_url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202720280SB6",
+    "note": "Introduced 12/7/2026 and sent to Rules for assignment; from printer 12/8/2026, no policy committee referral yet."
+  },
+  {
+    "id": "ca-2025-sb-1119",
+    "verdict": "correct",
+    "true_stage": "enacted",
+    "true_date": "2026-09-10",
+    "evidence_url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB1119",
+    "note": "Approved by the governor and chaptered 9/10/2026 (Chapter 190, Statutes of 2026)."
+  },
+  {
+    "id": "tn-2025-hb-2631",
+    "verdict": "wrong",
+    "true_stage": "enacted",
+    "true_date": "2026-05-22",
+    "evidence_url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB2631&GA=114",
+    "note": "Companion SB2690 was substituted, signed by the governor 5/22/2026 and became Pub. Ch. 1142, so the appropriations act is law."
+  },
+  {
+    "id": "ma-2025-h-5093",
+    "verdict": "correct",
+    "true_stage": "passed_one_chamber",
+    "true_date": "2026-02-11",
+    "evidence_url": "https://malegislature.gov/Bills/194/H5093",
+    "note": "Passed House 154-3 on 2/11/2026; in Senate Ways and Means since 2/12/2026, and the 194th General Court runs to January 2027."
+  }
+]

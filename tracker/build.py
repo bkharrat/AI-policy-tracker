@@ -22,7 +22,7 @@ from jsonschema import Draft202012Validator
 from . import topics as topic_rules
 from .classify import classify
 from .classify import rules_version
-from .stage import RANK, confirm_enacted, guard_regression, legiscan_stage
+from .stage import RANK, confirm_enacted, guard_regression, legiscan_stage, superseded_note
 
 ROOT = Path(__file__).resolve().parent.parent
 LS_BILLS = ROOT / "raw" / "legiscan" / "bills"
@@ -107,6 +107,7 @@ def _bipartisan(sponsors: list[dict]) -> float | None:
     return round(min(d, r) / (d + r), 3)
 
 
+DISAGREEMENTS: list[dict] = []
 # Official action wording that records a bill becoming law.
 LAW_ACTION = re.compile(
     r"signed|chapter(ed)?\b|approved by (the )?gov|became (a )?law|public (act|law|chapter)|\bact (no|number)|acts of assembly|"
@@ -139,6 +140,58 @@ def os_confirmation(bill: dict, os_idx: dict, enacted_on: str | None) -> bool | 
     return None
 
 
+def fold_companions(loaded: dict, skip: set, aliases: dict) -> None:
+    """A bill replaced by its companion (New York "substituted by", Tennessee "Comp. became Pub. Ch.", Florida
+    "laid on table, companion passed") is the same measure under another number. When the companion is
+    tracked too, the replaced bill is folded into it, so a law is counted once."""
+    def key(bill):
+        return (bill["state"], (bill.get("session") or {}).get("session_id"))
+
+    by_number, by_title = {}, {}
+    for bid, (bill, rid) in loaded.items():
+        if bid not in skip:
+            by_number[key(bill) + (match_key(bill["bill_number"]),)] = bid
+            by_title.setdefault(key(bill) + ((bill.get("title") or "").strip().lower(),), []).append(bid)
+    for bid, (bill, rid) in loaded.items():
+        if bid in skip:
+            continue
+        hist = sorted(bill.get("history") or [], key=lambda h: h.get("date") or "")
+        action = hist[-1].get("action", "") if hist else ""
+        if not superseded_note(action):
+            continue
+        target = None
+        for sa in bill.get("sasts") or []:  # LegiScan's "same as" links
+            if str(sa.get("sast_bill_id")) in loaded and str(sa.get("sast_bill_id")) not in skip:
+                target = str(sa["sast_bill_id"])
+                break
+        if not target:  # the companion's number, when the action names it ("Substituted by S 6453", "see CS/HB 1161")
+            for m in COMPANION_NUMBER.finditer(action):
+                target = by_number.get(key(bill) + (match_key(m.group(1) + m.group(2)),))
+                if target:
+                    break
+        chapter = re.search(r"pub(?:lic|\.)? ?ch(?:apter|\.)? ?(\d+)", action, re.I)
+        if not target and chapter:  # Tennessee: the bill whose own record carries that public chapter number
+            want = re.compile(rf"pub(?:lic|\.)? ?ch(?:apter|\.)? ?{chapter.group(1)}\b", re.I)
+            hits = [b for b, (o, _) in loaded.items() if b != bid and b not in skip and key(o) == key(bill)
+                    and not superseded_note(_last_action(o)) and any(want.search(h.get("action") or "") for h in o.get("history") or [])]
+            target = hits[0] if len(hits) == 1 else None
+        if not target:  # otherwise the one tracked bill of the other chamber, same session, with the same title
+            same = [b for b in by_title.get(key(bill) + ((bill.get("title") or "").strip().lower(),), [])
+                    if b != bid and loaded[b][0]["bill_number"][:1] != bill["bill_number"][:1]]
+            target = same[0] if len(same) == 1 else None
+        if target and target != bid and loaded[target][1] != rid and not superseded_note(_last_action(loaded[target][0])):
+            aliases[rid] = loaded[target][1]
+            skip.add(bid)
+
+
+def _last_action(bill: dict) -> str:
+    hist = sorted(bill.get("history") or [], key=lambda h: h.get("date") or "")
+    return hist[-1].get("action", "") if hist else ""
+
+
+COMPANION_NUMBER = re.compile(r"\b([HSA][BRFJ]?)\.?\s*0*(\d{1,5})[A-Z]?\b")
+
+
 def build_record(bill: dict, text: str | None, previous: dict | None, os_idx: dict, today: date) -> tuple[dict, int | str, str]:
     desc = bill.get("description") or ""
     summary = desc if desc and desc.strip().rstrip(".") != (bill.get("title") or "").strip().rstrip(".") else None
@@ -147,15 +200,15 @@ def build_record(bill: dict, text: str | None, previous: dict | None, os_idx: di
 
     st = legiscan_stage(bill, today)
     enacted_on = next((h["date"] for h in st.history if h["stage"] == "enacted"), None)
-    if st.superseded:  # a companion bill went forward instead: a recorded action, so no confirmation or hold applies
-        stage, flags = st.stage, list(st.flags)
-    else:
-        confirmed = os_confirmation(bill, os_idx, enacted_on)
-        if confirmed is False and any(LAW_ACTION.search(h.get("action") or "") for h in bill.get("history") or []):
-            confirmed = True  # the official action text itself records the signature or chapter
-        stage, flags = confirm_enacted(st.stage, confirmed, enacted_on, today)
+    # Status follows the official action record. The second source is compared, and a disagreement about
+    # an enactment is logged for review (data/state/enactment_disagreements.json) instead of holding the
+    # bill back: an audit found every such hold was the second source missing a signature, not an error.
+    stage, flags = st.stage, list(st.flags)
+    if not st.superseded:  # a companion going forward instead is a recorded action, so the guard does not apply
         stage, more = guard_regression((previous or {}).get("stage"), stage)
-        flags += more + st.flags
+        flags += more
+    if stage == "enacted" and os_confirmation(bill, os_idx, enacted_on) is False:
+        DISAGREEMENTS.append({"id": record_id(bill), "enacted_on": enacted_on, "last_action": (st.last_action or {}).get("text", "")[:120]})
 
     def role(s: dict) -> str:
         t = int(s.get("sponsor_type_id") or 0)
@@ -292,6 +345,12 @@ def main() -> None:
             if b != keep:
                 aliases[loaded[b][1]] = loaded[keep][1]
                 skip.add(b)
+    fold_companions(loaded, skip, aliases)
+    for old_id in list(aliases):  # an alias of an alias points at the final record
+        seen = {old_id}
+        while aliases[old_id] in aliases and aliases[old_id] not in seen:
+            seen.add(aliases[old_id])
+            aliases[old_id] = aliases[aliases[old_id]]
     also = {}  # kept id -> ids folded into it, so an override or review made under either id still applies
     for old_id, kept in aliases.items():
         also.setdefault(kept, []).append(old_id)
@@ -390,6 +449,7 @@ def main() -> None:
             gaps.append({"state": st_code, "identifier": ob["identifier"], "title": ob["title"][:200], "reason": d.reason})
     (STATE / "recall_gaps.json").write_text(json.dumps(gaps, indent=1, ensure_ascii=False))
 
+    (STATE / "enactment_disagreements.json").write_text(json.dumps(DISAGREEMENTS, indent=1, ensure_ascii=False))
     (DATA / "candidates.json").write_text(json.dumps(candidates, indent=0, sort_keys=True, ensure_ascii=False))
     federal = [r for r in (_load(p, None) for p in sorted(BILLS.glob("us-*.json"))) if r and r.get("tier") in (1, 2)]
     published = list(records.values()) + federal

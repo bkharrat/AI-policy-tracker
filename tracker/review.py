@@ -99,7 +99,7 @@ def apply(*patterns: str) -> None:
                     continue
                 # The title travels with the override, so it can never land on a different bill if ids shift.
                 overrides[rid] = {"tier": v["label"], "note": f"Reviewed individually: {v['why'].rstrip('.')}",
-                                  "source": "review", "title": titles.get(rid, "")[:120]}
+                                  "source": "review", "title": (titles.get(rid) or prev.get("title") or "")[:120]}
                 added[v["label"]] += 1
     path.write_text(json.dumps(dict(sorted(overrides.items())), indent=1, ensure_ascii=False) + "\n")
     print(f"overrides written: {added} (tier: count)")

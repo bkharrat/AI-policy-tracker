@@ -41,7 +41,7 @@ SEARCHES = ['"artificial intelligence"', '"machine learning"', "deepfake", '"syn
 NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 PARTY = {"D": "D", "R": "R", "I": "I", "ID": "I", "L": "Libertarian"}
 TEXT_LOGIC = "2"  # bump when bill_text() or build() changes in a way that needs every bill re-read
-TOPIC_LOGIC = "2"  # bump when topic rules change, so every bill is re-tagged
+TOPIC_LOGIC = "3"  # bump when topic rules change, so every bill is re-tagged
 URL_TYPES = {"HR": "house-bill", "S": "senate-bill", "HJRES": "house-joint-resolution", "SJRES": "senate-joint-resolution",
              "HCONRES": "house-concurrent-resolution", "SCONRES": "senate-concurrent-resolution"}
 
@@ -116,7 +116,7 @@ def rules_hash() -> str:
     """Changes whenever the terms or the classifier change (or TEXT_LOGIC is bumped), so every candidate is re-checked."""
     import hashlib
     h = hashlib.sha256((TEXT_LOGIC + TOPIC_LOGIC).encode())
-    for f in (ROOT / "terms.yaml", ROOT / "tracker" / "classify.py", ROOT / "tracker" / "terms.py", ROOT / "tracker" / "topics.py"):
+    for f in (ROOT / "terms.yaml", ROOT / "tracker" / "classify.py", ROOT / "tracker" / "terms.py", ROOT / "tracker" / "topics.py", ROOT / "tracker" / "stage.py"):
         h.update(f.read_bytes())
     return h.hexdigest()[:12]
 

@@ -54,7 +54,7 @@ const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.positio
   {bill.stage === "vetoed" && <p class="ended">Vetoed {fmtDate(hist.vetoed)}.</p>}
   {bill.stage === "dead" && (superseded
     ? <p class="ended">{superseded}.</p>
-    : <p class="ended">Died when the session ended{hist.dead ? ` (${fmtDate(hist.dead)})` : ""}.</p>)}
+    : <p class="ended">Did not become law. Its last official action was on {fmtDate(bill.dates.last_action)}.</p>)}
 
   <dl class="facts">
     <div><dt>Last official action</dt><dd>{fmtDate(bill.dates.last_action)}<br />{bill.last_action.text}</dd></div>

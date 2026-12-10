@@ -71,6 +71,15 @@ ROUTINE = re.compile(
 )
 
 
+# Routine in any document type: one device's classification, one company's settlement, a deadline change.
+ROUTINE_ANY = re.compile(
+    r"medical devices;.*classification of|analysis of proposed consent order|"
+    r"(extension|reopening) of (the )?comment period|correcti(on|ng amendment)s?$",
+    re.I,
+)
+MANUAL = OUT.parent.parent / "checks" / "manual_actions.json"  # verified presidential actions the Federal Register does not publish
+
+
 def decide(doc: dict, text: str | None = None) -> str:
     """'publish' if the title names AI or the abstract is substantially about AI (2+ mentions);
     'review' for a single abstract mention (kept off the site, listed for review); else 'drop'.
@@ -80,6 +89,8 @@ def decide(doc: dict, text: str | None = None) -> str:
     title = clean(doc.get("title"), terms)
     abstract = clean(doc.get("abstract"), terms)
     if doc.get("type") == "Notice" and ROUTINE.search(title):
+        return "drop"
+    if doc.get("type") != "Presidential Document" and ROUTINE_ANY.search(title):
         return "drop"
     if terms.core.search(title) or terms.standalone_ai.search(title):
         return "publish"
@@ -151,12 +162,31 @@ def main() -> None:
             records.append(to_record(d))
         elif verdict == "review":
             review.append(to_record(d))
+    write(records, review, overrides)
+    print(f"{len(seen)} documents matched the search; {len(records)} published, {len(review)} held for review")
+
+
+def write(records: list[dict], review: list[dict], overrides: dict) -> None:
+    """Apply reviewed corrections and hand-entered actions, then save both lists."""
+    moved = [r for r in review if (overrides.get(r["id"]) or {}).get("tier") in (1, 2)]
+    records = [r for r in records if (overrides.get(r["id"]) or {}).get("tier", 1) in (1, 2)
+               and (r.get("type") == "Presidential Document" or r.get("source") != "Federal Register" or not ROUTINE_ANY.search(r.get("title") or ""))]
+    review = [r for r in review if r not in moved]
+    have = {r["id"] for r in records}
+    records += [r for r in moved if r["id"] not in have]
+    have = {r["id"] for r in records}
+    records += [r for r in (json.loads(MANUAL.read_text()) if MANUAL.exists() else []) if r["id"] not in have]
     for rows, path in ((records, OUT), (review, REVIEW_OUT)):
         rows.sort(key=lambda r: r["published"] or "", reverse=True)
         path.parent.mkdir(exist_ok=True)
         path.write_text(json.dumps(rows, indent=1, ensure_ascii=False) + "\n")
-    print(f"{len(seen)} documents matched the search; {len(records)} published, {len(review)} held for review")
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+
+    if "--reapply" in sys.argv:  # re-apply corrections and hand-entered actions to the saved lists, no network
+        ov = OUT.parent / "overrides.json"
+        write(json.loads(OUT.read_text()), json.loads(REVIEW_OUT.read_text()), json.loads(ov.read_text()) if ov.exists() else {})
+    else:
+        main()

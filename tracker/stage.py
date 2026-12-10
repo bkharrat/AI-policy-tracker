@@ -1,8 +1,8 @@
 """Turn official action histories into one normalized stage.
 
 Rules (scope.md): status comes only from recorded actions; dead only after the
-session ends; enacted needs a second-source confirmation; stages never move
-backward without a recorded action.
+session ends or a recorded final defeat; stages never move backward without a
+recorded action.
 """
 from __future__ import annotations
 
@@ -80,7 +80,9 @@ def state_stage(actions: list[dict], session_end: date | None, today: date | Non
 
 _FED = [
     (re.compile(r"^Introduced in (House|Senate)", re.I), "introduced"),
-    (re.compile(r"^Referred to", re.I), "in_committee"),
+    # The Senate's wording is "Read twice and referred to the Committee on ..."; a committee can also
+    # report a measure it wrote itself ("Committee on Intelligence. Original measure reported to Senate").
+    (re.compile(r"^Referred to|^Sequentially referred to|\bread twice and referred to\b|\boriginal measure reported\b|^Reported by|^Ordered to be Reported", re.I), "in_committee"),
     (re.compile(r"Became (Public|Private) Law", re.I), "enacted"),
     (re.compile(r"^Vetoed by President", re.I), "vetoed"),
 ]
@@ -187,6 +189,40 @@ def legiscan_stage(bill: dict, today: date | None = None) -> StageResult:
         r.last_action = {"date": last.get("date"), "text": last.get("action", ""), "chamber": _LS_CHAMBER.get(last.get("chamber"))}
         if not r.history:
             r.history.append({"stage": "introduced", "date": hist[0].get("date")})
+    # Some states' records carry no "referred" progress event (Ohio); the action text still says so.
+    if r.stage == "introduced" and any(_REFERRED.search(h.get("action") or "") for h in hist):
+        when = next(h.get("date") for h in hist if _REFERRED.search(h.get("action") or ""))
+        r.reach("in_committee", (when or "")[:10])
+    # The enacted date is the signature date when the record has one; the progress date can be the later
+    # day a chapter number was assigned or a journal recorded it.
+    signed = [h.get("date") for h in hist if _SIGNED.search(h.get("action") or "") and h.get("date")]
+    # A line-item veto of a spending bill leaves the rest of it law.
+    partial = [h.get("date") for h in hist if _PARTIAL_VETO.search(h.get("action") or "") and h.get("date")]
+    if partial and r.stage in ("passed_both", "vetoed"):
+        r.stage = "enacted"
+        r.history = [h for h in r.history if h["stage"] not in ("vetoed", "enacted")] + [{"stage": "enacted", "date": max(partial)[:10]}]
+        r.flags.append("the governor vetoed part of this bill; the rest became law")
+    # A veto overridden later (Maryland overrides at its next session) shows only in the action text.
+    if r.stage == "vetoed":
+        veto_on = next((h["date"] for h in r.history if h["stage"] == "vetoed"), "") or ""
+        after = [h for h in hist if (h.get("date") or "") >= veto_on]
+        later = [h for h in after if _OVERRIDE_LAW.search(h.get("action") or "")]
+        votes = [h for h in after if _OVERRIDE_VOTE.search(h.get("action") or "") and not _OVERRIDE_FAILED.search(h.get("action") or "")]
+        if not later and len({h.get("chamber") for h in votes if h.get("chamber")}) >= 2:
+            later = votes  # each chamber recorded its override
+        if later:
+            r.stage = "enacted"
+            r.history.append({"stage": "enacted", "date": (later[-1].get("date") or "")[:10]})
+            r.flags.append("became law when the legislature overrode the governor's veto")
+    for h in r.history:
+        if h["stage"] == "enacted" and signed and not partial:
+            h["date"] = min(signed)[:10]
+    # A stage is never dated before the stage it follows (sources sometimes date an enrollment early).
+    floor = ""
+    for h in r.history:
+        if h.get("date") and h["date"] < floor:
+            h["date"] = floor
+        floor = max(floor, h.get("date") or "")
     note = superseded_note((r.last_action or {}).get("text", ""))
     if note:
         r.superseded = note
@@ -196,11 +232,46 @@ def legiscan_stage(bill: dict, today: date | None = None) -> StageResult:
         r.flags.insert(0, note)
         return r
     session = bill.get("session") or {}
-    if int(session.get("sine_die") or 0) == 1:
-        ended = (r.last_action or {}).get("date") or f"{session.get('year_end', today.year)}-12-31"
-        if r.stage in ("introduced", "in_committee", "passed_one_chamber"):
-            r.reach("dead", ended)
-        elif r.stage == "passed_both" and today > date.fromisoformat(ended) + AWAITING_GOVERNOR_GRACE:
-            r.reach("dead", ended)
+    last_date = (r.last_action or {}).get("date") or f"{session.get('year_end', today.year)}-12-31"
+    open_stage = r.stage in ("introduced", "in_committee", "passed_one_chamber")
+    if open_stage and _DEFEATED.search((r.last_action or {}).get("text", "")):
+        r.reach("dead", last_date)  # a recorded final defeat, whatever the session's status
+    elif session_over(session, bill.get("state"), today):
+        if open_stage:
+            r.reach("dead", last_date)
+        elif r.stage == "passed_both" and today > date.fromisoformat(last_date) + AWAITING_GOVERNOR_GRACE:
+            r.reach("dead", last_date)
             r.flags.append("no governor action recorded within 90 days of the last action")
     return r
+
+
+_REFERRED = re.compile(r"\b(re-?)?referred to\b|\bassigned to\b.{0,60}\bcommittee\b", re.I)
+_SIGNED = re.compile(r"signed by (the )?gov|approved by (the )?gov|governor (signed|approved)|^\s*signed chap", re.I)
+_PARTIAL_VETO = re.compile(r"vetoed in part|line[- ]item veto|partial(ly)? veto|approved in part|signed in part|item[- ]veto", re.I)
+_OVERRIDE_LAW = re.compile(r"veto overridden.{0,40}(chapter|became law|public act)|(gubernatorial )?veto override\W+chapter \d+|"
+                           r"became law notwithstanding|passed notwithstanding the (governor'?s )?veto.{0,40}(chapter|public act)|"
+                           r"chapter \d+.{0,30}veto overrid", re.I)
+_OVERRIDE_VOTE = re.compile(r"veto overrid|overr[io]de.{0,30}veto|notwithstanding.{0,40}(veto|objections)", re.I)
+_OVERRIDE_FAILED = re.compile(r"fail|sustain|lost|not overrid|refus|motion to|postpone|laid on|tabled", re.I)
+# Final actions that end a bill before its session does.
+_DEFEATED = re.compile(
+    r"joint rule 56|^\s*died\b|indefinitely postponed|postponed? indefinitely|failed to pass|failed passage|"
+    r"^\s*left in (committee|\w+ committee|[a-z ,&]+)$|stricken from (the )?(calendar|docket)|withdrawn by (the )?(sponsor|author|patron)",
+    re.I)
+# Legislatures that sit all year: their bills stay alive until the term ends, even after the main session's
+# adjournment, and their terms end on fixed dates. (years after the session's last year, month, day)
+YEAR_ROUND_END = {"CA": (0, 11, 30), "PA": (0, 11, 30), "NY": (0, 12, 31), "OH": (0, 12, 31), "MI": (0, 12, 31),
+                  "IL": (1, 1, 13), "MA": (1, 1, 5), "WI": (1, 1, 4), "NJ": (1, 1, 12), "DE": (0, 11, 30)}
+
+
+def session_over(session: dict, state: str | None, today: date) -> bool:
+    """Whether bills still pending in this session are dead. For year-round legislatures that is the fixed
+    end of the term; elsewhere it is the source's sine die flag, or February after the session's last year."""
+    year_end = int(session.get("year_end") or 0)
+    special = int(session.get("special") or 0) or "special" in (session.get("session_name") or "").lower()
+    if state in YEAR_ROUND_END and not special and year_end:
+        plus, month, day = YEAR_ROUND_END[state]
+        return today > date(year_end + plus, month, day)
+    if int(session.get("sine_die") or 0) == 1:
+        return True
+    return bool(year_end) and today > date(year_end + 1, 2, 1)
