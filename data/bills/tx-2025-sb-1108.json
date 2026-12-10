@@ -13,11 +13,9 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "defines an AI term inside a broader bill",
- "topics": [
-  "sexual-deepfakes"
- ],
+ "tier": 0,
+ "inclusion_reason": "no core AI terms (weak terms only, or none)",
+ "topics": [],
  "topics_overridden": false,
  "stage": "dead",
  "cleared_committee": false,
@@ -65,14 +63,16 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01108I.htm",
- "has_text": true,
- "flags": [],
+ "has_text": false,
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/TX/bill/SB1108/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-09T23:34:13Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-09T23:34:13Z"
 }

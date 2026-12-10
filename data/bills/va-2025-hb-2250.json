@@ -14,12 +14,8 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
- "topics": [
-  "employment",
-  "disclosure-labeling",
-  "task-forces-studies"
- ],
+ "inclusion_reason": "AI term in title; no text available yet",
+ "topics": [],
  "topics_overridden": false,
  "stage": "dead",
  "cleared_committee": false,
@@ -89,14 +85,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://lis.virginia.gov/bill-details/20251/HB2250/text/HB2250",
- "has_text": true,
+ "has_text": false,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/VA/bill/HB2250/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-09T23:34:13Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-09T23:34:13Z"
 }

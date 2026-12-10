@@ -13,8 +13,8 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 1,
- "inclusion_reason": "deepfake or manipulated-media term in title, AI named in the text",
+ "tier": 0,
+ "inclusion_reason": "no core AI terms (weak terms only, or none)",
  "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
@@ -135,16 +135,17 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2025#94CHP",
- "has_text": true,
+ "has_text": false,
  "flags": [
-  "enacted on one source only; second source never carried the bill"
+  "enacted on one source only; second source never carried the bill",
+  "AI provisions removed in a later version"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/AB2025/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-09T23:34:13Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-09T23:34:13Z"
 }

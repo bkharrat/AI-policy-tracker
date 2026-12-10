@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title, confirmed by the text",
+ "inclusion_reason": "AI term in title; no text available yet",
  "topics": [],
  "topics_overridden": false,
  "stage": "passed_one_chamber",
@@ -118,14 +118,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB69#95AMD",
- "has_text": true,
+ "has_text": false,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/SB69/2025",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-09T23:34:13Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-09T23:34:13Z"
 }

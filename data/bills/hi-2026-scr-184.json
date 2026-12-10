@@ -19,7 +19,7 @@
   "consequential-decisions"
  ],
  "topics_overridden": false,
- "stage": "passed_both",
+ "stage": "enacted",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -42,7 +42,7 @@
  "dates": {
   "introduced": "2026-03-16",
   "last_action": "2026-05-12",
-  "enacted": null,
+  "enacted": "2026-04-27",
   "effective": null,
   "session_ends": null
  },
@@ -85,22 +85,22 @@
   "days_since_action": 211,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.4
+  "momentum": 0.5
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SCR184_.HTM",
- "has_text": true,
+ "has_text": false,
  "flags": [
-  "enactment pending second-source confirmation"
+  "enacted on one source only; second source never carried the bill"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/HI/bill/SCR184/2026",
-   "retrieved_at": "2026-12-09T21:05:04Z"
+   "retrieved_at": "2026-12-09T23:34:13Z"
   }
  ],
- "updated_at": "2026-12-09T21:05:04Z"
+ "updated_at": "2026-12-09T23:34:13Z"
 }
