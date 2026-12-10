@@ -1,0 +1,80 @@
+{
+ "id": "us-119-s-5150",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 5150",
+ "title": "SAFE Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Requires FMCSA to build an automated decision-support tool for carrier vetting, with human final decisions, notice of flagged factors and appeals",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-07-28"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-07-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-07-28",
+  "last_action": "2026-07-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Young, Todd [R-IN]",
+   "party": "R",
+   "role": "primary",
+   "district": "IN"
+  },
+  {
+   "name": "Sen. Kim, Andy [D-NJ]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NJ"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 135,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.125
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5150/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5150",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

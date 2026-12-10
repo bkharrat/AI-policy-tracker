@@ -1,0 +1,92 @@
+{
+ "id": "us-119-s-3540",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 3540",
+ "title": "LISTOS Act of 2025",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Multilingual content moderation bill requires reports on algorithmic and automated moderation and an advisory group on language technologies including LLMs",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-12-17"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-12-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-17",
+  "last_action": "2025-12-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Luján, Ben Ray [D-NM]",
+   "party": "D",
+   "role": "primary",
+   "district": "NM"
+  },
+  {
+   "name": "Sen. Wyden, Ron [D-OR]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "OR"
+  },
+  {
+   "name": "Sen. Padilla, Alex [D-CA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "CA"
+  },
+  {
+   "name": "Sen. Hirono, Mazie K. [D-HI]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HI"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 358,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3540/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3540",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

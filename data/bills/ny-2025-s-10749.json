@@ -1,0 +1,74 @@
+{
+ "id": "ny-2025-s-10749",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S10749",
+ "title": "Establishes standards for certain automated customer service systems based upon a covered business' size; defines covered business.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Regulates AI and chatbot customer service systems: non-human disclosure, human access, and liability for bot statements including hallucinations",
+ "topics": [
+  "chatbots-minors"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-11-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-11-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-11-23",
+  "last_action": "2026-11-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "REFERRED TO RULES",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "James Sanders",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-010"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 17,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.191
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S10749&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S10749",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S10749/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

@@ -1,7 +1,14 @@
 {
  "laws_checked": 252,
- "on_site_with_right_status": 243,
- "wrong_status": [],
+ "on_site_with_right_status": 242,
+ "wrong_status": [
+  {
+   "law": "MD SB 655 (2025)",
+   "site": "enacted",
+   "reference": "vetoed",
+   "id": "md-2025-sb-655"
+  }
+ ],
  "missing": [
   {
    "law": "AK HB 239 (2026)",

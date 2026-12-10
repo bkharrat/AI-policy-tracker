@@ -1,0 +1,94 @@
+{
+ "id": "ca-2025-ab-169",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB169",
+ "title": "Transportation budget trailer bill.",
+ "summary": {
+  "text": "An act to amend Sections 14017 and 54237.7 of the Government Code, to amend Sections 99268.9, 99314.6, 187034, and 187038 of, and to add Sections 187035 and 187037 to, the Public Utilities Code, and to amend Sections 1653.5, 1656, 1801.2, 4450, 12814, 13020, 21655.10, and 22511.55 of, to add Sections 247 and 1808.3 to, and to repeal Section 9270 of, the Vehicle Code, relating to transportation, and making an appropriation therefor, to take effect immediately, bill related to the budget.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Amended trailer bill adds a new Olympic-route automated enforcement program in VC 21655.10 that bars using facial recognition with the cameras or records",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-08-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-08",
+  "last_action": "2026-08-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Ordered to inactive file at the request of Senator Laird.",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2025-03-20",
+   "chamber": "lower",
+   "motion": "AB 169 Gabriel Assembly Third Reading",
+   "yes": 53,
+   "no": 17,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB169"
+  },
+  {
+   "date": "2026-06-29",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 13,
+   "no": 5,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB169"
+  }
+ ],
+ "signals": {
+  "days_since_action": 126,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB169#98AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB169/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

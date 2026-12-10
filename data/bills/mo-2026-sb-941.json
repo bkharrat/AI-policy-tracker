@@ -1,0 +1,78 @@
+{
+ "id": "mo-2026-sb-941",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB941",
+ "title": "Modifies provisions relating to gaming",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Gaming bill bars video lottery surveillance footage from using facial recognition technology",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-08"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-01",
+  "last_action": "2026-02-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Re-referred S Select Committee on Gaming Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Justin Brown",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-016"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 290,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.senate.mo.gov/26info/pdf-bill/intro/SB941.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/SB941/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

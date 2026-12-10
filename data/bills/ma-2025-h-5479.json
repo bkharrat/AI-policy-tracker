@@ -1,0 +1,64 @@
+{
+ "id": "ma-2025-h-5479",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "H5479",
+ "title": "Amendment H.5479",
+ "summary": {
+  "text": "Text of House amendments to the Senate Bill establishing the Massachusetts data privacy act (being the text of House document numbered 5472, published as amended). June 4, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Data privacy act text includes a facial recognition carve-out for ticketed-event entry with consent, use, de-identification and no-sale limits (narrow)",
+ "topics": [
+  "consequential-decisions",
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-06-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-06-04",
+  "last_action": "2026-06-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "See S2619",
+  "chamber": "lower"
+ },
+ "sponsors": [],
+ "votes": [],
+ "signals": {
+  "days_since_action": 188,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/H5479.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/H5479/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

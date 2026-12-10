@@ -1,0 +1,173 @@
+{
+ "id": "nj-2026-a-3064",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A3064",
+ "title": "Requires social media platforms to cooperate with nonprofit organization initiatives to remove nonconsensual intimate images or videos.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: NCII removal bill requires platforms to remove intimate deceptive audio or visual media (deepfakes) of non-consenting people",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-05-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Received in the Senate, Referred to Senate Economic Growth Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Christopher Tully",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Shanique Speight",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-029"
+  },
+  {
+   "name": "Clinton Calabrese",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036"
+  },
+  {
+   "name": "Sterley Stanley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Luanne Peterpaul",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
+  },
+  {
+   "name": "Dan Hutchison",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Rosy Bagolie",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Mitchelle Drulis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Cody Miller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-004"
+  },
+  {
+   "name": "Carmen Morales",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Katie Brennan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Roy Freiman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "William Sampson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Balvir Singh",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-19",
+   "chamber": "lower",
+   "motion": "Assembly Science, Innovation and Technology Committee: Reported Favorably",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3064"
+  },
+  {
+   "date": "2026-05-18",
+   "chamber": "lower",
+   "motion": "Assembly Floor: Third Reading - Final Passage",
+   "yes": 77,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3064"
+  }
+ ],
+ "signals": {
+  "days_since_action": 206,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A3500/3064_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A3064/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

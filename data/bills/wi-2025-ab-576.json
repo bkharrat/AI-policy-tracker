@@ -1,0 +1,116 @@
+{
+ "id": "wi-2025-ab-576",
+ "jurisdiction": {
+  "code": "WI",
+  "name": "Wisconsin",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB576",
+ "title": "Limiting the use of automatic registration plate readers, requiring a search warrant for data from an automatic registration plate reader or security camera, and providing a penalty.",
+ "summary": {
+  "text": "An Act to create 86.107 and 968.376 of the statutes; Relating to: limiting the use of automatic registration plate readers, requiring a search warrant for data from an automatic registration plate reader or security camera, and providing a penalty.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: License plate reader warrant bill bars using facial recognition software on data returned under a warrant",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-10-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-10-24"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-10-24",
+  "last_action": "2026-03-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Failed to pass pursuant to Senate Joint Resolution 1",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Ryan Clancy",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-019"
+  },
+  {
+   "name": "Angelina Cruz",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-062"
+  },
+  {
+   "name": "Francesca Hong",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-076"
+  },
+  {
+   "name": "Darrin Madison",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-010"
+  },
+  {
+   "name": "Christian Phelps",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-093"
+  },
+  {
+   "name": "Angelito Tenorio",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-014"
+  },
+  {
+   "name": "Sylvia Ortiz-Velez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-008"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 262,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/AB576.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-23"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WI/bill/AB576/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

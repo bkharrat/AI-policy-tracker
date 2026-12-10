@@ -1,0 +1,78 @@
+{
+ "id": "us-119-hr-67",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 67",
+ "title": "Modernizing Retrospective Regulatory Review",
+ "summary": {
+  "text": "Modernizing Retrospective Regulatory Review Act   This bill requires the Office of Information and Regulatory Affairs (OIRA) to issue guidance for using technology to retrospectively review existing federal regulations and, in consultation with relevant agencies, report on the progress of the federal government in making agency regulations available in a machine-readable format.  Specifically, the OIRA report must (1) assess whether regulations of agencies have been made available to the public in a machine-readable format, and (2) provide information about the recognition by the Administrative Committee of the Federal Register of the Electronic Code of Federal Regulations (eCFR) as an official legal edition of the Code of Federal Regulations. Currently, the content of the eCFR is authoritative but unofficial.  Additionally, not later than 18 months after the enactment of this bill, the OIRA must issue guidance about how a federal agency can use technology to retrospectively review the agency's existing regulations. Each agency must plan and implement a strategy to comply with the OIRA's guidance for the retrospective review.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/67/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Directs OMB to issue guidance on how agencies can procure and use algorithmic tools and AI to conduct retrospective regulatory reviews",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-01-03"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-01-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-03",
+  "last_action": "2025-05-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Ordered to be Reported by the Yeas and Nays: 24 - 18.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Biggs, Andy [R-AZ-5]",
+   "party": "R",
+   "role": "primary",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Crane, Elijah [R-AZ-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 568,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/67/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/67",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

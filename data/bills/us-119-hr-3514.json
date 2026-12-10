@@ -1,0 +1,1578 @@
+{
+ "id": "us-119-hr-3514",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 3514",
+ "title": "Improving Seniors’ Timely Access to Care Act of 2026",
+ "summary": {
+  "text": "Improving Seniors' Timely Access to Care Act of   2025   This bill establishes several requirements and standards relating to prior authorization processes under Medicare Advantage (MA) plans.  Specifically, MA plans must (1) establish an electronic prior authorization program that meets specified standards; (2) annually submit to the CMS for publication specified prior authorization information, including the percentage of requests approved and the average response time; and (3) meet other standards, as set by the Centers for Medicare & Medicaid Services (CMS), relating to the quality and timeliness of prior authorization determinations.  The CMS and the Office of the National Coordinator for Health Information Technology must publish on the CMS' website a report that analyzes the information received from MA plans, the feasibility of implementing real-time decision making with respect to prior authorization requests, and the impact of decisions that are made using artificial intelligence on patient access.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/3514/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Medicare Advantage plans must report prior authorization requests decided using AI or machine learning, as with us-119-hr-9754 and us-119-hr-10024",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-05-20"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-05-20"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-12-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-20",
+  "last_action": "2026-12-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Kelly, Mike [R-PA-16]",
+   "party": "R",
+   "role": "primary",
+   "district": "16"
+  },
+  {
+   "name": "Rep. DelBene, Suzan K. [D-WA-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Joyce, John [R-PA-13]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Bera, Ami [D-CA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Van Duyne, Beth [R-TX-24]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "24"
+  },
+  {
+   "name": "Rep. Chu, Judy [D-CA-28]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "28"
+  },
+  {
+   "name": "Rep. Crenshaw, Dan [R-TX-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Clarke, Yvette D. [D-NY-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Murphy, Gregory F. [R-NC-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Moore, Gwen [D-WI-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Balderson, Troy [R-OH-12]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Schrier, Kim [D-WA-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Yakym, Rudy [R-IN-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Sewell, Terri A. [D-AL-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Harshbarger, Diana [R-TN-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Larson, John B. [D-CT-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Carey, Mike [R-OH-15]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Evans, Dwight [D-PA-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Malliotakis, Nicole [R-NY-11]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Beyer, Donald S. [D-VA-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Tenney, Claudia [R-NY-24]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "24"
+  },
+  {
+   "name": "Rep. Tokuda, Jill N. [D-HI-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Miller, Carol D. [R-WV-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Stevens, Haley M. [D-MI-11]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Costa, Jim [D-CA-21]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "21"
+  },
+  {
+   "name": "Rep. Smucker, Lloyd [R-PA-11]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Pressley, Ayanna [D-MA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. LaHood, Darin [R-IL-16]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "16"
+  },
+  {
+   "name": "Rep. Davis, Donald G. [D-NC-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Meuser, Daniel [R-PA-9]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Pocan, Mark [D-WI-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Salazar, Maria Elvira [R-FL-27]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "27"
+  },
+  {
+   "name": "Rep. Fields, Cleo [D-LA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Bacon, Don [R-NE-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Foster, Bill [D-IL-11]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Mann, Tracey [R-KS-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Brownley, Julia [D-CA-26]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "26"
+  },
+  {
+   "name": "Rep. Ciscomani, Juan [R-AZ-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Conaway, Herbert C. [D-NJ-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Finstad, Brad [R-MN-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Bonamici, Suzanne [D-OR-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Shreve, Jefferson [R-IN-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Del. Norton, Eleanor Holmes [D-DC-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DC"
+  },
+  {
+   "name": "Rep. Kiggans, Jennifer A. [R-VA-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Deluzio, Christopher R. [D-PA-17]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Thompson, Glenn [R-PA-15]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Mrvan, Frank J. [D-IN-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Moulton, Seth [D-MA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Case, Ed [D-HI-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. McBride, Sarah [D-DE-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DE"
+  },
+  {
+   "name": "Rep. Ross, Deborah K. [D-NC-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Budzinski, Nikki [D-IL-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Quigley, Mike [D-IL-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Sorensen, Eric [D-IL-17]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. McGarvey, Morgan [D-KY-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Davids, Sharice [D-KS-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Brown, Shontel M. [D-OH-11]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Crow, Jason [D-CO-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Torres, Ritchie [D-NY-15]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Wasserman Schultz, Debbie [D-FL-25]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "25"
+  },
+  {
+   "name": "Rep. Stanton, Greg [D-AZ-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Levin, Mike [D-CA-49]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "49"
+  },
+  {
+   "name": "Rep. Keating, William R. [D-MA-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Johnson, Julie [D-TX-32]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "32"
+  },
+  {
+   "name": "Rep. Gonzalez, Vicente [D-TX-34]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "34"
+  },
+  {
+   "name": "Rep. Goodlander, Maggie [D-NH-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Craig, Angie [D-MN-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Goldman, Daniel S. [D-NY-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Barragán, Nanette Diaz [D-CA-44]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "44"
+  },
+  {
+   "name": "Rep. Balint, Becca [D-VT-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "VT"
+  },
+  {
+   "name": "Rep. Ryan, Patrick [D-NY-18]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "18"
+  },
+  {
+   "name": "Rep. Houlahan, Chrissy [D-PA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Miller-Meeks, Mariannette [R-IA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Peters, Scott H. [D-CA-50]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "50"
+  },
+  {
+   "name": "Rep. Kim, Young [R-CA-40]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "40"
+  },
+  {
+   "name": "Rep. Panetta, Jimmy [D-CA-19]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "19"
+  },
+  {
+   "name": "Rep. Nadler, Jerrold [D-NY-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Feenstra, Randy [R-IA-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Perez, Marie Gluesenkamp [D-WA-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Moore, Blake D. [R-UT-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Matsui, Doris O. [D-CA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Steube, W. Gregory [R-FL-17]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Harder, Josh [D-CA-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Arrington, Jodey C. [R-TX-19]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "19"
+  },
+  {
+   "name": "Rep. McClellan, Jennifer L. [D-VA-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Lieu, Ted [D-CA-36]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "36"
+  },
+  {
+   "name": "Rep. Auchincloss, Jake [D-MA-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Cohen, Steve [D-TN-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Lynch, Stephen F. [D-MA-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Smith, Adam [D-WA-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Krishnamoorthi, Raja [D-IL-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Mannion, John W. [D-NY-22]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "22"
+  },
+  {
+   "name": "Rep. Carbajal, Salud O. [D-CA-24]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "24"
+  },
+  {
+   "name": "Rep. Amo, Gabe [D-RI-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Moolenaar, John R. [R-MI-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Onder, Robert F. [R-MO-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. McClain Delaney, April [D-MD-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Sánchez, Linda T. [D-CA-38]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "38"
+  },
+  {
+   "name": "Rep. Wittman, Robert J. [R-VA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Castor, Kathy [D-FL-14]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. Flood, Mike [R-NE-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Grothman, Glenn [R-WI-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Bost, Mike [R-IL-12]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Scott, David [D-GA-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Gomez, Jimmy [D-CA-34]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "34"
+  },
+  {
+   "name": "Rep. Rutherford, John H. [R-FL-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Smith, Adrian [R-NE-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Aderholt, Robert B. [R-AL-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Strickland, Marilyn [D-WA-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. McCollum, Betty [D-MN-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Vasquez, Gabe [D-NM-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Meng, Grace [D-NY-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Rouzer, David [R-NC-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Aguilar, Pete [D-CA-33]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "33"
+  },
+  {
+   "name": "Rep. Thanedar, Shri [D-MI-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Thompson, Bennie G. [D-MS-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Fischbach, Michelle [R-MN-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Dingell, Debbie [D-MI-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Vindman, Eugene Simon [D-VA-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Baumgartner, Michael [R-WA-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Stansbury, Melanie A. [D-NM-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Himes, James A. [D-CT-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Subramanyam, Suhas [D-VA-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Kennedy, Mike [R-UT-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Kelly, Robin L. [D-IL-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Pappas, Chris [D-NH-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Dexter, Maxine [D-OR-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Gottheimer, Josh [D-NJ-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Boyle, Brendan F. [D-PA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Frankel, Lois [D-FL-22]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "22"
+  },
+  {
+   "name": "Rep. Randall, Emily [D-WA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Messmer, Mark B. [R-IN-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Castro, Joaquin [D-TX-20]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "20"
+  },
+  {
+   "name": "Rep. Correa, J. Luis [D-CA-46]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "46"
+  },
+  {
+   "name": "Rep. Norcross, Donald [D-NJ-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Veasey, Marc A. [D-TX-33]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "33"
+  },
+  {
+   "name": "Rep. Adams, Alma S. [D-NC-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Hayes, Jahana [D-CT-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Carter, Earl L. \"Buddy\" [R-GA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Pou, Nellie [D-NJ-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Pfluger, August [R-TX-11]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Schneider, Bradley Scott [D-IL-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Scanlon, Mary Gay [D-PA-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Bilirakis, Gus M. [R-FL-12]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Gillen, Laura [D-NY-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Cole, Tom [R-OK-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Foushee, Valerie P. [D-NC-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Fleischmann, Charles J. \"Chuck\" [R-TN-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Morelle, Joseph D. [D-NY-25]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "25"
+  },
+  {
+   "name": "Rep. Courtney, Joe [D-CT-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Miller, Max L. [R-OH-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Latimer, George [D-NY-16]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "16"
+  },
+  {
+   "name": "Rep. Ruiz, Raul [D-CA-25]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "25"
+  },
+  {
+   "name": "Rep. Cherfilus-McCormick, Sheila [D-FL-20]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "20"
+  },
+  {
+   "name": "Rep. Landsman, Greg [D-OH-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Beatty, Joyce [D-OH-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Newhouse, Dan [R-WA-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Allen, Rick W. [R-GA-12]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Jackson, Jonathan L. [D-IL-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Goldman, Craig A. [R-TX-12]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Suozzi, Thomas R. [D-NY-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Dunn, Neal P. [R-FL-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Obernolte, Jay [R-CA-23]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "23"
+  },
+  {
+   "name": "Rep. Mullin, Kevin [D-CA-15]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Soto, Darren [D-FL-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Dean, Madeleine [D-PA-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Schakowsky, Janice D. [D-IL-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Mackenzie, Ryan [R-PA-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Garamendi, John [D-CA-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Van Drew, Jefferson [R-NJ-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Sherman, Brad [D-CA-32]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "32"
+  },
+  {
+   "name": "Rep. Trahan, Lori [D-MA-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Walberg, Tim [R-MI-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Lawler, Michael [R-NY-17]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Raskin, Jamie [D-MD-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Cisneros, Gilbert Ray [D-CA-31]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "31"
+  },
+  {
+   "name": "Rep. Salinas, Andrea [D-OR-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Fletcher, Lizzie [D-TX-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Latta, Robert E. [R-OH-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Thompson, Mike [D-CA-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Sykes, Emilia Strong [D-OH-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Guest, Michael [R-MS-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Frost, Maxwell [D-FL-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Bynum, Janelle S. [D-OR-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Loudermilk, Barry [R-GA-11]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Owens, Burgess [R-UT-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Moore, Tim [R-NC-14]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. Hinson, Ashley [R-IA-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. McDonald Rivet, Kristen [D-MI-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Rulli, Michael A. [R-OH-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Tlaib, Rashida [D-MI-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Joyce, David P. [R-OH-14]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. Neguse, Joe [D-CO-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Kennedy, Timothy M. [D-NY-26]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "26"
+  },
+  {
+   "name": "Rep. Johnson, Dusty [R-SD-At Large]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD"
+  },
+  {
+   "name": "Rep. Sessions, Pete [R-TX-17]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Wilson, Joe [R-SC-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Morrison, Kelly [D-MN-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Zinke, Ryan K. [R-MT-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Larsen, Rick [D-WA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Magaziner, Seth [D-RI-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Lee, Laurel M. [R-FL-15]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Houchin, Erin [R-IN-9]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Omar, Ilhan [D-MN-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Ivey, Glenn [D-MD-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Carter, Troy A. [D-LA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Hoyle, Val T. [D-OR-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Horsford, Steven [D-NV-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Bresnahan, Robert P. [R-PA-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Kean, Thomas H. [R-NJ-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Escobar, Veronica [D-TX-16]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "16"
+  },
+  {
+   "name": "Rep. Womack, Steve [R-AR-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Tonko, Paul [D-NY-20]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "20"
+  },
+  {
+   "name": "Rep. Walkinshaw, James R. [D-VA-11]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Cammack, Kat [R-FL-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Smith, Christopher H. [R-NJ-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Davis, Danny K. [D-IL-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rescom. Hernández, Pablo Jose [D-PR-At Large]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "PR"
+  },
+  {
+   "name": "Rep. Harris, Andy [R-MD-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Bice, Stephanie I. [R-OK-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Harrigan, Pat [R-NC-10]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Baird, James R. [R-IN-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Schmidt, Derek [R-KS-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Scholten, Hillary J. [D-MI-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Riley, Josh [D-NY-19]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "19"
+  },
+  {
+   "name": "Rep. Barr, Andy [R-KY-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. DeSaulnier, Mark [D-CA-10]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Taylor, David J. [R-OH-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Graves, Sam [R-MO-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Pingree, Chellie [D-ME-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Nunn, Zachary [R-IA-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Jackson, Ronny [R-TX-13]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Simon, Lateefah [D-CA-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Bishop, Sanford D. [D-GA-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Mfume, Kweisi [D-MD-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Valadao, David G. [R-CA-22]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "22"
+  },
+  {
+   "name": "Rep. Titus, Dina [D-NV-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Bentz, Cliff [R-OR-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Letlow, Julia [R-LA-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Underwood, Lauren [D-IL-14]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. Van Orden, Derrick [R-WI-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Menendez, Robert [D-NJ-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. McGuire, John J. [R-VA-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. McBath, Lucy [D-GA-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Figures, Shomari [D-AL-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Estes, Ron [R-KS-4]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Cleaver, Emanuel [D-MO-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Cline, Ben [R-VA-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Rose, John W. [R-TN-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Espaillat, Adriano [D-NY-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 7,
+  "bipartisan_share": 0.382,
+  "lobbying_filings": 0,
+  "momentum": 0.588
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/3514/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3514",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "fl-2026-s-1274",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S1274",
+ "title": "Transportation",
+ "summary": {
+  "text": "Requiring the Department of Transportation to increase the minimum perception-reaction time of certain steady yellow signals by a specified amount of time; requiring certain seaports to submit an annual report describing measures taken to support the commercial space launch industry to the chair of the Space Florida board of directors beginning on a specified date; authorizing a private entity to install an automated license plate recognition system for use on certain property for a specified purpose or in connection with controlling or enforcement of access to property; providing that the use of a license plate frame or decorative border device that does not obscure the visibility of certain features is not prohibited; requiring the department to implement a Next-generation Traffic Signal Modernization Grant Program, etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Transportation bill (CS) rewrites the traffic signal grant program to fund AI- and machine learning-enabled signal detection and controllers; existing s. 339.85 has no AI",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-06",
+  "last_action": "2026-03-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Appropriations Committee on Transportation, Tourism, and Economic Development",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Nick DiCeglie",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-018"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-10",
+   "chamber": "upper",
+   "motion": "Senate Transportation",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1274/Vote/2026-02-10%201200PM~S01274%20Vote%20Record.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 272,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/1274/BillText/c1/HTML",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-13"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/S1274/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

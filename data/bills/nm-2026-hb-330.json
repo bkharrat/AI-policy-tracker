@@ -1,0 +1,78 @@
+{
+ "id": "nm-2026-hb-330",
+ "jurisdiction": {
+  "code": "NM",
+  "name": "New Mexico",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB330",
+ "title": "Ai Ethics As School Science Elective",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Requires ethics of AI to be offered as a high school computer science elective; AI is the bill's subject",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-04",
+  "last_action": "2026-02-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Action Postponed Indefinitely",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Linda Serrato",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-045"
+  },
+  {
+   "name": "Anita Gonzales",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-070"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 309,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/house/HB0330.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NM/bill/HB330/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

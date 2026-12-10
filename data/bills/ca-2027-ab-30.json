@@ -1,0 +1,74 @@
+{
+ "id": "ca-2027-ab-30",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2027-2028 Regular Session",
+ "identifier": "AB30",
+ "title": "CalCompute: University of California.",
+ "summary": {
+  "text": "An act to amend Section 11546.8 of the Government Code, relating to artificial intelligence, and declaring the urgency thereof, to take effect immediately.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: CalCompute bill lets UC build a public AI computing cluster for safe AI research, funded by a charge on large frontier AI developers",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-12-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-12-07",
+  "last_action": "2026-12-08",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "From printer. May be heard in committee January 7.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Rebecca Bauer-Kahan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-016"
+  },
+  {
+   "name": "Buffy Wicks",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-014"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 2,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.099
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": null,
+ "has_text": false,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB30/2027",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

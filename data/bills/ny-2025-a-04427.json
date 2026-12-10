@@ -1,0 +1,74 @@
+{
+ "id": "ny-2025-a-04427",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A04427",
+ "title": "Prohibits the use of external consumer data and information sources being used when determining insurance rates; provides that no insurer shall unfairly discriminate based on race, color, national or ethnic origin, religion, sex, sexual orientation, disability, gender identity, or gender expression; or use any external consumer data and information sources, as well as any algorithms or predictive models that use external consumer data and information sources, in a way that unfairly discriminates based on race, color, national or ethnic origin, religion, sex, sexual orientation, disability, gender identity, or gender expression; makes related provisions; defines terms.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Bars insurers' algorithms and predictive models (defined to include machine learning) from unfairly discriminating and requires testing and risk management",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-04",
+  "last_action": "2026-01-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to insurance",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Brian Cunningham",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-043"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 337,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A04427&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A04427",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A04427/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

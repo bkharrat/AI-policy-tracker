@@ -1,0 +1,64 @@
+{
+ "id": "ma-2025-h-5472",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "H5472",
+ "title": "Amendment H.5472",
+ "summary": {
+  "text": "Text of amendments, recommended by the committee on Ways and Means, to the Senate Bill establishing the Massachusetts data privacy act. (Senate, No. 2619, amended). June 3, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Data privacy act amendment with a facial recognition clause allowing consent-based FRT entry at ticketed events only for that purpose, with de-identification and a sale ban (narrow)",
+ "topics": [
+  "consequential-decisions",
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-06-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-06-04",
+  "last_action": "2026-06-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Published as amended, see H5479",
+  "chamber": "lower"
+ },
+ "sponsors": [],
+ "votes": [],
+ "signals": {
+  "days_since_action": 189,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.05
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/H5472.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/H5472/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

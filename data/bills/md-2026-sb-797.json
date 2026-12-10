@@ -1,0 +1,75 @@
+{
+ "id": "md-2026-sb-797",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB797",
+ "title": "Maryland Medical Assistance Program and Health Insurance - Claims for Reimbursement - Downcoding",
+ "summary": {
+  "text": "Prohibiting insurers, nonprofit health service plans, health maintenance organizations, and managed care organization from downcoding a claim for reimbursement under certain circumstances; establishing certain procedures that insurers, nonprofit health service plans, health maintenance organizations, and managed care organizations are required to follow if the insurer, nonprofit health service plan, or health maintenance organization intends or makes a final decision to downcode a claim; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Downcoding bill bars insurers from using AI, algorithms or machine learning to downcode claims without clinical review and requires reporting on AI use in adverse decisions",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-06",
+  "last_action": "2026-02-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Hearing 3/04 at 1:00 p.m.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Clarence Lam",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-012"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 301,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0797f.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/SB797/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

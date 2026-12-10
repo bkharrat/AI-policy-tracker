@@ -1,0 +1,63 @@
+{
+ "id": "ma-2025-h-5630",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "H5630",
+ "title": "Amendment H.5630",
+ "summary": {
+  "text": "Relative to primary care for you (Senate bill No. 3141), as amended by the House. July 30, 2026.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: House amendment adds GL 176O s. 12C regulating automated (AI) utilization review tools: no sole basis for denials, disclosure, and performance review",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-07-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-07-30",
+  "last_action": "2026-07-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "See S3141",
+  "chamber": "lower"
+ },
+ "sponsors": [],
+ "votes": [],
+ "signals": {
+  "days_since_action": 133,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.063
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/H5630.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/H5630/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

@@ -1,0 +1,104 @@
+{
+ "id": "fl-2026-s-1080",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S1080",
+ "title": "Transportation",
+ "summary": {
+  "text": "Requiring the Department of Transportation and any impacted local government to increase the minimum perception-reaction time for steady yellow signals at certain intersections by a specified amount of time; authorizing enforcement of restrictive school zone speed limits through the use of speed detection systems under certain conditions; revising provisions relating to the placement and installation of certain speed detection systems and components thereof; revising a limitation on the use of videos and images recorded as part of a school bus infraction detection system; revising provisions relating to penalties for certain failures to comply, etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Transportation omnibus creates a grant program to fund AI- and machine learning-enabled traffic signal detection and controllers",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-05",
+  "last_action": "2026-03-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Laid on Table, refer to CS/CS/CS/HB 543",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Nick DiCeglie",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-018"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-20",
+   "chamber": "upper",
+   "motion": "Senate Transportation",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1080/Vote/2026-01-20%200930AM~S01080%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2026-01-28",
+   "chamber": "upper",
+   "motion": "Senate Commerce and Tourism",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1080/Vote/2026-01-28%201030AM~S01080%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2026-03-03",
+   "chamber": "upper",
+   "motion": "Senate Rules",
+   "yes": 21,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1080/Vote/2026-03-03%200900AM~S01080%20Vote%20Record.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 279,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/1080/BillText/c2/HTML",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/S1080/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

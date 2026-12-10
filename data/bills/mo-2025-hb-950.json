@@ -1,0 +1,78 @@
+{
+ "id": "mo-2025-hb-950",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB950",
+ "title": "Allows applicants who do not have social security numbers who are citizens to instead submit an affidavit affirming citizenship when applying for a non-REAL ID complaint driver's license or nondriver's license",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Committee substitute adds new text barring the Department of Revenue from using facial recognition cameras for non-REAL ID licenses",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-30"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-16",
+  "last_action": "2025-04-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported Do Pass (H) - AYES: 8 NOES: 0 PRESENT: 1",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bishop Davidson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-130"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 602,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://documents.house.mo.gov/billtracking/bills251/hlrbillspdf/1667H.02C.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/HB950/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

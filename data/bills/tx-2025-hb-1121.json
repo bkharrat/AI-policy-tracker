@@ -1,0 +1,84 @@
+{
+ "id": "tx-2025-hb-1121",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB1121",
+ "title": "Relating to civil and criminal liability for the unlawful disclosure or promotion of intimate visual material.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Extends civil and criminal intimate-material liability to depictions created with AI applications and makes AI app owners liable for failing to take precautions",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-11-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-11-12",
+  "last_action": "2025-03-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left pending in committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Erin Gamez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Mary Gonzalez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-075"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 625,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB01121I.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB1121/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

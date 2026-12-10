@@ -1,0 +1,80 @@
+{
+ "id": "nm-2025-hb-285",
+ "jurisdiction": {
+  "code": "NM",
+  "name": "New Mexico",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB285",
+ "title": "Use Of Certain Dynamic Pricing As Unfair",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Makes software-driven dynamic pricing on electronic shelf labels an unfair practice, including prices set from personal data collected by facial recognition",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-05",
+  "last_action": "2025-02-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Sent to HCEDC - Referrals: HCEDC/HJC",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Javier Martinez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-011"
+  },
+  {
+   "name": "Sarah Silva",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-053"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 673,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.nmlegis.gov/Sessions/25%20Regular/bills/house/HB0285.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NM/bill/HB285/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

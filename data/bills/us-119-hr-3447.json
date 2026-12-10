@@ -1,0 +1,338 @@
+{
+ "id": "us-119-hr-3447",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 3447",
+ "title": "Chip Security Act",
+ "summary": {
+  "text": "Chip Security Act   This bill requires covered integrated circuit products (e.g., advanced computing chips) to incorporate certain security mechanisms.  Specifically, the bill directs the Department of Commerce to require any covered integrated circuit product to have chip security mechanisms that implement location verification before the product is exported, reexported, or in-country transferred to or in a foreign country.  Commerce must require any person that has received a license or other authorization under the Export Control Reform Act of 2018 to export, reexport, or in-country transfer a covered product to promptly report to Commerce's Bureau of Industry and Security if the person obtains credible information that the product has been diverted away from its intended location or has been subjected to tampering.  Additionally, Commerce must conduct an assessment and report to Congress on whether additional chip security mechanisms should be adopted. If Commerce determines additional security measures are necessary, then Commerce must require any covered product to include the secondary chip security mechanisms before the product is exported, reexported, or in-country transferred to or in a foreign country.  The bill authorizes Commerce to take certain enforcement actions, such as verifying the ownership and location of a covered product that has been exported, reexported, or in-country transferred to or in a foreign country.  Commerce must, within two years of the bill's enactment and annually thereafter for three years, assess new chip security mechanisms and report to Congress.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/3447/summary"
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Chip Security Act: location verification and security requirements on export-controlled advanced AI chips (AI chip export controls are in scope)",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-05-15"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-05-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-15",
+  "last_action": "2026-03-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Huizenga, Bill [R-MI-4]",
+   "party": "R",
+   "role": "primary",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Foster, Bill [D-IL-11]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "11"
+  },
+  {
+   "name": "Rep. Moolenaar, John R. [R-MI-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Krishnamoorthi, Raja [D-IL-8]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Crawford, Eric A. \"Rick\" [R-AR-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Lieu, Ted [D-CA-36]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "36"
+  },
+  {
+   "name": "Rep. LaHood, Darin [R-IL-16]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "16"
+  },
+  {
+   "name": "Rep. Gottheimer, Josh [D-NJ-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Lawler, Michael [R-NY-17]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Sherman, Brad [D-CA-32]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "32"
+  },
+  {
+   "name": "Rep. Shreve, Jefferson [R-IN-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Harder, Josh [D-CA-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Tokuda, Jill N. [D-HI-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Harrigan, Pat [R-NC-10]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Obernolte, Jay [R-CA-23]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "23"
+  },
+  {
+   "name": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. McClain Delaney, April [D-MD-6]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Carter, John R. [R-TX-31]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "31"
+  },
+  {
+   "name": "Rep. Dunn, Neal P. [R-FL-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Veasey, Marc A. [D-TX-33]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "33"
+  },
+  {
+   "name": "Rep. Carson, André [D-IN-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Stefanik, Elise M. [R-NY-21]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "21"
+  },
+  {
+   "name": "Rep. Cohen, Steve [D-TN-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Kean, Thomas H. [R-NJ-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Cherfilus-McCormick, Sheila [D-FL-20]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "20"
+  },
+  {
+   "name": "Rep. Bilirakis, Gus M. [R-FL-12]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Self, Keith [R-TX-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Case, Ed [D-HI-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Fleischmann, Charles J. \"Chuck\" [R-TN-3]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Moran, Nathaniel [R-TX-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Miller, Max L. [R-OH-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Cline, Ben [R-VA-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Landsman, Greg [D-OH-1]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Barr, Andy [R-KY-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Fine, Randy [R-FL-6]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "6"
+  },
+  {
+   "name": "Rep. Kiggans, Jennifer A. [R-VA-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Bacon, Don [R-NE-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Messmer, Mark B. [R-IN-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Fuller, Clay [R-GA-14]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "14"
+  },
+  {
+   "name": "Rep. Whitesides, George [D-CA-27]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "27"
+  },
+  {
+   "name": "Rep. Latta, Robert E. [R-OH-5]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Suozzi, Thomas R. [D-NY-3]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Ryan, Patrick [D-NY-18]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "18"
+  },
+  {
+   "name": "Rep. Goodlander, Maggie [D-NH-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Khanna, Ro [D-CA-17]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "17"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 259,
+  "bipartisan_share": 0.422,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/3447/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3447",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

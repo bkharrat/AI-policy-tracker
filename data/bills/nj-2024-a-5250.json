@@ -1,0 +1,85 @@
+{
+ "id": "nj-2024-a-5250",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "A5250",
+ "title": "Imposes additional penalties for invasion of privacy where victim is candidate for public office.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Creates a crime and civil action for disclosing real or forged (deepfake) intimate images of political candidates",
+ "topics": [
+  "election-deepfakes",
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-30"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-30"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-30",
+  "last_action": "2025-01-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, Referred to Assembly Judiciary Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jessica Ramirez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-032"
+  },
+  {
+   "name": "Verlina Reynolds-Jackson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-015"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 679,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/A5500/5250_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5250/2024",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

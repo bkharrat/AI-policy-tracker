@@ -1,0 +1,96 @@
+{
+ "id": "hi-2026-hb-2379",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB2379",
+ "title": "Relating To Insurance Fraud.",
+ "summary": {
+  "text": "Increases the scope of insurance fraud and certain offenses. Augments offenses by contractors and insurers during a declared emergency. Clarifies the penalties for the offense of insurance fraud and the capabilities and operations of the Insurance Fraud Investigations Branch, including the annual report to the Legislature and the protection of sensitive information. Adds protection for insurance fraud whistleblowers. Authorizes the Insurance Commissioner to establish a centralized database for authorized agencies to track insurance fraud data. Appropriates funds.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Insurance fraud bill lets the fraud branch deploy predictive analytics (defined to include AI) but bars using them as the sole basis for enforcement",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-27",
+  "last_action": "2026-02-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to CPC, JHA, FIN, referral sheet 6",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Mark Hashem",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-019"
+  },
+  {
+   "name": "Greggor Ilagan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-004"
+  },
+  {
+   "name": "Lisa Marten",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-051"
+  },
+  {
+   "name": "Scot Matayoshi",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-049"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 311,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2379_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/HB2379/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

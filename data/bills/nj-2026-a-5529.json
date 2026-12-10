@@ -1,0 +1,88 @@
+{
+ "id": "nj-2026-a-5529",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A5529",
+ "title": "Requires public school employee to be natural person.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Requires public school staff to be natural persons; the sponsor statement says the aim is to keep AI from filling these roles",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-09-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-09-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-09-17",
+  "last_action": "2026-12-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Heather Simmons",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-003"
+  },
+  {
+   "name": "Rosy Bagolie",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-027"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-12-07",
+   "chamber": "lower",
+   "motion": "Assembly Education Committee: Reported with Amendments",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5529"
+  }
+ ],
+ "signals": {
+  "days_since_action": 3,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.198
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A6000/5529_R1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5529/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

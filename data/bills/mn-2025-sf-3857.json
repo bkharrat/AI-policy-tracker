@@ -1,0 +1,82 @@
+{
+ "id": "mn-2025-sf-3857",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "SF3857",
+ "title": "Environment and Natural Resources Trust Fund",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Trust fund appropriation includes a specific $375,000 item for the University of Minnesota to develop machine-learning software for karst groundwater prediction",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-26",
+  "last_action": "2026-05-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 45-amend, subst. General Orders HF3426, SF indefinitely postponed",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Foung Hawj",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-067"
+  },
+  {
+   "name": "Jen McEwen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-008"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 219,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/3857/versions/2/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/SF3857/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

@@ -1,0 +1,111 @@
+{
+ "id": "nj-2026-a-1545",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A1545",
+ "title": "Concerns parking violations that obstruct NJT bus operations and bicycle lanes in certain circumstances.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: New bus obstruction camera program expressly bars biometric identification, including facial recognition",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-09-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Clinton Calabrese",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-036"
+  },
+  {
+   "name": "William Moen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-005"
+  },
+  {
+   "name": "William Sampson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Linda Carter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-01",
+   "chamber": "lower",
+   "motion": "Assembly Transportation and Independent Authorities Committee: Reported with Amendments",
+   "yes": 11,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A1545"
+  },
+  {
+   "date": "2026-09-17",
+   "chamber": "lower",
+   "motion": "Assembly Appropriations Committee: Reported with Amendments",
+   "yes": 11,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A1545"
+  }
+ ],
+ "signals": {
+  "days_since_action": 84,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.153
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A2000/1545_R2.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A1545/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

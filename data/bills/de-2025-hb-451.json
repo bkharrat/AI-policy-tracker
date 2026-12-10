@@ -1,0 +1,116 @@
+{
+ "id": "de-2025-hb-451",
+ "jurisdiction": {
+  "code": "DE",
+  "name": "Delaware",
+  "level": "state"
+ },
+ "session": "153rd General Assembly",
+ "identifier": "HB451",
+ "title": "An Act To Amend Title 6 Of The Delaware Code Relating To Fair Housing And Disparate Impact Liability.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Fair housing disparate-impact bill makes practices relying on algorithms or automated decision-making systems subject to discriminatory-effect liability",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-06-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-06-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-06-18"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-06-24"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-06-04",
+  "last_action": "2026-06-24",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Reported Out of Committee (Housing & Land Use) in Senate with 1 Favorable, 2 On Its Merits, 2 Unfavorable",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Kendra Johnson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-005"
+  },
+  {
+   "name": "Elizabeth Lockman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Larry Lambert",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Claire Snyder-Hall",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Marie Pinkney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-18",
+   "chamber": "lower",
+   "motion": "House Third Reading",
+   "yes": 26,
+   "no": 12,
+   "result": "pass",
+   "url": "https://legis.delaware.gov/json/RollCall/GetRollCallVoteByRollCallId#58680"
+  }
+ ],
+ "signals": {
+  "days_since_action": 169,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legis.delaware.gov/json/BillDetail/GenerateHtmlDocument?legislationId=143418&legislationTypeId=1&docTypeId=2&legislationName=HB451",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/DE/bill/HB451/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

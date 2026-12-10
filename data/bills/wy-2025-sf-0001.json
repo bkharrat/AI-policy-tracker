@@ -1,0 +1,488 @@
+{
+ "id": "wy-2025-sf-0001",
+ "jurisdiction": {
+  "code": "WY",
+  "name": "Wyoming",
+  "level": "state"
+ },
+ "session": "2025 General Session",
+ "identifier": "SF0001",
+ "title": "General government appropriations.",
+ "summary": {
+  "text": "AN ACT relating to supplemental appropriations for the operation of state government for the fiscal biennium commencing July 1, 2024 and ending June 30, 2026; providing definitions; providing additional appropriations and transfers of funds for the period of the budget; increasing or decreasing specified amounts; adjusting the number of positions; modifying prior appropriations; providing for duties, terms and conditions and other requirements relating to appropriations for the period of the budget as specified; providing for position and other budgetary limitations; providing for loans and loan repayments; and providing for an effective date.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Supplemental budget appropriates $2.5 million specifically for building AI expertise",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-30"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-02-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-28",
+  "last_action": "2025-03-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "postponed indefinitely",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2001 Amendment adopted 15-12-4-0-0",
+   "yes": 15,
+   "no": 12,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#259"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2002 Amendment failed 7-20-4-0-0",
+   "yes": 7,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#260"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2003 Amendment adopted 21-6-4-0-0",
+   "yes": 21,
+   "no": 6,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#261"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2004 Amendment adopted 20-8-3-0-0",
+   "yes": 20,
+   "no": 8,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#262"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2005 Amendment adopted 22-6-3-0-0",
+   "yes": 22,
+   "no": 6,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#263"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2006 Amendment adopted 16-12-3-0-0",
+   "yes": 16,
+   "no": 12,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#264"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2007 Amendment failed 8-20-3-0-0",
+   "yes": 8,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#265"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2008 Amendment adopted 24-4-3-0-0",
+   "yes": 24,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#266"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2009 Amendment adopted 23-5-3-0-0",
+   "yes": 23,
+   "no": 5,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#267"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2010 Amendment adopted 21-7-3-0-0",
+   "yes": 21,
+   "no": 7,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#268"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2011 Amendment adopted 24-4-3-0-0",
+   "yes": 24,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#269"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2012 Amendment adopted 18-10-3-0-0",
+   "yes": 18,
+   "no": 10,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#270"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2013 Amendment failed 10-19-2-0-0",
+   "yes": 10,
+   "no": 19,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#271"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2014 Amendment failed 14-15-2-0-0",
+   "yes": 14,
+   "no": 15,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#272"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2016 Amendment adopted 23-6-2-0-0",
+   "yes": 23,
+   "no": 6,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#273"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2017 Amendment failed 7-22-2-0-0",
+   "yes": 7,
+   "no": 22,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#274"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2018 Amendment adopted 23-6-2-0-0",
+   "yes": 23,
+   "no": 6,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#275"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2019 Amendment adopted 27-2-2-0-0",
+   "yes": 27,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#276"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2020 Amendment adopted 29-0-2-0-0",
+   "yes": 29,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#277"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2021 Amendment adopted 27-2-2-0-0",
+   "yes": 27,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#278"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2022 Amendment adopted 28-1-2-0-0",
+   "yes": 28,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#279"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2023 Amendment failed 5-24-2-0-0",
+   "yes": 5,
+   "no": 24,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#280"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2024 Amendment failed 12-17-2-0-0",
+   "yes": 12,
+   "no": 17,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#281"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2025 Amendment adopted 17-12-2-0-0",
+   "yes": 17,
+   "no": 12,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#282"
+  },
+  {
+   "date": "2025-02-05",
+   "chamber": "upper",
+   "motion": "SF0001S2026 Amendment adopted 16-11-4-0-0",
+   "yes": 16,
+   "no": 11,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#283"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3001 Amendment adopted 26-5-0-0-0",
+   "yes": 26,
+   "no": 5,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#319"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3003 Amendment adopted 24-7-0-0-0",
+   "yes": 24,
+   "no": 7,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#320"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3004 Amendment failed 8-23-0-0-0",
+   "yes": 8,
+   "no": 23,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#321"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3005 Amendment failed 15-16-0-0-0",
+   "yes": 15,
+   "no": 16,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#322"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3006 Amendment adopted 18-13-0-0-0",
+   "yes": 18,
+   "no": 13,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#323"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3007 Amendment failed 11-20-0-0-0",
+   "yes": 11,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#324"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3008 Amendment failed 3-28-0-0-0",
+   "yes": 3,
+   "no": 28,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#325"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3009 Amendment failed 7-24-0-0-0",
+   "yes": 7,
+   "no": 24,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#326"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3011 Amendment failed 11-20-0-0-0",
+   "yes": 11,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#327"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3013 Amendment adopted 23-8-0-0-0",
+   "yes": 23,
+   "no": 8,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#328"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3014 Amendment failed 10-21-0-0-0",
+   "yes": 10,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#329"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3015 Amendment adopted 19-12-0-0-0",
+   "yes": 19,
+   "no": 12,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#330"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3018 Amendment failed 13-18-0-0-0",
+   "yes": 13,
+   "no": 18,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#331"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3020 Amendment adopted 16-15-0-0-0",
+   "yes": 16,
+   "no": 15,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#332"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3023 Amendment failed 10-21-0-0-0",
+   "yes": 10,
+   "no": 21,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#333"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3024 Amendment failed 3-28-0-0-0",
+   "yes": 3,
+   "no": 28,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#334"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3025 Amendment failed 13-18-0-0-0",
+   "yes": 13,
+   "no": 18,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#335"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3027 Amendment failed 11-20-0-0-0",
+   "yes": 11,
+   "no": 20,
+   "result": "fail",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#336"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3028 Amendment adopted 18-13-0-0-0",
+   "yes": 18,
+   "no": 13,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#337"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "SF0001S3029 Amendment adopted 30-1-0-0-0",
+   "yes": 30,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#338"
+  },
+  {
+   "date": "2025-02-07",
+   "chamber": "upper",
+   "motion": "3rd Reading:Passed 28-3-0-0-0",
+   "yes": 28,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.wyoleg.gov/Legislation/2025/SF0001#339"
+  }
+ ],
+ "signals": {
+  "days_since_action": 644,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.wyoleg.gov/2025/Introduced/SF0001.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WY/bill/SF0001/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

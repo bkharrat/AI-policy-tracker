@@ -1,0 +1,122 @@
+{
+ "id": "us-119-hr-9314",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 9314",
+ "title": "DHS Surveillance Technology Moratorium Act of 2026",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Moratorium on DHS surveillance contracts expressly covering facial recognition and AI-assisted targeting, with a required audit of facial recognition use and predictive-system accuracy (borderline)",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-06-15"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-06-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-06-15",
+  "last_action": "2026-07-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Goldman, Daniel S. [D-NY-10]",
+   "party": "D",
+   "role": "primary",
+   "district": "10"
+  },
+  {
+   "name": "Rep. Velázquez, Nydia M. [D-NY-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Clarke, Yvette D. [D-NY-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Thanedar, Shri [D-MI-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Grijalva, Adelita S. [D-AZ-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. García, Jesús G. \"Chuy\" [D-IL-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  },
+  {
+   "name": "Rep. Williams, Nikema [D-GA-5]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Cisneros, Gilbert Ray [D-CA-31]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "31"
+  },
+  {
+   "name": "Rep. Tlaib, Rashida [D-MI-12]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "12"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 156,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.113
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9314/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9314",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

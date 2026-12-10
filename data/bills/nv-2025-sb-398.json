@@ -1,0 +1,87 @@
+{
+ "id": "nv-2025-sb-398",
+ "jurisdiction": {
+  "code": "NV",
+  "name": "Nevada",
+  "level": "state"
+ },
+ "session": "83rd Legislature (2025)",
+ "identifier": "SB398",
+ "title": "Revises provisions relating to health insurance. (BDR 57-731)",
+ "summary": {
+  "text": "AN ACT relating to insurance; revising provisions relating to prior authorization for certain medical and dental care; revising provisions relating to the coverage of autism spectrum disorders for certain persons; prohibiting health insurers from considering the availability of certain public benefits for certain purposes; and providing other matters properly relating thereto.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Prior authorization bill requires insurers and the state to report the number of requests processed with AI or machine learning",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-17"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-17",
+  "last_action": "2025-04-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "(Pursuant to Joint Standing Rule No. 14.3.1, no further action allowed.)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Lori Rogich",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "James Ohrenschall",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 607,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.leg.state.nv.us/Session/83rd2025/Bills/SB/SB398.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-04-12"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NV/bill/SB398/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

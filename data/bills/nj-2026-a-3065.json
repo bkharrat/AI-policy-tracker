@@ -1,0 +1,90 @@
+{
+ "id": "nj-2026-a-3065",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A3065",
+ "title": "Establishes civil right of action for misuse of individual's name, image, likeness, or voice.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Right-of-publicity bill covers simulated voices and imposes liability for distributing software or algorithms whose primary purpose is producing a person's likeness or voice without consent",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-01-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Christopher Tully",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Clinton Calabrese",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-036"
+  },
+  {
+   "name": "Shanique Speight",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-029"
+  },
+  {
+   "name": "Rosy Bagolie",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-027"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 331,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A3500/3065_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A3065/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

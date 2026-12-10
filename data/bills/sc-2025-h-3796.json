@@ -1,0 +1,80 @@
+{
+ "id": "sc-2025-h-3796",
+ "jurisdiction": {
+  "code": "SC",
+  "name": "South Carolina",
+  "level": "state"
+ },
+ "session": "126th General Assembly",
+ "identifier": "H3796",
+ "title": "Personhood",
+ "summary": {
+  "text": "Amend The South Carolina Code Of Laws By Adding Article 29 To Chapter 1, Title 1 So As To Prohibit A Governmental Entity From Granting Or Recognizing Legal Personhood In Certain Items.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Operatively bars granting or recognizing legal personhood in AI, among other non-human things, as with mo-2025-hb-721 and ak-2025-hb-251",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-28",
+  "last_action": "2025-01-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Committee on Judiciary",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jay Kilmartin",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-085"
+  },
+  {
+   "name": "Thomas Beach",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-010"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 681,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.scstatehouse.gov/sess126_2025-2026/prever/3796_20250128.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/SC/bill/H3796/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

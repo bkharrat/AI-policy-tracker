@@ -1,0 +1,148 @@
+{
+ "id": "ct-2026-sb-00342",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2026 General Assembly",
+ "identifier": "SB00342",
+ "title": "An Act Concerning Health Coverage.",
+ "summary": {
+  "text": "To: (1) require certain health insurers, preferred provider networks and other entities to include certain provisions in contracts with health care providers regarding reimbursement for certain covered health benefits, (2) clarify the definition of \"anti-steering clause\" under section 38a-477i of the general statutes, (3) require the Insurance Commissioner to conduct a study concerning various revisions to the insurance statutes, (4) change the time period that a health carrier and participating provider shall continue to abide by the terms of a contract under section 38a-472f of the general statutes, (5) prohibit a health carrier from using a software tool to downcode or deny certain health insurance claims, (6) establish a rebuttable presumption for purposes of the review of an adverse determination under section 38a-591e of the general statutes, and (7) prohibit certain health carriers from requiring step therapy for prescription drugs used to treat a chronic, disabling or life-threatening condition.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Health coverage bill bars carriers from using AI or an algorithm to automatically downcode or deny claims without clinical peer review",
+ "topics": [
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-26",
+  "last_action": "2026-05-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Calendar Number 575",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Martin Looney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Saud Anwar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Martha Marx",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Amy Morrin Bello",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Nick Gauthier",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "MD Rahman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Joshua Elliott",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-088"
+  },
+  {
+   "name": "Joan Hartley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Patricia Miller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Julie Kushner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-024"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-06",
+   "chamber": "upper",
+   "motion": "Senate Roll Call Vote 298 ",
+   "yes": 34,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00298-R00SB00342-SV.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 218,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2026/TOB/S/PDF/2026SB-00342-R03-SB.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/SB00342/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

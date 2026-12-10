@@ -1,0 +1,110 @@
+{
+ "id": "hi-2026-sb-2690",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB2690",
+ "title": "Relating To Primary Care.",
+ "summary": {
+  "text": "Requires all health carriers to allocate, initially, not less than 6% of the carrier's total medical expenditures to primary care providers, with the percentage increasingly incrementally to 12%. Requires health carriers to pay primary care providers directly, rather than through administrative mechanisms. Places restrictions on downcoding and claim modifications. Requires health carriers to ensure access to primary care in rural areas, including access to Primary Care Access Visits and Community Access Primary Care Sites. Requires Insurance Commissioner to administer requirements established in bill. Requires the Department of Human Services Med-QUEST Division to apply the Act, to the extent permitted by federal law and subject to any federal approvals, to Medicaid managed care organizations. Requires reports. Requires the Auditor to evaluate the impact of the Act on various metrics 3 years after the measure's effective date. Establishes the primary care stabilization special fund.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Primary care bill bars carriers from downcoding claims based on automated scoring systems or algorithmic criteria without clinician oversight and requires them to produce their automated decision tools on request",
+ "topics": [
+  "consequential-decisions",
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-18"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-23",
+  "last_action": "2026-02-18",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "The committee on CPN deferred the measure.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Lorraine Inouye",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-001"
+  },
+  {
+   "name": "Troy Hashimoto",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-005"
+  },
+  {
+   "name": "Rachele Fernandez Lamosao",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-019"
+  },
+  {
+   "name": "Stanley Chang",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Carol Fukunaga",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Mike Gabbard",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-021"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 295,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB2690_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/SB2690/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

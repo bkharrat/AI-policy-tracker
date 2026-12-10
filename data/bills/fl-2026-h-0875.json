@@ -1,0 +1,80 @@
+{
+ "id": "fl-2026-h-0875",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "H0875",
+ "title": "Eyewitness Identification",
+ "summary": {
+  "text": "Revises eyewitness identification procedures; requires documentation of eyewitness's description of possible perpetrator of crime; requires officers to have evidence-based reason to include person in lineup; limits use of facial recognition technology in certain circumstances; specifies composition of lineup; limits number of identification procedures that may be conducted as to certain persons; specifies that lineups are preferable to show-ups or first-time-in-court identifications; specifies circumstances in which show-up or in-court identification may be performed; specifies that instructions must be given to eyewitness before any identification procedure; revises such instructions; requires lineup administrator to document any identification or nonidentification in specified manner; requires audio & video recording of identification procedure; provides exception; provides that certain attorneys may be present at identification procedure; specifies permissible conduct of such attorneys during procedure.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Eyewitness identification bill that bars a lineup based on a facial recognition match without an independent basis",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-23",
+  "last_action": "2026-03-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Criminal Justice Subcommittee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Traci Koster",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-066"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 272,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/875/BillText/Filed/PDF",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-13"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/H0875/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

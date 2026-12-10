@@ -1,0 +1,114 @@
+{
+ "id": "wa-2025-hb-2029",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB2029",
+ "title": "Concerning recognition of legal personhood by a governmental entity.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Operatively bars granting or recognizing legal personhood in AI, among other non-human things, as with mo-2025-hb-721 and ak-2025-hb-251",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-27",
+  "last_action": "2026-01-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "By resolution, reintroduced and retained in present status.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Hunter Abell",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-007B"
+  },
+  {
+   "name": "Chris Corry",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-014A"
+  },
+  {
+   "name": "Rob Chase",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-004B"
+  },
+  {
+   "name": "John Ley",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-018B"
+  },
+  {
+   "name": "Matt Marshall",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-002B"
+  },
+  {
+   "name": "Jim Walsh",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-019A"
+  },
+  {
+   "name": "Jeremie Dufault",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-015B"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 332,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/2029.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/HB2029/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

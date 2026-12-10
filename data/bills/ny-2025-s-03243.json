@@ -1,0 +1,137 @@
+{
+ "id": "ny-2025-s-03243",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S03243",
+ "title": "Establishes a five-year dental health demonstration project in the county of Monroe for the purpose of reimbursement to providers for eligible dental diagnostic services for certain eligible populations, including but not limited to pregnant persons and post-partum persons.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Medicaid dental demonstration (up to $600K a year) must cover AI-facilitated clinical diagnostic services, with an outcomes report",
+ "topics": [
+  "employment",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-24"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-24",
+  "last_action": "2026-05-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "referred to health",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jeremy Cooney",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-056"
+  },
+  {
+   "name": "Samra Brouk",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-055"
+  },
+  {
+   "name": "Pamela Helming",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-054"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-06-11",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 59,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S3243#SF1"
+  },
+  {
+   "date": "2025-06-11",
+   "chamber": "upper",
+   "motion": "Senate Rules Committee Vote",
+   "yes": 20,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S3243#SC1"
+  },
+  {
+   "date": "2026-04-21",
+   "chamber": "upper",
+   "motion": "Senate Health Committee Vote",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S3243#SC2"
+  },
+  {
+   "date": "2026-05-19",
+   "chamber": "upper",
+   "motion": "Senate Finance Committee Vote",
+   "yes": 20,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S3243#SC3"
+  },
+  {
+   "date": "2026-05-28",
+   "chamber": "upper",
+   "motion": "Senate Floor Vote - Final Passage",
+   "yes": 60,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S3243#SF2"
+  }
+ ],
+ "signals": {
+  "days_since_action": 196,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S03243&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S03243A",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S03243/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

@@ -99,7 +99,7 @@
   "days_since_action": 573,
   "bipartisan_share": null,
   "lobbying_filings": 0,
-  "momentum": 0.25
+  "momentum": 0.5
  },
  "lobbying": [],
  "similar_bills": [],
@@ -107,14 +107,15 @@
  "text_url": "https://mgaleg.maryland.gov/2025RS/bills/sb/sb0655e.pdf",
  "has_text": true,
  "flags": [
+  "source moved stage backward (enacted -> vetoed); held",
   "status checked against the official record: the General Assembly overrode the veto on December 16, 2025 (mgaleg.maryland.gov)"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/MD/bill/SB655/2025",
-   "retrieved_at": "2026-12-10T04:15:31Z"
+   "retrieved_at": "2026-12-10T06:36:52Z"
   }
  ],
- "updated_at": "2026-12-10T04:15:31Z"
+ "updated_at": "2026-12-10T06:36:52Z"
 }

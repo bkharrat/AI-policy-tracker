@@ -1,0 +1,86 @@
+{
+ "id": "ut-2026-sb-0293",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2026 General Session",
+ "identifier": "SB0293",
+ "title": "Consumer Pricing Data Amendments",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Enacts a Consumer Pricing Act banning prices set from consumers' personal data (surveillance pricing) and regulating automatic pricing systems",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-17"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-13",
+  "last_action": "2026-03-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate/ filed in Senate file for bills not passed",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Heidi Balderree",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-022"
+  },
+  {
+   "name": "Tyler Clancy",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-060"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 279,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2026/bills/introduced/SB0293S01.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-06"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/SB0293/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

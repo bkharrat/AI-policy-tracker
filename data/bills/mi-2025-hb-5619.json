@@ -1,0 +1,97 @@
+{
+ "id": "mi-2025-hb-5619",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "HB5619",
+ "title": "Appropriations: omnibus; appropriations for multiple departments and branches for fiscal year 2026-2027; provide for. Creates appropriation act.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Omnibus budget bars local public-safety grant money from being used to acquire or use facial recognition technology",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-22"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-26",
+  "last_action": "2026-04-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred To Committee Of The Whole",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Ann Bollin",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-049"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-22",
+   "chamber": "lower",
+   "motion": "Reported With Recommendation With Substitute H-1",
+   "yes": 16,
+   "no": 12,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2026-HJ-04-22-030.htm"
+  },
+  {
+   "date": "2026-04-22",
+   "chamber": "lower",
+   "motion": "House Third Reading: Given Immediate Effect Roll Call #122",
+   "yes": 56,
+   "no": 51,
+   "result": "pass",
+   "url": "https://legislature.mi.gov/documents/2025-2026/Journal/House/htm/2026-HJ-04-22-030.htm"
+  }
+ ],
+ "signals": {
+  "days_since_action": 226,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/billengrossed/House/htm/2026-HEBH-5619.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/HB5619/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

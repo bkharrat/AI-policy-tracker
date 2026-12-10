@@ -2,7 +2,7 @@
  "state": "CA",
  "source": "California Legislature, registered support and opposition in committee and floor bill analyses (BILL_ANALYSIS_TBL, https://downloads.leginfo.legislature.ca.gov/); California Secretary of State, Cal-Access Form 635 reports (https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip)",
  "source_url": "https://downloads.leginfo.legislature.ca.gov/",
- "retrieved_at": "2026-12-10T04:25:21Z",
+ "retrieved_at": "2026-12-10T06:43:05Z",
  "kinds": [
   "positions",
   "spending"
@@ -1217,6 +1217,78 @@
     "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1064"
    }
   ],
+  "ca-2025-ab-1137": [
+   {
+    "organization": "3strands Global Foundation",
+    "position": "support",
+    "date": "2025-04-25",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1137"
+   },
+   {
+    "organization": "California Catholic Conference",
+    "position": "support",
+    "date": "2025-04-25",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1137"
+   },
+   {
+    "organization": "California Chamber of Commerce",
+    "position": "oppose",
+    "date": "2025-04-25",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1137"
+   },
+   {
+    "organization": "California Initiative for Technology & Democracy, a Project of California Common CAUSE",
+    "position": "support",
+    "date": "2025-04-25",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1137"
+   },
+   {
+    "organization": "Childrens Advocacy Institute",
+    "position": "support",
+    "date": "2025-04-25",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1137"
+   },
+   {
+    "organization": "Computer & Communications Industry Association",
+    "position": "oppose",
+    "date": "2025-04-25",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1137"
+   },
+   {
+    "organization": "Jewish Family and Children's Services of San Francisco, the Peninsula, Marin and Sonoma Counties",
+    "position": "support",
+    "date": "2025-04-25",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1137"
+   },
+   {
+    "organization": "National Center for Missing & Exploited Children",
+    "position": "support",
+    "date": "2025-04-25",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1137"
+   },
+   {
+    "organization": "National Center on Sexual Exploitation (NCOSE)",
+    "position": "support",
+    "date": "2025-04-25",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1137"
+   },
+   {
+    "organization": "TechNet-Technology Network",
+    "position": "oppose",
+    "date": "2025-04-25",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1137"
+   }
+  ],
   "ca-2025-ab-1159": [
    {
     "organization": "Alliance of Californians for Community Empowerment Action",
@@ -1511,6 +1583,568 @@
     "date": "2026-08-24",
     "lobbyist": null,
     "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1159"
+   }
+  ],
+  "ca-2025-ab-1221": [
+   {
+    "organization": "Afscme California",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "American Petroleum and Convenience Store Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Associated Builders and Contractors of California",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Associated General Contractors",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Associated General Contractors San Diego",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Alliance for Retired Americans (CARA)",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Alliance of Family Owned Businesses",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Apartment Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Association of Health Facilities",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Association of Sheet Metal & Air Conditioning Contractors National Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Association of Winegrape Growers",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Bankers Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Cardroom Alliance",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Chamber of Commerce",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Coalition for Worker Power",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Credit Union League",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Employment Lawyers Association",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Farm Bureau",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Federation of Labor Unions, Afl-cio",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Federation of Teachers Afl-cio",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Gaming Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Grocers Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Hospital Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Hotel & Lodging Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Immigrant Policy Center",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Labor Federation",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California League of Food Producers",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Manufacturers and Technology Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Moving and Storage Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Nurses Association",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Professional Firefighters",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Restaurant Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Retailers Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California School Employees Association",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California State Legislative Board of the Smart - Transportation Division",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Teamsters Public Affairs Council",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "California Trucking Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Center for Inclusive Change",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Cft- a Union of Educators & Classified Professionals, Aft, Afl-cio",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Civil Justice Association of California (CJAC)",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Coalition for Humane Immigrant Rights (CHIRLA)",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Communications Workers of America, District 9",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Community Agency for Resources, Advocacy and Services",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Construction Employers' Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Consumer Attorneys of California",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Consumer Federation of California",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Dairy Institute of California",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Housing Contractors of California",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Insights Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "International Lawyers Assisting Workers (ILAW) Network",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Laane",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Los Angeles Area Chamber of Commerce",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "National Electric Contractors Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "National Electrical Contractors Association (NECA)",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "National Employment Law Project",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "National Union of Healthcare Workers (NUHW)",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Northern California District Council of the International Longshore and Warehouse Union (ILWU)",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Oakland Privacy",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Pillars of the Community",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Powerswitch Action",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Rise Economy",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "San Diego Black Workers Center",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "San Jose Chamber of Commerce",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Secure Justice",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Security Industry Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Seiu California State Council",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Society for Human Resource Management",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Surveillance Resistance Lab",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Techequity Action",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Technet",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "The Workers Lab",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Unite Here, Local 11",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "United Contractors",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "United Food and Commercial Workers, Western States Council",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Western Electrical Contractors Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Western Growers Association",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Wine Institute",
+    "position": "oppose",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Workers' Algorithm Observatory",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Working Partnerships USA",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
+   },
+   {
+    "organization": "Worksafe",
+    "position": "support",
+    "date": "2025-04-30",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1221"
    }
   ],
   "ca-2025-ab-1242": [
@@ -4055,78 +4689,6 @@
     "date": "2026-04-04",
     "lobbyist": null,
     "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1651"
-   }
-  ],
-  "ca-2025-ab-1792": [
-   {
-    "organization": "Alameda County Office of Education",
-    "position": "support",
-    "date": "2026-06-24",
-    "lobbyist": null,
-    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1792"
-   },
-   {
-    "organization": "American College of Obstetricians & Gynecologists - District IX",
-    "position": "support",
-    "date": "2026-06-24",
-    "lobbyist": null,
-    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1792"
-   },
-   {
-    "organization": "Association of California School Administrators",
-    "position": "support",
-    "date": "2026-06-24",
-    "lobbyist": null,
-    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1792"
-   },
-   {
-    "organization": "California Commission on the Status of Women and Girls",
-    "position": "support",
-    "date": "2026-06-24",
-    "lobbyist": null,
-    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1792"
-   },
-   {
-    "organization": "California Teachers Association",
-    "position": "support",
-    "date": "2026-06-24",
-    "lobbyist": null,
-    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1792"
-   },
-   {
-    "organization": "CFT – A Union of Educators & Classified Professionals, AFT, AFL-CIO",
-    "position": "support",
-    "date": "2026-06-24",
-    "lobbyist": null,
-    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1792"
-   },
-   {
-    "organization": "Democrats for an Informed Approach to Gender",
-    "position": "oppose",
-    "date": "2026-06-24",
-    "lobbyist": null,
-    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1792"
-   },
-   {
-    "organization": "Los Angeles Unified School District",
-    "position": "support",
-    "date": "2026-06-24",
-    "lobbyist": null,
-    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1792"
-   },
-   {
-    "organization": "Real Impact",
-    "position": "oppose",
-    "date": "2026-06-24",
-    "lobbyist": null,
-    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1792"
-   },
-   {
-    "organization": "TechNet",
-    "position": "support",
-    "date": "2026-06-24",
-    "lobbyist": null,
-    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1792"
    }
   ],
   "ca-2025-ab-1837": [
@@ -7395,6 +7957,29 @@
     "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB2403"
    }
   ],
+  "ca-2025-ab-2412": [
+   {
+    "organization": "California Civil Liberties Advocacy",
+    "position": "support",
+    "date": "2026-06-04",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB2412"
+   },
+   {
+    "organization": "Oakland Privacy",
+    "position": "support",
+    "date": "2026-06-04",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB2412"
+   },
+   {
+    "organization": "Orange County Employees Association",
+    "position": "support",
+    "date": "2026-06-04",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB2412"
+   }
+  ],
   "ca-2025-ab-2487": [
    {
     "organization": "Business Software Alliance",
@@ -9993,6 +10578,36 @@
     "date": "2025-09-08",
     "lobbyist": null,
     "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB325"
+   }
+  ],
+  "ca-2025-ab-392": [
+   {
+    "organization": "California Catholic Conference",
+    "position": "support",
+    "date": "2025-07-04",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB392"
+   },
+   {
+    "organization": "California Family Council",
+    "position": "support",
+    "date": "2025-07-04",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB392"
+   },
+   {
+    "organization": "Children’s Advocacy Institute at the University of San Diego School of Law",
+    "position": "support",
+    "date": "2025-07-04",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB392"
+   },
+   {
+    "organization": "Fieldstead and Company",
+    "position": "support",
+    "date": "2025-07-04",
+    "lobbyist": null,
+    "source_url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB392"
    }
   ],
   "ca-2025-ab-410": [
@@ -21557,11 +22172,6 @@
    "period": "2025-2026",
    "basis": "Form 635 Summary of Payments, lines A-D (payments to in-house employee lobbyists, payments to lobbying firms, activity expenses, other payments to influence), added over quarterly reports for January 2025 through September 2026, latest amendment of each; all issues"
   },
-  "California Commission on the Status of Women and Girls": {
-   "amount": 53850.0,
-   "period": "2025-2026",
-   "basis": "Form 635 Summary of Payments, lines A-D (payments to in-house employee lobbyists, payments to lobbying firms, activity expenses, other payments to influence), added over quarterly reports for January 2025 through September 2026, latest amendment of each; all issues"
-  },
   "California Community Banking Network": {
    "amount": 126750.0,
    "period": "2025-2026",
@@ -22617,6 +23227,11 @@
    "period": "2025-2026",
    "basis": "Form 635 Summary of Payments, lines A-D (payments to in-house employee lobbyists, payments to lobbying firms, activity expenses, other payments to influence), added over quarterly reports for January 2025 through September 2026, latest amendment of each; all issues"
   },
+  "Seiu California State Council": {
+   "amount": 7093128.58,
+   "period": "2025-2026",
+   "basis": "Form 635 Summary of Payments, lines A-D (payments to in-house employee lobbyists, payments to lobbying firms, activity expenses, other payments to influence), added over quarterly reports for January 2025 through September 2026, latest amendment of each; all issues"
+  },
   "Self Storage Association": {
    "amount": 294945.21,
    "period": "2025-2026",
@@ -22722,6 +23337,11 @@
    "period": "2025-2026",
    "basis": "Form 635 Summary of Payments, lines A-D (payments to in-house employee lobbyists, payments to lobbying firms, activity expenses, other payments to influence), added over quarterly reports for January 2025 through September 2026, latest amendment of each; all issues"
   },
+  "TechNet-Technology Network": {
+   "amount": 1581920.33,
+   "period": "2025-2026",
+   "basis": "Form 635 Summary of Payments, lines A-D (payments to in-house employee lobbyists, payments to lobbying firms, activity expenses, other payments to influence), added over quarterly reports for January 2025 through September 2026, latest amendment of each; all issues"
+  },
   "Technet-technology Network": {
    "amount": 1581920.33,
    "period": "2025-2026",
@@ -22783,6 +23403,11 @@
    "basis": "Form 635 Summary of Payments, lines A-D (payments to in-house employee lobbyists, payments to lobbying firms, activity expenses, other payments to influence), added over quarterly reports for January 2025 through September 2026, latest amendment of each; all issues"
   },
   "UNITE HERE, Local 11": {
+   "amount": 72000.0,
+   "period": "2025-2026",
+   "basis": "Form 635 Summary of Payments, lines A-D (payments to in-house employee lobbyists, payments to lobbying firms, activity expenses, other payments to influence), added over quarterly reports for January 2025 through September 2026, latest amendment of each; all issues"
+  },
+  "Unite Here, Local 11": {
    "amount": 72000.0,
    "period": "2025-2026",
    "basis": "Form 635 Summary of Payments, lines A-D (payments to in-house employee lobbyists, payments to lobbying firms, activity expenses, other payments to influence), added over quarterly reports for January 2025 through September 2026, latest amendment of each; all issues"

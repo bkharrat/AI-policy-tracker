@@ -1,0 +1,80 @@
+{
+ "id": "nj-2026-s-4795",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "S4795",
+ "title": "Requires public school employee to be natural person.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Requires all public school employees and contractors to be natural persons, which the sponsor statement says is meant to keep AI from replacing school staff",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-10-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-10-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-10-08",
+  "last_action": "2026-10-08",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced in the Senate, Referred to Senate Education Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "John Burzichelli",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-003"
+  },
+  {
+   "name": "Gordon Johnson",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-037"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 63,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.165
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/S5000/4795_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S4795/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

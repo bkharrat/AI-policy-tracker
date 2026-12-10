@@ -1,0 +1,86 @@
+{
+ "id": "ak-2025-hcr-3",
+ "jurisdiction": {
+  "code": "AK",
+  "name": "Alaska",
+  "level": "state"
+ },
+ "session": "34th Legislature",
+ "identifier": "HCR3",
+ "title": "Ai Legislative Task Force",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Concurrent resolution establishing a Joint Legislative Task Force on Artificial Intelligence",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-26",
+  "last_action": "2025-05-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "COSPONSOR(S): HOLLAND",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "George Rauscher",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-O"
+  },
+  {
+   "name": "Mia Costello",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Ky Holland",
+   "party": "Nonpartisan",
+   "role": "cosponsor",
+   "district": "HD-009"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 573,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.akleg.gov/PDF/34/Bills/HCR003B.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AK/bill/HCR3/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

@@ -1,0 +1,99 @@
+{
+ "id": "ca-2025-ab-101",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB101",
+ "title": "Budget Act of 2025.",
+ "summary": {
+  "text": "An act making appropriations for the support of the government of the State of California and for several public purposes in accordance with the provisions of Section 12 of Article IV of the Constitution of the State of California, relating to the state budget, to take effect immediately, budget bill.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Budget Act Sec. 11.25 bars spending on state generative AI projects absent specified review and public discussion",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-08"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-08",
+  "last_action": "2025-06-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Re-referred to Com. on B. & F. R.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jesse Gabriel",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-046"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-20",
+   "chamber": "lower",
+   "motion": "AB 101 Gabriel Assembly Third Reading",
+   "yes": 53,
+   "no": 17,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB101"
+  },
+  {
+   "date": "2025-06-11",
+   "chamber": "upper",
+   "motion": "Do pass",
+   "yes": 10,
+   "no": 6,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB101"
+  }
+ ],
+ "signals": {
+  "days_since_action": 541,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB101#98AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB101/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

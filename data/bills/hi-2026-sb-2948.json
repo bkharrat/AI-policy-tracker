@@ -1,0 +1,164 @@
+{
+ "id": "hi-2026-sb-2948",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB2948",
+ "title": "Relating To Insurance Fraud.",
+ "summary": {
+  "text": "Prohibits certain solicitation and inducement practices relating to insurance claims. Establishes disaster-related insurance fraud offenses. Broadens the scope of the offense of insurance fraud and the acts that constitute insurance fraud. Clarifies the penalties for the offense of insurance fraud and the capabilities and operations of the Insurance Fraud Investigations Branch, including the annual report to the Legislature and the use of fraud analytics. Reiterates protections for insurance fraud whistleblowers. Appropriates funds. Effective 7/1/3000. (HD2)",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Insurance fraud bill lets the fraud branch deploy AI-based fraud analytics, which may not be the sole basis for enforcement",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-23",
+  "last_action": "2026-03-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Report adopted; referred to the committee(s) on FIN as amended in HD 2 with Representative(s) Garcia voting aye with reservations; none voting no (0) and Representative(s) Cochran, Lowen, Perruso, Quinlan excused (4).",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Angus McKelvey",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Jarrett Keohokalole",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-024"
+  },
+  {
+   "name": "Michelle Kidani",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Tim Richards",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-004"
+  },
+  {
+   "name": "Stanley Chang",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Carol Fukunaga",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Troy Hashimoto",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Dru Kanuha",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Sharon Moriwaki",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Glenn Wakai",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-11",
+   "chamber": "upper",
+   "motion": "Senate Commerce and Consumer Protection: Passed, With Amendments",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2948&year=2026"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "upper",
+   "motion": "Senate Ways and Means: Passed, With Amendments",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2948&year=2026"
+  },
+  {
+   "date": "2026-03-04",
+   "chamber": "upper",
+   "motion": "Senate Judiciary: Passed, With Amendments",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2948&year=2026"
+  }
+ ],
+ "signals": {
+  "days_since_action": 255,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB2948_HD2_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/SB2948/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

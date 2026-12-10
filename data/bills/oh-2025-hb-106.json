@@ -1,0 +1,108 @@
+{
+ "id": "oh-2025-hb-106",
+ "jurisdiction": {
+  "code": "OH",
+  "name": "Ohio",
+  "level": "state"
+ },
+ "session": "136th General Assembly",
+ "identifier": "HB106",
+ "title": "Enact Alyssa's Law",
+ "summary": {
+  "text": "To enact Alyssa's Law to establish a pilot grant program for public and chartered nonpublic schools to purchase panic alert systems or contract for artificial intelligence firearm detection software and to make an appropriation.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Alyssa's Law grant program funds school panic alert systems or AI firearm detection software",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-18"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-18",
+  "last_action": "2025-02-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to committee: Finance",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Angela King",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-084"
+  },
+  {
+   "name": "Melanie Miller",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-067"
+  },
+  {
+   "name": "Sean Brennan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-014"
+  },
+  {
+   "name": "Gary Click",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-088"
+  },
+  {
+   "name": "Kellie Deeter",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-054"
+  },
+  {
+   "name": "Beth Lear",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-061"
+  },
+  {
+   "name": "Josh Williams",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-044"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 652,
+  "bipartisan_share": 0.143,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb106/00_IN/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OH/bill/HB106/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "il-2025-sb-1677",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "SB1677",
+ "title": "SCH CD-TEACHER EVALUATION PLAN",
+ "summary": {
+  "text": "Amends the Evaluation of Certified Employees Article of the School Code. Provides that a teacher evaluation plan shall prohibit an evaluator from using artificial intelligence tools to perform teacher evaluation tasks.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Bill's sole change bars teacher evaluators from using AI tools for evaluation tasks",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-05",
+  "last_action": "2025-04-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Rule 3-9(a) / Re-referred to Assignments",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Christopher Belt",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-057"
+  },
+  {
+   "name": "Adriane Johnson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-030"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 608,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=200372&DocName=10400SB1677&DocNum=1677&DocTypeID=SB&LegID=160585&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/SB1677/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

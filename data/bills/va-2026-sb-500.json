@@ -1,0 +1,89 @@
+{
+ "id": "va-2026-sb-500",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB500",
+ "title": "Health insurance; prior authorization for health care services.",
+ "summary": {
+  "text": "Health insurance; prior authorization for health care services. Decreases from 72 hours to 24 hours and from seven days to five days the time by which a health insurance carrier is required to respond to expedited and standard requests for prior authorization for health care services, respectively. The bill prohibits a carrier from (i) denying a claim for the provision of dental services by a dentist or oral surgeon for failure to obtain prior authorization if the dentist or oral surgeon calls the dental plan during business hours to obtain such prior authorization and is unable to reach the dental plan or is placed on hold for longer than 15 minutes and (ii) downcoding a claim if a prior authorization was approved. The bill requires carriers to establish a system in which providers with high prior authorization approval rates are not required to obtain prior authorization for routine health care services. Additionally, the bill provides that if a prior authorization request is denied, the carrier is required to notify providers and enrollees if artificial-intelligence based tools were used in reviewing the request.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Prior authorization bill requires carriers to disclose any AI-based tool used in reviewing a denied request",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-01-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Passed by indefinitely in Commerce and Labor (9-Y 6-N)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Bill DeSteph",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-020"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-26",
+   "chamber": "upper",
+   "motion": "Passed by indefinitely in Commerce and Labor (9-Y 6-N)",
+   "yes": 9,
+   "no": 6,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/SB500/20261/S2V631"
+  }
+ ],
+ "signals": {
+  "days_since_action": 318,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20261/SB500/text/SB500",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/SB500/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

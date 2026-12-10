@@ -1,0 +1,125 @@
+{
+ "id": "md-2025-sb-429",
+ "jurisdiction": {
+  "code": "MD",
+  "name": "Maryland",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB429",
+ "title": "Excellence in Maryland Public Schools Act",
+ "summary": {
+  "text": "Altering the definitions of \"target per pupil foundation amount\", \"collaborative time per pupil amount\", \"compensatory education per pupil amount\", \"English learner per pupil amount\", \"special education per pupil amount\", \"growth in the target per pupil foundation amount\", and \"change in the per pupil amount\"; directing county boards of education to provide certain funding to local workforce development boards to support the Career Counseling Program for Middle and High School Students; etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Exempts procurement and use of AI digital learning tools from a school digital tool requirement through 2027-28 (cross-file of HB 504)",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-01"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-02"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-21",
+  "last_action": "2025-04-02",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred Rules and Executive Nominations",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Nick Charles",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-025"
+  },
+  {
+   "name": "Cheryl Kagan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Nancy King",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-039"
+  },
+  {
+   "name": "Clarence Lam",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Chris West",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-042"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-03-31",
+   "chamber": "upper",
+   "motion": "Floor Amendment 553728/1 (Senator Gallion) Rejected",
+   "yes": 14,
+   "no": 30,
+   "result": "fail",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/Senate/0745.pdf"
+  },
+  {
+   "date": "2025-04-01",
+   "chamber": "upper",
+   "motion": "Third Reading Passed",
+   "yes": 33,
+   "no": 13,
+   "result": "pass",
+   "url": "https://mgaleg.maryland.gov/2025RS/votes/Senate/0782.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 617,
+  "bipartisan_share": 0.2,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mgaleg.maryland.gov/2025RS/bills/sb/sb0429t.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MD/bill/SB429/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "us-119-hr-3854",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 3854",
+ "title": "Modernizing All Veterans and Survivors",
+ "summary": {
+  "text": "Modernizing All Veterans and Survivors Claims Processing Act   This bill requires the Department of Veterans Affairs (VA) to plan and implement certain technological improvements to its systems, particularly in relation to the processing of claims and benefits.  First, the bill requires the VA to submit to Congress its plan to make available an automation tool for processing claims. Such tool must automate the retrieval of the records of the veteran, compile evidence relevant to the determination of the claim, provide automated decision support relevant to the determination, automate information sharing between federal agencies, and assist in generating correspondence regarding the claim.  Within one year of submitting this plan, the VA must ensure that each VA program office responsible for processing claims for pension or survivor benefits has an automation tool that at least assists in generating correspondence regarding the claim.  The VA must also implement policies, processes, and technological capabilities to ensure that a claims processor is made aware of and assigned to address situations when (1) there is an increase in the amount of dependency compensation paid to a beneficiary for a child, and (2) any educational assistance is paid to the child of a veteran.  Finally, the VA must submit a plan to Congress to ensure documents in the Veterans Benefits Management System are correctly labeled when uploaded.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/3854/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Requires a VA plan to expand claims automation tools that provide automated decision support for benefit determinations",
+ "topics": [
+  "consequential-decisions",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-06-09"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-06-09"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-09-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-06-09",
+  "last_action": "2025-09-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Valadao, David G. [R-CA-22]",
+   "party": "R",
+   "role": "primary",
+   "district": "22"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 450,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/3854/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3854",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

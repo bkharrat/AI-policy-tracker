@@ -1,0 +1,78 @@
+{
+ "id": "al-2025-hb-208",
+ "jurisdiction": {
+  "code": "AL",
+  "name": "Alabama",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB208",
+ "title": "Secretary of Information Technology, duties regarding cybertechnology technology quality assurance for state agencies further provided",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: IT governance bill directs rules for a state technology quality assurance board setting ethical, security and compliance rules for agency use of novel technologies including AI",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-06",
+  "last_action": "2025-02-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Pending House State Government",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Mike Shaw",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-047"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 672,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2025RS/HB208-int.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AL/bill/HB208/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

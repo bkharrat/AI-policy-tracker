@@ -1,0 +1,89 @@
+{
+ "id": "va-2025-hb-2662",
+ "jurisdiction": {
+  "code": "VA",
+  "name": "Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB2662",
+ "title": "Hospital Oversight Fund, etc.; established, health care credentialing and billing oversight.",
+ "summary": {
+  "text": "Health care credentialing and billing oversight; Hospital Oversight Fund established; Independent Credentialing Review Board established; Medicaid Billing Oversight Task Force established; reports. Establishes a Hospital Oversight Fund, Independent Credentialing Review Board, and Medicaid Billing Oversight Task Force to fund and carry out oversight of credentialing, as that term is defined in the bill, for health care providers and Medicaid billing. The bill establishes protections for whistleblowers that report unsafe medical practices, fraudulent billing, or noncompliance with credentialing standards to the Department of Health; directs the Department to establish and maintain a statewide database for health care provider credentialing; and authorizes the Department to enter into public-private partnerships to conduct compliance audits.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Requires Medicaid billing oversight systems to use advanced analytics and machine learning for fraud detection and audits",
+ "topics": [
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-15"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-15"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-15",
+  "last_action": "2025-02-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left in Health and Human Services",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Bonita Anthony",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-092"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-01-28",
+   "chamber": "lower",
+   "motion": "Subcommittee recommends laying on the table (8-Y 0-N)",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://lis.virginia.gov/vote-details/HB2662/20251/H24003V2511286"
+  }
+ ],
+ "signals": {
+  "days_since_action": 673,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lis.virginia.gov/bill-details/20251/HB2662/text/HB2662HC1",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/VA/bill/HB2662/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

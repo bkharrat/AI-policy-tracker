@@ -1,0 +1,80 @@
+{
+ "id": "ms-2025-sb-2834",
+ "jurisdiction": {
+  "code": "MS",
+  "name": "Mississippi",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "SB2834",
+ "title": "ITS; prohibit from contracting with certain entities in mainland China or BIS sanctioned countries.",
+ "summary": {
+  "text": "An Act To Amend Sections 25-53-5, 25-53-123, 25-53-109, 25-53-125, 25-53-25, 25-53-121, 25-53-21 And 25-53-191, Mississippi Code Of 1972, To Prohibit The Department Of Information Technology Services From Contracting With Business Entities Whose Primary Purpose Is Software Development Or Artificial Intelligence Research And Development In Mainland China Or Countries Sanctioned By The United States Bureau Of Industry And Security; And For Related Purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Bars the state IT agency from contracting with entities that run software or AI research and development facilities in China or sanctioned countries",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-20",
+  "last_action": "2025-02-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died On Calendar",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Scott DeLano",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-050"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 665,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://billstatus.ls.state.ms.us/documents/2025/html/SB/2800-2899/SB2834IN.htm",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-02-13"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MS/bill/SB2834/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

@@ -1,0 +1,84 @@
+{
+ "id": "tx-2025-hb-235",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB235",
+ "title": "Relating to civil and criminal liability for the unlawful disclosure or promotion of intimate visual material.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Sole change extends civil and criminal intimate-material liability to depictions created or modified with an AI application",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-11-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-11-12",
+  "last_action": "2025-03-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left pending in committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Ryan Guillen",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-031"
+  },
+  {
+   "name": "Penny Morales Shaw",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-148"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 625,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00235I.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB235/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

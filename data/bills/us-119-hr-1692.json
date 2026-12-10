@@ -1,0 +1,84 @@
+{
+ "id": "us-119-hr-1692",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 1692",
+ "title": "PATHS Act",
+ "summary": {
+  "text": "Producing Advanced Technologies for Homeland Security Act or the PATHS Act   This bill extends through FY2028 the authority of the Department of Homeland Security (DHS) to use other transactions (OT) to carry out research and prototype projects when the use of contracts, grants, and cooperative agreements is not feasible or appropriate. (OTs, in contrast to traditional procurement contracts, are exempt from many federal procurement laws and regulations.) DHS must notify Congress within 72 hours of using or extending this authority for research and development projects related to artificial intelligence technology and must offer to brief Congress on the rationale for such a decision.   The bill also lowers from $4 million to $1 million the minimum value of contract awards that DHS must publicly report on its website.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/1692/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: DHS R&D pilot extension adds a 72-hour congressional notice whenever other transaction authority is used for AI technology",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-03-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-27",
+  "last_action": "2025-03-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Guest, Michael [R-MS-3]",
+   "party": "R",
+   "role": "primary",
+   "district": "3"
+  },
+  {
+   "name": "Rep. Thanedar, Shri [D-MI-13]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "13"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 638,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/1692/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1692",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

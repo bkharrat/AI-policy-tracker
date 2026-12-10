@@ -1,0 +1,87 @@
+{
+ "id": "or-2025-sb-1089",
+ "jurisdiction": {
+  "code": "OR",
+  "name": "Oregon",
+  "level": "state"
+ },
+ "session": "2025 Legislative Measures",
+ "identifier": "SB1089",
+ "title": "Relating to information technology; declaring an emergency.",
+ "summary": {
+  "text": "Tells state agencies to buy common software through an online portal. Allows the agencies to buy the software through normal buying processes. Tells a state agency to start a program to give grants and loans to other state agencies so that they can replace their old computers and software, and for other purposes. Says that the agencies must pay back the moneys from cost savings. (Flesch Readability Score: 64.2). Requires contracting agencies to purchase common off-the-shelf software or other information technology products or services that do not require customization through an information technology marketplace portal. Authorizes the State Chief Information Officer to select and preapprove an information technology marketplace portal for use. Specifies features that the information technology marketplace portal must have. Exempts purchases through the information technology marketplace portal from the application of certain provisions of the Public Contracting Code. Requires the Oregon Department of Administrative Services to create a program to award grants and provide loans to state agencies for replacing outdated information technology and for certain other purposes. Creates an advisory board that the department must consult in awarding grants and providing loans. Establishes the Technology Modernization Fund and appropriates moneys in the fund to the department for the purpose of the department's program. Declares an emergency, effective on passage.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: IT modernization fund lists funding projects that develop or implement AI as one of its purposes",
+ "topics": [
+  "government-use",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-25"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-25"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-25",
+  "last_action": "2025-06-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "In committee upon adjournment.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Aaron Woods",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-013"
+  },
+  {
+   "name": "Lew Frederick",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 531,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/SB1089/Introduced",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-06-27"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OR/bill/SB1089/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

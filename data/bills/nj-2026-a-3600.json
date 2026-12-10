@@ -1,0 +1,90 @@
+{
+ "id": "nj-2026-a-3600",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A3600",
+ "title": "Prohibits election-related identity theft; upgrades dissemination of false campaign communications to third degree crime.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Election identity theft bill newly covers falsely depicting another person through computer software (deepfakes), alongside a campaign-ad penalty upgrade",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-12-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Combined with A3585 (ACS)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Louis Greenwald",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-006"
+  },
+  {
+   "name": "Mitchelle Drulis",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-016"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-12-07",
+   "chamber": "lower",
+   "motion": "Assembly Judiciary Committee: Reported with Substitution",
+   "yes": 3,
+   "no": 2,
+   "result": "fail",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3600"
+  }
+ ],
+ "signals": {
+  "days_since_action": 3,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.198
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A4000/3600_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A3600/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

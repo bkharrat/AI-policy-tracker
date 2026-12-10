@@ -1,0 +1,84 @@
+{
+ "id": "tx-2025-hb-401",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB401",
+ "title": "Relating to a criminal offense for creating and distributing certain misleading videos with the intent to influence the outcome of an election.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Election deep fake video offense; the bill removes the 30-day window so creating and distributing such videos is an offense at any time",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2024-11-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-28"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-03"
+  }
+ ],
+ "dates": {
+  "introduced": "2024-11-12",
+  "last_action": "2025-04-03",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left pending in committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Mary Gonzalez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-075"
+  },
+  {
+   "name": "Penny Morales Shaw",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-148"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 616,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00401I.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB401/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

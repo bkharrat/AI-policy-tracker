@@ -1,0 +1,91 @@
+{
+ "id": "ct-2025-sb-00817",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2025 General Assembly",
+ "identifier": "SB00817",
+ "title": "An Act Prohibiting Health Insurers From Using Software Tools To Automatically Downcode Health Insurance Claims.",
+ "summary": {
+  "text": "To prohibit any health insurer from using a software tool, including, but not limited to, artificial intelligence or an algorithm, to automatically downcode or deny a health insurance claim submitted by a health care provider without detailed review by a clinical peer.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Whole bill bars health insurers from using software tools, including AI or algorithms, to automatically downcode or deny claims without clinical peer review",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-01-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-21",
+  "last_action": "2025-01-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Joint Committee on Insurance and Real Estate",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Martin Looney",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "Saud Anwar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Herron Gaston",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-023"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 688,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2025/TOB/S/PDF/2025SB-00817-R00-SB.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/SB00817/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

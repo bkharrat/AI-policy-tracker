@@ -1,0 +1,120 @@
+{
+ "id": "nj-2026-s-4924",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "S4924",
+ "title": "Revises \"Fair Price Protection Act.\"",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Amends the Fair Price Protection Act's surveillance pricing ban (exceptions and enforcement); algorithmic pricing is the subject",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-11-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-11-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-11-23",
+  "last_action": "2026-11-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced in the Senate, Referred to Senate Commerce Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Paul Sarlo",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-036"
+  },
+  {
+   "name": "Vin Gopal",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "John Burzichelli",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Shirley Turner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Vincent Polistina",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "James Beach",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-006"
+  },
+  {
+   "name": "Linda Greenstein",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Patrick Diegnan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-018"
+  },
+  {
+   "name": "Nilsa Cruz-Perez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 17,
+  "bipartisan_share": 0.111,
+  "lobbying_filings": 0,
+  "momentum": 0.191
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/S5000/4924_I1.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/S4924/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

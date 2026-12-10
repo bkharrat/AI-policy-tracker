@@ -1,0 +1,103 @@
+{
+ "id": "ri-2025-s-0563",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "S0563",
+ "title": "Prohibits the distribution, transfer, or possession of any material that depicts a minor engaging in sexually explicit conduct and is obscene and lacks serious literary, artistic, political, or scientific value.",
+ "summary": {
+  "text": "CRIMINAL OFFENSES -- CHILDREN - Prohibits the distribution, transfer, or possession of any material that depicts a minor engaging in sexually explicit conduct and is obscene and lacks serious literary, artistic, political, or scientific value.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: New obscene child depiction crime covers computer-generated images and does not require that the depicted minor exist",
+ "topics": [
+  "election-deepfakes",
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-26"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-26",
+  "last_action": "2025-02-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, referred to Senate Judiciary",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jessica de la Cruz",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-023"
+  },
+  {
+   "name": "Elaine Morgan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-034"
+  },
+  {
+   "name": "Gordon Rogers",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-021"
+  },
+  {
+   "name": "John Burke",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Todd Patalano",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-026"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 652,
+  "bipartisan_share": 0.4,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText25/SenateText25/S0563.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/S0563/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

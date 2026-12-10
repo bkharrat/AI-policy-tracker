@@ -1,0 +1,137 @@
+{
+ "id": "wa-2025-hb-1671",
+ "jurisdiction": {
+  "code": "WA",
+  "name": "Washington",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB1671",
+ "title": "Protecting personal data privacy.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Privacy act gives rights to opt out of and question profiling for solely automated decisions and requires assessments for profiling",
+ "topics": [
+  "consequential-decisions",
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-28"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-28"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-28",
+  "last_action": "2026-01-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "By resolution, reintroduced and retained in present status.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Shelley Kloba",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-001B"
+  },
+  {
+   "name": "Mary Fosse",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038B"
+  },
+  {
+   "name": "Beth Doglio",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022A"
+  },
+  {
+   "name": "Lisa Parshley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022B"
+  },
+  {
+   "name": "Liz Berry",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036B"
+  },
+  {
+   "name": "Alex Ramel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040B"
+  },
+  {
+   "name": "Shaun Scott",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-043B"
+  },
+  {
+   "name": "Jamila Taylor",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-030A"
+  },
+  {
+   "name": "Tarra Simmons",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023A"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-02-14",
+   "chamber": "lower",
+   "motion": "House Committee on Technology, Economic Development, & Veterans: 1st substitute bill be substituted, do pass",
+   "yes": 7,
+   "no": 4,
+   "result": "pass",
+   "url": "https://app.leg.wa.gov/billsummary/majorityminority/recommendation?type=majority&legId=133391&actionText=TEDV%20-%20Majority%3B%201st%20substitute%20bill%20be%20substituted%2C%20do%20pass.&mId=32783&isInit=False&biennium=2025-26"
+  }
+ ],
+ "signals": {
+  "days_since_action": 332,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/House%20Bills/1671-S.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WA/bill/HB1671/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

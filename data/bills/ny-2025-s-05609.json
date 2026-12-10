@@ -1,0 +1,130 @@
+{
+ "id": "ny-2025-s-05609",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "S05609",
+ "title": "Prohibits the use of biometric surveillance technology by law enforcement; establishes the biometric surveillance regulation task force; provides for the expiration and repeal of certain provisions.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Prohibits law enforcement use of biometric surveillance technology such as facial recognition and creates a task force to study its regulation",
+ "topics": [
+  "facial-recognition",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-25"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-25",
+  "last_action": "2026-02-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "REPORTED AND COMMITTED TO CODES",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Julia Salazar",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Brad Hoylman-Sigal",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-047"
+  },
+  {
+   "name": "Jamaal Bailey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-036"
+  },
+  {
+   "name": "Jabari Brisport",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "Robert Jackson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-031"
+  },
+  {
+   "name": "Liz Krueger",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-028"
+  },
+  {
+   "name": "Luis Sepulveda",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-032"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-05",
+   "chamber": "upper",
+   "motion": "Senate Internet And Technology Committee Vote",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S5609#SC1"
+  },
+  {
+   "date": "2026-02-25",
+   "chamber": "upper",
+   "motion": "Senate Internet And Technology Committee Vote",
+   "yes": 5,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S5609#SC2"
+  }
+ ],
+ "signals": {
+  "days_since_action": 288,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=S05609&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#S05609",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/S05609/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "ma-2025-s-2516",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "S2516",
+ "title": "Establishing the Massachusetts data privacy act",
+ "summary": {
+  "text": "For legislation to establish the Massachusetts Data Privacy Protection Act, report the accompanying bill (Senate, No. 2516).",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Data privacy act requires privacy notices to disclose use of personal data to train or use AI systems and gives rights to question automated profiling decisions",
+ "topics": [
+  "consequential-decisions",
+  "sexual-deepfakes",
+  "disclosure-labeling",
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-05-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-05-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-12",
+  "last_action": "2025-09-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "New draft substituted, see S2608",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [],
+ "signals": {
+  "days_since_action": 441,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/S2516.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/S2516/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

@@ -1,0 +1,108 @@
+{
+ "id": "nc-2025-s-579",
+ "jurisdiction": {
+  "code": "NC",
+  "name": "North Carolina",
+  "level": "state"
+ },
+ "session": "2025-2026 Session",
+ "identifier": "S579",
+ "title": "Transforming the High School Experience",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: High school pilot requires a contract with Khan Academy for the Khanmigo AI tutor and study of AI uses for career exploration",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-25"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-25",
+  "last_action": "2025-04-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Re-ref Com On Rules and Operations of the Senate",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Michael Lee",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-007"
+  },
+  {
+   "name": "Vickie Sawyer",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-037"
+  },
+  {
+   "name": "Eddie Settle",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-036"
+  },
+  {
+   "name": "Val Applewhite",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "Woodson Bradley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-042"
+  },
+  {
+   "name": "Jay Chaudhuri",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Kandie Smith",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 589,
+  "bipartisan_share": 0.429,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ncleg.gov/Sessions/2025/Bills/Senate/PDF/S579v2.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NC/bill/S579/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

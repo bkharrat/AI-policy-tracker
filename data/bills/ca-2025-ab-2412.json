@@ -1,0 +1,126 @@
+{
+ "id": "ca-2025-ab-2412",
+ "jurisdiction": {
+  "code": "CA",
+  "name": "California",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB2412",
+ "title": "State agencies or departments: public communications.",
+ "summary": {
+  "text": "An act to amend Section 11549.66 of the Government Code, relating to artificial intelligence.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Amends the state-agency generative AI communications disclaimer law (Gov. Code 11549.66), including chatbot interactions",
+ "topics": [
+  "chatbots-minors",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-20"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-09"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-05-04"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-06-26"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-20",
+  "last_action": "2026-06-26",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "In committee: Set, final hearing. Hearing canceled at the request of author.",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Diane Dixon",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-072"
+  },
+  {
+   "name": "Tri Ta",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-070"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-07",
+   "chamber": "lower",
+   "motion": "Do pass as amended, and be re-referred to the Committee on [Appropriations] with recommendation: To Consent Calendar",
+   "yes": 15,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2412"
+  },
+  {
+   "date": "2026-04-22",
+   "chamber": "lower",
+   "motion": "Do pass. To Consent Calendar",
+   "yes": 13,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2412"
+  },
+  {
+   "date": "2026-05-04",
+   "chamber": "lower",
+   "motion": "AB 2412 Ta Consent Calendar Second Day Regular Session",
+   "yes": 73,
+   "no": 0,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2412"
+  },
+  {
+   "date": "2026-06-09",
+   "chamber": "upper",
+   "motion": "Do pass, but first be re-referred to the Committee on [Privacy, Digital Technologies, and Consumer Protection]",
+   "yes": 12,
+   "no": 1,
+   "result": "pass",
+   "url": "https://leginfo.legislature.ca.gov/faces/billVotesClient.xhtml?bill_id=202520260AB2412"
+  }
+ ],
+ "signals": {
+  "days_since_action": 167,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2412#97AMD",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CA/bill/AB2412/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

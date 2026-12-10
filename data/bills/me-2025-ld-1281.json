@@ -1,0 +1,126 @@
+{
+ "id": "me-2025-ld-1281",
+ "jurisdiction": {
+  "code": "ME",
+  "name": "Maine",
+  "level": "state"
+ },
+ "session": "132nd Legislature",
+ "identifier": "LD1281",
+ "title": "An Act to Address the Safety of Nurses and Improve Patient Care by Enacting the Maine Quality Care Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Nurse staffing act bars facilities from using AI-based systems that limit or substitute for direct RN patient care",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-25"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-25",
+  "last_action": "2026-04-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "The Bill was in the possession of the House when the Legislature adjourned Sine Die and was placed in the Legislative Files. (DEAD)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Stacy Brenner",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-030"
+  },
+  {
+   "name": "Matthew Beck",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-122"
+  },
+  {
+   "name": "Matthea Larsen Daughtry",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-023"
+  },
+  {
+   "name": "Gary Friedmann",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Valli Geiger",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Amy Roeder",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-023"
+  },
+  {
+   "name": "Kilton Webb",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-098"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-10",
+   "chamber": "upper",
+   "motion": "Reference RC #95",
+   "yes": 18,
+   "no": 15,
+   "result": "pass",
+   "url": "https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280097707&chamber=Senate&serialnumber=95"
+  }
+ ],
+ "signals": {
+  "days_since_action": 225,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0509&item=1&snum=132",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-04-29"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/ME/bill/LD1281/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

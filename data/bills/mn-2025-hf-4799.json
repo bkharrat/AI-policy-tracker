@@ -1,0 +1,78 @@
+{
+ "id": "mn-2025-hf-4799",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "HF4799",
+ "title": "School safety video analytics grant program established, report required, and money appropriated.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Creates and funds a school safety grant program for AI-based video analytics, with facial recognition limits and evaluation of AI effectiveness",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-04-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-04-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-07"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-07",
+  "last_action": "2026-04-07",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduction and first reading, referred to Education Finance",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Andrew Myers",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-045A"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 247,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/4799/versions/0/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/HF4799/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "tx-2025-hb-4585",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB4585",
+ "title": "Relating to the submission, payment, and audit of certain claims for and utilization review of health services, including services provided under the Medicaid managed care and child health plan programs.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Health claims bill bars utilization review agents from delegating utilization review to an AI application",
+ "topics": [
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-12"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-04-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-12",
+  "last_action": "2025-04-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Left pending in committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "David Spiller",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-068"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 590,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB04585I.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB4585/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

@@ -13,8 +13,8 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 1,
- "inclusion_reason": "AI definition and AI terms throughout the text",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: Expands the media literacy definition for instructional materials; the AI literacy definition is existing law left unchanged",
  "topics": [],
  "topics_overridden": false,
  "stage": "dead",
@@ -64,13 +64,15 @@
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2452#99INT",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/AB2452/2025",
-   "retrieved_at": "2026-12-10T04:15:31Z"
+   "retrieved_at": "2026-12-10T06:36:52Z"
   }
  ],
- "updated_at": "2026-12-10T04:15:31Z"
+ "updated_at": "2026-12-10T06:36:52Z"
 }

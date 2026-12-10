@@ -1,0 +1,88 @@
+{
+ "id": "fl-2026-s-0920",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S0920",
+ "title": "Mathematics Education",
+ "summary": {
+  "text": "Providing requirements for mathematics pathways established by a certain workgroup; requiring the Department of Education to develop applied algebra courses; providing requirements for the applied algebra courses; requiring the department to collaborate with the Board of Governors of the State University System to ensure the courses are accepted as mathematics credits for state university admissions, etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Math education bill has a dedicated section directing the Department of Education to recommend an adaptive AI tool for K-12 math instruction",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-05"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-16",
+  "last_action": "2026-03-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Appropriations Committee on Pre-K - 12 Education",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Don Gaetz",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-001"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-20",
+   "chamber": "upper",
+   "motion": "Senate Education Pre-K - 12",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/920/Vote/2026-01-20%200100PM~S00920%20Vote%20Record.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 272,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/920/BillText/Filed/HTML",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-13"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/S0920/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

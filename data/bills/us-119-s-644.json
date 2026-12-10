@@ -1,0 +1,78 @@
+{
+ "id": "us-119-s-644",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 644",
+ "title": "Modernizing Retrospective Regulatory Review Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Requires OMB guidance on how agencies can identify, procure and use algorithmic tools and AI to conduct retrospective regulatory reviews",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-02-20"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-02-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-20",
+  "last_action": "2025-02-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Lee, Mike [R-UT]",
+   "party": "R",
+   "role": "primary",
+   "district": "UT"
+  },
+  {
+   "name": "Sen. Lummis, Cynthia M. [R-WY]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "WY"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 658,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/644/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/644",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

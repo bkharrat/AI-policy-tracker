@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "defines an AI term inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "Reviewed individually: Election omnibus; the AI and materially deceptive media definitions are existing law restated without change",
  "topics": [
   "election-deepfakes"
  ],
@@ -68,13 +68,15 @@
  "headlines": [],
  "text_url": "https://www.nmlegis.gov/Sessions/25%20Regular/bills/senate/SB0218.pdf",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NM/bill/SB218/2025",
-   "retrieved_at": "2026-12-10T04:15:31Z"
+   "retrieved_at": "2026-12-10T06:36:52Z"
   }
  ],
- "updated_at": "2026-12-10T04:15:31Z"
+ "updated_at": "2026-12-10T06:36:52Z"
 }

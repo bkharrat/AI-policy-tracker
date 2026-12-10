@@ -1,0 +1,80 @@
+{
+ "id": "fl-2026-s-1202",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S1202",
+ "title": "Eyewitness Identification",
+ "summary": {
+  "text": "Revising eyewitness identification procedures; requiring a law enforcement officer to record, as completely as possible, an eyewitness's description of the possible perpetrator of a crime and include the description in the offense report; providing that if facial recognition technology is used to identify a suspect, a lineup may not be conducted unless certain conditions are met; requiring a law enforcement officer or agency to make efforts to perform a lineup rather than use a show-up or a first-time-in-court identification, etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Eyewitness identification bill bars a lineup after a facial recognition identification unless there is an independent basis",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-06",
+  "last_action": "2026-03-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Criminal Justice",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Keith Truenow",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-013"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 272,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/1202/BillText/Filed/HTML",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-13"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/S1202/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

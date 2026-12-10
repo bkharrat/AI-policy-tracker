@@ -1,0 +1,71 @@
+{
+ "id": "sd-2026-hb-1139",
+ "jurisdiction": {
+  "code": "SD",
+  "name": "South Dakota",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1139",
+ "title": "Appropriate money for the ordinary expenses of the legislative, judicial, and executive departments of the state, the current expenses of state institutions, interest on the public debt, and common schools.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: General appropriations include a specific $12,600 item for enterprise generative AI assistant subscriptions (small but AI-specific)",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-26",
+  "last_action": "2026-03-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Committee on Appropriations Tabled, Passed, YEAS 18, NAYS 0. J.J. 74",
+  "chamber": null
+ },
+ "sponsors": [],
+ "votes": [],
+ "signals": {
+  "days_since_action": 274,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://mylrc.sdlegislature.gov/api/Documents/297483.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/SD/bill/HB1139/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

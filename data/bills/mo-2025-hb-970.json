@@ -1,0 +1,110 @@
+{
+ "id": "mo-2025-hb-970",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB970",
+ "title": "Establishes provisions relating to video lottery gaming terminals, licenses, and regulation",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Video lottery bill requires that operators' surveillance video not use facial recognition technology",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-22"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-23"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-09"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-05-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-22",
+  "last_action": "2025-05-08",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Public Hearing Held (S)",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Bill Hardwick",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-121"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-07",
+   "chamber": "lower",
+   "motion": "House: HBs PERFECTION - INFORMAL *HCS HB 970, A.A.",
+   "yes": 109,
+   "no": 34,
+   "result": "pass",
+   "url": "https://documents.house.mo.gov/billtracking/bills251/rollcalls/049.011.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "chamber": "lower",
+   "motion": "House: HBs PERFECTION - INFORMAL *HCS HB 970, A.A.",
+   "yes": 74,
+   "no": 70,
+   "result": "pass",
+   "url": "https://documents.house.mo.gov/billtracking/bills251/rollcalls/049.012.pdf"
+  },
+  {
+   "date": "2025-04-09",
+   "chamber": "lower",
+   "motion": "House: HBs FOR THIRD READING HCS HB 970, A.A.",
+   "yes": 83,
+   "no": 73,
+   "result": "pass",
+   "url": "https://documents.house.mo.gov/billtracking/bills251/rollcalls/051.003.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 581,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://documents.house.mo.gov/billtracking/bills251/hlrbillspdf/0968H.02D.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/HB970/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

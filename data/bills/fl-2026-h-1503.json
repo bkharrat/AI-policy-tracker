@@ -1,0 +1,140 @@
+{
+ "id": "fl-2026-h-1503",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "H1503",
+ "title": "Computer Science Education and Certification",
+ "summary": {
+  "text": "Provides requirements for general education core courses with technology component; requires high school computer science courses to include instruction on artificial intelligence; requires SBE to establish separate computer science subject area coverages for specified grades & to continue comprehensive K--12 coverage; requires DOE to present recommended competencies for certain subject area coverages to state board by specified date; requires department to coordinate examinations for such subject area coverages by specified date.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Computer science education bill requires high school CS courses to include AI instruction and tech-integrated core courses to teach application of AI tools",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-09"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-15"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-25"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-09",
+  "last_action": "2026-03-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in returning Messages",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Mike Giallombardo",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-079"
+  },
+  {
+   "name": "Linda Chaney",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-061"
+  },
+  {
+   "name": "Susan Valdes",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-064"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-28",
+   "chamber": "lower",
+   "motion": "House Careers & Workforce Subcommittee",
+   "yes": 16,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flhouse.gov/Sections/Committees/billvote.aspx?VoteId=75666&IsPCB=1&BillId=84248"
+  },
+  {
+   "date": "2026-02-17",
+   "chamber": "lower",
+   "motion": "House Education & Employment Committee",
+   "yes": 19,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flhouse.gov/Sections/Committees/billvote.aspx?VoteId=76657&IsPCB=1&BillId=84248"
+  },
+  {
+   "date": "2026-02-25",
+   "chamber": "lower",
+   "motion": "House: Third Reading RCS#617",
+   "yes": 112,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1503/Vote/HouseVote_h01503c2617.PDF"
+  },
+  {
+   "date": "2026-03-06",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading RCS#3",
+   "yes": 33,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1503/Vote/SenateVote_h01503c2003.PDF"
+  },
+  {
+   "date": "2026-03-12",
+   "chamber": "lower",
+   "motion": "House: Third Reading RCS#816",
+   "yes": 105,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1503/Vote/HouseVote_h01503c2816.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 272,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/1503/BillText/c2/PDF",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-03-13"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/H1503/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

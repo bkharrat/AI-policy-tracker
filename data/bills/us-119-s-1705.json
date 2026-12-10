@@ -1,0 +1,206 @@
+{
+ "id": "us-119-s-1705",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 1705",
+ "title": "Chip Security Act",
+ "summary": {
+  "text": "Chip Security Act   This bill requires covered integrated circuit products (e.g., advanced computing chips) to incorporate certain security mechanisms.  Specifically, the bill directs the Department of Commerce to require any covered integrated circuit product to have chip security mechanisms that implement location verification before the product is exported, reexported, or in-country transferred to or in a foreign country.  Commerce must require any person that has received a license or other authorization under the Export Control Reform Act of 2018 to export, reexport, or in-country transfer a covered product to promptly report to Commerce's Bureau of Industry and Security if the person obtains credible information that the product has been diverted away from its intended location or has been subjected to tampering.  Commerce must, in coordination with the Department of Defense (DOD), conduct an assessment and report to Congress on whether additional chip security mechanisms should be adopted. If Commerce determines additional security measures are necessary, then Commerce must require any covered product to include the secondary chip security mechanisms before the product is exported, reexported, or in-country transferred to or in a foreign country.  The bill authorizes Commerce to take certain enforcement actions, such as verifying the ownership and location of a covered product that has been exported, reexported, or in-country transferred to or in a foreign country.  Commerce must coordinate with DOD, within two years of the bill's enactment and annually thereafter for three years, to assess new chip security mechanisms and report to Congress.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705/summary"
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Senate Chip Security Act requires location verification and security mechanisms on export-controlled advanced AI chips (judgment call: AI-chip export control)",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-05-08"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-05-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-08",
+  "last_action": "2025-05-08",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Cotton, Tom [R-AR]",
+   "party": "R",
+   "role": "primary",
+   "district": "AR"
+  },
+  {
+   "name": "Sen. Hassan, Margaret Wood [D-NH]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NH"
+  },
+  {
+   "name": "Sen. Lummis, Cynthia M. [R-WY]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "WY"
+  },
+  {
+   "name": "Sen. Schatz, Brian [D-HI]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HI"
+  },
+  {
+   "name": "Sen. Banks, Jim [R-IN]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "IN"
+  },
+  {
+   "name": "Sen. Ricketts, Pete [R-NE]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "NE"
+  },
+  {
+   "name": "Sen. McCormick, David [R-PA]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "PA"
+  },
+  {
+   "name": "Sen. Coons, Christopher A. [D-DE]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DE"
+  },
+  {
+   "name": "Sen. Hawley, Josh [R-MO]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "MO"
+  },
+  {
+   "name": "Sen. Warren, Elizabeth [D-MA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MA"
+  },
+  {
+   "name": "Sen. Cramer, Kevin [R-ND]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "ND"
+  },
+  {
+   "name": "Sen. Cortez Masto, Catherine [D-NV]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NV"
+  },
+  {
+   "name": "Sen. Kennedy, John [R-LA]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "LA"
+  },
+  {
+   "name": "Sen. Tillis, Thomas [R-NC]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "NC"
+  },
+  {
+   "name": "Sen. Tuberville, Tommy [R-AL]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "AL"
+  },
+  {
+   "name": "Sen. Alsobrooks, Angela D. [D-MD]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MD"
+  },
+  {
+   "name": "Sen. Kelly, Mark [D-AZ]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "AZ"
+  },
+  {
+   "name": "Sen. Slotkin, Elissa [D-MI]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MI"
+  },
+  {
+   "name": "Sen. Schumer, Charles E. [D-NY]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NY"
+  },
+  {
+   "name": "Sen. Moody, Ashley [R-FL]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "FL"
+  },
+  {
+   "name": "Sen. Schmitt, Eric [R-MO]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "MO"
+  },
+  {
+   "name": "Sen. Scott, Rick [R-FL]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "FL"
+  },
+  {
+   "name": "Sen. Blunt Rochester, Lisa [D-DE]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DE"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 581,
+  "bipartisan_share": 0.435,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

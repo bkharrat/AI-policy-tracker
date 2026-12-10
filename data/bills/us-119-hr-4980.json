@@ -1,0 +1,134 @@
+{
+ "id": "us-119-hr-4980",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 4980",
+ "title": "BITE Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Vector-borne disease prevention system must include an AI-enhanced early warning system that predicts disease activity",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-08-15"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-08-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-08-15",
+  "last_action": "2025-08-15",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on Energy and Commerce.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Gottheimer, Josh [D-NJ-5]",
+   "party": "D",
+   "role": "primary",
+   "district": "5"
+  },
+  {
+   "name": "Rep. Kean, Thomas H. [R-NJ-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "1"
+  },
+  {
+   "name": "Rep. Bacon, Don [R-NE-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Lawler, Michael [R-NY-17]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "17"
+  },
+  {
+   "name": "Rep. Carson, André [D-IN-7]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Magaziner, Seth [D-RI-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Bresnahan, Robert P. [R-PA-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Mannion, John W. [D-NY-22]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "22"
+  },
+  {
+   "name": "Rep. Keating, William R. [D-MA-9]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Mackenzie, Ryan [R-PA-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 482,
+  "bipartisan_share": 0.455,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/4980/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4980",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

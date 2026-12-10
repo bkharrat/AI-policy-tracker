@@ -1,0 +1,84 @@
+{
+ "id": "ga-2025-hb-1034",
+ "jurisdiction": {
+  "code": "GA",
+  "name": "Georgia",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB1034",
+ "title": "Georgia Tech Support Impersonation and Remote Access Protection Act; enact",
+ "summary": {
+  "text": "A BILL to be entitled an Act to amend Chapter 1 of Title 7 of the Official Code of Georgia Annotated, relating to financial institutions, so as to require that financial institutions provide customers the ability to place emergency holds on suspected fraudulent transactions; to amend Chapter 1 of Title 10 of the Official Code of Georgia Annotated, relating to selling and other trade practices; to amend Chapter 9 of Title 16 of the Official Code of Georgia Annotated, relating to forgery and fraudulent practices; to amend Chapter 15 of Title 17 of the Official Code of Georgia Annotated, relating to victim compensation; to amend Chapter 15 of Title 45 of the Official Code of Georgia Annotated, relating to general provisions relative to the attorney general, so as to require that the Attorney General create public awareness and training initiatives regarding certain financial crimes; to provide for definitions; to provide for a short title; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Fraud bill whose new crime covers AI-generated voice impersonation of businesses and directs AG training on AI voice impersonation",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-27"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-29"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-27",
+  "last_action": "2026-01-29",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Second Readers",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Sandra Scott",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-076"
+  },
+  {
+   "name": "Kim Schofield",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-063"
+  },
+  {
+   "name": "Viola Davis",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-087"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 315,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/240208",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/GA/bill/HB1034/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

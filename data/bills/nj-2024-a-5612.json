@@ -1,0 +1,116 @@
+{
+ "id": "nj-2024-a-5612",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2024-2025 Regular Session",
+ "identifier": "A5612",
+ "title": "Concerns parking violations that obstruct NJT bus operations and bicycle lanes in certain circumstances.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: New bus obstruction camera program may not use biometric identification, including facial recognition",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-05-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-05-05"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-12-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-05",
+  "last_action": "2026-01-06",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Received in the Senate, Referred to Senate Transportation Committee",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Clinton Calabrese",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-036"
+  },
+  {
+   "name": "William Moen",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-005"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-08",
+   "chamber": "lower",
+   "motion": "Assembly Transportation and Independent Authorities Committee: Reported Favorably",
+   "yes": 8,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A5612"
+  },
+  {
+   "date": "2025-12-04",
+   "chamber": "lower",
+   "motion": "Assembly Science, Innovation and Technology Committee: Reported with Amendments",
+   "yes": 5,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A5612"
+  },
+  {
+   "date": "2025-12-22",
+   "chamber": "lower",
+   "motion": "Assembly Floor: Third Reading - Final Passage",
+   "yes": 53,
+   "no": 19,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2024/A5612"
+  }
+ ],
+ "signals": {
+  "days_since_action": 338,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2024/A6000/5612_R2.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A5612/2024",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

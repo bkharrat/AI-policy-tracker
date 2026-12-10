@@ -1,0 +1,134 @@
+{
+ "id": "us-119-hr-8413",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 8413",
+ "title": "SECURE Data Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Federal privacy bill with an automated decision-making section requiring disclosure and opt-out for profiling-based decisions with significant effects",
+ "topics": [
+  "consequential-decisions"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-04-21"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-04-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-04-21",
+  "last_action": "2026-04-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Joyce, John [R-PA-13]",
+   "party": "R",
+   "role": "primary",
+   "district": "13"
+  },
+  {
+   "name": "Rep. Fry, Russell [R-SC-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Kean, Thomas H. [R-NJ-7]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "7"
+  },
+  {
+   "name": "Rep. Obernolte, Jay [R-CA-23]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "23"
+  },
+  {
+   "name": "Rep. Langworthy, Nicholas A. [R-NY-23]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "23"
+  },
+  {
+   "name": "Rep. Goldman, Craig A. [R-TX-12]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Griffith, H. Morgan [R-VA-9]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "9"
+  },
+  {
+   "name": "Rep. Balderson, Troy [R-OH-12]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "12"
+  },
+  {
+   "name": "Rep. Fedorchak, Julie [R-ND-At Large]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "ND"
+  },
+  {
+   "name": "Rep. Dunn, Neal P. [R-FL-2]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "2"
+  },
+  {
+   "name": "Rep. Lee, Laurel M. [R-FL-15]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "15"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 233,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8413/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8413",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

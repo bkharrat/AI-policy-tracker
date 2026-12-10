@@ -1,0 +1,96 @@
+{
+ "id": "ok-2026-hb-3547",
+ "jurisdiction": {
+  "code": "OK",
+  "name": "Oklahoma",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB3547",
+ "title": "Schools; Parent Data Sovereignty Act of 2026; legislative findings; definitions; prohibiting student data use or transfer for commercial purposes; parental rights to student data; opt out; Data Transparency Portal; contractors and vendors protection of data; violations; rules; effective date.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Student data privacy act gives parents an operative right to opt their child out of any AI training dataset",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-02"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-03"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-02",
+  "last_action": "2026-02-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Rules",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Cody Maynard",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Jerry Alvord",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-014"
+  },
+  {
+   "name": "Jim Olsen",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Neil Hays",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-013"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 309,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.oklegislature.gov/cf_pdf/2025-26%20INT/hB/HB3547%20INT.PDF",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OK/bill/HB3547/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

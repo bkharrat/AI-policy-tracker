@@ -1,0 +1,90 @@
+{
+ "id": "hi-2026-hb-62",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB62",
+ "title": "Relating To Healthcare Facility Nurse Staffing.",
+ "summary": {
+  "text": "Implements various nurse-to-patient ratios at hospitals and care homes. Requires the Department of Health to audit healthcare facility compliance.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Nurse staffing bill bars hospital policies that use AI-based systems to limit or substitute for registered nurse care",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-16"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-12-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-13",
+  "last_action": "2025-12-08",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Carried over to 2026 Regular Session.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Kanani Souza",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-043"
+  },
+  {
+   "name": "Amy Perruso",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Mahina Poepoe",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-013"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 367,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB62_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/HB62/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

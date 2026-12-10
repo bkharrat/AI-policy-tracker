@@ -1,0 +1,94 @@
+{
+ "id": "il-2025-hb-4735",
+ "jurisdiction": {
+  "code": "IL",
+  "name": "Illinois",
+  "level": "state"
+ },
+ "session": "104th General Assembly",
+ "identifier": "HB4735",
+ "title": "TRANSPARENCY IN DOWNCODING ACT",
+ "summary": {
+  "text": "Creates the Transparency in Downcoding Act. Provides that the Act applies to certain policies of health insurance amended, delivered, issued, or renewed on or after the effective date of the Act, except for employee or employer self-insured health benefit plans under the federal Employee Retirement Income Security Act of 1974 and health care provided pursuant to the Workers' Compensation Act or the Workers' Occupational Diseases Act. Prohibits a health insurance issuer from using an automated process, system, or tool to downcode a claim; from downcoding a claim based solely on the reported diagnosis codes; and from using downcoding practices in a targeted or discriminatory manner against physicians who routinely treat patients with complex or chronic conditions. Requires downcoding decisions to be made by a physician licensed to practice medicine in all its branches in any United States jurisdiction and of the same or similar specialty as a physician who typically manages the medical condition or disease. Sets forth provisions concerning notification requirements for downcoded claims; the appeal process for downcoded claims; enforcement by the Department of Insurance; and penalties. Provides that any pattern or practice of discriminatory downcoding identified by the Director of Insurance or another regulatory authority shall be subject to enforcement actions, including fines, restitution, or suspension of the health insurance issuer's license in this State. Effective immediately.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Downcoding act bars health insurers from using an automated process or tool, including AI, to downcode a claim",
+ "topics": [
+  "employment",
+  "health-care",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-30",
+  "last_action": "2026-05-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Added Chief Co-Sponsor Rep. Jeff Keicher",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Sharon Chung",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-091"
+  },
+  {
+   "name": "Jeff Keicher",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-070"
+  },
+  {
+   "name": "Dagmara Avelar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-085"
+  },
+  {
+   "name": "Ryan Spain",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-073"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 219,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=207198&DocName=10400HB4735&DocNum=4735&DocTypeID=HB&LegID=165852&GAID=18&SessionID=114&SpecSess=&Session=",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/IL/bill/HB4735/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

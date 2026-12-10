@@ -1,0 +1,500 @@
+{
+ "id": "us-119-s-1816",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 1816",
+ "title": "Improving Seniors’ Timely Access to Care Act of 2025",
+ "summary": {
+  "text": "Improving Seniors' Timely Access to Care Act of   2025   This bill establishes several requirements and standards relating to prior authorization processes under Medicare Advantage (MA) plans.  Specifically, MA plans must (1) establish an electronic prior authorization program that meets specified standards; (2) annually submit to the CMS for publication specified prior authorization information, including the percentage of requests approved and the average response time; and (3) meet other standards, as set by the Centers for Medicare & Medicaid Services (CMS), relating to the quality and timeliness of prior authorization determinations.  The CMS and the Office of the National Coordinator for Health Information Technology must publish on the CMS' website a report that analyzes the information received from MA plans, the feasibility of implementing real-time decision making with respect to prior authorization requests, and the impact of decisions that are made using artificial intelligence on patient access.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1816/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: MA prior authorization bill requires plans to report requests decided using AI or machine learning and a report on AI-only determinations",
+ "topics": [
+  "health-care"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2025-05-20"
+  },
+  {
+   "stage": "introduced",
+   "date": "2025-05-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-05-20",
+  "last_action": "2025-05-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read twice and referred to the Committee on Finance.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Marshall, Roger [R-KS]",
+   "party": "R",
+   "role": "primary",
+   "district": "KS"
+  },
+  {
+   "name": "Sen. Warner, Mark R. [D-VA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "VA"
+  },
+  {
+   "name": "Sen. Hassan, Margaret Wood [D-NH]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NH"
+  },
+  {
+   "name": "Sen. Fetterman, John [D-PA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "PA"
+  },
+  {
+   "name": "Sen. Klobuchar, Amy [D-MN]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MN"
+  },
+  {
+   "name": "Sen. Cassidy, Bill [R-LA]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "LA"
+  },
+  {
+   "name": "Sen. Capito, Shelley Moore [R-WV]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "WV"
+  },
+  {
+   "name": "Sen. Hickenlooper, John W. [D-CO]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "CO"
+  },
+  {
+   "name": "Sen. Lankford, James [R-OK]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "OK"
+  },
+  {
+   "name": "Sen. Merkley, Jeff [D-OR]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "OR"
+  },
+  {
+   "name": "Sen. Blackburn, Marsha [R-TN]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "TN"
+  },
+  {
+   "name": "Sen. Lummis, Cynthia M. [R-WY]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "WY"
+  },
+  {
+   "name": "Sen. Hyde-Smith, Cindy [R-MS]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "MS"
+  },
+  {
+   "name": "Sen. Kaine, Tim [D-VA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "VA"
+  },
+  {
+   "name": "Sen. Shaheen, Jeanne [D-NH]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NH"
+  },
+  {
+   "name": "Sen. Rounds, Mike [R-SD]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD"
+  },
+  {
+   "name": "Sen. Padilla, Alex [D-CA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "CA"
+  },
+  {
+   "name": "Sen. Hagerty, Bill [R-TN]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "TN"
+  },
+  {
+   "name": "Sen. Kim, Andy [D-NJ]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NJ"
+  },
+  {
+   "name": "Sen. Boozman, John [R-AR]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "AR"
+  },
+  {
+   "name": "Sen. Durbin, Richard J. [D-IL]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "IL"
+  },
+  {
+   "name": "Sen. Cornyn, John [R-TX]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "TX"
+  },
+  {
+   "name": "Sen. Murray, Patty [D-WA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "WA"
+  },
+  {
+   "name": "Sen. Moran, Jerry [R-KS]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "KS"
+  },
+  {
+   "name": "Sen. Gillibrand, Kirsten E. [D-NY]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NY"
+  },
+  {
+   "name": "Sen. Cantwell, Maria [D-WA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "WA"
+  },
+  {
+   "name": "Sen. Hirono, Mazie K. [D-HI]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HI"
+  },
+  {
+   "name": "Sen. Tillis, Thomas [R-NC]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "NC"
+  },
+  {
+   "name": "Sen. Booker, Cory A. [D-NJ]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NJ"
+  },
+  {
+   "name": "Sen. Smith, Tina [D-MN]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MN"
+  },
+  {
+   "name": "Sen. Welch, Peter [D-VT]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "VT"
+  },
+  {
+   "name": "Sen. Whitehouse, Sheldon [D-RI]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "RI"
+  },
+  {
+   "name": "Sen. Budd, Ted [R-NC]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "NC"
+  },
+  {
+   "name": "Sen. Cortez Masto, Catherine [D-NV]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NV"
+  },
+  {
+   "name": "Sen. Sheehy, Tim [R-MT]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "MT"
+  },
+  {
+   "name": "Sen. Baldwin, Tammy [D-WI]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "WI"
+  },
+  {
+   "name": "Sen. Ricketts, Pete [R-NE]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "NE"
+  },
+  {
+   "name": "Sen. Blumenthal, Richard [D-CT]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "CT"
+  },
+  {
+   "name": "Sen. Warren, Elizabeth [D-MA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MA"
+  },
+  {
+   "name": "Sen. Duckworth, Tammy [D-IL]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "IL"
+  },
+  {
+   "name": "Sen. Hoeven, John [R-ND]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "ND"
+  },
+  {
+   "name": "Sen. Scott, Rick [R-FL]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "FL"
+  },
+  {
+   "name": "Sen. Kelly, Mark [D-AZ]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "AZ"
+  },
+  {
+   "name": "Sen. Rosen, Jacky [D-NV]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NV"
+  },
+  {
+   "name": "Sen. Heinrich, Martin [D-NM]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NM"
+  },
+  {
+   "name": "Sen. Fischer, Deb [R-NE]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "NE"
+  },
+  {
+   "name": "Sen. Coons, Christopher A. [D-DE]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DE"
+  },
+  {
+   "name": "Sen. Hawley, Josh [R-MO]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "MO"
+  },
+  {
+   "name": "Sen. Collins, Susan M. [R-ME]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "ME"
+  },
+  {
+   "name": "Sen. Warnock, Raphael G. [D-GA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "GA"
+  },
+  {
+   "name": "Sen. Gallego, Ruben [D-AZ]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "AZ"
+  },
+  {
+   "name": "Sen. Mullin, Markwayne [R-OK]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "OK"
+  },
+  {
+   "name": "Sen. Banks, Jim [R-IN]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "IN"
+  },
+  {
+   "name": "Sen. Peters, Gary C. [D-MI]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MI"
+  },
+  {
+   "name": "Sen. Cramer, Kevin [R-ND]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "ND"
+  },
+  {
+   "name": "Sen. Schiff, Adam B. [D-CA]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "CA"
+  },
+  {
+   "name": "Sen. Bennet, Michael F. [D-CO]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "CO"
+  },
+  {
+   "name": "Sen. Schmitt, Eric [R-MO]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "MO"
+  },
+  {
+   "name": "Sen. Moreno, Bernie [R-OH]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "OH"
+  },
+  {
+   "name": "Sen. Justice, James C. [R-WV]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "WV"
+  },
+  {
+   "name": "Sen. Luján, Ben Ray [D-NM]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NM"
+  },
+  {
+   "name": "Sen. Ernst, Joni [R-IA]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "IA"
+  },
+  {
+   "name": "Sen. Kennedy, John [R-LA]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "LA"
+  },
+  {
+   "name": "Sen. Husted, Jon [R-OH]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "OH"
+  },
+  {
+   "name": "Sen. Slotkin, Elissa [D-MI]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MI"
+  },
+  {
+   "name": "Sen. Van Hollen, Chris [D-MD]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MD"
+  },
+  {
+   "name": "Sen. Moody, Ashley [R-FL]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "FL"
+  },
+  {
+   "name": "Sen. McCormick, David [R-PA]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "PA"
+  },
+  {
+   "name": "Sen. Tuberville, Tommy [R-AL]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "AL"
+  },
+  {
+   "name": "Sen. King, Angus S., Jr. [I-ME]",
+   "party": "I",
+   "role": "cosponsor",
+   "district": "ME"
+  },
+  {
+   "name": "Sen. Blunt Rochester, Lisa [D-DE]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "DE"
+  },
+  {
+   "name": "Sen. Alsobrooks, Angela D. [D-MD]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "MD"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 569,
+  "bipartisan_share": 0.465,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1816/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1816",
+   "retrieved_at": "2026-12-10T06:35:34Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:35:34Z"
+}

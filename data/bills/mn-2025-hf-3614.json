@@ -1,0 +1,106 @@
+{
+ "id": "mn-2025-hf-3614",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "HF3614",
+ "title": "Provisions for disparate impact under the Human Rights Act changed.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Disparate impact bill provides that a practice of using AI has a discriminatory effect when it produces a disparate impact on a protected class",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-23"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-25"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-23",
+  "last_action": "2026-02-25",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Author added Rehrauer",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Esther Agbaje",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-059B"
+  },
+  {
+   "name": "Tina Liebling",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-024B"
+  },
+  {
+   "name": "Athena Hollins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-066B"
+  },
+  {
+   "name": "Cedrick Frazier",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-043A"
+  },
+  {
+   "name": "Leigh Finke",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-066A"
+  },
+  {
+   "name": "Kari Rehrauer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-035B"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 288,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3614/versions/0/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/HF3614/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

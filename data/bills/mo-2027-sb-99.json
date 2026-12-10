@@ -1,0 +1,71 @@
+{
+ "id": "mo-2027-sb-99",
+ "jurisdiction": {
+  "code": "MO",
+  "name": "Missouri",
+  "level": "state"
+ },
+ "session": "2027 Regular Session",
+ "identifier": "SB99",
+ "title": "Creates provisions relating to dynamic pricing",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Regulates stores' dynamic pricing based on personal data collected by facial recognition or other digital means, i.e. surveillance pricing",
+ "topics": [
+  "disclosure-labeling",
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-12-01"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-12-01",
+  "last_action": "2026-12-01",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Prefiled",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Doug Beck",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-001"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 9,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.098
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.senate.mo.gov/27info/pdf-bill/intro/SB99.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MO/bill/SB99/2027",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

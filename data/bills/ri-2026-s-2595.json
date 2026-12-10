@@ -1,0 +1,95 @@
+{
+ "id": "ri-2026-s-2595",
+ "jurisdiction": {
+  "code": "RI",
+  "name": "Rhode Island",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S2595",
+ "title": "Prohibits the distribution, transfer, or possession of any material that depicts a minor engaging in sexually explicit conduct and is obscene and lacks serious literary, artistic, political, or scientific value.",
+ "summary": {
+  "text": "CRIMINAL OFFENSES -- CHILDREN - Prohibits the distribution, transfer, or possession of any material that depicts a minor engaging in sexually explicit conduct and is obscene and lacks serious literary, artistic, political, or scientific value.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: New obscene child-depiction crime expressly covers computer-generated images and minors who do not actually exist",
+ "topics": [
+  "election-deepfakes",
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-13"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-04-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-13",
+  "last_action": "2026-04-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Committee recommended measure be held for further study",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jessica de la Cruz",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-023"
+  },
+  {
+   "name": "Gordon Rogers",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-021"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-30",
+   "chamber": "upper",
+   "motion": "Senate Committee on Judiciary: Be held for further study",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://status.rilegislature.gov/committee_vote_detail.aspx?id=42129"
+  }
+ ],
+ "signals": {
+  "days_since_action": 224,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://webserver.rilegislature.gov/BillText26/SenateText26/S2595.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/RI/bill/S2595/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

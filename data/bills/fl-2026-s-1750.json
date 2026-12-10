@@ -1,0 +1,106 @@
+{
+ "id": "fl-2026-s-1750",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S1750",
+ "title": "Sexual Offenses",
+ "summary": {
+  "text": "Revising a criteria related to the reclassification of specified offenses; revising mandatory minimum sentences for certain sexual offenses by persons previously convicted of sexual offenses; increasing the criminal penalties for a person who is guilty of the use of a child in a sexual performance under certain circumstances; prohibiting a person from employing, authorizing, or inducing a child younger than 12 years of age to engage in a sexual performance; providing criminal penalties for a person transmitting child pornography to another person, etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Sexual offenses bill amends s. 827.072 to create a felony for transmitting generated (computer-made) child pornography and raise the penalty for creating it",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-09"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-16"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-09"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-09",
+  "last_action": "2026-03-09",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Laid on Table, refer to CS/CS/HB 1159",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Jonathan Martin",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-033"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-02",
+   "chamber": "upper",
+   "motion": "Senate Criminal Justice",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1750/Vote/2026-02-02%200330PM~S01750%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2026-02-25",
+   "chamber": "upper",
+   "motion": "Senate Appropriations Committee on Criminal and Civil Justice",
+   "yes": 8,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1750/Vote/2026-02-25%200130PM~S01750%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2026-03-02",
+   "chamber": "upper",
+   "motion": "Senate Fiscal Policy",
+   "yes": 18,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1750/Vote/2026-03-02%201200PM~S01750%20Vote%20Record.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 276,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/1750/BillText/c1/HTML",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/S1750/2026",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

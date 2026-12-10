@@ -1,0 +1,239 @@
+{
+ "id": "ga-2025-sb-398",
+ "jurisdiction": {
+  "code": "GA",
+  "name": "Georgia",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "SB398",
+ "title": "Wiretapping, Eavesdropping, Surveillance, and Related Offenses; criminal offenses of virtual peeping; establish",
+ "summary": {
+  "text": "A BILL to be entitled an Act to amend Part 1 of Article 3 of Chapter 11 of Title 16 of the Official Code of Georgia Annotated, relating to wiretapping, eavesdropping, surveillance, and related offenses, so as to establish criminal offenses of virtual peeping; to prohibit the use of a generative artificial intelligence system to generate images of individuals with the knowledge that such generation was without authorization or consent; to provide for penalties; to provide for an exception; to provide for definitions; to provide for related matters; to provide for an effective date and applicability; to repeal conflicting laws; and for other purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Creates the crime of virtual peeping: using generative AI to produce obscene images of a person without consent",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-13"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-14"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-31"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-13",
+  "last_action": "2026-03-31",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate Disagreed House Amend or Sub",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Bo Hatchett",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-050"
+  },
+  {
+   "name": "Jason Anavitarte",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-031"
+  },
+  {
+   "name": "Brian Strickland",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-042"
+  },
+  {
+   "name": "Randy Robertson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-029"
+  },
+  {
+   "name": "Timothy Bearden",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-030"
+  },
+  {
+   "name": "Matt Brass",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Drew Echols",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-049"
+  },
+  {
+   "name": "Carden Summers",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-013"
+  },
+  {
+   "name": "Shawn Still",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-048"
+  },
+  {
+   "name": "Billy Hickman",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-004"
+  },
+  {
+   "name": "Max Burns",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-023"
+  },
+  {
+   "name": "Sam Watson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "Marty Harbin",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-016"
+  },
+  {
+   "name": "Ed Setzler",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-037"
+  },
+  {
+   "name": "Chuck Payne",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-054"
+  },
+  {
+   "name": "Kay Kirkpatrick",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-032"
+  },
+  {
+   "name": "Bill Cowsert",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-046"
+  },
+  {
+   "name": "Clint Dixon",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-045"
+  },
+  {
+   "name": "Russ Goodman",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-008"
+  },
+  {
+   "name": "Lee Anderson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-024"
+  },
+  {
+   "name": "Jason T. Dickerson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "John Albers",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-056"
+  },
+  {
+   "name": "Mike Hodges",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-003"
+  },
+  {
+   "name": "Will Wade",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-009"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-20",
+   "chamber": "upper",
+   "motion": "Passage By Substitute: Senate Vote #567",
+   "yes": 48,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.legis.ga.gov/legislation/72204#25883"
+  },
+  {
+   "date": "2026-03-31",
+   "chamber": "lower",
+   "motion": "Passage: House Vote #807",
+   "yes": 164,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.legis.ga.gov/legislation/72204#26454"
+  }
+ ],
+ "signals": {
+  "days_since_action": 254,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/247813",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/GA/bill/SB398/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

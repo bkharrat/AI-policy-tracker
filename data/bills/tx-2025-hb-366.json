@@ -1,0 +1,108 @@
+{
+ "id": "tx-2025-hb-366",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB366",
+ "title": "Relating to required disclosures on certain political advertising that contains altered media; creating a criminal offense.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Requires disclosures on political ads containing altered media, including generative AI depictions, with a criminal offense",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-27"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-30"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-04-30"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-27",
+  "last_action": "2025-04-30",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Received from the House",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Dade Phelan",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-021"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-29",
+   "chamber": "lower",
+   "motion": "Read 2nd time RV#834",
+   "yes": 106,
+   "no": 39,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB366&RcdVtNo=834&Ch=H&Dt=04/29/2025"
+  },
+  {
+   "date": "2025-04-30",
+   "chamber": "lower",
+   "motion": "Amendment fails of adoption RV#981",
+   "yes": 25,
+   "no": 112,
+   "result": "fail",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB366&RcdVtNo=981&Ch=H&Dt=04/30/2025"
+  },
+  {
+   "date": "2025-04-30",
+   "chamber": "lower",
+   "motion": "Statement(s) of vote recorded in Journal RV#982",
+   "yes": 102,
+   "no": 40,
+   "result": "pass",
+   "url": "https://capitol.texas.gov/BillLookup/RecordVote.aspx?LegSess=89R&Bill=HB366&RcdVtNo=982&Ch=H&Dt=04/30/2025"
+  }
+ ],
+ "signals": {
+  "days_since_action": 589,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00366E.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB366/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}

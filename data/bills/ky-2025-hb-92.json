@@ -1,0 +1,102 @@
+{
+ "id": "ky-2025-hb-92",
+ "jurisdiction": {
+  "code": "KY",
+  "name": "Kentucky",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB92",
+ "title": "AN ACT relating to possession or viewing of matter portraying a sexual performance by a minor.",
+ "summary": {
+  "text": "Amend KRS 531.335, relating to possession or viewing of matter portraying a sexual performance by a minor, to provide that the sexual performance may be by a computer-generated image of a minor; provide that any person convicted of possession or viewing of matter portraying a sexual performance by a minor shall not be released on probation or parole without serving 85 percent of the sentence imposed.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Extends possession/viewing of child sexual performance matter to computer-generated images of minors; synthetic CSAM is the core change",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-01-07"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-04"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-01-07",
+  "last_action": "2025-02-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "to Judiciary (H)",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "DJ Johnson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-013"
+  },
+  {
+   "name": "Kimberly Banta",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-063"
+  },
+  {
+   "name": "Emily Callaway",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Kim King",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-055"
+  },
+  {
+   "name": "Nancy Tate",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-027"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 674,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://apps.legislature.ky.gov/recorddocuments/bill/25RS/hb92/orig_bill.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/KY/bill/HB92/2025",
+   "retrieved_at": "2026-12-10T06:36:52Z"
+  }
+ ],
+ "updated_at": "2026-12-10T06:36:52Z"
+}
