@@ -1,0 +1,79 @@
+{
+ "id": "ut-2027-sb-0039",
+ "jurisdiction": {
+  "code": "UT",
+  "name": "Utah",
+  "level": "state"
+ },
+ "session": "2027 General Session",
+ "identifier": "SB0039",
+ "title": "Behavioral Health Amendments",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "government-use",
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-12-08"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-12-08",
+  "last_action": "2026-12-08",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "LFA/ bill sent to agencies for fiscal input for SB0039 in Legislative Fiscal Agency",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Chris Wilson",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-002"
+  },
+  {
+   "name": "Logan Monson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-069"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 1,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://le.utah.gov/Session/2027/bills/introduced/SB0039.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/UT/bill/SB0039/2027",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

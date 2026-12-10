@@ -1,0 +1,80 @@
+{
+ "id": "nm-2026-hb-212",
+ "jurisdiction": {
+  "code": "NM",
+  "name": "New Mexico",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB212",
+ "title": "Voice & Visual Likeness Rights Act",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-28"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-28"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-28",
+  "last_action": "2026-01-28",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Action Postponed Indefinitely",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Tara Lujan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-048"
+  },
+  {
+   "name": "Joseph Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 315,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.nmlegis.gov/Sessions/26%20Regular/bills/house/HB0212.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NM/bill/HB212/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

@@ -14,8 +14,14 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
- "topics": [],
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "employment",
+  "consequential-decisions",
+  "government-use",
+  "health-care",
+  "task-forces-studies"
+ ],
  "topics_overridden": false,
  "stage": "passed_one_chamber",
  "cleared_committee": true,
@@ -100,23 +106,23 @@
   }
  ],
  "signals": {
-  "days_since_action": 119,
+  "days_since_action": 118,
   "bipartisan_share": null,
   "lobbying_filings": 0,
-  "momentum": 0.402
+  "momentum": 0.403
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB833#96AMD",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/SB833/2025",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

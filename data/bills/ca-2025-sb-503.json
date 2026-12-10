@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
   "health-care"
  ],
@@ -221,16 +221,16 @@
   }
  ],
  "signals": {
-  "days_since_action": 71,
+  "days_since_action": 70,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.803
+  "momentum": 0.806
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB503#90CHP",
- "has_text": false,
+ "has_text": true,
  "flags": [
   "enacted on one source only; second source never carried the bill"
  ],
@@ -238,8 +238,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/SB503/2025",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

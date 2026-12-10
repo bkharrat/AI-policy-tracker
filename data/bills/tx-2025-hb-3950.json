@@ -1,0 +1,76 @@
+{
+ "id": "tx-2025-hb-3950",
+ "jurisdiction": {
+  "code": "TX",
+  "name": "Texas",
+  "level": "state"
+ },
+ "session": "89th Legislature Regular Session",
+ "identifier": "HB3950",
+ "title": "Relating to digital replication rights in the voice and visual likeness of individuals; providing private causes of action; authorizing a fee.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI definition and AI terms throughout the text",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-27"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-03-27"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-06",
+  "last_action": "2025-03-27",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Judiciary & Civil Jurisprudence",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Todd Hunter",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-032"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 622,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB03950I.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/TX/bill/HB3950/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

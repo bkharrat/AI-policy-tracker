@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
   "chatbots-minors"
  ],
@@ -124,7 +124,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 283,
+  "days_since_action": 282,
   "bipartisan_share": 0.5,
   "lobbying_filings": 0,
   "momentum": 0.0
@@ -133,14 +133,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://lis.virginia.gov/bill-details/20261/SB796/text/SB796HC1",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/VA/bill/SB796/2026",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

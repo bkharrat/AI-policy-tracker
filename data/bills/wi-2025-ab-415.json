@@ -1,0 +1,201 @@
+{
+ "id": "wi-2025-ab-415",
+ "jurisdiction": {
+  "code": "WI",
+  "name": "Wisconsin",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "AB415",
+ "title": "Use restrictions on state and local government electronic devices.",
+ "summary": {
+  "text": "An Act to create 20.932 of the statutes; Relating to: use restrictions on state and local government electronic devices.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Bars state and local officials from using AI tools owned by entities in foreign countries of concern on government devices",
+ "topics": [
+  "employment",
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "vetoed",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-09-15"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-09-15"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-01-22"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-02-25"
+  },
+  {
+   "stage": "vetoed",
+   "date": "2026-03-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-09-15",
+  "last_action": "2026-05-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Failed to pass notwithstanding the objections of the Governor pursuant to Joint Rule 82",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Dan Knodl",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-024"
+  },
+  {
+   "name": "Nate Gustafson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-055"
+  },
+  {
+   "name": "Barbara Dittrich",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-099"
+  },
+  {
+   "name": "Cindi Duchow",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-097"
+  },
+  {
+   "name": "Joy Goeben",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-005"
+  },
+  {
+   "name": "Rick Gundrum",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-058"
+  },
+  {
+   "name": "Paul Melotik",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-022"
+  },
+  {
+   "name": "Jeffrey Mursau",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-036"
+  },
+  {
+   "name": "Jerry O'Connor",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-060"
+  },
+  {
+   "name": "William Penterman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Jim Piwowarczyk",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-098"
+  },
+  {
+   "name": "Paul Tittl",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-025"
+  },
+  {
+   "name": "Rachael Cabral-Guevara",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "Julian Bradley",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-028"
+  },
+  {
+   "name": "Steve Nass",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-011"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-22",
+   "chamber": "lower",
+   "motion": "Assembly: Read a third time and passed",
+   "yes": 53,
+   "no": 44,
+   "result": "pass",
+   "url": "https://docs.legis.wisconsin.gov/document/votes/2025/av0187"
+  },
+  {
+   "date": "2026-02-18",
+   "chamber": "upper",
+   "motion": "Senate: Senate Amendment 1 rejected",
+   "yes": 18,
+   "no": 15,
+   "result": "pass",
+   "url": "https://docs.legis.wisconsin.gov/document/votes/2025/sv0194"
+  },
+  {
+   "date": "2026-02-18",
+   "chamber": "upper",
+   "motion": "Senate: Read a third time and concurred in",
+   "yes": 18,
+   "no": 15,
+   "result": "pass",
+   "url": "https://docs.legis.wisconsin.gov/document/votes/2025/sv0195"
+  }
+ ],
+ "signals": {
+  "days_since_action": 210,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.25
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://docs.legis.wisconsin.gov/document/proposaltext/2025/REG/AB415.pdf",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2026-05-13"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WI/bill/AB415/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

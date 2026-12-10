@@ -1,0 +1,90 @@
+{
+ "id": "nj-2026-a-4742",
+ "jurisdiction": {
+  "code": "NJ",
+  "name": "New Jersey",
+  "level": "state"
+ },
+ "session": "2026-2027 Regular Session",
+ "identifier": "A4742",
+ "title": "Establishes \"Fair Pricing and Transparency Act.\"",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "disclosure-labeling",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-19",
+  "last_action": "2026-03-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Introduced, Referred to Assembly Consumer Affairs Committee",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Larry Wainstein",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-033"
+  },
+  {
+   "name": "Gabriel Rodriguez",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-033"
+  },
+  {
+   "name": "Jerry Walker",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-031"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 265,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://pub.njleg.gov/Bills/2026/A5000/4742_I2.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NJ/bill/A4742/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

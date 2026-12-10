@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
   "employment"
  ],
@@ -172,7 +172,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 217,
+  "days_since_action": 216,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.1
@@ -181,14 +181,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://pub.njleg.gov/Bills/2026/A5000/4981_I2.HTM",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NJ/bill/A4981/2026",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

@@ -15,7 +15,10 @@
  },
  "tier": 2,
  "inclusion_reason": "Reviewed individually: DUI bill whose only AI change adds its new vehicular homicide crime to the list of serious crimes for which police may use facial recognition; a narrow change",
- "topics": [],
+ "topics": [
+  "employment",
+  "facial-recognition"
+ ],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -144,7 +147,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 594,
+  "days_since_action": 593,
   "bipartisan_share": null,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -153,14 +156,16 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://docs.legmt.gov/download-ticket?ticketId=855c8815-d11e-472b-8ece-e0ab98eecc0c",
- "has_text": false,
- "flags": [],
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/MT/bill/HB267/2025",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

@@ -1,0 +1,106 @@
+{
+ "id": "ny-2025-a-10464",
+ "jurisdiction": {
+  "code": "NY",
+  "name": "New York",
+  "level": "state"
+ },
+ "session": "2025-2026 General Assembly",
+ "identifier": "A10464",
+ "title": "Relates to improving Medicaid accountability; verifies Medicaid enrollment data; audits certain Medicaid program areas; creates managed care payment safeguards; establishes a biometric verification pilot program.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-03-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-05-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-06",
+  "last_action": "2026-05-19",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "held for consideration in health",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Scott Gray",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-116"
+  },
+  {
+   "name": "Matthew Simpson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-114"
+  },
+  {
+   "name": "Jodi Giglio",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Daniel Norber",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-016"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-05-19",
+   "chamber": "lower",
+   "motion": "Assembly Health Committee: Held for Consideration",
+   "yes": 15,
+   "no": 7,
+   "result": "pass",
+   "url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10464&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#AC1"
+  }
+ ],
+ "signals": {
+  "days_since_action": 204,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://assembly.state.ny.us/leg/?default_fld=&bn=A10464&term=2025&Summary=Y&Actions=Y&Text=Y&Committee%26nbspVotes=Y&Floor%26nbspVotes=Y#A10464",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NY/bill/A10464/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

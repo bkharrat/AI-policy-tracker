@@ -13,8 +13,8 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 0,
- "inclusion_reason": "no core AI terms (weak terms only, or none)",
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
  "topics": [
   "employment"
  ],
@@ -56,7 +56,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 671,
+  "days_since_action": 670,
   "bipartisan_share": null,
   "lobbying_filings": 0,
   "momentum": 0.0
@@ -65,16 +65,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=202238&DocName=10400SB2419&DocNum=2419&DocTypeID=SB&LegID=162453&GAID=18&SessionID=114&SpecSess=&Session=",
- "has_text": false,
- "flags": [
-  "AI provisions removed in a later version"
- ],
+ "has_text": true,
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/SB2419/2025",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
   "consequential-decisions",
   "government-use"
@@ -143,7 +143,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 660,
+  "days_since_action": 659,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.0
@@ -152,14 +152,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://lis.virginia.gov/bill-details/20251/SB1214/text/SB1214S2",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/VA/bill/SB1214/2025",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

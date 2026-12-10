@@ -1,0 +1,112 @@
+{
+ "id": "fl-2026-s-1178",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "S1178",
+ "title": "Foreign Influence",
+ "summary": {
+  "text": "Citing this act as the \"Foreign Interference Restriction and Enforcement Act\"; prohibiting preplanned adoption agreements unless certain conditions are met; prohibiting specified persons from soliciting or accepting anything of value from a designated foreign terrorist organization, a foreign country of concern, or persons or entities representing such organizations or countries; authorizing any appropriate tax collector to revoke or refuse to renew business tax receipts of specified individuals, businesses, or entities; prohibiting a governmental entity from knowingly entering into certain contracts with foreign sources of concern; removing the Florida-China Institute from the list of linkage institutes, etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-06"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-12"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-13"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-06",
+  "last_action": "2026-03-13",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died on Calendar",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Erin Grall",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-029"
+  },
+  {
+   "name": "Bryan Avila",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-039"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-01-28",
+   "chamber": "upper",
+   "motion": "Senate Ethics and Elections",
+   "yes": 7,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1178/Vote/2026-01-28%201030AM~S01178%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2026-02-03",
+   "chamber": "upper",
+   "motion": "Senate Judiciary",
+   "yes": 11,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1178/Vote/2026-02-03%200100PM~S01178%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2026-03-02",
+   "chamber": "upper",
+   "motion": "Senate Appropriations",
+   "yes": 11,
+   "no": 5,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/1178/Vote/2026-03-02%201200PM~S01178%20Vote%20Record.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 271,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2026/1178/BillText/c2/HTML",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/S1178/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

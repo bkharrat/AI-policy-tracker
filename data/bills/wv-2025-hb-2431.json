@@ -1,0 +1,112 @@
+{
+ "id": "wv-2025-hb-2431",
+ "jurisdiction": {
+  "code": "WV",
+  "name": "West Virginia",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB2431",
+ "title": "Fourth Amendment Restoration Act",
+ "summary": {
+  "text": "The purpose of this bill is to prohibit law-enforcement officers and political subdivision officials from utilizing, implementing, adopting, or continuing the use of certain specified surveillance and artificial intelligence technologies.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-02-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-02-17"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-02-17"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-02-17",
+  "last_action": "2025-02-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "To House Judiciary",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Chris Anders",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-097"
+  },
+  {
+   "name": "Lisa White",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Elias Coop-Gonzalez",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-067"
+  },
+  {
+   "name": "Larry Kump",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-094"
+  },
+  {
+   "name": "Laura Kimble",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-071"
+  },
+  {
+   "name": "Mark Dean",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Jordan Bridges",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-033"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 660,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2431%20intr.htm&yr=2025&sesstype=RS&i=2431",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WV/bill/HB2431/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

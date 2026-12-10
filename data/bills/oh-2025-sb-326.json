@@ -1,0 +1,183 @@
+{
+ "id": "oh-2025-sb-326",
+ "jurisdiction": {
+  "code": "OH",
+  "name": "Ohio",
+  "level": "state"
+ },
+ "session": "136th General Assembly",
+ "identifier": "SB326",
+ "title": "Require students complete a high school computer science course",
+ "summary": {
+  "text": "To amend sections 3313.603, 3314.03, 3322.20, 3326.15, and 3328.22 and to enact sections 3313.6034 and 3313.6035 of the Revised Code to require school districts to offer, and students to complete, at least one high school computer science course.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-11-12"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-06-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-11-12",
+  "last_action": "2026-11-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to committee: Education",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Jerry Cirino",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-018"
+  },
+  {
+   "name": "Catherine Ingram",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Nickie Antonio",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-023"
+  },
+  {
+   "name": "Willis Blackshear",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-006"
+  },
+  {
+   "name": "Andrew Brenner",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-019"
+  },
+  {
+   "name": "Brian Chavez",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-030"
+  },
+  {
+   "name": "Hearcel Craig",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-015"
+  },
+  {
+   "name": "Theresa Gavarone",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-002"
+  },
+  {
+   "name": "Paula Hicks-Hudson",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-011"
+  },
+  {
+   "name": "Kyle Koehler",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-010"
+  },
+  {
+   "name": "George Lang",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-004"
+  },
+  {
+   "name": "Bill Reineke",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-026"
+  },
+  {
+   "name": "Michele Reynolds",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-003"
+  },
+  {
+   "name": "Kent Smith",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "Jane Timken",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-029"
+  },
+  {
+   "name": "Casey Weinstein",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-028"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-06-10",
+   "chamber": "upper",
+   "motion": "Senate Passed",
+   "yes": 33,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb326/votes"
+  },
+  {
+   "date": "2026-06-10",
+   "chamber": "upper",
+   "motion": "Senate Favorable Passage",
+   "yes": 6,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb326/votes"
+  }
+ ],
+ "signals": {
+  "days_since_action": 29,
+  "bipartisan_share": 0.438,
+  "lobbying_filings": 0,
+  "momentum": 0.552
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb326/02_PS/pdf/",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/OH/bill/SB326/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

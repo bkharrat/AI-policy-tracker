@@ -1,0 +1,124 @@
+{
+ "id": "nh-2026-hb-1618",
+ "jurisdiction": {
+  "code": "NH",
+  "name": "New Hampshire",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB1618",
+ "title": "Prohibiting solar radiation modification, weather modification, and other polluting atmospheric interventions.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-12-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-12-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-02-05"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-12-10",
+  "last_action": "2026-02-05",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Inexpedient to Legislate: Motion Adopted Voice Vote 02/05/2026 House Journal  3 P. 20",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Melissa Litchfield",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-32-ROC"
+  },
+  {
+   "name": "Rita Mattson",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-18-CHE"
+  },
+  {
+   "name": "Matt Drew",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-19-HIL"
+  },
+  {
+   "name": "Michael Granger",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-02-STR"
+  },
+  {
+   "name": "Sayra Devito",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-08-ROC"
+  },
+  {
+   "name": "Susan Deroy",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-03-STR"
+  },
+  {
+   "name": "Linda McGrath",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-40-ROC"
+  },
+  {
+   "name": "Sherri Reinfurt",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-29-HIL"
+  },
+  {
+   "name": "Peter Mehegan",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-12-MER"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 307,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?sy=2026&id=1850&txtFormat=html",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/NH/bill/HB1618/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

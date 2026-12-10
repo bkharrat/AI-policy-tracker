@@ -1,0 +1,463 @@
+{
+ "id": "ct-2026-sb-00004",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2026 General Assembly",
+ "identifier": "SB00004",
+ "title": "An Act Concerning Consumer Privacy And Protection.",
+ "summary": {
+  "text": "To (1) provide for the registration of data brokers, (2) require the Commissioner of Consumer Protection to establish an accessible deletion mechanism program, (3) require manufacturers to affix tariff cost estimates to new automobiles, (4) require disclosures regarding the use of personalized algorithmic pricing, (5) amend the Connecticut Data Privacy Act by (A) defining \"facial recognition technology\", (B) redefining \"publicly available information\", (C) eliminating the entity-level exemption for certain processing decisions concerning employment, (D) providing consumers with additional rights concerning certain profiling decisions, (E) prohibiting the sale, sharing, transfer or allowance of access to precise geolocation data, and (F) establishing new requirements concerning facial recognition technology, and (6) requiring certain state and municipal contracts to restrict the sale, sharing, transfer or allowance of access to automated license plate reader information.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "employment",
+  "algorithmic-pricing",
+  "facial-recognition"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-04"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-23"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-04"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-15"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-04",
+  "last_action": "2026-05-27",
+  "enacted": "2026-05-04",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by the Governor",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Martin Looney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-011"
+  },
+  {
+   "name": "Robert Duff",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-025"
+  },
+  {
+   "name": "Saud Anwar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-003"
+  },
+  {
+   "name": "Jorge Cabrera",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-017"
+  },
+  {
+   "name": "Christine Cohen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Mae Flexer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-029"
+  },
+  {
+   "name": "Sujata Gadkar-Wilcox",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "Herron Gaston",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-023"
+  },
+  {
+   "name": "Joan Hartley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Jan Hochadel",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Paul Honig",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-008"
+  },
+  {
+   "name": "Julie Kushner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-024"
+  },
+  {
+   "name": "Matthew Lesser",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-009"
+  },
+  {
+   "name": "Rick Lopes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-006"
+  },
+  {
+   "name": "Cici Maher",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-026"
+  },
+  {
+   "name": "James Maroney",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Martha Marx",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-020"
+  },
+  {
+   "name": "Douglas McCrory",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-002"
+  },
+  {
+   "name": "Patricia Miller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "Norman Needleman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-033"
+  },
+  {
+   "name": "Catherine Osten",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-019"
+  },
+  {
+   "name": "MD Rahman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Derek Slap",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-005"
+  },
+  {
+   "name": "Nick Menapace",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Anthony Nolan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Travis Simms",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-140"
+  },
+  {
+   "name": "Rebecca Martinez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Brandon Chafee",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Kara Rochelle",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-104"
+  },
+  {
+   "name": "Nick Gauthier",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Hubert Delany",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-144"
+  },
+  {
+   "name": "Kate Farrar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "William Heffernan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-115"
+  },
+  {
+   "name": "Kaitlyn Shake",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-120"
+  },
+  {
+   "name": "Lucy Dathan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-142"
+  },
+  {
+   "name": "Joshua Elliott",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-088"
+  },
+  {
+   "name": "Jennifer Leeper",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-132"
+  },
+  {
+   "name": "Renee LaMark Muir",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-036"
+  },
+  {
+   "name": "Michael Shannon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-117"
+  },
+  {
+   "name": "Savet Constantine",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-042"
+  },
+  {
+   "name": "Laurie Sweet",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-091"
+  },
+  {
+   "name": "Marcus Brown",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-127"
+  },
+  {
+   "name": "Sarah Keitt",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-134"
+  },
+  {
+   "name": "Mary Welander",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-114"
+  },
+  {
+   "name": "Anne Hughes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-135"
+  },
+  {
+   "name": "Roland Lemar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Tom Delnicki",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Iris Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "James Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Eilish Collins Main",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-146"
+  },
+  {
+   "name": "John-Michael Parker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-101"
+  },
+  {
+   "name": "Cristin McCarthy Vahey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-133"
+  },
+  {
+   "name": "Kenneth Gucker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-138"
+  },
+  {
+   "name": "Daniel Gaiewski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Larry Pemberton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-139"
+  },
+  {
+   "name": "Bob Godfrey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-110"
+  },
+  {
+   "name": "Dominique Johnson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-143"
+  },
+  {
+   "name": "Gregory Haddad",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-054"
+  },
+  {
+   "name": "Martin Foncello",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-107"
+  },
+  {
+   "name": "Farley Santos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-109"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-23",
+   "chamber": "upper",
+   "motion": "Senate Roll Call Vote 144 ",
+   "yes": 31,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00144-R00SB00004-SV.PDF"
+  },
+  {
+   "date": "2026-05-04",
+   "chamber": "lower",
+   "motion": "House Roll Call Vote 205 AS AMENDED ",
+   "yes": 141,
+   "no": 6,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2026/VOTE/H/PDF/2026HV-00205-R00SB00004-HV.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 196,
+  "bipartisan_share": 0.033,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00064-R00SB-00004-PA.PDF",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/SB00004/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

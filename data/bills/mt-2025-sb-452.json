@@ -14,8 +14,10 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
- "topics": [],
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "disclosure-labeling"
+ ],
  "topics_overridden": false,
  "stage": "dead",
  "cleared_committee": false,
@@ -64,7 +66,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 566,
+  "days_since_action": 565,
   "bipartisan_share": null,
   "lobbying_filings": 0,
   "momentum": 0.0
@@ -73,7 +75,7 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://docs.legmt.gov/download-ticket?ticketId=7ebfab5f-f0aa-4721-81bb-db7cb88c72b9",
- "has_text": false,
+ "has_text": true,
  "flags": [
   "failed a recorded step on 2025-05-23"
  ],
@@ -81,8 +83,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/MT/bill/SB452/2025",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

@@ -1,0 +1,162 @@
+{
+ "id": "al-2026-sb-292",
+ "jurisdiction": {
+  "code": "AL",
+  "name": "Alabama",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB292",
+ "title": "Real property; creation of the Alabama Property Protection Act of 2026, title fraud prevention",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Title-fraud act requires an electronic notary to stop a remote notarization when the signer's image appears artificially generated, an operative deepfake safeguard (newness not verified; Alabama site unreachable)",
+ "topics": [
+  "employment",
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-10"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-17"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-04-09"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-04-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-10",
+  "last_action": "2026-04-16",
+  "enacted": "2026-04-16",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Enacted",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Arthur Orr",
+   "party": "R",
+   "role": "primary",
+   "district": "SD-003"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-03-12",
+   "chamber": "upper",
+   "motion": "SBIR: Passed by House of Origin",
+   "yes": 30,
+   "no": 1,
+   "result": "pass",
+   "url": "https://alison.legislature.state.al.us/bill-search#rc863"
+  },
+  {
+   "date": "2026-03-12",
+   "chamber": "upper",
+   "motion": "Third Reading in House of Origin",
+   "yes": 30,
+   "no": 1,
+   "result": "pass",
+   "url": "https://alison.legislature.state.al.us/bill-search#rc863"
+  },
+  {
+   "date": "2026-03-12",
+   "chamber": "upper",
+   "motion": "Orr motion to Adopt - Roll Call 864 I3L8Y6Z-1",
+   "yes": 31,
+   "no": 0,
+   "result": "pass",
+   "url": "https://alison.legislature.state.al.us/bill-search#rc864"
+  },
+  {
+   "date": "2026-03-17",
+   "chamber": "upper",
+   "motion": "Givhan motion to Adopt - Roll Call 896 XDM8CZE-1",
+   "yes": 34,
+   "no": 0,
+   "result": "pass",
+   "url": "https://alison.legislature.state.al.us/bill-search#rc896"
+  },
+  {
+   "date": "2026-03-17",
+   "chamber": "upper",
+   "motion": "Motion to Read a Third Time and Pass as Amended - Roll Call 897",
+   "yes": 34,
+   "no": 0,
+   "result": "pass",
+   "url": "https://alison.legislature.state.al.us/bill-search#rc897"
+  },
+  {
+   "date": "2026-04-09",
+   "chamber": "upper",
+   "motion": "Gudger motion to Concur In and Adopt House Amendment - Roll Call 1308",
+   "yes": 33,
+   "no": 0,
+   "result": "pass",
+   "url": "https://alison.legislature.state.al.us/bill-search#rc1308"
+  },
+  {
+   "date": "2026-04-09",
+   "chamber": "lower",
+   "motion": "Motion to Adopt - Roll Call 1334 84XZU2F-1",
+   "yes": 103,
+   "no": 0,
+   "result": "pass",
+   "url": "https://alison.legislature.state.al.us/bill-search#rc1334"
+  },
+  {
+   "date": "2026-04-09",
+   "chamber": "lower",
+   "motion": "Motion to Read a Third Time and Pass as Amended - Roll Call 1335",
+   "yes": 102,
+   "no": 0,
+   "result": "pass",
+   "url": "https://alison.legislature.state.al.us/bill-search#rc1335"
+  }
+ ],
+ "signals": {
+  "days_since_action": 237,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB292-eng.pdf",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/AL/bill/SB292/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

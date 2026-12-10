@@ -1,0 +1,125 @@
+{
+ "id": "la-2025-hb-178",
+ "jurisdiction": {
+  "code": "LA",
+  "name": "Louisiana",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "HB178",
+ "title": "Provides for the continuous revision of the Code of Civil Procedure",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "insurance"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-31"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-31"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-05-06"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-06-09"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-06-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-31",
+  "last_action": "2025-06-11",
+  "enacted": "2025-06-11",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Effective date: 08/01/2025.",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Mike Johnson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-027"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-05-06",
+   "chamber": "lower",
+   "motion": "House Vote on HB 178 FINAL PASSAGE (#219)",
+   "yes": 97,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1411809"
+  },
+  {
+   "date": "2025-05-29",
+   "chamber": "upper",
+   "motion": "Senate Vote on HB 178 FINAL PASSAGE (#465)",
+   "yes": 37,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1419500"
+  },
+  {
+   "date": "2025-06-03",
+   "chamber": "lower",
+   "motion": "House Vote on HB 178 REJECT SENATE AMENDMENTS (#813)",
+   "yes": 95,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1421128"
+  },
+  {
+   "date": "2025-06-08",
+   "chamber": "lower",
+   "motion": "House Vote on HB 178 CONCUR IN SENATE AMENDMENTS (#939)",
+   "yes": 99,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1422660"
+  }
+ ],
+ "signals": {
+  "days_since_action": 546,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1425558",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/LA/bill/HB178/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

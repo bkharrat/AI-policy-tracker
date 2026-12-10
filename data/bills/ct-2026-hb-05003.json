@@ -1,0 +1,440 @@
+{
+ "id": "ct-2026-hb-05003",
+ "jurisdiction": {
+  "code": "CT",
+  "name": "Connecticut",
+  "level": "state"
+ },
+ "session": "2026 General Assembly",
+ "identifier": "HB05003",
+ "title": "An Act Concerning Workforce Development And Working Conditions In The State.",
+ "summary": {
+  "text": "To increase workforce development efforts and improve working conditions in the state.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Requires the Labor Commissioner to study other states' use of AI (as defined in 4-68jj) to match veterans with employers",
+ "topics": [
+  "employment",
+  "health-care",
+  "insurance",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-26"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-04-28"
+  },
+  {
+   "stage": "enacted",
+   "date": "2026-05-01"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-05-06"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-26",
+  "last_action": "2026-05-11",
+  "enacted": "2026-05-01",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Signed by the Governor",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Roland Lemar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-096"
+  },
+  {
+   "name": "Rebecca Martinez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-022"
+  },
+  {
+   "name": "Kaitlyn Shake",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-120"
+  },
+  {
+   "name": "Kara Rochelle",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-104"
+  },
+  {
+   "name": "Laurie Sweet",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-091"
+  },
+  {
+   "name": "Herron Gaston",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-023"
+  },
+  {
+   "name": "Nick Gauthier",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Kenneth Gucker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-138"
+  },
+  {
+   "name": "Nick Menapace",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-037"
+  },
+  {
+   "name": "Toni Walker",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-093"
+  },
+  {
+   "name": "Julie Kushner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-024"
+  },
+  {
+   "name": "Iris Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-025"
+  },
+  {
+   "name": "Marcus Brown",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-127"
+  },
+  {
+   "name": "Sarah Keitt",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-134"
+  },
+  {
+   "name": "Tom Delnicki",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-014"
+  },
+  {
+   "name": "Amy Morrin Bello",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Jillian Gilchrest",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Aundre Bumgardner",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-041"
+  },
+  {
+   "name": "James Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-006"
+  },
+  {
+   "name": "Michael Shannon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-117"
+  },
+  {
+   "name": "Kate Farrar",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Frank Smith",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-118"
+  },
+  {
+   "name": "Michael Digiovancarlo",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-074"
+  },
+  {
+   "name": "Anne Hughes",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-135"
+  },
+  {
+   "name": "Daniel Gaiewski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040"
+  },
+  {
+   "name": "Ronald Napoli",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-073"
+  },
+  {
+   "name": "Farley Santos",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-109"
+  },
+  {
+   "name": "Steven Winter",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-094"
+  },
+  {
+   "name": "Tammy Exum",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-019"
+  },
+  {
+   "name": "Kai Belton",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-100"
+  },
+  {
+   "name": "Hubert Delany",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-144"
+  },
+  {
+   "name": "Joshua Hall",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-007"
+  },
+  {
+   "name": "Michael Quinn",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-082"
+  },
+  {
+   "name": "Juan Candelaria",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Bobby Gibson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Hilda Santiago",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-084"
+  },
+  {
+   "name": "Anthony Nolan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-039"
+  },
+  {
+   "name": "Kevin Brown",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-056"
+  },
+  {
+   "name": "Jane Garibay",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Patricia Dillon",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-092"
+  },
+  {
+   "name": "Bob Godfrey",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-110"
+  },
+  {
+   "name": "Jaime Foster",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-057"
+  },
+  {
+   "name": "Sujata Gadkar-Wilcox",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-022"
+  },
+  {
+   "name": "Gary Turco",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-027"
+  },
+  {
+   "name": "Derell Wilson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-046"
+  },
+  {
+   "name": "Patricia Miller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-027"
+  },
+  {
+   "name": "John Kissel",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "SD-007"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-04-28",
+   "chamber": "lower",
+   "motion": "House Roll Call Vote 120 AS AMENDED ",
+   "yes": 117,
+   "no": 29,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2026/VOTE/H/PDF/2026HV-00120-R00HB05003-HV.PDF"
+  },
+  {
+   "date": "2026-04-28",
+   "chamber": "lower",
+   "motion": "House Roll Call Vote 119 HOUSE AMD B",
+   "yes": 47,
+   "no": 100,
+   "result": "fail",
+   "url": "https://www.cga.ct.gov/2026/VOTE/H/PDF/2026HV-00119-R00HB05003-HV.PDF"
+  },
+  {
+   "date": "2026-05-01",
+   "chamber": "upper",
+   "motion": "Senate Roll Call Vote 225 ",
+   "yes": 11,
+   "no": 25,
+   "result": "fail",
+   "url": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00225-R00HB05003-SV.PDF"
+  },
+  {
+   "date": "2026-05-01",
+   "chamber": "upper",
+   "motion": "Senate Roll Call Vote 224 ",
+   "yes": 11,
+   "no": 25,
+   "result": "fail",
+   "url": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00224-R00HB05003-SV.PDF"
+  },
+  {
+   "date": "2026-05-01",
+   "chamber": "upper",
+   "motion": "Senate Roll Call Vote 223 ",
+   "yes": 11,
+   "no": 24,
+   "result": "fail",
+   "url": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00223-R00HB05003-SV.PDF"
+  },
+  {
+   "date": "2026-05-01",
+   "chamber": "upper",
+   "motion": "Senate Roll Call Vote 222 ",
+   "yes": 11,
+   "no": 25,
+   "result": "fail",
+   "url": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00222-R00HB05003-SV.PDF"
+  },
+  {
+   "date": "2026-05-01",
+   "chamber": "upper",
+   "motion": "Senate Roll Call Vote 227 ",
+   "yes": 28,
+   "no": 7,
+   "result": "pass",
+   "url": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00227-R00HB05003-SV.PDF"
+  },
+  {
+   "date": "2026-05-01",
+   "chamber": "upper",
+   "motion": "Senate Roll Call Vote 226 ",
+   "yes": 12,
+   "no": 24,
+   "result": "fail",
+   "url": "https://www.cga.ct.gov/2026/VOTE/S/PDF/2026SV-00226-R00HB05003-SV.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 212,
+  "bipartisan_share": 0.043,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00012-R00HB-05003-PA.PDF",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/CT/bill/HB05003/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

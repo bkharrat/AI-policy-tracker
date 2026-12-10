@@ -101,7 +101,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 555,
+  "days_since_action": 554,
   "bipartisan_share": null,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -110,16 +110,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.capitol.hawaii.gov/sessions/session2025/bills/SB742_CD1_.HTM",
- "has_text": false,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "has_text": true,
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/HI/bill/SB742/2025",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

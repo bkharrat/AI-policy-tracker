@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
   "employment"
  ],
@@ -224,25 +224,23 @@
   }
  ],
  "signals": {
-  "days_since_action": 153,
+  "days_since_action": 152,
   "bipartisan_share": 0.05,
   "lobbying_filings": 0,
-  "momentum": 0.575
+  "momentum": 0.578
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=206606&DocName=10400SB2909enr&DocNum=2909&DocTypeID=SB&LegID=165259&GAID=18&SessionID=114&SpecSess=&Session=",
- "has_text": false,
- "flags": [
-  "enacted on one source only; second source never carried the bill"
- ],
+ "has_text": true,
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/SB2909/2025",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

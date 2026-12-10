@@ -1,0 +1,65 @@
+{
+ "id": "ma-2025-s-3178",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "S3178",
+ "title": "Amendment S.3178",
+ "summary": {
+  "text": "Relative to economic development in the commonwealth (House, No. 5576) [This legislation authorizes $325,100,000 in bond obligations and $100,000,000 in direct fiscal year 2026 appropriations from the Education and Transportation Fund.]",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "health-care",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "introduced",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-07-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-07-16",
+  "last_action": "2026-07-23",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Amendment #499 (Brady) adopted",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [],
+ "signals": {
+  "days_since_action": 139,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.061
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/S3178.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/S3178/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

@@ -14,8 +14,10 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
- "topics": [],
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "sexual-deepfakes"
+ ],
  "topics_overridden": false,
  "stage": "dead",
  "cleared_committee": true,
@@ -180,7 +182,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 302,
+  "days_since_action": 301,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
   "momentum": 0.0
@@ -189,14 +191,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/HB2502_HD1_.HTM",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/HI/bill/HB2502/2026",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

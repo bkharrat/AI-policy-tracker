@@ -1,0 +1,104 @@
+{
+ "id": "ga-2025-hb-1520",
+ "jurisdiction": {
+  "code": "GA",
+  "name": "Georgia",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB1520",
+ "title": "Rental Pricing Integrity Act; enact",
+ "summary": {
+  "text": "A BILL to be entitled an Act to amend Part 2 of Article 15 of Chapter 1 of Title 10 of the Official Code of Georgia Annotated, relating to the \"Fair Business Practices Act of 1975,\" so as to prohibit certain practices by landlords and coordinators involving the use of nonpublic competitor data to influence rental price and occupancy decisions; to provide for annual certification and record retention; to provide for enforcement; to provide for a short title; to provide for legislative findings and intent; to provide for an effective date and applicability; to provide for related matters; to repeal conflicting laws; and for other purposes.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "Reviewed individually: Rental Pricing Integrity Act bans landlords and coordinators from using nonpublic competitor data to set rents, i.e. algorithmic rent-setting (text not retrievable; judged from official description)",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-03-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-10"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-03-06",
+  "last_action": "2026-03-10",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "House Second Readers",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Tanya Miller",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-062"
+  },
+  {
+   "name": "Saira Draper",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-090"
+  },
+  {
+   "name": "Derrick Jackson",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-068"
+  },
+  {
+   "name": "Lisa Campbell",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-035"
+  },
+  {
+   "name": "Terry Cummings",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-039"
+  },
+  {
+   "name": "Anne Westbrook",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-163"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 274,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.legis.ga.gov/api/legislation/document/20252026/245294",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/GA/bill/HB1520/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

@@ -15,7 +15,10 @@
  },
  "tier": 2,
  "inclusion_reason": "Reviewed individually: Budget Act Sec. 11.25 restricts spending on state generative AI projects absent specified review and public discussion",
- "topics": [],
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
  "topics_overridden": false,
  "stage": "enacted",
  "cleared_committee": true,
@@ -99,7 +102,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 531,
+  "days_since_action": 530,
   "bipartisan_share": null,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -108,7 +111,7 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB101#96CHP",
- "has_text": false,
+ "has_text": true,
  "flags": [
   "enacted on one source only; second source never carried the bill"
  ],
@@ -116,8 +119,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/SB101/2025",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

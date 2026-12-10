@@ -1,0 +1,92 @@
+{
+ "id": "fl-2025-s-7026",
+ "jurisdiction": {
+  "code": "FL",
+  "name": "Florida",
+  "level": "state"
+ },
+ "session": "2025 Regular Session",
+ "identifier": "S7026",
+ "title": "Information Technology",
+ "summary": {
+  "text": "Creating the Agency for State Systems and Enterprise Technology (ASSET); requiring that the Division of Elections comprehensive risk assessment comply with the risk assessment methodology developed by ASSET; requiring agencies and the judicial branch to include a cumulative inventory and a certain status report of specified projects with their legislative budget requests; revising the powers, duties, and functions of the Department of Management Services, through the Florida Digital Service; requiring ASSET to operate as the state enterprise organization for information technology governance and as the lead entity responsible for understanding needs and environments, creating standards and strategy, supporting state agency technology efforts, and reporting on the state of information technology in this state, etc.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-24"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-09"
+  },
+  {
+   "stage": "dead",
+   "date": "2025-06-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-17",
+  "last_action": "2025-06-16",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Died in Messages, companion bill(s) passed, see SB 2500 (Ch. 2025-198), SB 2502 (Ch. 2025-199)",
+  "chamber": "lower"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2025-03-20",
+   "chamber": "upper",
+   "motion": "Senate Appropriations",
+   "yes": 18,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2025/7026/Vote/2025-03-20%200900AM~S07026%20Vote%20Record.PDF"
+  },
+  {
+   "date": "2025-04-09",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading RCS#10",
+   "yes": 36,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.flsenate.gov/Session/Bill/2025/7026/Vote/SenateVote_s07026__010.PDF"
+  }
+ ],
+ "signals": {
+  "days_since_action": 541,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.flsenate.gov/Session/Bill/2025/7026/BillText/Filed/HTML",
+ "has_text": true,
+ "flags": [
+  "failed a recorded step on 2025-06-16"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/FL/bill/S7026/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

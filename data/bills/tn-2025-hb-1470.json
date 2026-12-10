@@ -19,7 +19,7 @@
   "health-care"
  ],
  "topics_overridden": false,
- "stage": "enacted",
+ "stage": "passed_both",
  "cleared_committee": false,
  "stage_history": [
   {
@@ -38,7 +38,7 @@
  "dates": {
   "introduced": "2026-01-05",
   "last_action": "2026-04-06",
-  "enacted": "2026-04-06",
+  "enacted": null,
   "effective": null,
   "session_ends": null
  },
@@ -117,10 +117,10 @@
   }
  ],
  "signals": {
-  "days_since_action": 248,
+  "days_since_action": 247,
   "bipartisan_share": 0.4,
   "lobbying_filings": 0,
-  "momentum": 0.5
+  "momentum": 0.4
  },
  "lobbying": [],
  "similar_bills": [],
@@ -128,14 +128,14 @@
  "text_url": "https://publications.tnsosfiles.com/acts/114/pub/pc0647.pdf",
  "has_text": true,
  "flags": [
-  "enacted on one source only; second source never carried the bill"
+  "enactment pending second-source confirmation"
  ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/TN/bill/HB1470/2025",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

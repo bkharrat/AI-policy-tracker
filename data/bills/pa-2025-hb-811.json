@@ -1,0 +1,330 @@
+{
+ "id": "pa-2025-hb-811",
+ "jurisdiction": {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "level": "state"
+ },
+ "session": "2025-2026 Regular Session",
+ "identifier": "HB811",
+ "title": "Providing for civil liability for fraudulent misrepresentation of candidates; and imposing penalties.",
+ "summary": {
+  "text": "An Act providing for civil liability for fraudulent misrepresentation of candidates; and imposing penalties.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "election-deepfakes",
+  "disclosure-labeling"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-05"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-05"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-06-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-05",
+  "last_action": "2025-06-24",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Referred to Communications & Technology",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Tarik Khan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-194"
+  },
+  {
+   "name": "Jeremy Shaffer",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-028"
+  },
+  {
+   "name": "Roni Green",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-190"
+  },
+  {
+   "name": "Robert Merski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-002"
+  },
+  {
+   "name": "Christopher Pielli",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-156"
+  },
+  {
+   "name": "Carol Hill-Evans",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Kyle Donahue",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-113"
+  },
+  {
+   "name": "Robert Freeman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-136"
+  },
+  {
+   "name": "Tarah Probst",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-189"
+  },
+  {
+   "name": "Justin Fleming",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-105"
+  },
+  {
+   "name": "Joseph Ciresi",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-146"
+  },
+  {
+   "name": "Emily Kinkead",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-020"
+  },
+  {
+   "name": "Danielle Otten",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-155"
+  },
+  {
+   "name": "Malcolm Kenyatta",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-181"
+  },
+  {
+   "name": "Melissa Cerrato",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-151"
+  },
+  {
+   "name": "Johanny Cepeda-Freytiz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-129"
+  },
+  {
+   "name": "Ben Sanchez",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-153"
+  },
+  {
+   "name": "Patrick Harkins",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-001"
+  },
+  {
+   "name": "Lisa Borowski",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-168"
+  },
+  {
+   "name": "Dan Williams",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-074"
+  },
+  {
+   "name": "Joseph Hohenstein",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-177"
+  },
+  {
+   "name": "Melissa Shusterman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-157"
+  },
+  {
+   "name": "Mandy Steele",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-033"
+  },
+  {
+   "name": "Joseph Webster",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-150"
+  },
+  {
+   "name": "Perry Warren",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Mary Jo Daley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-148"
+  },
+  {
+   "name": "Jennifer O'Mara",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-165"
+  },
+  {
+   "name": "John Inglis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-038"
+  },
+  {
+   "name": "Jeanne McNeill",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-133"
+  },
+  {
+   "name": "Abigail Salisbury",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Tina Davis",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-141"
+  },
+  {
+   "name": "Gina Curry",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-164"
+  },
+  {
+   "name": "Craig Williams",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-160"
+  },
+  {
+   "name": "David Madsen",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-104"
+  },
+  {
+   "name": "Paul Takac",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-082"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-06-03",
+   "chamber": "lower",
+   "motion": "House Communications And Technology: Report Bill As Amended",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=613&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2025-06-03",
+   "chamber": "lower",
+   "motion": "House Communications And Technology: Adopt Amendment A00811",
+   "yes": 26,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=68&rollcallid=612&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2025-06-17",
+   "chamber": "lower",
+   "motion": "House Rules: Re-report Bill As Committed",
+   "yes": 33,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=67&rollcallid=802&sessYr=2025&sessInd=0"
+  },
+  {
+   "date": "2025-06-23",
+   "chamber": "lower",
+   "motion": "House Floor: HB 811 PN 1819, FINAL PASSAGE",
+   "yes": 203,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=432"
+  },
+  {
+   "date": "2025-06-23",
+   "chamber": "lower",
+   "motion": "House Appropriations: Re-report Bill As Committed",
+   "yes": 37,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.palegis.us/house/committees/roll-call-votes/vote-list/vote-summary?committeecode=62&rollcallid=850&sessYr=2025&sessInd=0"
+  }
+ ],
+ "signals": {
+  "days_since_action": 533,
+  "bipartisan_share": 0.057,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB0811/PN1819",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/PA/bill/HB811/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

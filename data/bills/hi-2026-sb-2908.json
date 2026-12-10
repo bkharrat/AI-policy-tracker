@@ -1,0 +1,140 @@
+{
+ "id": "hi-2026-sb-2908",
+ "jurisdiction": {
+  "code": "HI",
+  "name": "Hawaii",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "SB2908",
+ "title": "Relating To Permitting.",
+ "summary": {
+  "text": "Requires and appropriates funds for the Department of Business, Economic Development, and Tourism, in collaboration with a county selected by the Department, to develop an artificial intelligence-assisted pre-compliance intake pilot platform, subject to a matching funds requirement for the county. Requires the Department of Business, Economic Development, and Tourism to develop a policy or metric to measure the success of the pilot platform. Effective 7/1/2050. (HD1)",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-23"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-03-06"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-20"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-23",
+  "last_action": "2026-03-20",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Passed Second Reading as amended in HD 1 and referred to the committee(s) on WAL with none voting aye with reservations; none voting no (0) and Representative(s) Quinlan excused (1).",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Glenn Wakai",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-015"
+  },
+  {
+   "name": "Stanley Chang",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-009"
+  },
+  {
+   "name": "Jarrett Keohokalole",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-024"
+  },
+  {
+   "name": "Sharon Moriwaki",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-012"
+  },
+  {
+   "name": "Tim Richards",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-004"
+  },
+  {
+   "name": "Joy San Buenaventura",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-002"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2026-02-12",
+   "chamber": "upper",
+   "motion": "Senate Economic Development and Technology: Passed, With Amendments",
+   "yes": 4,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2908&year=2026"
+  },
+  {
+   "date": "2026-02-12",
+   "chamber": "upper",
+   "motion": "Senate Energy and Intergovernmental Affairs: Passed, With Amendments",
+   "yes": 3,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2908&year=2026"
+  },
+  {
+   "date": "2026-03-03",
+   "chamber": "upper",
+   "motion": "Senate Ways and Means: Passed, Unamended",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2908&year=2026"
+  }
+ ],
+ "signals": {
+  "days_since_action": 264,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB2908_HD1_.HTM",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/HI/bill/SB2908/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

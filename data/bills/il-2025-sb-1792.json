@@ -14,7 +14,7 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [],
  "topics_overridden": false,
  "stage": "dead",
@@ -54,7 +54,7 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 608,
+  "days_since_action": 607,
   "bipartisan_share": null,
   "lobbying_filings": 0,
   "momentum": 0.0
@@ -63,14 +63,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.ilga.gov/Legislation/BillStatus/FullText?LegDocId=200728&DocName=10400SB1792&DocNum=1792&DocTypeID=SB&LegID=160941&GAID=18&SessionID=114&SpecSess=&Session=",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/IL/bill/SB1792/2025",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

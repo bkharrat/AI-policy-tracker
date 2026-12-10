@@ -1,0 +1,99 @@
+{
+ "id": "ma-2025-h-5093",
+ "jurisdiction": {
+  "code": "MA",
+  "name": "Massachusetts",
+  "level": "state"
+ },
+ "session": "194th General Court",
+ "identifier": "H5093",
+ "title": "To protect against election misinformation",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "election-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-11"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-02-11"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-12"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-11",
+  "last_action": "2026-02-12",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Read; and referred to the committee on Senate Ways and Means",
+  "chamber": "upper"
+ },
+ "sponsors": [],
+ "votes": [
+  {
+   "date": "2026-02-11",
+   "chamber": "lower",
+   "motion": "House  Amendment 1 rejected - 25 YEAS to 132 NAYS",
+   "yes": 25,
+   "no": 132,
+   "result": "fail",
+   "url": "https://malegislature.gov/RollCall/194/HouseRollCall123.pdf"
+  },
+  {
+   "date": "2026-02-11",
+   "chamber": "lower",
+   "motion": "House  Amendment 3 rejected - 12 YEAS to 145 NAYS",
+   "yes": 12,
+   "no": 145,
+   "result": "fail",
+   "url": "https://malegislature.gov/RollCall/194/HouseRollCall124.pdf"
+  },
+  {
+   "date": "2026-02-11",
+   "chamber": "lower",
+   "motion": "House  Passed to be engrossed - 154 YEAS to 3 NAYS",
+   "yes": 154,
+   "no": 3,
+   "result": "pass",
+   "url": "https://malegislature.gov/RollCall/194/HouseRollCall125.pdf"
+  }
+ ],
+ "signals": {
+  "days_since_action": 300,
+  "bipartisan_share": null,
+  "lobbying_filings": 0,
+  "momentum": 0.3
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://malegislature.gov/Bills/194/H5093.pdf",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MA/bill/H5093/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

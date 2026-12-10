@@ -1,0 +1,174 @@
+{
+ "id": "mn-2025-hf-2432",
+ "jurisdiction": {
+  "code": "MN",
+  "name": "Minnesota",
+  "level": "state"
+ },
+ "session": "94th Legislature 2025-2026",
+ "identifier": "HF2432",
+ "title": "Judiciary, public safety, and corrections policy and finance bill.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "Reviewed individually: Adds generative-AI depictions of minors to the CSAM definition and requires fusion center reporting on AI surveillance tools",
+ "topics": [
+  "employment",
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "enacted",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2025-03-17"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2025-03-17"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2025-04-28"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2025-05-20"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-05-23"
+  }
+ ],
+ "dates": {
+  "introduced": "2025-03-17",
+  "last_action": "2025-05-23",
+  "enacted": "2025-05-23",
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Secretary of State Chapter 35 ",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Paul Novotny",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-030B"
+  },
+  {
+   "name": "Kelly Moller",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-040A"
+  },
+  {
+   "name": "Ronald Latz",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-046"
+  }
+ ],
+ "votes": [
+  {
+   "date": "2025-04-25",
+   "chamber": "lower",
+   "motion": "House: Shall the decision of Speaker pro tempore Olson stand as the judgment of the House?",
+   "yes": 67,
+   "no": 67,
+   "result": "fail",
+   "url": "https://www.house.mn.gov/votes/votes.asp?ls_year=94&billnum=HF2432&session_number=0&year=2025&id=145"
+  },
+  {
+   "date": "2025-04-25",
+   "chamber": "lower",
+   "motion": "House: Shall the decision of Speaker pro tempore Olson stand as the judgment of the House?",
+   "yes": 67,
+   "no": 67,
+   "result": "fail",
+   "url": "https://www.house.mn.gov/votes/votes.asp?ls_year=94&billnum=HF2432&session_number=0&year=2025&id=146"
+  },
+  {
+   "date": "2025-04-25",
+   "chamber": "lower",
+   "motion": "House: Rymer - Amendment - H2432A15",
+   "yes": 67,
+   "no": 67,
+   "result": "fail",
+   "url": "https://www.house.mn.gov/votes/votes.asp?ls_year=94&billnum=HF2432&session_number=0&year=2025&id=147"
+  },
+  {
+   "date": "2025-04-25",
+   "chamber": "lower",
+   "motion": "House: Passage, as amended",
+   "yes": 128,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.house.mn.gov/votes/votes.asp?ls_year=94&billnum=HF2432&session_number=0&year=2025&id=148"
+  },
+  {
+   "date": "2025-04-30",
+   "chamber": "upper",
+   "motion": "Senate: Third reading Passed as amended",
+   "yes": 34,
+   "no": 32,
+   "result": "pass",
+   "url": "https://www.senate.mn/journals/gotopage?session=ls94&number=4303"
+  },
+  {
+   "date": "2025-05-18",
+   "chamber": "upper",
+   "motion": "Senate: Senate adopted CC report and repassed bill",
+   "yes": 34,
+   "no": 33,
+   "result": "pass",
+   "url": "https://www.senate.mn/journals/gotopage?session=ls94&number=5780"
+  },
+  {
+   "date": "2025-05-18",
+   "chamber": "upper",
+   "motion": "Senate: Third Reading Repassed",
+   "yes": 34,
+   "no": 33,
+   "result": "pass",
+   "url": "https://www.senate.mn/journals/gotopage?session=ls94&number=5781"
+  },
+  {
+   "date": "2025-05-18",
+   "chamber": "lower",
+   "motion": "House: H.F. NO. 2432",
+   "yes": 131,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.house.mn.gov/votes/votes.asp?ls_year=94&billnum=HF2432&session_number=0&year=2025&id=239"
+  }
+ ],
+ "signals": {
+  "days_since_action": 565,
+  "bipartisan_share": 0.333,
+  "lobbying_filings": 0,
+  "momentum": 0.5
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2432/versions/4/pdf/",
+ "has_text": true,
+ "flags": [
+  "enacted on one source only; second source never carried the bill"
+ ],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MN/bill/HF2432/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

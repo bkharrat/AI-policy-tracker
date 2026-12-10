@@ -13,8 +13,8 @@
   "source": "state_digest",
   "url": null
  },
- "tier": 0,
- "inclusion_reason": "no core AI terms (weak terms only, or none)",
+ "tier": 1,
+ "inclusion_reason": "deepfake or manipulated-media term in title, AI named in the text",
  "topics": [],
  "topics_overridden": false,
  "stage": "enacted",
@@ -144,7 +144,7 @@
   }
  ],
  "signals": {
-  "days_since_action": 426,
+  "days_since_action": 425,
   "bipartisan_share": null,
   "lobbying_filings": 0,
   "momentum": 0.5
@@ -153,16 +153,14 @@
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB723#94CHP",
- "has_text": false,
- "flags": [
-  "AI provisions removed in a later version"
- ],
+ "has_text": true,
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/AB723/2025",
-   "retrieved_at": "2026-12-10T01:46:58Z"
+   "retrieved_at": "2026-12-09T21:05:04Z"
   }
  ],
- "updated_at": "2026-12-10T01:46:58Z"
+ "updated_at": "2026-12-09T21:05:04Z"
 }

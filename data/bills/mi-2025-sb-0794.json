@@ -1,0 +1,110 @@
+{
+ "id": "mi-2025-sb-0794",
+ "jurisdiction": {
+  "code": "MI",
+  "name": "Michigan",
+  "level": "state"
+ },
+ "session": "103rd Legislature",
+ "identifier": "SB0794",
+ "title": "Housing: landlord and tenants; use of certain software to share pricing information and set rent rates; prohibit. Amends title & sec. 1 of 1972 PA 348 (MCL 554.601) & adds sec. 1e.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "algorithmic-pricing"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-02-19"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-02-19"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-02-19",
+  "last_action": "2026-03-04",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "Senate Co-sponsor(s) Named: Jeremy Moss",
+  "chamber": "upper"
+ },
+ "sponsors": [
+  {
+   "name": "Sarah Anthony",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-021"
+  },
+  {
+   "name": "Rosemary Bayer",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-013"
+  },
+  {
+   "name": "Jeff Irwin",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-015"
+  },
+  {
+   "name": "Mallory McMorrow",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-008"
+  },
+  {
+   "name": "Erika Geiss",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-001"
+  },
+  {
+   "name": "Sue Shink",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-014"
+  },
+  {
+   "name": "Jeremy Moss",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "SD-007"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 280,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.1
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://legislature.mi.gov/documents/2025-2026/billintroduced/Senate/htm/2026-SIB-0794.htm",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/MI/bill/SB0794/2025",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}

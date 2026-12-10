@@ -1,0 +1,106 @@
+{
+ "id": "wv-2026-hb-4682",
+ "jurisdiction": {
+  "code": "WV",
+  "name": "West Virginia",
+  "level": "state"
+ },
+ "session": "2026 Regular Session",
+ "identifier": "HB4682",
+ "title": "Fourth Amendment Restoration Act",
+ "summary": {
+  "text": "The purpose of this bill is to prohibit law-enforcement officers and political subdivision officials from utilizing, implementing, adopting, or continuing the use of certain specified surveillance and artificial intelligence technologies.",
+  "source": "state_digest",
+  "url": null
+ },
+ "tier": 2,
+ "inclusion_reason": "AI term in official summary and a dense AI section",
+ "topics": [],
+ "topics_overridden": false,
+ "stage": "dead",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-01-21"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-01-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-21",
+  "last_action": "2026-01-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": null
+ },
+ "last_action": {
+  "text": "To House Judiciary",
+  "chamber": "lower"
+ },
+ "sponsors": [
+  {
+   "name": "Chris Anders",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-097"
+  },
+  {
+   "name": "Larry Kump",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-094"
+  },
+  {
+   "name": "Laura Kimble",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-071"
+  },
+  {
+   "name": "Chuck Horst",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-095"
+  },
+  {
+   "name": "Dana Ferrell",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-060"
+  },
+  {
+   "name": "Henry Dillon",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-029"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 322,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.0
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "http://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb4682%20intr.htm&yr=2026&sesstype=RS&i=4682",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "LegiScan (CC BY 4.0)",
+   "url": "https://legiscan.com/WV/bill/HB4682/2026",
+   "retrieved_at": "2026-12-09T21:05:04Z"
+  }
+ ],
+ "updated_at": "2026-12-09T21:05:04Z"
+}
