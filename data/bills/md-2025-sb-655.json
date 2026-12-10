@@ -19,7 +19,7 @@
   "government-use"
  ],
  "topics_overridden": false,
- "stage": "vetoed",
+ "stage": "enacted",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -41,18 +41,22 @@
   {
    "stage": "vetoed",
    "date": "2025-05-16"
+  },
+  {
+   "stage": "enacted",
+   "date": "2025-12-16"
   }
  ],
  "dates": {
   "introduced": "2025-01-29",
-  "last_action": "2025-05-16",
-  "enacted": null,
+  "last_action": "2025-12-16",
+  "enacted": "2025-12-16",
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "Vetoed by the Governor (Policy)",
-  "chamber": "upper"
+  "text": "Veto overridden by both chambers (Senate 45-0, House 127-4); Chapter 17 of the 2025 Special Session",
+  "chamber": null
  },
  "sponsors": [
   {
@@ -102,7 +106,9 @@
  "headlines": [],
  "text_url": "https://mgaleg.maryland.gov/2025RS/bills/sb/sb0655e.pdf",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "status checked against the official record: the General Assembly overrode the veto on December 16, 2025 (mgaleg.maryland.gov)"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",

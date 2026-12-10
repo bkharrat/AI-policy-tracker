@@ -140,6 +140,19 @@ def os_confirmation(bill: dict, os_idx: dict, enacted_on: str | None) -> bool | 
     return None
 
 
+def apply_stage_override(record: dict, o: dict) -> None:
+    """Set a status a reviewer read on the legislature's own site, for actions the feed never recorded
+    (Maryland's veto override at a later special session, a signature date the feed lacks)."""
+    record["stage"] = o["stage"]
+    record["stage_history"] = [h for h in record["stage_history"] if h["stage"] != o["stage"]] + [{"stage": o["stage"], "date": o["stage_date"]}]
+    if o["stage"] == "enacted":
+        record["dates"]["enacted"] = o["stage_date"]
+    if o.get("last_action"):
+        record["last_action"] = {"text": o["last_action"], "chamber": None}
+        record["dates"]["last_action"] = max(record["dates"]["last_action"] or "", o["stage_date"])
+    record["flags"] = [f for f in record["flags"] if "pending" not in f] + [f"status checked against the official record: {o.get('note', '')}".rstrip(": ")]
+
+
 def fold_companions(loaded: dict, skip: set, aliases: dict) -> None:
     """A bill replaced by its companion (New York "substituted by", Tennessee "Comp. became Pub. Ch.", Florida
     "laid on table, companion passed") is the same measure under another number. When the companion is
@@ -398,6 +411,8 @@ def main() -> None:
                 record["inclusion_reason"] = o.get("note") or "manual correction"
             if "topics" in o:
                 record["topics"], record["topics_overridden"] = o["topics"], True
+            if "stage" in o:  # status checked by hand against the legislature's own record, which the feed lacks
+                apply_stage_override(record, o)
         candidates[rid] = {"tier": tier, "reason": reason, "title": (bill.get("title") or "")[:200], "state": bill["state"],
                            "identifier": bill["bill_number"], "has_text": bool(text), "legiscan_id": bid,
                            "description": (bill.get("description") or "")[:400], "snippet": snippet(text),
