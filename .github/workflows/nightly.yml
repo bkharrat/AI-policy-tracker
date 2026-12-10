@@ -90,16 +90,7 @@ jobs:
         run: python -m tracker.checks
       - name: Commit data if it changed
         run: |
-          git config user.name "ai-policy-tracker-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          if ! git diff --cached --quiet; then
-            git commit -q -m "Nightly data update $(date -u +%F)"
-            for i in 1 2 3 4; do
-              git pull -q --rebase -X theirs origin main && git push -q && break
-              sleep 10
-            done
-          fi
+          .github/scripts/commit-data.sh "Nightly data update $(date -u +%F)" data
       # Save the raw cache only when it holds nearly every candidate bill, so an emptied or partial cache
       # (a run that failed early, an API quota) never replaces a good one.
       - name: Check the raw cache is complete
