@@ -118,7 +118,7 @@ const statusTone = (b: Bill) => (isLaw(b) ? "stage-enacted" : b.stage === "vetoe
       <h2 id="spend-h">The biggest spenders</h2>
       <label class="lobby-find">Find an organization <input type="search" id="find" placeholder="e.g. Google, AARP" autocomplete="off" /></label>
     </div>
-    <p class="section-note" style="margin-top:8px">What each organization reported spending on federal lobbying in the quarters it lobbied on AI, plus state lobbying spending where a state reports it. Federal reports give one figure per quarter for every issue, so this is not money spent on AI alone. <a href="#how">How the numbers work</a></p>
+    <p class="section-note" style="margin-top:8px">What each organization reported spending on federal lobbying in the quarters it lobbied on AI, plus state lobbying spending where a state reports it. Federal reports give one figure per quarter for every issue, so this is not money spent on AI alone. <a href="#how">Where we found these numbers</a></p>
     <ol class="spend" id="spend-list">
       {ranked.map((o, i) => (
         <li data-name={`${o.name} ${o.aka.join(" ")}`.toLowerCase()} class={i >= 40 ? "more" : ""}>
@@ -178,7 +178,7 @@ const statusTone = (b: Bill) => (isLaw(b) ? "stage-enacted" : b.stage === "vetoe
   </section>
 
   <section class="section how" id="how" aria-labelledby="how-h">
-    <h2 id="how-h">How the numbers work</h2>
+    <h2 id="how-h">Where we found these numbers</h2>
     <p>Congress: every quarterly report filed under the Lobbying Disclosure Act for 2025 and 2026 is read{fedFresh ? `, most recently on ${fedFresh}` : ""}. An organization counts as lobbying on AI when its report describes AI work or names a bill whose main subject is AI. Each report gives one amount for all issues. When an organization lobbies with its own staff, its report covers what it paid outside firms too, so those firms' fees are not added again. Amounts under $5,000 are reported as a range and counted as zero.</p>
     <p>States: there is no national database. {stateCodes.length ? `${stateCodes.map(STATE_NAME).join(", ")} ${stateCodes.length === 1 ? "publishes" : "publish"} lobbying records by bill, and they are read every night.` : ""} Most other states publish lobbying only as totals, as scanned forms, or behind sites that forbid automated reading, so their bills show no lobbying records here.</p>
     <ul class="sources">
