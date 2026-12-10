@@ -15,6 +15,8 @@ from pathlib import Path
 
 import requests
 
+from .quota import Quota
+
 from .classify import classify
 from .terms import clean, load_terms
 
@@ -42,7 +44,7 @@ def _months(start: date, end: date):
 def fetch(since: date, until: date) -> list[dict]:
     """Query term by term and month by month, so no slice hits the API's 2,000-result cap."""
     docs: list[dict] = []
-    session = requests.Session()
+    session, quota = requests.Session(), Quota("federalregister")  # no published limit; a ceiling per run
     slices = [(t, lo, hi) for t in SEARCH_TERMS for lo, hi in _months(since, until)]
     for term, lo, hi in slices:
         params = [
@@ -54,6 +56,7 @@ def fetch(since: date, until: date) -> list[dict]:
         ] + [("conditions[type][]", t) for t in TYPES] + [("fields[]", f) for f in FIELDS]
         url, query = API, params
         while url:
+            quota.take()
             resp = session.get(url, params=query, timeout=60)
             resp.raise_for_status()
             page = resp.json()

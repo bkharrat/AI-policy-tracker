@@ -1,6 +1,6 @@
 """State bills from LegiScan: every 2025-2027 bill in all 50 states.
 
-How it stays fast and inside the free tier (30,000 queries a month):
+How it stays fast and inside this key's limit (10,000 queries a month; tracker/quota.py paces every run):
   1. getSessionList (one call per state, refreshed weekly) finds every 2025-2027 session.
   2. getMasterList (one call per session) lists every bill with its title, description and
      change_hash. Titles and descriptions are scanned locally for AI terms.
@@ -24,6 +24,7 @@ from pathlib import Path
 
 import requests
 
+from .quota import OverBudget, Quota
 from .terms import clean, load_terms
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -32,7 +33,8 @@ BILLS = RAW / "bills"
 STATE_FILE = ROOT / "data" / "state" / "legiscan.json"
 API = "https://api.legiscan.com/"
 YEARS = (2025, 2026, 2027)  # 2027 = bills pre-filed for next year's sessions
-MAX_CALLS = int(os.environ.get("LEGISCAN_MAX_CALLS", "10000"))
+# A ceiling for one run; the monthly pacing in tracker/quota.py usually allows less.
+MAX_CALLS = int(os.environ["LEGISCAN_MAX_CALLS"]) if os.environ.get("LEGISCAN_MAX_CALLS") else None
 STATES = set(
     "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ "
     "NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split()
@@ -55,16 +57,21 @@ class Budget(Exception):
 
 
 class Client:
-    def __init__(self, key: str, max_calls: int = MAX_CALLS):
-        self.key, self.calls, self.max_calls, self.errors = key, 0, max_calls, 0
+    def __init__(self, key: str, max_calls: int | None = MAX_CALLS):
+        self.key, self.calls, self.errors = key, 0, 0
+        self.quota = Quota("legiscan", run_cap=max_calls)
         self.s = requests.Session()
         self.s.mount("https://", requests.adapters.HTTPAdapter(pool_maxsize=8))
 
     def get(self, op: str, **params) -> dict:
-        if self.calls >= self.max_calls or self.errors > 50:
-            raise Budget()
+        if self.errors > 50:
+            raise Budget("too many errors this run")
         for attempt in range(3):
-            self.calls += 1  # approximate under threads; the budget is a soft ceiling
+            try:
+                self.quota.take()  # counts retries too: LegiScan does
+            except OverBudget as e:
+                raise Budget(str(e))
+            self.calls += 1
             r = self.s.get(API, params={"key": self.key, "op": op, **params}, timeout=180)
             if r.status_code >= 500:
                 time.sleep(5 * (attempt + 1))
@@ -73,8 +80,8 @@ class Client:
             data = r.json()
             if data.get("status") != "OK":
                 if "maximum query count" in str(data):  # the month's quota is used up: every further call fails
-                    self.calls = self.max_calls
-                    raise Budget("monthly query limit reached")
+                    self.quota.legiscan_refusal(str(data))  # no more calls until the 1st, in this run or any other
+                    raise Budget("LegiScan says this month's query limit is reached")
                 raise RuntimeError(f"LegiScan {op} error: {str(data)[:300]}")
             return data
         r.raise_for_status()
@@ -265,11 +272,12 @@ def main() -> None:
         refreshed = refresh(c, state, cands)
         skip = set(state.get("out_of_scope_bills", []))
         state["candidates"] = {b: h for b, h in cands.items() if b not in skip and (BILLS / f"{b}.json").exists()}
-    except Budget:
-        print("LegiScan call budget for this run reached; continuing next run.")
+    except Budget as e:
+        print(f"LegiScan stopped: {e}. The next run continues.")
     finally:
         save_state(state)
-    print(f"LegiScan: {c.calls} calls, {state.get('archived_bills', 0)} bills scanned, {len(state.get('candidates', {}))} candidates, {refreshed} fetched with getBill")
+        c.quota.save()
+    print(f"LegiScan: {c.calls} calls (allowed this run: {c.quota.allowed:,}; {c.quota.reason}), {state.get('archived_bills', 0)} bills scanned, {len(state.get('candidates', {}))} candidates, {refreshed} fetched with getBill")
 
 
 if __name__ == "__main__":

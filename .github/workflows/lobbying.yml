@@ -43,4 +43,4 @@ jobs:
       - name: Commit lobbying data
         if: always()
         run: |
-          .github/scripts/commit-data.sh "Lobbying data update $(date -u +%F)" data/lobbying.json data/state/lobbying.json data/state/lobbying_totals.json data/orgs.json
+          .github/scripts/commit-data.sh "Lobbying data update $(date -u +%F)" data/lobbying.json data/state/lobbying.json data/state/lobbying_totals.json data/orgs.json data/state/usage

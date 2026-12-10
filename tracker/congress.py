@@ -14,14 +14,16 @@ import json
 import os
 import re
 import time
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
 
+
 from . import topics as topic_rules
 from .build import SCHEMA, WEIGHT, _bipartisan
 from .classify import classify
+from .quota import OverBudget, Quota
 from .stage import federal_stage, guard_regression
 from .terms import clean, load_terms
 from .text import extract_text
@@ -50,12 +52,17 @@ class Client:
     def __init__(self, key: str):
         self.s = requests.Session()
         self.key, self.calls = key, 0
+        self.quota = Quota("congress")  # 5,000 an hour, shared with the federal workflow
 
     def get(self, path: str, **params) -> dict:
         for attempt in range(4):
+            self.quota.take()
             self.calls += 1
             r = self.s.get(f"{API}{path}", params={"api_key": self.key, "format": "json", **params}, timeout=60)
-            if r.status_code == 429 or r.status_code >= 500:
+            if r.status_code == 429:  # the hour's limit: stop, and keep every run off the API for an hour
+                self.quota.exhausted(datetime.now(timezone.utc) + timedelta(hours=1))
+                raise OverBudget("Congress.gov says this hour's limit is reached")
+            if r.status_code >= 500:
                 time.sleep(20 * (attempt + 1))
                 continue
             r.raise_for_status()
@@ -77,12 +84,13 @@ def list_bills(c: Client) -> list[dict]:
 
 def govinfo_hits(key: str) -> set[tuple[str, str]]:
     """(type, number) of bills whose text matches any AI search."""
-    hits, s = set(), requests.Session()
+    hits, s, quota = set(), requests.Session(), Quota("govinfo")
     for q in SEARCHES:
         mark = "*"
         while mark:
             body = {"query": f"collection:(BILLS) AND congress:{CONGRESS} AND {q}", "pageSize": 1000, "offsetMark": mark,
                     "sorts": [{"field": "score", "sortOrder": "DESC"}]}
+            quota.take()
             r = s.post(GOVINFO, params={"api_key": key}, json=body, timeout=90)
             r.raise_for_status()
             data = r.json()
@@ -251,7 +259,11 @@ def main() -> None:
         raise SystemExit("CONGRESS_API_KEY is not set")
     c, today, terms = Client(key), date.today(), load_terms()
     state = json.loads(STATE_FILE.read_text()) if STATE_FILE.exists() else {"candidates": {}}
-    listed = list_bills(c)
+    try:
+        listed = list_bills(c)
+    except OverBudget as e:
+        print(f"Congress stopped before listing bills: {e}. Last run's records stay up.")
+        return
     try:
         text_hits = govinfo_hits(key)
     except Exception as exc:  # search outage: title matches still run
@@ -268,6 +280,7 @@ def main() -> None:
             cands.append(b)
     built = 0
     overrides = load_overrides()
+    stopped = ""
     for b in cands:
         rid = f"us-{CONGRESS}-{b['type'].lower()}-{b['number']}"
         out = BILLS / f"{rid}.json"
@@ -276,7 +289,11 @@ def main() -> None:
         if seen_update.get(rid) == b.get("updateDate") and (out.exists() or rid in state["candidates"]) and not newly_reviewed_in:
             continue  # unchanged since the last run
         previous = json.loads(out.read_text()) if out.exists() else None
-        record, tier, reason = build(c, b, previous, today, overrides)
+        try:
+            record, tier, reason = build(c, b, previous, today, overrides)
+        except OverBudget as e:  # the rest wait for the next run: their update dates are not marked seen
+            stopped = f"; stopped early ({e})"
+            break
         built += 1
         state["candidates"][rid] = {"tier": tier, "reason": reason, "title": (b.get("title") or "")[:200]}
         seen_update[rid] = b.get("updateDate")
@@ -292,7 +309,7 @@ def main() -> None:
     STATE_FILE.write_text(json.dumps(state, indent=0, sort_keys=True))
     apply_overrides()
     pub = sum(1 for p in BILLS.glob("us-*.json") if json.loads(p.read_text()).get("tier") in (1, 2))
-    print(f"Congress: {len(listed)} bills listed, {len(text_hits)} full-text hits, {len(cands)} candidates, {built} rebuilt, {pub} published, {c.calls} API calls")
+    print(f"Congress: {len(listed)} bills listed, {len(text_hits)} full-text hits, {len(cands)} candidates, {built} rebuilt, {pub} published, {c.calls} API calls{stopped}")
 
 
 if __name__ == "__main__":

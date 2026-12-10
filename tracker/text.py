@@ -18,13 +18,15 @@ from pathlib import Path
 
 import requests
 
+from .quota import OverBudget, Quota
+
 ROOT = Path(__file__).resolve().parent.parent
 BILLS = ROOT / "raw" / "legiscan" / "bills"
 TEXT = ROOT / "raw" / "text"
 INDEX = ROOT / "data" / "state" / "text_index.json"
 LS_STATE = ROOT / "data" / "state" / "legiscan.json"
 TIME_LIMIT = int(os.environ.get("TEXT_TIME_LIMIT_SECONDS", "3000"))
-LEGISCAN_TEXT_CALLS = int(os.environ.get("LEGISCAN_TEXT_CALLS", "1500"))
+LEGISCAN_TEXT_CALLS = int(os.environ.get("LEGISCAN_TEXT_CALLS", "1500"))  # ceiling per run; tracker/quota.py paces the month
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ai-policy-tracker/0.1; +https://github.com/bkharrat/AI-policy-tracker)"}
 MIMES = {1: "text/html", 2: "application/pdf"}
 
@@ -53,10 +55,21 @@ def from_state_site(doc: dict) -> str:
     return extract_text(r.content, MIMES[int(doc["mime_id"])])
 
 
-def from_legiscan(doc: dict, key: str) -> str:
+class QuotaHit(Exception):
+    pass
+
+
+def from_legiscan(doc: dict, key: str, quota: Quota) -> str:
+    quota.take()
     r = requests.get("https://api.legiscan.com/", params={"key": key, "op": "getBillText", "id": doc["doc_id"]}, timeout=90)
     r.raise_for_status()
-    t = r.json().get("text") or {}
+    data = r.json()
+    if data.get("status") != "OK":
+        if "maximum query count" in str(data):
+            quota.legiscan_refusal(str(data))
+            raise QuotaHit()
+        raise RuntimeError(str(data)[:200])
+    t = data.get("text") or {}
     return extract_text(base64.b64decode(t.get("doc") or b""), t.get("mime") or MIMES[int(doc["mime_id"])])
 
 
@@ -103,15 +116,18 @@ def main() -> None:
             if time.monotonic() - start > TIME_LIMIT:
                 break
 
-    for bid, doc in retry:  # state site failed: one LegiScan query each, within budget
-        if not key or ls_calls >= LEGISCAN_TEXT_CALLS or time.monotonic() - start > TIME_LIMIT:
+    quota = Quota("legiscan", run_cap=LEGISCAN_TEXT_CALLS) if key else None
+    for bid, doc in retry:  # state site failed: one LegiScan query each, within the shared monthly budget
+        if not quota or quota.left <= 0 or time.monotonic() - start > TIME_LIMIT:
             break
-        ls_calls += 1
         try:
-            text = from_legiscan(doc, key)
+            text = from_legiscan(doc, key, quota)
             good = len(text.strip()) > 200
+        except (OverBudget, QuotaHit):
+            break  # not this bill's fault: leave it for the next run, unrecorded
         except Exception:
             text, good = "", False
+        ls_calls += 1
         if good:
             (TEXT / f"{bid}.txt").write_text(text)
             ok_n += 1
@@ -121,6 +137,8 @@ def main() -> None:
 
     INDEX.parent.mkdir(parents=True, exist_ok=True)
     INDEX.write_text(json.dumps(index, indent=0, sort_keys=True))
+    if quota:
+        quota.save()
     print(f"Bill text: {len(todo)} needed, {ok_n} read, {fail_n} unreadable, {ls_calls} via LegiScan, {len(todo) - ok_n - fail_n} left for next run")
 
 

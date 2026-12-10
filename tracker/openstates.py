@@ -17,6 +17,8 @@ from pathlib import Path
 
 import requests
 
+from .quota import OverBudget, Quota
+
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "raw" / "openstates"
 STATE = ROOT / "data" / "state"
@@ -46,21 +48,26 @@ class Client:
     def __init__(self, key: str, max_calls: int = MAX_CALLS):
         self.s = requests.Session()
         self.s.headers["X-API-KEY"] = key
-        self.calls, self.max_calls, self.last = 0, max_calls, 0.0
+        self.calls, self.last = 0, 0.0
+        self.quota = Quota("openstates", run_cap=max_calls)  # 250 a day, shared by every run that day
 
     def get(self, path: str, params: list[tuple[str, str]]) -> dict:
-        if self.calls >= self.max_calls:
-            raise Budget()
         wait = SPACING - (time.monotonic() - self.last)
         if wait > 0:
             time.sleep(wait)
         for attempt in range(3):
+            try:
+                self.quota.take()
+            except OverBudget as e:
+                raise Budget(str(e))
             self.last = time.monotonic()
             r = self.s.get(f"{API}{path}", params=params, timeout=60)
             self.calls += 1
             if r.status_code == 429:
-                if "day" in r.text.lower():
-                    raise Budget()
+                if "day" in r.text.lower():  # the day's limit: nothing more until midnight UTC, in any run
+                    tomorrow = (datetime.now(timezone.utc) + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+                    self.quota.exhausted(tomorrow)
+                    raise Budget("Open States says today's limit is reached")
                 time.sleep(60)
                 continue
             r.raise_for_status()
@@ -157,9 +164,10 @@ def main() -> None:
                 if not cur["done"]:
                     saved += run_query(c, q, "updated_since", inc["since"], "updated_asc", cur)
             prog["last_sync"] = inc["started"]
-    except Budget:
-        print("Daily request budget reached; will resume next run.")
+    except Budget as e:
+        print(f"Open States stopped: {e or 'request budget for this run reached'}. Will resume next run.")
     finally:
+        c.quota.save()
         STATE.mkdir(parents=True, exist_ok=True)
         PROGRESS.write_text(json.dumps(prog, indent=1))
     print(f"Open States: {c.calls} requests, {saved} bills saved, backfill done: {prog['backfill_done']}")

@@ -11,6 +11,21 @@ The site is static. Two copies are built from `main`:
 - Cloudflare (Workers static assets, free plan): `wrangler.jsonc` points at `site/dist`. Cloudflare's Git integration (Workers Builds) runs `cd site && npm ci && npm run build`, then `npx wrangler deploy`, on every push to `main`, including the nightly data commits. Set `SITE_URL` in the build variables to the public address so pages carry a canonical link. `site/public/_headers` sets caching and security headers. The free plan allows 20,000 files; the build prints the count and fails above the limit.
 - GitHub Pages: `.github/workflows/deploy.yml`, served under `/AI-policy-tracker/`, kept running until the Cloudflare address is the public one.
 
+## API budgets
+
+Every API the jobs call has a budget, kept in `tracker/quota.py` with a ledger per API in `data/state/usage/` that is committed after every run (failed runs included), so reruns and the separate workflows all draw on the same count. Before each request a client asks its ledger; when the answer is no, it stops and the next run continues from where it stopped. `python -m tracker.quota` prints the table below, and each nightly run writes it to the job summary.
+
+| API | Provider's limit | How runs share it |
+|---|---|---|
+| LegiScan | 10,000 queries a month for this key | A run may spend what the rest of the month won't need: the month's remainder, less 1,000 held in reserve and 150 for each night still to come (at most 4,000 in one run). A normal night uses about 70. When LegiScan reports the limit reached, no run calls it again until the 1st. Bill text read through LegiScan draws on the same budget. |
+| Open States | 250 a day, 10 a minute | Shared by every run that day (235, keeping 15 in reserve); 120 per nightly run. |
+| Congress.gov | 5,000 an hour | 4,000 across the runs of the last hour, at most 3,000 in one run. |
+| GovInfo | 36,000 an hour | At most 2,000 in one run. |
+| LDA (lda.gov) | 120 a minute | Paced at 80 a minute by the client; the ledger records use. |
+| Federal Register | no published limit | At most 1,000 in one run. |
+
+The raw LegiScan cache is saved whenever it grows, so a catch-up that has to spread over several nights (after the cache is lost, say) keeps its progress instead of starting over.
+
 ## How a policy gets included
 
 The rules live in [`scope.md`](scope.md) and the vocabulary in [`terms.yaml`](terms.yaml). A bill counts when its operative text regulates, funds, studies or restricts AI. Each included bill is Tier 1 (AI is the main subject) or Tier 2 (a broader bill with a substantive AI section), and stores the reason it was included.

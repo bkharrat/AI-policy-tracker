@@ -28,6 +28,7 @@ from pathlib import Path
 import requests
 
 from .orgs import org_key
+from .quota import OverBudget, Quota
 from .terms import clean, load_terms
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -80,12 +81,15 @@ class Client:
         self.s = requests.Session()
         self.s.headers.update({"Authorization": f"Token {key}", "Accept": "application/json"})
         self.calls, self.max_calls, self.last = 0, max_calls, 0.0
+        self.quota = Quota("lda", run_cap=max_calls)  # LDA limits per minute (paced below); the ledger records use
 
     def get(self, url: str, params: dict | None = None) -> dict:
         if not url.startswith(API):
             raise RuntimeError(f"unexpected next link {url}")  # never send the key elsewhere
         for attempt in range(5):
-            if self.calls >= self.max_calls:
+            try:
+                self.quota.take()
+            except OverBudget:
                 raise Budget()
             wait = self.last + INTERVAL - time.monotonic()
             if wait > 0:

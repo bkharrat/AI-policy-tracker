@@ -37,7 +37,11 @@ jobs:
           restore-keys: |
             raw2-
             raw-48404785712
+      - name: Count the cached LegiScan bills
+        id: rawbefore
+        run: echo "n=$(ls raw/legiscan/bills 2>/dev/null | wc -l)" >> "$GITHUB_OUTPUT"
       # Each source step may fail without stopping the others; the last night's data stays up.
+      # Every API call is counted against a shared budget (tracker/quota.py, ledgers in data/state/usage/).
       - name: Federal executive actions (Federal Register)
         id: fr
         continue-on-error: true
@@ -91,8 +95,17 @@ jobs:
       - name: Commit data if it changed
         run: |
           .github/scripts/commit-data.sh "Nightly data update $(date -u +%F)" data
-      # Save the raw cache only when it holds nearly every candidate bill, so an emptied or partial cache
-      # (a run that failed early, an API quota) never replaces a good one.
+      # The API ledgers are saved even when a step failed, so the next run knows what this one spent.
+      - name: Record API usage
+        if: always()
+        run: |
+          .github/scripts/commit-data.sh "API usage $(date -u +%F)" data/state/usage
+      - name: API budgets
+        if: always()
+        run: python -m tracker.quota
+      # Save the raw cache when it holds nearly every candidate bill, or when it holds more LegiScan bills than
+      # the cache this run started from (a catch-up spread over several nights keeps its progress). An emptied
+      # cache (a run that failed early, an API quota) never replaces a fuller one.
       - name: Check the raw cache is complete
         id: rawcheck
         if: always()
@@ -102,7 +115,9 @@ jobs:
           st = pathlib.Path("data/state/legiscan.json")
           want = list(json.loads(st.read_text()).get("candidates", {})) if st.exists() else []
           have = sum((pathlib.Path("raw/legiscan/bills") / f"{b}.json").exists() for b in want)
-          print(f"ok={'true' if want and have >= 0.95 * len(want) else 'false'}")
+          before = int("${{ steps.rawbefore.outputs.n }}" or 0)
+          now = len(list(pathlib.Path("raw/legiscan/bills").glob("*.json"))) if pathlib.Path("raw/legiscan/bills").exists() else 0
+          print(f"ok={'true' if (want and have >= 0.95 * len(want)) or now > before else 'false'}")
           PY
       - uses: actions/cache/save@v4
         if: always() && steps.rawcheck.outputs.ok == 'true'
