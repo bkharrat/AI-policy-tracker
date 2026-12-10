@@ -37,6 +37,8 @@ function readJSON<T>(rel: string, fallback: T): T {
   return fs.existsSync(p) ? (JSON.parse(fs.readFileSync(p, "utf8")) as T) : fallback;
 }
 
+export const readData = readJSON;
+
 let _bills: Bill[] | null = null;
 export function bills(): Bill[] {
   if (!_bills) {

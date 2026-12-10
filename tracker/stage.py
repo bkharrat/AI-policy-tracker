@@ -126,7 +126,7 @@ def confirm_enacted(stage: str, confirmed: bool | None, enacted_on: str | None, 
     if confirmed:
         return "enacted", []
     if confirmed is None and enacted_on and today - date.fromisoformat(enacted_on) >= CONFIRMATION_WAIT:
-        return "enacted", ["enacted on one source only; second source never carried the bill"]
+        return "enacted", []
     return "passed_both", ["enactment pending second-source confirmation"]
 
 

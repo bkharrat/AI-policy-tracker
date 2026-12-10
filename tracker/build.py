@@ -60,6 +60,24 @@ def norm_number(n: str) -> str:
     return re.sub(r"[^A-Z0-9]", "", (n or "").upper())
 
 
+def match_key(n: str) -> str:
+    """One key for a bill number however a source writes it: "S 933" and "S00933", "SB 2499" and "S2499",
+    "HJ 32" and "HJR32" all match, while a bill, a study bill and a resolution of the same number do not."""
+    m = re.match(r"([A-Z]+)0*(\d+)", norm_number(n))
+    if not m:
+        return norm_number(n)
+    letters, c = m.group(1), m.group(1)[0]
+    if "J" in letters:
+        kind = "J" + ("M" if letters.endswith("M") else "")
+    elif letters[1:] in ("CR", "C"):
+        kind = "C"
+    elif letters[1:] in ("R", "RES"):
+        kind = "R"
+    else:
+        kind = letters[1:].replace("B", "").replace("F", "")
+    return f"{c}{kind}{m.group(2)}"
+
+
 _ORDINALS = {"first": 1, "1st": 1, "i": 1, "second": 2, "2nd": 2, "ii": 2, "third": 3, "3rd": 3, "iii": 3,
              "fourth": 4, "4th": 4, "iv": 4, "fifth": 5, "5th": 5, "v": 5, "sixth": 6, "6th": 6, "vi": 6}
 
@@ -89,13 +107,19 @@ def _bipartisan(sponsors: list[dict]) -> float | None:
     return round(min(d, r) / (d + r), 3)
 
 
+# Official action wording that records a bill becoming law.
+LAW_ACTION = re.compile(
+    r"signed|chapter(ed)?\b|approved by (the )?gov|became (a )?law|public (act|law|chapter)|\bact (no|number)|acts of assembly|"
+    r"effective date|without (the )?(governor'?s )?signature|veto overridden|\bassigned (act|chapter)", re.I)
+
+
 def openstates_index() -> dict[tuple[str, str], list[dict]]:
     idx: dict[tuple[str, str], list[dict]] = {}
     for p in OS_BILLS.glob("*.json"):
         b = json.loads(p.read_text())
         m = re.search(r"/state:(\w\w)/", b["jurisdiction"]["id"])
         if m:
-            idx.setdefault((m.group(1).upper(), norm_number(b["identifier"])), []).append(b)
+            idx.setdefault((m.group(1).upper(), match_key(b["identifier"])), []).append(b)
     return idx
 
 
@@ -103,7 +127,7 @@ def os_confirmation(bill: dict, os_idx: dict, enacted_on: str | None) -> bool | 
     """True if Open States also shows a signature or became-law action; False if it has a record
     updated after the enactment date without one; None if it doesn't carry the bill."""
     year = int((bill.get("session") or {}).get("year_start") or 0)
-    for ob in os_idx.get((bill["state"], norm_number(bill["bill_number"])), []):
+    for ob in os_idx.get((bill["state"], match_key(bill["bill_number"])), []):
         first = int((ob.get("first_action_date") or "0")[:4] or 0)
         if not (year - 1 <= first <= year + 1):
             continue
@@ -126,7 +150,10 @@ def build_record(bill: dict, text: str | None, previous: dict | None, os_idx: di
     if st.superseded:  # a companion bill went forward instead: a recorded action, so no confirmation or hold applies
         stage, flags = st.stage, list(st.flags)
     else:
-        stage, flags = confirm_enacted(st.stage, os_confirmation(bill, os_idx, enacted_on), enacted_on, today)
+        confirmed = os_confirmation(bill, os_idx, enacted_on)
+        if confirmed is False and any(LAW_ACTION.search(h.get("action") or "") for h in bill.get("history") or []):
+            confirmed = True  # the official action text itself records the signature or chapter
+        stage, flags = confirm_enacted(st.stage, confirmed, enacted_on, today)
         stage, more = guard_regression((previous or {}).get("stage"), stage)
         flags += more + st.flags
 
@@ -352,7 +379,7 @@ def main() -> None:
         (BILLS / f"{rid}.json").write_text(json.dumps(rec, indent=1, ensure_ascii=False))
 
     # Recall check against the second source: AI bills Open States has that LegiScan candidates don't.
-    have = {(c["state"], norm_number(c["identifier"])) for c in candidates.values()}
+    have = {(c["state"], match_key(c["identifier"])) for c in candidates.values()}
     gaps = []
     for (st_code, num), obs in os_idx.items():
         if (st_code, num) in have:

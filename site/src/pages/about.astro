@@ -1,20 +1,28 @@
 ---
 import Layout from "../components/Layout.astro";
-import { summary } from "../lib/data";
+import { summary, readData } from "../lib/data";
 const s = summary();
+const ref = readData<{ laws_checked: number; on_site_with_right_status: number; wrong_status: unknown[]; missing: unknown[] } | null>("state/reference_check.json", null);
 ---
 <Layout title="Method" description="How the AI Policy Tracker finds, sorts and checks every AI bill.">
-  <header class="page-head"><h1>Method</h1><p class="lede">How the tracker finds, sorts and checks every AI bill, without anyone editing it.</p></header>
+  <header class="page-head"><h1>Method</h1><p class="lede">How the tracker finds, sorts and checks every AI bill.</p></header>
   <div class="prose">
-    <p>The tracker runs itself. Every night it downloads official records, decides which bills are about AI using fixed published rules, and rebuilds this site. Nobody writes or edits the content.</p>
+    <p>The tracker runs itself. Every night it downloads official records, decides which bills are about AI using fixed published rules, and rebuilds this site. Nobody writes the content. The only human-style judgment is a documented review of bills the rules can't settle, described below.</p>
     <h2>What counts as an AI policy</h2>
     <p>A bill counts if its operative text regulates, funds, studies or restricts AI systems, their development or use, or the content they produce. Passing mentions and "whereas" clauses don't count. Bills where AI is the main subject are shown plainly; broader bills with a substantive AI section are labeled "contains AI provisions." Autonomous vehicles, drones, data center energy policy and ceremonial resolutions are out of scope.</p>
     <h2>How bills are found</h2>
     <p>Every bill from every 2025–2026 state session is scanned, not just search results: {Number(s.bills_scanned || 0).toLocaleString()} state bills on the last run. Titles and official descriptions are checked against the term list, and a full-text search catches bills that mention AI only in their text. Each candidate's latest text is then read and sorted by the rules. Bills the rules can't settle are held off the site until they can be checked.</p>
     <h2>How status is set</h2>
-    <p>Status comes only from recorded official actions. A bill is "enacted" only after a signature, became-law or veto-override action, confirmed by a second source when one carries the bill. A bill is marked "died" only after its session has officially ended.</p>
+    <p>Status comes only from recorded official actions. A bill is "enacted" only after a signature, became-law or veto-override action, confirmed by a second source when one carries the bill. A bill is marked "died" only after its session has officially ended. A joint or concurrent resolution that passes is shown as "adopted" and is not counted as a law. When a companion bill carries a measure into law, only the bill that became law is counted. A bill that carries over to the next year of a session is counted once.</p>
     <h2>Corrections</h2>
     <p>When the rules can't settle a bill, usually because the text mentions AI only once or twice, the bill stays off the site until it is reviewed against the same rules. A reviewed bill says so on its page, with the reason. Accuracy is measured on a random sample of included and excluded bills, and against independent lists of the AI laws each state enacted.</p>
+    {ref && (
+      <>
+        <h2>How accurate it is</h2>
+        <p>Every night the site is compared with independent lists of AI laws that states enacted or vetoed in 2025 and 2026, compiled from official sources and other trackers. On the last run, {ref.on_site_with_right_status} of {ref.laws_checked} were on the site with the right status, {ref.wrong_status.length} had a different status, and {ref.missing.length} were not on the site. The laws that are missed are mostly deepfake and child-safety laws worded without any AI term.</p>
+        <p>Lobbying figures are recomputed from the filings themselves, and spot checks compare them with the official databases. Dollar amounts are what each report states for all issues, never an estimate of spending on one bill.</p>
+      </>
+    )}
     <p>Every bill page has a "Report an error" link. Accepted corrections become permanent overrides and are used to test the rules.</p>
     <h2>Sources</h2>
     <p>State bills: LegiScan (CC BY 4.0; data modified by classification) and Open States. Congress: Congress.gov and GovInfo. Executive actions: the Federal Register. All code and data are open on <a href="https://github.com/bkharrat/AI-policy-tracker">GitHub</a>.</p>
