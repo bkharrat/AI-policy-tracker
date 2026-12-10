@@ -1,7 +1,7 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
-import { orgs, orgData, bills, url, fmtMoney, fmtNum, fmtDate, plural, STATE_NAME, type Bill } from "../../lib/data";
+import { orgs, orgData, bills, url, fmtMoney, fmtNum, fmtDate, plural, STATE_NAME, statePositions, plainName, billRef, statusWords, isLaw, orgName, updatedOn, type Bill } from "../../lib/data";
 
 const all = orgs();
 const data = orgData();
@@ -9,20 +9,40 @@ const byId = new Map(bills().map((b) => [b.id, b] as const));
 const fedOrgs = all.filter((o) => o.federal && o.federal.ai_reports > 0);
 const stateOrgs = all.filter((o) => o.state_count > 0);
 const stateCodes = Object.keys(data.states).sort();
+const lobbyCount = all.filter((o) => (o.federal?.ai_reports ?? 0) > 0 || o.state_count > 0).length;
 
 // The ranked list: everyone with money or positions, biggest spenders first.
 const ranked = all.filter((o) => o.rank_spend > 0 || o.state_count > 0).slice(0, 300);
 const max = Math.max(...ranked.map((o) => o.rank_spend), 1);
 
-// Taking sides in the states: most positions recorded.
+// Taking sides in the states: most positions for or against.
 const sides = [...stateOrgs]
   .map((o) => {
     const rows = Object.values(o.states).flatMap((s) => s.bills);
-    return { o, support: rows.filter((r) => r.position === "support").length, oppose: rows.filter((r) => r.position === "oppose").length,
-      amend: rows.filter((r) => r.position === "amend").length, total: rows.length };
+    return { o, support: rows.filter((r) => r.position === "support").length, oppose: rows.filter((r) => r.position === "oppose").length, states: Object.keys(o.states).length };
   })
-  .sort((a, b) => b.total - a.total || b.oppose - a.oppose)
-  .slice(0, 20);
+  .filter((x) => x.support + x.oppose > 0)
+  .sort((a, b) => (b.support + b.oppose) - (a.support + a.oppose))
+  .slice(0, 10);
+const sideMax = Math.max(1, ...sides.flatMap((x) => [x.support, x.oppose]));
+const top3 = sides.slice(0, 3);
+const mostlyAgainst = top3.length === 3 && top3.every((x) => x.oppose >= 2 * x.support);
+const headline = mostlyAgainst
+  ? "The organizations most active on state AI bills have opposed them far more often than they have supported them."
+  : `${fmtNum(lobbyCount)} organizations have lobbied on AI.`;
+
+// State records: every bill with positions, and the most contested (most organizations on both sides).
+const perState = stateCodes.map((c) => {
+  const d = statePositions(c);
+  const ids = Object.keys(d?.by_bill ?? {}).filter((id) => byId.has(id));
+  return { code: c, bills: ids.length, rows: ids.reduce((n, id) => n + (d!.by_bill[id]?.length ?? 0), 0), note: data.states[c]?.note };
+}).sort((a, b) => b.rows - a.rows);
+const posTotal = perState.reduce((n, s) => n + s.rows, 0);
+const posBills = perState.reduce((n, s) => n + s.bills, 0);
+const contested = stateCodes.flatMap((c) => Object.entries(statePositions(c)?.by_bill ?? {}).map(([id, rows]) => {
+  const f = rows.filter((r) => r.position === "support").length, a = rows.filter((r) => r.position === "oppose").length;
+  return { bill: byId.get(id), f, a };
+})).filter((x): x is { bill: Bill; f: number; a: number } => !!x.bill).sort((x, y) => Math.min(y.f, y.a) - Math.min(x.f, x.a)).slice(0, 4);
 
 // Most-lobbied AI bills: distinct organizations per bill, federal reports and state records counted alike.
 const perBill = new Map<string, Set<string>>();
@@ -35,36 +55,83 @@ const mostLobbied = (fed: boolean) =>
     .map(([id, set]) => ({ bill: byId.get(id), n: set.size }))
     .filter((x): x is { bill: Bill; n: number } => !!x.bill && (x.bill.jurisdiction.level === "federal") === fed && x.bill.tier === 1)
     .sort((a, b) => b.n - a.n)
-    .slice(0, 12);
+    .slice(0, 8);
 const fedTop = mostLobbied(true);
 const stateTop = mostLobbied(false);
 const fedFresh = data.federal.retrieved_at ? fmtDate(data.federal.retrieved_at.slice(0, 10)) : null;
+const updated = updatedOn();
+const statusTone = (b: Bill) => (isLaw(b) ? "stage-enacted" : b.stage === "vetoed" ? "stage-vetoed" : "quiet");
 ---
-<Layout title="Lobbying" description="Who is lobbying on AI bills in Congress and the states, what they spent, and which bills they lobbied on.">
+<Layout title="Lobbying" description="Who is lobbying on AI bills in Congress and the states, what they spent, and which side they take.">
   <header class="page-head">
-    <h1>Who is lobbying on AI</h1>
-    <p class="lede">{fmtNum(fedOrgs.length)} organizations reported lobbying Congress on AI since January 2025, and {fmtNum(stateOrgs.length)} went on record about AI bills in {plural(stateCodes.length, "state")}. Select one to see every AI bill it lobbied on.</p>
+    <p class="kicker">Lobbying on AI bills, 2025–26</p>
+    <h1>{headline}</h1>
+    <p class="lede">{mostlyAgainst ? `${fmtNum(lobbyCount)} organizations have lobbied on AI. ` : ""}Federal lobbying reports and state testimony, witness and lobbying records show who weighed in on which bills.</p>
+    {updated && <p class="updated">Updated {updated}</p>}
   </header>
+  <div class="stat-row">
+    <div><b>{fmtNum(posTotal)}</b><span>recorded positions and filings on {fmtNum(posBills)} state AI bills</span></div>
+    <div><b>{stateCodes.length}</b><span>states publish records that tie lobbying to a bill</span></div>
+    <div><b>{fmtNum(fedOrgs.length)}</b><span>organizations reported federal AI lobbying</span></div>
+  </div>
 
-  <section class="section lobby-rank" id="spending">
+  {sides.length > 0 && (
+    <section class="section" id="sides" aria-labelledby="sides-h">
+      <h2 id="sides-h">Who takes sides most often in the states</h2>
+      <p class="section-note" style="margin-top:8px">Organizations with the most registered positions on state AI bills, for and against.</p>
+      <p class="key" style="margin-bottom:8px"><span><i class="sq vetoed"></i>Opposed</span><span><i class="sq enacted"></i>Supported</span></p>
+      <div class="table-scroll">
+        <table class="table diverge" style="max-width:900px">
+          <thead><tr><th scope="col" style="width:36%">Organization</th><th scope="col" class="num" style="width:32%">Against</th><th scope="col" style="width:32%">For</th></tr></thead>
+          <tbody>{sides.map(({ o, support, oppose, states }) => (
+            <tr>
+              <th scope="row"><a href={url(`/lobbying/${o.slug}`)}>{orgName(o.name)}</a> <span class="quiet small">· {plural(states, "state")}</span></th>
+              <td><span class="dv against"><b>{oppose}</b>{oppose > 0 && <i style={`width:${(oppose / sideMax) * 100}%;max-width:200px`}></i>}</span></td>
+              <td><span class="dv for">{support > 0 && <i style={`width:${(support / sideMax) * 100}%;max-width:200px`}></i>}<b>{support}</b></span></td>
+            </tr>
+          ))}</tbody>
+        </table>
+      </div>
+      <p class="note">Bars share one scale. Positions marked "amend" or "monitor" are not counted here.</p>
+    </section>
+  )}
+
+  {contested.length > 0 && (
+    <section class="section" aria-labelledby="fights-h">
+      <h2 id="fights-h">The most contested state bills</h2>
+      <p class="section-note" style="margin-top:8px">Bills where the most organizations lined up on both sides, and how they ended.</p>
+      <div class="fights">
+        {contested.map(({ bill, f, a }) => (
+          <div class="fight">
+            <p class="f-meta">{billRef(bill)} · <b class={statusTone(bill)}>{statusWords(bill)}</b></p>
+            <p class="f-name"><a href={url(`/bills/${bill.id}/`)}>{plainName(bill)}</a></p>
+            <div class="sides-bar" role="img" aria-label={`${f} for, ${a} against`}><i class="enacted" style={`flex:${f} 1 0`}></i><i class="vetoed" style={`flex:${a} 1 0`}></i></div>
+            <p class="f-nums"><b class="c-law">{f} for</b> · <b class="c-veto">{a} against</b></p>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <section class="section" id="spending" aria-labelledby="spend-h">
     <div class="lobby-head">
-      <h2>Biggest spenders</h2>
+      <h2 id="spend-h">The biggest spenders</h2>
       <label class="lobby-find">Find an organization <input type="search" id="find" placeholder="e.g. Google, AARP" autocomplete="off" /></label>
     </div>
-    <p class="quiet small">What each organization reported spending on federal lobbying in the quarters it lobbied on AI, plus state lobbying spending where a state reports it. Federal reports give one figure per quarter for every issue, so this is not money spent on AI alone. <a href="#how">How the numbers work</a></p>
+    <p class="section-note" style="margin-top:8px">What each organization reported spending on federal lobbying in the quarters it lobbied on AI, plus state lobbying spending where a state reports it. Federal reports give one figure per quarter for every issue, so this is not money spent on AI alone. <a href="#how">How the numbers work</a></p>
     <ol class="spend" id="spend-list">
       {ranked.map((o, i) => (
         <li data-name={`${o.name} ${o.aka.join(" ")}`.toLowerCase()} class={i >= 40 ? "more" : ""}>
           <span class="rank tabular">{i + 1}</span>
           <a class="who" href={url(`/lobbying/${o.slug}`)}>
-            <span class="name">{o.name}</span>
+            <span class="name">{orgName(o.name)}</span>
             <span class="meta">{[
               o.bill_count ? plural(o.bill_count, "AI bill") : o.federal?.ai_reports ? plural(o.federal.ai_reports, "report") + " on AI" : null,
               o.state_count ? `${o.federal?.ai_reports ? "Congress and " : ""}${o.state_count === 1 ? STATE_NAME(Object.keys(o.states)[0]) : plural(o.state_count, "state")}` : o.federal?.ai_reports ? "Congress" : null,
             ].filter(Boolean).join(", ")}</span>
           </a>
           <span class="amt">
-            <i style={`width:${Math.max(0.6, (o.rank_spend / max) * 100)}%`}></i>
+            <i style={`width:${Math.max(0.6, (o.rank_spend / max) * 80)}%`}></i>
             <b class="tabular">{o.rank_spend > 0 ? fmtMoney(o.rank_spend) : "No amount"}</b>
           </span>
         </li>
@@ -74,45 +141,49 @@ const fedFresh = data.federal.retrieved_at ? fmtDate(data.federal.retrieved_at.s
     <button type="button" class="show-more" id="show-more">Show all 300</button>
   </section>
 
-  {sides.length > 0 && (
-    <section class="section" id="states">
-      <h2>Taking sides in the states</h2>
-      <p class="quiet small">Organizations with the most recorded positions on AI bills, from states that publish them by bill: {stateCodes.map(STATE_NAME).join(", ")}.</p>
-      <table class="table sides">
-        <thead><tr><th>Organization</th><th class="num">Supported</th><th class="num">Opposed</th><th class="num">Sought changes</th><th>States</th></tr></thead>
-        <tbody>{sides.map(({ o, support, oppose, amend }) => (
-          <tr><td><a href={url(`/lobbying/${o.slug}`)}>{o.name}</a></td><td class="num">{support || ""}</td><td class="num">{oppose || ""}</td><td class="num">{amend || ""}</td><td>{Object.keys(o.states).join(", ")}</td></tr>
-        ))}</tbody>
-      </table>
-    </section>
-  )}
-
-  <section class="section" id="bills">
-    <h2>The most-lobbied AI bills</h2>
-    <p class="quiet small">Bills whose main subject is AI, counted by the number of organizations that named the bill in a lobbying report or went on record about it.</p>
+  <section class="section" id="bills" aria-labelledby="bills-h">
+    <h2 id="bills-h">The most-lobbied AI bills</h2>
+    <p class="section-note" style="margin-top:8px">Bills whose main subject is AI, counted by the number of organizations that named the bill in a lobbying report or went on record about it.</p>
     <div class="two-col">
       <div>
         <h3 class="col-h">In Congress</h3>
         <ol class="lobbied">{fedTop.map(({ bill, n }) => (
-          <li><a href={url(`/bills/${bill.id}`)}><span class="id">{bill.identifier}</span> {bill.title}</a><span class="sub"><StageBadge stage={bill.stage} bill={bill} /> <span class="tabular">{plural(n, "organization")}</span></span></li>
+          <li><a href={url(`/bills/${bill.id}/`)}><span class="id">{bill.identifier}</span> {plainName(bill)}</a><span class="sub"><StageBadge stage={bill.stage} bill={bill} /> <span class="tabular">{plural(n, "organization")}</span></span></li>
         ))}</ol>
       </div>
       <div>
         <h3 class="col-h">In the states</h3>
         <ol class="lobbied">{stateTop.map(({ bill, n }) => (
-          <li><a href={url(`/bills/${bill.id}`)}><span class="id">{bill.jurisdiction.code} {bill.identifier}</span> {bill.title}</a><span class="sub"><StageBadge stage={bill.stage} bill={bill} /> <span class="tabular">{plural(n, "organization")}</span></span></li>
+          <li><a href={url(`/bills/${bill.id}/`)}><span class="id">{billRef(bill)}</span> {plainName(bill)}</a><span class="sub"><StageBadge stage={bill.stage} bill={bill} /> <span class="tabular">{plural(n, "organization")}</span></span></li>
         ))}</ol>
       </div>
     </div>
   </section>
 
-  <section class="section how" id="how">
-    <h2>How the numbers work</h2>
+  <section class="section wash" style="padding:24px 28px" aria-labelledby="where-h">
+    <div class="two-col" style="align-items:flex-start">
+      <div>
+        <h2 id="where-h">Only {stateCodes.length} states show who lobbied on a bill</h2>
+        <p class="section-note" style="margin-top:8px">The other {50 - stateCodes.length} publish lobbying in ways that can't be tied to a specific bill: as totals, as scanned forms, or behind sites that forbid automated reading.</p>
+      </div>
+      <div>
+        <table class="table">
+          <thead><tr><th scope="col" style="width:46%">State</th><th scope="col" class="num" style="width:24%">AI bills</th><th scope="col" class="num" style="width:30%">Positions</th></tr></thead>
+          <tbody>{perState.map((s) => (
+            <tr><th scope="row"><a href={url(`/states/${s.code.toLowerCase()}`)}>{STATE_NAME(s.code)}</a>{s.note && /incomplete|not yet been checked|not been checked/i.test(s.note) && <span class="small c-play"> · {/incomplete/i.test(s.note) ? "incomplete" : "not yet checked by hand"}</span>}</th><td class="num">{fmtNum(s.bills)}</td><td class="num strong">{fmtNum(s.rows)}</td></tr>
+          ))}</tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section how" id="how" aria-labelledby="how-h">
+    <h2 id="how-h">How the numbers work</h2>
     <p>Congress: every quarterly report filed under the Lobbying Disclosure Act for 2025 and 2026 is read{fedFresh ? `, most recently on ${fedFresh}` : ""}. An organization counts as lobbying on AI when its report describes AI work or names a bill whose main subject is AI. Each report gives one amount for all issues. When an organization lobbies with its own staff, its report covers what it paid outside firms too, so those firms' fees are not added again. Amounts under $5,000 are reported as a range and counted as zero.</p>
     <p>States: there is no national database. {stateCodes.length ? `${stateCodes.map(STATE_NAME).join(", ")} ${stateCodes.length === 1 ? "publishes" : "publish"} lobbying records by bill, and they are read every night.` : ""} Most other states publish lobbying only as totals, as scanned forms, or behind sites that forbid automated reading, so their bills show no lobbying records here.</p>
     <ul class="sources">
       <li><a href="https://lda.gov/">Senate Lobbying Disclosure Act database</a>{data.federal.disclaimer ? ` ${data.federal.disclaimer}` : ""}</li>
-      {stateCodes.map((c) => <li><a href={data.states[c].source_url}>{data.states[c].source}</a>{data.states[c].note ? ` ${data.states[c].note}` : ""}</li>)}
+      {stateCodes.map((c) => <li><a href={data.states[c].source_url}>{data.states[c].source.replace(/ \([^)]*https?:[^)]*\)/g, "")}</a>{data.states[c].note ? ` ${data.states[c].note}` : ""}</li>)}
     </ul>
   </section>
 </Layout>

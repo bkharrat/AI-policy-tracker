@@ -1,11 +1,11 @@
 ---
 import Layout from "../../components/Layout.astro";
-import StageBadge from "../../components/StageBadge.astro";
-import { bills, url, fmtDate, fmtNum, TOPICS, STAGE_LABEL, lobbying, statePositions, orgHref, isResolution, stageLabel, type Bill } from "../../lib/data";
+import { bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, type Bill } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
 const { bill } = Astro.props as { bill: Bill };
+const sum = summaries()[bill.id];
 const hist = Object.fromEntries(bill.stage_history.map((h) => [h.stage, h.date]));
 const order = ["introduced", "in_committee", "passed_one_chamber", "passed_both", "enacted"];
 const at = Math.max(order.indexOf(bill.stage), bill.stage === "vetoed" ? 3 : -1, bill.stage === "dead" ? Math.max(...bill.stage_history.map((h) => order.indexOf(h.stage))) : -1);
@@ -14,123 +14,179 @@ const steps = [
   { label: "Out of committee", on: !!bill.cleared_committee || at >= 2, date: null },
   { label: bill.jurisdiction.code === "NE" ? "Passed first round" : "Passed one chamber", on: at >= 2, date: hist.passed_one_chamber },
   { label: "Passed both chambers", on: at >= 3, date: hist.passed_both },
-  { label: isResolution(bill) ? "Adopted" : "Enacted", on: at >= 4 && bill.stage === "enacted", date: hist.enacted, done: true },
+  { label: isResolution(bill) ? "Adopted" : "Signed", on: at >= 4 && bill.stage === "enacted", date: hist.enacted },
 ];
-const sponsorsBy = bill.sponsors.reduce((m: Record<string, number>, s) => ((m[s.party ?? "Unknown"] = (m[s.party ?? "Unknown"] ?? 0) + 1), m), {});
-const where = bill.jurisdiction.level === "federal" ? "Congress" : bill.jurisdiction.name;
-const whereHref = bill.jurisdiction.level === "federal" ? url("/federal") : url(`/states/${bill.jurisdiction.code.toLowerCase()}`);
+const isFed = bill.jurisdiction.level === "federal";
+const where = isFed ? "Congress" : bill.jurisdiction.name;
+const whereHref = isFed ? url("/federal") : url(`/states/${bill.jurisdiction.code.toLowerCase()}`);
+const superseded = (bill.flags ?? []).find((f) => /^(Its companion bill became law|Replaced by its companion|Set aside because its companion)/.test(f));
+const lastText = bill.last_action.text?.replace(/\s+/g, " ").trim();
+// The status banner: what happened, in one sentence.
+const banner = (() => {
+  if (bill.stage === "enacted") return { cls: "law", k: isResolution(bill) ? "Adopted ✓" : "Signed into law ✓",
+    t: `${isResolution(bill) ? "Adopted" : "Became law"} on ${apDate(bill.dates.enacted ?? hist.enacted ?? bill.dates.last_action)}.${lastText && lastText.length < 140 && /chapter|act no|public law|session law|p\.l\./i.test(lastText) ? ` ${lastText.replace(/\.?$/, ".")}` : ""}` };
+  if (bill.stage === "vetoed") return { cls: "veto", k: "Vetoed", t: `Vetoed on ${apDate(hist.vetoed ?? bill.dates.last_action)}.` };
+  if (bill.stage === "dead") return { cls: "dead", k: "Did not become law", t: superseded ? `${superseded}.` : `Its last official action was on ${apDate(bill.dates.last_action)}.` };
+  if (bill.stage === "passed_both") return { cls: "play", k: "Passed the legislature", t: `Passed both chambers on ${apDate(hist.passed_both ?? bill.dates.last_action)}. It now goes to the ${isFed ? "president" : "governor"}.` };
+  return { cls: "play", k: "Still in play", t: `${stageLabel(bill)}. Last official action on ${apDate(bill.dates.last_action)}${lastText ? `: ${lastText.replace(/\.$/, "")}` : ""}.` };
+})();
+const stepClass = bill.stage === "enacted" ? "" : bill.stage === "vetoed" || bill.stage === "dead" ? "stop" : "play";
 const summaryHeading = { crs: "Summary from the Congressional Research Service", state_digest: "Official description", title_only: "" }[bill.summary.source];
-const issue = `https://github.com/bkharrat/AI-policy-tracker/issues/new?title=${encodeURIComponent(`Correction: ${bill.id}`)}&body=${encodeURIComponent(`Bill: ${bill.jurisdiction.code} ${bill.identifier}\nPage: https://bkharrat.github.io/AI-policy-tracker/bills/${bill.id}/\n\nWhat's wrong:\n`)}`;
+const decode = (s: string) => s.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
 const primary = bill.sponsors.filter((s) => s.role === "primary");
 const co = bill.sponsors.filter((s) => s.role === "cosponsor");
-const superseded = (bill.flags ?? []).find((f) => /^(Its companion bill became law|Replaced by its companion|Set aside because its companion)/.test(f));
-const lob = bill.lobbying ?? [];
-// Official summaries sometimes carry HTML entities; sponsor names from Congress already include party.
-const decode = (s: string) => s.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
 const who = (s: { name: string; party: string | null }) => (s.party && !/\[[A-Z]+-/.test(s.name) ? `${s.name} (${s.party})` : s.name);
+const issue = `https://github.com/bkharrat/AI-policy-tracker/issues/new?title=${encodeURIComponent(`Correction: ${bill.id}`)}&body=${encodeURIComponent(`Bill: ${bill.jurisdiction.code} ${bill.identifier}\nPage: https://bkharrat.github.io/AI-policy-tracker/bills/${bill.id}/\n\nWhat's wrong:\n`)}`;
+const lob = bill.lobbying ?? [];
 const lobOrgs = new Set(lob.map((l) => l.client.toUpperCase())).size;
 const lobTotal = bill.signals.lobbying_filings ?? lob.length;
-const lobData = bill.jurisdiction.level === "federal" ? lobbying() : null;
-const posData = bill.jurisdiction.level === "state" ? statePositions(bill.jurisdiction.code) : null;
+const lobData = isFed ? lobbying() : null;
+const posData = !isFed ? statePositions(bill.jurisdiction.code) : null;
 const positions = posData?.by_bill[bill.id] ?? [];
 const POS_ORDER = ["support", "oppose", "amend", "neutral", "lobbied", "monitor"] as const;
-const POS_LABEL = { support: "Supported", oppose: "Opposed", amend: "Sought changes", neutral: "Neutral or other", lobbied: "Lobbied on it", monitor: "Monitored" };
+const POS_LABEL: Record<string, string> = { support: "in support", oppose: "opposed", amend: "sought changes", neutral: "neutral or other", lobbied: "lobbied on it", monitor: "monitored it" };
 const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.position === p) })).filter((g) => g.orgs.length);
+const nFor = positions.filter((x) => x.position === "support").length, nAgainst = positions.filter((x) => x.position === "oppose").length;
+const votes = [...bill.votes].sort((a, b) => a.date.localeCompare(b.date));
+const chamber = (c: string) => (c === "upper" ? "Senate" : c === "lower" ? (isFed ? "House" : bill.jurisdiction.code === "CA" || bill.jurisdiction.code === "NY" ? "Assembly" : "House") : c);
+const updated = updatedOn();
+const lobOrgWord = lobOrgs === 1 ? "One organization" : lobOrgs + " organizations";
+const lobLine = lobTotal > lob.length
+  ? fmtNum(lobTotal) + " federal lobbying reports name this bill; the " + lob.length + " most recent are listed."
+  : lobOrgWord + " named this bill in federal lobbying reports.";
+const coLine = co.length <= 6
+  ? "Cosponsors: " + co.map(who).join(", ") + "."
+  : fmtNum(co.length) + " cosponsors, including " + co.slice(0, 4).map(who).join(", ") + ".";
+const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records").replace(/ \([^)]*https?:[^)]*\)/g, "");
 ---
-<Layout title={`${bill.jurisdiction.code} ${bill.identifier}: ${bill.title}`} description={`${stageLabel(bill)}. ${bill.title}`}>
-  <header class="page-head">
-    <p class="crumbs"><a href={whereHref}>{where}</a>, {bill.session}</p>
-    <div class="bill-id">{bill.jurisdiction.level === "state" ? `${bill.jurisdiction.code} ` : ""}{bill.identifier} <StageBadge stage={bill.stage} bill={bill} /></div>
-    <h1 class="bill-title">{bill.title}</h1>
-    <p class="chips">
-      {bill.tier === 2 && <span class="t2">Contains AI provisions</span>}
-      {bill.topics.map((t) => <a href={url(`/topics/${t}`)}>{TOPICS[t]?.label ?? t}</a>)}
-    </p>
-  </header>
+<Layout title={`${bill.jurisdiction.code} ${bill.identifier}: ${plainName(bill)}`} description={`${stageLabel(bill)}. ${plainName(bill)}`}>
+  <div class="bill-grid" style="padding-top:28px">
+    <article class="bill-main">
+      <p class="crumbs"><a href={whereHref}>‹ All {where} AI bills</a></p>
+      <p class="kicker">{isFed ? "U.S." : bill.jurisdiction.name} {fmtId(bill)} · {bill.session}{bill.tier === 2 && " · Contains AI provisions"}</p>
+      <h1>{plainName(bill)}</h1>
+      {plainName(bill) !== bill.title.trim().replace(/\.$/, "") && <p class="official">Official title: {bill.title.length > 600 ? bill.title.slice(0, 600).replace(/\s+\S*$/, "") + " …" : bill.title}</p>}
 
-  <ol class="track" aria-label={`Progress: ${stageLabel(bill)}`}>
-    {steps.map((s) => <li class={`${s.on ? "on" : ""} ${s.done && s.on ? "done" : ""}`}>{s.label}{s.date && <small>{fmtDate(s.date)}</small>}</li>)}
-  </ol>
-  {bill.stage === "vetoed" && <p class="ended">Vetoed {fmtDate(hist.vetoed)}.</p>}
-  {bill.stage === "dead" && (superseded
-    ? <p class="ended">{superseded}.</p>
-    : <p class="ended">Did not become law. Its last official action was on {fmtDate(bill.dates.last_action)}.</p>)}
+      <div class={`banner ${banner.cls}`}>
+        <p class="b-k">{banner.k}</p>
+        <p class="b-t">{banner.t}</p>
+        {updated && <p class="b-s">Status from the official legislative record, checked {updated}.</p>}
+      </div>
 
-  <dl class="facts">
-    <div><dt>Last official action</dt><dd>{fmtDate(bill.dates.last_action)}<br />{bill.last_action.text}</dd></div>
-    <div><dt>Introduced</dt><dd>{fmtDate(bill.dates.introduced)}</dd></div>
-    <div><dt>Sponsors</dt><dd>{Object.entries(sponsorsBy).map(([p, n]) => `${n} ${p}`).join(", ") || "None listed"}{bill.signals.bipartisan_share ? ", bipartisan" : ""}</dd></div>
-    {bill.dates.enacted && <div><dt>Enacted</dt><dd>{fmtDate(bill.dates.enacted)}</dd></div>}
-  </dl>
+      <ol class={`steps ${stepClass}`} aria-label={`Progress: ${stageLabel(bill)}`}>
+        {steps.map((s) => <li class={s.on ? "on" : ""}><i></i><b>{s.label}</b>{s.date && <small>{apDate(s.date)}</small>}</li>)}
+      </ol>
 
-  {bill.summary.text && (
-    <section class="section"><h2>{summaryHeading}</h2><p class="summary-text">{decode(bill.summary.text)}</p></section>
-  )}
-
-  {bill.sponsors.length > 0 && (
-    <section class="section">
-      <h2>Sponsors</h2>
-      <p>{primary.map(who).join(", ")}</p>
-      {co.length > 0 && <p class="quiet">Cosponsors: {co.slice(0, 20).map(who).join(", ")}{co.length > 20 ? `, and ${co.length - 20} more` : ""}.</p>}
-    </section>
-  )}
-
-  {bill.jurisdiction.level === "federal" && lobData && (
-    <section class="section">
-      <h2>Who lobbied on it</h2>
-      {lob.length > 0 ? (
+      {sum?.points?.length ? (
         <>
-          <p class="quiet">{lobTotal > lob.length
-            ? `${fmtNum(lobTotal)} federal lobbying reports name this bill; the ${lob.length} most recent are listed.`
-            : `${lobOrgs === 1 ? "One organization" : `${lobOrgs} organizations`} named this bill in federal lobbying reports.`}
-            {bill.tier === 2 && " This is a broad bill, so most of these reports likely concern its other provisions."} Each row is one quarterly report; the client is who paid, the firm is who lobbied for them.</p>
-          <table class="table"><thead><tr><th>Client</th><th>Lobbying firm</th><th>Quarter</th><th></th></tr></thead>
-            <tbody>{lob.map((l) => <tr><td>{orgHref(l.client) ? <a href={orgHref(l.client)!}>{l.client}</a> : l.client}</td><td>{l.registrant === l.client ? "In-house" : l.registrant}</td><td class="tabular">{l.period}</td><td><a href={l.url}>Report</a></td></tr>)}</tbody>
-          </table>
+          <h2>What it does</h2>
+          <ul class="points">{sum.points.map((p) => <li>{p}</li>)}</ul>
+          <p class="note">Summary written from the bill text and checked against it. {bill.text_url && <a href={bill.text_url}>Read the full text ›</a>}</p>
         </>
-      ) : (
-        <p class="quiet">No federal lobbying report names this bill{lobData.complete ? "" : " so far (older 2025 reports are still being read in)"}. Reports are filed every quarter under the Lobbying Disclosure Act.</p>
-      )}
-    </section>
-  )}
-
-  {posData && (
-    <section class="section">
-      <h2>Who lobbied on it</h2>
-      {positions.length > 0 ? (
+      ) : bill.summary.text ? (
         <>
-          <p class="quiet">{posData.note ?? "Latest recorded position per organization."}</p>
-          {byPos.map((g) => (
-            <div class="positions">
-              <h3>{POS_LABEL[g.p]}<span class="count">{g.orgs.length}</span></h3>
-              <p>{g.orgs.map((x, i) => <>{i > 0 && ", "}{orgHref(x.organization) ? <a href={orgHref(x.organization)!}>{x.organization}</a> : x.organization}</>)}</p>
-            </div>
-          ))}
-          <p class="quiet small">Source: <a href={positions[0].source_url}>{posData.source ?? `${bill.jurisdiction.name} lobbying records`}</a>, retrieved {fmtDate(posData.retrieved_at.slice(0, 10))}.</p>
+          <h2>{summaryHeading || "Description"}</h2>
+          <p class="summary-text">{decode(bill.summary.text)}</p>
         </>
-      ) : (
-        <p class="quiet">No organization is on record about this bill in {posData.source ?? `${bill.jurisdiction.name}'s lobbying records`}.</p>
+      ) : null}
+
+      {votes.length > 0 && (
+        <>
+          <h2>Recorded votes</h2>
+          <div class="table-scroll">
+            <table class="table votes">
+              <thead><tr><th scope="col" style="width:16%">Date</th><th scope="col" style="width:12%">Chamber</th><th scope="col" style="width:36%">Motion</th><th scope="col" class="num" style="width:8%">Yes</th><th scope="col" class="num" style="width:8%">No</th><th scope="col" class="share" style="width:20%">Share of votes cast</th></tr></thead>
+              <tbody>{votes.map((v) => {
+                const cast = v.yes + v.no || 1;
+                return (
+                  <tr>
+                    <td class="tabular">{apDate(v.date)}</td>
+                    <td>{chamber(v.chamber)}</td>
+                    <td>{v.motion}{v.result !== "pass" && <span class="stage-vetoed"> · Failed</span>}</td>
+                    <td class="num strong c-law">{v.yes}</td>
+                    <td class="num strong c-veto">{v.no}</td>
+                    <td class="share"><div class="vote-bar" role="img" aria-label={`${v.yes} yes, ${v.no} no`}><i class="yes" style={`width:${(v.yes / cast) * 100}%`}></i><i class="no" style={`left:${(v.yes / cast) * 100}%;width:${(v.no / cast) * 100}%`}></i></div></td>
+                  </tr>
+                );
+              })}</tbody>
+            </table>
+          </div>
+        </>
       )}
-    </section>
-  )}
 
-  {bill.votes.length > 0 && (
-    <section class="section">
-      <h2>Recorded votes</h2>
-      <table class="table"><thead><tr><th>Date</th><th>Chamber</th><th>Motion</th><th class="num">Yes</th><th class="num">No</th><th>Result</th></tr></thead>
-        <tbody>{[...bill.votes].sort((a, b) => a.date.localeCompare(b.date)).map((v) => <tr><td class="tabular">{fmtDate(v.date)}</td><td>{v.chamber === "upper" ? "Senate" : "House"}</td><td>{v.motion}</td><td class="num">{v.yes}</td><td class="num">{v.no}</td><td>{v.result === "pass" ? "Passed" : "Failed"}</td></tr>)}</tbody>
-      </table>
-    </section>
-  )}
+      {posData && (
+        <>
+          <h2>Who weighed in</h2>
+          {positions.length > 0 ? (
+            <>
+              <p class="section-note">{posData.note ?? "Latest recorded position per organization."}</p>
+              {(nFor + nAgainst) > 0 && (
+                <div class="sides-bar" role="img" aria-label={`${nFor} in support, ${nAgainst} opposed`}>
+                  {nFor > 0 && <i class="enacted" style={`flex:${nFor} 1 0`}></i>}{nAgainst > 0 && <i class="vetoed" style={`flex:${nAgainst} 1 0`}></i>}
+                </div>
+              )}
+              {byPos.map((g) => (
+                <div class="positions">
+                  <h3 class={`pos-${g.p}`}>{fmtNum(g.orgs.length)} {POS_LABEL[g.p]}</h3>
+                  <p>{g.orgs.map((x, i) => <>{i > 0 && ", "}{orgHref(x.organization) ? <a href={orgHref(x.organization)!}>{orgName(x.organization)}</a> : orgName(x.organization)}</>)}</p>
+                </div>
+              ))}
+              <p class="note">Source: <a href={positions[0].source_url}>{srcName}</a>, retrieved {apDate(posData.retrieved_at.slice(0, 10))}.</p>
+            </>
+          ) : (
+            <p class="quiet">No organization is on record about this bill in {posData.source ?? `${bill.jurisdiction.name}'s lobbying records`}.</p>
+          )}
+        </>
+      )}
 
-  <aside class="why">
-    <h2>Why this bill is here</h2>
-    <p>{bill.tier === 1 ? "AI is the main subject of this bill." : "This is a broader bill with a substantive AI section."} {bill.inclusion_reason.startsWith("Reviewed") ? `${bill.inclusion_reason}.` : `Rule applied: ${bill.inclusion_reason}.`}{!bill.has_text && " Its text could not be read yet, so this is based on the official title and description."}</p>
-    {bill.flags && bill.flags.filter((f) => f !== superseded).length > 0 && <ul class="notes">{bill.flags.filter((f) => f !== superseded).map((f) => <li>{f}</li>)}</ul>}
-    <p class="links">
-      {bill.text_url && <a href={bill.text_url}>Read the bill text</a>}
-      {bill.sources.map((s) => <a href={s.url}>View on {s.name.replace(/ \(.*\)/, "")}</a>)}
-      <a href={issue}>Report an error</a>
-    </p>
-  </aside>
+      {isFed && lobData && (
+        <>
+          <h2>Who lobbied on it</h2>
+          {lob.length > 0 ? (
+            <>
+              <p class="section-note">{lobLine}
+                {bill.tier === 2 && " This is a broad bill, so most of these reports likely concern its other provisions."} Each row is one quarterly report; the client is who paid, the firm is who lobbied for them.</p>
+              <div class="table-scroll">
+                <table class="table"><thead><tr><th scope="col" style="width:40%">Client</th><th scope="col" style="width:35%">Lobbying firm</th><th scope="col" style="width:15%">Quarter</th><th scope="col" style="width:10%"><span class="quiet">Report</span></th></tr></thead>
+                  <tbody>{lob.map((l) => <tr><td>{orgHref(l.client) ? <a href={orgHref(l.client)!}>{orgName(l.client)}</a> : orgName(l.client)}</td><td>{l.registrant === l.client ? "In-house" : orgName(l.registrant)}</td><td class="tabular">{l.period}</td><td><a href={l.url}>Report</a></td></tr>)}</tbody>
+                </table>
+              </div>
+            </>
+          ) : (
+            <p class="quiet">No federal lobbying report names this bill{lobData.complete ? "" : " so far (older 2025 reports are still being read in)"}. Reports are filed every quarter under the Lobbying Disclosure Act.</p>
+          )}
+        </>
+      )}
+    </article>
+
+    <aside class="bill-side">
+      {bill.sponsors.length > 0 && (
+        <div class="side-box">
+          <h2>Sponsors</h2>
+          <p>{primary.map((s, i) => <>{i > 0 && <br />}<b>{who(s)}</b></>)}</p>
+          {co.length > 0 && <p class="quiet small" style="margin-top:6px">{coLine}</p>}
+        </div>
+      )}
+      <div class="side-box">
+        <h2>Last official action</h2>
+        <p><span class="tabular">{apDate(bill.dates.last_action)}</span>{lastText && <><br /><span class="quiet small">{lastText}</span></>}</p>
+      </div>
+      {bill.topics.length > 0 && (
+        <div class="side-box">
+          <h2>Topics</h2>
+          <p class="chips" style="margin:0">{bill.topics.map((t) => <a href={url(`/topics/${t}`)}>{TOPICS[t]?.label ?? t}</a>)}</p>
+        </div>
+      )}
+      <div class="why">
+        <h2>Why it's on the tracker</h2>
+        <p>{bill.tier === 1 ? "AI is the bill's main subject." : "It is a broader bill with a substantive AI section."} {bill.inclusion_reason.startsWith("Reviewed") ? `${bill.inclusion_reason}.` : `Rule applied: ${bill.inclusion_reason}.`}{!bill.has_text && " Its text could not be read yet, so this is based on the official title and description."}</p>
+        {bill.flags && bill.flags.filter((f) => f !== superseded).length > 0 && <ul class="notes">{bill.flags.filter((f) => f !== superseded).map((f) => <li>{f}</li>)}</ul>}
+        <p class="links">
+          {bill.text_url && <a href={bill.text_url}>Bill text</a>}
+          {bill.sources.map((s) => <a href={s.url}>{s.name.replace(/ \(.*\)/, "")}</a>)}
+          <a href={issue}>Report an error</a>
+        </p>
+      </div>
+    </aside>
+  </div>
 </Layout>

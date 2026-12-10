@@ -1,17 +1,17 @@
 ---
 import StageBadge from "./StageBadge.astro";
-import { url, fmtDate, TOPICS, type Bill } from "../lib/data";
+import { url, apDate, TOPICS, plainName, fmtId, type Bill } from "../lib/data";
 interface Props { bill: Bill; showState?: boolean }
 const { bill, showState = true } = Astro.props;
 ---
 <li class="row">
-  <a href={url(`/bills/${bill.id}`)}>
-    <span class="row-id">{showState && bill.jurisdiction.level === "state" ? `${bill.jurisdiction.code} ` : ""}{bill.identifier}</span>
-    <span class="row-title">{bill.title}</span>
+  <a href={url(`/bills/${bill.id}/`)}>
+    <span class="row-id">{showState && bill.jurisdiction.level === "state" ? `${bill.jurisdiction.code} ` : ""}{fmtId(bill)}</span>
+    <span class="row-title">{plainName(bill)}</span>
     <span class="row-meta">
       {bill.tier === 2 && <span class="t2">Contains AI provisions</span>}
       {bill.topics.slice(0, 2).map((t) => <span>{TOPICS[t]?.label ?? t}</span>)}
-      <span class="row-date">{fmtDate(bill.dates.last_action)}</span>
+      <span class="row-date">{apDate(bill.dates.last_action)}</span>
     </span>
     <StageBadge stage={bill.stage} bill={bill} />
   </a>

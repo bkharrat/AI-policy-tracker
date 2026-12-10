@@ -1,0 +1,170 @@
+---
+// The US map: real state shapes (Albers, pre-projected), simplified at build time to keep pages light.
+// Three views share one drawing (laws enacted, bills still in play, all AI bills); switching views only
+// flips a data attribute, so it is instant and needs no data fetching. Pointing at or tabbing to a state
+// fills the card beside the map.
+import { geoPath } from "d3-geo";
+import { feature } from "topojson-client";
+import { presimplify, simplify, quantile } from "topojson-simplify";
+import us from "us-atlas/states-albers-10m.json";
+import { STATES, url, fmtNum, isLaw, bucket, stateBills } from "../lib/data";
+
+export type Metric = "enacted" | "alive" | "total";
+interface Props { headingLevel?: "h2" | "h1"; id?: string }
+const { headingLevel = "h2", id = "where" } = Astro.props;
+
+const sb = stateBills();
+const values = { enacted: {} as Record<string, number>, alive: {} as Record<string, number>, total: {} as Record<string, number>, stopped: {} as Record<string, number> };
+for (const b of sb) {
+  const c = b.jurisdiction.code;
+  values.total[c] = (values.total[c] ?? 0) + 1;
+  if (isLaw(b)) values.enacted[c] = (values.enacted[c] ?? 0) + 1;
+  const k = bucket(b);
+  if (k === "pending" || k === "advancing" || k === "passed") values.alive[c] = (values.alive[c] ?? 0) + 1;
+  if (k === "vetoed" || k === "dead") values.stopped[c] = (values.stopped[c] ?? 0) + 1;
+}
+const v = (m: keyof typeof values, c: string) => values[m][c] ?? 0;
+
+const METRICS: { key: Metric; label: string; legend: string; rank: string }[] = [
+  { key: "enacted", label: "Laws enacted", legend: "AI laws enacted since 2025", rank: "Most AI laws" },
+  { key: "alive", label: "Bills in play", legend: "AI bills still in play", rank: "Most bills in play" },
+  { key: "total", label: "All bills", legend: "All AI bills since 2025", rank: "Most AI bills" },
+];
+// Five classes per view, with round thresholds taken from that view's own spread.
+function thresholds(vals: number[]): number[] {
+  const s = vals.filter((x) => x > 0).sort((a, b) => a - b);
+  if (s.length === 0) return [1, 2, 3, 4];
+  const q = (p: number) => s[Math.min(s.length - 1, Math.floor(p * s.length))];
+  const nice = (x: number) => (x <= 5 ? Math.max(1, Math.round(x)) : x <= 20 ? Math.round(x / 2) * 2 : x <= 60 ? Math.round(x / 5) * 5 : Math.round(x / 10) * 10);
+  const t = [1, nice(q(0.4)), nice(q(0.7)), nice(q(0.9))];
+  for (let i = 1; i < t.length; i++) if (t[i] <= t[i - 1]) t[i] = t[i - 1] + 1;
+  return t;
+}
+const TH = Object.fromEntries(METRICS.map((m) => [m.key, thresholds(Object.keys(STATES).map((c) => v(m.key, c)))])) as Record<Metric, number[]>;
+const level = (m: Metric, n: number) => (n <= 0 ? 0 : n < TH[m][1] ? 1 : n < TH[m][2] ? 2 : n < TH[m][3] ? 3 : 4);
+const legendLabels = (m: Metric) => {
+  const t = TH[m];
+  const r = (a: number, b: number) => (a === b ? `${a}` : `${a}–${b}`);
+  return ["None", r(1, t[1] - 1), r(t[1], t[2] - 1), r(t[2], t[3] - 1), `${t[3]} or more`];
+};
+const ranked = (m: Metric) => Object.keys(STATES).map((c) => ({ code: c, name: STATES[c], n: v(m, c) })).sort((a, b) => b.n - a.n);
+const titles: Record<Metric, string> = (() => {
+  const [l1, l2] = ranked("enacted"), [a1, a2] = ranked("alive"), [t1] = ranked("total");
+  return {
+    enacted: l1.n >= 2 * l2.n ? `${l1.name} has passed ${fmtNum(l1.n)} AI laws, more than twice as many as any other state.` : `${l1.name} has passed ${fmtNum(l1.n)} AI laws, the most of any state.`,
+    alive: `${a1.name} and ${a2.name} have the most AI bills still in play.`,
+    total: `${t1.name} has taken up ${fmtNum(t1.n)} AI bills since 2025, the most of any state.`,
+  };
+})();
+const lead = ranked("enacted")[0];
+
+const topo = presimplify(us as any);
+const simple = simplify(topo, quantile(topo, 0.12));
+const byName = Object.fromEntries(Object.entries(STATES).map(([c, n]) => [n, c]));
+const shapes = (feature(simple as any, (simple as any).objects.states) as any).features.filter((f: any) => byName[f.properties.name]);
+const path = geoPath().digits(0);
+// Small Northeastern states get labels in a column to the right, joined by a thin line.
+const CALLOUT: Record<string, number> = { VT: 168, NH: 190, MA: 212, RI: 234, CT: 256, NJ: 278, DE: 300, MD: 322 };
+const AT: Record<string, [number, number]> = { MI: [700, 200], FL: [792, 532], ID: [200, 178] };
+const states = shapes.map((f: any) => {
+  const code = byName[f.properties.name];
+  const [cx, cy] = path.centroid(f);
+  const [x, y] = AT[code] ?? [Math.round(cx), Math.round(cy)];
+  return { code, name: f.properties.name, d: path(f)!, x, y, cx: Math.round(cx), cy: Math.round(cy), callout: CALLOUT[code] };
+}).sort((a: any, b: any) => a.name.localeCompare(b.name));
+const Heading = headingLevel;
+---
+<section class="where" data-metric="enacted" id={id} aria-labelledby={`${id}-title`}>
+  <Heading class="map-title" id={`${id}-title`}>{METRICS.map((m) => <span class={`map-title-v mt-${m.key}`}>{titles[m.key]}</span>)}</Heading>
+  <div class="seg" role="radiogroup" aria-label="What the map shows">
+    {METRICS.map((m, i) => <button type="button" role="radio" aria-checked={i === 0 ? "true" : "false"} data-m={m.key}>{m.label}</button>)}
+  </div>
+  {METRICS.map((m) => (
+    <div class={`map-legend lg-${m.key}`}>
+      <b>{m.legend}</b>
+      {legendLabels(m.key).map((t, i) => <span><i class={`l${i}`}></i>{t}</span>)}
+    </div>
+  ))}
+  <div class="map-row">
+    <figure class="geomap">
+      <svg viewBox="0 0 975 610" role="group" aria-label="Map of US states. Select a state for its bills.">
+        <g class="shapes">
+          {states.map((s: any) => (
+            <a href={url(`/states/${s.code.toLowerCase()}`)} class={s.code === lead.code ? "sel" : undefined}
+               aria-label={`${s.name}: ${v("enacted", s.code)} AI laws, ${v("alive", s.code)} bills in play, ${v("total", s.code)} AI bills`}
+               data-name={s.name} data-enacted={v("enacted", s.code)} data-alive={v("alive", s.code)} data-total={v("total", s.code)} data-stopped={v("stopped", s.code)}>
+              <path d={s.d} data-le={level("enacted", v("enacted", s.code))} data-la={level("alive", v("alive", s.code))} data-lt={level("total", v("total", s.code))} />
+            </a>
+          ))}
+        </g>
+        <g class="labels" aria-hidden="true">
+          {states.map((s: any) => (
+            <g class="lab" data-le={level("enacted", v("enacted", s.code))} data-la={level("alive", v("alive", s.code))} data-lt={level("total", v("total", s.code))} data-callout={s.callout || s.code === "HI" ? "1" : undefined}>
+              {s.callout ? (
+                <>
+                  <line x1={s.cx} y1={s.cy} x2="928" y2={s.callout - 4} />
+                  <text x="932" y={s.callout} class="callout"><tspan class="code">{s.code}</tspan> <tspan class="v v-enacted">{v("enacted", s.code)}</tspan><tspan class="v v-alive">{v("alive", s.code)}</tspan><tspan class="v v-total">{v("total", s.code)}</tspan></text>
+                </>
+              ) : s.code === "HI" ? (
+                <text x="330" y="586" class="callout"><tspan class="code">HI</tspan> <tspan class="v v-enacted">{v("enacted", s.code)}</tspan><tspan class="v v-alive">{v("alive", s.code)}</tspan><tspan class="v v-total">{v("total", s.code)}</tspan></text>
+              ) : (
+                <>
+                  <text x={s.x} y={s.y - 2} class="code">{s.code}</text>
+                  <text x={s.x} y={s.y + 12}><tspan class="v v-enacted">{v("enacted", s.code)}</tspan><tspan class="v v-alive">{v("alive", s.code)}</tspan><tspan class="v v-total">{v("total", s.code)}</tspan></text>
+                </>
+              )}
+            </g>
+          ))}
+        </g>
+      </svg>
+    </figure>
+    <aside class="state-card">
+      <div class="card-top">
+        <p class="card-name" data-f="name">{lead.name}</p>
+        <p class="card-sub"><span data-f="total">{v("total", lead.code)}</span> AI bills since 2025</p>
+        <div class="stack thin" role="img" aria-label="Laws, bills in play and stopped bills">
+          <i class="enacted" data-bar="enacted" style={`flex:${v("enacted", lead.code)} 1 0`}></i><i class="pending" data-bar="alive" style={`flex:${v("alive", lead.code)} 1 0`}></i><i class="dead" data-bar="stopped" style={`flex:${v("stopped", lead.code)} 1 0`}></i>
+        </div>
+        <div class="card-nums">
+          <div><b class="c-law" data-f="enacted">{v("enacted", lead.code)}</b><span>laws</span></div>
+          <div><b class="c-play" data-f="alive">{v("alive", lead.code)}</b><span>in play</span></div>
+          <div><b class="c-stop" data-f="stopped">{v("stopped", lead.code)}</b><span>stopped</span></div>
+        </div>
+        <a class="more" data-f="href" href={url(`/states/${lead.code.toLowerCase()}`)}>See <span data-f="name">{lead.name}</span>'s bills ›</a>
+      </div>
+      {METRICS.map((m) => (
+        <table class={`table rank-table rk-${m.key}`}>
+          <thead><tr><th scope="col" style="width:70%">{m.rank}</th><th scope="col" class="num" style="width:30%">Count</th></tr></thead>
+          <tbody>{ranked(m.key).slice(0, 6).map((r) => (
+            <tr><th scope="row"><a href={url(`/states/${r.code.toLowerCase()}`)}>{r.name}</a></th><td class="num strong">{fmtNum(r.n)}</td></tr>
+          ))}</tbody>
+        </table>
+      ))}
+    </aside>
+  </div>
+  <p class="note">Point at or tab to a state to see its numbers; select it for its bills. Small Northeastern states are labeled at the right.</p>
+</section>
+<script is:inline define:vars={{ id }}>
+(() => {
+  const sec = document.getElementById(id);
+  if (!sec) return;
+  sec.querySelectorAll(".seg button").forEach((b) => b.addEventListener("click", () => {
+    sec.dataset.metric = b.dataset.m;
+    sec.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-checked", String(x === b)));
+  }));
+  const card = sec.querySelector(".state-card");
+  const show = (a) => {
+    const d = a.dataset;
+    card.querySelectorAll('[data-f="name"]').forEach((e) => (e.textContent = d.name));
+    for (const k of ["total", "enacted", "alive", "stopped"]) { const e = card.querySelector(`[data-f="${k}"]`); if (e) e.textContent = d[k]; }
+    for (const k of ["enacted", "alive", "stopped"]) { const e = card.querySelector(`[data-bar="${k}"]`); if (e) e.style.flex = `${d[k]} 1 0`; }
+    card.querySelector('a[data-f="href"]').setAttribute("href", a.getAttribute("href"));
+    sec.querySelectorAll(".shapes a.sel").forEach((x) => x.classList.remove("sel"));
+    a.classList.add("sel");
+  };
+  sec.querySelectorAll(".shapes a").forEach((a) => {
+    a.addEventListener("pointerenter", () => show(a));
+    a.addEventListener("focus", () => show(a));
+  });
+})();
+</script>

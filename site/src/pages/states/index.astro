@@ -1,24 +1,33 @@
 ---
 import Layout from "../../components/Layout.astro";
-import TileMap from "../../components/TileMap.astro";
-import { stateBills, bucket, url, STATES } from "../../lib/data";
+import MapSection from "../../components/MapSection.astro";
+import { stateBills, bucket, isLaw, url, fmtNum, STATES, updatedOn } from "../../lib/data";
 const sb = stateBills();
 const rows = Object.entries(STATES).map(([code, name]) => {
   const b = sb.filter((x) => x.jurisdiction.code === code);
-  return { code, name, enacted: b.filter((x) => bucket(x) === "enacted").length, pending: b.filter((x) => ["pending", "advancing", "passed"].includes(bucket(x))).length, total: b.length };
-});
-const counts = Object.fromEntries(rows.map((r) => [r.code, r.enacted]));
-const pending = Object.fromEntries(rows.map((r) => [r.code, r.pending]));
+  return { code, name, laws: b.filter(isLaw).length, alive: b.filter((x) => ["pending", "advancing", "passed"].includes(bucket(x))).length,
+    stopped: b.filter((x) => ["vetoed", "dead"].includes(bucket(x))).length, total: b.length };
+}).sort((a, b) => b.laws - a.laws || b.total - a.total);
+const withLaws = rows.filter((r) => r.laws > 0).length;
+const updated = updatedOn();
 ---
 <Layout title="States" description="AI bills and enacted AI laws in all 50 states.">
-  <header class="page-head"><h1>States</h1><p class="lede">AI laws enacted and AI bills pending in each state since January 2025.</p></header>
-  <div class="where">
-    <TileMap counts={counts} pending={pending} />
-    <table class="table">
-      <thead><tr><th>State</th><th class="num">Enacted</th><th class="num">Pending</th><th class="num">All AI bills</th></tr></thead>
-      <tbody>{rows.sort((a, b) => b.enacted - a.enacted || b.total - a.total).map((r) => (
-        <tr><td><a href={url(`/states/${r.code.toLowerCase()}`)}>{r.name}</a></td><td class="num">{r.enacted}</td><td class="num">{r.pending}</td><td class="num">{r.total}</td></tr>
-      ))}</tbody>
-    </table>
-  </div>
+  <header class="page-head">
+    <p class="kicker">All 50 states</p>
+    <h1>{withLaws} states have passed at least one AI law since 2025.</h1>
+    <p class="lede">AI laws enacted, bills still in play and every AI bill taken up in each state, from official legislative records.</p>
+    {updated && <p class="updated">Updated {updated}</p>}
+  </header>
+  <div class="section"><MapSection id="states-map" /></div>
+  <section class="section" aria-labelledby="all-states">
+    <h2 id="all-states">Every state</h2>
+    <div class="table-scroll">
+      <table class="table">
+        <thead><tr><th scope="col" style="width:40%">State</th><th scope="col" class="num" style="width:15%">Laws</th><th scope="col" class="num" style="width:15%">In play</th><th scope="col" class="num" style="width:15%">Stopped</th><th scope="col" class="num" style="width:15%">All AI bills</th></tr></thead>
+        <tbody>{rows.map((r) => (
+          <tr><th scope="row"><a href={url(`/states/${r.code.toLowerCase()}`)}>{r.name}</a></th><td class="num strong c-law">{fmtNum(r.laws)}</td><td class="num">{fmtNum(r.alive)}</td><td class="num">{fmtNum(r.stopped)}</td><td class="num">{fmtNum(r.total)}</td></tr>
+        ))}</tbody>
+      </table>
+    </div>
+  </section>
 </Layout>

@@ -1,7 +1,7 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
-import { orgs, orgData, bills, url, fmtMoney, fmtDate, plural, STATE_NAME, POSITION_LABEL, type Org, type Bill } from "../../lib/data";
+import { orgs, orgData, bills, url, fmtMoney, fmtDate, plural, STATE_NAME, POSITION_LABEL, orgName, plainName, type Org, type Bill } from "../../lib/data";
 
 export function getStaticPaths() {
   return orgs().map((o) => ({ params: { slug: o.slug }, props: { o } }));
@@ -31,10 +31,11 @@ const states = Object.entries(o.states).map(([code, s]) => ({
 }));
 const totalFed = f?.total_by_year ? Object.values(f.total_by_year).reduce((a, b) => a + b, 0) : null;
 ---
-<Layout title={`${o.name}: AI lobbying`} description={`What ${o.name} spent lobbying on AI and which AI bills it lobbied on in Congress and the states.`}>
+<Layout title={`${orgName(o.name)}: AI lobbying`} description={`What ${o.name} spent lobbying on AI and which AI bills it lobbied on in Congress and the states.`}>
   <header class="page-head">
-    <p class="crumbs"><a href={url("/lobbying")}>Lobbying</a></p>
-    <h1>{o.name}</h1>
+    <p class="crumbs"><a href={url("/lobbying")}>‹ Lobbying</a></p>
+    <p class="kicker">AI lobbying, 2025–26</p>
+    <h1>{orgName(o.name)}</h1>
     {o.aka.length > 1 && <p class="quiet small aka">Filed as {o.aka.slice(0, 5).join("; ")}</p>}
   </header>
 
@@ -71,7 +72,7 @@ const totalFed = f?.total_by_year ? Object.values(f.total_by_year).reduce((a, b)
       <h2>AI bills it lobbied on in Congress<span class="count">{fedBills.length}</span></h2>
       <ul class="org-bills">{fedBills.map(({ bill, reports }) => (
         <li>
-          <a href={url(`/bills/${bill.id}`)}><span class="id">{bill.identifier}</span> {bill.title}</a>
+          <a href={url(`/bills/${bill.id}`)}><span class="id">{bill.identifier}</span> {plainName(bill)}</a>
           <span class="sub"><StageBadge stage={bill.stage} bill={bill} /> {bill.tier === 2 && <span class="t2">Broad bill with an AI section</span>} <span class="tabular">Named in {plural(reports ?? 0, "report")}</span></span>
         </li>
       ))}</ul>
@@ -87,7 +88,7 @@ const totalFed = f?.total_by_year ? Object.values(f.total_by_year).reduce((a, b)
           <h3><i aria-hidden="true"></i>{POSITION_LABEL[g.p] ?? g.p}<span class="count">{g.rows.length}</span></h3>
           <ul class="org-bills">{g.rows.map((r) => (
             <li>
-              <a href={url(`/bills/${r.bill!.id}`)}><span class="id">{r.bill!.identifier}</span> {r.bill!.title}</a>
+              <a href={url(`/bills/${r.bill!.id}`)}><span class="id">{r.bill!.identifier}</span> {plainName(r.bill!)}</a>
               <span class="sub"><StageBadge stage={r.bill!.stage} bill={r.bill!} /> {r.date && <span class="tabular">Position as of {fmtDate(r.date)}</span>}</span>
             </li>
           ))}</ul>

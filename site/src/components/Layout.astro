@@ -1,16 +1,20 @@
 ---
-import "@fontsource-variable/archivo/standard.css";
-import "@fontsource-variable/public-sans";
+import "@fontsource-variable/newsreader/opsz.css";
+import "@fontsource-variable/inter";
 import "../styles/site.css";
-import { url, summary } from "../lib/data";
+import { url, readData, recentChanges, billRef, plainName, statusWords, updatedOn, STATES } from "../lib/data";
 
-interface Props { title?: string; description?: string; }
-const { title, description = "Where US AI regulation stands in Congress and all 50 states, updated every night from official records." } = Astro.props;
+interface Props { title?: string; description?: string; bleed?: boolean }
+const { title, bleed = false, description = "Where US AI regulation stands in Congress and all 50 states, updated every night from official records." } = Astro.props;
 const fullTitle = title ? `${title} · AI Policy Tracker` : "AI Policy Tracker";
-const s = summary();
-const updated = typeof s.generated === "string" ? new Date(s.generated).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : "";
+const updated = updatedOn();
 const path = Astro.url.pathname;
-const nav = [["/states", "States"], ["/topics", "Topics"], ["/federal", "Federal"], ["/lobbying", "Lobbying"], ["/about", "Method"], ["/search", "Search"]];
+const nav: [string, string][] = [["/states", "States"], ["/federal", "Congress"], ["/topics", "Topics"], ["/lobbying", "Lobbying"], ["/about", "Method"]];
+// The "Latest" strip: the most recent moves forward (passed, signed, vetoed) in the last 30 days.
+const latest = recentChanges(30).slice(0, 6);
+const tone = (stage: string) => (stage === "enacted" ? "law" : stage === "vetoed" ? "veto" : "");
+const ho = readData<{ rules_precision: number; published_sampled: number } | null>("review/heldout_score.json", null);
+const states = Object.entries(STATES).sort((a, b) => a[1].localeCompare(b[1]));
 ---
 <!doctype html>
 <html lang="en">
@@ -29,19 +33,42 @@ const nav = [["/states", "States"], ["/topics", "Topics"], ["/federal", "Federal
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-row">
-        <a class="brand" href={url("/")}><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="11" width="4" height="8" /><rect x="8" y="6" width="4" height="13" /><rect x="15" y="1" width="4" height="18" /></svg>AI Policy Tracker</a>
-        <nav>
-          {nav.map(([href, label]) => <a href={url(href)} class={path.startsWith(url(href)) ? "active" : ""}>{label}</a>)}
+        <a class="brand" href={url("/")}>AI Policy Tracker</a>
+        <nav aria-label="Sections">
+          {nav.map(([href, label]) => <a href={url(href)} class={path.startsWith(url(href)) ? "active" : ""} aria-current={path.startsWith(url(href)) ? "page" : undefined}>{label}</a>)}
         </nav>
+        <a class="search-btn" href={url("/search")}>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+          Search
+        </a>
       </div>
     </header>
-    <main id="main" class="wrap" data-pagefind-body>
+    {latest.length > 0 && (
+      <div class="ticker" aria-label="Latest changes">
+        <div class="wrap ticker-row">
+          <span class="ticker-label">Latest</span>
+          {latest.map((c) => (
+            <a href={url(`/bills/${c.bill.id}/`)}><b>{billRef(c.bill)}</b> <span class={tone(c.stage)}>{c.stage === "enacted" ? "signed ✓" : c.stage === "vetoed" ? "vetoed" : c.stage === "passed_both" ? "passed the legislature" : "passed a chamber"}</span> · {plainName(c.bill).length > 48 ? plainName(c.bill).slice(0, 46).replace(/\s+\S*$/, "") + "…" : plainName(c.bill)}</a>
+          ))}
+        </div>
+      </div>
+    )}
+    <main id="main" class={bleed ? "bleed" : "wrap"} data-pagefind-body>
       <slot />
     </main>
-    <footer class="site-footer">
-      <div class="wrap">
-        <p>Updated nightly from official records{updated && <>, most recently on {updated}</>}. Every bill is included under <a href={url("/about")}>published rules</a> or a documented review, and every page links to its source.</p>
-        <p>State bill data from <a href="https://legiscan.com">LegiScan</a> (CC BY 4.0, modified), cross-checked with <a href="https://openstates.org">Open States</a>. Federal data from Congress.gov, GovInfo and the Federal Register. <a href="https://github.com/bkharrat/AI-policy-tracker">Open source on GitHub</a>.</p>
+    <footer class="site-footer" id="footer">
+      <div class="wrap footer-row">
+        <nav class="footer-states" aria-labelledby="ft-states">
+          <h2 id="ft-states" class="kicker">States</h2>
+          <ul>{states.map(([code, name]) => <li><a href={url(`/states/${code.toLowerCase()}`)}>{name}</a></li>)}</ul>
+        </nav>
+        <div class="footer-method">
+          <h2 class="kicker">How we track bills</h2>
+          <p>A nightly job reads official records and sorts bills with <a href={url("/about")}>published rules</a> or a documented review.{ho && ` On a blind check of ${ho.published_sampled} bills, ${(ho.rules_precision * 100).toFixed(1).replace(/\.0$/, "")}% of the bills shown were AI policies.`}</p>
+          <p>State bills from <a href="https://legiscan.com">LegiScan</a> (CC BY 4.0, modified), cross-checked with <a href="https://openstates.org">Open States</a>. Federal data from Congress.gov, GovInfo and the Federal Register. Lobbying from lda.gov and 11 state legislatures.</p>
+          <p><a href={url("/about")}>Method</a> · <a href="https://github.com/bkharrat/AI-policy-tracker/issues/new">Report an error</a> · <a href="https://github.com/bkharrat/AI-policy-tracker">Code and data</a></p>
+          {updated && <p class="quiet">Data last updated {updated}.</p>}
+        </div>
       </div>
     </footer>
   </body>

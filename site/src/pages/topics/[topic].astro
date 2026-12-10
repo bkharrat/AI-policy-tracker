@@ -13,7 +13,7 @@ const enacted = groups[0].list;
 ---
 <Layout title={t.label} description={t.blurb}>
   <header class="page-head">
-    <p class="crumbs"><a href={url("/topics")}>Topics</a></p>
+    <p class="crumbs"><a href={url("/topics")}>‹ All topics</a></p>
     <h1>{t.label}</h1>
     <p class="lede">{t.blurb} {plural(enacted.length, "law")} enacted in {plural(new Set(enacted.map((x) => x.jurisdiction.code)).size, "jurisdiction")}.</p>
   </header>

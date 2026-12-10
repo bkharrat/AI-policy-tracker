@@ -10,8 +10,8 @@ const lob = lobbying();
 const top = aiLobbyists(20);
 ---
 <Layout title="Federal" description="AI bills in Congress and federal executive actions on AI.">
-  <header class="page-head"><h1>Federal</h1><p class="lede">{plural(fed.length, "AI bill")} in the 119th Congress, which ends January 3, 2027, and {plural(acts.length, "executive action")} since January 2025, from the Federal Register and the White House.</p></header>
-  <section class="section"><h2>Executive orders and memoranda<span class="count">{eos.length}</span></h2>
+  <header class="page-head"><p class="kicker">Congress and the White House</p><h1>Federal AI policy</h1><p class="lede">{plural(fed.length, "AI bill")} in the 119th Congress, which ends January 3, 2027, and {plural(acts.length, "executive action")} since January 2025, from the Federal Register and the White House.</p></header>
+  <section class="section" id="actions"><h2>Executive orders and memoranda<span class="count">{eos.length}</span></h2>
     <ol class="ledger">{eos.map((a) => <li><time datetime={a.published}>{fmtDate(a.published)}</time><a href={a.url}>{a.title}</a></li>)}</ol>
   </section>
   <section class="section"><h2>Bills in Congress<span class="count">{fed.length}</span></h2><ul class="rows">{fed.map((b) => <BillRow bill={b} />)}</ul></section>

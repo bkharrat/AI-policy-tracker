@@ -1,201 +1,169 @@
 ---
 import Layout from "../components/Layout.astro";
-import Squares from "../components/Squares.astro";
-import GeoMap from "../components/GeoMap.astro";
-import BillRow from "../components/BillRow.astro";
-import StageBadge from "../components/StageBadge.astro";
-import { stateBills, federalBills, actions, recentChanges, bucket, url, fmtDate, fmtNum, plural, TOPICS, TOPIC_GROUPS, STATES, BUCKETS, orgs, fmtMoney, isLaw } from "../lib/data";
+import MapSection from "../components/MapSection.astro";
+import { stateBills, federalBills, actions, recentChanges, bucket, url, fmtNum, plural, TOPICS, TOPIC_GROUPS, BUCKETS, orgs, fmtMoney, isLaw,
+  billRef, plainName, statusWords, updatedOn, apDate, orgName } from "../lib/data";
 
 const sb = stateBills();
-const enacted = sb.filter(isLaw);
-const alive = (b: any) => ["pending", "advancing", "passed"].includes(bucket(b));
+const laws = sb.filter(isLaw);
+const count = (list: typeof sb, keys: string[]) => list.filter((b) => keys.includes(bucket(b))).length;
+const n = Object.fromEntries(BUCKETS.map((k) => [k.key, count(sb, [k.key])])) as Record<string, number>;
+const becameLaw = n.enacted + n.adopted;
+const inPlay = n.passed + n.advancing + n.pending;
+const stopped = n.vetoed + n.dead;
+const statesWithLaws = new Set(laws.map((b) => b.jurisdiction.code)).size;
+const WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+const word = (k: number) => (k <= 10 ? WORDS[k] : fmtNum(k));
 
-// Map values per state
-const values = { enacted: {} as Record<string, number>, alive: {} as Record<string, number>, total: {} as Record<string, number> };
-const topicByState: Record<string, Record<string, number>> = {};
-for (const b of sb) {
-  const c = b.jurisdiction.code;
-  values.total[c] = (values.total[c] ?? 0) + 1;
-  if (isLaw(b)) {
-    values.enacted[c] = (values.enacted[c] ?? 0) + 1;
-    for (const t of b.topics) ((topicByState[c] ??= {})[t] = (topicByState[c][t] ?? 0) + 1);
-  }
-  if (alive(b)) values.alive[c] = (values.alive[c] ?? 0) + 1;
-}
-const topTopic = Object.fromEntries(Object.entries(topicByState).map(([c, m]) => [c, TOPICS[Object.entries(m).sort((a, b) => b[1] - a[1])[0][0]]?.label ?? ""]));
-const statesWithLaws = Object.keys(values.enacted).length;
-const rank = (m: keyof typeof values) => Object.keys(STATES).map((c) => ({ code: c, name: STATES[c], n: values[m][c] ?? 0 })).sort((a, b) => b.n - a.n).slice(0, 8);
-const rankings = [
-  { key: "enacted", title: "Most AI laws enacted", rows: rank("enacted") },
-  { key: "alive", title: "Most bills still in play", rows: rank("alive") },
-  { key: "total", title: "Most AI bills taken up", rows: rank("total") },
-];
-const leader = rankings[0].rows[0];
+const fed = federalBills();
+const fedN = Object.fromEntries(BUCKETS.map((k) => [k.key, count(fed, [k.key])])) as Record<string, number>;
+const fedLaws = fed.filter(isLaw).length;
 
-// Topics, batched into broader questions
+// Latest changes: moves forward in the last 30 days; NEW marks the last 7.
+const changes = recentChanges(30).slice(0, 8);
+const newest = changes[0]?.date ?? "";
+const isNew = (d: string) => !!newest && Date.parse(newest) - Date.parse(d) <= 7 * 864e5;
+const prefiled = sb.filter((b) => b.id.split("-")[1] === "2027").length;
+
+// Topics: state laws by topic, with every bill as the denominator.
+// NEW on a topic: one of its bills moved forward (passed, signed or vetoed) in the last 7 days.
+const freshTopics = new Set(recentChanges(7).flatMap((c) => c.bill.topics));
 const topicStat = (slug: string) => {
   const inT = sb.filter((b) => b.topics.includes(slug));
-  return { slug, label: TOPICS[slug].label, enacted: inT.filter(isLaw).length, alive: inT.filter(alive).length,
-           states: new Set(inT.filter(isLaw).map((b) => b.jurisdiction.code)).size };
+  return { slug, label: TOPICS[slug].label, laws: inT.filter(isLaw).length, all: inT.length, fresh: freshTopics.has(slug) };
 };
-const groups = TOPIC_GROUPS.map((g) => ({ ...g, rows: g.topics.map(topicStat).sort((a, b) => b.enacted - a.enacted) }));
-const topMax = Math.max(1, ...groups.flatMap((g) => g.rows.map((r) => r.enacted + r.alive)));
-
-// Moving now
-const changes = recentChanges(30).slice(0, 10);
-const prefiled = sb.filter((b) => b.id.split("-")[1] === "2027");
-const prefiledBy = Object.entries(prefiled.reduce((m: Record<string, number>, b) => ((m[b.jurisdiction.code] = (m[b.jurisdiction.code] ?? 0) + 1), m), {})).sort((a, b) => b[1] - a[1]);
+const groups = TOPIC_GROUPS.map((g) => ({ ...g, rows: g.topics.map(topicStat).sort((a, b) => b.laws - a.laws) }));
+const pick = (titles: string[]) => groups.filter((g) => titles.includes(g.title));
+const cols = [pick(["AI-generated content", "Kids and chatbots", "Frontier AI safety"]), pick(["Decisions about people", "Government and oversight"])];
+const topByLaws = groups.flatMap((g) => g.rows).sort((a, b) => b.laws - a.laws);
+const topicTitle = topByLaws.length > 1 ? `Most new laws are about ${topByLaws[0].label.toLowerCase()}, followed by ${topByLaws[1].label.toLowerCase()}.` : "What the laws cover";
 
 // Washington
-const fed = federalBills();
-const fedCounts = Object.fromEntries(BUCKETS.map((k) => [k.key, fed.filter((b) => bucket(b) === k.key).length]));
-const fedOrder = BUCKETS.map((k) => k.key);
-const fedSorted = [...fed].sort((a, b) => fedOrder.indexOf(bucket(a)) - fedOrder.indexOf(bucket(b)));
-const fedTop = [...fed].filter((b) => alive(b) || b.stage === "enacted").sort((a, b) => b.signals.momentum - a.signals.momentum).slice(0, 4);
 const eos = actions().filter((a) => a.type === "Presidential Document").sort((a, b) => b.published.localeCompare(a.published));
 const rules = actions().filter((a) => a.type !== "Presidential Document");
-// Presidential documents include memoranda (e.g. NSPM-11) as well as executive orders: count them apart.
 const eoCount = eos.filter((a) => a.subtype === "Executive Order").length;
 const memoCount = eos.length - eoCount;
-const lobbyTop = orgs().filter((o) => o.rank_spend > 0).slice(0, 8);
+const lobbyTop = orgs().filter((o) => o.rank_spend > 0).slice(0, 5);
 const lobbyMax = Math.max(...lobbyTop.map((o) => o.rank_spend), 1);
 const lobbyCount = orgs().filter((o) => (o.federal?.ai_reports ?? 0) > 0 || o.state_count > 0).length;
+const updated = updatedOn();
 ---
-<Layout>
-  <section class="hero">
-    <div class="hero-head">
-      <h1 class="statement">States have taken up {fmtNum(sb.length)} AI bills since January 2025. {fmtNum(enacted.length)} are law.</h1>
-      <p class="lede">
-        {statesWithLaws > 0 && `${statesWithLaws} states have passed at least one. `}Congress has {plural(fed.length, "AI bill")} this session; {fedCounts.enacted === 0 ? "none has become law" : `${fedCounts.enacted} ${fedCounts.enacted === 1 ? "has" : "have"} become law`}.
-        Everything here comes from official legislative records and is updated every night.
-      </p>
-    </div>
-    <Squares />
+<Layout bleed>
+  <section class="wrap hero">
+    <p class="kicker">State and federal AI legislation, 2025–26</p>
+    <h1>States have taken up {fmtNum(sb.length)} AI bills since January 2025. {fmtNum(laws.length)} are law.</h1>
+    <p class="dek">Lawmakers in {statesWithLaws} states have passed at least one. Congress has {fmtNum(fed.length)} AI bills this session, and {word(fedLaws)} {fedLaws === 1 ? "has" : "have"} become law. Every number here comes from official legislative records.</p>
+    {updated && <p class="updated">Updated {updated}</p>}
   </section>
 
-  <section class="band" aria-labelledby="where">
-    <div class="band-head">
-      <h2 id="where">Where AI laws have passed</h2>
-      <p>{leader && leader.n > 0 ? `${leader.name} leads with ${leader.n}. ` : ""}Switch views to see where bills are still in play. Select a state for every bill.</p>
+  <section class="wrap tally" aria-label="Every state AI bill by stage">
+    <div class="tally-nums">
+      <div><div class="tally-big c-law">{fmtNum(becameLaw)}</div><div class="tally-label c-law">{n.adopted > 0 ? "Became law or adopted" : "Became law"}</div></div>
+      <div class="tally-mid"><b class="num">{fmtNum(inPlay)}</b> still in play</div>
+      <div style="text-align:right"><div class="tally-big c-stop">{fmtNum(stopped)}</div><div class="tally-label c-stop">Stopped</div></div>
     </div>
-    <div class="where" data-metric="enacted">
-      <GeoMap values={values} topTopic={topTopic} />
-      <div class="rankings">
-        {rankings.map((r) => (
-          <ol class={`ranking rank-${r.key}`} aria-label={r.title}>
-            <li class="ranking-title">{r.title}</li>
-            {r.rows.map((row, i) => (
-              <li><span class="rk">{i + 1}</span><a href={url(`/states/${row.code.toLowerCase()}`)}>{row.name}</a><span class="rn">{row.n}</span></li>
-            ))}
-          </ol>
-        ))}
-        <a class="more" href={url("/states")}>All 50 states</a>
+    <div class="stack" role="img" aria-label={`${becameLaw} became law, ${inPlay} still in play, ${stopped} stopped`}>
+      {BUCKETS.map((k) => n[k.key] > 0 && <i class={k.key} style={`flex:${n[k.key]} 1 0`}></i>)}
+    </div>
+    <p class="key">
+      <span><i class="sq enacted"></i>Law {fmtNum(n.enacted)}</span>
+      {n.adopted > 0 && <span><i class="sq adopted"></i>Resolutions adopted {n.adopted}</span>}
+      {n.passed > 0 && <span><i class="sq passed"></i>Passed the legislature {n.passed}</span>}
+      <span><i class="sq advancing"></i>Advancing {fmtNum(n.advancing)}</span>
+      <span><i class="sq pending"></i>Pending {fmtNum(n.pending)}</span>
+      <span><i class="sq vetoed"></i>Vetoed {n.vetoed}</span>
+      <span><i class="sq dead"></i>Died {fmtNum(n.dead)}</span>
+    </p>
+    <p class="note">State bills introduced or acted on since Jan. 1, 2025. A bill carried into a second year counts once. Source: LegiScan, Open States and state legislatures.</p>
+  </section>
+
+  <div class="wrap band band-rule">
+    <MapSection />
+  </div>
+
+  <section class="wrap band band-rule" aria-labelledby="updates">
+    <div class="changes-wrap">
+      <div>
+        <h2 id="updates">Latest changes</h2>
+        <p class="section-note" style="margin-top:8px">Bills that moved forward in the last 30 days, newest first.{prefiled > 0 && ` Lawmakers have already pre-filed ${fmtNum(prefiled)} AI bills for 2027.`}</p>
       </div>
-    </div>
-  </section>
-
-  <section class="band" aria-labelledby="moving">
-    <div class="band-head">
-      <h2 id="moving">Moving now</h2>
-      <p>Bills that moved forward in the last 30 days, newest first.</p>
-    </div>
-    <div class="moving">
       {changes.length > 0 ? (
-        <ol class="ledger cols">
+        <ol class="changes">
           {changes.map((c) => (
             <li>
-              <time datetime={c.date}>{fmtDate(c.date)}</time>
-              <a href={url(`/bills/${c.bill.id}/`)}><b>{c.bill.jurisdiction.code} {c.bill.identifier}</b> {c.bill.title}</a>
-              <StageBadge stage={c.stage as any} />
+              <time datetime={c.date}>{apDate(c.date, false)}</time>
+              <span>{isNew(c.date) && <span class="new">NEW</span>} <a href={url(`/bills/${c.bill.id}/`)}>{plainName(c.bill)}</a> <span class="meta">· {billRef(c.bill)} ·</span> <span class={c.stage === "enacted" ? "stage-enacted" : c.stage === "vetoed" ? "stage-vetoed" : "meta"}>{statusWords(c.bill)}</span></span>
             </li>
           ))}
         </ol>
       ) : (
         <p class="quiet">Most legislatures are between sessions. Bills move again in January.</p>
       )}
-      {prefiled.length > 0 && (
-        <aside class="prefiled">
-          <p class="pf-n">{fmtNum(prefiled.length)}</p>
-          <p class="pf-t">AI bills already pre-filed for 2027 sessions</p>
-          <p class="pf-s">{prefiledBy.slice(0, 5).map(([c, n], i) => <>{i > 0 && ", "}<a href={url(`/states/${c.toLowerCase()}`)}>{STATES[c]}</a> {n}</>)}</p>
-        </aside>
-      )}
     </div>
   </section>
 
-  <section class="band" aria-labelledby="cover">
-    <div class="band-head">
-      <h2 id="cover">What the laws cover</h2>
-      <p>Each bill is sorted into topics by published rules, and a bill can count toward more than one.</p>
-    </div>
-    <div class="topic-groups">
-      {groups.map((g) => (
-        <div class="tg">
-          <h3>{g.title}</h3>
-          <ul class="bars">
-            {g.rows.map((t) => (
-              <li>
-                <a href={url(`/topics/${t.slug}`)}>
-                  <span class="bar-label">{t.label}</span>
-                  <span class="bar" aria-hidden="true">
-                    <i class="enacted" style={`width:${(t.enacted / topMax) * 100}%`}></i>
-                    <i class="pending" style={`width:${(t.alive / topMax) * 100}%`}></i>
-                  </span>
-                  <span class="bar-nums"><b>{t.enacted}</b> enacted{t.states > 0 && ` in ${plural(t.states, "state")}`}, <b>{t.alive}</b> in play</span>
-                </a>
-              </li>
-            ))}
-          </ul>
+  <section class="wrap band" id="topics" aria-labelledby="topics-title">
+    <h2 id="topics-title">{topicTitle}</h2>
+    <p class="section-note" style="margin-top:8px">State laws enacted by topic, out of every AI bill on the topic. A bill can count toward more than one topic.</p>
+    <div class="tindex">
+      {cols.map((col) => (
+        <div>
+          {col.map((g) => (
+            <>
+              <h3>{g.title}</h3>
+              {g.rows.map((t) => (
+                <p><span><a href={url(`/topics/${t.slug}`)}>{t.label}</a>{t.fresh && <span class="new">NEW</span>}</span><span class="nums"><b>{fmtNum(t.laws)} {t.laws === 1 ? "law" : "laws"}</b> <span class="quiet">of {fmtNum(t.all)}</span></span></p>
+              ))}
+            </>
+          ))}
         </div>
       ))}
     </div>
   </section>
 
-  {lobbyTop.length > 0 && (
-    <section class="band" aria-labelledby="lobby">
-      <div class="band-head">
-        <h2 id="lobby">Who is lobbying</h2>
-        <p>{fmtNum(lobbyCount)} organizations lobbied on AI in Congress or the states. These spent the most in the quarters they did. <a href={url("/lobbying")}>Every organization and the bills it lobbied on</a></p>
-      </div>
-      <ol class="spend home-spend">
-        {lobbyTop.map((o, i) => (
-          <li>
-            <span class="rank tabular">{i + 1}</span>
-            <a class="who" href={url(`/lobbying/${o.slug}`)}><span class="name">{o.name}</span><span class="meta">{plural(o.bill_count, "AI bill")}</span></a>
-            <span class="amt"><i style={`width:${Math.max(0.6, (o.rank_spend / lobbyMax) * 100)}%`}></i><b class="tabular">{fmtMoney(o.rank_spend)}</b></span>
-          </li>
-        ))}
-      </ol>
-    </section>
-  )}
-
-  <section class="band dc" aria-labelledby="dc">
-    <div class="band-head">
-      <h2 id="dc">In Washington</h2>
-      <p>The White House has acted by executive order while Congress debates whether to override state AI laws.</p>
-    </div>
+  <section class="wrap band" id="congress" aria-label="Washington">
     <div class="dc-grid">
       <div>
-        <h3>Congress</h3>
-        <p class="dc-stat"><b>{fmtNum(fed.length)}</b> AI bills in the 119th Congress, <b>{fedCounts.enacted}</b> enacted. The session ends January 3, 2027, and unpassed bills die with it.</p>
-        <div class="mini-squares" role="img" aria-label={`Congress: ${BUCKETS.map((k) => `${fedCounts[k.key]} ${k.label.toLowerCase()}`).join(", ")}`}>
-          {fedSorted.map((b) => <i class={bucket(b)}></i>)}
+        <h2>Congress has {fmtNum(fed.length)} AI bills. {fedLaws === 0 ? "None is law." : `${word(fedLaws).replace(/^./, (c) => c.toUpperCase())} ${fedLaws === 1 ? "is" : "are"} law.`}</h2>
+        <p class="section-note" style="margin-top:8px">The 119th Congress ends Jan. 3, 2027, and bills that haven't passed die with it.</p>
+        <div class="stack thin" role="img" aria-label={BUCKETS.filter((k) => fedN[k.key] > 0).map((k) => `${fedN[k.key]} ${k.label.toLowerCase()}`).join(", ")}>
+          {BUCKETS.map((k) => fedN[k.key] > 0 && <i class={k.key} style={`flex:${fedN[k.key]} 1 0`}></i>)}
         </div>
-        <p class="key small-key">{BUCKETS.filter((k) => fedCounts[k.key] > 0).map((k) => <span><i class={`sq ${k.key}`}></i>{k.label} {fedCounts[k.key]}</span>)}</p>
-        <h4>Furthest along</h4>
-        <ul class="rows compact">{fedTop.map((b) => <BillRow bill={b} />)}</ul>
-        <a class="more" href={url("/federal")}>All bills in Congress</a>
+        <table class="table" style="margin-top:14px">
+          <thead><tr><th scope="col" style="width:70%">Stage</th><th scope="col" class="num" style="width:30%">Bills</th></tr></thead>
+          <tbody>{BUCKETS.filter((k) => fedN[k.key] > 0).map((k) => (
+            <tr><th scope="row"><i class={`sq ${k.key}`}></i> {k.label}</th><td class={`num strong ${k.key === "enacted" ? "c-law" : ""}`}>{fmtNum(fedN[k.key])}</td></tr>
+          ))}</tbody>
+        </table>
+        <a class="more" href={url("/federal")}>All bills in Congress ›</a>
       </div>
       <div>
-        <h3>White House and agencies</h3>
-        <p class="dc-stat"><b>{eoCount}</b> executive orders{memoCount > 0 && <> and <b>{memoCount}</b> {memoCount === 1 ? "presidential memorandum" : "presidential memoranda"}</>} on AI, and <b>{rules.length}</b> agency rules and notices since January 2025.</p>
+        <h2>The White House has issued {word(eoCount)} AI executive {eoCount === 1 ? "order" : "orders"}.</h2>
+        <p class="section-note" style="margin-top:8px">{memoCount > 0 && `Plus ${word(memoCount)} presidential ${memoCount === 1 ? "memorandum" : "memoranda"} and `}{fmtNum(rules.length)} agency rules and notices since January 2025.</p>
         <ol class="rail">
-          {eos.map((a) => (
-            <li><time datetime={a.published}>{fmtDate(a.published)}</time><a href={a.url}>{a.title}</a>{a.executive_order_number && <span class="eo">Executive Order {a.executive_order_number}</span>}</li>
+          {eos.slice(0, 4).map((a) => (
+            <li><time datetime={a.published}>{apDate(a.published)} · {a.executive_order_number ? `Executive Order ${a.executive_order_number}` : "Presidential memorandum"}</time><a href={a.url}>{a.title}</a></li>
           ))}
         </ol>
-        <a class="more" href={url("/federal#actions")}>All federal actions</a>
+        <a class="more" href={url("/federal#actions")}>All {fmtNum(actions().length)} federal actions ›</a>
       </div>
     </div>
   </section>
+
+  {lobbyTop.length > 0 && (
+    <section class="wash" id="lobbying" aria-labelledby="lob-title">
+      <div class="wrap band" style="padding-bottom:48px">
+        <h2 id="lob-title">{fmtNum(lobbyCount)} organizations have lobbied on AI.</h2>
+        <p class="section-note" style="margin-top:8px">The biggest federal spenders, by what each reported for all issues in 2025–26 quarters when it listed AI work. No report breaks spending out by bill.</p>
+        <table class="table" style="max-width:760px">
+          <thead><tr><th scope="col" style="width:38%">Organization</th><th scope="col" style="width:44%">Reported spending</th><th scope="col" class="num" style="width:18%">AI bills</th></tr></thead>
+          <tbody>{lobbyTop.map((o) => (
+            <tr><th scope="row"><a href={url(`/lobbying/${o.slug}`)}>{orgName(o.name)}</a></th><td><span class="hbar"><span class="track"><i style={`width:${Math.max(1, (o.rank_spend / lobbyMax) * 100)}%`}></i></span><span class="num">{fmtMoney(o.rank_spend)}</span></span></td><td class="num">{o.bill_count}</td></tr>
+          ))}</tbody>
+        </table>
+        <p class="note">Source: lda.gov filings, plus witness and lobbying records from 11 states.</p>
+        <a class="more" href={url("/lobbying")}>Who lobbies on AI, and which side they take ›</a>
+      </div>
+    </section>
+  )}
 </Layout>

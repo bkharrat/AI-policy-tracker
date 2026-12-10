@@ -1,33 +1,130 @@
 ---
 import Layout from "../../components/Layout.astro";
 import BillRow from "../../components/BillRow.astro";
-import { stateBills, bucket, byImportance, BUCKETS, STATES, TOPICS, url, plural } from "../../lib/data";
+import { stateBills, bucket, byImportance, BUCKETS, STATES, TOPICS, url, plural, fmtNum, isLaw, summaries, plainName, fmtId, apDate, statusWords, statePositions, updatedOn, type Bill } from "../../lib/data";
 export function getStaticPaths() {
   return Object.keys(STATES).map((code) => ({ params: { code: code.toLowerCase() } }));
 }
 const code = Astro.params.code!.toUpperCase();
 const name = STATES[code];
-const b = stateBills().filter((x) => x.jurisdiction.code === code).sort(byImportance);
+const all = stateBills();
+const b = all.filter((x) => x.jurisdiction.code === code).sort(byImportance);
 const groups = BUCKETS.map((k) => ({ ...k, list: b.filter((x) => bucket(x) === k.key) }));
-const enacted = groups[0].list.length;
-const alive = groups.filter((g) => ["passed", "advancing", "pending"].includes(g.key)).reduce((n, g) => n + g.list.length, 0);
-const topicCounts = Object.entries(TOPICS).map(([slug, t]) => ({ slug, label: t.label, n: b.filter((x) => x.topics.includes(slug) && bucket(x) === "enacted").length })).filter((t) => t.n > 0);
+const nb = Object.fromEntries(groups.map((g) => [g.key, g.list.length])) as Record<string, number>;
+const laws = b.filter(isLaw);
+const alive = nb.passed + nb.advancing + nb.pending;
+const stopped = nb.vetoed + nb.dead;
+const prefiled = b.filter((x) => x.id.split("-")[1] === "2027").length;
+// Rank among states by laws enacted.
+const lawCounts = Object.keys(STATES).map((c) => all.filter((x) => x.jurisdiction.code === c && isLaw(x)).length).sort((x, y) => y - x);
+const isTop = laws.length > 0 && laws.length === lawCounts[0];
+const title = laws.length > 0
+  ? `${name} has passed ${plural(laws.length, "AI law")} since 2025${isTop ? ", more than any other state" : ""}.`
+  : b.length > 0 ? `${name} has taken up ${plural(b.length, "AI bill")} since 2025. None has become law yet.` : `${name} has no AI bills on record since 2025.`;
+const dek = [
+  nb.vetoed > 0 ? `${plural(nb.vetoed, "bill was", "bills were")} vetoed.` : "",
+  alive > 0 ? `${plural(alive, "bill is", "bills are")} still in play.` : "",
+  prefiled > 0 ? `Lawmakers have already filed ${plural(prefiled, "AI bill")} for 2027.` : "",
+].filter(Boolean).join(" ");
+
+// Laws to know: bills whose main subject is AI, those with a written summary and the most lobbying first.
+const pos = statePositions(code);
+const posCount = (x: Bill) => pos?.by_bill[x.id]?.length ?? 0;
+const sums = summaries();
+const toKnow = [...laws].sort((x, y) => (x.tier - y.tier) || (Number(!!sums[y.id]) - Number(!!sums[x.id])) || (posCount(y) - posCount(x)) || (y.dates.enacted ?? "").localeCompare(x.dates.enacted ?? "")).slice(0, 4);
+
+// The most active topics here, each with the bills that went furthest.
+const modules = Object.entries(TOPICS).map(([slug, t]) => {
+  const inT = b.filter((x) => x.topics.includes(slug));
+  return { slug, label: t.label, list: inT, laws: inT.filter(isLaw).length, alive: inT.filter((x) => ["pending", "advancing", "passed"].includes(bucket(x))).length, stopped: inT.filter((x) => ["vetoed", "dead"].includes(bucket(x))).length };
+}).filter((m) => m.list.length >= 2).sort((x, y) => y.laws - x.laws || y.list.length - x.list.length).slice(0, 4);
+const tone = (x: Bill) => (isLaw(x) ? "stage-enacted" : x.stage === "vetoed" ? "stage-vetoed" : "quiet");
+const withPos = pos ? b.filter((x) => posCount(x) > 0) : [];
+const posTotal = withPos.reduce((n, x) => n + posCount(x), 0);
+const updated = updatedOn();
 ---
 <Layout title={name} description={`AI bills and enacted AI laws in ${name}.`}>
   <header class="page-head">
-    <p class="crumbs"><a href={url("/states")}>States</a></p>
-    <h1>{name}</h1>
-    <p class="lede">{b.length === 0 ? `No AI bills found in ${name}'s 2025–2027 sessions.` : `${plural(enacted, "AI law")} enacted and ${plural(alive, "bill")} still pending, out of ${plural(b.length, "AI bill")} since 2025.`}</p>
-    {topicCounts.length > 0 && <p class="chips">{topicCounts.map((t) => <a href={url(`/topics/${t.slug}`)}>{t.label}: {t.n}</a>)}</p>}
+    <p class="crumbs"><a href={url("/states")}>‹ All states</a></p>
+    <p class="kicker">{name} · AI legislation since 2025</p>
+    <h1>{title}</h1>
+    {dek && <p class="lede">{dek}</p>}
+    {updated && <p class="updated">Updated {updated}</p>}
   </header>
-  {groups.map((g) => g.list.length > 0 && (
-    <section class="section">
-      <h2><i class={`sq ${g.key}`}></i> {g.label}<span class="count">{g.list.length}</span></h2>
-      {g.key === "dead" ? (
-        <details><summary>Show {plural(g.list.length, "bill")} that died</summary><ul class="rows">{g.list.map((x) => <BillRow bill={x} showState={false} />)}</ul></details>
-      ) : (
-        <ul class="rows">{g.list.map((x) => <BillRow bill={x} showState={false} />)}</ul>
-      )}
+
+  {b.length > 0 && (
+    <section class="tally" aria-label={`${name} AI bills by stage`}>
+      <div class="tally-nums">
+        <div><div class="tally-big c-law">{fmtNum(laws.length)}</div><div class="tally-label c-law">{laws.length === 1 ? "Law" : "Laws"}</div></div>
+        <div class="tally-mid"><b class="num">{fmtNum(alive)}</b> in play</div>
+        <div style="text-align:right"><div class="tally-big c-stop">{fmtNum(stopped)}</div><div class="tally-label c-stop">Stopped</div></div>
+      </div>
+      <div class="stack" role="img" aria-label={groups.filter((g) => g.list.length).map((g) => `${g.list.length} ${g.label.toLowerCase()}`).join(", ")}>
+        {groups.map((g) => g.list.length > 0 && <i class={g.key} style={`flex:${g.list.length} 1 0`}></i>)}
+      </div>
+      <p class="note">Of {plural(b.length, "AI bill")}: {groups.filter((g) => g.list.length).map((g) => `${fmtNum(g.list.length)} ${g.label.toLowerCase()}`).join(", ")}.</p>
     </section>
-  ))}
+  )}
+
+  {toKnow.length > 0 && (
+    <section class="section" aria-labelledby="to-know">
+      <h2 id="to-know" class="kicker" style="margin-bottom:16px">Laws to know</h2>
+      <div class="laws">
+        {toKnow.map((x) => (
+          <a href={url(`/bills/${x.id}/`)}>
+            <span class="l-meta">{fmtId(x)} · Signed {apDate(x.dates.enacted ?? x.dates.last_action)}</span>
+            <span class="l-name">{plainName(x)}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {modules.length > 0 && (
+    <section class="section" aria-labelledby="by-topic">
+      <h2 id="by-topic">By topic</h2>
+      <p class="section-note" style="margin-top:6px">The most active subjects in {name}, with the bills that went furthest.</p>
+      <div class="modules">
+        {modules.map((m) => (
+          <div class="module">
+            <h3>{m.label} <span>· {m.laws} {m.laws === 1 ? "law" : "laws"} of {plural(m.list.length, "bill")}</span></h3>
+            <p class="small quiet" style="margin:6px 0 10px">{[m.laws ? `${m.laws} became law` : "", m.alive ? `${m.alive} still in play` : "", m.stopped ? `${m.stopped} stopped` : ""].filter(Boolean).join(", ")}.</p>
+            <table class="table">
+              <thead><tr><th scope="col" style="width:60%">Bill</th><th scope="col" style="width:16%">Number</th><th scope="col" style="width:24%">Status</th></tr></thead>
+              <tbody>{m.list.slice(0, 3).map((x) => (
+                <tr><td><a href={url(`/bills/${x.id}/`)}>{plainName(x)}</a></td><td class="tabular">{fmtId(x)}</td><td><span class={tone(x)}>{statusWords(x)}</span></td></tr>
+              ))}</tbody>
+            </table>
+            <a class="more" href={url(`/topics/${m.slug}`)}>{m.label} in every state ›</a>
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  {withPos.length > 0 && (
+    <section class="section wash" style="padding:24px 28px" aria-labelledby="weighed">
+      <h2 id="weighed">Who weighed in</h2>
+      <p class="section-note" style="margin-top:8px">{pos?.note ?? `Organizations on record about ${name} AI bills.`}</p>
+      <div class="stat-row" style="margin-top:12px">
+        <div><b>{fmtNum(withPos.length)}</b><span>AI bills with organizations on record</span></div>
+        <div><b>{fmtNum(posTotal)}</b><span>recorded positions and filings</span></div>
+      </div>
+      <a class="more" href={url("/lobbying")}>Who lobbies on AI ›</a>
+    </section>
+  )}
+
+  <section class="section" id="bills" aria-labelledby="all-bills">
+    <h2 id="all-bills">All {plural(b.length, "AI bill")}</h2>
+    {groups.map((g) => g.list.length > 0 && (
+      <div class="section" style="margin-top:28px">
+        <h3 style="display:flex;align-items:center;gap:8px"><i class={`sq ${g.key}`}></i> {g.label}<span class="count">{g.list.length}</span></h3>
+        {g.key === "dead" ? (
+          <details><summary>Show {plural(g.list.length, "bill")} that died</summary><ul class="rows">{g.list.map((x) => <BillRow bill={x} showState={false} />)}</ul></details>
+        ) : (
+          <ul class="rows">{g.list.map((x) => <BillRow bill={x} showState={false} />)}</ul>
+        )}
+      </div>
+    ))}
+  </section>
 </Layout>

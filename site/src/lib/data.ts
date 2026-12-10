@@ -258,3 +258,73 @@ export const TOPIC_GROUPS: { title: string; topics: string[] }[] = [
   { title: "Frontier AI safety", topics: ["frontier-models"] },
   { title: "Government and oversight", topics: ["government-use", "task-forces-studies"] },
 ];
+
+/** AP-style state abbreviations, for dense lists like the "Latest" strip. */
+export const AP_STATE: Record<string, string> = {
+  AL: "Ala.", AK: "Alaska", AZ: "Ariz.", AR: "Ark.", CA: "Calif.", CO: "Colo.", CT: "Conn.", DE: "Del.", FL: "Fla.", GA: "Ga.",
+  HI: "Hawaii", ID: "Idaho", IL: "Ill.", IN: "Ind.", IA: "Iowa", KS: "Kan.", KY: "Ky.", LA: "La.", ME: "Maine", MD: "Md.",
+  MA: "Mass.", MI: "Mich.", MN: "Minn.", MS: "Miss.", MO: "Mo.", MT: "Mont.", NE: "Neb.", NV: "Nev.", NH: "N.H.", NJ: "N.J.",
+  NM: "N.M.", NY: "N.Y.", NC: "N.C.", ND: "N.D.", OH: "Ohio", OK: "Okla.", OR: "Ore.", PA: "Pa.", RI: "R.I.", SC: "S.C.",
+  SD: "S.D.", TN: "Tenn.", TX: "Texas", UT: "Utah", VT: "Vt.", VA: "Va.", WA: "Wash.", WV: "W.Va.", WI: "Wis.", WY: "Wyo.",
+};
+/** "SB53" -> "SB 53", "A03411" -> "A 3411"; federal identifiers are already spaced ("H.R. 2347"). */
+export const fmtId = (b: Bill) => (b.jurisdiction.level === "federal" ? b.identifier : b.identifier.replace(/^([A-Z]+)\s*0*(\d+)/i, "$1 $2"));
+/** "Calif. SB 53" or "U.S. H.R. 2347". */
+export const billRef = (b: Bill) => `${b.jurisdiction.level === "federal" ? "U.S." : AP_STATE[b.jurisdiction.code] ?? b.jurisdiction.code} ${fmtId(b)}`;
+
+/** Plain-language summaries, written from a bill's text and checked against it (data/summaries.json).
+ *  Bills without one show their official title. */
+export type Summary = { headline: string; points?: string[]; checked?: string };
+let _sums: Record<string, Summary> | null = null;
+export const summaries = () => (_sums ??= readJSON<Record<string, Summary>>("summaries.json", {}));
+const cleanTitle = (t: string) => {
+  let s = t.trim().replace(/\.$/, "").replace(/^"(.+?)"[;,]?\s*/, (_, n) => `${n}: `).replace(/:\s*$/, "");
+  if (s === s.toUpperCase() && /[A-Z]{4}/.test(s)) s = s.charAt(0) + s.slice(1).toLowerCase();
+  // Omnibus titles can run thousands of characters: keep the first clause, or cut at a word.
+  if (s.length > 160) {
+    const first = s.split(/;\s/)[0];
+    s = first.length >= 30 && first.length <= 160 ? first + " …" : s.slice(0, 150).replace(/\s+\S*$/, "") + " …";
+  }
+  return s;
+};
+/** The plain-language headline if one was written, else the official title tidied for display. */
+export const plainName = (b: Bill) => summaries()[b.id]?.headline ?? cleanTitle(b.title);
+/** Short status words for a bill, as in "Signed into law" or "Passed the Senate". */
+export function statusWords(b: Bill): string {
+  if (b.stage === "enacted") return isResolution(b) ? "Adopted" : "Signed into law";
+  if (b.stage === "passed_both") return "Passed the legislature";
+  if (b.stage === "passed_one_chamber") return "Passed one chamber";
+  if (b.stage === "vetoed") return "Vetoed";
+  if (b.stage === "dead") return "Died";
+  if (b.stage === "in_committee") return "In committee";
+  return "Introduced";
+}
+/** The date the site's data was built, as "Dec. 10, 2026". */
+export function updatedOn(): string {
+  const g = summary().generated;
+  if (typeof g !== "string") return "";
+  const d = new Date(g);
+  const m = d.toLocaleDateString("en-US", { month: "short", timeZone: "UTC" });
+  const ap = { Jan: "Jan.", Feb: "Feb.", Mar: "March", Apr: "April", May: "May", Jun: "June", Jul: "July", Aug: "Aug.", Sep: "Sept.", Oct: "Oct.", Nov: "Nov.", Dec: "Dec." } as Record<string, string>;
+  return `${ap[m] ?? m} ${d.getUTCDate()}, ${d.getUTCFullYear()}`;
+}
+/** AP-style short date: "Sept. 29, 2025", or "Sept. 29" when year is false. */
+export function apDate(d: string | null | undefined, year = true): string {
+  if (!d) return "";
+  const x = new Date(d + "T12:00:00Z");
+  const ap = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."][x.getUTCMonth()];
+  return year ? `${ap} ${x.getUTCDate()}, ${x.getUTCFullYear()}` : `${ap} ${x.getUTCDate()}`;
+}
+
+/** Organization names as filed are sometimes all capitals: "PHARMACEUTICAL RESEARCH ... (PhRMA)" reads as "Pharmaceutical Research ... (PhRMA)". */
+export function orgName(name: string): string {
+  const core = name.replace(/\(.*?\)/g, "");
+  if (core !== core.toUpperCase() || !/[A-Z]{3}/.test(core)) return name;
+  const small = new Set(["and", "of", "for", "the", "in", "on", "to", "a", "an"]);
+  return name.replace(/\(.*?\)|[^\s()]+/g, (w, i) => {
+    if (w.startsWith("(")) return w;
+    if (/^(AI|USA|US|IBM|AARP|AFL-CIO|PAC|LLC|NAACP|SEIU|ACLU|AT&T|PhRMA|II|III|IV)$/i.test(w) && w === w.toUpperCase()) return w;
+    const l = w.toLowerCase();
+    return i > 0 && small.has(l) ? l : l.charAt(0).toUpperCase() + l.slice(1);
+  });
+}
