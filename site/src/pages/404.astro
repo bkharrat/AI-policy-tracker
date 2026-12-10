@@ -1,0 +1,11 @@
+---
+import Layout from "../components/Layout.astro";
+import { url } from "../lib/data";
+---
+<Layout title="Page not found" description="This page does not exist on the AI Policy Tracker.">
+  <header class="page-head">
+    <p class="kicker">Page not found</p>
+    <h1>We couldn't find that page.</h1>
+    <p class="lede">The link may be old, or the bill may have been removed from the tracker after review. Try <a href={url("/search/")}>searching</a>, or start from <a href={url("/states/")}>the states</a>, <a href={url("/federal/")}>Congress</a> or <a href={url("/")}>the home page</a>.</p>
+  </header>
+</Layout>

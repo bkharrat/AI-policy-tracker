@@ -26,6 +26,8 @@ const states = Object.entries(STATES).sort((a, b) => a[1].localeCompare(b[1]));
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    {Astro.site && <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />}
+    {Astro.site && <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site).href} />}
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href={url("/favicon.svg")} type="image/svg+xml" />
   </head>

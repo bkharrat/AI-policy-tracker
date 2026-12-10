@@ -4,6 +4,13 @@ An open-source tracker of where US AI regulation stands, in Congress and all 50 
 
 Live at **https://bkharrat.github.io/AI-policy-tracker/**. The Method page there explains how bills are found and sorted, and reports how accurate the tracker measured on its last checks.
 
+## Hosting
+
+The site is static. Two copies are built from `main`:
+
+- Cloudflare (Workers static assets, free plan): `wrangler.jsonc` points at `site/dist`. Cloudflare's Git integration (Workers Builds) runs `cd site && npm ci && npm run build`, then `npx wrangler deploy`, on every push to `main`, including the nightly data commits. Set `SITE_URL` in the build variables to the public address so pages carry a canonical link. `site/public/_headers` sets caching and security headers. The free plan allows 20,000 files; the build prints the count and fails above the limit.
+- GitHub Pages: `.github/workflows/deploy.yml`, served under `/AI-policy-tracker/`, kept running until the Cloudflare address is the public one.
+
 ## How a policy gets included
 
 The rules live in [`scope.md`](scope.md) and the vocabulary in [`terms.yaml`](terms.yaml). A bill counts when its operative text regulates, funds, studies or restricts AI. Each included bill is Tier 1 (AI is the main subject) or Tier 2 (a broader bill with a substantive AI section), and stores the reason it was included.

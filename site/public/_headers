@@ -1,0 +1,13 @@
+# Cloudflare reads this file; GitHub Pages ignores it.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+
+# Built CSS, JS and fonts have content hashes in their names, so they never change.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# The search index is rebuilt with the site; an hour is plenty.
+/pagefind/*
+  Cache-Control: public, max-age=3600
