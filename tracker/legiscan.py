@@ -13,8 +13,10 @@ Usage: LEGISCAN_API_KEY=... python -m tracker.legiscan
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import os
+import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
@@ -111,10 +113,40 @@ def sessions(c: Client, state: dict) -> list[dict]:
     return out
 
 
+def watchlist() -> list[tuple[str, str, int]]:
+    """Laws a reviewer confirmed are AI laws but whose titles and text the searches miss (checks/watchlist.json):
+    (state, bill number, year). They are always fetched; data/overrides.json records the review."""
+    path = ROOT / "checks" / "watchlist.json"
+    rows = json.loads(path.read_text()) if path.exists() else []
+    return [(r["state"], re.sub(r"[^A-Z0-9]", "", r["bill"].upper()), int(r["year"])) for r in rows]
+
+
+def watch_keys(watch: list[tuple[str, str, int]], sess: dict) -> set[tuple[str, str]]:
+    lo, hi = int(sess.get("year_start") or 0), int(sess.get("year_end") or 0)
+    out = set()
+    for st, num, year in watch:
+        if st == sess["state"] and lo - 1 <= year <= hi + 1:
+            m = re.match(r"([A-Z]+)0*(\d+)", num)
+            out.add((st, num))
+            if m:  # master lists pad numbers differently by state: HB143, HB0143, H5046
+                for width in (0, 3, 4, 5):
+                    out.add((st, f"{m.group(1)}{int(m.group(2)):0{width}d}"))
+                out.add((st, f"{m.group(1)[0]}{int(m.group(2))}"))
+                out.add((st, f"{m.group(1)[0]}{int(m.group(2)):04d}"))
+                out.add((st, f"{m.group(1)[0]}{int(m.group(2)):05d}"))
+    return out
+
+
 def scan(c: Client, state: dict) -> tuple[dict[str, str], int]:
     """Read every bill's title and description from each session's master list.
     Sessions that have adjourned for good are re-read weekly instead of nightly."""
     terms = load_terms()
+    watch = watchlist()
+    # The saved scans are only good for the term list and watchlist they were made with.
+    sig = hashlib.sha256((ROOT / "terms.yaml").read_bytes() + json.dumps(sorted(watch)).encode()).hexdigest()[:12]
+    if state.get("scan_sig") != sig:
+        state["session_scan"] = {}
+        state["scan_sig"] = sig
     cache = state.setdefault("session_scan", {})
     now = datetime.now(timezone.utc)
     found, total = {}, 0
@@ -142,7 +174,8 @@ def scan(c: Client, state: dict) -> tuple[dict[str, str], int]:
                 continue
             n += 1
             head = clean(f"{b.get('title') or ''}. {b.get('description') or ''}", terms)
-            if terms.core.search(head) or terms.strong.search(head) or terms.standalone_ai.search(head):
+            watched = (sess["state"], re.sub(r"[^A-Z0-9]", "", str(b.get("number") or "").upper())) in watch_keys(watch, sess)
+            if watched or terms.core.search(head) or terms.strong.search(head) or terms.standalone_ai.search(head):
                 hits[str(b["bill_id"])] = b.get("change_hash", "")
         cache[sid] = {"at": now.isoformat(), "found": hits, "total": n}
         found.update(hits)

@@ -33,6 +33,7 @@ BILLS = DATA / "bills"
 STATE = DATA / "state"
 SCHEMA = Draft202012Validator(json.loads((ROOT / "schema" / "bill.schema.json").read_text()))
 VOLUME_GUARD = int(os.environ.get("VOLUME_GUARD", "75"))
+WINDOW_START = "2025-01-01"  # the site covers bills introduced or acted on since this date
 NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 # LegiScan bill types that are ceremonial or simple resolutions (scope.md).
@@ -122,9 +123,12 @@ def build_record(bill: dict, text: str | None, previous: dict | None, os_idx: di
 
     st = legiscan_stage(bill, today)
     enacted_on = next((h["date"] for h in st.history if h["stage"] == "enacted"), None)
-    stage, flags = confirm_enacted(st.stage, os_confirmation(bill, os_idx, enacted_on), enacted_on, today)
-    stage, more = guard_regression((previous or {}).get("stage"), stage)
-    flags += more + st.flags
+    if st.superseded:  # a companion bill went forward instead: a recorded action, so no confirmation or hold applies
+        stage, flags = st.stage, list(st.flags)
+    else:
+        stage, flags = confirm_enacted(st.stage, os_confirmation(bill, os_idx, enacted_on), enacted_on, today)
+        stage, more = guard_regression((previous or {}).get("stage"), stage)
+        flags += more + st.flags
 
     def role(s: dict) -> str:
         t = int(s.get("sponsor_type_id") or 0)
@@ -159,7 +163,7 @@ def build_record(bill: dict, text: str | None, previous: dict | None, os_idx: di
         "summary": {"text": summary, "source": "state_digest" if summary else "title_only", "url": None},
         "tier": decision.tier if decision.tier in (1, 2) else 0,
         "inclusion_reason": decision.reason,
-        "topics": topic_rules.assign(bill.get("title") or "", summary, text),
+        "topics": topic_rules.assign(bill.get("title") or "", summary, text, decision.tier),
         "topics_overridden": False,
         "stage": stage,
         "cleared_committee": st.cleared_committee,
@@ -233,18 +237,71 @@ def main() -> None:
         print(f"Raw cache incomplete ({present}/{len(wanted)} candidate bills present); keeping existing records.")
         return
 
-    candidates, records, held = {}, {}, 0
+    # Load every candidate once, then settle which record stands for each bill. LegiScan lists a bill that
+    # carries over into the next year's session under both sessions (Virginia, Oklahoma, Hawaii): same
+    # state, number and introduction date. One record is kept, the copy with the latest action (the earlier
+    # session's copy when nothing happened since), and the other id becomes an alias of it.
+    loaded = {}
     for bid in wanted:
         path = LS_BILLS / f"{bid}.json"
-        if not path.exists():
+        if path.exists():
+            bill = json.loads(path.read_text())
+            loaded[bid] = (bill, record_id(bill))
+    groups: dict[tuple, list[str]] = {}
+    for bid, (bill, rid) in loaded.items():
+        hist = sorted(h.get("date") or "" for h in bill.get("history") or [])
+        if hist:
+            groups.setdefault((bill["state"], norm_number(bill["bill_number"]), hist[0][:10]), []).append(bid)
+    aliases, skip = {}, set()
+    for bids in groups.values():
+        if len({loaded[b][1] for b in bids}) < 2:
             continue
-        bill = json.loads(path.read_text())
+        def rank(b):
+            bill = loaded[b][0]
+            last = max((h.get("date") or "" for h in bill.get("history") or []), default="")
+            return (last, -int((bill.get("session") or {}).get("year_start") or 0))
+        keep = max(bids, key=rank)
+        for b in bids:
+            if b != keep:
+                aliases[loaded[b][1]] = loaded[keep][1]
+                skip.add(b)
+    also = {}  # kept id -> ids folded into it, so an override or review made under either id still applies
+    for old_id, kept in aliases.items():
+        also.setdefault(kept, []).append(old_id)
+    (DATA / "aliases.json").write_text(json.dumps(dict(sorted(aliases.items())), indent=0))
+
+    # Reviewed laws the searches miss (checks/watchlist.json): their reviewed tier applies like an override.
+    watch_path = ROOT / "checks" / "watchlist.json"
+    watched = {}
+    for w in (json.loads(watch_path.read_text()) if watch_path.exists() else []):
+        m = re.match(r"([A-Z]+)0*(\d+)", re.sub(r"[^A-Z0-9]", "", w["bill"].upper()))
+        if m and w.get("tier") in (0, 1, 2):
+            watched[(w["state"], m.group(1)[0], m.group(2), int(w["year"]))] = {"tier": w["tier"], "note": w.get("note")}
+
+    def _watch_key(bill: dict) -> tuple:
+        m = re.match(r"([A-Z]+)0*(\d+)", norm_number(bill["bill_number"]))
+        if not m:
+            return ()
+        sess = bill.get("session") or {}
+        for year in range(int(sess.get("year_start") or 0), int(sess.get("year_end") or 0) + 1):
+            k = (bill["state"], m.group(1)[0], m.group(2), year)
+            if k in watched:
+                return k
+        return ()
+
+    candidates, records, held, out_of_window = {}, {}, 0, 0
+    for bid, (bill, rid) in loaded.items():
+        if bid in skip:
+            continue
         text_path = TEXT / f"{bid}.txt"
         text = text_path.read_text() if text_path.exists() else None
-        rid = record_id(bill)
         previous = previous_published.get(rid)
         record, tier, reason = build_record(bill, text, previous, os_idx, today)
-        o = overrides.get(rid)
+        if record["dates"]["last_action"] < WINDOW_START:
+            out_of_window += 1  # finished before January 2025 (e.g. New Jersey's 2024-25 session bills settled in 2024)
+            continue
+        o = (overrides.get(rid) or next((overrides[a] for a in also.get(rid, []) if a in overrides), None)
+             or watched.get(_watch_key(bill)))
         if o and o.get("title") and not (bill.get("title") or "").lower().startswith(o["title"].lower()[:60]):
             print(f"override for {rid} skipped: its title no longer matches the bill")
             o = None
@@ -332,6 +389,8 @@ def main() -> None:
         "candidates_without_text": sum(not c["has_text"] for c in candidates.values()),
         "recall_gaps_vs_open_states": len(gaps),
         "held_for_review": held,
+        "carried_over_duplicates_folded": len(aliases),
+        "finished_before_2025": out_of_window,
         "volume_guard_tripped": guard,
     }
     (DATA / "summary.json").write_text(json.dumps(summary, indent=1))

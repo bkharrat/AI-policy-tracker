@@ -129,3 +129,14 @@ def test_code_revision_bills_are_out():
     text = " ".join(["artificial intelligence system means a machine-based system."] * 20)
     assert classify("FIRST 2025 GENERAL REVISORY", None, text, None).tier == 0
     assert classify("Technical corrections.", None, text, None).tier == 0
+
+
+def test_topics_of_a_broad_bill_come_only_from_its_ai_passages():
+    from tracker.topics import assign
+    text = ("TITLE VII. Military health care: patients, medical readiness and insurance. " * 40
+            + "SEC. 1532. Reports on depot maintenance schedules and spare parts inventories shall be submitted annually. " * 4
+            + "SEC. 1533. The Secretary shall issue procurement guidance for artificial intelligence systems used by a federal agency. "
+            + "SEC. 1534. Reports on depot maintenance schedules and spare parts inventories shall be submitted annually. " * 4
+            + "TITLE IX. Employment of workers at depots. " * 40)
+    assert assign("National Defense Authorization Act", None, text, 2) == ["government-use"]
+    assert "health-care" in assign("Use of artificial intelligence in health care", None, "An insurer may not deny care using artificial intelligence.", 1)

@@ -175,12 +175,14 @@ def build() -> dict:
             o["federal"] = {k: v for k, v in f.items() if k not in ("name", "names")}
 
     sources = {}
+    aliases = json.loads((DATA / "aliases.json").read_text()) if (DATA / "aliases.json").exists() else {}
     for p in sorted((DATA / "state_lobbying").glob("*.json")):
         s = json.loads(p.read_text())
         st = s.get("state") or p.stem.upper()
         sources[st] = {k: s.get(k) for k in ("source", "source_url", "retrieved_at", "kinds", "note")}
         spending = s.get("spending") or {}
         for rid, rows in (s.get("by_bill") or {}).items():
+            rid = aliases.get(rid, rid)  # a bill carried over between sessions has one record
             if rid not in bills:
                 continue
             for row in rows:
@@ -188,7 +190,9 @@ def build() -> dict:
                     continue
                 o = org(row["organization"])
                 stt = o["states"].setdefault(st, {"bills": {}, "spend": None})
-                stt["bills"][rid] = {"position": row.get("position", "lobbied"), "date": row.get("date")}
+                cur = stt["bills"].get(rid)
+                if not cur or (row.get("date") or "") >= (cur.get("date") or ""):
+                    stt["bills"][rid] = {"position": row.get("position", "lobbied"), "date": row.get("date")}
         for name, sp in spending.items():
             k = org_key(name)
             if k in orgs and st in orgs[k]["states"]:

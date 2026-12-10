@@ -97,7 +97,20 @@ const _statePos: Record<string, { source?: string; note?: string; retrieved_at: 
 /** Lobbyist positions on a state bill, for states that publish them by bill (data/state_lobbying/<st>.json). */
 export function statePositions(code: string) {
   const k = code.toLowerCase();
-  if (!(k in _statePos)) _statePos[k] = readJSON(`state_lobbying/${k}.json`, null);
+  if (!(k in _statePos)) {
+    const d = readJSON<(typeof _statePos)[string]>(`state_lobbying/${k}.json`, null);
+    if (d) {
+      // A bill carried over between sessions has one record; rows filed under its other id are folded in.
+      const aliases = readJSON<Record<string, string>>("aliases.json", {});
+      for (const [from, to] of Object.entries(aliases)) {
+        if (!d.by_bill[from]) continue;
+        const have = new Set((d.by_bill[to] ?? []).map((r) => r.organization.toLowerCase()));
+        d.by_bill[to] = [...(d.by_bill[to] ?? []), ...d.by_bill[from].filter((r) => !have.has(r.organization.toLowerCase()))];
+        delete d.by_bill[from];
+      }
+    }
+    _statePos[k] = d;
+  }
   return _statePos[k];
 }
 

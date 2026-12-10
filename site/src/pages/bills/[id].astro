@@ -23,6 +23,7 @@ const summaryHeading = { crs: "Summary from the Congressional Research Service",
 const issue = `https://github.com/bkharrat/AI-policy-tracker/issues/new?title=${encodeURIComponent(`Correction: ${bill.id}`)}&body=${encodeURIComponent(`Bill: ${bill.jurisdiction.code} ${bill.identifier}\nPage: https://bkharrat.github.io/AI-policy-tracker/bills/${bill.id}/\n\nWhat's wrong:\n`)}`;
 const primary = bill.sponsors.filter((s) => s.role === "primary");
 const co = bill.sponsors.filter((s) => s.role === "cosponsor");
+const superseded = (bill.flags ?? []).find((f) => /^(Its companion bill became law|Replaced by its companion|Set aside because its companion)/.test(f));
 const lob = bill.lobbying ?? [];
 // Official summaries sometimes carry HTML entities; sponsor names from Congress already include party.
 const decode = (s: string) => s.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
@@ -51,7 +52,9 @@ const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.positio
     {steps.map((s) => <li class={`${s.on ? "on" : ""} ${s.done && s.on ? "done" : ""}`}>{s.label}{s.date && <small>{fmtDate(s.date)}</small>}</li>)}
   </ol>
   {bill.stage === "vetoed" && <p class="ended">Vetoed {fmtDate(hist.vetoed)}.</p>}
-  {bill.stage === "dead" && <p class="ended">Died when the session ended{hist.dead ? ` (${fmtDate(hist.dead)})` : ""}.</p>}
+  {bill.stage === "dead" && (superseded
+    ? <p class="ended">{superseded}.</p>
+    : <p class="ended">Died when the session ended{hist.dead ? ` (${fmtDate(hist.dead)})` : ""}.</p>)}
 
   <dl class="facts">
     <div><dt>Last official action</dt><dd>{fmtDate(bill.dates.last_action)}<br />{bill.last_action.text}</dd></div>
@@ -123,7 +126,7 @@ const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.positio
   <aside class="why">
     <h2>Why this bill is here</h2>
     <p>{bill.tier === 1 ? "AI is the main subject of this bill." : "This is a broader bill with a substantive AI section."} {bill.inclusion_reason.startsWith("Reviewed") ? `${bill.inclusion_reason}.` : `Rule applied: ${bill.inclusion_reason}.`}{!bill.has_text && " Its text could not be read yet, so this is based on the official title and description."}</p>
-    {bill.flags && bill.flags.length > 0 && <ul class="notes">{bill.flags.map((f) => <li>{f}</li>)}</ul>}
+    {bill.flags && bill.flags.filter((f) => f !== superseded).length > 0 && <ul class="notes">{bill.flags.filter((f) => f !== superseded).map((f) => <li>{f}</li>)}</ul>}
     <p class="links">
       {bill.text_url && <a href={bill.text_url}>Read the bill text</a>}
       {bill.sources.map((s) => <a href={s.url}>View on {s.name.replace(/ \(.*\)/, "")}</a>)}

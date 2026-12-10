@@ -27,6 +27,7 @@ class StageResult:
     cleared_committee: bool = False
     last_action: dict | None = None
     flags: list[str] = field(default_factory=list)
+    superseded: str | None = None  # set when a companion bill carried this bill's text forward instead
 
     def reach(self, stage: str, on: str) -> None:
         if RANK[stage] > RANK[self.stage] or not self.history:
@@ -136,6 +137,28 @@ def guard_regression(previous: str | None, new: str) -> tuple[str, list[str]]:
     return new, []
 
 
+# Last actions that say a companion bill went forward in this bill's place. The bill itself did not become
+# law, whatever its earlier progress, so it is not counted as enacted or as awaiting the governor.
+_TN_COMPANION = re.compile(r"comp(?:anion)?\.? (?:bill )?became pub(?:lic|\.)? ?ch(?:apter|\.)? ?(\d+)", re.I)
+_SUBSTITUTED = re.compile(r"^\s*substituted by\s+(.+?)\s*$", re.I)
+_TABLED_FOR_COMPANION = re.compile(r"laid on (?:the )?table.{0,60}companion.*?(?:see\s+)?((?:cs/)*[hs]b\s*\d+)?", re.I)
+
+
+def superseded_note(action: str) -> str | None:
+    """A reader-facing note when the action says a companion replaced this bill; otherwise None."""
+    a = action or ""
+    m = _TN_COMPANION.search(a)
+    if m:
+        return f"Its companion bill became law (Public Chapter {m.group(1)}); this bill itself did not"
+    m = _SUBSTITUTED.search(a)
+    if m:
+        return f"Replaced by its companion bill, {m.group(1).upper()}"
+    m = _TABLED_FOR_COMPANION.search(a)
+    if m:
+        return "Set aside because its companion bill passed" + (f" ({m.group(1).upper()})" if m.group(1) else "")
+    return None
+
+
 # LegiScan progress events (API manual): 1 Introduced, 2 Engrossed (passed origin chamber),
 # 3 Enrolled (passed both), 4 Passed (enacted), 5 Vetoed, 6 Failed, 7 Veto override,
 # 8 Chaptered, 9 Referred to committee, 10 Reported favorably, 11 Reported do-not-pass.
@@ -164,6 +187,14 @@ def legiscan_stage(bill: dict, today: date | None = None) -> StageResult:
         r.last_action = {"date": last.get("date"), "text": last.get("action", ""), "chamber": _LS_CHAMBER.get(last.get("chamber"))}
         if not r.history:
             r.history.append({"stage": "introduced", "date": hist[0].get("date")})
+    note = superseded_note((r.last_action or {}).get("text", ""))
+    if note:
+        r.superseded = note
+        r.stage = "dead"
+        r.history = [h for h in r.history if h["stage"] not in ("enacted", "dead")]
+        r.history.append({"stage": "dead", "date": (r.last_action or {}).get("date")})
+        r.flags.insert(0, note)
+        return r
     session = bill.get("session") or {}
     if int(session.get("sine_die") or 0) == 1:
         ended = (r.last_action or {}).get("date") or f"{session.get('year_end', today.year)}-12-31"

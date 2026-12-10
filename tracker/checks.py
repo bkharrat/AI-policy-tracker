@@ -42,5 +42,43 @@ def main() -> None:
     (ROOT / "data" / "state" / "known_laws_check.json").write_text(json.dumps({"passed": ok, "total": len(expect), "results": results}, indent=1))
 
 
+def _ref_key(number: str) -> tuple[str, str]:
+    n = re.sub(r"^([A-Za-z]+)\d{2}[A-Z]?-", r"\1", number.replace(".", "").replace(" ", ""))  # Colorado: SB25-288
+    m = re.match(r"([A-Za-z]+)0*(\d+)", n)
+    return (m.group(1).upper()[0], m.group(2)) if m else (number.upper(), "")
+
+
+def reference_check() -> dict:
+    """Compare the published state bills with independent lists of AI laws enacted or vetoed in 2025-26
+    (checks/reference_state_*.json, compiled from official sources and other trackers). Saves
+    data/state/reference_check.json: how many are on the site with the right status, and the misses."""
+    ref = []
+    for f in sorted((ROOT / "checks").glob("reference_state_*.json")):
+        ref += json.loads(f.read_text())
+    aliases_path = ROOT / "data" / "aliases.json"
+    published = {}
+    for p in (ROOT / "data" / "bills").glob("*.json"):
+        r = json.loads(p.read_text())
+        if r.get("tier") in (1, 2) and r["jurisdiction"]["level"] == "state":
+            published.setdefault((r["jurisdiction"]["code"], _ref_key(r["identifier"])), []).append(r)
+    ok, wrong, missing = 0, [], []
+    for e in ref:
+        hits = [r for r in published.get((e["state"], _ref_key(e["bill"])), [])
+                if abs(int(r["id"].split("-")[1][:4]) - e["year"]) <= 2]
+        label = f"{e['state']} {e['bill']} ({e['year']})"
+        if not hits:
+            missing.append({"law": label, "title": e["title"][:90], "confidence": e.get("confidence")})
+        elif not any(r["stage"] == e["status"] for r in hits):
+            wrong.append({"law": label, "site": hits[0]["stage"], "reference": e["status"], "id": hits[0]["id"]})
+        else:
+            ok += 1
+    out = {"laws_checked": len(ref), "on_site_with_right_status": ok, "wrong_status": wrong, "missing": missing}
+    (ROOT / "data" / "state" / "reference_check.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    print(f"{ok}/{len(ref)} independently listed AI laws are on the site with the right status; "
+          f"{len(wrong)} wrong status, {len(missing)} missing")
+    return out
+
+
 if __name__ == "__main__":
     main()
+    reference_check()

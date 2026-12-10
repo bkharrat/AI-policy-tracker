@@ -28,7 +28,7 @@ const rank = (m: keyof typeof values) => Object.keys(STATES).map((c) => ({ code:
 const rankings = [
   { key: "enacted", title: "Most AI laws enacted", rows: rank("enacted") },
   { key: "alive", title: "Most bills still in play", rows: rank("alive") },
-  { key: "total", title: "Most AI bills introduced", rows: rank("total") },
+  { key: "total", title: "Most AI bills taken up", rows: rank("total") },
 ];
 const leader = rankings[0].rows[0];
 
@@ -61,7 +61,7 @@ const lobbyCount = orgs().filter((o) => (o.federal?.ai_reports ?? 0) > 0 || o.st
 <Layout>
   <section class="hero">
     <div class="hero-head">
-      <h1 class="statement">States have introduced {fmtNum(sb.length)} AI bills since January 2025. {fmtNum(enacted.length)} are law.</h1>
+      <h1 class="statement">States have taken up {fmtNum(sb.length)} AI bills since January 2025. {fmtNum(enacted.length)} are law.</h1>
       <p class="lede">
         {statesWithLaws > 0 && `${statesWithLaws} states have passed at least one. `}Congress has {plural(fed.length, "AI bill")} this session and {fedCounts.enacted === 0 ? "has passed none" : `has passed ${fedCounts.enacted}`}.
         Everything here comes from official legislative records and is updated every night.

@@ -98,3 +98,22 @@ def test_legiscan_progress():
     assert legiscan_stage(bill, date(2026, 1, 1)).stage == "dead"
     bill["session"]["sine_die"] = 0
     assert legiscan_stage(bill, date(2026, 1, 1)).stage == "in_committee"
+
+
+def test_companion_bill_that_became_law_does_not_make_this_bill_enacted():
+    from tracker.stage import legiscan_stage
+    bill = {"progress": [{"event": 1, "date": "2026-01-10"}, {"event": 2, "date": "2026-03-01"}, {"event": 4, "date": "2026-04-23"}],
+            "history": [{"date": "2026-01-10", "action": "Filed"}, {"date": "2026-04-28", "action": "Comp. became Pub. Ch. 781"}],
+            "session": {"sine_die": 0}}
+    r = legiscan_stage(bill)
+    assert r.stage == "dead" and "Public Chapter 781" in r.superseded
+    assert not any(h["stage"] == "enacted" for h in r.history)
+
+
+def test_substituted_bill_is_closed_with_a_note():
+    from tracker.stage import legiscan_stage, superseded_note
+    r = legiscan_stage({"progress": [{"event": 1, "date": "2025-02-01"}],
+                        "history": [{"date": "2025-02-01", "action": "referred"}, {"date": "2025-06-10", "action": "substituted by s7882"}],
+                        "session": {"sine_die": 0}})
+    assert r.stage == "dead" and r.superseded == "Replaced by its companion bill, S7882"
+    assert superseded_note("Signed by Governor") is None
