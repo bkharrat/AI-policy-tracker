@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-10",
+ "sample": "150 published and 100 excluded bills drawn at random from bills no person had labeled, each labeled blind by two reviewers",
+ "published_sampled": 150,
+ "excluded_sampled": 100,
+ "rules_precision": 0.987,
+ "rules_tier_agreement": 0.872,
+ "wrongly_included": [
+  "nm-2025-sb-218",
+  "ca-2025-ab-2452"
+ ],
+ "excluded_miss_rate": 0.06,
+ "excluded_but_in_scope": [
+  "sc-2025-h-3042",
+  "az-2025-sb-1462",
+  "az-2025-hb-2175",
+  "va-2026-sb-30",
+  "ri-2026-h-7129",
+  "nj-2026-a-5529"
+ ],
+ "reviewer_agreement": 0.988,
+ "review_pile": {
+  "bills": 1086,
+  "in_scope": 333,
+  "unsure": 87
+ },
+ "site_precision_estimate": 0.99,
+ "site_recall_estimate": 0.972,
+ "published_before": 2283
+}

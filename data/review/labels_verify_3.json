@@ -1,0 +1,422 @@
+{
+ "ak-2025-hcr-3": {
+  "label": 1,
+  "why": "Concurrent resolution establishing a Joint Legislative Task Force on Artificial Intelligence."
+ },
+ "ca-2025-ab-2412": {
+  "label": 1,
+  "why": "Amends the state-agency generative AI communications disclaimer law, changing how AI disclaimers must appear, including in chatbot interactions."
+ },
+ "ga-2025-sb-398": {
+  "label": 1,
+  "why": "Creates the crime of virtual peeping: using a generative AI system to make obscene images of a person without consent."
+ },
+ "ia-2025-sf-2226": {
+  "label": 1,
+  "why": "Regulates health carriers' use of automated adjudication systems (AI, machine learning, algorithms) to decide claims, with oversight and civil penalties."
+ },
+ "il-2025-sb-1677": {
+  "label": 1,
+  "why": "Its only change is to bar teacher evaluators from using AI tools for evaluation tasks."
+ },
+ "il-2025-sb-4103": {
+  "label": 2,
+  "why": "DoIT budget bill with a specific appropriation for an Artificial Intelligence Innovation Program."
+ },
+ "mi-2025-sb-0991": {
+  "label": 1,
+  "why": "Bans personalized algorithmic pricing based on device data and protected-class data."
+ },
+ "nj-2026-a-3929": {
+  "label": 1,
+  "why": "Prohibits business use of biometric surveillance systems, defined as facial recognition or remote biometric recognition software."
+ },
+ "nj-2026-s-1464": {
+  "label": 1,
+  "why": "Prohibits business use of biometric surveillance systems, defined as facial recognition or remote biometric recognition software."
+ },
+ "nm-2026-hb-330": {
+  "label": 1,
+  "why": "Requires ethics of artificial intelligence to be offered as a high school computer science elective."
+ },
+ "tx-2027-hb-1245": {
+  "label": 1,
+  "why": "Requires disclosures on political ads containing media altered with generative AI and creates an offense."
+ },
+ "tx-2027-sb-46": {
+  "label": 1,
+  "why": "Requires disclosures on political ads containing media altered with generative AI and creates an offense."
+ },
+ "tx-2027-hb-437": {
+  "label": 1,
+  "why": "Amends the election deep fake video offense, extending the pre-election window from 30 to 90 days."
+ },
+ "us-119-hr-10247": {
+  "label": 2,
+  "why": "Requires BLS to publish the Contingent Work Supplement annually and to collect data on AI and algorithmic workplace technologies."
+ },
+ "us-119-hr-10400": {
+  "label": 2,
+  "why": "Section 9 directs DHS to develop and implement a process using AI to identify visa overstays."
+ },
+ "us-119-hr-10530": {
+  "label": 0,
+  "why": "AI appears only as one item in lists (digital literacy skills, technology integration, training topics, research areas); no AI-specific duty or rule."
+ },
+ "us-119-hr-11159": {
+  "label": 2,
+  "why": "Authorizes $150 million specifically for deploying automation and AI to accelerate DoD financial audits."
+ },
+ "us-119-hr-1692": {
+  "label": 2,
+  "why": "Requires DHS to notify Congress within 72 hours of using other transaction authority involving AI technology."
+ },
+ "us-119-hr-2101": {
+  "label": 2,
+  "why": "Section 4 requires an OMB report on the feasibility of using AI to identify duplicative federal grant applications."
+ },
+ "us-119-hr-3466": {
+  "label": 2,
+  "why": "Section 8 directs DHS to develop and implement a process using AI to identify visa overstays."
+ },
+ "us-119-hr-3854": {
+  "label": 2,
+  "why": "Requires a VA plan to expand a claims automation tool that provides automated decision support for benefit determinations."
+ },
+ "us-119-hr-5511": {
+  "label": 1,
+  "why": "Algorithmic Accountability Act requiring impact assessments of automated decision systems and augmented critical decision processes."
+ },
+ "us-119-hr-5932": {
+  "label": 2,
+  "why": "Directs VA to implement AI and data analytics systems to flag disability claim irregularities, with human review before any action."
+ },
+ "us-119-hr-7539": {
+  "label": 2,
+  "why": "Directs FMCSA to build an automation tool with automated decision support for carrier registration, barring final automated decisions."
+ },
+ "us-119-hr-7801": {
+  "label": 0,
+  "why": "Biotech cloud lab program; AI appears only in a definition and a purpose clause saying the data may be used to train AI or other models."
+ },
+ "us-119-hr-7973": {
+  "label": 0,
+  "why": "AI is only a parenthetical example of innovative technology in one item of a maternal health study list."
+ },
+ "us-119-hr-9170": {
+  "label": 2,
+  "why": "Appropriations bill with a specific ban on using funds for AI transcription or recording of meetings with the Appropriations Committees."
+ },
+ "us-119-hr-9237": {
+  "label": 2,
+  "why": "Omnibus veterans bill including a VA plan for a claims tool with automated decision support and authority for the Board to use AI."
+ },
+ "us-119-s-4744": {
+  "label": 2,
+  "why": "Omnibus veterans bill including a VA plan for a claims tool with automated decision support and authority for the Board to use AI."
+ },
+ "us-119-hr-9687": {
+  "label": 0,
+  "why": "National security review of six Chinese tech firms' equipment; AI appears only in DeepSeek's corporate name within the list."
+ },
+ "us-119-hr-9869": {
+  "label": 2,
+  "why": "Authorizes Labor to contract for predictive analytics tools, which may include AI, to flag potentially fraudulent FECA claims."
+ },
+ "us-119-s-1621": {
+  "label": 2,
+  "why": "Section 6 requires HUD to report on fair housing complaints involving AI, such as tenant screening and automated underwriting."
+ },
+ "us-119-s-1829": {
+  "label": 2,
+  "why": "Requires CyberTipline reports to indicate whether apparent CSAM was created using AI, machine learning or other computer-generated means."
+ },
+ "us-119-s-2214": {
+  "label": 0,
+  "why": "Defense additive manufacturing guidance; AI-enabled modeling and machine learning QA appear only as technical elements in long lists."
+ },
+ "us-119-s-2651": {
+  "label": 0,
+  "why": "AI models are one of three topics in a HUD request for information on homelessness data; no AI-specific duty or rule."
+ },
+ "us-119-s-3292": {
+  "label": 2,
+  "why": "Requires platforms to report on recommender and ranking algorithms (including ML/AI) and excludes LLM training from the research safe harbor."
+ },
+ "us-119-s-3387": {
+  "label": 1,
+  "why": "Prohibits using automated decision systems to set individualized prices."
+ },
+ "us-119-s-5570": {
+  "label": 0,
+  "why": "Jobs program for long-term unemployed; AI appears in findings and as two items in a list of facts each jobseeker reports."
+ },
+ "us-119-s-5604": {
+  "label": 2,
+  "why": "Requires a study identifying Endangered Species Act processes that could be expedited or automated with digital technology or AI."
+ },
+ "al-2025-sb-294": {
+  "label": 2,
+  "why": "Prior authorization bill requiring that a qualified clinician, able to reject any AI recommendation, make the determinations."
+ },
+ "ca-2025-ab-169": {
+  "label": 2,
+  "why": "Transportation trailer bill whose new Olympics-route automated enforcement program bars use of facial recognition with the cameras and their records."
+ },
+ "ca-2025-sb-169": {
+  "label": 2,
+  "why": "Transportation trailer bill whose new Olympics-route automated enforcement program bars use of facial recognition with the cameras and their records."
+ },
+ "ct-2025-hb-06060": {
+  "label": 2,
+  "why": "Health data proposal that includes an ethics review board to ensure predictive algorithms are applied fairly and consent standards for AI-enabled health tech."
+ },
+ "fl-2026-s-1202": {
+  "label": 2,
+  "why": "Eyewitness identification bill barring a lineup after a facial recognition match unless there is an independent basis to suspect the person."
+ },
+ "ga-2025-hb-1034": {
+  "label": 2,
+  "why": "Tech-support fraud bill whose voice-communication offense expressly covers AI-generated speech, with AG training on AI voice impersonation."
+ },
+ "ga-2025-sb-354": {
+  "label": 2,
+  "why": "Right-of-publicity bill that makes unauthorized use of a person's identity in machine learning training actionable."
+ },
+ "hi-2026-hb-2379": {
+  "label": 2,
+  "why": "Lets the fraud branch use predictive analytics, defined to include AI, but bars using it as the sole basis for enforcement."
+ },
+ "hi-2026-hb-62": {
+  "label": 2,
+  "why": "Nurse staffing bill barring facility policies that use AI-based systems or algorithms to substitute for a registered nurse's judgment."
+ },
+ "hi-2026-sb-2690": {
+  "label": 2,
+  "why": "Primary care bill banning claim downcoding based on automated scoring or algorithmic criteria without clinician oversight."
+ },
+ "hi-2026-sb-3030": {
+  "label": 0,
+  "why": "AI-enabled climate projections are one item in a climate institute's list of functions."
+ },
+ "id-2026-s-1374": {
+  "label": 2,
+  "why": "Requires the child care program to implement a fraud detection system using predictive analytics and machine learning under agency oversight."
+ },
+ "il-2025-hb-1937": {
+  "label": 2,
+  "why": "Authorizes the Auditor General and agencies to use AI to review and count administrative rule mandates."
+ },
+ "il-2025-sb-2022": {
+  "label": 2,
+  "why": "Nurse staffing act barring facilities from substituting AI or machine learning outputs for a nurse's independent judgment."
+ },
+ "ky-2026-hb-849": {
+  "label": 2,
+  "why": "Authorizes contracts for AI systems to analyze regulation records, requiring human review of AI outputs before they affect records."
+ },
+ "ma-2025-h-5472": {
+  "label": 2,
+  "why": "Data privacy act with an opt-out from profiling for solely automated decisions and limits on facial recognition use."
+ },
+ "ma-2025-s-51": {
+  "label": 1,
+  "why": "Requires independent algorithm risk audits of social media recommendation algorithms (ML/AI) for harms to children."
+ },
+ "md-2025-hb-1384": {
+  "label": 0,
+  "why": "AI weapon-detection software is one item in a list of topics for a school safety study."
+ },
+ "md-2025-hb-807": {
+  "label": 0,
+  "why": "AI data readiness is one item in a list of the data office's duties; no AI-specific rule, study or funding."
+ },
+ "md-2025-sb-429": {
+  "label": 2,
+  "why": "Education omnibus whose latest text exempts AI digital learning tools from the digital-tool accessibility requirements through 2027-28."
+ },
+ "md-2026-hb-1153": {
+  "label": 2,
+  "why": "Downcoding bill barring insurers from using AI, algorithms or machine learning to downcode without clinical review, and requiring AI-use reporting."
+ },
+ "md-2026-hb-268": {
+  "label": 0,
+  "why": "AI appears only as an example of emerging technology in a data office's duties and a definition."
+ },
+ "me-2025-ld-1865": {
+  "label": 0,
+  "why": "Four-day workweek pilot; employers' AI use is one item among several things the pilot must analyze."
+ },
+ "mi-2025-hb-4938": {
+  "label": 0,
+  "why": "Blanket pornography ban; AI-generated material and AI filtering appear only as illustrative items in lists."
+ },
+ "mi-2025-hb-5619": {
+  "label": 2,
+  "why": "Omnibus budget barring public safety distributions from being spent on acquiring or using facial recognition technology."
+ },
+ "mi-2025-sb-0230": {
+  "label": 0,
+  "why": "School aid bill; the AI lab sub-allocation in Sec. 98(5) is carried unchanged from existing law."
+ },
+ "mn-2025-hf-4675": {
+  "label": 2,
+  "why": "Appropriation that specifically funds expanding piloted AI tools for human services to counties and tribes."
+ },
+ "mn-2025-hf-4799": {
+  "label": 1,
+  "why": "Grant program for AI-based school safety video analytics, with facial recognition limits and evaluation of AI effectiveness."
+ },
+ "mn-2025-sf-2775": {
+  "label": 2,
+  "why": "Nurse staffing bill barring hospitals from using AI technology in lieu of licensed professionals' judgment."
+ },
+ "mn-2025-sf-3662": {
+  "label": 2,
+  "why": "Disparate impact bill specifying that a practice of using AI that produces disparate impact is discriminatory."
+ },
+ "mo-2025-hb-721": {
+  "label": 2,
+  "why": "Bars governmental entities from granting legal personhood to artificial intelligence, among other non-human things."
+ },
+ "mo-2026-hb-3063": {
+  "label": 2,
+  "why": "Sexual offenses bill amending the computer-generated image prong of the CSAM definition to cover depictions of minors who never engaged in the conduct."
+ },
+ "mo-2027-hb-332": {
+  "label": 0,
+  "why": "AI is one topic, with cybersecurity and social media, in computer science course content and standards."
+ },
+ "nc-2025-s-1007": {
+  "label": 2,
+  "why": "Requires the state human trafficking reporting system to use an AI-assisted risk model to triage reports."
+ },
+ "nj-2024-a-4479": {
+  "label": 0,
+  "why": "AI-generated images are mentioned only in legislative findings; the operative text is about NCII removal generally."
+ },
+ "nj-2026-a-2742": {
+  "label": 2,
+  "why": "Extends school anti-bullying law to deceptive audio or visual media (deepfakes) and to acts against staff."
+ },
+ "nj-2026-a-3065": {
+  "label": 2,
+  "why": "Right-of-publicity bill covering simulated voices and imposing liability for tools whose primary purpose is producing unauthorized likenesses or voices."
+ },
+ "nj-2026-a-4683": {
+  "label": 0,
+  "why": "Semiconductor workforce program; AI appears only as one item in curriculum and task force study lists."
+ },
+ "nj-2026-a-5856": {
+  "label": 2,
+  "why": "School zone speed camera bill barring capture or retention of facial recognition or biometric data."
+ },
+ "nj-2026-s-3218": {
+  "label": 2,
+  "why": "School zone speed camera bill barring capture or retention of facial recognition or biometric data."
+ },
+ "nj-2026-s-4795": {
+  "label": 1,
+  "why": "Requires student-facing school employees and contractors to be natural persons, which the statement says is meant to keep AI out of those roles."
+ },
+ "nj-2026-s-5024": {
+  "label": 2,
+  "why": "App-based worker bargaining bill requiring access to any algorithm or automated decision system used in adverse actions."
+ },
+ "nv-2025s2233-ab-4": {
+  "label": 2,
+  "why": "Public safety omnibus making each child depicted in computer-generated CSAM a separate offense."
+ },
+ "nv-2027-ab-82": {
+  "label": 2,
+  "why": "Public records bill requiring denial of requests for commercial purposes, expressly including training an AI model."
+ },
+ "ny-2025-a-03437": {
+  "label": 2,
+  "why": "Bans restaurant dynamic menu pricing, expressly including AI-enabled pricing adjustments."
+ },
+ "ny-2025-a-04427": {
+  "label": 1,
+  "why": "Bars insurers from using external consumer data and algorithms or predictive models (ML) that unfairly discriminate."
+ },
+ "ny-2025-a-05827": {
+  "label": 2,
+  "why": "Comprehensive privacy bill requiring impact assessments and pre-deployment evaluations of covered algorithms (ML/AI)."
+ },
+ "ny-2025-a-10909": {
+  "label": 2,
+  "why": "Digital identity repair act with a section imposing duties on entities using AI and automated screening or ranking tools."
+ },
+ "ny-2025-s-08665": {
+  "label": 2,
+  "why": "New NYC traffic camera program that prohibits facial recognition and other biometric identifying technology."
+ },
+ "ok-2026-hb-3380": {
+  "label": 2,
+  "why": "Directs DHS to expand use of predictive analytics and AI tools in child welfare, with privacy and bias safeguards."
+ },
+ "pa-2025-sb-1330": {
+  "label": 2,
+  "why": "Chiropractic act that defines AI-assisted chiropractic adjustment and brings it within the regulated scope of practice."
+ },
+ "pa-2025-sb-1401": {
+  "label": 1,
+  "why": "Bans surveillance pricing (customized prices set with technological tools using consumer data) as an unfair trade practice."
+ },
+ "pa-2025-sb-631": {
+  "label": 2,
+  "why": "Requires parental consent before schools provide virtual mental health services, expressly including AI-provided behavioral health support."
+ },
+ "ri-2025-h-5923": {
+  "label": 2,
+  "why": "New offense for obscene depictions of minors, including computer-generated images, where the minor need not exist."
+ },
+ "ri-2026-h-7895": {
+  "label": 2,
+  "why": "Certified school instructional technology must prohibit generative or conversational AI features."
+ },
+ "tx-2025-sb-747": {
+  "label": 1,
+  "why": "School discipline, cyberbullying and education programs addressing intimate images of students, including AI-created deepfakes."
+ },
+ "ut-2025-sjr-014": {
+  "label": 0,
+  "why": "Joint resolution urging the AG to join the RealPage suit; algorithmic pricing appears only in whereas clauses."
+ },
+ "ut-2027-sb-0034": {
+  "label": 2,
+  "why": "Regulates police use of surveillance technology including facial recognition: human verification, audits and use policies."
+ },
+ "va-2025-hb-2338": {
+  "label": 0,
+  "why": "Adds AI courses alongside computer science in one sentence on graduation-credit guidelines; no regulation, study or funding of AI."
+ },
+ "va-2025-hb-2662": {
+  "label": 2,
+  "why": "Requires the Medicaid billing task force's oversight systems to use advanced analytics and machine learning."
+ },
+ "vt-2025-h-0371": {
+  "label": 1,
+  "why": "Restricts dynamic pricing, defined as using AI to adjust electronic shelf label prices."
+ },
+ "vt-2025-h-0714": {
+  "label": 1,
+  "why": "Regulates the State's use of automated employment decision-making tools on state employees."
+ },
+ "vt-2025-h-0812": {
+  "label": 2,
+  "why": "Data loyalty bill requiring assessments and pre-deployment evaluations of covered algorithms (ML/AI)."
+ },
+ "wa-2025-hb-1671": {
+  "label": 2,
+  "why": "Privacy bill with rights to opt out of profiling for solely automated decisions and to learn whether data is used for automated decision making."
+ },
+ "wa-2025-hb-2289": {
+  "label": 0,
+  "why": "Supplemental budget; the AI startup-incubator proviso is carried unchanged from the enacted 2025-27 budget, only renumbered."
+ },
+ "wi-2025-sb-478": {
+  "label": 2,
+  "why": "Real estate bill requiring disclosure when listing advertising is altered with technology, including AI, in a misleading way."
+ }
+}
