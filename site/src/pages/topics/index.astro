@@ -1,26 +1,102 @@
 ---
 import Layout from "../../components/Layout.astro";
-import { stateBills, bucket, TOPICS, STATES, url } from "../../lib/data";
-const sb = stateBills();
-const topics = Object.entries(TOPICS);
-const rank = ["enacted", "passed", "advancing", "pending"];
-const cell = (code: string, slug: string) => {
-  const ks = sb.filter((x) => x.jurisdiction.code === code && x.topics.includes(slug)).map(bucket);
-  return rank.find((r) => ks.includes(r as any)) ?? "";
+import { stateBills, federalBills, bills, bucket, isLaw, TOPICS, STATES, AP_STATE, url, fmtNum, fmtId, plainName, apDate, type Bill } from "../../lib/data";
+// A tile per state, laid out roughly where it sits on a map (11 columns, 8 rows).
+const TILE: Record<string, [number, number]> = {
+  AK: [0, 0], ME: [10, 0], VT: [9, 1], NH: [10, 1],
+  WA: [0, 2], ID: [1, 2], MT: [2, 2], ND: [3, 2], MN: [4, 2], IL: [5, 2], WI: [6, 2], MI: [7, 2], NY: [8, 2], RI: [9, 2], MA: [10, 2],
+  OR: [0, 3], NV: [1, 3], WY: [2, 3], SD: [3, 3], IA: [4, 3], IN: [5, 3], OH: [6, 3], PA: [7, 3], NJ: [8, 3], CT: [9, 3],
+  CA: [0, 4], UT: [1, 4], CO: [2, 4], NE: [3, 4], MO: [4, 4], KY: [5, 4], WV: [6, 4], VA: [7, 4], MD: [8, 4], DE: [9, 4],
+  AZ: [1, 5], NM: [2, 5], KS: [3, 5], AR: [4, 5], TN: [5, 5], NC: [6, 5], SC: [7, 5],
+  OK: [3, 6], LA: [4, 6], MS: [5, 6], AL: [6, 6], GA: [7, 6],
+  HI: [0, 7], TX: [3, 7], FL: [8, 7],
 };
+// The furthest any bill on the subject got in a state. A law outranks everything; stopped bills rank last.
+const RANK = ["enacted", "passed", "advancing", "pending", "adopted", "vetoed", "dead"];
+const TILE_CLASS: Record<string, string> = { enacted: "enacted", passed: "passed", advancing: "advancing", pending: "pending", adopted: "adopted", vetoed: "stopped", dead: "stopped" };
+const sb = stateBills();
+const fed = federalBills();
+const all = bills();
+const panels = Object.entries(TOPICS).map(([slug, t]) => {
+  const list = sb.filter((b) => b.topics.includes(slug));
+  const laws = list.filter(isLaw);
+  const lawCount: Record<string, number> = {};
+  for (const b of laws) lawCount[b.jurisdiction.code] = (lawCount[b.jurisdiction.code] ?? 0) + 1;
+  const furthest: Record<string, string> = {};
+  for (const b of list) {
+    const k = bucket(b), c = b.jurisdiction.code;
+    if (!furthest[c] || RANK.indexOf(k) < RANK.indexOf(furthest[c])) furthest[c] = k;
+  }
+  const states = Object.keys(lawCount).length;
+  const play = list.filter((b) => ["passed", "advancing", "pending"].includes(bucket(b))).length;
+  const inCongress = fed.filter((b) => b.topics.includes(slug)).length;
+  const recent = [...laws].sort((a, b) => (b.dates.enacted ?? b.dates.last_action).localeCompare(a.dates.enacted ?? a.dates.last_action)).slice(0, 5);
+  const tiles = Object.entries(TILE).map(([code, [x, y]]) => {
+    const k = furthest[code];
+    const n = lawCount[code] ?? 0;
+    return { code, x, y, cls: k ? TILE_CLASS[k] : "none", n, label: `${STATES[code]}: ${n ? `${n} ${n === 1 ? "law" : "laws"}` : k ? "no law yet" : "no bills"}` };
+  });
+  const lower = t.label.charAt(0).toLowerCase() + t.label.slice(1);
+  const head = states === 0 ? `No state has passed a law on ${lower} yet.` : `${states === 1 ? "One state has" : `${states} states have`} passed a law on ${lower}.`;
+  return { slug, label: t.label, lower, head, laws: laws.length, play, inCongress, recent, tiles, states, total: all.filter((b) => b.topics.includes(slug)).length };
+}).sort((a, b) => b.states - a.states || b.laws - a.laws);
+const first = panels[0].slug;
+const hasAdopted = panels.some((p) => p.tiles.some((t) => t.cls === "adopted"));
+const ref = (b: Bill) => `${AP_STATE[b.jurisdiction.code] ?? b.jurisdiction.code} ${fmtId(b)}`;
 ---
-<Layout title="Topics" description="Which states have enacted or are moving AI laws on each topic.">
-  <header class="page-head"><p class="kicker">AI policy by subject</p><h1>Topics</h1><p class="lede">How far any bill on each topic has gone in each state since 2025. Select a topic or a state to see the bills.</p>
-    <p class="key"><span><i class="sq enacted"></i>Enacted</span><span><i class="sq passed"></i>Passed the legislature</span><span><i class="sq advancing"></i>Advancing</span><span><i class="sq pending"></i>Pending</span></p>
+<Layout title="Topics" description="Which states have passed AI laws on each subject, from sexual deepfakes to frontier AI safety.">
+  <header class="page-head topics-head">
+    <h1 class="kicker">AI policy by subject</h1>
+    <div class="topic-picker" role="group" aria-label="Subject">
+      {panels.map((p) => <button type="button" class="topic-chip" aria-pressed={p.slug === first ? "true" : "false"} aria-controls={`t-${p.slug}`} data-topic={p.slug}>{p.label}</button>)}
+    </div>
   </header>
-  <div class="grid-wrap">
-    <table class="topic-grid">
-      <thead><tr><th></th>{topics.map(([slug, t]) => <th scope="col"><a href={url(`/topics/${slug}`)}>{t.label}</a></th>)}</tr></thead>
-      <tbody>{Object.entries(STATES).map(([code, name]) => (
-        <tr><th scope="row"><a href={url(`/states/${code.toLowerCase()}`)}>{name}</a></th>
-          {topics.map(([slug]) => { const c = cell(code, slug); return <td><i class={`cell ${c}`} title={`${name}, ${TOPICS[slug].label}: ${c || "no bills"}`}></i></td>; })}
-        </tr>
-      ))}</tbody>
-    </table>
-  </div>
+  {panels.map((p) => (
+    <section class="tpanel" id={`t-${p.slug}`} data-topic={p.slug} hidden={p.slug !== first} aria-labelledby={`h-${p.slug}`}>
+      <h2 class="tpanel-head" id={`h-${p.slug}`}>{p.head}</h2>
+      <p class="lede">{fmtNum(p.laws)} {p.laws === 1 ? "law" : "laws"}, {fmtNum(p.play)} {p.play === 1 ? "bill" : "bills"} still in play and <a href={url(`/federal/${p.slug}/`)}>{fmtNum(p.inCongress)} {p.inCongress === 1 ? "bill" : "bills"} in Congress</a>.</p>
+      <div class="tpanel-body">
+        <div class="tmap-wrap">
+          <div class="tmap" role="list" aria-label={`States, by how far bills on ${p.lower} have gone`}>
+            {p.tiles.map((t) => (
+              <a role="listitem" class={`tile ${t.cls}`} href={url(`/states/${t.code.toLowerCase()}/`)} style={`grid-column:${t.x + 1};grid-row:${t.y + 1}`} title={t.label} aria-label={t.label}>
+                <b>{t.code}</b>{t.n > 0 && <span class="num">{t.n}</span>}
+              </a>
+            ))}
+          </div>
+          <p class="key tmap-key">
+            <span><i class="sq enacted"></i>A law</span><span><i class="sq passed"></i>Passed the legislature</span><span><i class="sq advancing"></i>Advancing</span><span><i class="sq pending"></i>Pending</span>
+            {hasAdopted && <span><i class="sq adopted"></i>Resolution only</span>}<span><i class="sq dead"></i>Only stopped bills</span><span><i class="sq none"></i>No bills</span>
+          </p>
+          <p class="note">Each state shows the furthest any bill on the subject has gone since 2025; numbers are laws enacted. A bill can count toward more than one subject.</p>
+        </div>
+        <aside class="tpanel-side">
+          <h3 class="side-label">Latest laws</h3>
+          {p.recent.length > 0 ? (
+            <ul class="latest-laws">
+              {p.recent.map((b) => <li><a href={url(`/bills/${b.id}/`)}><span class="ll-meta">{ref(b)} · {apDate(b.dates.enacted ?? b.dates.last_action)}</span><span class="ll-name">{plainName(b)}</span></a></li>)}
+            </ul>
+          ) : <p class="quiet">No state has passed one yet.</p>}
+          <a class="more" href={url(`/topics/${p.slug}/`)}>All {fmtNum(p.total)} bills on {p.lower} ›</a>
+        </aside>
+      </div>
+    </section>
+  ))}
+  <noscript><p class="note">Without JavaScript, open a subject's page: {panels.map((p, i) => <>{i > 0 && " · "}<a href={url(`/topics/${p.slug}/`)}>{p.label}</a></>)}</p></noscript>
+  <script is:inline>
+    (function () {
+      var chips = document.querySelectorAll(".topic-chip");
+      var panels = document.querySelectorAll(".tpanel");
+      function show(slug, push) {
+        var found = false;
+        panels.forEach(function (p) { var on = p.getAttribute("data-topic") === slug; p.hidden = !on; if (on) found = true; });
+        if (!found) return;
+        chips.forEach(function (c) { c.setAttribute("aria-pressed", c.getAttribute("data-topic") === slug ? "true" : "false"); });
+        if (push) history.replaceState(null, "", "#" + slug);
+      }
+      chips.forEach(function (c) { c.addEventListener("click", function () { show(c.getAttribute("data-topic"), true); }); });
+      if (location.hash.length > 1) show(location.hash.slice(1), false);
+      window.addEventListener("hashchange", function () { if (location.hash.length > 1) show(location.hash.slice(1), false); });
+    })();
+  </script>
 </Layout>

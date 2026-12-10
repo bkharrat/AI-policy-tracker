@@ -18,7 +18,7 @@ const steps = [
 ];
 const isFed = bill.jurisdiction.level === "federal";
 const where = isFed ? "Congress" : bill.jurisdiction.name;
-const whereHref = isFed ? url("/federal") : url(`/states/${bill.jurisdiction.code.toLowerCase()}`);
+const whereHref = isFed ? url("/federal/#bills") : url(`/states/${bill.jurisdiction.code.toLowerCase()}`);
 const superseded = (bill.flags ?? []).find((f) => /^(Its companion bill became law|Replaced by its companion|Set aside because its companion)/.test(f));
 const lastText = bill.last_action.text?.replace(/\s+/g, " ").trim();
 // The status banner: what happened, in one sentence.

@@ -135,7 +135,7 @@ const updated = updatedOn();
             <tr><th scope="row"><i class={`sq ${k.key}`}></i> {k.label}</th><td class={`num strong ${k.key === "enacted" ? "c-law" : ""}`}>{fmtNum(fedN[k.key])}</td></tr>
           ))}</tbody>
         </table>
-        <a class="more" href={url("/federal")}>All bills in Congress ›</a>
+        <a class="more" href={url("/federal/#bills")}>All bills in Congress ›</a>
       </div>
       <div>
         <h2>The White House has issued {word(eoCount)} AI executive {eoCount === 1 ? "order" : "orders"}.</h2>

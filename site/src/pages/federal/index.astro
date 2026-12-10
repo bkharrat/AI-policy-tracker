@@ -1,0 +1,69 @@
+---
+import Layout from "../../components/Layout.astro";
+import { federalBills, actions, apDate, plural, lobbying, aiLobbyists, fmtNum, orgName, federalShelves, fedStep, FED_STEPS, plainName, url, type FedStep } from "../../lib/data";
+const fed = federalBills();
+const shelves = federalShelves();
+const mainly = fed.filter((b) => b.tier === 1).length;
+const half = Math.abs(mainly - (fed.length - mainly)) <= fed.length * 0.04;
+const short = (t: string) => (t.length > 80 ? t.slice(0, 76).replace(/\s+\S*$/, "") + " …" : t);
+const counts = (list: typeof fed) => FED_STEPS.map((s) => ({ ...s, n: list.filter((b) => fedStep(b) === s.key).length }));
+const moved = (list: typeof fed) => {
+  const c = counts(list);
+  const parts = [c[0].n && `${c[0].n} became law`, c[1].n && `${c[1].n} passed a chamber`, c[2].n && `${c[2].n} cleared a committee`].filter(Boolean) as string[];
+  const s = parts.length ? parts.join(", ") : "none has left committee";
+  return s.charAt(0).toUpperCase() + s.slice(1) + ".";
+};
+const segs = (list: typeof fed) => ["enacted", "advancing", "pending"].map((bucket) => ({ bucket, n: list.filter((b) => BUCKET_OF[fedStep(b)] === bucket).length })).filter((x) => x.n > 0);
+const BUCKET_OF: Record<FedStep, string> = { enacted: "enacted", chamber: "advancing", committee: "advancing", pending: "pending" };
+const STEP_LABEL: Record<FedStep, string> = { enacted: "Became law", chamber: "Passed one chamber", committee: "Cleared a committee", pending: "In committee" };
+const acts = actions();
+const eos = acts.filter((a) => a.type === "Presidential Document");
+const rules = acts.filter((a) => a.type !== "Presidential Document");
+const lob = lobbying();
+const top = aiLobbyists(20);
+---
+<Layout title="Federal" description="AI bills in Congress and federal executive actions on AI.">
+  <header class="page-head"><p class="kicker">Congress and the White House</p><h1>Federal AI policy</h1><p class="lede">{plural(fed.length, "AI bill")} in the 119th Congress, which ends January 3, 2027, and {plural(acts.length, "executive action")} since January 2025, from the Federal Register and the White House.</p></header>
+  <section class="section" id="actions"><h2>Executive orders and memoranda<span class="count">{eos.length}</span></h2>
+    <ol class="ledger">{eos.map((a) => <li><time datetime={a.published}>{apDate(a.published)}</time><a href={a.url}>{a.title}</a></li>)}</ol>
+  </section>
+  <section class="section" id="bills" aria-labelledby="bills-h">
+    <h2 id="bills-h">What Congress's {fmtNum(fed.length)} AI bills are about</h2>
+    <p class="section-note shelf-dek">{half ? "Half are mainly about AI; the other half are broader bills with an AI section." : `${fmtNum(mainly)} are mainly about AI; ${fmtNum(fed.length - mainly)} are broader bills with an AI section.`} A bill can sit on more than one shelf. Each shelf shows its two furthest-along bills; the rest are a click away.</p>
+    <div class="tier-bar" role="img" aria-label={`${mainly} bills mainly about AI, ${fed.length - mainly} broader bills with an AI section`}>
+      <div class="tier-split"><i class="t1" style={`width:${(mainly / fed.length) * 100}%`}></i><i class="t2"></i></div>
+      <div class="tier-labels"><span><b class="num">{fmtNum(mainly)}</b> mainly about AI</span><span><b class="num">{fmtNum(fed.length - mainly)}</b> broader bills with an AI section</span></div>
+    </div>
+    <p class="key"><span><i class="sq enacted"></i>Became law</span><span><i class="sq advancing"></i>Passed a chamber or cleared a committee</span><span><i class="sq pending"></i>In committee</span></p>
+    <div class="shelves">
+      {shelves.map((sh) => (
+        <div class="shelf">
+          <div class="shelf-head"><a class="shelf-name" href={url(`/federal/${sh.slug}/`)}>{sh.label}</a><span class="shelf-n num">{fmtNum(sh.list.length)}</span></div>
+          <div class="shelf-bar" role="img" aria-label={counts(sh.list).filter((c) => c.n).map((c) => `${c.n} ${c.label.toLowerCase()}`).join(", ")}>
+            {segs(sh.list).map((c) => <i class={c.bucket} style={`flex:${c.n} 1 0`}></i>)}
+          </div>
+          <p class="shelf-line">{moved(sh.list)}</p>
+          <ul class="shelf-top">
+            {sh.list.slice(0, 2).map((b) => (
+              <li><a href={url(`/bills/${b.id}/`)}><i class={`sq ${BUCKET_OF[fedStep(b)]}`}></i><span><b>{b.identifier}</b> {short(plainName(b))} <span class="quiet">· {STEP_LABEL[fedStep(b)]}</span></span></a></li>
+            ))}
+          </ul>
+          <a class="more" href={url(`/federal/${sh.slug}/`)}>All {fmtNum(sh.list.length)} {sh.list.length === 1 ? "bill" : "bills"} ›</a>
+        </div>
+      ))}
+    </div>
+    <p class="all-link"><a class="more" href={url("/federal/all/")}>Every AI bill in Congress, in one list ›</a></p>
+  </section>
+  {lob && top.length > 0 && (
+    <section class="section"><h2>Who is lobbying Congress on AI</h2>
+      <p class="quiet">Organizations whose federal lobbying reports describe lobbying on AI or name a bill whose main subject is AI, ranked by number of quarterly reports since January 2025{lob.complete ? "" : ". Older 2025 reports are still being read in, so counts will rise"}. From the Senate's Lobbying Disclosure Act database, retrieved {apDate(lob.retrieved_at.slice(0, 10))}.</p>
+      <table class="table"><thead><tr><th>Organization</th><th class="num">Reports</th><th class="num">AI bills named</th><th>Latest quarter</th></tr></thead>
+        <tbody>{top.map((c) => <tr><td>{orgName(c.client)}</td><td class="num">{fmtNum(c.filings)}</td><td class="num">{c.bills}</td><td class="tabular">{c.latest}</td></tr>)}</tbody>
+      </table>
+      <p class="quiet small">{lob.disclaimer}</p>
+    </section>
+  )}
+  <section class="section"><h2>Agency rules and notices<span class="count">{rules.length}</span></h2>
+    <ol class="ledger">{rules.map((a) => <li><time datetime={a.published}>{apDate(a.published)}</time><a href={a.url}>{a.title}</a><span class="stage">{a.type}{a.agencies?.[0] ? `, ${a.agencies[0]}` : ""}{a.comments_count ? `, ${a.comments_count} public comments` : ""}</span></li>)}</ol>
+  </section>
+</Layout>

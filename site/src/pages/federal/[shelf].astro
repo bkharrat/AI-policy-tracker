@@ -1,0 +1,25 @@
+---
+import Layout from "../../components/Layout.astro";
+import BillRow from "../../components/BillRow.astro";
+import { federalBills, federalShelves, fedStep, FED_STEPS, byFurthest, fmtNum, plural, url } from "../../lib/data";
+export function getStaticPaths() {
+  const shelves = federalShelves().map((s) => ({ params: { shelf: s.slug }, props: { label: s.label, blurb: s.blurb, ids: s.list.map((b) => b.id) } }));
+  return [...shelves, { params: { shelf: "all" }, props: { label: "Every AI bill", blurb: "", ids: federalBills().map((b) => b.id) } }];
+}
+const { label, blurb, ids } = Astro.props as { label: string; blurb: string; ids: string[] };
+const keep = new Set(ids);
+const list = federalBills().filter((b) => keep.has(b.id)).sort(byFurthest);
+const groups = FED_STEPS.map((s) => ({ ...s, list: list.filter((b) => fedStep(b) === s.key) })).filter((g) => g.list.length > 0);
+const isAll = Astro.params.shelf === "all";
+---
+<Layout title={isAll ? "Every AI bill in Congress" : `${label}: AI bills in Congress`} description={isAll ? "Every AI bill in the 119th Congress." : `${label}: AI bills in the 119th Congress.`}>
+  <header class="page-head">
+    <p class="crumbs"><a href={url("/federal/#bills")}>‹ Congress</a></p>
+    <p class="kicker">AI bills in the 119th Congress</p>
+    <h1>{isAll ? `All ${fmtNum(list.length)} AI bills in Congress` : `${label}: ${plural(list.length, "bill")}`}</h1>
+    <p class="lede">{blurb ? blurb + " " : ""}Furthest along first. Bills still in committee when the 119th Congress ends on Jan. 3, 2027, die with it.</p>
+  </header>
+  {groups.map((g) => (
+    <section class="section"><h2><i class={`sq ${g.bucket}`}></i> {g.label}<span class="count">{fmtNum(g.list.length)}</span></h2><ul class="rows">{g.list.map((b) => <BillRow bill={b} />)}</ul></section>
+  ))}
+</Layout>

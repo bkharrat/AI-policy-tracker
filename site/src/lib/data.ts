@@ -328,3 +328,30 @@ export function orgName(name: string): string {
     return i > 0 && small.has(l) ? l : l.charAt(0).toUpperCase() + l.slice(1);
   });
 }
+
+/** How far a bill in Congress got: law, passed one chamber, cleared a committee, or still in committee. */
+export type FedStep = "enacted" | "chamber" | "committee" | "pending";
+export const fedStep = (b: Bill): FedStep =>
+  b.stage === "enacted" ? "enacted" : b.stage === "passed_one_chamber" || b.stage === "passed_both" ? "chamber" : b.cleared_committee ? "committee" : "pending";
+export const FED_STEPS: { key: FedStep; label: string; bucket: Bucket }[] = [
+  { key: "enacted", label: "Became law", bucket: "enacted" },
+  { key: "chamber", label: "Passed one chamber", bucket: "advancing" },
+  { key: "committee", label: "Cleared a committee", bucket: "advancing" },
+  { key: "pending", label: "In committee", bucket: "pending" },
+];
+const FED_RANK: Record<FedStep, number> = { enacted: 0, chamber: 1, committee: 2, pending: 3 };
+/** Furthest along first, then the most lobbied, then the most recent. */
+export function byFurthest(a: Bill, b: Bill) {
+  return FED_RANK[fedStep(a)] - FED_RANK[fedStep(b)] || (b.signals.lobbying_filings ?? 0) - (a.signals.lobbying_filings ?? 0) || b.dates.last_action.localeCompare(a.dates.last_action);
+}
+/** The subject shelves for Congress: every topic with federal bills, most bills first, then bills with no listed subject. */
+export function federalShelves() {
+  const fed = federalBills();
+  const shelves = Object.entries(TOPICS)
+    .map(([slug, t]) => ({ slug, label: t.label, blurb: "", list: fed.filter((b) => b.topics.includes(slug)) }))
+    .filter((s) => s.list.length > 0)
+    .sort((a, b) => b.list.length - a.list.length);
+  const other = fed.filter((b) => b.topics.length === 0);
+  if (other.length) shelves.push({ slug: "other", label: "Other AI bills", blurb: "AI bills in Congress that match none of the subjects above.", list: other });
+  return shelves.map((s) => ({ ...s, list: [...s.list].sort(byFurthest) }));
+}
