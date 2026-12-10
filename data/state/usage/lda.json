@@ -1,0 +1,17 @@
+{
+ "api": "lda",
+ "days": {
+  "2026-12-10": 215
+ },
+ "limit": "120 a minute (paced by the client)",
+ "months": {
+  "2026-12": 215
+ },
+ "runs": [
+  {
+   "at": "2026-12-10T21:17:44Z",
+   "calls": 215,
+   "job": "lobbying"
+  }
+ ]
+}
