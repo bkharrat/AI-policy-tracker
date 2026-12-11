@@ -1843,7 +1843,7 @@
    "latest": "2026 Q3"
   },
   "ADVANCED MICRO DEVICES": {
-   "name": "ADVANCED MICRO DEVICES, INC.",
+   "name": "ADVANCED MICRO DEVICES (AMD)",
    "names": [
     "ADVANCED MICRO DEVICES (AMD)",
     "ADVANCED MICRO DEVICES, INC."
@@ -9027,7 +9027,7 @@
    },
    "total_by_year": {
     "2025": 2640000,
-    "2026": 1990000
+    "2026": 2020000
    },
    "bills": [
     {
@@ -23663,7 +23663,7 @@
    "latest": "2026 Q1"
   },
   "CTIA THE WIRELESS ASSOCIATION": {
-   "name": "CTIA THE WIRELESS ASSOCIATION",
+   "name": "CTIA-THE WIRELESS ASSOCIATION",
    "names": [
     "CTIA - THE WIRELESS ASSOCIATION",
     "CTIA THE WIRELESS ASSOCIATION",
@@ -25684,6 +25684,65 @@
    ],
    "latest": "2026 Q3"
   },
+  "DISABILITY RIGHTS EDUCATION AND DEFENSE": {
+   "name": "DISABILITY RIGHTS EDUCATION & DEFENSE INC",
+   "names": [
+    "DISABILITY RIGHTS EDUCATION & DEFENSE INC"
+   ],
+   "ai_reports": 5,
+   "ai_spend": 60000,
+   "ai_spend_by_period": {
+    "2025 Q2": 20000.0,
+    "2025 Q3": 10000.0,
+    "2025 Q4": 10000.0,
+    "2026 Q1": 10000.0,
+    "2026 Q2": 10000.0
+   },
+   "total_by_year": {
+    "2025": 60000,
+    "2026": 30000
+   },
+   "bills": [
+    {
+     "id": "us-119-hr-1",
+     "reports": 4
+    }
+   ],
+   "firms": [],
+   "activities": [
+    {
+     "period": "2026 Q2",
+     "registrant": "DISABILITY RIGHTS EDUCATION & DEFENSE, INC.",
+     "text": "with donations by \"Leading the Future,\" a Super PAC opposing AI regulation, asking Democrats lawmakers who typically do NOT take an anti-AI regulation position to refuse the donations and emphasizing",
+     "url": "https://lda.gov/filings/public/filing/5ae9e461-4989-4797-8829-0358c4490654/print/"
+    },
+    {
+     "period": "2026 Q1",
+     "registrant": "DISABILITY RIGHTS EDUCATION & DEFENSE, INC.",
+     "text": "Request for Information on \"accelerating the adoption and use of AI as part of clinical care.\" The letter raised concerns and cautions specific to how AI's use in health care services can impact on di",
+     "url": "https://lda.gov/filings/public/filing/c47911e5-af1d-4496-a534-4e6996cd329e/print/"
+    },
+    {
+     "period": "2025 Q4",
+     "registrant": "DISABILITY RIGHTS EDUCATION & DEFENSE, INC.",
+     "text": "of Homeland Security's Privacy Office opposing ICE's use of facial recognition technology by field officers - Joined coalition letter led by the American Association of People with Disabilities (AAPD)",
+     "url": "https://lda.gov/filings/public/filing/d5ca6f9d-6ea2-4627-bfd3-2e05ea115183/print/"
+    },
+    {
+     "period": "2025 Q3",
+     "registrant": "DISABILITY RIGHTS EDUCATION & DEFENSE, INC.",
+     "text": "- Joined a letter led by Common Sense Media and Encode AI to Congress arguing against the enactment of a federal moratorium on state regulation of AI that protects consumers and citizens within the st",
+     "url": "https://lda.gov/filings/public/filing/7b7435b3-1a6b-4a89-8c51-233a29ffee0d/print/"
+    },
+    {
+     "period": "2025 Q2",
+     "registrant": "DISABILITY RIGHTS EDUCATION & DEFENSE, INC.",
+     "text": "would block enforcement of all state and local legislation for AI systems, AI models, or automated decision systems for a full decade.",
+     "url": "https://lda.gov/filings/public/filing/3c25b89b-532f-4b89-ab05-2d36de6449b8/print/"
+    }
+   ],
+   "latest": "2026 Q2"
+  },
   "DISCOVERY COMMUNICATIONS": {
    "name": "DISCOVERY COMMUNICATIONS",
    "names": [
@@ -27607,16 +27666,16 @@
     "EDWARDS LIFESCIENCES LLC"
    ],
    "ai_reports": 4,
-   "ai_spend": 1280000,
+   "ai_spend": 1410000,
    "ai_spend_by_period": {
     "2025 Q2": 360000.0,
     "2026 Q1": 340000.0,
-    "2026 Q2": 280000.0,
-    "2026 Q3": 300000.0
+    "2026 Q2": 350000.0,
+    "2026 Q3": 360000.0
    },
    "total_by_year": {
     "2025": 1340000,
-    "2026": 920000
+    "2026": 1050000
    },
    "bills": [],
    "firms": [
@@ -27627,13 +27686,13 @@
      "period": "2026 Q3",
      "registrant": "EDWARDS LIFESCIENCES, LLC",
      "text": "Policies promoting medical innovation Heart Valve Disease Awareness AI in Healthcare FDA Reauthorization/FDA User Fees Diversity in Clinical Trials Coverage with Evidence Development",
-     "url": "https://lda.gov/filings/public/filing/e24bb47f-78d7-4164-806d-ec1c0fbe6b72/print/"
+     "url": "https://lda.gov/filings/public/filing/9c0d199d-394b-43b5-ae95-55763b744ef7/print/"
     },
     {
      "period": "2026 Q2",
      "registrant": "EDWARDS LIFESCIENCES, LLC",
      "text": "Policies promoting medical innovation Heart Valve Disease Awareness AI in Healthcare FDA Reauthorization/FDA User Fees Diversity in Clinical Trials Coverage with Evidence Development",
-     "url": "https://lda.gov/filings/public/filing/6130dd6e-30ec-4616-aedb-f1780d958944/print/"
+     "url": "https://lda.gov/filings/public/filing/363f97e7-5cca-47a2-a6b8-42822741ab35/print/"
     },
     {
      "period": "2026 Q1",
@@ -38971,6 +39030,34 @@
    ],
    "latest": "2026 Q3"
   },
+  "ISTATION": {
+   "name": "ISTATION",
+   "names": [
+    "ISTATION"
+   ],
+   "ai_reports": 1,
+   "ai_spend": 0,
+   "ai_spend_by_period": {
+    "2026 Q3": 0
+   },
+   "total_by_year": {
+    "2025": 10000,
+    "2026": 0
+   },
+   "bills": [],
+   "firms": [
+    "THE MONDELLO GROUP LLC"
+   ],
+   "activities": [
+    {
+     "period": "2026 Q3",
+     "registrant": "THE MONDELLO GROUP LLC",
+     "text": "AI Use in Education; Educational assessments and data",
+     "url": "https://lda.gov/filings/public/filing/8e112898-f0b0-410a-bebb-fe3700fc80df/print/"
+    }
+   ],
+   "latest": "2026 Q3"
+  },
   "IVANTI": {
    "name": "IVANTI",
    "names": [
@@ -48524,7 +48611,7 @@
    "latest": "2026 Q3"
   },
   "NCTA THE INTERNET AND TELEVISION ASSOCIATION": {
-   "name": "NCTA-THE INTERNET AND TELEVISION ASSOCIATION",
+   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
    "names": [
     "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
     "NCTA-THE INTERNET AND TELEVISION ASSOCIATION"
@@ -49529,7 +49616,7 @@
    "latest": "2026 Q3"
   },
   "NEWS MEDIA ALLIANCE": {
-   "name": "NEWS MEDIA ALLIANCE",
+   "name": "NEWS/MEDIA ALLIANCE",
    "names": [
     "NEWS MEDIA ALLIANCE",
     "NEWS/MEDIA ALLIANCE"
@@ -76968,65 +77055,6 @@
    ],
    "latest": "2026 Q2"
   },
-  "DISABILITY RIGHTS EDUCATION AND DEFENSE": {
-   "name": "DISABILITY RIGHTS EDUCATION & DEFENSE INC",
-   "names": [
-    "DISABILITY RIGHTS EDUCATION & DEFENSE INC"
-   ],
-   "ai_reports": 5,
-   "ai_spend": 60000,
-   "ai_spend_by_period": {
-    "2025 Q2": 20000.0,
-    "2025 Q3": 10000.0,
-    "2025 Q4": 10000.0,
-    "2026 Q1": 10000.0,
-    "2026 Q2": 10000.0
-   },
-   "total_by_year": {
-    "2025": 60000,
-    "2026": 20000
-   },
-   "bills": [
-    {
-     "id": "us-119-hr-1",
-     "reports": 4
-    }
-   ],
-   "firms": [],
-   "activities": [
-    {
-     "period": "2026 Q2",
-     "registrant": "DISABILITY RIGHTS EDUCATION & DEFENSE, INC.",
-     "text": "with donations by \"Leading the Future,\" a Super PAC opposing AI regulation, asking Democrats lawmakers who typically do NOT take an anti-AI regulation position to refuse the donations and emphasizing",
-     "url": "https://lda.gov/filings/public/filing/5ae9e461-4989-4797-8829-0358c4490654/print/"
-    },
-    {
-     "period": "2026 Q1",
-     "registrant": "DISABILITY RIGHTS EDUCATION & DEFENSE, INC.",
-     "text": "Request for Information on \"accelerating the adoption and use of AI as part of clinical care.\" The letter raised concerns and cautions specific to how AI's use in health care services can impact on di",
-     "url": "https://lda.gov/filings/public/filing/c47911e5-af1d-4496-a534-4e6996cd329e/print/"
-    },
-    {
-     "period": "2025 Q4",
-     "registrant": "DISABILITY RIGHTS EDUCATION & DEFENSE, INC.",
-     "text": "of Homeland Security's Privacy Office opposing ICE's use of facial recognition technology by field officers - Joined coalition letter led by the American Association of People with Disabilities (AAPD)",
-     "url": "https://lda.gov/filings/public/filing/d5ca6f9d-6ea2-4627-bfd3-2e05ea115183/print/"
-    },
-    {
-     "period": "2025 Q3",
-     "registrant": "DISABILITY RIGHTS EDUCATION & DEFENSE, INC.",
-     "text": "- Joined a letter led by Common Sense Media and Encode AI to Congress arguing against the enactment of a federal moratorium on state regulation of AI that protects consumers and citizens within the st",
-     "url": "https://lda.gov/filings/public/filing/7b7435b3-1a6b-4a89-8c51-233a29ffee0d/print/"
-    },
-    {
-     "period": "2025 Q2",
-     "registrant": "DISABILITY RIGHTS EDUCATION & DEFENSE, INC.",
-     "text": "would block enforcement of all state and local legislation for AI systems, AI models, or automated decision systems for a full decade.",
-     "url": "https://lda.gov/filings/public/filing/3c25b89b-532f-4b89-ab05-2d36de6449b8/print/"
-    }
-   ],
-   "latest": "2026 Q2"
-  },
   "DRAFTKINGS": {
    "name": "DRAFTKINGS INC.",
    "names": [
@@ -86352,13 +86380,13 @@
  },
  "totals_complete": true,
  "spend_note": "Quarterly reports give one amount for all issues. An organization that lobbies in-house reports its own expenses, which include what it paid outside firms, so firms' fees from that organization are not added again. Amounts under $5,000 are reported as a range and counted as zero.",
- "retrieved_at": "2026-12-10T21:17:44Z",
+ "retrieved_at": "2026-12-11T22:20:35Z",
  "source": "Lobbying Disclosure Act LD-2 reports, https://lda.gov/api/v1/filings/",
  "disclaimer": "Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
  "amount_note": "reported for the whole filing, across all issues",
  "complete": true,
  "by_bill_counts": {
-  "us-119-hr-1": 9531,
+  "us-119-hr-1": 9532,
   "us-119-hr-10024": 1,
   "us-119-hr-10025": 2,
   "us-119-hr-10044": 4,
@@ -86510,7 +86538,7 @@
   "us-119-hr-8671": 10,
   "us-119-hr-8747": 2,
   "us-119-hr-8791": 3,
-  "us-119-hr-8800": 1739,
+  "us-119-hr-8800": 1741,
   "us-119-hr-8819": 5,
   "us-119-hr-8881": 1,
   "us-119-hr-8893": 2,
@@ -86669,7 +86697,7 @@
   "us-119-s-4749": 12,
   "us-119-s-4770": 1,
   "us-119-s-4774": 2,
-  "us-119-s-4784": 1512,
+  "us-119-s-4784": 1514,
   "us-119-s-4831": 2,
   "us-119-s-4833": 3,
   "us-119-s-4855": 9,
@@ -116841,19 +116869,19 @@
    },
    {
     "client": "BUSINESS COUNCIL FOR SUSTAINABLE ENERGY",
-    "registrant": "CASCADE ASSOCIATES",
-    "period": "2026 Q3",
-    "filing_uuid": "a2abafe5-a005-4474-8dc4-c0174e5f2057",
-    "url": "https://lda.gov/filings/public/filing/a2abafe5-a005-4474-8dc4-c0174e5f2057/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "BUSINESS COUNCIL FOR SUSTAINABLE ENERGY",
     "registrant": "BUSINESS COUNCIL FOR SUSTAINABLE ENERGY",
     "period": "2026 Q3",
     "filing_uuid": "6ad7ce55-6ebb-4466-b440-497d8201c540",
     "url": "https://lda.gov/filings/public/filing/6ad7ce55-6ebb-4466-b440-497d8201c540/print/",
     "amount": 32710.88
+   },
+   {
+    "client": "BUSINESS COUNCIL FOR SUSTAINABLE ENERGY",
+    "registrant": "CASCADE ASSOCIATES",
+    "period": "2026 Q3",
+    "filing_uuid": "a2abafe5-a005-4474-8dc4-c0174e5f2057",
+    "url": "https://lda.gov/filings/public/filing/a2abafe5-a005-4474-8dc4-c0174e5f2057/print/",
+    "amount": 30000.0
    },
    {
     "client": "C SPIRE",
@@ -117529,6 +117557,14 @@
    },
    {
     "client": "ALTRIA CLIENT SERVICES LLC",
+    "registrant": "CROSSROADS STRATEGIES, LLC",
+    "period": "2026 Q2",
+    "filing_uuid": "7b7cef5a-5864-44f0-b51c-eadb0a217efd",
+    "url": "https://lda.gov/filings/public/filing/7b7cef5a-5864-44f0-b51c-eadb0a217efd/print/",
+    "amount": 60000.0
+   },
+   {
+    "client": "ALTRIA CLIENT SERVICES LLC",
     "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
     "period": "2026 Q2",
     "filing_uuid": "c87011be-f7d5-43ac-847b-dd40e0fc359e",
@@ -117542,14 +117578,6 @@
     "filing_uuid": "fdcc2369-155e-4d0d-8337-654ce61a2a67",
     "url": "https://lda.gov/filings/public/filing/fdcc2369-155e-4d0d-8337-654ce61a2a67/print/",
     "amount": 3200000.0
-   },
-   {
-    "client": "ALTRIA CLIENT SERVICES LLC",
-    "registrant": "CROSSROADS STRATEGIES, LLC",
-    "period": "2026 Q2",
-    "filing_uuid": "7b7cef5a-5864-44f0-b51c-eadb0a217efd",
-    "url": "https://lda.gov/filings/public/filing/7b7cef5a-5864-44f0-b51c-eadb0a217efd/print/",
-    "amount": 60000.0
    },
    {
     "client": "ALTUMINT, INC.",
@@ -118214,6 +118242,14 @@
   ],
   "us-119-hr-8800": [
    {
+    "client": "HONEST SOLUTIONS",
+    "registrant": "CREIGHTON STRATEGIES GROUP",
+    "period": "2026 Q4",
+    "filing_uuid": "302d8920-a398-45a0-bf97-6e3cebbb476b",
+    "url": "https://lda.gov/filings/public/filing/302d8920-a398-45a0-bf97-6e3cebbb476b/print/",
+    "amount": 15000.0
+   },
+   {
     "client": "MENET AERO",
     "registrant": "CROSS POTOMAC CONSULTING LLC",
     "period": "2026 Q4",
@@ -118235,6 +118271,14 @@
     "period": "2026 Q4",
     "filing_uuid": "54bfff94-4ee9-4e6f-84b8-ed0ed46ca0a6",
     "url": "https://lda.gov/filings/public/filing/54bfff94-4ee9-4e6f-84b8-ed0ed46ca0a6/print/",
+    "amount": 30000.0
+   },
+   {
+    "client": "STRATEGIC TECHNOLOGY CONSULTING",
+    "registrant": "CREIGHTON STRATEGIES GROUP",
+    "period": "2026 Q4",
+    "filing_uuid": "95c16db4-8257-4d41-b280-ed4ab7e97c9c",
+    "url": "https://lda.gov/filings/public/filing/95c16db4-8257-4d41-b280-ed4ab7e97c9c/print/",
     "amount": 30000.0
    },
    {
@@ -119396,22 +119440,6 @@
     "filing_uuid": "ae59b75c-cf9c-4ffd-9a8b-f49b9b8c9e64",
     "url": "https://lda.gov/filings/public/filing/ae59b75c-cf9c-4ffd-9a8b-f49b9b8c9e64/print/",
     "amount": 1150000.0
-   },
-   {
-    "client": "BAE SYSTEMS INC",
-    "registrant": "PRASAM",
-    "period": "2026 Q3",
-    "filing_uuid": "dbad6a81-88b7-49ce-9434-3a60917cd32b",
-    "url": "https://lda.gov/filings/public/filing/dbad6a81-88b7-49ce-9434-3a60917cd32b/print/",
-    "amount": null
-   },
-   {
-    "client": "BAE SYSTEMS, INC.",
-    "registrant": "HOLLY STRATEGIES INCORPORATED",
-    "period": "2026 Q3",
-    "filing_uuid": "18b39ccb-9364-46ca-9c9a-1e1a5fa25984",
-    "url": "https://lda.gov/filings/public/filing/18b39ccb-9364-46ca-9c9a-1e1a5fa25984/print/",
-    "amount": 40000.0
    }
   ],
   "us-119-hr-8819": [
@@ -120029,19 +120057,19 @@
    },
    {
     "client": "AMERICAN ASSOCIATION OF AIRPORT EXECUTIVES",
-    "registrant": "AMERICAN ASSOCIATION OF AIRPORT EXECUTIVES",
-    "period": "2026 Q3",
-    "filing_uuid": "f2055e73-ee43-4c57-b28f-eb0b314a79e0",
-    "url": "https://lda.gov/filings/public/filing/f2055e73-ee43-4c57-b28f-eb0b314a79e0/print/",
-    "amount": 1185964.0
-   },
-   {
-    "client": "AMERICAN ASSOCIATION OF AIRPORT EXECUTIVES",
     "registrant": "THE DOERRER GROUP LLC",
     "period": "2026 Q3",
     "filing_uuid": "cd3243f9-2ed3-4d6a-9362-bd908afd3156",
     "url": "https://lda.gov/filings/public/filing/cd3243f9-2ed3-4d6a-9362-bd908afd3156/print/",
     "amount": 20000.0
+   },
+   {
+    "client": "AMERICAN ASSOCIATION OF AIRPORT EXECUTIVES",
+    "registrant": "AMERICAN ASSOCIATION OF AIRPORT EXECUTIVES",
+    "period": "2026 Q3",
+    "filing_uuid": "f2055e73-ee43-4c57-b28f-eb0b314a79e0",
+    "url": "https://lda.gov/filings/public/filing/f2055e73-ee43-4c57-b28f-eb0b314a79e0/print/",
+    "amount": 1185964.0
    },
    {
     "client": "AMERICAN ASSOCIATION OF STATE HIGHWAY AND TRANSPORTATION OFFICIALS",
@@ -120269,19 +120297,19 @@
    },
    {
     "client": "BRISTOW GROUP, INC.",
-    "registrant": "TEAM HALLAHAN LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "df9b0223-b502-4bf1-9a05-5bdd905ba75e",
-    "url": "https://lda.gov/filings/public/filing/df9b0223-b502-4bf1-9a05-5bdd905ba75e/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "BRISTOW GROUP, INC.",
     "registrant": "BRISTOW GROUP, INC.",
     "period": "2026 Q3",
     "filing_uuid": "9fbb1ce5-b879-4a85-9714-0ef9c0ed1ba0",
     "url": "https://lda.gov/filings/public/filing/9fbb1ce5-b879-4a85-9714-0ef9c0ed1ba0/print/",
     "amount": 190000.0
+   },
+   {
+    "client": "BRISTOW GROUP, INC.",
+    "registrant": "TEAM HALLAHAN LLC",
+    "period": "2026 Q3",
+    "filing_uuid": "df9b0223-b502-4bf1-9a05-5bdd905ba75e",
+    "url": "https://lda.gov/filings/public/filing/df9b0223-b502-4bf1-9a05-5bdd905ba75e/print/",
+    "amount": 20000.0
    },
    {
     "client": "CALIFORNIA HIGH-SPEED RAIL AUTHORITY",
@@ -146596,12 +146624,28 @@
   ],
   "us-119-s-4784": [
    {
+    "client": "HONEST SOLUTIONS",
+    "registrant": "CREIGHTON STRATEGIES GROUP",
+    "period": "2026 Q4",
+    "filing_uuid": "302d8920-a398-45a0-bf97-6e3cebbb476b",
+    "url": "https://lda.gov/filings/public/filing/302d8920-a398-45a0-bf97-6e3cebbb476b/print/",
+    "amount": 15000.0
+   },
+   {
     "client": "MENET AERO",
     "registrant": "CROSS POTOMAC CONSULTING LLC",
     "period": "2026 Q4",
     "filing_uuid": "08f32d7f-8057-495b-b63d-adeafee10fb8",
     "url": "https://lda.gov/filings/public/filing/08f32d7f-8057-495b-b63d-adeafee10fb8/print/",
     "amount": null
+   },
+   {
+    "client": "STRATEGIC TECHNOLOGY CONSULTING",
+    "registrant": "CREIGHTON STRATEGIES GROUP",
+    "period": "2026 Q4",
+    "filing_uuid": "95c16db4-8257-4d41-b280-ed4ab7e97c9c",
+    "url": "https://lda.gov/filings/public/filing/95c16db4-8257-4d41-b280-ed4ab7e97c9c/print/",
+    "amount": 30000.0
    },
    {
     "client": "202 GROUP BLUEVOYANT",
@@ -147778,22 +147822,6 @@
     "filing_uuid": "2745bfd1-79e1-4e27-87c9-a2a7df5a1e38",
     "url": "https://lda.gov/filings/public/filing/2745bfd1-79e1-4e27-87c9-a2a7df5a1e38/print/",
     "amount": 610000.0
-   },
-   {
-    "client": "BOSTON SCIENTIFIC CORPORATION",
-    "registrant": "BOSTON SCIENTIFIC CORPORATION",
-    "period": "2026 Q3",
-    "filing_uuid": "d87773b1-97bc-44da-9495-6dbe4fffa7d9",
-    "url": "https://lda.gov/filings/public/filing/d87773b1-97bc-44da-9495-6dbe4fffa7d9/print/",
-    "amount": 642000.0
-   },
-   {
-    "client": "BOSTON UNIVERSITY",
-    "registrant": "BOSTON UNIVERSITY",
-    "period": "2026 Q3",
-    "filing_uuid": "edce80b7-8135-4a3a-a9da-6522fca3ef3f",
-    "url": "https://lda.gov/filings/public/filing/edce80b7-8135-4a3a-a9da-6522fca3ef3f/print/",
-    "amount": 60000.0
    }
   ],
   "us-119-s-4831": [
@@ -156850,9 +156878,9 @@
    "client": "EDWARDS LIFESCIENCES LLC",
    "registrant": "EDWARDS LIFESCIENCES, LLC",
    "period": "2026 Q3",
-   "filing_uuid": "e24bb47f-78d7-4164-806d-ec1c0fbe6b72",
-   "url": "https://lda.gov/filings/public/filing/e24bb47f-78d7-4164-806d-ec1c0fbe6b72/print/",
-   "amount": 300000.0,
+   "filing_uuid": "9c0d199d-394b-43b5-ae95-55763b744ef7",
+   "url": "https://lda.gov/filings/public/filing/9c0d199d-394b-43b5-ae95-55763b744ef7/print/",
+   "amount": 360000.0,
    "snippet": "Policies promoting medical innovation Heart Valve Disease Awareness AI in Healthcare FDA Reauthorization/FDA User Fees Diversity in Clinical Trials Coverage with Evidence Development"
   },
   {
@@ -159338,6 +159366,15 @@
    "url": "https://lda.gov/filings/public/filing/daa11ab0-7804-471c-ad4b-60aa35203423/print/",
    "amount": 60000.0,
    "snippet": "Legislative monitoring and advocacy on cybersecurity issues, artificial intelligence issues, and federal employment issues."
+  },
+  {
+   "client": "ISTATION",
+   "registrant": "THE MONDELLO GROUP LLC",
+   "period": "2026 Q3",
+   "filing_uuid": "8e112898-f0b0-410a-bebb-fe3700fc80df",
+   "url": "https://lda.gov/filings/public/filing/8e112898-f0b0-410a-bebb-fe3700fc80df/print/",
+   "amount": null,
+   "snippet": "AI Use in Education; Educational assessments and data"
   },
   {
    "client": "IVANTI",
@@ -172735,9 +172772,9 @@
    "client": "EDWARDS LIFESCIENCES LLC",
    "registrant": "EDWARDS LIFESCIENCES, LLC",
    "period": "2026 Q2",
-   "filing_uuid": "6130dd6e-30ec-4616-aedb-f1780d958944",
-   "url": "https://lda.gov/filings/public/filing/6130dd6e-30ec-4616-aedb-f1780d958944/print/",
-   "amount": 280000.0,
+   "filing_uuid": "363f97e7-5cca-47a2-a6b8-42822741ab35",
+   "url": "https://lda.gov/filings/public/filing/363f97e7-5cca-47a2-a6b8-42822741ab35/print/",
+   "amount": 350000.0,
    "snippet": "Policies promoting medical innovation Heart Valve Disease Awareness AI in Healthcare FDA Reauthorization/FDA User Fees Diversity in Clinical Trials Coverage with Evidence Development"
   },
   {
@@ -270519,8 +270556,9 @@
    ]
   },
   "DISABILITY RIGHTS EDUCATION & DEFENSE INC": {
-   "filings": 5,
+   "filings": 6,
    "periods": [
+    "2026 Q3",
     "2026 Q2",
     "2026 Q1",
     "2025 Q4",
@@ -279603,8 +279641,9 @@
    ]
   },
   "HONEST SOLUTIONS": {
-   "filings": 2,
+   "filings": 3,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2"
    ],
@@ -282864,6 +282903,13 @@
     "us-119-s-4407",
     "us-119-s-486"
    ]
+  },
+  "ISTATION": {
+   "filings": 1,
+   "periods": [
+    "2026 Q3"
+   ],
+   "bills": []
   },
   "ITC HOLDINGS CORP": {
    "filings": 4,
@@ -306821,8 +306867,9 @@
    ]
   },
   "STRATEGIC TECHNOLOGY CONSULTING": {
-   "filings": 2,
+   "filings": 3,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2"
    ],
