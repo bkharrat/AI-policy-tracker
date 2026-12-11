@@ -277,9 +277,35 @@ export const billRef = (b: Bill) => `${b.jurisdiction.level === "federal" ? "U.S
 export type Summary = { headline: string; points?: string[]; checked?: string };
 let _sums: Record<string, Summary> | null = null;
 export const summaries = () => (_sums ??= readJSON<Record<string, Summary>>("summaries.json", {}));
+/* Illinois files short titles in capitals with clipped words: "SCH CD-TEACHER EVALUATION-AI".
+   capsTitle spells the clips out and sets the case: "School Code: teacher evaluation, AI". */
+const CAPS_WORDS: Record<string, string> = {
+  CD: "Code", SCH: "School", ED: "education", EDUC: "education", VEH: "Vehicle", CRIM: "Criminal", ELEC: "Election", HUM: "Human",
+  RTS: "Rights", COM: "community", COL: "college", GOV: "government", GOVT: "government", INFO: "information", TECH: "technology",
+  COMM: "commission", GEN: "generated", BD: "board", PROT: "protection", DOM: "domestic", ORD: "order", REQ: "requirements",
+  ENFORCE: "enforcement", ADVERT: "advertising", INTELLIGENC: "intelligence", DEPT: "department", PROC: "procedure",
+  ADMIN: "administrative", REG: "regulation", MED: "medical", SVC: "services", SVCS: "services", PUB: "public", EMPLOY: "employment",
+};
+const CAPS_KEEP = new Set(["AI", "OMA", "DOIT", "OCE", "CMS", "CTA", "ISBE", "DCEO", "WARN", "MPIC", "APA", "PRP", "ASL", "US", "USA", "IT", "BIPA", "DCFS", "IDPH", "HFS", "CPS", "K-12", "P.A."]);
+const CAPS_SMALL = new Set(["a", "an", "and", "as", "at", "by", "for", "in", "of", "on", "or", "the", "to"]);
+function capsTitle(t: string): string {
+  // A hyphen between two words starts a new clause, except in compounds like AI-ASSISTED.
+  const segs = t.replace(/\s*&\s*/g, " AND ").split(/-(?!(?:ASSISTED|BASED|GENERATED|GEN|DRIVEN|POWERED|ENABLED|MAKING|RELATED)\b)/).map((x) => x.trim()).filter(Boolean);
+  const out = segs.map((seg, i) => {
+    const named = /\b(CD|RTS|ACT)\b/.test(seg); // "Vehicle Code", "Human Rights", "... Act" keep title case
+    return seg.split(/\s+/).map((w, j) => w.split("-").map((part, k) => {
+      const bare = part.replace(/^\$/, "");
+      if (CAPS_KEEP.has(bare) || /\d/.test(bare)) return bare;
+      let x = CAPS_WORDS[bare] ?? bare.toLowerCase();
+      if ((named && !(j > 0 && CAPS_SMALL.has(x))) || (i === 0 && j === 0 && k === 0)) x = x.charAt(0).toUpperCase() + x.slice(1);
+      return x;
+    }).join("-")).join(" ");
+  });
+  return out[0] + (out.length > 1 ? ": " + out.slice(1).join(", ") : "");
+}
 const cleanTitle = (t: string) => {
   let s = t.trim().replace(/\.$/, "").replace(/^"(.+?)"[;,]?\s*/, (_, n) => `${n}: `).replace(/:\s*$/, "");
-  if (s === s.toUpperCase() && /[A-Z]{4}/.test(s)) s = s.charAt(0) + s.slice(1).toLowerCase();
+  if (s === s.toUpperCase() && /[A-Z]{4}/.test(s)) s = capsTitle(s);
   // Omnibus titles can run thousands of characters: keep the first clause, or cut at a word.
   if (s.length > 160) {
     const first = s.split(/;\s/)[0];
@@ -301,12 +327,9 @@ export function statusWords(b: Bill): string {
 }
 /** The date the site's data was built, as "Dec. 10, 2026". */
 export function updatedOn(): string {
-  const g = summary().generated;
-  if (typeof g !== "string") return "";
-  const d = new Date(g);
-  const m = d.toLocaleDateString("en-US", { month: "short", timeZone: "UTC" });
-  const ap = { Jan: "Jan.", Feb: "Feb.", Mar: "March", Apr: "April", May: "May", Jun: "June", Jul: "July", Aug: "Aug.", Sep: "Sept.", Oct: "Oct.", Nov: "Nov.", Dec: "Dec." } as Record<string, string>;
-  return `${ap[m] ?? m} ${d.getUTCDate()}, ${d.getUTCFullYear()}`;
+  // The same Eastern-time day the dateline shows, with the year: "Dec. 10, 2026".
+  const st = updatedStamp();
+  return st ? `${st.day}, ${st.year}` : "";
 }
 /** AP-style short date: "Sept. 29, 2025", or "Sept. 29" when year is false. */
 export function apDate(d: string | null | undefined, year = true): string {
@@ -354,4 +377,35 @@ export function federalShelves() {
   const other = fed.filter((b) => b.topics.length === 0);
   if (other.length) shelves.push({ slug: "other", label: "Other AI bills", blurb: "AI bills in Congress that match none of the subjects above.", list: other });
   return shelves.map((s) => ({ ...s, list: [...s.list].sort(byFurthest) }));
+}
+
+/* ---- The banner ("Latest" strip and dateline) ---- */
+
+/** Short words for one move, as in "Signed" or "Passed House". One chamber is the chamber the bill started in. */
+export function moveWords(b: Bill, stage: string): string {
+  if (stage === "enacted") return isResolution(b) ? "Adopted" : "Signed";
+  if (stage === "vetoed") return "Vetoed";
+  if (stage === "passed_both") return b.jurisdiction.level === "federal" ? "Passed Congress" : "Passed legislature";
+  const id = b.identifier.toUpperCase().replace(/\s+/g, "");
+  if (b.jurisdiction.code === "NE") return "Passed a round";
+  if (id.startsWith("H")) return "Passed House";
+  if (id.startsWith("S")) return "Passed Senate";
+  if (id.startsWith("A")) return "Passed Assembly";
+  return "Passed a chamber";
+}
+/** "Illinois" or "Congress"; the short form is the postal code or "U.S.". */
+export const placeName = (b: Bill) => (b.jurisdiction.level === "federal" ? "Congress" : STATES[b.jurisdiction.code] ?? b.jurisdiction.code);
+export const placeCode = (b: Bill) => (b.jurisdiction.level === "federal" ? "U.S." : b.jurisdiction.code);
+/** State bills already filed for the 2027 sessions, newest first. */
+export const prefiledBills = () =>
+  stateBills().filter((b) => b.id.split("-")[1] === "2027").sort((a, b) => (b.dates.introduced ?? "").localeCompare(a.dates.introduced ?? ""));
+/** When the data was last generated, in Eastern time and AP style: { time: "8:59 p.m.", day: "Dec. 10", year: "2026" }. */
+export function updatedStamp(): { iso: string; time: string; day: string; year: string } | null {
+  const g = summary().generated;
+  if (typeof g !== "string") return null;
+  const parts = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit", hour: "numeric", minute: "2-digit", hour12: true })
+    .formatToParts(new Date(g)).map((p) => [p.type, p.value]));
+  const minute = parts.minute === "00" ? "" : `:${parts.minute}`;
+  const time = `${parts.hour}${minute} ${parts.dayPeriod === "AM" ? "a.m." : "p.m."}`;
+  return { iso: g, time, day: apDate(`${parts.year}-${parts.month}-${parts.day}`, false), year: parts.year };
 }

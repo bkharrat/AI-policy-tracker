@@ -86,6 +86,7 @@ const updated = updatedOn();
       <div>
         <h2 id="updates">Latest changes</h2>
         <p class="section-note" style="margin-top:8px">Bills that moved forward in the last 30 days, newest first.{prefiled > 0 && ` Lawmakers have already pre-filed ${fmtNum(prefiled)} AI bills for 2027.`}</p>
+        <p class="section-note"><a href={url("/latest/")}>Every change in the last 30 days</a></p>
       </div>
       {changes.length > 0 ? (
         <ol class="changes">

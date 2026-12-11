@@ -2,7 +2,7 @@
 import "@fontsource-variable/newsreader/opsz.css";
 import "@fontsource-variable/inter";
 import "../styles/site.css";
-import { url, readData, recentChanges, billRef, plainName, statusWords, updatedOn, STATES } from "../lib/data";
+import { url, readData, recentChanges, plainName, updatedOn, STATES, apDate, fmtId, moveWords, placeName, placeCode, prefiledBills, updatedStamp } from "../lib/data";
 
 interface Props { title?: string; description?: string; bleed?: boolean }
 const { title, bleed = false, description = "Where US AI regulation stands in Congress and all 50 states, updated every night from official records." } = Astro.props;
@@ -10,14 +10,24 @@ const fullTitle = title ? `${title} · AI Policy Tracker` : "AI Policy Tracker";
 const updated = updatedOn();
 const path = Astro.url.pathname;
 const nav: [string, string][] = [["/states", "States"], ["/federal", "Congress"], ["/topics", "Topics"], ["/lobbying", "Lobbying"], ["/about", "Method"]];
-// The "Latest" strip: the most recent moves forward (passed, signed, vetoed) in the last 30 days.
-const latest = recentChanges(30).slice(0, 6);
-const tone = (stage: string) => (stage === "enacted" ? "law" : stage === "vetoed" ? "veto" : "");
+// The "Latest" strip: the newest moves forward (passed, signed, vetoed) in the last 30 days, three at most.
+// Between sessions there can be fewer than three; the newest bills pre-filed for next year fill the rest.
+const moves30 = recentChanges(30);
+const moves7 = recentChanges(7);
+const latest = [
+  ...moves30.slice(0, 3).map((c) => ({ bill: c.bill, date: c.date, words: moveWords(c.bill, c.stage), tone: c.stage === "enacted" ? "law" : c.stage === "vetoed" ? "veto" : c.stage === "passed_both" ? "passed" : "moving" })),
+  ...prefiledBills().slice(0, Math.max(0, 3 - moves30.length)).map((b) => ({ bill: b, date: b.dates.introduced, words: "Pre-filed", tone: "pre" })),
+];
+const allMoves = moves7.length >= 10 ? `All ${moves7.length} this week` : moves30.length > 3 ? `All ${moves30.length} in 30 days` : "Latest changes";
+const stamp = updatedStamp();
+const icon = (d: string) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">${d}</svg>`;
+const SEARCH = icon('<circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path>');
+const MENU = icon('<path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path>');
 const ho = readData<{ rules_precision: number; published_sampled: number } | null>("review/heldout_score.json", null);
 const states = Object.entries(STATES).sort((a, b) => a[1].localeCompare(b[1]));
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" data-updated={stamp?.iso}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,28 +43,67 @@ const states = Object.entries(STATES).sort((a, b) => a[1].localeCompare(b[1]));
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="wrap header-row">
-        <a class="brand" href={url("/")}>AI Policy Tracker</a>
-        <nav aria-label="Sections">
-          {nav.map(([href, label]) => <a href={url(href)} class={path.startsWith(url(href)) ? "active" : ""} aria-current={path.startsWith(url(href)) ? "page" : undefined}>{label}</a>)}
-        </nav>
-        <a class="search-btn" href={url("/search")}>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
-          Search
-        </a>
+    <div class="dateline">
+      <div class="wrap dateline-row">
+        <span><span class="dl-long" data-today="long"></span><span class="dl-short" data-today="short"></span></span>
+        {stamp && <span><span class="dl-full">Updated {stamp.time} ET, {stamp.day}, from official records of Congress and 50 legislatures</span><span class="dl-rel" data-rel>Updated {stamp.day}</span></span>}
+      </div>
+    </div>
+    <header class="masthead">
+      <div class="wrap mast-row">
+        <a class="wordmark" href={url("/")}>AI Policy Tracker</a>
+        <div class="mast-tools">
+          <nav aria-label="Sections" class="mast-nav">
+            {nav.map(([href, label]) => <a href={url(href)} class={path.startsWith(url(href)) ? "active" : ""} aria-current={path.startsWith(url(href)) ? "page" : undefined}>{label}</a>)}
+          </nav>
+          <a class="search-btn" href={url("/search")}><Fragment set:html={SEARCH} />Search</a>
+          <a class="icon-btn phone-only" href={url("/search")} aria-label="Search"><Fragment set:html={SEARCH} /></a>
+          <details class="menu phone-only">
+            <summary aria-label="Menu"><Fragment set:html={MENU} /></summary>
+            <nav aria-label="Sections" class="menu-panel">
+              {nav.map(([href, label]) => <a href={url(href)} aria-current={path.startsWith(url(href)) ? "page" : undefined}>{label}</a>)}
+            </nav>
+          </details>
+        </div>
       </div>
     </header>
     {latest.length > 0 && (
-      <div class="ticker" aria-label="Latest changes">
-        <div class="wrap ticker-row">
-          <span class="ticker-label">Latest</span>
-          {latest.map((c) => (
-            <a href={url(`/bills/${c.bill.id}/`)}><b>{billRef(c.bill)}</b> <span class={tone(c.stage)}>{c.stage === "enacted" ? "signed ✓" : c.stage === "vetoed" ? "vetoed" : c.stage === "passed_both" ? "passed the legislature" : "passed a chamber"}</span> · {plainName(c.bill).length > 48 ? plainName(c.bill).slice(0, 46).replace(/\s+\S*$/, "") + "…" : plainName(c.bill)}</a>
-          ))}
+      <section class="latest" aria-label="Latest changes">
+        <div class="wrap latest-row">
+          <span class="latest-label">Latest</span>
+          <div class="latest-items">
+            {latest.map((it) => (
+              <a class={`lt-item tone-${it.tone}`} href={url(`/bills/${it.bill.id}/`)} title={`${it.words}: ${plainName(it.bill)}`}>
+                <span class="lt-date">{apDate(it.date, false)}</span>
+                <span class="lt-ref"><span class="lt-long">{placeName(it.bill)}</span><span class="lt-short">{placeCode(it.bill)}</span> {fmtId(it.bill)}</span>
+                <span class="lt-what"><b>{it.words}:</b> {plainName(it.bill)}</span>
+              </a>
+            ))}
+          </div>
+          <a class="latest-all" href={url("/latest/")}>{allMoves}</a>
+        </div>
+      </section>
+    )}
+    <div class="minibar" inert>
+      <div class="wrap minibar-row">
+        <div class="mini-left">
+          <a class="wordmark" href={url("/")}>AI Policy Tracker</a>
+          {stamp && <span class="mini-stamp" data-rel>Updated {stamp.day}</span>}
+        </div>
+        <div class="mast-tools">
+          <nav aria-label="Sections" class="mast-nav">
+            {nav.map(([href, label]) => <a href={url(href)} class={path.startsWith(url(href)) ? "active" : ""} aria-current={path.startsWith(url(href)) ? "page" : undefined}>{label}</a>)}
+          </nav>
+          <a class="icon-btn" href={url("/search")} aria-label="Search"><Fragment set:html={SEARCH} /></a>
+          <details class="menu phone-only">
+            <summary aria-label="Menu"><Fragment set:html={MENU} /></summary>
+            <nav aria-label="Sections" class="menu-panel">
+              {nav.map(([href, label]) => <a href={url(href)} aria-current={path.startsWith(url(href)) ? "page" : undefined}>{label}</a>)}
+            </nav>
+          </details>
         </div>
       </div>
-    )}
+    </div>
     <main id="main" class={bleed ? "bleed" : "wrap"} data-pagefind-body>
       <slot />
     </main>
@@ -73,5 +122,44 @@ const states = Object.entries(STATES).sort((a, b) => a[1].localeCompare(b[1]));
         </div>
       </div>
     </footer>
+    <script>
+      // Today's date in the dateline, a plain "Updated last night" where space is short,
+      // the one-row bar once the masthead scrolls away, and closing the phone menu.
+      const AP = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
+      const DAY = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+      const now = new Date();
+      for (const el of document.querySelectorAll<HTMLElement>("[data-today]")) {
+        el.textContent = el.dataset.today === "short"
+          ? `${DAY[now.getDay()].slice(0, 3)}., ${AP[now.getMonth()]} ${now.getDate()}`
+          : `${DAY[now.getDay()]}, ${AP[now.getMonth()]} ${now.getDate()}, ${now.getFullYear()}`;
+      }
+      const iso = document.documentElement.dataset.updated;
+      if (iso) {
+        const g = new Date(iso);
+        const dayKey = (d: Date) => `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`;
+        const yest = new Date(now); yest.setDate(now.getDate() - 1);
+        const h = g.getHours() % 12 || 12, m = g.getMinutes();
+        const time = `${h}${m ? ":" + String(m).padStart(2, "0") : ""} ${g.getHours() < 12 ? "a.m." : "p.m."}`;
+        const rel = dayKey(g) === dayKey(now) ? `Updated today at ${time}`
+          : dayKey(g) === dayKey(yest) ? (g.getHours() >= 18 ? "Updated last night" : "Updated yesterday")
+          : null;
+        if (rel) for (const el of document.querySelectorAll("[data-rel]")) el.textContent = rel;
+      }
+      const head = document.querySelector(".masthead");
+      const bar = document.querySelector<HTMLElement>(".minibar");
+      if (head && bar && "IntersectionObserver" in window) {
+        new IntersectionObserver(([e]) => {
+          const show = !e.isIntersecting && e.boundingClientRect.top < 0;
+          bar.classList.toggle("show", show);
+          bar.inert = !show;
+          if (!show) bar.querySelector("details")?.removeAttribute("open");
+        }).observe(head);
+      }
+      const closeMenus = (except?: Node | null) => {
+        for (const d of document.querySelectorAll("details.menu[open]")) if (!except || !d.contains(except)) d.removeAttribute("open");
+      };
+      document.addEventListener("click", (ev) => closeMenus(ev.target as Node));
+      document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") closeMenus(); });
+    </script>
   </body>
 </html>

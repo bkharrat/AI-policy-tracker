@@ -1,0 +1,46 @@
+---
+// Every move forward in the last 30 days, grouped by day. The "Latest" strip in the header links here.
+import Layout from "../components/Layout.astro";
+import { url, recentChanges, apDate, plainName, fmtId, placeName, moveWords, prefiledBills, fmtNum, plural } from "../lib/data";
+
+const moves = recentChanges(30);
+const days = [...moves.reduce((m, c) => m.set(c.date, [...(m.get(c.date) ?? []), c]), new Map<string, typeof moves>())];
+const pre = prefiledBills();
+const tone = (stage: string) => (stage === "enacted" ? "stage-enacted" : stage === "vetoed" ? "stage-vetoed" : "meta");
+---
+<Layout title="Latest changes" description="Every AI bill that moved forward in Congress or a state legislature in the last 30 days, newest first.">
+  <header class="page-head">
+    <p class="kicker">Latest changes</p>
+    <h1>{moves.length ? `${plural(moves.length, "AI bill")} moved forward in the last 30 days.` : "No AI bills moved forward in the last 30 days."}</h1>
+    <p class="lede">Bills that passed a chamber or a legislature, were signed or were vetoed, newest first. The 30 days count back from the latest action in the official records.</p>
+  </header>
+
+  {days.map(([day, list]) => (
+    <section class="latest-day" aria-labelledby={`d-${day}`}>
+      <h2 class="kicker" id={`d-${day}`}>{apDate(day)}</h2>
+      <ol class="changes">
+        {list.map((c) => (
+          <li>
+            <span class={tone(c.stage)}>{moveWords(c.bill, c.stage)}</span>
+            <span><a href={url(`/bills/${c.bill.id}/`)}>{plainName(c.bill)}</a> <span class="meta">· {placeName(c.bill)} {fmtId(c.bill)}</span></span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+
+  {pre.length > 0 && (
+    <section class="latest-day" aria-labelledby="prefiled">
+      <h2 id="prefiled">Pre-filed for 2027</h2>
+      <p class="section-note" style="margin-top:8px">Lawmakers have already filed {fmtNum(pre.length)} AI bills for sessions that start in 2027. The newest:</p>
+      <ol class="changes">
+        {pre.slice(0, 12).map((b) => (
+          <li>
+            <time datetime={b.dates.introduced}>{apDate(b.dates.introduced, false)}</time>
+            <span><a href={url(`/bills/${b.id}/`)}>{plainName(b)}</a> <span class="meta">· {placeName(b)} {fmtId(b)}</span></span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )}
+</Layout>
