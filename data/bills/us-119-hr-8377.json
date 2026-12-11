@@ -88,10 +88,23 @@
  "signals": {
   "days_since_action": 234,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "registrant": "AMERICA'S HEALTH INSURANCE PLANS, INC. (AHIP)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ed91bb74-25b1-404e-a4ac-a9b346523193/print/"
+  },
+  {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "registrant": "AMERICA'S HEALTH INSURANCE PLANS, INC. (AHIP)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/15c2ccfe-8aee-48d8-a7de-a06628474bbe/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/8377/text",

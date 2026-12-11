@@ -52,10 +52,17 @@
  "signals": {
   "days_since_action": 85,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.153
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "VANTEO FKA BDV SOLUTIONS LLC",
+   "registrant": "VANTEO FKA BDV SOLUTIONS LCC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d68de131-2e79-409f-a009-7c6dd1958cf0/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/10460/text",

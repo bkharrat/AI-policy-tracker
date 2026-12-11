@@ -96,10 +96,263 @@
  "signals": {
   "days_since_action": 385,
   "bipartisan_share": 0.375,
-  "lobbying_filings": 0,
+  "lobbying_filings": 42,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AIQ SOLUTIONS",
+   "registrant": "GALILEO CONSULTING GROUP, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1ee84278-9c4f-4362-8665-eedea5d309c1/print/"
+  },
+  {
+   "client": "DIRECT SUPPLY, INC.",
+   "registrant": "DIRECT SUPPLY, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f0f8d1c5-0211-4da9-a92d-43edb089986d/print/"
+  },
+  {
+   "client": "GE HEALTHCARE TECHNOLOGIES INC.",
+   "registrant": "GE HEALTHCARE TECHNOLOGIES INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/bbafe68f-ec03-4d1b-8136-f263de1475db/print/"
+  },
+  {
+   "client": "HEARTFLOW, INC.",
+   "registrant": "HEARTFLOW, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/81434cd5-61e0-44b3-98ce-f1a861a54e26/print/"
+  },
+  {
+   "client": "JOHNSON & JOHNSON SERVICES INC",
+   "registrant": "JOHNSON & JOHNSON SERVICES, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4612a5cf-75e2-4b51-8827-540cc0bafdb5/print/"
+  },
+  {
+   "client": "MEDTRONIC INC",
+   "registrant": "MEDTRONIC, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/dba17d5d-3a11-4616-841b-3b02109e0c5a/print/"
+  },
+  {
+   "client": "PHILIPS HOLDING USA INC.",
+   "registrant": "PHILIPS HOLDING USA, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f501e5d9-f740-4dd4-aba8-cd5812f6df09/print/"
+  },
+  {
+   "client": "SIEMENS HEALTHINEERS",
+   "registrant": "FARRAGUT PARTNERS LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2a49ad8f-3fce-4caa-8067-b38f415f9b28/print/"
+  },
+  {
+   "client": "SIEMENS HEALTHINEERS",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b4cc4686-4b3f-49d6-a6f1-87f15d6041f4/print/"
+  },
+  {
+   "client": "SIEMENS HEALTHINEERS (FKA VARIAN MEDICAL SYSTEMS, INC.)",
+   "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/667fe174-f9f2-4429-8886-f44238773e85/print/"
+  },
+  {
+   "client": "SIEMENS MEDICAL SOLUTIONS USA, INC",
+   "registrant": "SIEMENS MEDICAL SOLUTIONS USA, INC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/cc13e5b6-b8c1-4187-a830-d1977f4fde8e/print/"
+  },
+  {
+   "client": "SIEMENS MEDICAL SOLUTIONS USA, INC.",
+   "registrant": "AVENUE SOLUTIONS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/e3745570-b19b-4442-bcb5-ca348f2c70be/print/"
+  },
+  {
+   "client": "AIQ SOLUTIONS",
+   "registrant": "GALILEO CONSULTING GROUP, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/75ec09f9-ec5b-4eed-b6e5-f1a68867f74a/print/"
+  },
+  {
+   "client": "DIRECT SUPPLY, INC.",
+   "registrant": "DIRECT SUPPLY, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/0718f561-f90e-463b-8f57-a3270e37d11c/print/"
+  },
+  {
+   "client": "GE HEALTHCARE TECHNOLOGIES INC.",
+   "registrant": "GE HEALTHCARE TECHNOLOGIES INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/1d58903f-7db0-4fc0-bd05-60b0390d31c5/print/"
+  },
+  {
+   "client": "HEARTFLOW, INC.",
+   "registrant": "HEARTFLOW, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/773afc75-4e49-4157-ae05-327df654df7d/print/"
+  },
+  {
+   "client": "JOHNSON & JOHNSON SERVICES INC",
+   "registrant": "JOHNSON & JOHNSON SERVICES, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/31a9f398-c7a7-43ef-a970-78313480cf30/print/"
+  },
+  {
+   "client": "MEDTRONIC INC",
+   "registrant": "MEDTRONIC, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4d0a910e-1c66-49ea-85fa-664653e5347c/print/"
+  },
+  {
+   "client": "PHILIPS HOLDING USA INC.",
+   "registrant": "PHILIPS HOLDING USA, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/1f83cd21-b004-44fa-b4fb-14775e4033d5/print/"
+  },
+  {
+   "client": "SIEMENS HEALTHINEERS",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b6dd3acc-0866-4e17-9789-380a4e31f3a4/print/"
+  },
+  {
+   "client": "SIEMENS HEALTHINEERS",
+   "registrant": "FARRAGUT PARTNERS LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/bb92a884-e73b-4cd4-b2c2-bcc873e713bb/print/"
+  },
+  {
+   "client": "SIEMENS HEALTHINEERS (FKA VARIAN MEDICAL SYSTEMS, INC.)",
+   "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/6d6019b3-780f-4fa3-9dc7-11386a5597c4/print/"
+  },
+  {
+   "client": "SIEMENS MEDICAL SOLUTIONS USA, INC",
+   "registrant": "SIEMENS MEDICAL SOLUTIONS USA, INC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/799e5a99-25ab-4e63-ab62-1b4c5261b642/print/"
+  },
+  {
+   "client": "SIEMENS MEDICAL SOLUTIONS USA, INC.",
+   "registrant": "AVENUE SOLUTIONS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/08f8d541-c05d-4585-a36c-494d3a40272e/print/"
+  },
+  {
+   "client": "AIQ SOLUTIONS",
+   "registrant": "GALILEO CONSULTING GROUP, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/9a156a3d-22b1-4a59-bc60-8602a867b764/print/"
+  },
+  {
+   "client": "DIRECT SUPPLY, INC.",
+   "registrant": "DIRECT SUPPLY, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/41260bb9-bb92-4d80-b2d0-5a09e78b4a54/print/"
+  },
+  {
+   "client": "GE HEALTHCARE TECHNOLOGIES INC.",
+   "registrant": "GE HEALTHCARE TECHNOLOGIES INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/74c0e2cd-33cc-467f-966b-9cd86efcc56f/print/"
+  },
+  {
+   "client": "JOHNSON & JOHNSON SERVICES INC",
+   "registrant": "JOHNSON & JOHNSON SERVICES, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/e3beff28-2272-4f88-b28c-e7fa63e13ebd/print/"
+  },
+  {
+   "client": "MEDTRONIC INC",
+   "registrant": "MEDTRONIC, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/0601a2ee-d017-40f7-b169-bb31c5b9ff99/print/"
+  },
+  {
+   "client": "PHILIPS HOLDING USA INC.",
+   "registrant": "PHILIPS HOLDING USA, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/a4c934b8-3b82-4cdf-9371-f53a3b9b6197/print/"
+  },
+  {
+   "client": "SIEMENS HEALTHINEERS",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/8f3fda53-7907-4b1f-84ad-1743b9382d2f/print/"
+  },
+  {
+   "client": "SIEMENS HEALTHINEERS (FKA VARIAN MEDICAL SYSTEMS, INC.)",
+   "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/bec78738-c92c-4245-b39f-174297dc856c/print/"
+  },
+  {
+   "client": "SIEMENS MEDICAL SOLUTIONS USA, INC",
+   "registrant": "SIEMENS MEDICAL SOLUTIONS USA, INC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/12e75bdc-39a5-417e-8549-cb7b712f69ae/print/"
+  },
+  {
+   "client": "SIEMENS MEDICAL SOLUTIONS USA, INC.",
+   "registrant": "AVENUE SOLUTIONS",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/516ea585-9ee3-4232-9e92-d793c02df6e6/print/"
+  },
+  {
+   "client": "AIQ SOLUTIONS",
+   "registrant": "GALILEO CONSULTING GROUP, INC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/38b6b302-c403-423a-9667-c279f2a8fa0d/print/"
+  },
+  {
+   "client": "GE HEALTHCARE TECHNOLOGIES INC.",
+   "registrant": "GE HEALTHCARE TECHNOLOGIES INC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/cceb7aad-015b-4daf-9efe-f51c18522f0b/print/"
+  },
+  {
+   "client": "MEDTRONIC INC",
+   "registrant": "MEDTRONIC, INC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/a3567a28-2bff-462c-8966-37b02a5386fe/print/"
+  },
+  {
+   "client": "PHILIPS HOLDING USA INC.",
+   "registrant": "PHILIPS HOLDING USA, INC.",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/311bff83-4ba0-4500-a032-a1049428e6f1/print/"
+  },
+  {
+   "client": "SIEMENS HEALTHINEERS",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/dcc804fd-21e5-4c78-8a31-53bdea76959f/print/"
+  },
+  {
+   "client": "SIEMENS HEALTHINEERS (FKA VARIAN MEDICAL SYSTEMS, INC.)",
+   "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/c263b52f-db9e-4bd3-abca-bc10e94bf4be/print/"
+  },
+  {
+   "client": "SIEMENS MEDICAL SOLUTIONS USA, INC",
+   "registrant": "SIEMENS MEDICAL SOLUTIONS USA, INC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/f608ed86-9791-4f6f-8fbe-66dc97d2ce9f/print/"
+  },
+  {
+   "client": "SIEMENS MEDICAL SOLUTIONS USA, INC.",
+   "registrant": "AVENUE SOLUTIONS",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/665beb81-4589-41d5-bc7f-543379398580/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/6197/text",

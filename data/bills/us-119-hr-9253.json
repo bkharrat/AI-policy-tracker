@@ -112,10 +112,35 @@
  "signals": {
   "days_since_action": 183,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 4,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN ASSOCIATION OF INDEPENDENT MUSIC",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b8131c77-bcc2-4cfa-a698-7d4758de9cf7/print/"
+  },
+  {
+   "client": "RECORDING ACADEMY",
+   "registrant": "RECORDING ACADEMY (FKA NATIONAL ACADEMY OF RECORDING ARTS AND SCIENCES)",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/26fd2ba2-88b1-4e98-974b-e43b3d1195be/print/"
+  },
+  {
+   "client": "AMERICAN ASSOCIATION OF INDEPENDENT MUSIC",
+   "registrant": "NVG, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b71d4bd3-832a-4063-ac07-470c05d3c2c7/print/"
+  },
+  {
+   "client": "RECORDING ACADEMY",
+   "registrant": "RECORDING ACADEMY (FKA NATIONAL ACADEMY OF RECORDING ARTS AND SCIENCES)",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/29ac5d79-c0c4-4da4-aea2-7a11526e7500/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9253/text",

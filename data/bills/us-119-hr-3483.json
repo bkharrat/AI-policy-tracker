@@ -58,10 +58,17 @@
  "signals": {
   "days_since_action": 415,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN HOSPITAL ASSOCIATION",
+   "registrant": "AMERICAN HOSPITAL ASSOCIATION",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/365bb0c0-f25c-4cdb-aea1-c8acf74e4f4c/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/3483/text",

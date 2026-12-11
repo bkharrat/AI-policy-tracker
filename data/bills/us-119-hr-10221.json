@@ -100,10 +100,23 @@
  "signals": {
   "days_since_action": 99,
   "bipartisan_share": 0.111,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.145
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "DUE PROCESS INSTITUTE",
+   "registrant": "DUE PROCESS INSTITUTE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b8586484-1c50-4c13-8c1c-59f8bdb1f877/print/"
+  },
+  {
+   "client": "PEACE OFFICERS RESEARCH ASSOCIATION OF CALIFORNIA",
+   "registrant": "STEPTOE LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7270f2a4-a6bc-4da0-99b0-6e2a9b6c90d5/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/10221/text",

@@ -60,10 +60,17 @@
  "signals": {
   "days_since_action": 71,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.161
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "DEFENDERS OF WILDLIFE",
+   "registrant": "DEFENDERS OF WILDLIFE",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/19a676e8-7a29-4301-8bb0-c7328f620f46/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5604/text",

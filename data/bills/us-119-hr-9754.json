@@ -54,10 +54,17 @@
  "signals": {
   "days_since_action": 147,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.118
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
+   "registrant": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/c70bdacd-22f2-4b52-a008-662b5485e0ba/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9754/text",

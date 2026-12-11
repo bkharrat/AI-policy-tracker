@@ -60,10 +60,23 @@
  "signals": {
   "days_since_action": 135,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.125
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMERICAN TRUCKING ASSOCIATIONS",
+   "registrant": "AMERICAN TRUCKING ASSOCIATIONS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/90e7648e-de26-4d62-ac2d-9a68d34ffe5a/print/"
+  },
+  {
+   "client": "COX ENTERPRISES INC.",
+   "registrant": "COX ENTERPRISES INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/03f4e501-0afb-42fd-ab15-032a7711c0ef/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5150/text",

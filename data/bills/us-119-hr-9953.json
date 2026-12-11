@@ -54,10 +54,17 @@
  "signals": {
   "days_since_action": 136,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 1,
   "momentum": 0.124
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "OCEAN CONSERVANCY",
+   "registrant": "OCEAN CONSERVANCY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/a0f0f335-54e7-41dc-85b2-090332cc3f20/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9953/text",

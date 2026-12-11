@@ -58,10 +58,35 @@
  "signals": {
   "days_since_action": 568,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 4,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "PUBLIC CITIZEN",
+   "registrant": "PUBLIC CITIZEN",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/33abe508-df00-4fe7-a8b4-fa62c8630dba/print/"
+  },
+  {
+   "client": "PUBLIC CITIZEN",
+   "registrant": "PUBLIC CITIZEN",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/de758689-5689-4c51-9727-a4c4429ba6b6/print/"
+  },
+  {
+   "client": "HERITAGE ACTION FOR AMERICA",
+   "registrant": "HERITAGE ACTION FOR AMERICA",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/e398d832-0d14-4abe-a3bd-a6c1a5775cac/print/"
+  },
+  {
+   "client": "PUBLIC CITIZEN",
+   "registrant": "PUBLIC CITIZEN",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/108928eb-2a17-4a96-b17b-dd43d0068ee1/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/67/text",

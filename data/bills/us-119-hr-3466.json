@@ -52,10 +52,47 @@
  "signals": {
   "days_since_action": 555,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 6,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "VANTEO FKA BDV SOLUTIONS LLC",
+   "registrant": "VANTEO FKA BDV SOLUTIONS LCC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d68de131-2e79-409f-a009-7c6dd1958cf0/print/"
+  },
+  {
+   "client": "VANTEO FKA BDV SOLUTIONS LLC",
+   "registrant": "VANTEO FKA BDV SOLUTIONS LCC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b27edef0-3a19-4371-9367-a48f8a754eeb/print/"
+  },
+  {
+   "client": "VANTEO FKA BDV SOLUTIONS LLC",
+   "registrant": "VANTEO FKA BDV SOLUTIONS LCC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/257ecd31-6450-46f9-91d9-af7489b4620d/print/"
+  },
+  {
+   "client": "VANTEO FKA BDV SOLUTIONS LLC",
+   "registrant": "VANTEO FKA BDV SOLUTIONS LCC",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/8725dff3-1329-413d-aed3-3ae923915ac5/print/"
+  },
+  {
+   "client": "VANTEO FKA BDV SOLUTIONS LLC",
+   "registrant": "VANTEO FKA BDV SOLUTIONS LCC",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/c7ce9e97-7648-411b-a5c9-539e32765409/print/"
+  },
+  {
+   "client": "VANTEO FKA BDV SOLUTIONS LLC",
+   "registrant": "VANTEO FKA BDV SOLUTIONS LCC",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/c2babccd-c54f-4fa4-80cb-d4f4966ac0e2/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/3466/text",

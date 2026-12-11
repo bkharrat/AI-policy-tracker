@@ -88,16 +88,227 @@
    "party": "D",
    "role": "cosponsor",
    "district": "DE"
+  },
+  {
+   "name": "Sen. Kim, Andy [D-NJ]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "NJ"
   }
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 358,
-  "bipartisan_share": 0.5,
-  "lobbying_filings": 0,
+  "days_since_action": 359,
+  "bipartisan_share": 0.444,
+  "lobbying_filings": 34,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "AMAZON.COM SERVICES LLC",
+   "registrant": "AMAZON.COM SERVICES LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f57759bc-7305-428e-83b4-7c4ce6195bbf/print/"
+  },
+  {
+   "client": "BROADCOM INC",
+   "registrant": "BROADCOM INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/807765b1-87d1-44e6-a58b-86938dd1116b/print/"
+  },
+  {
+   "client": "COREWEAVE, INC.",
+   "registrant": "COREWEAVE, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0767e535-382d-47c5-a623-f8dffa542c4f/print/"
+  },
+  {
+   "client": "DATA CENTER COALITION",
+   "registrant": "DATA CENTER COALITION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/21093093-9224-4216-bf31-d94ebc630fef/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/51b9daea-c905-4765-80af-535f7f41d935/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/412a1026-23d7-4a50-8abe-71de4595666c/print/"
+  },
+  {
+   "client": "MEDTRONIC INC",
+   "registrant": "MEDTRONIC, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/dba17d5d-3a11-4616-841b-3b02109e0c5a/print/"
+  },
+  {
+   "client": "NVIDIA CORPORATION",
+   "registrant": "NVIDIA CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/017c32c9-d63b-43f1-bf16-8e1e70da4b7d/print/"
+  },
+  {
+   "client": "ORACLE AMERICA, INC.",
+   "registrant": "SIGHTLINE ADVOCACY, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/bd3349ec-def3-4bcd-a02f-12a0f09b2246/print/"
+  },
+  {
+   "client": "ORACLE CORPORATION",
+   "registrant": "THE NICKLES GROUP, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/3ae64ce7-bac5-4c3a-9edd-7d3cb0a63064/print/"
+  },
+  {
+   "client": "ORACLE CORPORATION",
+   "registrant": "ORACLE CORPORATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/a2ea0747-61b3-4459-94aa-4c80380c8dcc/print/"
+  },
+  {
+   "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
+   "registrant": "SIIA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/"
+  },
+  {
+   "client": "THE AI POLICY NETWORK INC.",
+   "registrant": "THE AI POLICY NETWORK INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/"
+  },
+  {
+   "client": "BROADCOM INC",
+   "registrant": "BROADCOM INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/362cc44f-d745-44f8-84a2-59dcfdc7eda2/print/"
+  },
+  {
+   "client": "COREWEAVE, INC.",
+   "registrant": "COREWEAVE, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/a49a90d4-1d3d-496e-ae90-1b8133457fbe/print/"
+  },
+  {
+   "client": "DATA CENTER COALITION",
+   "registrant": "DATA CENTER COALITION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/ec6676bf-82c1-45b0-ac47-c62601d87161/print/"
+  },
+  {
+   "client": "FDD ACTION",
+   "registrant": "FDD ACTION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/7f892462-d586-4f79-a9fa-8025deea583d/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b876a416-206e-4a6e-a122-f6af0b55269b/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "SIGHTLINE ADVOCACY, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/cbb00e7c-dfc4-4252-90c8-8f21237c840c/print/"
+  },
+  {
+   "client": "MEDTRONIC INC",
+   "registrant": "MEDTRONIC, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4d0a910e-1c66-49ea-85fa-664653e5347c/print/"
+  },
+  {
+   "client": "NVIDIA CORPORATION",
+   "registrant": "NVIDIA CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/4caec807-4163-44a7-9fbb-2001daedab24/print/"
+  },
+  {
+   "client": "NVIDIA CORPORATION",
+   "registrant": "THE NICKLES GROUP, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/6228b1d5-726a-466e-bc48-266a7f678bf8/print/"
+  },
+  {
+   "client": "ORACLE AMERICA, INC.",
+   "registrant": "SIGHTLINE ADVOCACY, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9c65762b-a6b4-42bf-8ee1-5d80aa273dd7/print/"
+  },
+  {
+   "client": "ORACLE CORPORATION",
+   "registrant": "THE NICKLES GROUP, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/297948df-952f-4172-b645-264b5fb3defd/print/"
+  },
+  {
+   "client": "ORACLE CORPORATION",
+   "registrant": "ORACLE CORPORATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/2ae5a225-62f5-4d47-98c2-df701b39737b/print/"
+  },
+  {
+   "client": "THE AI POLICY NETWORK INC.",
+   "registrant": "THE AI POLICY NETWORK INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/706c7878-74ba-415d-8e05-9b2dcf2668e7/print/"
+  },
+  {
+   "client": "BROADCOM INC",
+   "registrant": "BROADCOM INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/de29d89e-fd07-4bee-9a26-86da847d815d/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "SIGHTLINE ADVOCACY, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/363d643e-5ead-473a-810a-9e68bf7d1dac/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/a88ee5e2-2177-4f06-9bac-ead54bf369e2/print/"
+  },
+  {
+   "client": "NVIDIA CORPORATION",
+   "registrant": "THE NICKLES GROUP, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/00bbd66f-2f3d-4533-a94f-558565e73cea/print/"
+  },
+  {
+   "client": "NVIDIA CORPORATION",
+   "registrant": "NVIDIA CORPORATION",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/e3bcdce8-77ad-4bfc-8d23-d52f9603efb3/print/"
+  },
+  {
+   "client": "ORACLE AMERICA, INC.",
+   "registrant": "SIGHTLINE ADVOCACY, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/d3107d1c-af26-4145-b75c-533d755d88b1/print/"
+  },
+  {
+   "client": "SAP AMERICA, INC.",
+   "registrant": "SAP AMERICA, INC.",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/06a553fe-e13b-4c94-8ee0-dd9ecb187c15/print/"
+  },
+  {
+   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/0d88ed5e-2dee-4840-965d-ed17b4cda6d1/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3519/text",
@@ -107,8 +318,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3519",
-   "retrieved_at": "2026-12-10T06:35:34Z"
+   "retrieved_at": "2026-12-11T01:59:10Z"
   }
  ],
- "updated_at": "2026-12-10T06:35:34Z"
+ "updated_at": "2026-12-11T01:59:10Z"
 }

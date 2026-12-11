@@ -58,10 +58,41 @@
  "signals": {
   "days_since_action": 274,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 5,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "MILLE LACS BAND OF OJIBWE INDIANS",
+   "registrant": "HOLLAND & KNIGHT LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/6cbd0dc5-aaf9-4592-bcb3-c7be6deed195/print/"
+  },
+  {
+   "client": "PUBLIC CITIZEN",
+   "registrant": "PUBLIC CITIZEN",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/91c287f7-3d36-4a4b-b125-6f2f782cec4f/print/"
+  },
+  {
+   "client": "ST REGIS MOHAWK TRIBE",
+   "registrant": "HOLLAND & KNIGHT LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4e8e5a25-f107-43ef-9428-20669875cd0e/print/"
+  },
+  {
+   "client": "MILLE LACS BAND OF OJIBWE INDIANS",
+   "registrant": "HOLLAND & KNIGHT LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/40ae173c-678e-498b-9cb9-599f4b8ec676/print/"
+  },
+  {
+   "client": "ST REGIS MOHAWK TRIBE",
+   "registrant": "HOLLAND & KNIGHT LLP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/bcbaf256-42c3-48da-a1a0-4a6580e882bf/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4060/text",

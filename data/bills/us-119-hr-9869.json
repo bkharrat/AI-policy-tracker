@@ -60,10 +60,23 @@
  "signals": {
   "days_since_action": 141,
   "bipartisan_share": 0.0,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.122
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "NATIONAL TREASURY EMPLOYEES UNION",
+   "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1ab054cb-b2d5-4ddd-b677-5d926e6b99fc/print/"
+  },
+  {
+   "client": "WORKERS INJURY LAW & ADVOCACY GROUP",
+   "registrant": "CUNEO GILBERT & LADUCA",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/04fcd540-b41d-4f97-936d-9be44fee5bdf/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/9869/text",

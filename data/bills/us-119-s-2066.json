@@ -70,10 +70,23 @@
  "signals": {
   "days_since_action": 546,
   "bipartisan_share": 0.25,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.1
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/a58f8386-f1d3-41d6-9289-d7d75edb92e6/print/"
+  },
+  {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2025 Q2",
+   "url": "https://lda.gov/filings/public/filing/eeafab51-76a5-4161-84ca-a1d9a4b03505/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2066/text",
