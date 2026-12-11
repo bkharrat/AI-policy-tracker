@@ -2,14 +2,14 @@
 
 An open-source tracker of where US AI regulation stands, in Congress and all 50 states. It runs itself: a nightly job pulls official records, decides which policies are about AI using fixed, published rules, and rebuilds the site. Nothing is written by hand and nothing costs money to run.
 
-Live at **https://bkharrat.github.io/AI-policy-tracker/**. The Method page there explains how bills are found and sorted, and reports how accurate the tracker measured on its last checks.
+Live at **https://trackaipolicy.com**. The Method page there explains how bills are found and sorted, and reports how accurate the tracker measured on its last checks.
 
 ## Hosting
 
 The site is static. Two copies are built from `main`:
 
-- Cloudflare (Workers static assets, free plan): `wrangler.jsonc` points at `site/dist`. Cloudflare's Git integration (Workers Builds) runs `cd site && npm ci && npm run build`, then `npx wrangler deploy`, on every push to `main`, including the nightly data commits. Set `SITE_URL` in the build variables to the public address so pages carry a canonical link. `site/public/_headers` sets caching and security headers. The free plan allows 20,000 files; the build prints the count and fails above the limit.
-- GitHub Pages: `.github/workflows/deploy.yml`, served under `/AI-policy-tracker/`, kept running until the Cloudflare address is the public one.
+- Cloudflare (Workers static assets, free plan): `wrangler.jsonc` points at `site/dist`. Cloudflare's Git integration (Workers Builds) runs `cd site && npm ci && npm run build`, then `npx wrangler deploy`, on every push to `main`, including the nightly data commits. Pages carry canonical links to https://trackaipolicy.com. `site/public/_headers` sets caching and security headers. The free plan allows 20,000 files; the build prints the count and fails above the limit.
+- GitHub Pages: `.github/workflows/deploy.yml` now publishes only `moved/`, a page that sends every old `bkharrat.github.io/AI-policy-tracker/...` link to the same path on https://trackaipolicy.com.
 
 ## API budgets
 

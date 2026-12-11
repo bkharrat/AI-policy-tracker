@@ -1,11 +1,10 @@
-name: deploy
+name: github-pages-redirect
+# The site now lives on Cloudflare at https://trackaipolicy.com (see wrangler.jsonc).
+# GitHub Pages only serves a page that forwards old bkharrat.github.io/AI-policy-tracker links there.
 on:
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/deploy.yml"]
-  workflow_run:
-    workflows: ["nightly", "federal", "lobbying"]
-    types: [completed]
+    paths: ["moved/**", ".github/workflows/deploy.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,20 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: main
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: site/package-lock.json
-      - run: npm ci
-        working-directory: site
-      - run: npm run build
-        working-directory: site
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site/dist
+          path: moved
   deploy:
     needs: build
     runs-on: ubuntu-latest

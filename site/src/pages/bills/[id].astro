@@ -36,7 +36,7 @@ const decode = (s: string) => s.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").r
 const primary = bill.sponsors.filter((s) => s.role === "primary");
 const co = bill.sponsors.filter((s) => s.role === "cosponsor");
 const who = (s: { name: string; party: string | null }) => (s.party && !/\[[A-Z]+-/.test(s.name) ? `${s.name} (${s.party})` : s.name);
-const issue = `https://github.com/bkharrat/AI-policy-tracker/issues/new?title=${encodeURIComponent(`Correction: ${bill.id}`)}&body=${encodeURIComponent(`Bill: ${bill.jurisdiction.code} ${bill.identifier}\nPage: https://bkharrat.github.io/AI-policy-tracker/bills/${bill.id}/\n\nWhat's wrong:\n`)}`;
+const issue = `https://github.com/bkharrat/AI-policy-tracker/issues/new?title=${encodeURIComponent(`Correction: ${bill.id}`)}&body=${encodeURIComponent(`Bill: ${bill.jurisdiction.code} ${bill.identifier}\nPage: ${new URL(url(`/bills/${bill.id}/`), Astro.site ?? "https://trackaipolicy.com").href}\n\nWhat's wrong:\n`)}`;
 const lob = bill.lobbying ?? [];
 const lobOrgs = new Set(lob.map((l) => l.client.toUpperCase())).size;
 const lobTotal = bill.signals.lobbying_filings ?? lob.length;
