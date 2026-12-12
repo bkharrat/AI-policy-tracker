@@ -53,15 +53,27 @@
  "signals": {
   "days_since_action": 136,
   "bipartisan_share": null,
-  "lobbying_filings": 1512,
+  "lobbying_filings": 1514,
   "momentum": 0.124
  },
  "lobbying": [
+  {
+   "client": "HONEST SOLUTIONS",
+   "registrant": "CREIGHTON STRATEGIES GROUP",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/302d8920-a398-45a0-bf97-6e3cebbb476b/print/"
+  },
   {
    "client": "MENET AERO",
    "registrant": "CROSS POTOMAC CONSULTING LLC",
    "period": "2026 Q4",
    "url": "https://lda.gov/filings/public/filing/08f32d7f-8057-495b-b63d-adeafee10fb8/print/"
+  },
+  {
+   "client": "STRATEGIC TECHNOLOGY CONSULTING",
+   "registrant": "CREIGHTON STRATEGIES GROUP",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/95c16db4-8257-4d41-b280-ed4ab7e97c9c/print/"
   },
   {
    "client": "202 GROUP BLUEVOYANT",
@@ -944,18 +956,6 @@
    "registrant": "BOOZ ALLEN HAMILTON INC.",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/2745bfd1-79e1-4e27-87c9-a2a7df5a1e38/print/"
-  },
-  {
-   "client": "BOSTON SCIENTIFIC CORPORATION",
-   "registrant": "BOSTON SCIENTIFIC CORPORATION",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/d87773b1-97bc-44da-9495-6dbe4fffa7d9/print/"
-  },
-  {
-   "client": "BOSTON UNIVERSITY",
-   "registrant": "BOSTON UNIVERSITY",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/edce80b7-8135-4a3a-a9da-6522fca3ef3f/print/"
   }
  ],
  "similar_bills": [],

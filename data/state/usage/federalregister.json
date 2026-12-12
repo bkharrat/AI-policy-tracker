@@ -1,15 +1,21 @@
 {
  "api": "federalregister",
  "days": {
-  "2026-12-11": 96
+  "2026-12-11": 96,
+  "2026-12-12": 96
  },
  "limit": "no published limit",
  "months": {
-  "2026-12": 96
+  "2026-12": 192
  },
  "runs": [
   {
    "at": "2026-12-11T01:45:03Z",
+   "calls": 96,
+   "job": "nightly"
+  },
+  {
+   "at": "2026-12-12T01:43:37Z",
    "calls": 96,
    "job": "nightly"
   }
