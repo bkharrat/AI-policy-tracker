@@ -1,7 +1,7 @@
 ---
 import Layout from "../components/Layout.astro";
 import MapSection from "../components/MapSection.astro";
-import { stateBills, federalBills, actions, recentChanges, bucket, url, fmtNum, plural, TOPICS, TOPIC_GROUPS, BUCKETS, orgs, fmtMoney, isLaw,
+import { STATES, stateBills, federalBills, actions, recentChanges, bucket, url, fmtNum, plural, TOPICS, TOPIC_GROUPS, BUCKETS, orgs, fmtMoney, isLaw,
   billRef, plainName, statusWords, updatedOn, apDate, orgName, furthestStep, newsItems } from "../lib/data";
 import NewsEntry from "../components/NewsEntry.astro";
 
@@ -53,13 +53,19 @@ const lobbyTop = orgs().filter((o) => o.rank_spend > 0).slice(0, 5);
 const lobbyMax = Math.max(...lobbyTop.map((o) => o.rank_spend), 1);
 const lobbyCount = orgs().filter((o) => (o.federal?.ai_reports ?? 0) > 0 || o.state_count > 0).length;
 const updated = updatedOn();
+// Name the states with no AI law yet when there are few of them; otherwise count the ones that have one.
+const noLaw = Object.keys(STATES).filter((c) => !sb.some((b) => b.jurisdiction.code === c && bucket(b) === "enacted")).map((c) => STATES[c]).sort();
+const withoutLaw = noLaw.length === 0 ? "Every state has passed at least one."
+  : noLaw.length === 1 ? `${noLaw[0]} is the only state that hasn't passed one.`
+  : noLaw.length <= 3 ? `Only ${noLaw.slice(0, -1).join(", ")} and ${noLaw[noLaw.length - 1]} haven't passed one.`
+  : `Lawmakers in ${statesWithLaws} states have passed at least one.`;
 ---
 <Layout bleed>
   <section class="wrap hero">
     <p class="kicker">State and federal AI legislation, 2025–26</p>
     <h1>States have taken up {fmtNum(sb.length)} AI bills since January 2025. {fmtNum(laws.length)} are law.</h1>
-    <p class="dek">Lawmakers in {statesWithLaws} states have passed at least one. Congress has {fmtNum(fed.length)} AI bills this session, and {word(fedLaws)} {fedLaws === 1 ? "has" : "have"} become law. Every number here comes from official legislative records.</p>
-    {updated && <p class="updated">Updated {updated}</p>}
+    <p class="dek">{withoutLaw} In Congress, {fedLaws} of {fmtNum(fed.length)} AI bills {fedLaws === 1 ? "has" : "have"} become law.</p>
+    {updated && <p class="updated">Updated {updated} from state and federal legislative records</p>}
   </section>
 
   <section class="wrap tally" aria-labelledby="tally-title">

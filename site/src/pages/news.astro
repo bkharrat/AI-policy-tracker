@@ -23,20 +23,13 @@ const named = news().articles.filter((a) => a.bills.length).length;
     <p class="lede">Reporting from outlets across the country, newest first. We link to each article and never copy it. An article is tagged with a bill only when it names that bill and its state.</p>
   </header>
 
-  <div class="news-filters" role="group" aria-label="Filter the news">
-    <div class="seg" role="radiogroup" aria-label="Where">
-      <button type="button" role="radio" aria-checked="true" data-scope="all">All</button>
-      <button type="button" role="radio" aria-checked="false" data-scope="states">States</button>
-      <button type="button" role="radio" aria-checked="false" data-scope="federal">Congress</button>
-    </div>
-    <label class="nf-select"><span>State</span>
-      <select data-f="state"><option value="">All states</option>{states.map((s) => <option value={s}>{STATES[s] ?? s}</option>)}</select>
-    </label>
-    <label class="nf-select"><span>Topic</span>
-      <select data-f="topic"><option value="">All topics</option>{topics.map((t) => <option value={t}>{TOPICS[t].label}</option>)}</select>
-    </label>
-    <label class="nf-check"><input type="checkbox" data-f="named" /> Only articles that name a bill</label>
-  </div>
+  <p class="news-filters" role="group" aria-label="Filter the news">
+    Show
+    <span class="nf"><select data-f="named" aria-label="Which articles"><option value="">all articles</option><option value="1">only articles that name a bill</option></select></span>
+    <span class="nf"><select data-f="where" aria-label="From where"><option value="">from anywhere</option><option value="federal">about Congress</option><option value="states">from any state</option>{states.map((st) => <option value={st}>from {STATES[st] ?? st}</option>)}</select></span>
+    <span class="nf"><select data-f="topic" aria-label="On which topic"><option value="">on any topic</option>{topics.map((t) => <option value={t}>on {TOPICS[t].label.toLowerCase()}</option>)}</select></span>
+    <span class="nf-count" aria-live="polite"></span>
+  </p>
 
   <div class="news-grid">
     <div class="news-main">
@@ -73,28 +66,32 @@ const named = news().articles.filter((a) => a.bills.length).length;
   const root = document.querySelector(".news-grid");
   const filters = document.querySelector(".news-filters");
   if (root && filters) {
-    let scope = "all";
-    const sel = (f: string) => filters.querySelector<HTMLSelectElement | HTMLInputElement>(`[data-f="${f}"]`)!;
+    const val = (f: string) => filters.querySelector<HTMLSelectElement>(`[data-f="${f}"]`)!.value;
+    const count = filters.querySelector<HTMLElement>(".nf-count")!;
+    const total = root.querySelectorAll(".ni").length;
     const apply = () => {
-      const st = sel("state").value, tp = sel("topic").value, named = (sel("named") as HTMLInputElement).checked;
+      const named = val("named") === "1", where = val("where"), tp = val("topic");
       let shown = 0;
       for (const day of root.querySelectorAll<HTMLElement>(".nday")) {
         let any = false;
         for (const li of day.querySelectorAll<HTMLElement>(".ni")) {
-          const d = li.dataset;
-          const ok = (scope === "all" || (scope === "federal" ? d.federal === "1" : (d.states ?? "") !== ""))
-            && (!st || (d.states ?? "").split(" ").includes(st)) && (!tp || (d.topics ?? "").split(" ").includes(tp)) && (!named || d.named === "1");
+          const d = li.dataset, states = (d.states ?? "").split(" ").filter(Boolean);
+          const ok = (!named || d.named === "1") && (!tp || (d.topics ?? "").split(" ").includes(tp))
+            && (!where || (where === "federal" ? d.federal === "1" : where === "states" ? states.length > 0 : states.includes(where)));
           li.hidden = !ok; any ||= ok; if (ok) shown++;
         }
         day.hidden = !any;
       }
       root.querySelector<HTMLElement>(".news-empty")!.hidden = shown > 0;
+      count.textContent = shown === total ? "" : `${shown} of ${total}`;
     };
-    filters.querySelectorAll<HTMLButtonElement>("[data-scope]").forEach((b) => b.addEventListener("click", () => {
-      scope = b.dataset.scope!;
-      filters.querySelectorAll("[data-scope]").forEach((x) => x.setAttribute("aria-checked", String(x === b)));
-      apply();
-    }));
-    filters.querySelectorAll("select, input").forEach((el) => el.addEventListener("change", apply));
+    // Each menu as wide as the words it shows (browsers without CSS field-sizing size it to its longest option).
+    const fit = (el: HTMLSelectElement) => {
+      if (CSS.supports("field-sizing", "content")) return;
+      const c = document.createElement("canvas").getContext("2d")!;
+      c.font = getComputedStyle(el).font;
+      el.style.width = `${Math.ceil(c.measureText(el.selectedOptions[0]?.text ?? "").width) + 22}px`;
+    };
+    filters.querySelectorAll("select").forEach((el) => { fit(el); el.addEventListener("change", () => { fit(el); apply(); }); });
   }
 </script>
