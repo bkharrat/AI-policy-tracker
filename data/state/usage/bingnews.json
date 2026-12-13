@@ -1,0 +1,17 @@
+{
+ "api": "bingnews",
+ "days": {
+  "2026-12-13": 53
+ },
+ "limit": "no published limit (paced by the client)",
+ "months": {
+  "2026-12": 53
+ },
+ "runs": [
+  {
+   "at": "2026-12-13T09:12:27Z",
+   "calls": 53,
+   "job": "news"
+  }
+ ]
+}
