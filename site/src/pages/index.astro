@@ -2,7 +2,8 @@
 import Layout from "../components/Layout.astro";
 import MapSection from "../components/MapSection.astro";
 import { stateBills, federalBills, actions, recentChanges, bucket, url, fmtNum, plural, TOPICS, TOPIC_GROUPS, BUCKETS, orgs, fmtMoney, isLaw,
-  billRef, plainName, statusWords, updatedOn, apDate, orgName, furthestStep } from "../lib/data";
+  billRef, plainName, statusWords, updatedOn, apDate, orgName, furthestStep, newsItems } from "../lib/data";
+import NewsEntry from "../components/NewsEntry.astro";
 
 const sb = stateBills();
 const laws = sb.filter(isLaw);
@@ -27,6 +28,7 @@ const fedLaws = fed.filter(isLaw).length;
 const changes = recentChanges(30).slice(0, 8);
 const newest = changes[0]?.date ?? "";
 const isNew = (d: string) => !!newest && Date.parse(newest) - Date.parse(d) <= 7 * 864e5;
+const headlines = newsItems().slice(0, 5);
 const prefiled = sb.filter((b) => b.id.split("-")[1] === "2027").length;
 
 // Topics: state laws by topic, with every bill as the denominator.
@@ -116,6 +118,19 @@ const updated = updatedOn();
       )}
     </div>
   </section>
+
+  {headlines.length > 0 && (
+    <section class="wrap band band-rule" aria-labelledby="news-title">
+      <div class="changes-wrap">
+        <div>
+          <h2 id="news-title">In the news</h2>
+          <p class="section-note" style="margin-top:8px">Recent reporting on AI legislation. A bill is tagged only when the article names it.</p>
+          <p class="section-note"><a href={url("/news/")}>All news</a></p>
+        </div>
+        <ol class="nlist compact">{headlines.map((it) => <NewsEntry item={it} compact showDate />)}</ol>
+      </div>
+    </section>
+  )}
 
   <section class="wrap band" id="topics" aria-labelledby="topics-title">
     <h2 id="topics-title">{topicTitle}</h2>

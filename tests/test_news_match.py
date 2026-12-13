@@ -73,3 +73,18 @@ def test_date_overlap_is_uncertain():
 
 def test_out_of_window():
     assert M.match("California's SB 53 from 2019", date(2019, 5, 1)) == []
+
+
+def test_bill_name_links_without_a_number():
+    m = Matcher([bill("us-119-s-5171", "US", "S.5171", "2026-07-29", "2026-12-10", level="federal") | {"title": "Children's Artificial Intelligence Toy Safety Act of 2026"},
+                 bill("ny-2025-a-1", "NY", "A1", "2025-01-08", "2026-06-01") | {"title": 'Enacts the "options for search listing act"'}])
+    assert m.match("The Senate passed the Children\u2019s Artificial Intelligence Toy Safety Act on Thursday.", date(2026, 12, 11)) == ["us-119-s-5171"]
+    assert m.match("New York's options for search listing act", date(2026, 1, 5)) == ["ny-2025-a-1"]
+    assert m.match("An options for search listing act, says a think tank", date(2026, 1, 5)) == []  # no state near
+
+
+def test_generic_names_are_not_used():
+    from tracker.news_match import act_name
+    assert act_name("Artificial Intelligence Act") is None
+    assert act_name("Children's Artificial Intelligence Toy Safety Act of 2026") == "Children's Artificial Intelligence Toy Safety Act"
+    assert act_name("Relating to artificial intelligence") is None

@@ -419,3 +419,36 @@ export function furthestStep(b: Bill): number {
   if (seen.has("passed_one_chamber")) return 2;
   return b.cleared_committee ? 1 : 0;
 }
+
+/* ---- News (data/news.json, written nightly by tracker/news.py) ---- */
+export type NewsArticle = {
+  url: string; title: string; date: string; domain: string; outlet: string; paywall?: boolean;
+  bills: string[]; states: string[]; federal: boolean; topics: string[]; story?: string; copies?: number;
+};
+export type NewsStory = { id: string; lead: string; date: string; articles: string[]; bills: string[] };
+/** One entry in a news list: a story (several articles about one event) or a single article. */
+export type NewsItem = { date: string; lead: NewsArticle; others: NewsArticle[]; bills: string[]; states: string[]; federal: boolean; topics: string[] };
+
+let _news: { generated?: string; articles: NewsArticle[]; stories: NewsStory[] } | null = null;
+export function news() {
+  if (!_news) _news = readJSON("news.json", { articles: [] as NewsArticle[], stories: [] as NewsStory[] });
+  return _news;
+}
+export function newsItems(): NewsItem[] {
+  const { articles, stories } = news();
+  const byUrl = new Map(articles.map((a) => [a.url, a]));
+  const items: NewsItem[] = [];
+  for (const s of stories) {
+    const members = s.articles.map((u) => byUrl.get(u)).filter(Boolean) as NewsArticle[];
+    const lead = byUrl.get(s.lead) ?? members[0];
+    if (!lead) continue;
+    items.push({ date: s.date, lead, others: members.filter((a) => a !== lead), bills: s.bills,
+      states: [...new Set(members.flatMap((a) => a.states))].sort(), federal: members.some((a) => a.federal),
+      topics: [...new Set(members.flatMap((a) => a.topics))] });
+  }
+  for (const a of articles) if (!a.story) items.push({ date: a.date, lead: a, others: [], bills: a.bills, states: a.states, federal: a.federal, topics: a.topics });
+  return items.sort((x, y) => y.date.localeCompare(x.date) || y.others.length - x.others.length);
+}
+/** Articles that name this bill (the only ones a bill page shows). */
+export const newsForBill = (id: string) => news().articles.filter((a) => a.bills.includes(id)).sort((a, b) => b.date.localeCompare(a.date));
+export const billById = (id: string) => bills().find((b) => b.id === id);

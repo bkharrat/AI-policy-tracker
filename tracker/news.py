@@ -61,6 +61,9 @@ BLOCKED = {
     "newswire.com", "openpr.com", "issuewire.com", "medium.com", "substack.com", "linkedin.com",
     "msn.com", "yahoo.com", "flipboard.com", "newsbreak.com", "ground.news", "biztoc.com",
 }
+# Sites that ask readers to subscribe; their articles are marked so readers know before they click.
+PAYWALLED = {"nytimes.com", "washingtonpost.com", "wsj.com", "bloomberg.com", "bgov.com", "bloomberglaw.com",
+             "politico.com", "latimes.com", "theinformation.com", "ft.com", "law360.com", "statesman.com", "timesunion.com"}
 OUTLETS = {
     "nytimes.com": "The New York Times", "washingtonpost.com": "The Washington Post", "wsj.com": "The Wall Street Journal",
     "apnews.com": "AP", "reuters.com": "Reuters", "politico.com": "Politico", "axios.com": "Axios",
@@ -74,6 +77,8 @@ OUTLETS = {
     "timesunion.com": "Times Union", "cityandstateny.com": "City & State", "iapp.org": "IAPP",
     "transparencycoalition.ai": "Transparency Coalition", "pluribusnews.com": "Pluribus News",
     "govtech.com": "Government Technology", "fedscoop.com": "FedScoop", "nextgov.com": "Nextgov",
+    "bgov.com": "Bloomberg Government", "bloomberglaw.com": "Bloomberg Law", "ncsl.org": "NCSL",
+    "justthenews.com": "Just the News", "wamc.org": "WAMC", "wcax.com": "WCAX", "fingerlakes1.com": "FingerLakes1.com",
 }
 AI_WORDS = re.compile(r"\b(AI|A\.I\.|artificial intelligence|chatbots?|deepfakes?|algorithm(?:ic|s)?|machine learning|"
                       r"generative|facial recognition|automated decision)", re.I)
@@ -130,6 +135,15 @@ def title_key(title: str) -> str:
 def shingles(title: str) -> set[str]:
     w = title_key(title).split()
     return {" ".join(w[i:i + 2]) for i in range(len(w) - 1)} or set(w)
+
+
+STOP = {"a", "an", "the", "of", "to", "in", "on", "for", "and", "or", "with", "new", "says", "after", "over", "by", "as", "at"}
+
+
+def trigrams(title: str) -> set[str]:
+    """Three-word phrases of content words (no stop words), for spotting headlines about one event."""
+    w = [x for x in title_key(title).split() if x not in STOP]
+    return {" ".join(w[i:i + 3]) for i in range(len(w) - 2)}
 
 
 def page_text(raw: str) -> tuple[str, dict]:
@@ -344,6 +358,7 @@ def run(max_bills: int, fetch_pages: bool = True, today: date | None = None) -> 
             continue
         a = articles.get(url) or {"url": url, "title": title, "date": c["date"], "domain": dom}
         a["outlet"] = outlet_name(dom, prior.get("site"))
+        a["paywall"] = dom in PAYWALLED
         a["bills"] = sorted(set(a.get("bills", [])) | set(bill_ids))
         if url not in articles:
             added += 1
@@ -398,6 +413,7 @@ def group(arts: list[dict]) -> list[dict]:
         return i
 
     sh = [shingles(a["title"]) for a in arts]
+    tri = [trigrams(a["title"]) for a in arts]
     for i, a in enumerate(arts):
         di = date.fromisoformat(a["date"])
         for j in range(i + 1, len(arts)):
@@ -405,8 +421,13 @@ def group(arts: list[dict]) -> list[dict]:
             if (dj - di).days > 5:
                 break
             same_bill = set(a["bills"]) & set(arts[j]["bills"])
-            close = (dj - di).days <= 3 and len(sh[i] & sh[j]) / max(1, len(sh[i] | sh[j])) >= 0.5
-            if same_bill or close:
+            near = (dj - di).days <= 3
+            similar = len(sh[i] & sh[j]) / max(1, len(sh[i] | sh[j])) >= 0.5
+            # The same three-word phrase ("AI chatbot toys") in both headlines, about the same state or
+            # with no state named in one of them.
+            si, sj = set(a.get("states", [])), set(arts[j].get("states", []))
+            phrase = bool(tri[i] & tri[j]) and (si == sj or not si or not sj)
+            if same_bill or (near and (similar or phrase)):
                 parent[find(j)] = find(i)
     groups: dict[int, list[dict]] = {}
     for i, a in enumerate(arts):
@@ -415,7 +436,9 @@ def group(arts: list[dict]) -> list[dict]:
     for members in groups.values():
         if len(members) < 2:
             continue
-        lead = sorted(members, key=lambda a: (a["domain"] not in OUTLETS, a["date"]))[0]
+        story_bills = {i for a in members for i in a["bills"]}
+        # Lead with an article that names the story's bill, so the bill tag shown with it is its own.
+        lead = sorted(members, key=lambda a: (not (set(a["bills"]) & story_bills), a["domain"] not in OUTLETS, a["date"]))[0]
         sid = "s-" + re.sub(r"[^a-z0-9]+", "-", title_key(lead["title"]))[:48].strip("-") + "-" + lead["date"].replace("-", "")
         for a in members:
             a["story"] = sid

@@ -1,8 +1,9 @@
 """Find which tracked bills a news article names, and only when that is certain.
 
 An article is linked to a bill when its text has the bill's number in a form a reporter would write
-("SB 53", "S.B. 53", "Senate Bill 53", "SB53") AND the bill's place (the state's name, or Congress for a
-federal bill) within a few hundred characters of it. Numbers repeat across states and sessions, so:
+("SB 53", "S.B. 53", "Senate Bill 53", "SB53"), or the bill's own name when it has a distinctive one
+("Children's Artificial Intelligence Toy Safety Act", four words or more), AND the bill's place (the
+state's name, or Congress for a federal bill) within a few hundred characters of it. Numbers repeat across states and sessions, so:
   - a number with no place nearby is ignored ("SB 53" alone could be any of 30 states);
   - when one state reused a number in two sessions, the article's date picks the session; if the date
     fits both, the match is dropped as uncertain;
@@ -57,6 +58,7 @@ class Target:
     number: int
     start: date         # earliest date an article could be about this session's bill
     end: date           # latest
+    name: str | None = None  # the bill's own name, when distinctive
 
 
 def split_identifier(identifier: str) -> tuple[str, int] | None:
@@ -64,6 +66,23 @@ def split_identifier(identifier: str) -> tuple[str, int] | None:
     if not m:
         return None
     return m.group(1).replace(" ", ""), int(m.group(2))
+
+
+GENERIC_NAMES = re.compile(r"^(?:the )?(?:artificial intelligence|AI|technology|consumer protection|budget|appropriations?|revenue)\b.{0,12}\bact$", re.I)
+
+
+def act_name(title: str) -> str | None:
+    """A bill's own name, if its title gives a distinctive one: a quoted name ("the ... Act") or a title
+    that is itself a name ("Children's Artificial Intelligence Toy Safety Act of 2026")."""
+    t = re.sub(r"\s+", " ", title or "").strip()
+    m = re.search(r'["\u201c]([^"\u201d]{8,90}? Act)["\u201d]', t, re.I)
+    name = m.group(1) if m else None
+    if not name:
+        m = re.match(r"^((?:[A-Z][\w'\u2019.-]*|of|the|and|for|in|on|to|a)(?: (?:[A-Z][\w'\u2019.-]*|of|the|and|for|in|on|to|a))* Act)(?: of \d{4})?$", t)
+        name = m.group(1) if m else None
+    if not name or len(name.split()) < 4 or GENERIC_NAMES.match(name):
+        return None
+    return name
 
 
 def targets(bills: list[dict]) -> list[Target]:
@@ -80,7 +99,7 @@ def targets(bills: list[dict]) -> list[Target]:
         place = "US" if b["jurisdiction"]["level"] == "federal" else b["jurisdiction"]["code"]
         out.append(Target(b["id"], place, parts[0], parts[1],
                           date.fromisoformat(first[:10]) - timedelta(days=45),
-                          date.fromisoformat(last[:10]) + timedelta(days=180)))
+                          date.fromisoformat(last[:10]) + timedelta(days=180), act_name(b.get("title", ""))))
     return out
 
 
@@ -104,6 +123,7 @@ class Matcher:
     def __init__(self, bills: list[dict]):
         self.targets = targets(bills)
         self._num = {t: _number_re(t.prefix, t.number) for t in self.targets}
+        self._name = {t: re.compile(re.escape(t.name).replace(r"\ ", r"\s+").replace("'", "['\u2019]"), re.I) for t in self.targets if t.name}
         self._place = {p: _place_re(p) for p in {t.place for t in self.targets}}
         # Index by number so each article is only tested against bills with a number it contains.
         self._by_number: dict[int, list[Target]] = {}
@@ -125,5 +145,16 @@ class Matcher:
                 if not (t.start <= when <= t.end):
                     continue
                 found.setdefault((t.place, t.prefix, t.number), []).append(t)
-        # A number reused by one state in two sessions that both fit the date: not certain, drop it.
-        return sorted(ts[0].id for ts in found.values() if len(ts) == 1)
+        # The bill's own name, near its place.
+        for t, rx in self._name.items():
+            hits = [m.start() for m in rx.finditer(text)]
+            if not hits or not (t.start <= when <= t.end):
+                continue
+            places = [m.start() for m in self._place[t.place].finditer(text)]
+            if t.place == "US" or any(abs(h - p) <= NEAR for h in hits for p in places):
+                found.setdefault((t.place, "name", t.name.lower()), [])
+                if t not in found[(t.place, "name", t.name.lower())]:
+                    found[(t.place, "name", t.name.lower())].append(t)
+        # A number or name that fits two bills (one state reusing it in two sessions that both fit the
+        # date, or two bills with the same name): not certain, so drop it.
+        return sorted({ts[0].id for ts in found.values() if len(ts) == 1})

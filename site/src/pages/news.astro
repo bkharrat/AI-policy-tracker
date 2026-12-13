@@ -1,0 +1,100 @@
+---
+// News about the bills we track, newest first, grouped by day. Filters run in the browser.
+import Layout from "../components/Layout.astro";
+import NewsEntry from "../components/NewsEntry.astro";
+import { url, newsItems, newsForBill, news, billById, placeCode, fmtId, plainName, STATES, TOPICS, plural, updatedOn } from "../lib/data";
+
+const items = newsItems();
+const days = [...items.reduce((m, it) => m.set(it.date, [...(m.get(it.date) ?? []), it]), new Map<string, typeof items>())];
+const MONTHS = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
+const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const dayParts = (d: string) => { const t = new Date(d + "T12:00:00Z"); return { md: `${MONTHS[t.getUTCMonth()]} ${t.getUTCDate()}`, wd: DAYS[t.getUTCDay()] }; };
+const states = [...new Set(items.flatMap((i) => i.states))].sort((a, b) => (STATES[a] ?? a).localeCompare(STATES[b] ?? b));
+const topics = [...new Set(items.flatMap((i) => i.topics))].filter((t) => TOPICS[t]).sort((a, b) => TOPICS[a].label.localeCompare(TOPICS[b].label));
+// Bills with the most articles naming them.
+const counts = new Map<string, number>();
+for (const a of news().articles) for (const id of a.bills) counts.set(id, (counts.get(id) ?? 0) + 1);
+const covered = [...counts].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([id, n]) => ({ b: billById(id), n })).filter((x) => x.b);
+const named = news().articles.filter((a) => a.bills.length).length;
+---
+<Layout title="News" description="Reporting on US AI legislation from outlets across the country, linked to the bills each article names.">
+  <header class="page-head">
+    <h1>News about AI bills</h1>
+    <p class="lede">Reporting from outlets across the country, newest first. We link to each article and never copy it. An article is tagged with a bill only when it names that bill and its state.</p>
+  </header>
+
+  <div class="news-filters" role="group" aria-label="Filter the news">
+    <div class="seg" role="radiogroup" aria-label="Where">
+      <button type="button" role="radio" aria-checked="true" data-scope="all">All</button>
+      <button type="button" role="radio" aria-checked="false" data-scope="states">States</button>
+      <button type="button" role="radio" aria-checked="false" data-scope="federal">Congress</button>
+    </div>
+    <label class="nf-select"><span>State</span>
+      <select data-f="state"><option value="">All states</option>{states.map((s) => <option value={s}>{STATES[s] ?? s}</option>)}</select>
+    </label>
+    <label class="nf-select"><span>Topic</span>
+      <select data-f="topic"><option value="">All topics</option>{topics.map((t) => <option value={t}>{TOPICS[t].label}</option>)}</select>
+    </label>
+    <label class="nf-check"><input type="checkbox" data-f="named" /> Only articles that name a bill</label>
+  </div>
+
+  <div class="news-grid">
+    <div class="news-main">
+      {days.length === 0 && <p class="quiet">No articles yet. The news search runs every night.</p>}
+      {days.map(([day, list]) => (
+        <section class="nday" aria-label={dayParts(day).md}>
+          <p class="nday-date"><span class="nday-md">{dayParts(day).md}</span><span class="nday-wd">{dayParts(day).wd}</span></p>
+          <ol class="nlist">{list.map((it) => <NewsEntry item={it} />)}</ol>
+        </section>
+      ))}
+      <p class="news-empty quiet" hidden>No articles match these filters. Try a wider one, or all states.</p>
+    </div>
+    <aside class="news-side">
+      {covered.length > 0 && (
+        <section aria-labelledby="covered">
+          <h2 id="covered">Most covered bills</h2>
+          <ol class="covered">
+            {covered.map(({ b, n }) => (
+              <li><a href={url(`/bills/${b!.id}/`)}><span class="cv-ref">{placeCode(b!)} {fmtId(b!)}</span><span class="cv-name">{plainName(b!)}</span></a><span class="cv-n num">{plural(n, "article")}</span></li>
+            ))}
+          </ol>
+        </section>
+      )}
+      <section class="news-how" aria-labelledby="how">
+        <h2 id="how">How articles get here</h2>
+        <p>Every night we search the news for AI legislation and for each bill that moved recently, and read each article once to see which bills it names. Press releases and marketing are left out. {plural(named, "article")} here name a bill.</p>
+        <p><a href={url("/about/")}>How we track news</a> · Updated {updatedOn()}</p>
+      </section>
+    </aside>
+  </div>
+</Layout>
+
+<script>
+  const root = document.querySelector(".news-grid");
+  const filters = document.querySelector(".news-filters");
+  if (root && filters) {
+    let scope = "all";
+    const sel = (f: string) => filters.querySelector<HTMLSelectElement | HTMLInputElement>(`[data-f="${f}"]`)!;
+    const apply = () => {
+      const st = sel("state").value, tp = sel("topic").value, named = (sel("named") as HTMLInputElement).checked;
+      let shown = 0;
+      for (const day of root.querySelectorAll<HTMLElement>(".nday")) {
+        let any = false;
+        for (const li of day.querySelectorAll<HTMLElement>(".ni")) {
+          const d = li.dataset;
+          const ok = (scope === "all" || (scope === "federal" ? d.federal === "1" : (d.states ?? "") !== ""))
+            && (!st || (d.states ?? "").split(" ").includes(st)) && (!tp || (d.topics ?? "").split(" ").includes(tp)) && (!named || d.named === "1");
+          li.hidden = !ok; any ||= ok; if (ok) shown++;
+        }
+        day.hidden = !any;
+      }
+      root.querySelector<HTMLElement>(".news-empty")!.hidden = shown > 0;
+    };
+    filters.querySelectorAll<HTMLButtonElement>("[data-scope]").forEach((b) => b.addEventListener("click", () => {
+      scope = b.dataset.scope!;
+      filters.querySelectorAll("[data-scope]").forEach((x) => x.setAttribute("aria-checked", String(x === b)));
+      apply();
+    }));
+    filters.querySelectorAll("select, input").forEach((el) => el.addEventListener("change", apply));
+  }
+</script>

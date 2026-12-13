@@ -12,7 +12,7 @@ const { title, bleed = false, description = "Where US AI regulation stands in Co
 const fullTitle = title ? `${title} · AI Policy Tracker` : "AI Policy Tracker";
 const updated = updatedOn();
 const path = Astro.url.pathname;
-const nav: [string, string][] = [["/states", "States"], ["/federal", "Congress"], ["/topics", "Topics"], ["/lobbying", "Lobbying"], ["/about", "Method"]];
+const nav: [string, string][] = [["/states", "States"], ["/federal", "Congress"], ["/topics", "Topics"], ["/news", "News"], ["/lobbying", "Lobbying"], ["/about", "Method"]];
 // The "Latest" strip: the newest moves forward (passed, signed, vetoed) in the last 30 days, three at most.
 // Between sessions there can be fewer than three; the newest bills pre-filed for next year fill the rest.
 const moves30 = recentChanges(30);
