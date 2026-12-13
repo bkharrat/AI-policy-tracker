@@ -5,7 +5,7 @@ import "@fontsource/libre-caslon-text/400-italic.css";
 import "@fontsource/libre-caslon-text/700.css";
 import "@fontsource-variable/ibm-plex-sans";
 import "../styles/site.css";
-import { url, readData, recentChanges, plainName, updatedOn, STATES, apDate, fmtId, moveWords, placeName, placeCode, prefiledBills, updatedStamp } from "../lib/data";
+import { url, readData, recentChanges, plainName, updatedOn, STATES, apDate, fmtId, moveWords, placeName, placeCode, prefiledBills, updatedStamp, stateBills, isLaw, fmtNum } from "../lib/data";
 
 interface Props { title?: string; description?: string; bleed?: boolean }
 const { title, bleed = false, description = "Where US AI regulation stands in Congress and all 50 states, updated every night from official records." } = Astro.props;
@@ -26,6 +26,11 @@ const stamp = updatedStamp();
 const icon = (d: string) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">${d}</svg>`;
 const SEARCH = icon('<circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path>');
 const MENU = icon('<path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path>');
+// The share card (src/pages/og.png.ts) is redrawn with each build; the date in its link makes sites
+// that cache link previews fetch the new one.
+const shareBills = stateBills();
+const shareAlt = `States have taken up ${fmtNum(shareBills.length)} AI bills since January 2025. ${fmtNum(shareBills.filter(isLaw).length)} are law.`;
+const shareImage = Astro.site ? `${new URL(url("/og.png"), Astro.site).href}${stamp ? `?v=${stamp.iso.slice(0, 10)}` : ""}` : null;
 const ho = readData<{ rules_precision: number; published_sampled: number } | null>("review/heldout_score.json", null);
 const states = Object.entries(STATES).sort((a, b) => a[1].localeCompare(b[1]));
 ---
@@ -41,7 +46,14 @@ const states = Object.entries(STATES).sort((a, b) => a[1].localeCompare(b[1]));
     <meta property="og:type" content="website" />
     {Astro.site && <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />}
     {Astro.site && <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site).href} />}
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:site_name" content="AI Policy Tracker" />
+    {shareImage && <meta property="og:image" content={shareImage} />}
+    {shareImage && <meta property="og:image:width" content="1200" />}
+    {shareImage && <meta property="og:image:height" content="630" />}
+    {shareImage && <meta property="og:image:alt" content={shareAlt} />}
+    <meta name="twitter:card" content={shareImage ? "summary_large_image" : "summary"} />
+    {shareImage && <meta name="twitter:image" content={shareImage} />}
+    {shareImage && <meta name="twitter:image:alt" content={shareAlt} />}
     <link rel="icon" href={url("/favicon-32.png")} sizes="32x32" type="image/png" />
     <link rel="icon" href={url("/favicon.svg")} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={url("/apple-touch-icon.png")} />
