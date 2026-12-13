@@ -31,6 +31,9 @@ const MENU = icon('<path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M
 const shareBills = stateBills();
 const shareAlt = `States have taken up ${fmtNum(shareBills.length)} AI bills since January 2025. ${fmtNum(shareBills.filter(isLaw).length)} are law.`;
 const shareImage = Astro.site ? `${new URL(url("/og.png"), Astro.site).href}${stamp ? `?v=${stamp.iso.slice(0, 10)}` : ""}` : null;
+// Browsers keep a site's icon in a cache of their own and rarely check it again; a new address
+// makes them fetch it. Raise this whenever the icon files change.
+const ICON_VERSION = "bars-1";
 const ho = readData<{ rules_precision: number; published_sampled: number } | null>("review/heldout_score.json", null);
 const states = Object.entries(STATES).sort((a, b) => a[1].localeCompare(b[1]));
 ---
@@ -54,9 +57,9 @@ const states = Object.entries(STATES).sort((a, b) => a[1].localeCompare(b[1]));
     <meta name="twitter:card" content={shareImage ? "summary_large_image" : "summary"} />
     {shareImage && <meta name="twitter:image" content={shareImage} />}
     {shareImage && <meta name="twitter:image:alt" content={shareAlt} />}
-    <link rel="icon" href={url("/favicon-32.png")} sizes="32x32" type="image/png" />
-    <link rel="icon" href={url("/favicon.svg")} type="image/svg+xml" />
-    <link rel="apple-touch-icon" href={url("/apple-touch-icon.png")} />
+    <link rel="icon" href={url(`/favicon-32.png?v=${ICON_VERSION}`)} sizes="32x32" type="image/png" />
+    <link rel="icon" href={url(`/favicon.svg?v=${ICON_VERSION}`)} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={url(`/apple-touch-icon.png?v=${ICON_VERSION}`)} />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
