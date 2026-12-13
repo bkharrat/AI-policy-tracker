@@ -223,16 +223,12 @@ main.bleed { padding-bottom: 0; }
 .map-legend b { color: var(--text-1); margin-right: 8px; align-self: center; }
 .map-legend span { display: flex; flex-direction: column; gap: 3px; min-width: 62px; font-variant-numeric: tabular-nums; }
 .map-legend i { height: 10px; display: block; }
-.where[data-metric="enacted"] .lg-enacted, .where[data-metric="alive"] .lg-alive, .where[data-metric="total"] .lg-total { display: flex; }
 .map-row { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; }
 .geomap { position: relative; margin: 0; flex: 999 1 560px; min-width: 0; }
 .geomap svg { width: 100%; height: auto; display: block; }
 .geomap .shapes path { stroke: #fff; stroke-width: 1; stroke-linejoin: round; fill: #eceae6; transition: fill 0.2s; }
 .geomap .shapes a:hover path, .geomap .shapes a:focus path, .geomap .shapes a.sel path { stroke: var(--ink); stroke-width: 2.2; }
 .geomap .shapes a:focus { outline: none; }
-.where[data-metric="enacted"] .shapes path { fill: var(--fe); }
-.where[data-metric="alive"] .shapes path { fill: var(--fa); }
-.where[data-metric="total"] .shapes path { fill: var(--ft); }
 .map-legend .lg-none { min-width: 0; margin-right: 10px; }
 .map-legend .lg-none i { width: 28px; background: #eceae6; }
 .map-legend .lg-ramp { position: relative; display: block; width: 260px; min-width: 0; padding-bottom: 16px; }
@@ -245,10 +241,6 @@ main.bleed { padding-bottom: 0; }
 .geomap .labels .callout { text-anchor: start; }
 .geomap .labels line { stroke: #9a978f; stroke-width: 0.8; }
 .geomap .labels tspan.v { display: none; }
-.where[data-metric="enacted"] .labels tspan.v-enacted, .where[data-metric="alive"] .labels tspan.v-alive, .where[data-metric="total"] .labels tspan.v-total { display: inline; }
-.where[data-metric="enacted"] .lab[data-de]:not([data-callout]) text,
-.where[data-metric="alive"] .lab[data-da]:not([data-callout]) text,
-.where[data-metric="total"] .lab[data-dt]:not([data-callout]) text { fill: #fff; }
 .state-card { flex: 1 1 260px; min-width: 240px; }
 .card-top { border-top: 3px solid var(--ink); padding-top: 12px; }
 .card-name { margin: 0; font-family: var(--display); font-size: 1.5rem; font-weight: 700; color: var(--ink); }
@@ -257,7 +249,6 @@ main.bleed { padding-bottom: 0; }
 .card-nums b { display: block; font-size: 1.6rem; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
 .card-nums span { font-size: 0.75rem; color: var(--ink-3); }
 .rank-table { margin-top: 28px; display: none; }
-.where[data-metric="enacted"] .rk-enacted, .where[data-metric="alive"] .rk-alive, .where[data-metric="total"] .rk-total { display: table; }
 
 /* tables */
 .table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 0.9rem; }
@@ -662,4 +653,55 @@ details > summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; paddin
   .ni-date { padding-top: 0; }
   .nrows li { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .nrows .ni-outlet { text-align: left; }
+}
+
+/* Home map: what kind of AI laws each state has. One drawing, eight views (overview and seven subjects);
+   the section's data-view picks the fills, the heading and the key. Tabs are plain words, underlined when chosen. */
+.where .map-head, .where .map-key { display: none; }
+.map-head .section-note { margin: 8px 0 0; }
+.map-tabs { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 18px 0 22px; padding-bottom: 2px; border-bottom: 1px solid var(--rule); }
+.map-tabs button { all: unset; cursor: pointer; padding: 8px 0 9px; margin-bottom: -3px; font-size: 0.94rem; font-weight: 500; color: var(--ink-3); border-bottom: 2px solid transparent; }
+.map-tabs button:hover { color: var(--ink); }
+.map-tabs button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.map-tabs button:focus-visible { outline: 2px solid var(--enacted); outline-offset: 2px; }
+.where .map-row { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 40px; align-items: start; }
+.where .geomap .note { margin-top: 10px; }
+.map-key { margin: 0; border-bottom: 1px solid var(--rule); }
+.mk-row { padding: 12px 0; border-top: 1px solid var(--rule); }
+.mk-row dt { display: grid; grid-template-columns: 14px minmax(0, 1fr) auto; gap: 10px; align-items: baseline; font-size: 0.94rem; font-weight: 600; color: var(--ink); }
+.mk-row dt i { width: 14px; height: 14px; display: block; align-self: center; }
+.mk-row dt i.mk-none { box-shadow: inset 0 0 0 1px var(--rule-2); }
+.mk-row dt b { font-family: var(--display); font-size: 1.3rem; font-weight: 700; line-height: 1; }
+.mk-note, .mk-names { margin: 3px 0 0 24px; font-size: 0.82rem; line-height: 1.45; color: var(--ink-3); }
+.mk-names { color: var(--ink-2); }
+.where[data-view="0"] .shapes path { fill: var(--f0); }
+.where[data-view="0"] .lab[data-dk~="v0"]:not([data-callout]) text { fill: #fff; }
+.where[data-view="0"] .mv0 { display: block; }
+.where[data-view="1"] .shapes path { fill: var(--f1); }
+.where[data-view="1"] .lab[data-dk~="v1"]:not([data-callout]) text { fill: #fff; }
+.where[data-view="1"] .mv1 { display: block; }
+.where[data-view="2"] .shapes path { fill: var(--f2); }
+.where[data-view="2"] .lab[data-dk~="v2"]:not([data-callout]) text { fill: #fff; }
+.where[data-view="2"] .mv2 { display: block; }
+.where[data-view="3"] .shapes path { fill: var(--f3); }
+.where[data-view="3"] .lab[data-dk~="v3"]:not([data-callout]) text { fill: #fff; }
+.where[data-view="3"] .mv3 { display: block; }
+.where[data-view="4"] .shapes path { fill: var(--f4); }
+.where[data-view="4"] .lab[data-dk~="v4"]:not([data-callout]) text { fill: #fff; }
+.where[data-view="4"] .mv4 { display: block; }
+.where[data-view="5"] .shapes path { fill: var(--f5); }
+.where[data-view="5"] .lab[data-dk~="v5"]:not([data-callout]) text { fill: #fff; }
+.where[data-view="5"] .mv5 { display: block; }
+.where[data-view="6"] .shapes path { fill: var(--f6); }
+.where[data-view="6"] .lab[data-dk~="v6"]:not([data-callout]) text { fill: #fff; }
+.where[data-view="6"] .mv6 { display: block; }
+.where[data-view="7"] .shapes path { fill: var(--f7); }
+.where[data-view="7"] .lab[data-dk~="v7"]:not([data-callout]) text { fill: #fff; }
+.where[data-view="7"] .mv7 { display: block; }
+@media (max-width: 900px) {
+  .where .map-row { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}
+@media (max-width: 760px) {
+  .map-tabs { gap: 0 16px; }
+  .map-tabs button { font-size: 0.88rem; }
 }

@@ -1,83 +1,55 @@
 ---
 // The US map: real state shapes (Albers, pre-projected), simplified at build time to keep pages light.
-// Three views share one drawing (laws enacted, bills still in play, all AI bills); switching views only
-// flips a data attribute, so it is instant and needs no data fetching. Pointing at or tabbing to a state
-// fills the card beside the map.
+// It shows what kind of AI laws each state has. The overview puts every state in one of four classes, named in
+// words; each subject view recolors the same drawing (law, bill moving, neither). Switching views only flips a
+// data attribute, so it is instant and needs no data fetching.
 import { geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import { presimplify, simplify, quantile } from "topojson-simplify";
 import us from "us-atlas/states-albers-10m.json";
-import { STATES, url, fmtNum, isLaw, bucket, stateBills } from "../lib/data";
-
-export type Metric = "enacted" | "alive" | "total";
+import { STATES, url, fmtNum, isLaw, bucket, stateBills, MAP_SUBJECTS, onSubject, broadRules } from "../lib/data";
 interface Props { headingLevel?: "h2" | "h1"; id?: string }
 const { headingLevel = "h2", id = "where" } = Astro.props;
-
 const sb = stateBills();
-const values = { enacted: {} as Record<string, number>, alive: {} as Record<string, number>, total: {} as Record<string, number>, stopped: {} as Record<string, number> };
-for (const b of sb) {
-  const c = b.jurisdiction.code;
-  values.total[c] = (values.total[c] ?? 0) + 1;
-  if (isLaw(b)) values.enacted[c] = (values.enacted[c] ?? 0) + 1;
-  const k = bucket(b);
-  if (k === "pending" || k === "advancing" || k === "passed") values.alive[c] = (values.alive[c] ?? 0) + 1;
-  if (k === "vetoed" || k === "dead") values.stopped[c] = (values.stopped[c] ?? 0) + 1;
-}
-const v = (m: keyof typeof values, c: string) => values[m][c] ?? 0;
+const codes = Object.keys(STATES);
+const laws = sb.filter(isLaw);
+const lawCount = (c: string) => laws.filter((b) => b.jurisdiction.code === c).length;
+const moving = sb.filter((b) => ["passed", "advancing"].includes(bucket(b)));
 
-const METRICS: { key: Metric; label: string; legend: string; rank: string }[] = [
-  { key: "enacted", label: "Laws enacted", legend: "AI laws enacted since 2025", rank: "Most AI laws" },
-  { key: "alive", label: "Bills in play", legend: "AI bills still in play", rank: "Most bills in play" },
-  { key: "total", label: "All bills", legend: "All AI bills since 2025", rank: "Most AI bills" },
-];
-// One continuous scale per view instead of steps: every count gets its own shade, darker for more,
-// on a log scale so the many states with a few bills stay apart and the leader does not wash out the rest.
-// Colors are mixed in OKLab so equal steps in the count look like equal steps in shade.
-// Three stops each (light, a full-strength middle, dark) so the middle shades stay clear instead of going gray.
-const RAMP: Record<Metric, [string, string, string]> = { enacted: ["#dde7f7", "#4d7bd0", "#0e2c66"], alive: ["#fcebcc", "#e08f1f", "#6b3400"], total: ["#e5e6eb", "#7c8296", "#22273a"] };
-const toLin = (c: number) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
-const toSrgb = (c: number) => (c <= 0.0031308 ? 12.92 * c : 1.055 * c ** (1 / 2.4) - 0.055);
-const hex2lab = (h: string) => {
-  const [r, g, b] = [1, 3, 5].map((i) => toLin(parseInt(h.slice(i, i + 2), 16) / 255));
-  const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b);
-  const m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b);
-  const q = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
-  return [0.2104542553 * l + 0.793617785 * m - 0.0040720468 * q, 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * q, 0.0259040371 * l + 0.7827717662 * m - 0.808675766 * q];
+type Klass = { key: string; color: string; dark: boolean; label: string; note: string };
+type View = { key: string; tab: string; title: string; sub: string; classes: Klass[]; of: Record<string, string> };
+const broad = new Set(laws.filter(broadRules).map((b) => b.jurisdiction.code));
+const OVERVIEW: View = {
+  key: "overview", tab: "Overview", title: "What kind of AI laws each state has",
+  sub: "Laws passed since January 2025. The darkest states have rules for AI itself, beyond single subjects.",
+  classes: [
+    { key: "broad", color: "#0f2f6b", dark: true, label: "Broad AI rules", note: "Rules for the biggest AI developers, or for AI that makes high-stakes decisions about people" },
+    { key: "many", color: "#4d7bd0", dark: true, label: "Five or more AI laws", note: "Targeted laws, on subjects like deepfakes, chatbots or health care" },
+    { key: "some", color: "#bccdee", dark: false, label: "One to four AI laws", note: "Targeted laws" },
+    { key: "none", color: "#eceae6", dark: false, label: "No AI law since 2025", note: "" },
+  ],
+  of: Object.fromEntries(codes.map((c) => [c, broad.has(c) ? "broad" : lawCount(c) >= 5 ? "many" : lawCount(c) >= 1 ? "some" : "none"])),
 };
-const lab2hex = ([L, A, B]: number[]) => {
-  const l = (L + 0.3963377774 * A + 0.2158037573 * B) ** 3, m = (L - 0.1055613458 * A - 0.0638541728 * B) ** 3, q = (L - 0.0894841775 * A - 1.291485548 * B) ** 3;
-  const rgb = [4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * q, -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * q, -0.0041960863 * l - 0.7034186147 * m + 1.707614701 * q];
-  return "#" + rgb.map((c) => Math.round(Math.min(1, Math.max(0, toSrgb(c))) * 255).toString(16).padStart(2, "0")).join("");
-};
-// Each view's scale runs from its smallest nonzero count to its largest.
-const nonzero = (m: Metric) => Object.keys(STATES).map((c) => v(m, c)).filter((n) => n > 0);
-const MAX = Object.fromEntries(METRICS.map((m) => [m.key, Math.max(1, ...nonzero(m.key))])) as Record<Metric, number>;
-const MIN = Object.fromEntries(METRICS.map((m) => [m.key, Math.min(MAX[m.key], ...nonzero(m.key))])) as Record<Metric, number>;
-const pos = (m: Metric, n: number) => (MAX[m] <= MIN[m] ? 1 : Math.max(0, Math.log(n / MIN[m]) / Math.log(MAX[m] / MIN[m])));
-const shadeAt = (m: Metric, t: number) => {
-  const [a, mid, b] = RAMP[m].map(hex2lab);
-  const [from, to, k] = t <= 0.5 ? [a, mid, t * 2] : [mid, b, (t - 0.5) * 2];
-  return lab2hex(from.map((x, i) => x + (to[i] - x) * k));
-};
-const NONE = "#eceae6";
-const shade = (m: Metric, n: number) => (n <= 0 ? NONE : shadeAt(m, pos(m, n)));
-// White labels on the darker shades (OKLab lightness under 0.6).
-const dark = (m: Metric, n: number) => (n > 0 && hex2lab(shade(m, n))[0] < 0.6 ? "1" : undefined);
-const fills = (c: string) => `--fe:${shade("enacted", v("enacted", c))};--fa:${shade("alive", v("alive", c))};--ft:${shade("total", v("total", c))}`;
-// Legend: the ramp as a bar, with round numbers marked where they fall and the highest count at the end.
-const ramp = (m: Metric) => `linear-gradient(to right, ${[0, 0.25, 0.5, 0.75, 1].map((t) => `${shadeAt(m, t)} ${t * 100}%`).join(", ")})`;
-const ticks = (m: Metric) => {
-  const out = [{ n: MIN[m], at: 0 }];
-  for (const r of [2, 5, 10, 20, 50, 100, 200, 500]) {
-    const at = pos(m, r) * 100;
-    if (r > MIN[m] && r < MAX[m] && at - out[out.length - 1].at >= 14 && 100 - at >= 14) out.push({ n: r, at });
-  }
-  if (MAX[m] > MIN[m]) out.push({ n: MAX[m], at: 100 });
-  return out;
-};
-const ranked = (m: Metric) => Object.keys(STATES).map((c) => ({ code: c, name: STATES[c], n: v(m, c) })).sort((a, b) => b.n - a.n);
-const lead = ranked("enacted")[0];
-
+const SUBJECT_VIEWS: View[] = MAP_SUBJECTS.map((s) => {
+  const has = new Set(laws.filter((b) => onSubject(b, s.key)).map((b) => b.jurisdiction.code));
+  const mov = new Set(moving.filter((b) => onSubject(b, s.key)).map((b) => b.jurisdiction.code));
+  return {
+    key: s.key, tab: s.label, title: `Which states have a law on ${s.noun}`,
+    sub: "Laws passed since January 2025, and bills moving now.",
+    classes: [
+      { key: "law", color: "#1f4fa3", dark: true, label: `Has a law on ${s.noun}`, note: s.note },
+      { key: "moving", color: "#e8a24a", dark: false, label: "Bill moving", note: "Out of committee or passed one chamber" },
+      { key: "none", color: "#eceae6", dark: false, label: "Neither", note: "" },
+    ],
+    of: Object.fromEntries(codes.map((c) => [c, has.has(c) ? "law" : mov.has(c) ? "moving" : "none"])),
+  };
+});
+const VIEWS = [OVERVIEW, ...SUBJECT_VIEWS];
+const klass = (view: View, c: string) => view.classes.find((k) => k.key === view.of[c])!;
+// Each state's fill in every view, as CSS variables; the section's data-view picks one.
+const fills = (c: string) => VIEWS.map((vw, i) => `--f${i}:${klass(vw, c).color}`).join(";");
+const darkIn = (c: string) => VIEWS.map((vw, i) => (klass(vw, c).dark ? `v${i}` : "")).filter(Boolean).join(" ") || undefined;
+const members = (view: View, k: string) => codes.filter((c) => view.of[c] === k).map((c) => STATES[c]).sort();
 const topo = presimplify(us as any);
 const simple = simplify(topo, quantile(topo, 0.12));
 const byName = Object.fromEntries(Object.entries(STATES).map(([c, n]) => [n, c]));
@@ -94,98 +66,69 @@ const states = shapes.map((f: any) => {
 }).sort((a: any, b: any) => a.name.localeCompare(b.name));
 const Heading = headingLevel;
 ---
-<section class="where" data-metric="enacted" id={id} aria-labelledby={`${id}-title`}>
-  <Heading class="map-title" id={`${id}-title`}>Click your state to see its proposed and passed AI bills.</Heading>
-  <div class="seg" role="radiogroup" aria-label="What the map shows">
-    {METRICS.map((m, i) => <button type="button" role="radio" aria-checked={i === 0 ? "true" : "false"} data-m={m.key}>{m.label}</button>)}
-  </div>
-  {METRICS.map((m) => (
-    <div class={`map-legend lg-${m.key}`}>
-      <b>{m.legend}</b>
-      <span class="lg-none"><i></i>None</span>
-      <span class="lg-ramp"><i style={`background:${ramp(m.key)}`}></i>{ticks(m.key).map((t) => <span class="lg-tick" style={`left:${t.at.toFixed(1)}%`}>{fmtNum(t.n)}</span>)}</span>
+<section class="where" data-view="0" id={id} aria-labelledby={`${id}-title`}>
+  {VIEWS.map((vw, i) => (
+    <div class={`map-head mv${i}`}>
+      <Heading class="map-title" id={i === 0 ? `${id}-title` : undefined}>{vw.title}</Heading>
+      <p class="section-note">{vw.sub}</p>
     </div>
   ))}
+  <div class="map-tabs" role="group" aria-label="What the map shows">
+    {VIEWS.map((vw, i) => <button type="button" aria-pressed={i === 0 ? "true" : "false"} data-v={i}>{vw.tab}</button>)}
+  </div>
   <div class="map-row">
     <figure class="geomap">
       <svg viewBox="0 0 975 610" role="group" aria-label="Map of US states. Select a state for its bills.">
         <g class="shapes">
           {states.map((s: any) => (
-            <a href={url(`/states/${s.code.toLowerCase()}`)} class={s.code === lead.code ? "sel" : undefined}
-               aria-label={`${s.name}: ${v("enacted", s.code)} AI laws, ${v("alive", s.code)} bills in play, ${v("total", s.code)} AI bills`}
-               data-name={s.name} data-enacted={v("enacted", s.code)} data-alive={v("alive", s.code)} data-total={v("total", s.code)} data-stopped={v("stopped", s.code)}>
+            <a href={url(`/states/${s.code.toLowerCase()}`)} aria-label={`${s.name}: ${OVERVIEW.classes.find((k) => k.key === OVERVIEW.of[s.code])!.label.toLowerCase()}, ${lawCount(s.code)} AI laws since 2025`}>
+              <title>{`${s.name}: ${fmtNum(lawCount(s.code))} AI laws since 2025`}</title>
               <path d={s.d} style={fills(s.code)} />
             </a>
           ))}
         </g>
         <g class="labels" aria-hidden="true">
           {states.map((s: any) => (
-            <g class="lab" data-de={dark("enacted", v("enacted", s.code))} data-da={dark("alive", v("alive", s.code))} data-dt={dark("total", v("total", s.code))} data-callout={s.callout || s.code === "HI" ? "1" : undefined}>
+            <g class="lab" data-dk={darkIn(s.code)} data-callout={s.callout || s.code === "HI" ? "1" : undefined}>
               {s.callout ? (
                 <>
                   <line x1={s.cx} y1={s.cy} x2="928" y2={s.callout - 4} />
-                  <text x="932" y={s.callout} class="callout"><tspan class="code">{s.code}</tspan> <tspan class="v v-enacted">{v("enacted", s.code)}</tspan><tspan class="v v-alive">{v("alive", s.code)}</tspan><tspan class="v v-total">{v("total", s.code)}</tspan></text>
+                  <text x="932" y={s.callout} class="callout code">{s.code}</text>
                 </>
               ) : s.code === "HI" ? (
-                <text x="330" y="586" class="callout"><tspan class="code">HI</tspan> <tspan class="v v-enacted">{v("enacted", s.code)}</tspan><tspan class="v v-alive">{v("alive", s.code)}</tspan><tspan class="v v-total">{v("total", s.code)}</tspan></text>
+                <text x="330" y="586" class="callout code">HI</text>
               ) : (
-                <>
-                  <text x={s.x} y={s.y - 2} class="code">{s.code}</text>
-                  <text x={s.x} y={s.y + 12}><tspan class="v v-enacted">{v("enacted", s.code)}</tspan><tspan class="v v-alive">{v("alive", s.code)}</tspan><tspan class="v v-total">{v("total", s.code)}</tspan></text>
-                </>
+                <text x={s.x} y={s.y + 4} class="code">{s.code}</text>
               )}
             </g>
           ))}
         </g>
       </svg>
+      <figcaption class="note">Click a state for its bills. Small Northeastern states are labeled at the right.</figcaption>
     </figure>
-    <aside class="state-card">
-      <div class="card-top">
-        <p class="card-name" data-f="name">{lead.name}</p>
-        <p class="card-sub"><span data-f="total">{v("total", lead.code)}</span> AI bills since 2025</p>
-        <div class="stack thin" role="img" aria-label="Laws, bills in play and stopped bills">
-          <i class="enacted" data-bar="enacted" style={`flex:${v("enacted", lead.code)} 1 0`}></i><i class="pending" data-bar="alive" style={`flex:${v("alive", lead.code)} 1 0`}></i><i class="dead" data-bar="stopped" style={`flex:${v("stopped", lead.code)} 1 0`}></i>
-        </div>
-        <div class="card-nums">
-          <div><b class="c-law" data-f="enacted">{v("enacted", lead.code)}</b><span>laws</span></div>
-          <div><b class="c-play" data-f="alive">{v("alive", lead.code)}</b><span>in play</span></div>
-          <div><b class="c-stop" data-f="stopped">{v("stopped", lead.code)}</b><span>stopped</span></div>
-        </div>
-        <a class="more" data-f="href" href={url(`/states/${lead.code.toLowerCase()}`)}>See <span data-f="name">{lead.name}</span>'s bills ›</a>
-      </div>
-      {METRICS.map((m) => (
-        <table class={`table rank-table rk-${m.key}`}>
-          <thead><tr><th scope="col" style="width:70%">{m.rank}</th><th scope="col" class="num" style="width:30%">Count</th></tr></thead>
-          <tbody>{ranked(m.key).slice(0, 6).map((r) => (
-            <tr><th scope="row"><a href={url(`/states/${r.code.toLowerCase()}`)}>{r.name}</a></th><td class="num strong">{fmtNum(r.n)}</td></tr>
-          ))}</tbody>
-        </table>
-      ))}
-    </aside>
+    {VIEWS.map((vw, i) => (
+      <dl class={`map-key mv${i}`}>
+        {vw.classes.map((k) => {
+          const m = members(vw, k.key);
+          return (
+            <div class="mk-row">
+              <dt><i style={`background:${k.color}`} class={k.key === "none" ? "mk-none" : undefined}></i><span>{k.label}</span><b class="num">{m.length}</b></dt>
+              {k.note && <dd class="mk-note">{k.note}</dd>}
+              {m.length > 0 && m.length <= 12 && <dd class="mk-names">{m.join(", ")}</dd>}
+            </div>
+          );
+        })}
+      </dl>
+    ))}
   </div>
-  <p class="note">Point at or tab to a state to see its numbers. Small Northeastern states are labeled at the right.</p>
 </section>
 <script is:inline define:vars={{ id }}>
 (() => {
   const sec = document.getElementById(id);
   if (!sec) return;
-  sec.querySelectorAll(".seg button").forEach((b) => b.addEventListener("click", () => {
-    sec.dataset.metric = b.dataset.m;
-    sec.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-checked", String(x === b)));
+  sec.querySelectorAll(".map-tabs button").forEach((b) => b.addEventListener("click", () => {
+    sec.dataset.view = b.dataset.v;
+    sec.querySelectorAll(".map-tabs button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
   }));
-  const card = sec.querySelector(".state-card");
-  const show = (a) => {
-    const d = a.dataset;
-    card.querySelectorAll('[data-f="name"]').forEach((e) => (e.textContent = d.name));
-    for (const k of ["total", "enacted", "alive", "stopped"]) { const e = card.querySelector(`[data-f="${k}"]`); if (e) e.textContent = d[k]; }
-    for (const k of ["enacted", "alive", "stopped"]) { const e = card.querySelector(`[data-bar="${k}"]`); if (e) e.style.flex = `${d[k]} 1 0`; }
-    card.querySelector('a[data-f="href"]').setAttribute("href", a.getAttribute("href"));
-    sec.querySelectorAll(".shapes a.sel").forEach((x) => x.classList.remove("sel"));
-    a.classList.add("sel");
-  };
-  sec.querySelectorAll(".shapes a").forEach((a) => {
-    a.addEventListener("pointerenter", () => show(a));
-    a.addEventListener("focus", () => show(a));
-  });
 })();
 </script>
