@@ -96,3 +96,10 @@ def test_pending_bill_stays_matchable_through_its_session():
     assert m.match("New Jersey lawmakers take up four AI bills. A 3065: Name, image, likeness.", date(2026, 10, 26)) == ["nj-2026-a-3065"]
     dead = Matcher([bill("nj-2026-a-3065", "NJ", "A3065", "2026-01-13", "2026-01-13")])
     assert dead.match("New Jersey lawmakers take up four AI bills. A 3065: Name, image, likeness.", date(2026, 10, 26)) == []
+
+
+def test_shared_name_means_the_one_that_became_law():
+    law = {**bill("us-119-s-146", "US", "S. 146", "2025-01-16", "2025-05-19", level="federal", stage="enacted"), "title": "TAKE IT DOWN Act"}
+    twin = {**bill("us-119-hr-633", "US", "H.R. 633", "2025-01-22", "2025-01-22", level="federal", stage="in_committee"), "title": "TAKE IT DOWN Act"}
+    m = Matcher([law, twin])
+    assert m.match("States are building on the federal Take It Down Act.", date(2026, 12, 11)) == ["us-119-s-146"]

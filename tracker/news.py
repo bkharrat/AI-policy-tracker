@@ -1,12 +1,14 @@
 """Collect news about AI legislation and link each article to the bills it names.
 
-Runs nightly. Costs nothing: GDELT's news search needs no key, outlet RSS feeds are public, and no
-AI is called. We keep only what a reader needs to find the article: headline, outlet, date, link.
+Runs nightly. Costs nothing: Bing News and GDELT searches need no key, outlet RSS feeds are public,
+and no AI is called. We keep only what a reader needs to find the article: headline, outlet, date, link.
 Article text is read to check which bills an article names and is never stored.
 
 How an article gets in:
-  1. GDELT, one search per bill that moved recently ("SB 53" near "California"), and a few general
-     searches for AI legislation; plus the RSS feeds of outlets that cover state AI policy (FEEDS).
+  1. A news search for each bill that moved recently ("SB 53" near "California"), and a few general
+     searches for AI legislation, on Bing News (its RSS results) and GDELT; plus the RSS feeds of
+     outlets that cover state AI policy (FEEDS). GDELT often turns away GitHub's shared runners, so
+     either search can drop out for a night without stopping the other.
   2. Each candidate is opened once and its text checked with tracker.news_match: a bill is linked
      only when its number and its state (or Congress) appear close together, in that bill's session.
   3. An article that names no bill is kept only if its headline is about AI policy (an AI term and
@@ -46,6 +48,16 @@ UA = "AIPolicyTrackerBot/1.0 (+https://trackaipolicy.com/about/; nonpartisan ope
 KEEP_DAYS = 365
 GDELT_PAUSE = 5.5  # GDELT asks for no more than one request every 5 seconds
 GDELT_BACKOFF = (15, 45, 90)  # seconds to wait after each "slow down" before trying again
+BING = "https://www.bing.com/news/search"
+FOREIGN_TLDS = {"uk", "in", "au", "ca", "ie", "nz", "eu", "sg", "za", "ph", "pk", "ng", "ke", "my", "de", "fr",
+                "jp", "kr", "cn", "hk", "ae", "il", "br", "mx", "es", "it", "nl", "se", "ch"}
+BING_PAUSE = 3.0
+BING_GENERAL = [
+    '"artificial intelligence" bill legislature',
+    '"AI" bill "signed into law"',
+    'state lawmakers "artificial intelligence" bill',
+    'Congress "artificial intelligence" bill preemption',
+]
 
 # Outlet RSS feeds that regularly cover state and federal AI policy. Items are filtered like any other
 # article (they must name a bill, or have an AI-policy headline).
@@ -215,6 +227,42 @@ class Gdelt:
         return out
 
 
+class BingNews:
+    """Bing News search results as RSS (no key). Each result links through Bing's click counter;
+    the article's own address is in its url parameter."""
+
+    def __init__(self, quota: Quota):
+        self.quota, self.session, self.last = quota, requests.Session(), 0.0
+        self.session.headers["User-Agent"] = UA
+        self.sleep = time.sleep
+
+    def search(self, query: str) -> list[dict]:
+        wait = BING_PAUSE - (time.monotonic() - self.last)
+        if wait > 0:
+            self.sleep(wait)
+        self.quota.take()
+        self.last = time.monotonic()
+        r = self.session.get(BING, params={"q": query, "format": "rss", "mkt": "en-US", "setlang": "en-US"}, timeout=30)
+        if r.status_code == 429:
+            raise OverBudget("Bing asked us to slow down")
+        r.raise_for_status()
+        if not r.content.lstrip().startswith(b"<?xml") and b"<rss" not in r.content[:500]:
+            raise OverBudget("Bing answered with a page instead of results")
+        out = []
+        for c in parse_feed(r.content):
+            c["url"] = unwrap_bing(c["url"])
+            if c["url"]:
+                out.append(c)
+        return out
+
+
+def unwrap_bing(link: str) -> str:
+    parts = urlsplit(link.strip())
+    if parts.netloc.endswith("bing.com"):
+        return dict(parse_qsl(parts.query)).get("url", "")
+    return link.strip()
+
+
 def bill_query(b: dict) -> str | None:
     parts = split_identifier(b["identifier"])
     if not parts or parts[0] not in SPELLED:
@@ -233,7 +281,11 @@ def bill_query(b: dict) -> str | None:
 def read_feed(url: str, session: requests.Session) -> list[dict]:
     r = session.get(url, timeout=30)
     r.raise_for_status()
-    root = ET.fromstring(r.content)
+    return parse_feed(r.content)
+
+
+def parse_feed(content: bytes) -> list[dict]:
+    root = ET.fromstring(content)
     items = []
     for it in root.iter():
         tag = it.tag.split("}")[-1]
@@ -305,25 +357,37 @@ def run(max_bills: int, fetch_pages: bool = True, today: date | None = None) -> 
     old = json.loads(OUT.read_text()) if OUT.exists() else {"articles": []}
     articles = {a["url"]: a for a in old.get("articles", [])}
 
-    gq, pq = Quota("gdelt"), Quota("newspages")
-    gdelt = Gdelt(gq)
+    quotas = {k: Quota(k) for k in ("bingnews", "gdelt", "newspages")}
+    pq = quotas["newspages"]
+    searchers = {"Bing News": BingNews(quotas["bingnews"]), "GDELT": Gdelt(quotas["gdelt"])}
     session = requests.Session()
     session.headers["User-Agent"] = UA
     found: list[tuple[dict, str | None]] = []  # (candidate, bill id it was searched for)
 
-    try:
-        for b in bills_to_search(bills, state, today, max_bills):
-            q = bill_query(b)
-            if not q:
-                continue
-            for c in gdelt.search(q, n=30):
-                found.append((c, b["id"]))
+    def search(name: str, *args, **kw) -> list[dict]:
+        """One search; a source that fails is dropped for the rest of the night."""
+        client = searchers.get(name)
+        if client is None:
+            return []
+        try:
+            return client.search(*args, **kw)
+        except (OverBudget, requests.RequestException, ET.ParseError) as e:
+            print(f"{name} stopped early: {e}")
+            del searchers[name]
+            return []
+
+    for b in bills_to_search(bills, state, today, max_bills):
+        q = bill_query(b)
+        if not q or not searchers:
+            continue
+        for c in search("Bing News", q) + search("GDELT", q, n=30):
+            found.append((c, b["id"]))
+        if searchers:
             state.setdefault("searched", {})[b["id"]] = today.isoformat()
-        for q in GENERAL_QUERIES:
-            for c in gdelt.search(q, timespan="7days", n=150):
-                found.append((c, None))
-    except (OverBudget, requests.RequestException) as e:
-        print(f"GDELT stopped early: {e}")
+    for q in BING_GENERAL:
+        found.extend((c, None) for c in search("Bing News", q))
+    for q in GENERAL_QUERIES:
+        found.extend((c, None) for c in search("GDELT", q, timespan="7days", n=150))
     for name, url in FEEDS.items():
         try:
             for c in read_feed(url, session):
@@ -377,7 +441,9 @@ def run(max_bills: int, fetch_pages: bool = True, today: date | None = None) -> 
             prior = {"bills": bill_ids, "site": meta.get("og:site_name"), "read": bool(text), "on": today.isoformat()}
             checked[url] = prior
         bill_ids = prior["bills"]
-        if not bill_ids and not relevant_headline(title):
+        # An article that names no bill stays only if its headline is about AI policy and its site is
+        # not plainly foreign (Bing, unlike GDELT, can't be limited to US outlets).
+        if not bill_ids and (not relevant_headline(title) or dom.rsplit(".", 1)[-1] in FOREIGN_TLDS):
             continue
         a = articles.get(url) or {"url": url, "title": title, "date": c["date"], "domain": dom}
         a["outlet"] = outlet_name(dom, prior.get("site"))
@@ -403,7 +469,8 @@ def run(max_bills: int, fetch_pages: bool = True, today: date | None = None) -> 
     state["checked"] = {u: v for u, v in checked.items() if (today - date.fromisoformat(v["on"])).days <= KEEP_DAYS}
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(state, indent=0, sort_keys=True) + "\n")
-    gq.save(); pq.save()
+    for q in quotas.values():
+        q.save()
     print(f"News: {len(kept)} articles ({added} new), {len(stories)} stories, "
           f"{sum(1 for a in kept if a['bills'])} linked to bills.")
     return out
@@ -473,7 +540,7 @@ def group(arts: list[dict]) -> list[dict]:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--max-bills", type=int, default=150, help="GDELT searches for bills this run (one every ~5.5 s)")
+    ap.add_argument("--max-bills", type=int, default=150, help="bills to search the news for this run (Bing every 3 s, GDELT every 5.5 s)")
     ap.add_argument("--no-fetch", action="store_true", help="Do not open article pages; match on headline and summary only")
     args = ap.parse_args()
     run(args.max_bills, fetch_pages=not args.no_fetch)

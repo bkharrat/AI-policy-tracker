@@ -60,6 +60,7 @@ class Target:
     start: date         # earliest date an article could be about this session's bill
     end: date           # latest
     name: str | None = None  # the bill's own name, when distinctive
+    enacted: bool = False
 
 
 def split_identifier(identifier: str) -> tuple[str, int] | None:
@@ -99,14 +100,17 @@ def targets(bills: list[dict]) -> list[Target]:
             continue
         place = "US" if b["jurisdiction"]["level"] == "federal" else b["jurisdiction"]["code"]
         end = date.fromisoformat(last[:10]) + timedelta(days=180)
-        if b.get("stage") not in FINAL:
+        if b.get("stage") == "enacted":
+            end = max(end, date.fromisoformat(last[:10]) + timedelta(days=730))  # laws are cited for years
+        elif b.get("stage") not in FINAL:
             # A bill still alive can be written about long after its last action: through the end of its
             # session when that is known, otherwise for up to two years (the longest session).
             ends = d.get("session_ends")
             end = max(end, date.fromisoformat(ends[:10]) + timedelta(days=60) if ends
                       else date.fromisoformat(first[:10]) + timedelta(days=730))
         out.append(Target(b["id"], place, parts[0], parts[1],
-                          date.fromisoformat(first[:10]) - timedelta(days=45), end, act_name(b.get("title", ""))))
+                          date.fromisoformat(first[:10]) - timedelta(days=45), end, act_name(b.get("title", "")),
+                          b.get("stage") == "enacted"))
     return out
 
 
@@ -162,6 +166,10 @@ class Matcher:
                 found.setdefault((t.place, "name", t.name.lower()), [])
                 if t not in found[(t.place, "name", t.name.lower())]:
                     found[(t.place, "name", t.name.lower())].append(t)
+        # Companion bills share a name; when one of them became law, an article using the name means the law.
+        for key, ts in found.items():
+            if key[1] == "name" and len(ts) > 1 and sum(t.enacted for t in ts) == 1:
+                found[key] = [t for t in ts if t.enacted]
         # A number or name that fits two bills (one state reusing it in two sessions that both fit the
         # date, or two bills with the same name): not certain, so drop it.
         return sorted({ts[0].id for ts in found.values() if len(ts) == 1})
