@@ -409,3 +409,13 @@ export function updatedStamp(): { iso: string; time: string; day: string; year: 
   const time = `${parts.hour}${minute} ${parts.dayPeriod === "AM" ? "a.m." : "p.m."}`;
   return { iso: g, time, day: apDate(`${parts.year}-${parts.month}-${parts.day}`, false), year: parts.year };
 }
+
+/** How far a bill got, whatever its status now: 0 filed, 1 out of committee, 2 passed one chamber,
+ *  3 passed both chambers (a vetoed bill or an adopted resolution counts here), 4 became law. */
+export function furthestStep(b: Bill): number {
+  const seen = new Set([b.stage, ...b.stage_history.map((h) => h.stage)]);
+  if (seen.has("enacted")) return isResolution(b) ? 3 : 4;
+  if (seen.has("passed_both") || seen.has("vetoed")) return 3;
+  if (seen.has("passed_one_chamber")) return 2;
+  return b.cleared_committee ? 1 : 0;
+}
