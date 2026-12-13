@@ -1,11 +1,11 @@
 {
  "api": "gdelt",
  "days": {
-  "2026-12-13": 6
+  "2026-12-13": 14
  },
  "limit": "one request every 5 seconds (paced by the client)",
  "months": {
-  "2026-12": 6
+  "2026-12": 14
  },
  "runs": [
   {
@@ -16,6 +16,11 @@
   {
    "at": "2026-12-13T08:44:35Z",
    "calls": 5,
+   "job": "news"
+  },
+  {
+   "at": "2026-12-13T08:49:13Z",
+   "calls": 8,
    "job": "news"
   }
  ]
