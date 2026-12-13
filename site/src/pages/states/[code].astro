@@ -1,6 +1,6 @@
 ---
+import StatusColumns from "../../components/StatusColumns.astro";
 import Layout from "../../components/Layout.astro";
-import BillRow from "../../components/BillRow.astro";
 import { stateBills, bucket, byImportance, BUCKETS, STATES, TOPICS, url, plural, fmtNum, isLaw, summaries, plainName, fmtId, apDate, statusWords, statePositions, updatedOn, type Bill } from "../../lib/data";
 export function getStaticPaths() {
   return Object.keys(STATES).map((code) => ({ params: { code: code.toLowerCase() } }));
@@ -116,15 +116,6 @@ const updated = updatedOn();
 
   <section class="section" id="bills" aria-labelledby="all-bills">
     <h2 id="all-bills">All {plural(b.length, "AI bill")}</h2>
-    {groups.map((g) => g.list.length > 0 && (
-      <div class="section" style="margin-top:28px">
-        <h3 style="display:flex;align-items:center;gap:8px"><i class={`sq ${g.key}`}></i> {g.label}<span class="count">{g.list.length}</span></h3>
-        {g.key === "dead" ? (
-          <details><summary>Show {plural(g.list.length, "bill")} that died</summary><ul class="rows">{g.list.map((x) => <BillRow bill={x} showState={false} />)}</ul></details>
-        ) : (
-          <ul class="rows">{g.list.map((x) => <BillRow bill={x} showState={false} />)}</ul>
-        )}
-      </div>
-    ))}
+    <StatusColumns list={b} showState={false} level={3} id="all" />
   </section>
 </Layout>

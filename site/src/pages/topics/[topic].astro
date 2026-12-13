@@ -1,15 +1,14 @@
 ---
 import Layout from "../../components/Layout.astro";
-import BillRow from "../../components/BillRow.astro";
-import { bills, bucket, byImportance, BUCKETS, TOPICS, url, plural } from "../../lib/data";
+import StatusColumns from "../../components/StatusColumns.astro";
+import { bills, bucket, byImportance, TOPICS, url, plural } from "../../lib/data";
 export function getStaticPaths() {
   return Object.keys(TOPICS).map((topic) => ({ params: { topic } }));
 }
 const slug = Astro.params.topic!;
 const t = TOPICS[slug];
 const b = bills().filter((x) => x.topics.includes(slug)).sort(byImportance);
-const groups = BUCKETS.filter((k) => k.key !== "dead").map((k) => ({ ...k, list: b.filter((x) => bucket(x) === k.key) }));
-const enacted = groups[0].list;
+const enacted = b.filter((x) => bucket(x) === "enacted");
 ---
 <Layout title={t.label} description={t.blurb}>
   <header class="page-head">
@@ -17,7 +16,5 @@ const enacted = groups[0].list;
     <h1>{t.label}</h1>
     <p class="lede">{t.blurb} {plural(enacted.length, "law")} enacted in {plural(new Set(enacted.map((x) => x.jurisdiction.code)).size, "jurisdiction")}.</p>
   </header>
-  {groups.map((g) => g.list.length > 0 && (
-    <section class="section"><h2><i class={`sq ${g.key}`}></i> {g.label}<span class="count">{g.list.length}</span></h2><ul class="rows">{g.list.map((x) => <BillRow bill={x} />)}</ul></section>
-  ))}
+  <StatusColumns list={b} id="topic" />
 </Layout>

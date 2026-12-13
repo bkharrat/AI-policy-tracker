@@ -1,0 +1,78 @@
+---
+// Enacted, pending and stopped bills side by side, each column scrolling on its own.
+// On phones one column shows at a time, picked with the buttons above it.
+import { url, apDate, plainName, fmtId, bucket, byImportance, type Bill } from "../lib/data";
+interface Props { list: Bill[]; showState?: boolean; level?: 2 | 3; id: string }
+const { list, showState = true, level = 2, id } = Astro.props;
+const H = `h${level}`;
+
+const SUB: Record<string, string> = {
+  enacted: "", adopted: "Resolutions adopted (not laws)",
+  passed: "Passed both chambers", advancing: "Advancing", pending: "Introduced",
+  vetoed: "Vetoed", dead: "Died",
+};
+const cols = [
+  { key: "enacted", label: "Enacted", note: "Signed or otherwise became law.", parts: ["enacted", "adopted"] },
+  { key: "pending", label: "Pending", note: "Still moving, from introduced to passed.", parts: ["passed", "advancing", "pending"] },
+  { key: "stopped", label: "Vetoed or died", note: "Vetoed, or the session ended first.", parts: ["vetoed", "dead"] },
+].map((c) => {
+  const groups = c.parts.map((p) => ({ key: p, label: SUB[p], list: list.filter((b) => bucket(b) === p).sort(byImportance) })).filter((g) => g.list.length);
+  // The header counts laws only; adopted resolutions are listed under their own heading.
+  const count = c.key === "enacted" ? list.filter((b) => bucket(b) === "enacted").length : groups.reduce((n, g) => n + g.list.length, 0);
+  return { ...c, groups, count };
+});
+const first = cols.find((c) => c.groups.length)?.key ?? "enacted";
+---
+<div class="cols-wrap" data-first={first}>
+  <div class="colswitch" role="group" aria-label="Show bills that are">
+    {cols.map((c) => <button type="button" data-col={c.key} aria-pressed={c.key === first ? "true" : "false"}><span>{c.label}</span><span class="count">{c.count}</span></button>)}
+  </div>
+  <div class="cols">
+    {cols.map((c) => (
+      <div class={`col${c.key === first ? " on" : ""}`} data-col={c.key}>
+        <div class="col-head">
+          <i class={`sq ${c.key === "stopped" ? "dead" : c.key === "pending" ? "advancing" : "enacted"}`}></i>
+          <H class="col-title" id={`${id}-${c.key}`}>{c.label}</H><span class="count">{c.count}</span>
+        </div>
+        <p class="col-note">{c.note}</p>
+        {c.groups.length === 0 ? (
+          <p class="col-empty">None.</p>
+        ) : (
+          <div class="col-list" tabindex="0" role="region" aria-labelledby={`${id}-${c.key}`}>
+            {c.groups.map((g) => (
+              <>
+                {(g.label && (c.groups.length > 1 || c.key !== "enacted")) && <p class="col-sub"><i class={`sq ${g.key}`}></i>{g.label}<span class="count">{g.list.length}</span></p>}
+                <ul class="crows">
+                  {g.list.map((b) => (
+                    <li class="crow">
+                      <a href={url(`/bills/${b.id}/`)} title={plainName(b)}>
+                        <span class="crow-top">
+                          <span class="crow-id">{showState && b.jurisdiction.level === "state" ? `${b.jurisdiction.code} ` : ""}{fmtId(b)}</span>
+                          <span>{apDate(b.dates.last_action)}</span>
+                        </span>
+                        <span class="crow-title">{plainName(b)}</span>
+                        {b.tier === 2 && <span class="crow-t2">Contains AI provisions</span>}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ))}
+          </div>
+        )}
+      </div>
+    ))}
+  </div>
+</div>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>(".cols-wrap")) {
+    root.classList.add("js-cols");
+    const buttons = root.querySelectorAll<HTMLButtonElement>(".colswitch button");
+    const show = (key: string) => {
+      buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.col === key)));
+      root.querySelectorAll<HTMLElement>(".col").forEach((c) => c.classList.toggle("on", c.dataset.col === key));
+    };
+    buttons.forEach((b) => b.addEventListener("click", () => show(b.dataset.col!)));
+  }
+</script>

@@ -527,3 +527,38 @@ details > summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; paddin
   .tmap { gap: 2px; }
   .tile { font-size: 0.6rem; }
 }
+
+/* Enacted, pending and stopped bills side by side. Each column scrolls on its own;
+   on phones one column shows at a time, picked with the buttons above. */
+.cols-wrap { margin-top: 28px; }
+.cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.col { min-width: 0; border-top: 2px solid var(--ink); }
+.col-head { display: flex; align-items: center; gap: 8px; padding-top: 12px; }
+.col-title { margin: 0; font-family: var(--display); font-size: 1.3rem; line-height: 1.2; }
+.col-note { margin: 2px 0 10px; font-size: 0.8rem; color: var(--ink-3); }
+.col-list { max-height: min(72vh, 780px); overflow-y: auto; overscroll-behavior: contain; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); scrollbar-width: thin; }
+.col-list:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.col-sub { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; gap: 6px; margin: 0; padding: 9px 0 7px; background: var(--paper); border-bottom: 1px solid var(--rule); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); }
+.col-sub .count { margin-left: 2px; letter-spacing: 0; }
+.crows { list-style: none; margin: 0; padding: 0; }
+.crow a { display: block; padding: 10px 6px 11px 0; border-bottom: 1px solid var(--rule); text-decoration: none; color: var(--text-1); }
+.crow:last-child a { border-bottom: 0; }
+.crow a:hover .crow-title { text-decoration: underline; text-decoration-color: var(--rule-2); }
+.crow-top { display: flex; justify-content: space-between; gap: 8px; font-size: 0.75rem; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.crow-id { font-weight: 700; color: var(--ink-2); white-space: nowrap; }
+.crow-title { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-top: 3px; font-size: 0.88rem; line-height: 1.4; }
+.crow-t2 { display: block; margin-top: 3px; font-size: 0.72rem; color: var(--ink-3); }
+.col-empty { margin: 0; padding: 14px 0; border-top: 1px solid var(--rule); font-size: 0.88rem; color: var(--ink-3); }
+.colswitch { display: none; }
+@media (max-width: 760px) {
+  .cols { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .col-list { max-height: none; overflow: visible; }
+  .js-cols .colswitch { position: sticky; top: 48px; z-index: 5; display: flex; gap: 6px; margin: 0 -16px 16px; padding: 8px 16px; background: var(--paper); border-bottom: 1px solid var(--rule); }
+  .colswitch button { flex: 1 1 0; min-width: 0; min-height: 44px; display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; padding: 4px 6px; border: 1px solid var(--rule-2); border-radius: 8px; background: var(--paper); color: var(--text-1); font: inherit; font-size: 0.8rem; font-weight: 600; line-height: 1.2; cursor: pointer; }
+  .colswitch button .count { margin: 0; font-size: 0.75rem; }
+  .colswitch button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+  .colswitch button[aria-pressed="true"] .count { color: var(--paper); }
+  .js-cols .col { display: none; }
+  .js-cols .col.on { display: block; }
+  .js-cols .col-sub { top: 108px; }
+}
