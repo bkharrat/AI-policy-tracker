@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T08:40:15Z",
+ "generated": "2026-12-13T08:47:57Z",
  "articles": [
   {
    "url": "https://transparencycoalition.ai/news/new-jersey-lawmakers-advance-bill-holding-companies-liable-for-ai-harm",
@@ -9,6 +9,7 @@
    "outlet": "Transparency Coalition",
    "paywall": false,
    "bills": [
+    "nj-2026-a-5090",
     "nj-2026-s-4701"
    ],
    "states": [
@@ -26,12 +27,16 @@
    "domain": "route-fifty.com",
    "outlet": "Route Fifty",
    "paywall": false,
-   "bills": [],
+   "bills": [
+    "us-119-hr-633"
+   ],
    "states": [
     "VA"
    ],
-   "federal": false,
-   "topics": []
+   "federal": true,
+   "topics": [
+    "sexual-deepfakes"
+   ]
   },
   {
    "url": "https://route-fifty.com/artificial-intelligence/2026/12/california-lawmakers-ready-themselves-strengthen-ai-protections/417733",
@@ -174,6 +179,7 @@
    "paywall": false,
    "bills": [
     "il-2025-sb-0315",
+    "nj-2026-a-5089",
     "pa-2025-hb-2800",
     "pa-2025-hb-2829"
    ],
@@ -184,6 +190,7 @@
    ],
    "federal": false,
    "topics": [
+    "disclosure-labeling",
     "employment",
     "frontier-models",
     "health-care"
@@ -223,16 +230,23 @@
    "outlet": "Transparency Coalition",
    "paywall": false,
    "bills": [
+    "ma-2025-h-1931",
     "ma-2025-h-5479",
+    "ma-2025-h-76",
+    "ma-2025-s-301",
     "mi-2025-sb-0760",
+    "nc-2025-h-301",
     "nc-2025-s-988",
     "nj-2026-a-3064",
     "nj-2026-a-4728",
+    "nj-2026-a-5089",
+    "nj-2026-s-1802",
     "nj-2026-s-4088",
     "nj-2026-s-4474",
     "ny-2025-a-09349",
     "ny-2025-s-06954",
     "ny-2025-s-08451",
+    "oh-2025-hb-185",
     "pa-2025-hb-1925",
     "pa-2025-hb-2006",
     "pa-2025-hb-2637",
@@ -247,6 +261,7 @@
     "NC",
     "NJ",
     "NY",
+    "OH",
     "PA"
    ],
    "federal": false,
@@ -255,6 +270,7 @@
     "chatbots-minors",
     "consequential-decisions",
     "disclosure-labeling",
+    "election-deepfakes",
     "employment",
     "facial-recognition",
     "frontier-models",
@@ -292,16 +308,23 @@
    ],
    "bills": [
     "ca-2025-sb-813",
+    "ma-2025-h-1931",
     "ma-2025-h-5479",
+    "ma-2025-h-76",
+    "ma-2025-s-301",
     "mi-2025-sb-0760",
+    "nc-2025-h-301",
     "nc-2025-s-988",
     "nj-2026-a-3064",
     "nj-2026-a-4728",
+    "nj-2026-a-5089",
+    "nj-2026-s-1802",
     "nj-2026-s-4088",
     "nj-2026-s-4474",
     "ny-2025-a-09349",
     "ny-2025-s-06954",
     "ny-2025-s-08451",
+    "oh-2025-hb-185",
     "pa-2025-hb-1925",
     "pa-2025-hb-2006",
     "pa-2025-hb-2637",
