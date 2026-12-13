@@ -230,25 +230,25 @@ main.bleed { padding-bottom: 0; }
 .geomap .shapes path { stroke: #fff; stroke-width: 1; stroke-linejoin: round; fill: #eceae6; transition: fill 0.2s; }
 .geomap .shapes a:hover path, .geomap .shapes a:focus path, .geomap .shapes a.sel path { stroke: var(--ink); stroke-width: 2.2; }
 .geomap .shapes a:focus { outline: none; }
-.where[data-metric="enacted"] path[data-le="1"] { fill: #d6e0f4; } .where[data-metric="enacted"] path[data-le="2"] { fill: #98b2e2; }
-.where[data-metric="enacted"] path[data-le="3"] { fill: #4f78c6; } .where[data-metric="enacted"] path[data-le="4"] { fill: #173a7a; }
-.where[data-metric="alive"] path[data-la="1"] { fill: #fbe3b8; } .where[data-metric="alive"] path[data-la="2"] { fill: #f5bf6b; }
-.where[data-metric="alive"] path[data-la="3"] { fill: #e08f1f; } .where[data-metric="alive"] path[data-la="4"] { fill: #a65a00; }
-.where[data-metric="total"] path[data-lt="1"] { fill: #dcdde3; } .where[data-metric="total"] path[data-lt="2"] { fill: #b4b8c5; }
-.where[data-metric="total"] path[data-lt="3"] { fill: #7c8296; } .where[data-metric="total"] path[data-lt="4"] { fill: #3d4357; }
-.lg-enacted i.l1 { background: #d6e0f4; } .lg-enacted i.l2 { background: #98b2e2; } .lg-enacted i.l3 { background: #4f78c6; } .lg-enacted i.l4 { background: #173a7a; }
-.lg-alive i.l1 { background: #fbe3b8; } .lg-alive i.l2 { background: #f5bf6b; } .lg-alive i.l3 { background: #e08f1f; } .lg-alive i.l4 { background: #a65a00; }
-.lg-total i.l1 { background: #dcdde3; } .lg-total i.l2 { background: #b4b8c5; } .lg-total i.l3 { background: #7c8296; } .lg-total i.l4 { background: #3d4357; }
-.map-legend i.l0 { background: #eceae6; }
+.where[data-metric="enacted"] .shapes path { fill: var(--fe); }
+.where[data-metric="alive"] .shapes path { fill: var(--fa); }
+.where[data-metric="total"] .shapes path { fill: var(--ft); }
+.map-legend .lg-none { min-width: 0; margin-right: 10px; }
+.map-legend .lg-none i { width: 28px; background: #eceae6; }
+.map-legend .lg-ramp { position: relative; display: block; width: 260px; min-width: 0; padding-bottom: 16px; }
+.map-legend .lg-ramp > i { height: 10px; }
+.map-legend .lg-tick { position: absolute; top: 13px; min-width: 0; transform: translateX(-50%); white-space: nowrap; }
+.map-legend .lg-tick:first-of-type { transform: none; }
+.map-legend .lg-tick:last-of-type { transform: translateX(-100%); }
 .geomap .labels text { pointer-events: none; font-family: var(--text); font-size: 12px; fill: var(--ink); text-anchor: middle; }
 .geomap .labels .code { font-weight: 700; }
 .geomap .labels .callout { text-anchor: start; }
 .geomap .labels line { stroke: #9a978f; stroke-width: 0.8; }
 .geomap .labels tspan.v { display: none; }
 .where[data-metric="enacted"] .labels tspan.v-enacted, .where[data-metric="alive"] .labels tspan.v-alive, .where[data-metric="total"] .labels tspan.v-total { display: inline; }
-.where[data-metric="enacted"] .lab[data-le="4"]:not([data-callout]) text,
-.where[data-metric="alive"] .lab[data-la="4"]:not([data-callout]) text,
-.where[data-metric="total"] .lab[data-lt="4"]:not([data-callout]) text { fill: #fff; }
+.where[data-metric="enacted"] .lab[data-de]:not([data-callout]) text,
+.where[data-metric="alive"] .lab[data-da]:not([data-callout]) text,
+.where[data-metric="total"] .lab[data-dt]:not([data-callout]) text { fill: #fff; }
 .state-card { flex: 1 1 260px; min-width: 240px; }
 .card-top { border-top: 3px solid var(--ink); padding-top: 12px; }
 .card-name { margin: 0; font-family: var(--display); font-size: 1.5rem; font-weight: 700; color: var(--ink); }

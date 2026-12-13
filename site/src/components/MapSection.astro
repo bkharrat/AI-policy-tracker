@@ -30,24 +30,50 @@ const METRICS: { key: Metric; label: string; legend: string; rank: string }[] = 
   { key: "alive", label: "Bills in play", legend: "AI bills still in play", rank: "Most bills in play" },
   { key: "total", label: "All bills", legend: "All AI bills since 2025", rank: "Most AI bills" },
 ];
-// Five classes per view: none, then four steps that start at round numbers (1, 2, 5, 10, 20, 25, 50, 100 ...)
-// near that view's 40th, 70th and 90th percentiles. For laws this gives 1–4, 5–9, 10–19 and 20 or more.
-const ROUND = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
-function thresholds(vals: number[]): number[] {
-  const s = vals.filter((x) => x > 0).sort((a, b) => a - b);
-  if (s.length === 0) return [1, 2, 5, 10];
-  const q = (p: number) => s[Math.min(s.length - 1, Math.floor(p * s.length))];
-  const near = (x: number) => ROUND.reduce((best, r) => (Math.abs(Math.log(r / x)) < Math.abs(Math.log(best / x)) ? r : best), ROUND[0]);
-  const t = [1, near(q(0.4)), near(q(0.7)), near(q(0.9))];
-  for (let i = 1; i < t.length; i++) if (t[i] <= t[i - 1]) t[i] = ROUND.find((r) => r > t[i - 1]) ?? t[i - 1] + 1;
-  return t;
-}
-const TH = Object.fromEntries(METRICS.map((m) => [m.key, thresholds(Object.keys(STATES).map((c) => v(m.key, c)))])) as Record<Metric, number[]>;
-const level = (m: Metric, n: number) => (n <= 0 ? 0 : n < TH[m][1] ? 1 : n < TH[m][2] ? 2 : n < TH[m][3] ? 3 : 4);
-const legendLabels = (m: Metric) => {
-  const t = TH[m];
-  const r = (a: number, b: number) => (a === b ? `${a}` : `${a}–${b}`);
-  return ["None", r(1, t[1] - 1), r(t[1], t[2] - 1), r(t[2], t[3] - 1), `${t[3]} or more`];
+// One continuous scale per view instead of steps: every count gets its own shade, darker for more,
+// on a log scale so the many states with a few bills stay apart and the leader does not wash out the rest.
+// Colors are mixed in OKLab so equal steps in the count look like equal steps in shade.
+// Three stops each (light, a full-strength middle, dark) so the middle shades stay clear instead of going gray.
+const RAMP: Record<Metric, [string, string, string]> = { enacted: ["#dde7f7", "#4d7bd0", "#0e2c66"], alive: ["#fcebcc", "#e08f1f", "#6b3400"], total: ["#e5e6eb", "#7c8296", "#22273a"] };
+const toLin = (c: number) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4);
+const toSrgb = (c: number) => (c <= 0.0031308 ? 12.92 * c : 1.055 * c ** (1 / 2.4) - 0.055);
+const hex2lab = (h: string) => {
+  const [r, g, b] = [1, 3, 5].map((i) => toLin(parseInt(h.slice(i, i + 2), 16) / 255));
+  const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b);
+  const m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b);
+  const q = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b);
+  return [0.2104542553 * l + 0.793617785 * m - 0.0040720468 * q, 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * q, 0.0259040371 * l + 0.7827717662 * m - 0.808675766 * q];
+};
+const lab2hex = ([L, A, B]: number[]) => {
+  const l = (L + 0.3963377774 * A + 0.2158037573 * B) ** 3, m = (L - 0.1055613458 * A - 0.0638541728 * B) ** 3, q = (L - 0.0894841775 * A - 1.291485548 * B) ** 3;
+  const rgb = [4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * q, -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * q, -0.0041960863 * l - 0.7034186147 * m + 1.707614701 * q];
+  return "#" + rgb.map((c) => Math.round(Math.min(1, Math.max(0, toSrgb(c))) * 255).toString(16).padStart(2, "0")).join("");
+};
+// Each view's scale runs from its smallest nonzero count to its largest.
+const nonzero = (m: Metric) => Object.keys(STATES).map((c) => v(m, c)).filter((n) => n > 0);
+const MAX = Object.fromEntries(METRICS.map((m) => [m.key, Math.max(1, ...nonzero(m.key))])) as Record<Metric, number>;
+const MIN = Object.fromEntries(METRICS.map((m) => [m.key, Math.min(MAX[m.key], ...nonzero(m.key))])) as Record<Metric, number>;
+const pos = (m: Metric, n: number) => (MAX[m] <= MIN[m] ? 1 : Math.max(0, Math.log(n / MIN[m]) / Math.log(MAX[m] / MIN[m])));
+const shadeAt = (m: Metric, t: number) => {
+  const [a, mid, b] = RAMP[m].map(hex2lab);
+  const [from, to, k] = t <= 0.5 ? [a, mid, t * 2] : [mid, b, (t - 0.5) * 2];
+  return lab2hex(from.map((x, i) => x + (to[i] - x) * k));
+};
+const NONE = "#eceae6";
+const shade = (m: Metric, n: number) => (n <= 0 ? NONE : shadeAt(m, pos(m, n)));
+// White labels on the darker shades (OKLab lightness under 0.6).
+const dark = (m: Metric, n: number) => (n > 0 && hex2lab(shade(m, n))[0] < 0.6 ? "1" : undefined);
+const fills = (c: string) => `--fe:${shade("enacted", v("enacted", c))};--fa:${shade("alive", v("alive", c))};--ft:${shade("total", v("total", c))}`;
+// Legend: the ramp as a bar, with round numbers marked where they fall and the highest count at the end.
+const ramp = (m: Metric) => `linear-gradient(to right, ${[0, 0.25, 0.5, 0.75, 1].map((t) => `${shadeAt(m, t)} ${t * 100}%`).join(", ")})`;
+const ticks = (m: Metric) => {
+  const out = [{ n: MIN[m], at: 0 }];
+  for (const r of [2, 5, 10, 20, 50, 100, 200, 500]) {
+    const at = pos(m, r) * 100;
+    if (r > MIN[m] && r < MAX[m] && at - out[out.length - 1].at >= 14 && 100 - at >= 14) out.push({ n: r, at });
+  }
+  if (MAX[m] > MIN[m]) out.push({ n: MAX[m], at: 100 });
+  return out;
 };
 const ranked = (m: Metric) => Object.keys(STATES).map((c) => ({ code: c, name: STATES[c], n: v(m, c) })).sort((a, b) => b.n - a.n);
 const lead = ranked("enacted")[0];
@@ -76,7 +102,8 @@ const Heading = headingLevel;
   {METRICS.map((m) => (
     <div class={`map-legend lg-${m.key}`}>
       <b>{m.legend}</b>
-      {legendLabels(m.key).map((t, i) => <span><i class={`l${i}`}></i>{t}</span>)}
+      <span class="lg-none"><i></i>None</span>
+      <span class="lg-ramp"><i style={`background:${ramp(m.key)}`}></i>{ticks(m.key).map((t) => <span class="lg-tick" style={`left:${t.at.toFixed(1)}%`}>{fmtNum(t.n)}</span>)}</span>
     </div>
   ))}
   <div class="map-row">
@@ -87,13 +114,13 @@ const Heading = headingLevel;
             <a href={url(`/states/${s.code.toLowerCase()}`)} class={s.code === lead.code ? "sel" : undefined}
                aria-label={`${s.name}: ${v("enacted", s.code)} AI laws, ${v("alive", s.code)} bills in play, ${v("total", s.code)} AI bills`}
                data-name={s.name} data-enacted={v("enacted", s.code)} data-alive={v("alive", s.code)} data-total={v("total", s.code)} data-stopped={v("stopped", s.code)}>
-              <path d={s.d} data-le={level("enacted", v("enacted", s.code))} data-la={level("alive", v("alive", s.code))} data-lt={level("total", v("total", s.code))} />
+              <path d={s.d} style={fills(s.code)} />
             </a>
           ))}
         </g>
         <g class="labels" aria-hidden="true">
           {states.map((s: any) => (
-            <g class="lab" data-le={level("enacted", v("enacted", s.code))} data-la={level("alive", v("alive", s.code))} data-lt={level("total", v("total", s.code))} data-callout={s.callout || s.code === "HI" ? "1" : undefined}>
+            <g class="lab" data-de={dark("enacted", v("enacted", s.code))} data-da={dark("alive", v("alive", s.code))} data-dt={dark("total", v("total", s.code))} data-callout={s.callout || s.code === "HI" ? "1" : undefined}>
               {s.callout ? (
                 <>
                   <line x1={s.cx} y1={s.cy} x2="928" y2={s.callout - 4} />
