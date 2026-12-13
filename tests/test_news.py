@@ -95,7 +95,16 @@ def gdelt_with(responses):
     g = news.Gdelt(FakeQuota())
     waits = []
     g.sleep = waits.append
-    g.session.get = lambda *a, **k: responses.pop(0)
+    calls = []
+
+    def get(url, **k):
+        calls.append(url)
+        r = responses.pop(0)
+        if isinstance(r, Exception):
+            raise r
+        return r
+    g.session.get = get
+    g.calls = calls
     return g, waits
 
 
@@ -119,3 +128,10 @@ def test_gdelt_gives_up_after_repeated_slow_down():
 def test_page_text_reads_subheadings():
     text, _ = news.page_text("<h3>A 3065: Name, image</h3><p>New Jersey</p>")
     assert "A 3065" in text
+
+
+def test_gdelt_retries_dropped_connections_then_tries_http():
+    g, waits = gdelt_with([news.requests.ConnectionError("closed"), news.requests.ConnectionError("closed"),
+                           FakeResponse(200)])
+    assert g.search("q") == []
+    assert waits == [15, 45] and g.calls[0].startswith("https://") and g.calls[2].startswith("http://")

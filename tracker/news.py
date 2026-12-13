@@ -173,21 +173,31 @@ class Gdelt:
         wait = GDELT_PAUSE - (time.monotonic() - self.last)
         if wait > 0:
             self.sleep(wait)
-        # GitHub's runners share addresses, so GDELT sometimes says "slow down" to a first request.
-        # Wait and try again a few times before giving up on GDELT for the night.
+        # GitHub's runners share addresses, so GDELT sometimes says "slow down" to a first request, or drops
+        # the connection when it is busy. Wait and try again a few times (the last tries over plain http,
+        # which GDELT also serves) before giving up on GDELT for the night.
+        params = {"query": query, "mode": "ArtList", "format": "json", "maxrecords": n, "timespan": timespan, "sort": "DateDesc"}
+        r = None
         for attempt in range(len(GDELT_BACKOFF) + 1):
             self.quota.take()
             self.last = time.monotonic()
-            r = self.session.get(GDELT, params={"query": query, "mode": "ArtList", "format": "json", "maxrecords": n,
-                                                "timespan": timespan, "sort": "DateDesc"}, timeout=60)
-            if r.status_code != 429:
-                break
-            if attempt == len(GDELT_BACKOFF):
-                raise OverBudget("GDELT asked us to slow down")
+            endpoint = GDELT if attempt < 2 else GDELT.replace("https://", "http://")
             try:
-                pause = min(int(r.headers.get("Retry-After") or 0), 120)
-            except ValueError:
-                pause = 0
+                r = self.session.get(endpoint, params=params, timeout=60)
+                problem = None if r.status_code != 429 and r.status_code < 500 else f"HTTP {r.status_code}"
+            except (requests.ConnectionError, requests.Timeout) as e:
+                problem = type(e).__name__
+            if problem is None:
+                break
+            print(f"GDELT try {attempt + 1}: {problem}")
+            if attempt == len(GDELT_BACKOFF):
+                raise OverBudget(f"GDELT kept refusing ({problem})")
+            pause = 0
+            if r is not None and problem.startswith("HTTP"):
+                try:
+                    pause = min(int(r.headers.get("Retry-After") or 0), 120)
+                except ValueError:
+                    pause = 0
             self.sleep(max(pause, GDELT_BACKOFF[attempt]))
             self.last = time.monotonic()
         r.raise_for_status()
