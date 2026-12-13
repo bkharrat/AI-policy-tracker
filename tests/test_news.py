@@ -162,3 +162,8 @@ def test_bing_page_instead_of_results_stops_bing():
     b.session.get = lambda *a, **k: type("R", (), {"status_code": 200, "content": b"<!DOCTYPE html><html>captcha</html>", "raise_for_status": lambda self: None})()
     with pytest.raises(news.OverBudget):
         b.search("q")
+
+
+def test_page_text_reads_language():
+    assert news.page_text('<html lang="es-AR"><p>California prohíbe</p></html>')[1]["lang"] == "es"
+    assert "lang" not in news.page_text("<p>no language given</p>")[1]

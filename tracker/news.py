@@ -73,6 +73,8 @@ BLOCKED = {
     "prnewswire.com", "businesswire.com", "globenewswire.com", "einpresswire.com", "accesswire.com",
     "newswire.com", "openpr.com", "issuewire.com", "medium.com", "substack.com", "linkedin.com",
     "msn.com", "yahoo.com", "flipboard.com", "newsbreak.com", "ground.news", "biztoc.com",
+    # Law-firm client alerts, republished: marketing, however useful.
+    "jdsupra.com", "natlawreview.com", "lexology.com",
 }
 # Sites that ask readers to subscribe; their articles are marked so readers know before they click.
 PAYWALLED = {"nytimes.com", "washingtonpost.com", "wsj.com", "bloomberg.com", "bgov.com", "bloomberglaw.com",
@@ -168,6 +170,9 @@ def page_text(raw: str) -> tuple[str, dict]:
         if m:
             meta[prop] = html.unescape(m.group(1))
     body = re.sub(r"(?is)<(script|style|noscript|nav|footer|aside)\b.*?</\1>", " ", raw)
+    lang = re.search(r'(?i)<html\b[^>]*\blang=["\']?([A-Za-z]{2,3})', raw)
+    if lang:
+        meta["lang"] = lang.group(1).lower()
     meta["links"] = [html.unescape(h) for h in re.findall(r'(?i)<a\b[^>]*href=["\']([^"\']*(?:legiscan\.com|congress\.gov)/[^"\']+)', body)]
     paras = re.findall(r"(?is)<(p|h[1-4]|li|blockquote)\b[^>]*>(.*?)</\1>", body)
     text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", p)) for _, p in paras)
@@ -412,7 +417,8 @@ def run(max_bills: int, fetch_pages: bool = True, today: date | None = None) -> 
     added = 0
     for url, c in order:
         dom = domain(url)
-        if dom in BLOCKED or (c.get("country") and c["country"] != "United States"):
+        # Government sites publish press releases, which the news page leaves out.
+        if dom in BLOCKED or dom.endswith(".gov") or (c.get("country") and c["country"] != "United States"):
             continue
         when = date.fromisoformat(c["date"])
         if (today - when).days > KEEP_DAYS:
@@ -441,7 +447,11 @@ def run(max_bills: int, fetch_pages: bool = True, today: date | None = None) -> 
             bill_ids = sorted(set(matcher.match(" ".join([title, c.get("summary", ""), text]), when))
                               | set(matcher.match_links(meta.get("links", []))))
             prior = {"bills": bill_ids, "site": meta.get("og:site_name"), "read": bool(text), "on": today.isoformat()}
+            if meta.get("lang"):
+                prior["lang"] = meta["lang"]
             checked[url] = prior
+        if not prior.get("lang", "en").lower().startswith("en"):
+            continue  # the page says it is not in English
         bill_ids = prior["bills"]
         # An article that names no bill stays only if its headline is about AI policy and its site is
         # not plainly foreign (Bing, unlike GDELT, can't be limited to US outlets).
@@ -462,7 +472,11 @@ def run(max_bills: int, fetch_pages: bool = True, today: date | None = None) -> 
             or bool(re.search(r"\bCongress|\bfederal\b|\bWhite House\b|\bTrump\b", a["title"]))
         a["topics"] = sorted({t for i in a["bills"] if i in by_id for t in by_id[i].get("topics", [])})
 
-    kept = fold_copies([a for a in articles.values() if (today - date.fromisoformat(a["date"])).days <= KEEP_DAYS])
+    def allowed(a: dict) -> bool:  # rules can tighten after an article was kept; apply them to the old ones too
+        lang = checked.get(a["url"], {}).get("lang", "en")
+        return a["domain"] not in BLOCKED and not a["domain"].endswith(".gov") and lang.startswith("en")
+    kept = fold_copies([a for a in articles.values()
+                        if (today - date.fromisoformat(a["date"])).days <= KEEP_DAYS and allowed(a)])
     stories = group(kept)
     out = {"generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "articles": sorted(kept, key=lambda a: (a["date"], a["url"]), reverse=True), "stories": stories}
