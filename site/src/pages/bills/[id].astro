@@ -1,6 +1,6 @@
 ---
 import Layout from "../../components/Layout.astro";
-import { bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, type Bill } from "../../lib/data";
+import { bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, type Bill, safeUrl } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
@@ -81,7 +81,7 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
         <>
           <h2>What it does</h2>
           <ul class="points">{sum.points.map((p) => <li>{p}</li>)}</ul>
-          <p class="note">Summary written from the bill text and checked against it. {bill.text_url && <a href={bill.text_url}>Read the full text ›</a>}</p>
+          <p class="note">Summary written from the bill text and checked against it. {bill.text_url && <a href={safeUrl(bill.text_url)}>Read the full text ›</a>}</p>
         </>
       ) : bill.summary.text ? (
         <>
@@ -131,7 +131,7 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
                   <p>{g.orgs.map((x, i) => <>{i > 0 && ", "}{orgHref(x.organization) ? <a href={orgHref(x.organization)!}>{orgName(x.organization)}</a> : orgName(x.organization)}</>)}</p>
                 </div>
               ))}
-              <p class="note">Source: <a href={positions[0].source_url}>{srcName}</a>, retrieved {apDate(posData.retrieved_at.slice(0, 10))}.</p>
+              <p class="note">Source: <a href={safeUrl(positions[0].source_url)}>{srcName}</a>, retrieved {apDate(posData.retrieved_at.slice(0, 10))}.</p>
             </>
           ) : (
             <p class="quiet">No organization is on record about this bill in {posData.source ?? `${bill.jurisdiction.name}'s lobbying records`}.</p>
@@ -148,7 +148,7 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
                 {bill.tier === 2 && " This is a broad bill, so most of these reports likely concern its other provisions."} Each row is one quarterly report; the client is who paid, the firm is who lobbied for them.</p>
               <div class="table-scroll">
                 <table class="table"><thead><tr><th scope="col" style="width:40%">Client</th><th scope="col" style="width:35%">Lobbying firm</th><th scope="col" style="width:15%">Quarter</th><th scope="col" style="width:10%"><span class="quiet">Report</span></th></tr></thead>
-                  <tbody>{lob.map((l) => <tr><td>{orgHref(l.client) ? <a href={orgHref(l.client)!}>{orgName(l.client)}</a> : orgName(l.client)}</td><td>{l.registrant === l.client ? "In-house" : orgName(l.registrant)}</td><td class="tabular">{l.period}</td><td><a href={l.url}>Report</a></td></tr>)}</tbody>
+                  <tbody>{lob.map((l) => <tr><td>{orgHref(l.client) ? <a href={orgHref(l.client)!}>{orgName(l.client)}</a> : orgName(l.client)}</td><td>{l.registrant === l.client ? "In-house" : orgName(l.registrant)}</td><td class="tabular">{l.period}</td><td><a href={safeUrl(l.url)}>Report</a></td></tr>)}</tbody>
                 </table>
               </div>
             </>
@@ -182,8 +182,8 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
         <p>{bill.tier === 1 ? "AI is the bill's main subject." : "It is a broader bill with a substantive AI section."} {bill.inclusion_reason.startsWith("Reviewed") ? `${bill.inclusion_reason}.` : `Rule applied: ${bill.inclusion_reason}.`}{!bill.has_text && " Its text could not be read yet, so this is based on the official title and description."}</p>
         {bill.flags && bill.flags.filter((f) => f !== superseded).length > 0 && <ul class="notes">{bill.flags.filter((f) => f !== superseded).map((f) => <li>{f}</li>)}</ul>}
         <p class="links">
-          {bill.text_url && <a href={bill.text_url}>Bill text</a>}
-          {bill.sources.map((s) => <a href={s.url}>{s.name.replace(/ \(.*\)/, "")}</a>)}
+          {bill.text_url && <a href={safeUrl(bill.text_url)}>Bill text</a>}
+          {bill.sources.map((s) => <a href={safeUrl(s.url)}>{s.name.replace(/ \(.*\)/, "")}</a>)}
           <a href={issue}>Report an error</a>
         </p>
       </div>

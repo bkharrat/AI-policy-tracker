@@ -14,6 +14,7 @@ import json
 import os
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import date, timedelta
 from pathlib import Path
 
 import requests
@@ -79,6 +80,8 @@ def main() -> None:
     candidates = json.loads(LS_STATE.read_text()).get("candidates", {}) if LS_STATE.exists() else {}
     key = os.environ.get("LEGISCAN_API_KEY", "")
     todo = []
+    today = date.today().isoformat()
+    week_ago = (date.today() - timedelta(days=7)).isoformat()
     for bid in candidates:
         path = BILLS / f"{bid}.json"
         if not path.exists():
@@ -87,8 +90,11 @@ def main() -> None:
         if not doc:
             continue
         known = index.get(bid)
-        if known and known.get("doc_id") == doc["doc_id"] and (not known.get("ok") or (TEXT / f"{bid}.txt").exists()):
-            continue
+        if known and known.get("doc_id") == doc["doc_id"]:
+            if known.get("ok") and (TEXT / f"{bid}.txt").exists():
+                continue
+            if not known.get("ok") and known.get("at", "") > week_ago:  # unreadable: tried again once a week
+                continue
         todo.append((bid, doc))
 
     start, ok_n, fail_n, ls_calls = time.monotonic(), 0, 0, 0
@@ -109,11 +115,12 @@ def main() -> None:
             bid, doc, text, how = f.result()
             if how == "state":
                 (TEXT / f"{bid}.txt").write_text(text)
-                index[bid] = {"doc_id": doc["doc_id"], "date": doc.get("date"), "ok": True, "via": "state", "chars": len(text)}
+                index[bid] = {"doc_id": doc["doc_id"], "date": doc.get("date"), "ok": True, "via": "state", "chars": len(text), "at": today}
                 ok_n += 1
             else:
                 retry.append((bid, doc))
             if time.monotonic() - start > TIME_LIMIT:
+                pool.shutdown(wait=False, cancel_futures=True)  # a plain break would still wait for every queued download
                 break
 
     quota = Quota("legiscan", run_cap=LEGISCAN_TEXT_CALLS) if key else None
@@ -133,7 +140,7 @@ def main() -> None:
             ok_n += 1
         else:
             fail_n += 1
-        index[bid] = {"doc_id": doc["doc_id"], "date": doc.get("date"), "ok": good, "via": "legiscan", "chars": len(text)}
+        index[bid] = {"doc_id": doc["doc_id"], "date": doc.get("date"), "ok": good, "via": "legiscan", "chars": len(text), "at": today}
 
     INDEX.parent.mkdir(parents=True, exist_ok=True)
     INDEX.write_text(json.dumps(index, indent=0, sort_keys=True))

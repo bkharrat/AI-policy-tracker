@@ -72,11 +72,17 @@ class Client:
             except OverBudget as e:
                 raise Budget(str(e))
             self.calls += 1
-            r = self.s.get(API, params={"key": self.key, "op": op, **params}, timeout=180)
+            # LegiScan takes the key only in the URL, and requests puts the URL in its error messages: errors
+            # are raised again without it, since scan() and others print them to the public Actions log.
+            try:
+                r = self.s.get(API, params={"key": self.key, "op": op, **params}, timeout=180)
+            except requests.RequestException as e:
+                raise requests.RequestException(f"LegiScan {op}: {type(e).__name__}") from None
             if r.status_code >= 500:
                 time.sleep(5 * (attempt + 1))
                 continue
-            r.raise_for_status()
+            if r.status_code >= 400:
+                raise requests.HTTPError(f"LegiScan {op} answered HTTP {r.status_code}")
             data = r.json()
             if data.get("status") != "OK":
                 if "maximum query count" in str(data):  # the month's quota is used up: every further call fails
@@ -84,8 +90,7 @@ class Client:
                     raise Budget("LegiScan says this month's query limit is reached")
                 raise RuntimeError(f"LegiScan {op} error: {str(data)[:300]}")
             return data
-        r.raise_for_status()
-        return {}
+        raise requests.HTTPError(f"LegiScan {op} answered HTTP {r.status_code} three times")
 
 
 def _rows(obj) -> list[dict]:
@@ -179,14 +184,19 @@ def scan(c: Client, state: dict) -> tuple[dict[str, str], int]:
                 total += prev["total"]
             continue
         hits, n = {}, 0
+        keys = watch_keys(watch, sess)
         for b in _rows(ml):
             if "bill_id" not in b:
                 continue
             n += 1
             head = clean(f"{b.get('title') or ''}. {b.get('description') or ''}", terms)
-            watched = (sess["state"], re.sub(r"[^A-Z0-9]", "", str(b.get("number") or "").upper())) in watch_keys(watch, sess)
+            watched = (sess["state"], re.sub(r"[^A-Z0-9]", "", str(b.get("number") or "").upper())) in keys
             if watched or terms.core.search(head) or terms.strong.search(head) or terms.standalone_ai.search(head):
                 hits[str(b["bill_id"])] = b.get("change_hash", "")
+        if n == 0 and prev:  # an empty list is an API hiccup, not a session without bills: keep the last scan
+            found.update(prev["found"])
+            total += prev["total"]
+            continue
         cache[sid] = {"at": now.isoformat(), "found": hits, "total": n}
         found.update(hits)
         total += n

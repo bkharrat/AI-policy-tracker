@@ -1,7 +1,7 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
-import { orgs, orgData, bills, url, fmtMoney, fmtDate, plural, STATE_NAME, POSITION_LABEL, orgName, plainName, type Org, type Bill } from "../../lib/data";
+import { orgs, orgData, bills, url, fmtMoney, fmtDate, plural, STATE_NAME, POSITION_LABEL, orgName, plainName, type Org, type Bill, safeUrl } from "../../lib/data";
 
 export function getStaticPaths() {
   return orgs().map((o) => ({ params: { slug: o.slug }, props: { o } }));
@@ -94,7 +94,7 @@ const totalFed = f?.total_by_year ? Object.values(f.total_by_year).reduce((a, b)
           ))}</ul>
         </div>
       ))}
-      <p class="quiet small">Source: <a href={data.states[s.code]?.source_url}>{data.states[s.code]?.source}</a>.{s.code === "TX" && " Texas records are incomplete at the moment."}</p>
+      <p class="quiet small">Source: <a href={safeUrl(data.states[s.code]?.source_url)}>{data.states[s.code]?.source}</a>.{s.code === "TX" && " Texas records are incomplete at the moment."}</p>
     </section>
   ))}
 
@@ -103,7 +103,7 @@ const totalFed = f?.total_by_year ? Object.values(f.total_by_year).reduce((a, b)
       <h2>What it told Congress it was lobbying on</h2>
       <p class="quiet small">From the issue descriptions in its quarterly reports, newest first.</p>
       <ol class="ledger activities">{f.activities.map((a) => (
-        <li><time>{a.period}</time><span>“{a.text}”</span><span class="stage">{a.registrant === o.aka.find((n) => n.toUpperCase() === a.registrant.toUpperCase()) ? "In-house" : a.registrant}. <a href={a.url}>Report</a></span></li>
+        <li><time>{a.period}</time><span>“{a.text}”</span><span class="stage">{a.registrant === o.aka.find((n) => n.toUpperCase() === a.registrant.toUpperCase()) ? "In-house" : a.registrant}. <a href={safeUrl(a.url)}>Report</a></span></li>
       ))}</ol>
     </section>
   )}

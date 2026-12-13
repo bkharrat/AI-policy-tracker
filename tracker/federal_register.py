@@ -151,13 +151,18 @@ def main() -> None:
     terms = load_terms()
     ov_path = OUT.parent / "overrides.json"
     overrides = json.loads(ov_path.read_text()) if ov_path.exists() else {}
+    published_before = {r["id"] for r in json.loads(OUT.read_text())} if OUT.exists() else set()
     for d in docs:
         if d["document_number"] in seen:
             continue
         seen.add(d["document_number"])
         title = clean(d.get("title"), terms)
         needs_text = not (terms.core.search(title) or terms.standalone_ai.search(title))
-        verdict = decide(d, full_text(d, session) if needs_text else None)
+        text = full_text(d, session) if needs_text else None
+        verdict = decide(d, text)
+        if (verdict != "publish" and needs_text and text is None and d.get("type") == "Presidential Document"
+                and d.get("raw_text_url") and f"fr-{d['document_number']}" in published_before):
+            verdict = "publish"  # its text failed to download tonight: keep the last published decision
         o = overrides.get(f"fr-{d['document_number']}")
         if o and "tier" in o:
             verdict = "publish" if o["tier"] in (1, 2) else "drop"

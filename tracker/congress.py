@@ -51,6 +51,7 @@ URL_TYPES = {"HR": "house-bill", "S": "senate-bill", "HJRES": "house-joint-resol
 class Client:
     def __init__(self, key: str):
         self.s = requests.Session()
+        self.s.headers["X-Api-Key"] = key  # a header, so the key never appears in a URL an error message prints
         self.key, self.calls = key, 0
         self.quota = Quota("congress")  # 5,000 an hour, shared with the federal workflow
 
@@ -58,7 +59,7 @@ class Client:
         for attempt in range(4):
             self.quota.take()
             self.calls += 1
-            r = self.s.get(f"{API}{path}", params={"api_key": self.key, "format": "json", **params}, timeout=60)
+            r = self.s.get(f"{API}{path}", params={"format": "json", **params}, timeout=60)
             if r.status_code == 429:  # the hour's limit: stop, and keep every run off the API for an hour
                 self.quota.exhausted(datetime.now(timezone.utc) + timedelta(hours=1))
                 raise OverBudget("Congress.gov says this hour's limit is reached")
@@ -91,7 +92,7 @@ def govinfo_hits(key: str) -> set[tuple[str, str]]:
             body = {"query": f"collection:(BILLS) AND congress:{CONGRESS} AND {q}", "pageSize": 1000, "offsetMark": mark,
                     "sorts": [{"field": "score", "sortOrder": "DESC"}]}
             quota.take()
-            r = s.post(GOVINFO, params={"api_key": key}, json=body, timeout=90)
+            r = s.post(GOVINFO, headers={"X-Api-Key": key}, json=body, timeout=90)
             r.raise_for_status()
             data = r.json()
             for res in data.get("results", []):
@@ -114,9 +115,14 @@ def bill_text(c: Client, btype: str, num: str) -> str | None:
             m = re.search(r"((?:BILLS|PLAW)-[0-9a-z]+)\.htm", f.get("url", ""))
             if m:
                 pkg = m.group(1)
-                r = requests.get(f"https://www.govinfo.gov/content/pkg/{pkg}/html/{pkg}.htm", timeout=90)
+                try:
+                    r = requests.get(f"https://www.govinfo.gov/content/pkg/{pkg}/html/{pkg}.htm", timeout=90)
+                except requests.RequestException as e:
+                    raise RuntimeError(f"text of {pkg} could not be downloaded ({type(e).__name__})") from None
                 if r.ok:
                     return extract_text(r.content, "text/html")
+                if r.status_code == 429 or r.status_code >= 500:
+                    raise RuntimeError(f"text of {pkg} could not be downloaded (GovInfo answered {r.status_code})")
     return None
 
 
@@ -199,7 +205,7 @@ def build(c: Client, item: dict, previous: dict | None, today: date, overrides: 
     btype, num = item["type"].upper(), str(item["number"])
     b = fetch_bundle(c, item)
     detail, summaries, text = b["detail"], b["summaries"], b["text"]
-    crs = html.unescape(re.sub(r"<[^>]+>", " ", sorted(summaries, key=lambda s: s.get("updateDate") or "")[-1]["text"])).strip() if summaries else None
+    crs = html.unescape(re.sub(r"<[^>]+>", " ", sorted(summaries, key=lambda s: s.get("updateDate") or "")[-1].get("text") or "")).strip() if summaries else None
     decision = classify(detail.get("title") or item.get("title"), crs, text, "resolution" if btype in EXCLUDED_TYPES else None)
     tier, reason = decision.tier, decision.reason
     # A reviewed bill keeps the reviewer's call, so a bill the rules hold for review can still be published.
@@ -280,7 +286,7 @@ def main() -> None:
             cands.append(b)
     built = 0
     overrides = load_overrides()
-    stopped = ""
+    stopped, skipped = "", 0
     for b in cands:
         rid = f"us-{CONGRESS}-{b['type'].lower()}-{b['number']}"
         out = BILLS / f"{rid}.json"
@@ -294,6 +300,10 @@ def main() -> None:
         except OverBudget as e:  # the rest wait for the next run: their update dates are not marked seen
             stopped = f"; stopped early ({e})"
             break
+        except Exception as e:  # one bad bill (a failed download, an odd record) must not stop the rest
+            skipped += 1
+            print(f"::warning::{rid} skipped, tried again next run: {e}")
+            continue
         built += 1
         state["candidates"][rid] = {"tier": tier, "reason": reason, "title": (b.get("title") or "")[:200]}
         seen_update[rid] = b.get("updateDate")
@@ -303,13 +313,15 @@ def main() -> None:
             prev = json.loads(out.read_text())
             prev["tier"], prev["flags"] = 0, prev.get("flags", []) + ["AI provisions removed in a later version"]
             out.write_text(json.dumps(prev, indent=1, ensure_ascii=False))
+        elif tier == "review" and (previous or {}).get("tier") in (1, 2):
+            out.unlink()  # was published, now unclear: taken off until reviewed, as for state bills (precision first)
     state["seen_update"] = seen_update
     state["listed"] = len(listed)
     STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
     STATE_FILE.write_text(json.dumps(state, indent=0, sort_keys=True))
     apply_overrides()
     pub = sum(1 for p in BILLS.glob("us-*.json") if json.loads(p.read_text()).get("tier") in (1, 2))
-    print(f"Congress: {len(listed)} bills listed, {len(text_hits)} full-text hits, {len(cands)} candidates, {built} rebuilt, {pub} published, {c.calls} API calls{stopped}")
+    print(f"Congress: {len(listed)} bills listed, {len(text_hits)} full-text hits, {len(cands)} candidates, {built} rebuilt, {skipped} skipped, {pub} published, {c.calls} API calls{stopped}")
 
 
 if __name__ == "__main__":

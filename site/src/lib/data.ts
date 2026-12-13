@@ -60,7 +60,11 @@ export type Lobbying = {
   ai_general: (LobbyEntry & { snippet: string })[];
   by_client: Record<string, { filings: number; periods: string[]; bills: string[] }>;
 };
-export const lobbying = () => readJSON<Lobbying | null>("lobbying.json", null);
+let _lob: Lobbying | null | undefined;
+// Parsed once per build: the file is over 10 MB and every federal bill page reads it.
+export const lobbying = () => (_lob === undefined ? (_lob = readJSON<Lobbying | null>("lobbying.json", null)) : _lob);
+/** A link from fetched data, kept only if it is a web address (never javascript: or a dead ftp: link). */
+export const safeUrl = (u: string | null | undefined) => (u && /^https?:\/\//i.test(u) ? u : undefined);
 
 /** "Microsoft Corporation" and "MICROSOFT CORP." are one organization in the ranking. */
 const orgKey = (s: string) =>

@@ -19,6 +19,8 @@ import zlib
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .files import write_atomic
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 BILLS = DATA / "bills"
@@ -241,7 +243,7 @@ def build() -> dict:
 
 def main() -> None:
     data = build()
-    OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+    write_atomic(OUT, json.dumps(data, ensure_ascii=False, separators=(",", ":")))
     print(f"Organizations: {len(data['orgs'])} lobbying on AI; states with records: {', '.join(data['states']) or 'none'}")
 
 

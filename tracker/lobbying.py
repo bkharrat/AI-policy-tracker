@@ -27,6 +27,7 @@ from pathlib import Path
 
 import requests
 
+from .files import write_atomic
 from .orgs import org_key
 from .quota import OverBudget, Quota
 from .terms import clean, load_terms
@@ -452,8 +453,8 @@ def load_state() -> dict:
 def save_state(state: dict) -> None:
     STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
     body = {k: v for k, v in state.items() if k not in ("totals", "cursor_at_start", "totals_backfilled")}
-    STATE_FILE.write_text(json.dumps(body, indent=0, sort_keys=True, ensure_ascii=False))
-    TOTALS_FILE.write_text(json.dumps({"backfilled": state.get("totals_backfilled", {}), "rows": state.get("totals", {})},
+    write_atomic(STATE_FILE, json.dumps(body, indent=0, sort_keys=True, ensure_ascii=False))
+    write_atomic(TOTALS_FILE, json.dumps({"backfilled": state.get("totals_backfilled", {}), "rows": state.get("totals", {})},
                                       separators=(",", ":"), sort_keys=True, ensure_ascii=False))
 
 
@@ -471,7 +472,7 @@ def main() -> None:
         print(f"Lobbying: {attach(BILLS)} bill records updated from {OUT.name}")
         return
     if args.rebuild:
-        OUT.write_text(json.dumps(build_output(load_state()), indent=1, ensure_ascii=False))
+        write_atomic(OUT, json.dumps(build_output(load_state()), indent=1, ensure_ascii=False))
         print(f"Lobbying: {OUT.name} rebuilt from saved filings; {attach(BILLS)} bill records updated")
         return
     key = os.environ.get("LDA_API_KEY")
@@ -495,7 +496,7 @@ def main() -> None:
     finally:
         save_state(state)
     out = build_output(state)
-    OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    write_atomic(OUT, json.dumps(out, indent=1, ensure_ascii=False))
     changed = 0 if args.no_attach else attach(BILLS)
     print(f"Lobbying: {read} filings read, {len(state['tracked']) - before} new bills searched, {c.calls} API calls; "
           f"{len(out['by_bill'])} bills named, {len(out['ai_general'])} AI activities, {len(out['by_client'])} clients; "
