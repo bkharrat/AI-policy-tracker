@@ -137,33 +137,6 @@ def test_gdelt_retries_dropped_connections_then_tries_http():
     assert waits == [15, 45] and g.calls[0].startswith("https://") and g.calls[2].startswith("http://")
 
 
-BING_RSS = b"""<?xml version="1.0" encoding="utf-8" ?><rss version="2.0" xmlns:News="https://www.bing.com:443/news/search?q=x&amp;format=rss"><channel>
-<title>x - BingNews</title>
-<item><title>California AI auditor bill introduced</title>
-<link>http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1e&amp;url=https%3a%2f%2fwww.example.com%2f2026%2f12%2fai-auditor&amp;c=123&amp;mkt=en-us</link>
-<description>Lawmakers in California filed SB 27.</description><pubDate>Tue, 08 Dec 2026 06:49:36 GMT</pubDate>
-<News:Source>Example News</News:Source></item>
-</channel></rss>"""
-
-
-def test_bing_results_unwrap_click_links():
-    b = news.BingNews(FakeQuota())
-    b.sleep = lambda s: None
-    b.session.get = lambda *a, **k: type("R", (), {"status_code": 200, "content": BING_RSS, "raise_for_status": lambda self: None})()
-    [a] = b.search('("SB 27") California')
-    assert a["url"] == "https://www.example.com/2026/12/ai-auditor"
-    assert a["date"] == "2026-12-08" and "SB 27" in a["summary"]
-
-
-def test_bing_page_instead_of_results_stops_bing():
-    import pytest
-    b = news.BingNews(FakeQuota())
-    b.sleep = lambda s: None
-    b.session.get = lambda *a, **k: type("R", (), {"status_code": 200, "content": b"<!DOCTYPE html><html>captcha</html>", "raise_for_status": lambda self: None})()
-    with pytest.raises(news.OverBudget):
-        b.search("q")
-
-
 def test_page_text_reads_language():
     assert news.page_text('<html lang="es-AR"><p>California prohíbe</p></html>')[1]["lang"] == "es"
     assert "lang" not in news.page_text("<p>no language given</p>")[1]

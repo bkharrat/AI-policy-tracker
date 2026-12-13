@@ -15,8 +15,6 @@ The limits, as the providers state them (checked December 2026):
   federalregister  No published limit; capped per run as a courtesy.
   gdelt            No published quota; GDELT asks for no more than one request every 5 seconds, which
                    tracker/news.py keeps to. Capped per run.
-  bingnews         Bing News search results as RSS; no key and no published quota. tracker/news.py
-                   waits 3 seconds between searches. Capped per run.
   newspages        Not an API: news article pages, opened once each to check which bills they name.
                    Capped per run.
 
@@ -57,7 +55,6 @@ LIMITS = {
     "lda": {"period": "minute", "limit": 120, "run": 10_000, "says": "120 a minute (paced by the client)"},
     "federalregister": {"period": None, "limit": None, "run": 1_000, "says": "no published limit"},
     "gdelt": {"period": None, "limit": None, "run": 200, "says": "one request every 5 seconds (paced by the client)"},
-    "bingnews": {"period": None, "limit": None, "run": 300, "says": "no published limit (paced by the client)"},
     "newspages": {"period": None, "limit": None, "run": 600, "says": "article pages opened to check bill numbers; one site at a time"},
 }
 KEEP_DAYS, KEEP_MONTHS, KEEP_RUNS = 45, 13, 120
