@@ -69,3 +69,53 @@ def test_feed_parsing():
     items = news.read_feed("u", S())
     assert items[0]["url"] == "https://stateline.org/x/" and items[0]["date"] == "2026-12-08"
     assert "Lawmakers in Ohio" in items[0]["summary"]
+
+
+class FakeResponse:
+    def __init__(self, status, body=None, headers=None):
+        self.status_code, self._body, self.headers = status, body or {"articles": []}, headers or {}
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise news.requests.HTTPError(str(self.status_code))
+
+    def json(self):
+        return self._body
+
+
+class FakeQuota:
+    def __init__(self):
+        self.taken = 0
+
+    def take(self):
+        self.taken += 1
+
+
+def gdelt_with(responses):
+    g = news.Gdelt(FakeQuota())
+    waits = []
+    g.sleep = waits.append
+    g.session.get = lambda *a, **k: responses.pop(0)
+    return g, waits
+
+
+def test_gdelt_waits_and_retries_after_slow_down():
+    ok = FakeResponse(200, {"articles": [{"url": "https://x.com/a", "title": "t", "seendate": "20261211T000000Z",
+                                          "language": "English", "sourcecountry": "United States"}]})
+    g, waits = gdelt_with([FakeResponse(429, headers={"Retry-After": "30"}), FakeResponse(429), ok])
+    out = g.search("q")
+    assert [a["date"] for a in out] == ["2026-12-11"]
+    assert waits[:2] == [30, 45] and g.quota.taken == 3
+
+
+def test_gdelt_gives_up_after_repeated_slow_down():
+    import pytest
+    g, waits = gdelt_with([FakeResponse(429) for _ in range(4)])
+    with pytest.raises(news.OverBudget):
+        g.search("q")
+    assert waits == [15, 45, 90]
+
+
+def test_page_text_reads_subheadings():
+    text, _ = news.page_text("<h3>A 3065: Name, image</h3><p>New Jersey</p>")
+    assert "A 3065" in text

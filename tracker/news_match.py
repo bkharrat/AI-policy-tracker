@@ -48,6 +48,7 @@ SPELLED = {
     "S.J.Res.": ["S.J.Res.", "S.J. Res.", "SJRes"],
 }
 NEAR = 300  # characters between a bill number and its place
+FINAL = {"enacted", "vetoed", "dead", "adopted", "failed", "withdrawn"}
 
 
 @dataclass(frozen=True)
@@ -97,9 +98,15 @@ def targets(bills: list[dict]) -> list[Target]:
         if not first:
             continue
         place = "US" if b["jurisdiction"]["level"] == "federal" else b["jurisdiction"]["code"]
+        end = date.fromisoformat(last[:10]) + timedelta(days=180)
+        if b.get("stage") not in FINAL:
+            # A bill still alive can be written about long after its last action: through the end of its
+            # session when that is known, otherwise for up to two years (the longest session).
+            ends = d.get("session_ends")
+            end = max(end, date.fromisoformat(ends[:10]) + timedelta(days=60) if ends
+                      else date.fromisoformat(first[:10]) + timedelta(days=730))
         out.append(Target(b["id"], place, parts[0], parts[1],
-                          date.fromisoformat(first[:10]) - timedelta(days=45),
-                          date.fromisoformat(last[:10]) + timedelta(days=180), act_name(b.get("title", ""))))
+                          date.fromisoformat(first[:10]) - timedelta(days=45), end, act_name(b.get("title", ""))))
     return out
 
 

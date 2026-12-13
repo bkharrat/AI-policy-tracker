@@ -123,6 +123,7 @@ const states = Object.entries(STATES).sort((a, b) => a[1].localeCompare(b[1]));
           <p>A nightly job reads official records and sorts bills with <a href={url("/about")}>published rules</a> or a documented review.{ho && ` On a blind check of ${ho.published_sampled} bills, ${(ho.rules_precision * 100).toFixed(1).replace(/\.0$/, "")}% of the bills shown were AI policies.`}</p>
           <p>State bills from <a href="https://legiscan.com">LegiScan</a> (CC BY 4.0, modified), cross-checked with <a href="https://openstates.org">Open States</a>. Federal data from Congress.gov, GovInfo and the Federal Register. Lobbying from lda.gov and 11 state legislatures.</p>
           <p><a href={url("/about")}>Method</a> · <a href="https://github.com/bkharrat/AI-policy-tracker/issues/new">Report an error</a> · <a href="https://github.com/bkharrat/AI-policy-tracker">Code and data</a></p>
+          <p>Design inspired by the graphics desk at <a href="https://www.nytimes.com/">The New York Times</a>.</p>
           {updated && <p class="quiet">Data last updated {updated}.</p>}
         </div>
       </div>

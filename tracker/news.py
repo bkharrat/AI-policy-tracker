@@ -45,6 +45,7 @@ GDELT = "https://api.gdeltproject.org/api/v2/doc/doc"
 UA = "AIPolicyTrackerBot/1.0 (+https://trackaipolicy.com/about/; nonpartisan open-source tracker)"
 KEEP_DAYS = 365
 GDELT_PAUSE = 5.5  # GDELT asks for no more than one request every 5 seconds
+GDELT_BACKOFF = (15, 45, 90)  # seconds to wait after each "slow down" before trying again
 
 # Outlet RSS feeds that regularly cover state and federal AI policy. Items are filtered like any other
 # article (they must name a bill, or have an AI-policy headline).
@@ -155,8 +156,8 @@ def page_text(raw: str) -> tuple[str, dict]:
         if m:
             meta[prop] = html.unescape(m.group(1))
     body = re.sub(r"(?is)<(script|style|noscript|nav|footer|aside)\b.*?</\1>", " ", raw)
-    paras = re.findall(r"(?is)<(?:p|h1|h2|li)\b[^>]*>(.*?)</(?:p|h1|h2|li)>", body)
-    text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", p)) for p in paras)
+    paras = re.findall(r"(?is)<(p|h[1-4]|li|blockquote)\b[^>]*>(.*?)</\1>", body)
+    text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", p)) for _, p in paras)
     return re.sub(r"\s+", " ", text).strip(), meta
 
 
@@ -165,18 +166,30 @@ def page_text(raw: str) -> tuple[str, dict]:
 class Gdelt:
     def __init__(self, quota: Quota):
         self.quota, self.session, self.last = quota, requests.Session(), 0.0
+        self.sleep = time.sleep
         self.session.headers["User-Agent"] = UA
 
     def search(self, query: str, timespan: str = "3months", n: int = 75) -> list[dict]:
         wait = GDELT_PAUSE - (time.monotonic() - self.last)
         if wait > 0:
-            time.sleep(wait)
-        self.quota.take()
-        self.last = time.monotonic()
-        r = self.session.get(GDELT, params={"query": query, "mode": "ArtList", "format": "json", "maxrecords": n,
-                                            "timespan": timespan, "sort": "DateDesc"}, timeout=60)
-        if r.status_code == 429:
-            raise OverBudget("GDELT asked us to slow down")
+            self.sleep(wait)
+        # GitHub's runners share addresses, so GDELT sometimes says "slow down" to a first request.
+        # Wait and try again a few times before giving up on GDELT for the night.
+        for attempt in range(len(GDELT_BACKOFF) + 1):
+            self.quota.take()
+            self.last = time.monotonic()
+            r = self.session.get(GDELT, params={"query": query, "mode": "ArtList", "format": "json", "maxrecords": n,
+                                                "timespan": timespan, "sort": "DateDesc"}, timeout=60)
+            if r.status_code != 429:
+                break
+            if attempt == len(GDELT_BACKOFF):
+                raise OverBudget("GDELT asked us to slow down")
+            try:
+                pause = min(int(r.headers.get("Retry-After") or 0), 120)
+            except ValueError:
+                pause = 0
+            self.sleep(max(pause, GDELT_BACKOFF[attempt]))
+            self.last = time.monotonic()
         r.raise_for_status()
         try:
             arts = r.json().get("articles", [])

@@ -3,8 +3,8 @@ from datetime import date
 from tracker.news_match import Matcher, split_identifier
 
 
-def bill(id, code, identifier, introduced="2025-01-10", last="2025-09-30", level="state"):
-    return {"id": id, "identifier": identifier, "jurisdiction": {"code": code, "level": level},
+def bill(id, code, identifier, introduced="2025-01-10", last="2025-09-30", level="state", stage="dead"):
+    return {"id": id, "identifier": identifier, "jurisdiction": {"code": code, "level": level}, "stage": stage,
             "dates": {"introduced": introduced, "last_action": last}, "stage_history": []}
 
 
@@ -88,3 +88,11 @@ def test_generic_names_are_not_used():
     assert act_name("Artificial Intelligence Act") is None
     assert act_name("Children's Artificial Intelligence Toy Safety Act of 2026") == "Children's Artificial Intelligence Toy Safety Act"
     assert act_name("Relating to artificial intelligence") is None
+
+
+def test_pending_bill_stays_matchable_through_its_session():
+    # New Jersey's A 3065 was filed in January 2026 and has not moved since; it is still alive in October.
+    m = Matcher([bill("nj-2026-a-3065", "NJ", "A3065", "2026-01-13", "2026-01-13", stage="in_committee")])
+    assert m.match("New Jersey lawmakers take up four AI bills. A 3065: Name, image, likeness.", date(2026, 10, 26)) == ["nj-2026-a-3065"]
+    dead = Matcher([bill("nj-2026-a-3065", "NJ", "A3065", "2026-01-13", "2026-01-13")])
+    assert dead.match("New Jersey lawmakers take up four AI bills. A 3065: Name, image, likeness.", date(2026, 10, 26)) == []
