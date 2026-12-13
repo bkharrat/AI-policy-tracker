@@ -103,3 +103,11 @@ def test_shared_name_means_the_one_that_became_law():
     twin = {**bill("us-119-hr-633", "US", "H.R. 633", "2025-01-22", "2025-01-22", level="federal", stage="in_committee"), "title": "TAKE IT DOWN Act"}
     m = Matcher([law, twin])
     assert m.match("States are building on the federal Take It Down Act.", date(2026, 12, 11)) == ["us-119-s-146"]
+
+
+def test_links_to_legiscan_and_congress_name_the_bill():
+    m = Matcher([bill("nj-2026-a-3065", "NJ", "A3065", "2026-01-13", "2026-01-13", stage="in_committee"),
+                 bill("nj-2024-a-3065", "NJ", "A3065", "2024-01-09", "2025-06-30"),
+                 bill("us-119-hr-633", "US", "H.R. 633", "2025-01-22", "2025-01-22", level="federal")])
+    assert m.match_links(["https://legiscan.com/NJ/bill/A3065/2026", "https://www.congress.gov/bill/119th-congress/house-bill/633/text",
+                          "https://legiscan.com/NJ/bill/A9999/2026"]) == ["nj-2026-a-3065", "us-119-hr-633"]

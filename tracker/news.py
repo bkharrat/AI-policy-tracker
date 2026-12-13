@@ -168,6 +168,7 @@ def page_text(raw: str) -> tuple[str, dict]:
         if m:
             meta[prop] = html.unescape(m.group(1))
     body = re.sub(r"(?is)<(script|style|noscript|nav|footer|aside)\b.*?</\1>", " ", raw)
+    meta["links"] = [html.unescape(h) for h in re.findall(r'(?i)<a\b[^>]*href=["\']([^"\']*(?:legiscan\.com|congress\.gov)/[^"\']+)', body)]
     paras = re.findall(r"(?is)<(p|h[1-4]|li|blockquote)\b[^>]*>(.*?)</\1>", body)
     text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", p)) for _, p in paras)
     return re.sub(r"\s+", " ", text).strip(), meta
@@ -437,7 +438,8 @@ def run(max_bills: int, fetch_pages: bool = True, today: date | None = None) -> 
                     pass
             if not fetch_pages and not text and c["searched_for"] is not None:
                 continue  # out of page reads: leave it for tomorrow rather than judge it on the headline
-            bill_ids = matcher.match(" ".join([title, c.get("summary", ""), text]), when)
+            bill_ids = sorted(set(matcher.match(" ".join([title, c.get("summary", ""), text]), when))
+                              | set(matcher.match_links(meta.get("links", []))))
             prior = {"bills": bill_ids, "site": meta.get("og:site_name"), "read": bool(text), "on": today.isoformat()}
             checked[url] = prior
         bill_ids = prior["bills"]

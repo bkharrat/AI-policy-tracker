@@ -48,6 +48,9 @@ SPELLED = {
     "S.J.Res.": ["S.J.Res.", "S.J. Res.", "SJRes"],
 }
 NEAR = 300  # characters between a bill number and its place
+LEGISCAN_LINK = re.compile(r"legiscan\.com/([A-Za-z]{2})/bill/([A-Za-z]+\d+)/(\d{4})", re.I)
+CONGRESS_LINK = re.compile(r"congress\.gov/bill/(\d+)(?:st|nd|rd|th)-congress/(house-bill|senate-bill|house-joint-resolution|senate-joint-resolution)/(\d+)", re.I)
+CONGRESS_KINDS = {"house-bill": "H.R.", "senate-bill": "S.", "house-joint-resolution": "H.J.Res.", "senate-joint-resolution": "S.J.Res."}
 FINAL = {"enacted", "vetoed", "dead", "adopted", "failed", "withdrawn"}
 
 
@@ -140,6 +143,30 @@ class Matcher:
         self._by_number: dict[int, list[Target]] = {}
         for t in self.targets:
             self._by_number.setdefault(t.number, []).append(t)
+
+    def match_links(self, links: list[str]) -> list[str]:
+        """Bills an article links to on LegiScan or Congress.gov: a link names the state, the session and
+        the bill, so it needs no nearby state name."""
+        out = set()
+        for link in links:
+            m = LEGISCAN_LINK.search(link)
+            if m:
+                parts = split_identifier(m.group(2).upper())
+                if parts:
+                    head = f"{m.group(1).lower()}-{m.group(3)}-"
+                    hits = [t for t in self._by_number.get(parts[1], [])
+                            if t.place == m.group(1).upper() and t.prefix == parts[0] and t.id.startswith(head)]
+                    if len(hits) == 1:
+                        out.add(hits[0].id)
+                continue
+            m = CONGRESS_LINK.search(link)
+            if m:
+                prefix = CONGRESS_KINDS[m.group(2).lower()]
+                hits = [t for t in self._by_number.get(int(m.group(3)), [])
+                        if t.place == "US" and t.prefix == prefix and t.id.startswith(f"us-{m.group(1)}-")]
+                if len(hits) == 1:
+                    out.add(hits[0].id)
+        return sorted(out)
 
     def match(self, text: str, when: date) -> list[str]:
         """Bill ids the text certainly names, given the article's publication date."""
