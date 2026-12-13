@@ -2,7 +2,7 @@
 import Layout from "../components/Layout.astro";
 import MapSection from "../components/MapSection.astro";
 import { stateBills, federalBills, actions, recentChanges, bucket, url, fmtNum, plural, TOPICS, TOPIC_GROUPS, BUCKETS, orgs, fmtMoney, isLaw,
-  billRef, plainName, statusWords, updatedOn, apDate, orgName } from "../lib/data";
+  billRef, plainName, statusWords, updatedOn, apDate, orgName, safeUrl } from "../lib/data";
 
 const sb = stateBills();
 const laws = sb.filter(isLaw);
@@ -143,7 +143,7 @@ const updated = updatedOn();
         <p class="section-note" style="margin-top:8px">{memoCount > 0 && `Plus ${word(memoCount)} presidential ${memoCount === 1 ? "memorandum" : "memoranda"} and `}{fmtNum(rules.length)} agency rules and notices since January 2025.</p>
         <ol class="rail">
           {eos.slice(0, 4).map((a) => (
-            <li><time datetime={a.published}>{apDate(a.published)} · {a.executive_order_number ? `Executive Order ${a.executive_order_number}` : "Presidential memorandum"}</time><a href={a.url}>{a.title}</a></li>
+            <li><time datetime={a.published}>{apDate(a.published)} · {a.executive_order_number ? `Executive Order ${a.executive_order_number}` : "Presidential memorandum"}</time><a href={safeUrl(a.url)}>{a.title}</a></li>
           ))}
         </ol>
         <a class="more" href={url("/federal#actions")}>All {fmtNum(actions().length)} federal actions ›</a>

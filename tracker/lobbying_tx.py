@@ -29,6 +29,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent.parent
 HOST = "ftp.legis.state.tx.us"
+WEB = "https://capitol.texas.gov/tlodocs"
 OUT = ROOT / "data" / "state_lobbying" / "tx.json"
 DIRS = {"HB": "house_bills", "SB": "senate_bills", "HJR": "house_joint_resolutions", "SJR": "senate_joint_resolutions",
         "HCR": "house_concurrent_resolutions", "SCR": "senate_concurrent_resolutions"}
@@ -122,7 +123,8 @@ def build(bills_dir: Path, ftp) -> dict[str, list[dict]]:
         latest: dict[str, dict] = {}
         for fname in sorted(files):
             date, rows = parse(ftp.get(f"{folder}/{fname}"))
-            url = f"ftp://{HOST}{folder}/{fname}"
+            # Read over FTP, but link readers to the same file on the web: browsers no longer open ftp:// links.
+            url = f"{WEB}/{sess}/witlistbill/html/{fname}"
             for org, pos in rows:
                 k = " ".join(org.lower().split())
                 if k not in latest or (date or "") >= (latest[k]["date"] or ""):
@@ -143,7 +145,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Texas witness lists unavailable ({e}); previous output kept", file=sys.stderr)
         return 1
     out = {"state": "TX", "source": "Texas Legislature committee witness lists",
-           "source_url": f"ftp://{HOST}/bills/", "retrieved_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+           "source_url": "https://capitol.texas.gov/", "retrieved_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "kinds": ["positions"],
            "note": "Texas records are incomplete at the moment: they come from the Legislature's committee witness lists and have not yet been checked by hand against them. For, against or neutral (\"on\") as recorded by witnesses who testified or registered at a committee hearing.",  # remove the first sentence once the sample check is done
            "by_bill": by_bill}

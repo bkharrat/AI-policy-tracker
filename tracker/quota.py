@@ -37,6 +37,8 @@ from calendar import monthrange
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from .files import write_atomic
+
 ROOT = Path(__file__).resolve().parent.parent
 DIR = ROOT / "data" / "state" / "usage"
 
@@ -154,8 +156,7 @@ class Quota:
         d["days"] = dict(sorted(days.items())[-KEEP_DAYS:])
         d["months"] = dict(sorted(months.items())[-KEEP_MONTHS:])
         d["runs"] = d.get("runs", [])[-KEEP_RUNS:]
-        self.path.parent.mkdir(parents=True, exist_ok=True)
-        self.path.write_text(json.dumps(d, indent=1, sort_keys=True) + "\n")
+        write_atomic(self.path, json.dumps(d, indent=1, sort_keys=True) + "\n")
 
 
 def report(now: datetime | None = None) -> str:

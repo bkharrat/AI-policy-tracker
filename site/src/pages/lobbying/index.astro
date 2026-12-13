@@ -1,7 +1,7 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
-import { orgs, orgData, bills, url, fmtMoney, fmtNum, fmtDate, plural, STATE_NAME, statePositions, plainName, billRef, statusWords, isLaw, orgName, updatedOn, type Bill } from "../../lib/data";
+import { orgs, orgData, bills, url, fmtMoney, fmtNum, fmtDate, plural, STATE_NAME, statePositions, plainName, billRef, statusWords, isLaw, orgName, updatedOn, type Bill, safeUrl } from "../../lib/data";
 
 const all = orgs();
 const data = orgData();
@@ -183,7 +183,7 @@ const statusTone = (b: Bill) => (isLaw(b) ? "stage-enacted" : b.stage === "vetoe
     <p>States: there is no national database. {stateCodes.length ? `${stateCodes.map(STATE_NAME).join(", ")} ${stateCodes.length === 1 ? "publishes" : "publish"} lobbying records by bill, and they are read every night.` : ""} Most other states publish lobbying only as totals, as scanned forms, or behind sites that forbid automated reading, so their bills show no lobbying records here.</p>
     <ul class="sources">
       <li><a href="https://lda.gov/">Senate Lobbying Disclosure Act database</a>{data.federal.disclaimer ? ` ${data.federal.disclaimer}` : ""}</li>
-      {stateCodes.map((c) => <li><a href={data.states[c].source_url}>{data.states[c].source.replace(/ \([^)]*https?:[^)]*\)/g, "")}</a>{data.states[c].note ? ` ${data.states[c].note}` : ""}</li>)}
+      {stateCodes.map((c) => <li><a href={safeUrl(data.states[c].source_url)}>{data.states[c].source.replace(/ \([^)]*https?:[^)]*\)/g, "")}</a>{data.states[c].note ? ` ${data.states[c].note}` : ""}</li>)}
     </ul>
   </section>
 </Layout>
