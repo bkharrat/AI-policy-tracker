@@ -30,14 +30,16 @@ const METRICS: { key: Metric; label: string; legend: string; rank: string }[] = 
   { key: "alive", label: "Bills in play", legend: "AI bills still in play", rank: "Most bills in play" },
   { key: "total", label: "All bills", legend: "All AI bills since 2025", rank: "Most AI bills" },
 ];
-// Five classes per view, with round thresholds taken from that view's own spread.
+// Five classes per view: none, then four steps that start at round numbers (1, 2, 5, 10, 20, 25, 50, 100 ...)
+// near that view's 40th, 70th and 90th percentiles. For laws this gives 1–4, 5–9, 10–19 and 20 or more.
+const ROUND = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000];
 function thresholds(vals: number[]): number[] {
   const s = vals.filter((x) => x > 0).sort((a, b) => a - b);
-  if (s.length === 0) return [1, 2, 3, 4];
+  if (s.length === 0) return [1, 2, 5, 10];
   const q = (p: number) => s[Math.min(s.length - 1, Math.floor(p * s.length))];
-  const nice = (x: number) => (x <= 5 ? Math.max(1, Math.round(x)) : x <= 20 ? Math.round(x / 2) * 2 : x <= 60 ? Math.round(x / 5) * 5 : Math.round(x / 10) * 10);
-  const t = [1, nice(q(0.4)), nice(q(0.7)), nice(q(0.9))];
-  for (let i = 1; i < t.length; i++) if (t[i] <= t[i - 1]) t[i] = t[i - 1] + 1;
+  const near = (x: number) => ROUND.reduce((best, r) => (Math.abs(Math.log(r / x)) < Math.abs(Math.log(best / x)) ? r : best), ROUND[0]);
+  const t = [1, near(q(0.4)), near(q(0.7)), near(q(0.9))];
+  for (let i = 1; i < t.length; i++) if (t[i] <= t[i - 1]) t[i] = ROUND.find((r) => r > t[i - 1]) ?? t[i - 1] + 1;
   return t;
 }
 const TH = Object.fromEntries(METRICS.map((m) => [m.key, thresholds(Object.keys(STATES).map((c) => v(m.key, c)))])) as Record<Metric, number[]>;

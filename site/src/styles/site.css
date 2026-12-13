@@ -21,7 +21,7 @@
   --stopped: #6b655c;
   --exec: #3d4357;
   --accent: #c2361b;
-  --display: "IBM Plex Serif", Georgia, serif;
+  --display: "Libre Caslon Text", Georgia, serif;
   --wordmark: "Libre Caslon Display", Georgia, serif;
   --text: "IBM Plex Sans Variable", system-ui, -apple-system, sans-serif;
   --measure: 66ch;
@@ -37,8 +37,8 @@ a:hover { text-decoration-color: var(--ink); color: var(--ink); }
 .skip:focus { left: 12px; top: 12px; background: var(--paper); padding: 6px 10px; z-index: 10; }
 
 h1, h2, h3 { font-family: var(--display); color: var(--ink); margin: 0; line-height: 1.15; }
-h1 { font-size: clamp(2rem, 4.6vw, 3.1rem); font-weight: 600; line-height: 1.08; letter-spacing: -0.005em; }
-h2 { font-size: clamp(1.45rem, 2.4vw, 1.9rem); font-weight: 600; }
+h1 { font-family: var(--wordmark); font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 400; line-height: 1.08; letter-spacing: 0; }
+h2 { font-size: clamp(1.4rem, 2.3vw, 1.8rem); font-weight: 700; }
 h3 { font-size: 1.1rem; font-weight: 700; font-family: var(--text); }
 p { max-width: var(--measure); }
 .num, .tabular { font-variant-numeric: tabular-nums lining-nums; }
@@ -182,7 +182,7 @@ main.bleed { padding-bottom: 0; }
 .c-stop { color: var(--stopped); }
 .c-play { color: var(--passed); }
 .c-veto { color: var(--vetoed); }
-.tally h2 { font-size: 1.75rem; font-weight: 600; }
+.tally h2 { font-size: 1.75rem; font-weight: 700; }
 .tally-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 56px; align-items: start; margin-top: 20px; }
 .tally-sub { margin: 0 0 12px; font-size: 0.88rem; font-weight: 600; color: var(--ink-2); }
 .reach { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
@@ -198,7 +198,7 @@ main.bleed { padding-bottom: 0; }
 .stand-row { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--rule); }
 .stand dt { display: flex; align-items: center; gap: 8px; align-self: start; padding-top: 6px; font-size: 0.94rem; font-weight: 600; }
 .stand dd { margin: 0; }
-.stand dd b { display: block; font-family: var(--display); font-size: 1.6rem; font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.stand dd b { display: block; font-family: var(--display); font-size: 1.6rem; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
 .stand dd span { display: block; margin-top: 2px; font-size: 0.82rem; line-height: 1.4; color: var(--ink-3); }
 .stack { display: flex; gap: 2px; height: 16px; margin-top: 12px; }
 .stack i { display: block; min-width: 2px; }
@@ -230,13 +230,13 @@ main.bleed { padding-bottom: 0; }
 .geomap .shapes path { stroke: #fff; stroke-width: 1; stroke-linejoin: round; fill: #eceae6; transition: fill 0.2s; }
 .geomap .shapes a:hover path, .geomap .shapes a:focus path, .geomap .shapes a.sel path { stroke: var(--ink); stroke-width: 2.2; }
 .geomap .shapes a:focus { outline: none; }
-.where[data-metric="enacted"] path[data-le="1"] { fill: #d3def3; } .where[data-metric="enacted"] path[data-le="2"] { fill: #9fb7e4; }
-.where[data-metric="enacted"] path[data-le="3"] { fill: #5b82cc; } .where[data-metric="enacted"] path[data-le="4"] { fill: #1f4fa3; }
+.where[data-metric="enacted"] path[data-le="1"] { fill: #d6e0f4; } .where[data-metric="enacted"] path[data-le="2"] { fill: #98b2e2; }
+.where[data-metric="enacted"] path[data-le="3"] { fill: #4f78c6; } .where[data-metric="enacted"] path[data-le="4"] { fill: #173a7a; }
 .where[data-metric="alive"] path[data-la="1"] { fill: #fbe3b8; } .where[data-metric="alive"] path[data-la="2"] { fill: #f5bf6b; }
 .where[data-metric="alive"] path[data-la="3"] { fill: #e08f1f; } .where[data-metric="alive"] path[data-la="4"] { fill: #a65a00; }
 .where[data-metric="total"] path[data-lt="1"] { fill: #dcdde3; } .where[data-metric="total"] path[data-lt="2"] { fill: #b4b8c5; }
 .where[data-metric="total"] path[data-lt="3"] { fill: #7c8296; } .where[data-metric="total"] path[data-lt="4"] { fill: #3d4357; }
-.lg-enacted i.l1 { background: #d3def3; } .lg-enacted i.l2 { background: #9fb7e4; } .lg-enacted i.l3 { background: #5b82cc; } .lg-enacted i.l4 { background: #1f4fa3; }
+.lg-enacted i.l1 { background: #d6e0f4; } .lg-enacted i.l2 { background: #98b2e2; } .lg-enacted i.l3 { background: #4f78c6; } .lg-enacted i.l4 { background: #173a7a; }
 .lg-alive i.l1 { background: #fbe3b8; } .lg-alive i.l2 { background: #f5bf6b; } .lg-alive i.l3 { background: #e08f1f; } .lg-alive i.l4 { background: #a65a00; }
 .lg-total i.l1 { background: #dcdde3; } .lg-total i.l2 { background: #b4b8c5; } .lg-total i.l3 { background: #7c8296; } .lg-total i.l4 { background: #3d4357; }
 .map-legend i.l0 { background: #eceae6; }
@@ -251,7 +251,7 @@ main.bleed { padding-bottom: 0; }
 .where[data-metric="total"] .lab[data-lt="4"]:not([data-callout]) text { fill: #fff; }
 .state-card { flex: 1 1 260px; min-width: 240px; }
 .card-top { border-top: 3px solid var(--ink); padding-top: 12px; }
-.card-name { margin: 0; font-family: var(--display); font-size: 1.5rem; font-weight: 600; color: var(--ink); }
+.card-name { margin: 0; font-family: var(--display); font-size: 1.5rem; font-weight: 700; color: var(--ink); }
 .card-sub { margin: 4px 0 12px; font-size: 0.82rem; color: var(--ink-3); }
 .card-nums { margin-top: 12px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .card-nums b { display: block; font-size: 1.6rem; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
@@ -496,7 +496,7 @@ details > summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; paddin
 .topic-chip:hover { border-color: var(--ink); }
 .topic-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
 .tpanel { margin-top: 28px; }
-.tpanel-head { font-family: var(--display); font-weight: 600; font-size: 2.4rem; line-height: 1.12; max-width: 840px; margin: 0; color: var(--ink); }
+.tpanel-head { font-family: var(--display); font-weight: 700; font-size: 2.4rem; line-height: 1.12; max-width: 840px; margin: 0; color: var(--ink); }
 .tpanel .lede { margin-top: 12px; }
 .tpanel-body { display: flex; flex-wrap: wrap; gap: 36px; align-items: flex-start; margin-top: 28px; }
 .tmap-wrap { flex: 999 1 560px; min-width: 0; }
@@ -532,7 +532,7 @@ details > summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; paddin
 .shelf { border-top: 1px solid var(--ink); padding-top: 14px; display: flex; flex-direction: column; gap: 10px; }
 .shelf-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
 .shelf-name { font-weight: 700; font-size: 1rem; }
-.shelf-n { font-family: var(--display); font-weight: 600; font-size: 1.75rem; line-height: 1; }
+.shelf-n { font-family: var(--display); font-weight: 700; font-size: 1.75rem; line-height: 1; }
 .shelf-bar { display: flex; gap: 2px; height: 8px; }
 .shelf-bar i { display: block; height: 8px; }
 .shelf-bar .enacted { background: var(--enacted); }

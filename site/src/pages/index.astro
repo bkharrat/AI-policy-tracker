@@ -14,7 +14,6 @@ const stopped = n.vetoed + n.dead;
 // How far every state bill got, whatever its status now. Each step counts the bills that reached it or went further.
 const STEP_LABELS = ["Filed", "Got out of committee", "Passed one chamber", "Passed both chambers", "Became law"];
 const steps = STEP_LABELS.map((label, i) => ({ label, n: sb.filter((b) => furthestStep(b) >= i).length }));
-const neverLeft = sb.length - steps[1].n;
 const pct = (k: number) => `${Math.round((k / sb.length) * 100)}%`;
 const statesWithLaws = new Set(laws.map((b) => b.jurisdiction.code)).size;
 const WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
@@ -62,7 +61,7 @@ const updated = updatedOn();
   </section>
 
   <section class="wrap tally" aria-labelledby="tally-title">
-    <h2 id="tally-title">{fmtNum(neverLeft)} never got out of committee.</h2>
+    <h2 id="tally-title">{fmtNum(stopped)} were stopped before becoming law.</h2>
     <div class="tally-grid">
       <div>
         <p class="tally-sub">How far the {fmtNum(sb.length)} state bills got</p>

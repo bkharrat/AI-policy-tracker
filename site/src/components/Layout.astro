@@ -1,8 +1,8 @@
 ---
 import "@fontsource/libre-caslon-display/400.css";
-import "@fontsource/ibm-plex-serif/400.css";
-import "@fontsource/ibm-plex-serif/400-italic.css";
-import "@fontsource/ibm-plex-serif/600.css";
+import "@fontsource/libre-caslon-text/400.css";
+import "@fontsource/libre-caslon-text/400-italic.css";
+import "@fontsource/libre-caslon-text/700.css";
 import "@fontsource-variable/ibm-plex-sans";
 import "../styles/site.css";
 import { url, readData, recentChanges, plainName, updatedOn, STATES, apDate, fmtId, moveWords, placeName, placeCode, prefiledBills, updatedStamp } from "../lib/data";
@@ -42,7 +42,9 @@ const states = Object.entries(STATES).sort((a, b) => a[1].localeCompare(b[1]));
     {Astro.site && <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />}
     {Astro.site && <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site).href} />}
     <meta name="twitter:card" content="summary" />
+    <link rel="icon" href={url("/favicon-32.png")} sizes="32x32" type="image/png" />
     <link rel="icon" href={url("/favicon.svg")} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={url("/apple-touch-icon.png")} />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
