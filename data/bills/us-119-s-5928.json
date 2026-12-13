@@ -1,0 +1,80 @@
+{
+ "id": "us-119-s-5928",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "S. 5928",
+ "title": "A bill to prohibit the disclosure of intimate digital depictions, and for other purposes.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title; no text available yet",
+ "topics": [
+  "sexual-deepfakes"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-12-11"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-12-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-12-11",
+  "last_action": "2026-12-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Read twice and referred to the Committee on the Judiciary.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Sen. Hassan, Margaret Wood [D-NH]",
+   "party": "D",
+   "role": "primary",
+   "district": "NH"
+  },
+  {
+   "name": "Sen. Cornyn, John [R-TX]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "TX"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 2,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.199
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5928/text",
+ "has_text": false,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5928",
+   "retrieved_at": "2026-12-13T00:20:47Z"
+  }
+ ],
+ "updated_at": "2026-12-13T00:20:47Z"
+}

@@ -1,0 +1,84 @@
+{
+ "id": "us-119-hr-11270",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 11270",
+ "title": "Farm, Food, and National Security Act of 2026",
+ "summary": {
+  "text": "Farm, Food, and National Security Act of 2026   This bill (commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address   commodity support,  conservation,  trade and international food aid,  nutrition assistance,  farm credit,  rural development,  research and extension activities,  forestry,  energy,  horticulture,  crop insurance,  livestock and other animals, and  foreign investments in U.S. agricultural land.   The bill also   delays by two years the Supplemental Nutrition Assistance Program (SNAP) requirement that states contribute a set percentage of SNAP benefit costs based on their payment error rate,  allows for the year-round sale of E15 (an ethanol and gasoline fuel blend) and modifies the Renewable Fuel Standard, and   reinstates mandatory country-of-origin labeling (COOL) for certain beef sold in U.S. retail stores.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-12-09"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-12-09"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-12-11"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-12-09",
+  "last_action": "2026-12-11",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Cloture motion on the motion to proceed to the measure presented in Senate.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Thompson, Glenn [R-PA-15]",
+   "party": "R",
+   "role": "primary",
+   "district": "15"
+  },
+  {
+   "name": "Rep. Craig, Angie [D-MN-2]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "2"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 2,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.597
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/11270/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+   "retrieved_at": "2026-12-13T00:20:47Z"
+  }
+ ],
+ "updated_at": "2026-12-13T00:20:47Z"
+}
