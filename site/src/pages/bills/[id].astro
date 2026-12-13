@@ -1,6 +1,6 @@
 ---
 import Layout from "../../components/Layout.astro";
-import { bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, type Bill, safeUrl } from "../../lib/data";
+import { newsForBill, bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, type Bill, safeUrl } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
@@ -50,6 +50,7 @@ const nFor = positions.filter((x) => x.position === "support").length, nAgainst 
 const votes = [...bill.votes].sort((a, b) => a.date.localeCompare(b.date));
 const chamber = (c: string) => (c === "upper" ? "Senate" : c === "lower" ? (isFed ? "House" : bill.jurisdiction.code === "CA" || bill.jurisdiction.code === "NY" ? "Assembly" : "House") : c);
 const updated = updatedOn();
+const articles = newsForBill(bill.id);
 const lobOrgWord = lobOrgs === 1 ? "One organization" : lobOrgs + " organizations";
 const lobLine = lobTotal > lob.length
   ? fmtNum(lobTotal) + " federal lobbying reports name this bill; the " + lob.length + " most recent are listed."
@@ -155,6 +156,18 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
           ) : (
             <p class="quiet">No federal lobbying report names this bill{lobData.complete ? "" : " so far (older 2025 reports are still being read in)"}. Reports are filed every quarter under the Lobbying Disclosure Act.</p>
           )}
+        </>
+      )}
+      {articles.length > 0 && (
+        <>
+          <h2>In the news</h2>
+          <p class="section-note">Articles that name this bill, newest first. The reporting is the outlet's; we only link to it.</p>
+          <ol class="nrows">
+            {articles.slice(0, 8).map((a) => (
+              <li><time datetime={a.date}>{apDate(a.date, false)}</time><a href={safeUrl(a.url)} rel="noopener">{a.title}</a><span class="ni-outlet">{a.outlet}{a.paywall && " (subscription)"}</span></li>
+            ))}
+          </ol>
+          {articles.length > 8 && <a class="more" href={url("/news/")}>All {articles.length} articles in the news</a>}
         </>
       )}
     </article>

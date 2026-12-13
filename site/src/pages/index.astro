@@ -1,8 +1,9 @@
 ---
 import Layout from "../components/Layout.astro";
 import MapSection from "../components/MapSection.astro";
-import { stateBills, federalBills, actions, recentChanges, bucket, url, fmtNum, plural, TOPICS, TOPIC_GROUPS, BUCKETS, orgs, fmtMoney, isLaw,
-  billRef, plainName, statusWords, updatedOn, apDate, orgName, safeUrl } from "../lib/data";
+import { STATES, stateBills, federalBills, actions, recentChanges, bucket, url, fmtNum, plural, TOPICS, TOPIC_GROUPS, BUCKETS, orgs, fmtMoney, isLaw,
+  billRef, plainName, statusWords, updatedOn, apDate, orgName, furthestStep, newsItems, safeUrl } from "../lib/data";
+import NewsEntry from "../components/NewsEntry.astro";
 
 const sb = stateBills();
 const laws = sb.filter(isLaw);
@@ -11,6 +12,10 @@ const n = Object.fromEntries(BUCKETS.map((k) => [k.key, count(sb, [k.key])])) as
 const becameLaw = n.enacted + n.adopted;
 const inPlay = n.passed + n.advancing + n.pending;
 const stopped = n.vetoed + n.dead;
+// How far every state bill got, whatever its status now. Each step counts the bills that reached it or went further.
+const STEP_LABELS = ["Filed", "Got out of committee", "Passed one chamber", "Passed both chambers", "Became law"];
+const steps = STEP_LABELS.map((label, i) => ({ label, n: sb.filter((b) => furthestStep(b) >= i).length }));
+const pct = (k: number) => `${Math.round((k / sb.length) * 100)}%`;
 const statesWithLaws = new Set(laws.map((b) => b.jurisdiction.code)).size;
 const WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
 const word = (k: number) => (k <= 10 ? WORDS[k] : fmtNum(k));
@@ -23,6 +28,7 @@ const fedLaws = fed.filter(isLaw).length;
 const changes = recentChanges(30).slice(0, 8);
 const newest = changes[0]?.date ?? "";
 const isNew = (d: string) => !!newest && Date.parse(newest) - Date.parse(d) <= 7 * 864e5;
+const headlines = newsItems().slice(0, 5);
 const prefiled = sb.filter((b) => b.id.split("-")[1] === "2027").length;
 
 // Topics: state laws by topic, with every bill as the denominator.
@@ -47,34 +53,50 @@ const lobbyTop = orgs().filter((o) => o.rank_spend > 0).slice(0, 5);
 const lobbyMax = Math.max(...lobbyTop.map((o) => o.rank_spend), 1);
 const lobbyCount = orgs().filter((o) => (o.federal?.ai_reports ?? 0) > 0 || o.state_count > 0).length;
 const updated = updatedOn();
+// Name the states with no AI law yet when there are few of them; otherwise count the ones that have one.
+const noLaw = Object.keys(STATES).filter((c) => !sb.some((b) => b.jurisdiction.code === c && bucket(b) === "enacted")).map((c) => STATES[c]).sort();
+const withoutLaw = noLaw.length === 0 ? "Every state has passed at least one."
+  : noLaw.length === 1 ? `${noLaw[0]} is the only state that hasn't passed one.`
+  : noLaw.length <= 3 ? `Only ${noLaw.slice(0, -1).join(", ")} and ${noLaw[noLaw.length - 1]} haven't passed one.`
+  : `Lawmakers in ${statesWithLaws} states have passed at least one.`;
 ---
 <Layout bleed>
   <section class="wrap hero">
     <p class="kicker">State and federal AI legislation, 2025–26</p>
     <h1>States have taken up {fmtNum(sb.length)} AI bills since January 2025. {fmtNum(laws.length)} are law.</h1>
-    <p class="dek">Lawmakers in {statesWithLaws} states have passed at least one. Congress has {fmtNum(fed.length)} AI bills this session, and {word(fedLaws)} {fedLaws === 1 ? "has" : "have"} become law. Every number here comes from official legislative records.</p>
-    {updated && <p class="updated">Updated {updated}</p>}
+    <p class="dek">{withoutLaw} In Congress, {fedLaws} of {fmtNum(fed.length)} AI bills {fedLaws === 1 ? "has" : "have"} become law.</p>
+    {updated && <p class="updated">Updated {updated} from state and federal legislative records</p>}
   </section>
 
-  <section class="wrap tally" aria-label="Every state AI bill by stage">
-    <div class="tally-nums">
-      <div><div class="tally-big c-law">{fmtNum(becameLaw)}</div><div class="tally-label c-law">{n.adopted > 0 ? "Became law or adopted" : "Became law"}</div></div>
-      <div class="tally-mid"><b class="num">{fmtNum(inPlay)}</b> still in play</div>
-      <div style="text-align:right"><div class="tally-big c-stop">{fmtNum(stopped)}</div><div class="tally-label c-stop">Stopped</div></div>
+  <section class="wrap tally" aria-labelledby="tally-title">
+    <h2 id="tally-title">{fmtNum(stopped)} were stopped before becoming law.</h2>
+    <div class="tally-grid">
+      <div>
+        <p class="tally-sub">How far the {fmtNum(sb.length)} state bills got</p>
+        <ol class="reach">
+          {steps.map((s, i) => (
+            <li class={i === steps.length - 1 ? "reach-row law" : "reach-row"}>
+              <span class="reach-label">{s.label}</span>
+              <span class="reach-bar"><i style={`width:${((s.n / sb.length) * 100).toFixed(2)}%`}></i></span>
+              <span class="reach-n num">{fmtNum(s.n)}</span>
+              <span class="reach-pct num">{i ? pct(s.n) : ""}</span>
+            </li>
+          ))}
+        </ol>
+      </div>
+      <div>
+        <p class="tally-sub">Where they stand today</p>
+        <div class="stack" role="img" aria-label={`${fmtNum(n.enacted)} law, ${fmtNum(inPlay)} pending, ${fmtNum(stopped)} stopped`}>
+          {[["enacted", n.enacted], ["adopted", n.adopted], ["advancing", inPlay], ["dead", stopped]].map(([k, v]) => (v as number) > 0 && <i class={k as string} style={`flex:${v} 1 0`}></i>)}
+        </div>
+        <dl class="stand">
+          <div class="stand-row"><dt><i class="sq enacted"></i>Law</dt><dd><b class="num">{fmtNum(n.enacted)}</b>{n.adopted > 0 && <span>Plus {plural(n.adopted, "resolution")} adopted, which are not laws.</span>}</dd></div>
+          <div class="stand-row"><dt><i class="sq advancing"></i>Pending</dt><dd><b class="num">{fmtNum(inPlay)}</b><span>{[n.pending && `${fmtNum(n.pending)} in committee`, n.advancing && `${fmtNum(n.advancing)} advancing`, n.passed && `${fmtNum(n.passed)} waiting on a governor`].filter(Boolean).join(", ")}.</span></dd></div>
+          <div class="stand-row"><dt><i class="sq dead"></i>Stopped</dt><dd><b class="num">{fmtNum(stopped)}</b><span>{fmtNum(n.dead)} died when the session ended, {fmtNum(n.vetoed)} vetoed.</span></dd></div>
+        </dl>
+      </div>
     </div>
-    <div class="stack" role="img" aria-label={`${becameLaw} became law, ${inPlay} still in play, ${stopped} stopped`}>
-      {BUCKETS.map((k) => n[k.key] > 0 && <i class={k.key} style={`flex:${n[k.key]} 1 0`}></i>)}
-    </div>
-    <p class="key">
-      <span><i class="sq enacted"></i>Law {fmtNum(n.enacted)}</span>
-      {n.adopted > 0 && <span><i class="sq adopted"></i>Resolutions adopted {n.adopted}</span>}
-      {n.passed > 0 && <span><i class="sq passed"></i>Passed the legislature {n.passed}</span>}
-      <span><i class="sq advancing"></i>Advancing {fmtNum(n.advancing)}</span>
-      <span><i class="sq pending"></i>Pending {fmtNum(n.pending)}</span>
-      <span><i class="sq vetoed"></i>Vetoed {n.vetoed}</span>
-      <span><i class="sq dead"></i>Died {fmtNum(n.dead)}</span>
-    </p>
-    <p class="note">State bills introduced or acted on since Jan. 1, 2025. A bill carried into a second year counts once. Source: LegiScan, Open States and state legislatures.</p>
+    <p class="note">State bills introduced or acted on since Jan. 1, 2025, including bills pre-filed for 2027. A bill carried into a second year counts once. How far a bill got comes from its recorded actions. Source: LegiScan, Open States and state legislatures.</p>
   </section>
 
   <div class="wrap band band-rule">
@@ -102,6 +124,19 @@ const updated = updatedOn();
       )}
     </div>
   </section>
+
+  {headlines.length > 0 && (
+    <section class="wrap band band-rule" aria-labelledby="news-title">
+      <div class="changes-wrap">
+        <div>
+          <h2 id="news-title">In the news</h2>
+          <p class="section-note" style="margin-top:8px">Recent reporting on AI legislation. A bill is tagged only when the article names it.</p>
+          <p class="section-note"><a href={url("/news/")}>All news</a></p>
+        </div>
+        <ol class="nlist compact">{headlines.map((it) => <NewsEntry item={it} compact showDate />)}</ol>
+      </div>
+    </section>
+  )}
 
   <section class="wrap band" id="topics" aria-labelledby="topics-title">
     <h2 id="topics-title">{topicTitle}</h2>

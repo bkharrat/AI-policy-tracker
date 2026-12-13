@@ -1,0 +1,29 @@
+---
+// One entry in a news list: a story (the lead article and the others about the same event) or a single article.
+// Only headline, outlet, date and link are shown; the reporting stays on the outlet's site.
+import { url, apDate, billById, bucket, placeCode, fmtId, statusWords, plural, safeUrl, type NewsItem } from "../lib/data";
+interface Props { item: NewsItem; compact?: boolean; showDate?: boolean }
+const { item, compact = false, showDate = false } = Astro.props;
+const chips = item.bills.map((id) => billById(id)).filter(Boolean) as NonNullable<ReturnType<typeof billById>>[];
+const n = item.others.length;
+---
+<li class={`ni${compact ? " compact" : ""}`} data-states={item.states.join(" ")} data-federal={item.federal ? "1" : "0"} data-named={chips.length ? "1" : "0"} data-topics={item.topics.join(" ")}>
+  {showDate && <time class="ni-date" datetime={item.date}>{apDate(item.date, false)}</time>}
+  <div class="ni-body">
+    <a class="ni-head" href={safeUrl(item.lead.url)} rel="noopener">{item.lead.title}</a>
+    <p class="ni-meta"><span class="ni-outlet">{item.lead.outlet}</span>{item.lead.paywall && <span class="ni-pay">Subscription</span>}{compact && n > 0 && <span class="ni-count">and {plural(n, "more article")}</span>}</p>
+    {chips.length > 0 && (
+      <p class="ni-bills">
+        {chips.map((b) => (
+          <a class="ni-bill" href={url(`/bills/${b.id}/`)}><i class={`sq ${bucket(b)}`}></i>{placeCode(b)} {fmtId(b)}<span class="ni-bill-s">{statusWords(b)}</span></a>
+        ))}
+      </p>
+    )}
+    {!compact && n > 0 && (
+      <details class="ni-others">
+        <summary>{plural(n, "more article")} on this story</summary>
+        <ul>{item.others.map((o) => <li><a href={safeUrl(o.url)} rel="noopener">{o.title}</a> <span class="ni-outlet">{o.outlet}{o.paywall && " (subscription)"}</span></li>)}</ul>
+      </details>
+    )}
+  </div>
+</li>

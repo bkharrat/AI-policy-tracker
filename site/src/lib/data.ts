@@ -413,3 +413,72 @@ export function updatedStamp(): { iso: string; time: string; day: string; year: 
   const time = `${parts.hour}${minute} ${parts.dayPeriod === "AM" ? "a.m." : "p.m."}`;
   return { iso: g, time, day: apDate(`${parts.year}-${parts.month}-${parts.day}`, false), year: parts.year };
 }
+
+/** How far a bill got, whatever its status now: 0 filed, 1 out of committee, 2 passed one chamber,
+ *  3 passed both chambers (a vetoed bill or an adopted resolution counts here), 4 became law. */
+export function furthestStep(b: Bill): number {
+  const seen = new Set([b.stage, ...b.stage_history.map((h) => h.stage)]);
+  if (seen.has("enacted")) return isResolution(b) ? 3 : 4;
+  if (seen.has("passed_both") || seen.has("vetoed")) return 3;
+  if (seen.has("passed_one_chamber")) return 2;
+  return b.cleared_committee ? 1 : 0;
+}
+
+/* ---- News (data/news.json, written nightly by tracker/news.py) ---- */
+export type NewsArticle = {
+  url: string; title: string; date: string; domain: string; outlet: string; paywall?: boolean;
+  bills: string[]; states: string[]; federal: boolean; topics: string[]; story?: string; copies?: number;
+};
+export type NewsStory = { id: string; lead: string; date: string; articles: string[]; bills: string[] };
+/** One entry in a news list: a story (several articles about one event) or a single article. */
+export type NewsItem = { date: string; lead: NewsArticle; others: NewsArticle[]; bills: string[]; states: string[]; federal: boolean; topics: string[] };
+
+let _news: { generated?: string; articles: NewsArticle[]; stories: NewsStory[] } | null = null;
+export function news() {
+  if (!_news) _news = readJSON("news.json", { articles: [] as NewsArticle[], stories: [] as NewsStory[] });
+  return _news;
+}
+export function newsItems(): NewsItem[] {
+  const { articles, stories } = news();
+  const byUrl = new Map(articles.map((a) => [a.url, a]));
+  const items: NewsItem[] = [];
+  for (const s of stories) {
+    const members = s.articles.map((u) => byUrl.get(u)).filter(Boolean) as NewsArticle[];
+    const lead = byUrl.get(s.lead) ?? members[0];
+    if (!lead) continue;
+    items.push({ date: s.date, lead, others: members.filter((a) => a !== lead), bills: s.bills,
+      states: [...new Set(members.flatMap((a) => a.states))].sort(), federal: members.some((a) => a.federal),
+      topics: [...new Set(members.flatMap((a) => a.topics))] });
+  }
+  for (const a of articles) if (!a.story) items.push({ date: a.date, lead: a, others: [], bills: a.bills, states: a.states, federal: a.federal, topics: a.topics });
+  return items.sort((x, y) => y.date.localeCompare(x.date) || y.others.length - x.others.length);
+}
+/** Articles that name this bill (the only ones a bill page shows). */
+export const newsForBill = (id: string) => news().articles.filter((a) => a.bills.includes(id)).sort((a, b) => b.date.localeCompare(a.date));
+export const billById = (id: string) => bills().find((b) => b.id === id);
+
+/* ---- What kind of AI laws a state has (the home map) ---- */
+// A law counts toward a subject only when the tagger filed it there AND its title or summary names the subject.
+// Tags alone also catch bills that mention a subject in passing (a transparency act that mentions elections).
+const AI_WORDS = /(artificial intelligence|\bAI\b|automated|algorithm|machine learning|generative|synthetic|deep ?fake|digitally (?:altered|fabricated|created|manipulated)|computer-generated|visual representation|chatbot|model)/i;
+const FRONTIER = /frontier (?:AI |artificial intelligence )?model|foundation model|large developer|developers? of (?:frontier|artificial intelligence|AI) models|catastrophic risk/i;
+const DECISIONS = /automated decision|algorithmic discrimination|consequential decision|high[- ]risk (?:AI|artificial intelligence)/i;
+export const MAP_SUBJECTS: { key: string; label: string; noun: string; words: RegExp; tagged: boolean; note: string }[] = [
+  { key: "chatbots-minors", label: "Chatbots", noun: "chatbots", words: /chatbot|companion|conversational/i, tagged: true, note: "Rules for companion and customer-service chatbots, often with protections for minors" },
+  { key: "election-deepfakes", label: "Election deepfakes", noun: "election deepfakes", words: /election|political|campaign|candidate|ballot|voter/i, tagged: true, note: "AI-made media in political ads and elections" },
+  { key: "sexual-deepfakes", label: "Sexual deepfakes", noun: "sexual deepfakes", words: /sexual|intimate|nude|explicit|obscene|porn|invasions? of privacy|computer-generated images|images of (?:another|an identifiable) person|power-based violence/i, tagged: true, note: "Fake sexual images and videos of real people" },
+  { key: "health-care", label: "Health care", noun: "AI in health care", words: /health|medical|patient|therap|prior authorization|utilization review|clinical|hospital/i, tagged: true, note: "AI in care, therapy and insurance decisions about care" },
+  { key: "employment", label: "Hiring and work", noun: "AI in hiring and work", words: /employ|hiring|workplace|worker|applicant|\bjobs?\b/i, tagged: true, note: "AI that screens, hires or manages workers" },
+  { key: "government-use", label: "Government use", noun: "government use of AI", words: /state agenc|government|public entit|public bod|agency|procurement|state employees/i, tagged: true, note: "How state agencies may buy and use AI" },
+  { key: "frontier-models", label: "Frontier models", noun: "frontier AI models", words: FRONTIER, tagged: false, note: "Safety plans and incident reports from the biggest AI developers" },
+];
+const lawText = (b: Bill) => [b.title, b.summary?.text ?? "", summaries()[b.id]?.headline ?? ""].join(" ");
+/** Does this tier-1 bill deal with the map subject, by both its tag and its own words? */
+export function onSubject(b: Bill, key: string): boolean {
+  const s = MAP_SUBJECTS.find((x) => x.key === key);
+  if (!s || b.tier !== 1) return false;
+  const t = lawText(b);
+  return s.words.test(t) && AI_WORDS.test(t) && (!s.tagged || b.topics.includes(key));
+}
+/** Rules for AI itself: the biggest developers (frontier models) or AI that makes high-stakes decisions about people. */
+export const broadRules = (b: Bill) => b.tier === 1 && (FRONTIER.test(lawText(b)) || DECISIONS.test(lawText(b))) && AI_WORDS.test(lawText(b));

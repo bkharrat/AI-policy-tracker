@@ -1,0 +1,97 @@
+---
+// News about the bills we track, newest first, grouped by day. Filters run in the browser.
+import Layout from "../components/Layout.astro";
+import NewsEntry from "../components/NewsEntry.astro";
+import { url, newsItems, newsForBill, news, billById, placeCode, fmtId, plainName, STATES, TOPICS, plural, updatedOn } from "../lib/data";
+
+const items = newsItems();
+const days = [...items.reduce((m, it) => m.set(it.date, [...(m.get(it.date) ?? []), it]), new Map<string, typeof items>())];
+const MONTHS = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."];
+const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const dayParts = (d: string) => { const t = new Date(d + "T12:00:00Z"); return { md: `${MONTHS[t.getUTCMonth()]} ${t.getUTCDate()}`, wd: DAYS[t.getUTCDay()] }; };
+const states = [...new Set(items.flatMap((i) => i.states))].sort((a, b) => (STATES[a] ?? a).localeCompare(STATES[b] ?? b));
+const topics = [...new Set(items.flatMap((i) => i.topics))].filter((t) => TOPICS[t]).sort((a, b) => TOPICS[a].label.localeCompare(TOPICS[b].label));
+// Bills with the most articles naming them.
+const counts = new Map<string, number>();
+for (const a of news().articles) for (const id of a.bills) counts.set(id, (counts.get(id) ?? 0) + 1);
+const covered = [...counts].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([id, n]) => ({ b: billById(id), n })).filter((x) => x.b);
+const named = news().articles.filter((a) => a.bills.length).length;
+---
+<Layout title="News" description="Reporting on US AI legislation from outlets across the country, linked to the bills each article names.">
+  <header class="page-head">
+    <h1>News about AI bills</h1>
+    <p class="lede">Reporting from outlets across the country, newest first. We link to each article and never copy it. An article is tagged with a bill only when it names that bill and its state.</p>
+  </header>
+
+  <p class="news-filters" role="group" aria-label="Filter the news">
+    Show
+    <span class="nf"><select data-f="named" aria-label="Which articles"><option value="">all articles</option><option value="1">only articles that name a bill</option></select></span>
+    <span class="nf"><select data-f="where" aria-label="From where"><option value="">from anywhere</option><option value="federal">about Congress</option><option value="states">from any state</option>{states.map((st) => <option value={st}>from {STATES[st] ?? st}</option>)}</select></span>
+    <span class="nf"><select data-f="topic" aria-label="On which topic"><option value="">on any topic</option>{topics.map((t) => <option value={t}>on {TOPICS[t].label.toLowerCase()}</option>)}</select></span>
+    <span class="nf-count" aria-live="polite"></span>
+  </p>
+
+  <div class="news-grid">
+    <div class="news-main">
+      {days.length === 0 && <p class="quiet">No articles yet. The news search runs every night.</p>}
+      {days.map(([day, list]) => (
+        <section class="nday" aria-label={dayParts(day).md}>
+          <p class="nday-date"><span class="nday-md">{dayParts(day).md}</span><span class="nday-wd">{dayParts(day).wd}</span></p>
+          <ol class="nlist">{list.map((it) => <NewsEntry item={it} />)}</ol>
+        </section>
+      ))}
+      <p class="news-empty quiet" hidden>No articles match these filters. Try a wider one, or all states.</p>
+    </div>
+    <aside class="news-side">
+      {covered.length > 0 && (
+        <section aria-labelledby="covered">
+          <h2 id="covered">Most covered bills</h2>
+          <ol class="covered">
+            {covered.map(({ b, n }) => (
+              <li><a href={url(`/bills/${b!.id}/`)}><span class="cv-ref">{placeCode(b!)} {fmtId(b!)}</span><span class="cv-name">{plainName(b!)}</span></a><span class="cv-n num">{plural(n, "article")}</span></li>
+            ))}
+          </ol>
+        </section>
+      )}
+      <section class="news-how" aria-labelledby="how">
+        <h2 id="how">How articles get here</h2>
+        <p>Every night we search the news for AI legislation and for each bill that moved recently, and read each article once to see which bills it names. Press releases and marketing are left out. {plural(named, "article")} here name a bill.</p>
+        <p><a href={url("/about/")}>How we track news</a> · Updated {updatedOn()}</p>
+      </section>
+    </aside>
+  </div>
+</Layout>
+
+<script>
+  const root = document.querySelector(".news-grid");
+  const filters = document.querySelector(".news-filters");
+  if (root && filters) {
+    const val = (f: string) => filters.querySelector<HTMLSelectElement>(`[data-f="${f}"]`)!.value;
+    const count = filters.querySelector<HTMLElement>(".nf-count")!;
+    const total = root.querySelectorAll(".ni").length;
+    const apply = () => {
+      const named = val("named") === "1", where = val("where"), tp = val("topic");
+      let shown = 0;
+      for (const day of root.querySelectorAll<HTMLElement>(".nday")) {
+        let any = false;
+        for (const li of day.querySelectorAll<HTMLElement>(".ni")) {
+          const d = li.dataset, states = (d.states ?? "").split(" ").filter(Boolean);
+          const ok = (!named || d.named === "1") && (!tp || (d.topics ?? "").split(" ").includes(tp))
+            && (!where || (where === "federal" ? d.federal === "1" : where === "states" ? states.length > 0 : states.includes(where)));
+          li.hidden = !ok; any ||= ok; if (ok) shown++;
+        }
+        day.hidden = !any;
+      }
+      root.querySelector<HTMLElement>(".news-empty")!.hidden = shown > 0;
+      count.textContent = shown === total ? "" : `${shown} of ${total}`;
+    };
+    // Each menu as wide as the words it shows (browsers without CSS field-sizing size it to its longest option).
+    const fit = (el: HTMLSelectElement) => {
+      if (CSS.supports("field-sizing", "content")) return;
+      const c = document.createElement("canvas").getContext("2d")!;
+      c.font = getComputedStyle(el).font;
+      el.style.width = `${Math.ceil(c.measureText(el.selectedOptions[0]?.text ?? "").width) + 22}px`;
+    };
+    filters.querySelectorAll("select").forEach((el) => { fit(el); el.addEventListener("change", () => { fit(el); apply(); }); });
+  }
+</script>
