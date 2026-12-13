@@ -13,6 +13,10 @@ The limits, as the providers state them (checked December 2026):
   govinfo          36,000 requests an hour (api.govinfo.gov).
   lda              120 requests a minute (lda.gov). tracker/lobbying.py paces itself to 80; no daily cap.
   federalregister  No published limit; capped per run as a courtesy.
+  gdelt            No published quota; GDELT asks for no more than one request every 5 seconds, which
+                   tracker/news.py keeps to. Capped per run.
+  newspages        Not an API: news article pages, opened once each to check which bills they name.
+                   Capped per run.
 
 How a run's allowance is worked out:
   month  What is left of the month (less a reserve) minus a floor held back for every night still to
@@ -48,6 +52,8 @@ LIMITS = {
     "govinfo": {"period": "hour", "limit": 36_000, "reserve": 6_000, "run": 2_000, "says": "36,000 an hour"},
     "lda": {"period": "minute", "limit": 120, "run": 10_000, "says": "120 a minute (paced by the client)"},
     "federalregister": {"period": None, "limit": None, "run": 1_000, "says": "no published limit"},
+    "gdelt": {"period": None, "limit": None, "run": 200, "says": "one request every 5 seconds (paced by the client)"},
+    "newspages": {"period": None, "limit": None, "run": 600, "says": "article pages opened to check bill numbers; one site at a time"},
 }
 KEEP_DAYS, KEEP_MONTHS, KEEP_RUNS = 45, 13, 120
 

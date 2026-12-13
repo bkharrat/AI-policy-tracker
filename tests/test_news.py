@@ -1,0 +1,71 @@
+from datetime import date
+
+from tracker import news
+
+
+def test_canonical_drops_tracking_and_www():
+    assert news.canonical("http://www.example.com/a/b/?utm_source=x&id=3#top") == "https://example.com/a/b?id=3"
+    assert news.canonical("https://example.com/story/amp/") == "https://example.com/story"
+
+
+def test_clean_title_drops_site_suffix_only():
+    assert news.clean_title("Newsom signs AI safety bill SB 53 | CalMatters") == "Newsom signs AI safety bill SB 53"
+    assert news.clean_title("States weigh AI rules - and pushback") == "States weigh AI rules - and pushback"
+
+
+def test_relevant_headline():
+    assert news.relevant_headline("Texas lawmakers pass AI chatbot bill")
+    assert news.relevant_headline("What the RAISE Act means for AI labs")
+    assert not news.relevant_headline("Apple unveils new AI features")
+    assert not news.relevant_headline("Legislature passes budget")
+
+
+def test_page_text_reads_paragraphs_and_site_name():
+    raw = '<html><head><meta property="og:site_name" content="CalMatters"></head><body><nav>Menu</nav>' \
+          '<p>California&#8217;s <b>SB 53</b> passed.</p><script>x()</script></body></html>'
+    text, meta = news.page_text(raw)
+    assert text == "California’s SB 53 passed."
+    assert meta["og:site_name"] == "CalMatters"
+
+
+def test_bill_query():
+    b = {"identifier": "SB53", "jurisdiction": {"code": "CA", "level": "state"}}
+    assert news.bill_query(b) == '("Senate Bill 53" OR "S.B 53" OR "SB 53") California'
+    ny = {"identifier": "S09408", "jurisdiction": {"code": "NY", "level": "state"}}
+    assert news.bill_query(ny) == '("Senate Bill 9408" OR "S.B 9408" OR "SB 9408") "New York"'
+    us = {"identifier": "H.R.2347", "jurisdiction": {"code": "US", "level": "federal"}}
+    assert news.bill_query(us) == '("H.R 2347" OR "HR 2347" OR "H. R 2347") Congress'
+
+
+def art(url, title, d, bills=(), dom="example.com"):
+    return {"url": url, "title": title, "date": d, "bills": list(bills), "domain": dom}
+
+
+def test_fold_copies_keeps_known_outlet():
+    out = news.fold_copies([art("https://a.com/1", "Governor signs AI bill", "2026-05-02", dom="a.com"),
+                            art("https://apnews.com/1", "Governor signs AI bill", "2026-05-02", dom="apnews.com")])
+    assert len(out) == 1 and out[0]["domain"] == "apnews.com" and out[0]["copies"] == 1
+
+
+def test_group_by_bill_and_headline():
+    arts = [art("u1", "Colorado delays AI act", "2026-05-01", ["co-2026-sb-4"]),
+            art("u2", "Lawmakers push back AI law start date", "2026-05-03", ["co-2026-sb-4"]),
+            art("u3", "Unrelated chatbot story", "2026-05-02")]
+    stories = news.group(arts)
+    assert len(stories) == 1 and set(stories[0]["articles"]) == {"u1", "u2"}
+
+
+def test_feed_parsing():
+    xml = b"""<rss><channel><item><title>States act on AI</title><link>https://stateline.org/x/</link>
+    <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate><description>&lt;p&gt;Lawmakers in Ohio&lt;/p&gt;</description></item></channel></rss>"""
+
+    class R:
+        content = xml
+        def raise_for_status(self): pass
+
+    class S:
+        def get(self, *a, **k): return R()
+
+    items = news.read_feed("u", S())
+    assert items[0]["url"] == "https://stateline.org/x/" and items[0]["date"] == "2026-12-08"
+    assert "Lawmakers in Ohio" in items[0]["summary"]

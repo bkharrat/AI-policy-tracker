@@ -1,0 +1,37 @@
+name: news
+# News about AI legislation: GDELT searches and outlet feeds, each article checked for the bills it
+# names (tracker/news.py). Free: no keys, no paid APIs. Runs after the nightly bill update.
+on:
+  schedule:
+    - cron: "47 9 * * *"   # 09:47 UTC daily
+  workflow_dispatch:
+    inputs:
+      max_bills:
+        description: "Bills to search this run (one GDELT search every ~5.5 s)"
+        default: "150"
+  push:
+    branches: [design/type-and-bar]   # trial runs on the design branch; remove before merging
+    paths: [tracker/news.py, tracker/news_match.py, .github/workflows/news.yml]
+permissions:
+  contents: write
+concurrency: news-${{ github.ref_name }}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tests must pass before any data changes
+        run: python -m pytest -q tests/test_news.py tests/test_news_match.py
+      - name: Collect news
+        run: python -m tracker.news --max-bills "${{ inputs.max_bills || '150' }}"
+      - name: Commit news data
+        if: always()
+        env:
+          TARGET_BRANCH: ${{ github.ref_name }}
+        run: .github/scripts/commit-data.sh "News update $(date -u +%F)" data/news.json data/state/news.json data/state/usage
