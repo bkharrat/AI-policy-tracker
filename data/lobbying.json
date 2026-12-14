@@ -1,5 +1,35 @@
 {
  "orgs": {
+  "CHAINALYSIS": {
+   "name": "CHAINALYSIS",
+   "names": [
+    "CHAINALYSIS",
+    "CHAINALYSIS INC."
+   ],
+   "ai_reports": 1,
+   "ai_spend": 60000,
+   "ai_spend_by_period": {
+    "2026 Q3": 60000.0
+   },
+   "total_by_year": {
+    "2025": 68000,
+    "2026": 102000
+   },
+   "bills": [],
+   "firms": [
+    "BGR GOVERNMENT AFFAIRS",
+    "TWENTY-FIRST CENTURY GROUP, INC."
+   ],
+   "activities": [
+    {
+     "period": "2026 Q3",
+     "registrant": "BGR GOVERNMENT AFFAIRS",
+     "text": "issues related to financial intelligence, national security, and AI policy.",
+     "url": "https://lda.gov/filings/public/filing/dd70c0ed-6f58-4f18-9e19-128f11f00110/print/"
+    }
+   ],
+   "latest": "2026 Q3"
+  },
   "11 11 MEDIA IMPACT": {
    "name": "11:11 MEDIA IMPACT",
    "names": [
@@ -1843,7 +1873,7 @@
    "latest": "2026 Q3"
   },
   "ADVANCED MICRO DEVICES": {
-   "name": "ADVANCED MICRO DEVICES, INC.",
+   "name": "ADVANCED MICRO DEVICES (AMD)",
    "names": [
     "ADVANCED MICRO DEVICES (AMD)",
     "ADVANCED MICRO DEVICES, INC."
@@ -2244,10 +2274,6 @@
     },
     {
      "id": "us-119-hr-9125",
-     "reports": 2
-    },
-    {
-     "id": "us-119-hr-9237",
      "reports": 2
     },
     {
@@ -3325,10 +3351,6 @@
    "bills": [
     {
      "id": "us-119-hr-8800",
-     "reports": 1
-    },
-    {
-     "id": "us-119-hr-9237",
      "reports": 1
     },
     {
@@ -6603,10 +6625,6 @@
      "reports": 2
     },
     {
-     "id": "us-119-hr-9237",
-     "reports": 2
-    },
-    {
      "id": "us-119-s-4744",
      "reports": 2
     },
@@ -6983,10 +7001,6 @@
     {
      "id": "us-119-hr-1",
      "reports": 3
-    },
-    {
-     "id": "us-119-hr-9237",
-     "reports": 1
     },
     {
      "id": "us-119-s-4744",
@@ -8061,10 +8075,6 @@
      "reports": 2
     },
     {
-     "id": "us-119-hr-9237",
-     "reports": 2
-    },
-    {
      "id": "us-119-hr-9396",
      "reports": 2
     },
@@ -8410,10 +8420,6 @@
     },
     {
      "id": "us-119-hr-8486",
-     "reports": 2
-    },
-    {
-     "id": "us-119-hr-9237",
      "reports": 2
     },
     {
@@ -9212,10 +9218,6 @@
     },
     {
      "id": "us-119-hr-8800",
-     "reports": 2
-    },
-    {
-     "id": "us-119-hr-9237",
      "reports": 2
     },
     {
@@ -15944,10 +15946,6 @@
      "reports": 2
     },
     {
-     "id": "us-119-hr-9237",
-     "reports": 2
-    },
-    {
      "id": "us-119-s-4559",
      "reports": 2
     },
@@ -17956,36 +17954,6 @@
    ],
    "latest": "2026 Q3"
   },
-  "CHAINALYSIS": {
-   "name": "CHAINALYSIS",
-   "names": [
-    "CHAINALYSIS",
-    "CHAINALYSIS INC."
-   ],
-   "ai_reports": 1,
-   "ai_spend": 60000,
-   "ai_spend_by_period": {
-    "2026 Q3": 60000.0
-   },
-   "total_by_year": {
-    "2025": 68000,
-    "2026": 102000
-   },
-   "bills": [],
-   "firms": [
-    "BGR GOVERNMENT AFFAIRS",
-    "TWENTY-FIRST CENTURY GROUP, INC."
-   ],
-   "activities": [
-    {
-     "period": "2026 Q3",
-     "registrant": "BGR GOVERNMENT AFFAIRS",
-     "text": "issues related to financial intelligence, national security, and AI policy.",
-     "url": "https://lda.gov/filings/public/filing/dd70c0ed-6f58-4f18-9e19-128f11f00110/print/"
-    }
-   ],
-   "latest": "2026 Q3"
-  },
   "U S CHAMBER OF COMMERCE": {
    "name": "U.S. CHAMBER OF COMMERCE",
    "names": [
@@ -18167,7 +18135,7 @@
      "period": "2026 Q2",
      "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
      "text": "Energy Policy and Conservation Act to distribution transformers; artificial intelligence, data centers, and interaction with electricity grid, rates, and markets; Inflation Reduction Act tax credits a",
-     "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/"
+     "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/"
     },
     {
      "period": "2026 Q2",
@@ -23663,7 +23631,7 @@
    "latest": "2026 Q1"
   },
   "CTIA THE WIRELESS ASSOCIATION": {
-   "name": "CTIA THE WIRELESS ASSOCIATION",
+   "name": "CTIA-THE WIRELESS ASSOCIATION",
    "names": [
     "CTIA - THE WIRELESS ASSOCIATION",
     "CTIA THE WIRELESS ASSOCIATION",
@@ -28078,10 +28046,6 @@
     {
      "id": "us-119-hr-8800",
      "reports": 2
-    },
-    {
-     "id": "us-119-hr-9237",
-     "reports": 2
     }
    ],
    "firms": [
@@ -31955,10 +31919,6 @@
     {
      "id": "us-119-s-4784",
      "reports": 2
-    },
-    {
-     "id": "us-119-hr-9237",
-     "reports": 1
     },
     {
      "id": "us-119-hr-1",
@@ -40717,10 +40677,6 @@
      "reports": 2
     },
     {
-     "id": "us-119-hr-9237",
-     "reports": 2
-    },
-    {
      "id": "us-119-s-2342",
      "reports": 2
     },
@@ -47738,10 +47694,6 @@
      "reports": 1
     },
     {
-     "id": "us-119-hr-9237",
-     "reports": 1
-    },
-    {
      "id": "us-119-s-2750",
      "reports": 1
     },
@@ -48270,10 +48222,6 @@
      "reports": 2
     },
     {
-     "id": "us-119-hr-9237",
-     "reports": 2
-    },
-    {
      "id": "us-119-hr-9402",
      "reports": 2
     },
@@ -48611,7 +48559,7 @@
    "latest": "2026 Q3"
   },
   "NCTA THE INTERNET AND TELEVISION ASSOCIATION": {
-   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
+   "name": "NCTA-THE INTERNET AND TELEVISION ASSOCIATION",
    "names": [
     "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
     "NCTA-THE INTERNET AND TELEVISION ASSOCIATION"
@@ -52645,10 +52593,6 @@
     },
     {
      "id": "us-119-hr-8800",
-     "reports": 2
-    },
-    {
-     "id": "us-119-hr-9237",
      "reports": 2
     },
     {
@@ -70902,10 +70846,6 @@
    },
    "bills": [
     {
-     "id": "us-119-hr-9237",
-     "reports": 1
-    },
-    {
      "id": "us-119-s-4784",
      "reports": 1
     }
@@ -72269,10 +72209,6 @@
     "2026": 1260000
    },
    "bills": [
-    {
-     "id": "us-119-hr-9237",
-     "reports": 2
-    },
     {
      "id": "us-119-s-2296",
      "reports": 2
@@ -86380,7 +86316,7 @@
  },
  "totals_complete": true,
  "spend_note": "Quarterly reports give one amount for all issues. An organization that lobbies in-house reports its own expenses, which include what it paid outside firms, so firms' fees from that organization are not added again. Amounts under $5,000 are reported as a range and counted as zero.",
- "retrieved_at": "2026-12-13T20:17:30Z",
+ "retrieved_at": "2026-12-14T23:17:09Z",
  "source": "Lobbying Disclosure Act LD-2 reports, https://lda.gov/api/v1/filings/",
  "disclaimer": "Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
  "amount_note": "reported for the whole filing, across all issues",
@@ -86436,7 +86372,7 @@
   "us-119-hr-3514": 195,
   "us-119-hr-3539": 18,
   "us-119-hr-3562": 19,
-  "us-119-hr-3633": 818,
+  "us-119-hr-3633": 819,
   "us-119-hr-3647": 11,
   "us-119-hr-3679": 7,
   "us-119-hr-3775": 12,
@@ -86550,7 +86486,6 @@
   "us-119-hr-9125": 6,
   "us-119-hr-9155": 3,
   "us-119-hr-9170": 684,
-  "us-119-hr-9237": 76,
   "us-119-hr-9253": 4,
   "us-119-hr-9279": 2,
   "us-119-hr-9307": 2,
@@ -90629,8 +90564,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -91801,8 +91736,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -93395,8 +93330,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -95942,6 +95877,14 @@
   ],
   "us-119-hr-3633": [
    {
+    "client": "CHAINALYSIS INC.",
+    "registrant": "TWENTY-FIRST CENTURY GROUP, INC.",
+    "period": "2026 Q4",
+    "filing_uuid": "753b6bd3-4528-40c4-861d-c8f97e0babcd",
+    "url": "https://lda.gov/filings/public/filing/753b6bd3-4528-40c4-861d-c8f97e0babcd/print/",
+    "amount": null
+   },
+   {
     "client": "A16Z CAPITAL MANAGEMENT LLC",
     "registrant": "RAAB GOVERNMENT STRATEGIES, LLC",
     "period": "2026 Q3",
@@ -97132,14 +97075,6 @@
     "filing_uuid": "46184f97-ac29-48cd-a764-83eb3e81d13c",
     "url": "https://lda.gov/filings/public/filing/46184f97-ac29-48cd-a764-83eb3e81d13c/print/",
     "amount": 90000.0
-   },
-   {
-    "client": "RBC CAPITAL MARKETS, LLC",
-    "registrant": "RBC CAPITAL MARKETS, LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "465a83e9-501f-4141-8d83-58ac91500de8",
-    "url": "https://lda.gov/filings/public/filing/465a83e9-501f-4141-8d83-58ac91500de8/print/",
-    "amount": 130000.0
    }
   ],
   "us-119-hr-3647": [
@@ -99823,8 +99758,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -102087,8 +102022,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -103427,8 +103362,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -106669,8 +106604,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -106831,8 +106766,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -109423,8 +109358,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -114601,8 +114536,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -116151,8 +116086,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -121112,616 +121047,6 @@
     "amount": 30000.0
    }
   ],
-  "us-119-hr-9237": [
-   {
-    "client": "AFL-CIO",
-    "registrant": "AFL-CIO",
-    "period": "2026 Q3",
-    "filing_uuid": "81e8f17a-e7cc-456f-9c97-fd1429a14646",
-    "url": "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/",
-    "amount": 920000.0
-   },
-   {
-    "client": "AIR FORCE SERGEANTS ASSOCIATION",
-    "registrant": "AIR FORCE SERGEANTS ASSOCIATION",
-    "period": "2026 Q3",
-    "filing_uuid": "b3cafd39-3b4a-43e1-a439-b8f8ab4d3a4b",
-    "url": "https://lda.gov/filings/public/filing/b3cafd39-3b4a-43e1-a439-b8f8ab4d3a4b/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY",
-    "registrant": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY",
-    "period": "2026 Q3",
-    "filing_uuid": "7fd28621-3ef4-425f-aac6-163f0ed0c19a",
-    "url": "https://lda.gov/filings/public/filing/7fd28621-3ef4-425f-aac6-163f0ed0c19a/print/",
-    "amount": 388538.0
-   },
-   {
-    "client": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
-    "registrant": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
-    "period": "2026 Q3",
-    "filing_uuid": "09941596-c3e9-4811-8195-b1c0a5a39fee",
-    "url": "https://lda.gov/filings/public/filing/09941596-c3e9-4811-8195-b1c0a5a39fee/print/",
-    "amount": 160000.0
-   },
-   {
-    "client": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
-    "registrant": "ERNST & YOUNG LLP (WASHINGTON COUNCIL ERNST & YOUNG)",
-    "period": "2026 Q3",
-    "filing_uuid": "ee462ab7-4883-4093-8961-19a1a8471caa",
-    "url": "https://lda.gov/filings/public/filing/ee462ab7-4883-4093-8961-19a1a8471caa/print/",
-    "amount": 60000.0
-   },
-   {
-    "client": "AMERICAN COUNCIL ON EDUCATION",
-    "registrant": "AMERICAN COUNCIL ON EDUCATION",
-    "period": "2026 Q3",
-    "filing_uuid": "0a294be7-6a66-4c5d-ad10-b18119c450d1",
-    "url": "https://lda.gov/filings/public/filing/0a294be7-6a66-4c5d-ad10-b18119c450d1/print/",
-    "amount": 60639.0
-   },
-   {
-    "client": "AMERICAN FED OF GOVERNMENT EMPLOYEES AFL-CIO",
-    "registrant": "AMERICAN FED OF GOVERNMENT EMPLOYEES, AFL-CIO",
-    "period": "2026 Q3",
-    "filing_uuid": "b593ca3d-85a4-4128-a478-2d9705512fc9",
-    "url": "https://lda.gov/filings/public/filing/b593ca3d-85a4-4128-a478-2d9705512fc9/print/",
-    "amount": 440000.0
-   },
-   {
-    "client": "AMERICAN MEDICAL ASSOCIATION",
-    "registrant": "AMERICAN MEDICAL ASSOCIATION",
-    "period": "2026 Q3",
-    "filing_uuid": "ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242",
-    "url": "https://lda.gov/filings/public/filing/ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242/print/",
-    "amount": 4540000.0
-   },
-   {
-    "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
-    "registrant": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
-    "period": "2026 Q3",
-    "filing_uuid": "6336a8b2-47cd-4f59-a4ef-bb5dd0484c68",
-    "url": "https://lda.gov/filings/public/filing/6336a8b2-47cd-4f59-a4ef-bb5dd0484c68/print/",
-    "amount": 520000.0
-   },
-   {
-    "client": "AMERICAN TRUCKING ASSOCIATIONS",
-    "registrant": "AMERICAN TRUCKING ASSOCIATIONS",
-    "period": "2026 Q3",
-    "filing_uuid": "90e7648e-de26-4d62-ac2d-9a68d34ffe5a",
-    "url": "https://lda.gov/filings/public/filing/90e7648e-de26-4d62-ac2d-9a68d34ffe5a/print/",
-    "amount": 650000.0
-   },
-   {
-    "client": "AMERICANS FOR PROSPERITY",
-    "registrant": "AMERICANS FOR PROSPERITY",
-    "period": "2026 Q3",
-    "filing_uuid": "62fbd125-1d06-495b-a9b8-244adade5628",
-    "url": "https://lda.gov/filings/public/filing/62fbd125-1d06-495b-a9b8-244adade5628/print/",
-    "amount": 590000.0
-   },
-   {
-    "client": "BOSTON SCIENTIFIC CORPORATION",
-    "registrant": "BRICK STREET STRATEGY",
-    "period": "2026 Q3",
-    "filing_uuid": "d2d954f1-19a6-4381-9aec-51287f05064f",
-    "url": "https://lda.gov/filings/public/filing/d2d954f1-19a6-4381-9aec-51287f05064f/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "BUILDING AND CONSTRUCTION TRADES DEPT AFL-CIO",
-    "registrant": "BUILDING AND CONSTRUCTION TRADES DEPT., AFL-CIO",
-    "period": "2026 Q3",
-    "filing_uuid": "acc5a638-5c96-42bd-8238-d9147d0111e7",
-    "url": "https://lda.gov/filings/public/filing/acc5a638-5c96-42bd-8238-d9147d0111e7/print/",
-    "amount": 290000.0
-   },
-   {
-    "client": "CENTER FOR PROCUREMENT ADVOCACY",
-    "registrant": "CENTER FOR PROCUREMENT ADVOCACY",
-    "period": "2026 Q3",
-    "filing_uuid": "36d23bc8-5909-4ae3-81c6-1ab78f6a8cb9",
-    "url": "https://lda.gov/filings/public/filing/36d23bc8-5909-4ae3-81c6-1ab78f6a8cb9/print/",
-    "amount": 100000.0
-   },
-   {
-    "client": "CLEARMIND MEDICINE, INC",
-    "registrant": "RK STRATEGIES, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "0e1120a7-460e-416d-a66e-c9c2c9d0a156",
-    "url": "https://lda.gov/filings/public/filing/0e1120a7-460e-416d-a66e-c9c2c9d0a156/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "DAVITA",
-    "registrant": "PARK GOVERNMENT RELATIONS, LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "cf65d07b-3cb7-48f6-8544-e056a4a795e7",
-    "url": "https://lda.gov/filings/public/filing/cf65d07b-3cb7-48f6-8544-e056a4a795e7/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "ELEVANCE HEALTH, INC.",
-    "registrant": "ELEVANCE HEALTH, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "9cd11d36-b24a-4f4c-9371-34a2e8d77b12",
-    "url": "https://lda.gov/filings/public/filing/9cd11d36-b24a-4f4c-9371-34a2e8d77b12/print/",
-    "amount": 1410000.0
-   },
-   {
-    "client": "FIND SOLACE, INC.",
-    "registrant": "BOHL GOVERNMENT AFFAIRS",
-    "period": "2026 Q3",
-    "filing_uuid": "77a9fb20-296b-43b8-9bfe-3050c657c4d5",
-    "url": "https://lda.gov/filings/public/filing/77a9fb20-296b-43b8-9bfe-3050c657c4d5/print/",
-    "amount": 90000.0
-   },
-   {
-    "client": "GE HEALTHCARE TECHNOLOGIES INC.",
-    "registrant": "GE HEALTHCARE TECHNOLOGIES INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "bbafe68f-ec03-4d1b-8136-f263de1475db",
-    "url": "https://lda.gov/filings/public/filing/bbafe68f-ec03-4d1b-8136-f263de1475db/print/",
-    "amount": 310000.0
-   },
-   {
-    "client": "HUMAN RIGHTS CAMPAIGN",
-    "registrant": "HUMAN RIGHTS CAMPAIGN",
-    "period": "2026 Q3",
-    "filing_uuid": "674cf7b6-cb38-4e50-ae06-80712df6a10e",
-    "url": "https://lda.gov/filings/public/filing/674cf7b6-cb38-4e50-ae06-80712df6a10e/print/",
-    "amount": 203894.0
-   },
-   {
-    "client": "I AM ALS",
-    "registrant": "I AM ALS",
-    "period": "2026 Q3",
-    "filing_uuid": "1d12ee29-06c8-4455-acca-683cdbebb68d",
-    "url": "https://lda.gov/filings/public/filing/1d12ee29-06c8-4455-acca-683cdbebb68d/print/",
-    "amount": 40000.0
-   },
-   {
-    "client": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
-    "registrant": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
-    "period": "2026 Q3",
-    "filing_uuid": "9c092285-fdee-401d-b03e-8c7674c735d5",
-    "url": "https://lda.gov/filings/public/filing/9c092285-fdee-401d-b03e-8c7674c735d5/print/",
-    "amount": 1120000.0
-   },
-   {
-    "client": "JOHNSON & JOHNSON",
-    "registrant": "BRICK STREET STRATEGY",
-    "period": "2026 Q3",
-    "filing_uuid": "9ffae8b4-2720-4902-8b80-e6a67e8fe453",
-    "url": "https://lda.gov/filings/public/filing/9ffae8b4-2720-4902-8b80-e6a67e8fe453/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "LEIDOS",
-    "registrant": "PARK GOVERNMENT RELATIONS, LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "374414f3-961c-458e-a227-1384e6416265",
-    "url": "https://lda.gov/filings/public/filing/374414f3-961c-458e-a227-1384e6416265/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "LEIDOS INC",
-    "registrant": "LEIDOS, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "41374a32-cadc-4ad5-8b34-b96202d2d500",
-    "url": "https://lda.gov/filings/public/filing/41374a32-cadc-4ad5-8b34-b96202d2d500/print/",
-    "amount": 1150000.0
-   },
-   {
-    "client": "NATIONAL FUNERAL DIRECTORS ASSN",
-    "registrant": "NATIONAL FUNERAL DIRECTORS ASSN",
-    "period": "2026 Q3",
-    "filing_uuid": "8a9cb749-aa79-4aad-b2a9-1e84f146ad1f",
-    "url": "https://lda.gov/filings/public/filing/8a9cb749-aa79-4aad-b2a9-1e84f146ad1f/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "NATIONAL ORGANIZATION OF VETERANS' ADVOCATES",
-    "registrant": "MEHLMAN CONSULTING, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "c573bd9b-5935-498e-869b-273efcff4a4d",
-    "url": "https://lda.gov/filings/public/filing/c573bd9b-5935-498e-869b-273efcff4a4d/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "NATIONAL TREASURY EMPLOYEES UNION",
-    "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
-    "period": "2026 Q3",
-    "filing_uuid": "1ab054cb-b2d5-4ddd-b677-5d926e6b99fc",
-    "url": "https://lda.gov/filings/public/filing/1ab054cb-b2d5-4ddd-b677-5d926e6b99fc/print/",
-    "amount": 310000.0
-   },
-   {
-    "client": "NATIONAL VETERAN SMALL BUSINESS COALITION",
-    "registrant": "VAN SCOYOC ASSOCIATES",
-    "period": "2026 Q3",
-    "filing_uuid": "cdc310d7-2196-4e05-a07c-4e181cd2ae86",
-    "url": "https://lda.gov/filings/public/filing/cdc310d7-2196-4e05-a07c-4e181cd2ae86/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "PARALYZED VETERANS OF AMERICA",
-    "registrant": "PARALYZED VETERANS OF AMERICA",
-    "period": "2026 Q3",
-    "filing_uuid": "443f761b-3cc2-40f0-8e23-f7e2f97f2b28",
-    "url": "https://lda.gov/filings/public/filing/443f761b-3cc2-40f0-8e23-f7e2f97f2b28/print/",
-    "amount": 105716.0
-   },
-   {
-    "client": "PHARMADVA",
-    "registrant": "CAROL G HOLLADAY & ASSOCIATES",
-    "period": "2026 Q3",
-    "filing_uuid": "f41bc2d8-64e0-4eb2-99d8-c90618b782d2",
-    "url": "https://lda.gov/filings/public/filing/f41bc2d8-64e0-4eb2-99d8-c90618b782d2/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "SERVICE EMPLOYEES INTERNATIONAL UNION",
-    "registrant": "NVG, LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "e7a6f064-78d0-456d-911f-7cae4f9f9d8f",
-    "url": "https://lda.gov/filings/public/filing/e7a6f064-78d0-456d-911f-7cae4f9f9d8f/print/",
-    "amount": 80000.0
-   },
-   {
-    "client": "T A BUSINESS DEVELOPMENT",
-    "registrant": "CAROL G HOLLADAY & ASSOCIATES",
-    "period": "2026 Q3",
-    "filing_uuid": "927a14b2-ec48-4825-8138-8f084d61f514",
-    "url": "https://lda.gov/filings/public/filing/927a14b2-ec48-4825-8138-8f084d61f514/print/",
-    "amount": 8000.0
-   },
-   {
-    "client": "THE ALS ASSOCIATION",
-    "registrant": "THE ALS ASSOCIATION",
-    "period": "2026 Q3",
-    "filing_uuid": "3aef15b5-997e-4590-a86a-c1d40199c1f5",
-    "url": "https://lda.gov/filings/public/filing/3aef15b5-997e-4590-a86a-c1d40199c1f5/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "THE UNIVERSITY OF NORTH CAROLINA SYSTEM",
-    "registrant": "THE UNIVERSITY OF NORTH CAROLINA SYSTEM",
-    "period": "2026 Q3",
-    "filing_uuid": "37e1821f-22da-44cd-8046-1c28f5b15552",
-    "url": "https://lda.gov/filings/public/filing/37e1821f-22da-44cd-8046-1c28f5b15552/print/",
-    "amount": 115000.0
-   },
-   {
-    "client": "UNITED ASSN OF JOURNEYMEN & APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY",
-    "registrant": "UNITED ASSN OF JOURNEYMEN & APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY",
-    "period": "2026 Q3",
-    "filing_uuid": "d7bc889a-4780-4dfa-93a6-c83a64551799",
-    "url": "https://lda.gov/filings/public/filing/d7bc889a-4780-4dfa-93a6-c83a64551799/print/",
-    "amount": 220000.0
-   },
-   {
-    "client": "UNITED AUTOMOBILE AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS",
-    "registrant": "UNITED AUTOMOBILE, AEROSPACE & AGRICULTURAL IMPLEMENT WORKERS",
-    "period": "2026 Q3",
-    "filing_uuid": "f99aeb88-2fcf-44a6-8a78-dfa77f1f31f2",
-    "url": "https://lda.gov/filings/public/filing/f99aeb88-2fcf-44a6-8a78-dfa77f1f31f2/print/",
-    "amount": 330000.0
-   },
-   {
-    "client": "UNIVERSITY OF PHOENIX INC",
-    "registrant": "UNIVERSITY OF PHOENIX, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "9657ba90-602b-4a45-b8a0-69ae5026c770",
-    "url": "https://lda.gov/filings/public/filing/9657ba90-602b-4a45-b8a0-69ae5026c770/print/",
-    "amount": 410000.0
-   },
-   {
-    "client": "VOTEVETS ACTION FUND, INC.",
-    "registrant": "VOTEVETS ACTION FUND, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "d15d3bf9-982f-4cf2-ac08-71dfc12b1ead",
-    "url": "https://lda.gov/filings/public/filing/d15d3bf9-982f-4cf2-ac08-71dfc12b1ead/print/",
-    "amount": 31000.0
-   },
-   {
-    "client": "WOUNDED WARRIOR PROJECT",
-    "registrant": "WOUNDED WARRIOR PROJECT",
-    "period": "2026 Q3",
-    "filing_uuid": "1e5c01ae-d853-40db-b33a-64963d9dfbb3",
-    "url": "https://lda.gov/filings/public/filing/1e5c01ae-d853-40db-b33a-64963d9dfbb3/print/",
-    "amount": 630000.0
-   },
-   {
-    "client": "ZEEL NETWORKS, INC.",
-    "registrant": "POTOMAC GR LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "9caa576e-d7b1-4bd9-9f05-835f918bcb60",
-    "url": "https://lda.gov/filings/public/filing/9caa576e-d7b1-4bd9-9f05-835f918bcb60/print/",
-    "amount": 10000.0
-   },
-   {
-    "client": "AFL-CIO",
-    "registrant": "AFL-CIO",
-    "period": "2026 Q2",
-    "filing_uuid": "98ca4ae4-cbcd-4332-89aa-4d7e0964c5fc",
-    "url": "https://lda.gov/filings/public/filing/98ca4ae4-cbcd-4332-89aa-4d7e0964c5fc/print/",
-    "amount": 760000.0
-   },
-   {
-    "client": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY",
-    "registrant": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY",
-    "period": "2026 Q2",
-    "filing_uuid": "3d659d00-90df-46c5-a8eb-70cd477dd122",
-    "url": "https://lda.gov/filings/public/filing/3d659d00-90df-46c5-a8eb-70cd477dd122/print/",
-    "amount": 286331.0
-   },
-   {
-    "client": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
-    "registrant": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
-    "period": "2026 Q2",
-    "filing_uuid": "00b1d62a-cb6a-4499-be40-f673012364b3",
-    "url": "https://lda.gov/filings/public/filing/00b1d62a-cb6a-4499-be40-f673012364b3/print/",
-    "amount": 160000.0
-   },
-   {
-    "client": "AMERICAN ACADEMY OF PHYSICIAN ASSOCIATES",
-    "registrant": "ERNST & YOUNG LLP (WASHINGTON COUNCIL ERNST & YOUNG)",
-    "period": "2026 Q2",
-    "filing_uuid": "f4a3edef-3512-4795-83e7-4f012a3be91b",
-    "url": "https://lda.gov/filings/public/filing/f4a3edef-3512-4795-83e7-4f012a3be91b/print/",
-    "amount": 60000.0
-   },
-   {
-    "client": "AMERICAN COUNCIL ON EDUCATION",
-    "registrant": "AMERICAN COUNCIL ON EDUCATION",
-    "period": "2026 Q2",
-    "filing_uuid": "bf99d30c-9be5-484e-8637-1788ef9faf12",
-    "url": "https://lda.gov/filings/public/filing/bf99d30c-9be5-484e-8637-1788ef9faf12/print/",
-    "amount": 37531.0
-   },
-   {
-    "client": "AMERICAN FEDERATION OF GOVERNMENT EMPLOYEES",
-    "registrant": "MCCARTHY ADVANCED CONSULTING LLC",
-    "period": "2026 Q2",
-    "filing_uuid": "33390e11-2e73-4db7-bf09-8a01fb260ca0",
-    "url": "https://lda.gov/filings/public/filing/33390e11-2e73-4db7-bf09-8a01fb260ca0/print/",
-    "amount": 80000.0
-   },
-   {
-    "client": "AMERICAN MEDICAL ASSOCIATION",
-    "registrant": "AMERICAN MEDICAL ASSOCIATION",
-    "period": "2026 Q2",
-    "filing_uuid": "4d6fdd91-60c5-4f87-9306-5835acfe09bf",
-    "url": "https://lda.gov/filings/public/filing/4d6fdd91-60c5-4f87-9306-5835acfe09bf/print/",
-    "amount": 5130000.0
-   },
-   {
-    "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
-    "registrant": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
-    "period": "2026 Q2",
-    "filing_uuid": "fe14a043-e538-415f-9e08-9dd655a0cc7c",
-    "url": "https://lda.gov/filings/public/filing/fe14a043-e538-415f-9e08-9dd655a0cc7c/print/",
-    "amount": 340000.0
-   },
-   {
-    "client": "AMERICAN TRUCKING ASSOCIATIONS",
-    "registrant": "AMERICAN TRUCKING ASSOCIATIONS",
-    "period": "2026 Q2",
-    "filing_uuid": "a0548917-972d-4863-82d4-0dd2e58ce626",
-    "url": "https://lda.gov/filings/public/filing/a0548917-972d-4863-82d4-0dd2e58ce626/print/",
-    "amount": 720000.0
-   },
-   {
-    "client": "AMERICANS FOR PROSPERITY",
-    "registrant": "AMERICANS FOR PROSPERITY",
-    "period": "2026 Q2",
-    "filing_uuid": "43ec0d1a-11ba-40cf-b00f-51ecec0c68a2",
-    "url": "https://lda.gov/filings/public/filing/43ec0d1a-11ba-40cf-b00f-51ecec0c68a2/print/",
-    "amount": 660000.0
-   },
-   {
-    "client": "BOSTON SCIENTIFIC CORPORATION",
-    "registrant": "BRICK STREET STRATEGY",
-    "period": "2026 Q2",
-    "filing_uuid": "cb9ea585-c5ab-44cb-8784-b04b3292523d",
-    "url": "https://lda.gov/filings/public/filing/cb9ea585-c5ab-44cb-8784-b04b3292523d/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "BUILDING AND CONSTRUCTION TRADES DEPT AFL-CIO",
-    "registrant": "BUILDING AND CONSTRUCTION TRADES DEPT., AFL-CIO",
-    "period": "2026 Q2",
-    "filing_uuid": "06fabb33-76ae-453c-8efb-b6f92006a9a0",
-    "url": "https://lda.gov/filings/public/filing/06fabb33-76ae-453c-8efb-b6f92006a9a0/print/",
-    "amount": 290000.0
-   },
-   {
-    "client": "CENTER FOR PROCUREMENT ADVOCACY",
-    "registrant": "CENTER FOR PROCUREMENT ADVOCACY",
-    "period": "2026 Q2",
-    "filing_uuid": "397a4472-60d8-4ac6-8492-fe538d77a9f8",
-    "url": "https://lda.gov/filings/public/filing/397a4472-60d8-4ac6-8492-fe538d77a9f8/print/",
-    "amount": 100000.0
-   },
-   {
-    "client": "CLEARMIND MEDICINE, INC",
-    "registrant": "RK STRATEGIES, INC.",
-    "period": "2026 Q2",
-    "filing_uuid": "a24c2b40-bbbd-4bcb-803f-0745780eaa2e",
-    "url": "https://lda.gov/filings/public/filing/a24c2b40-bbbd-4bcb-803f-0745780eaa2e/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "DISABLED AMERICAN VETERANS",
-    "registrant": "DISABLED AMERICAN VETERANS",
-    "period": "2026 Q2",
-    "filing_uuid": "4b5cc03b-a344-44e6-a6fc-d8599125c800",
-    "url": "https://lda.gov/filings/public/filing/4b5cc03b-a344-44e6-a6fc-d8599125c800/print/",
-    "amount": 149180.0
-   },
-   {
-    "client": "ELEVANCE HEALTH, INC.",
-    "registrant": "ELEVANCE HEALTH, INC.",
-    "period": "2026 Q2",
-    "filing_uuid": "432ad7af-28ac-4f96-849d-44ceb9d940d0",
-    "url": "https://lda.gov/filings/public/filing/432ad7af-28ac-4f96-849d-44ceb9d940d0/print/",
-    "amount": 2290000.0
-   },
-   {
-    "client": "HOUSING POLICY COUNCIL",
-    "registrant": "HOUSING POLICY COUNCIL",
-    "period": "2026 Q2",
-    "filing_uuid": "128e411f-174d-4676-9457-3a5b6c3534e4",
-    "url": "https://lda.gov/filings/public/filing/128e411f-174d-4676-9457-3a5b6c3534e4/print/",
-    "amount": 150000.0
-   },
-   {
-    "client": "I AM ALS",
-    "registrant": "I AM ALS",
-    "period": "2026 Q2",
-    "filing_uuid": "b0e8fd3b-d5f6-43ab-ae64-ad8819c50806",
-    "url": "https://lda.gov/filings/public/filing/b0e8fd3b-d5f6-43ab-ae64-ad8819c50806/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
-    "registrant": "INTERNATIONAL ASSOCIATION OF MACHINISTS AND AEROSPACE WORKERS",
-    "period": "2026 Q2",
-    "filing_uuid": "cb679d59-bb20-48f4-a2c6-25aba5bfdd08",
-    "url": "https://lda.gov/filings/public/filing/cb679d59-bb20-48f4-a2c6-25aba5bfdd08/print/",
-    "amount": 715000.0
-   },
-   {
-    "client": "JOHNSON & JOHNSON",
-    "registrant": "BRICK STREET STRATEGY",
-    "period": "2026 Q2",
-    "filing_uuid": "9cc4f8a3-f035-4205-89ba-2d9a9b1ccf1e",
-    "url": "https://lda.gov/filings/public/filing/9cc4f8a3-f035-4205-89ba-2d9a9b1ccf1e/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "LEIDOS",
-    "registrant": "PARK GOVERNMENT RELATIONS, LLC",
-    "period": "2026 Q2",
-    "filing_uuid": "10807c59-a8bb-4859-bcea-b85548abce55",
-    "url": "https://lda.gov/filings/public/filing/10807c59-a8bb-4859-bcea-b85548abce55/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "LEIDOS INC",
-    "registrant": "LEIDOS, INC.",
-    "period": "2026 Q2",
-    "filing_uuid": "dd5f50c8-b8e8-4b87-acf9-a3aab8401443",
-    "url": "https://lda.gov/filings/public/filing/dd5f50c8-b8e8-4b87-acf9-a3aab8401443/print/",
-    "amount": 1110000.0
-   },
-   {
-    "client": "MEDLYTIX, LLC",
-    "registrant": "POLITEIA STRATEGY GROUP LLC",
-    "period": "2026 Q2",
-    "filing_uuid": "ac6b69e3-ba44-4b7c-ba7b-60e731333829",
-    "url": "https://lda.gov/filings/public/filing/ac6b69e3-ba44-4b7c-ba7b-60e731333829/print/",
-    "amount": 32500.0
-   },
-   {
-    "client": "MISSION ROLL CALL",
-    "registrant": "MISSION ROLL CALL",
-    "period": "2026 Q2",
-    "filing_uuid": "be1cd351-5234-493a-bea6-c649143b77d6",
-    "url": "https://lda.gov/filings/public/filing/be1cd351-5234-493a-bea6-c649143b77d6/print/",
-    "amount": 40000.0
-   },
-   {
-    "client": "NATIONAL FUNERAL DIRECTORS ASSN",
-    "registrant": "NATIONAL FUNERAL DIRECTORS ASSN",
-    "period": "2026 Q2",
-    "filing_uuid": "07e4f3e0-84ef-4066-ae02-df8d885aab9c",
-    "url": "https://lda.gov/filings/public/filing/07e4f3e0-84ef-4066-ae02-df8d885aab9c/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "NATIONAL NURSES UNITED",
-    "registrant": "NATIONAL NURSES UNITED",
-    "period": "2026 Q2",
-    "filing_uuid": "35efec61-8623-4a11-8d88-4f2eb23e26f5",
-    "url": "https://lda.gov/filings/public/filing/35efec61-8623-4a11-8d88-4f2eb23e26f5/print/",
-    "amount": 110000.0
-   },
-   {
-    "client": "NATIONAL TREASURY EMPLOYEES UNION",
-    "registrant": "NATIONAL TREASURY EMPLOYEES UNION",
-    "period": "2026 Q2",
-    "filing_uuid": "e96722f1-6d28-49ab-ad04-160376d554ec",
-    "url": "https://lda.gov/filings/public/filing/e96722f1-6d28-49ab-ad04-160376d554ec/print/",
-    "amount": 340000.0
-   },
-   {
-    "client": "PARALYZED VETERANS OF AMERICA",
-    "registrant": "PARALYZED VETERANS OF AMERICA",
-    "period": "2026 Q2",
-    "filing_uuid": "490e6b30-13f3-4884-b6e8-031842e22c9e",
-    "url": "https://lda.gov/filings/public/filing/490e6b30-13f3-4884-b6e8-031842e22c9e/print/",
-    "amount": 112137.0
-   },
-   {
-    "client": "SERVICE EMPLOYEES INTERNATIONAL UNION",
-    "registrant": "NVG, LLC",
-    "period": "2026 Q2",
-    "filing_uuid": "58684dd1-db31-4b1c-ad7f-b5fcfe382bb2",
-    "url": "https://lda.gov/filings/public/filing/58684dd1-db31-4b1c-ad7f-b5fcfe382bb2/print/",
-    "amount": 80000.0
-   },
-   {
-    "client": "THE ALS ASSOCIATION",
-    "registrant": "THE ALS ASSOCIATION",
-    "period": "2026 Q2",
-    "filing_uuid": "2ed91239-542d-45b7-89a4-04a82a6eabdb",
-    "url": "https://lda.gov/filings/public/filing/2ed91239-542d-45b7-89a4-04a82a6eabdb/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "THE UNIVERSITY OF NORTH CAROLINA SYSTEM",
-    "registrant": "THE UNIVERSITY OF NORTH CAROLINA SYSTEM",
-    "period": "2026 Q2",
-    "filing_uuid": "ace081ed-50f0-474b-be71-a9f11ae8a5d4",
-    "url": "https://lda.gov/filings/public/filing/ace081ed-50f0-474b-be71-a9f11ae8a5d4/print/",
-    "amount": 115000.0
-   },
-   {
-    "client": "UNITED ASSN OF JOURNEYMEN & APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY",
-    "registrant": "UNITED ASSN OF JOURNEYMEN & APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY",
-    "period": "2026 Q2",
-    "filing_uuid": "7f5588a2-cc02-4337-bb32-bae058cae2d0",
-    "url": "https://lda.gov/filings/public/filing/7f5588a2-cc02-4337-bb32-bae058cae2d0/print/",
-    "amount": 260000.0
-   },
-   {
-    "client": "UNIVERSITY OF PHOENIX INC",
-    "registrant": "UNIVERSITY OF PHOENIX, INC.",
-    "period": "2026 Q2",
-    "filing_uuid": "a6fbf98c-c4e9-48c1-83d0-4f6c5aa088d0",
-    "url": "https://lda.gov/filings/public/filing/a6fbf98c-c4e9-48c1-83d0-4f6c5aa088d0/print/",
-    "amount": 410000.0
-   },
-   {
-    "client": "VOTEVETS ACTION FUND, INC.",
-    "registrant": "VOTEVETS ACTION FUND, INC.",
-    "period": "2026 Q2",
-    "filing_uuid": "5442a166-7d7b-429f-b13b-81afca918992",
-    "url": "https://lda.gov/filings/public/filing/5442a166-7d7b-429f-b13b-81afca918992/print/",
-    "amount": 140140.0
-   },
-   {
-    "client": "WOUNDED WARRIOR PROJECT",
-    "registrant": "WOUNDED WARRIOR PROJECT",
-    "period": "2026 Q2",
-    "filing_uuid": "f454cc32-fd64-4455-81b6-30dac5590c32",
-    "url": "https://lda.gov/filings/public/filing/f454cc32-fd64-4455-81b6-30dac5590c32/print/",
-    "amount": 30000.0
-   }
-  ],
   "us-119-hr-9253": [
    {
     "client": "AMERICAN ASSOCIATION OF INDEPENDENT MUSIC",
@@ -124321,8 +123646,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -126017,8 +125342,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -129587,8 +128912,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -135065,8 +134390,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -137775,8 +137100,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -138147,8 +137472,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -142449,8 +141774,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -143581,8 +142906,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -145815,8 +145140,8 @@
     "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
     "period": "2026 Q2",
-    "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-    "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+    "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+    "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
     "amount": 16950000.0
    },
    {
@@ -170864,8 +170189,8 @@
    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
    "period": "2026 Q2",
-   "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-   "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+   "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+   "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
    "amount": 16950000.0,
    "snippet": "Energy Policy and Conservation Act to distribution transformers; artificial intelligence, data centers, and interaction with electricity grid, rates, and markets; Inflation Reduction Act tax credits a"
   },
@@ -170873,17 +170198,8 @@
    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
    "period": "2026 Q2",
-   "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-   "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
-   "amount": 16950000.0,
-   "snippet": "actions; Executive Order 14409 of June 2, 2026, Promoting Advanced Artificial Intelligence Innovation and Security; Presidential Proclamation 10973, Restriction on Entry of certain Nonimmigrant Worker"
-  },
-  {
-   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
-   "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
-   "period": "2026 Q2",
-   "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-   "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+   "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+   "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
    "amount": 16950000.0,
    "snippet": "on constructive changes/modifications to ERISA; TRUMP AMERICA AI Act and AI proposals impacting health care; Food and Drug Administration (FDA) and Department of Health and Human Services (HHS) pendin"
   },
@@ -170891,8 +170207,17 @@
    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
    "period": "2026 Q2",
-   "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-   "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+   "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+   "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
+   "amount": 16950000.0,
+   "snippet": "actions; Executive Order 14409 of June 2, 2026, Promoting Advanced Artificial Intelligence Innovation and Security; Presidential Proclamation 10973, Restriction on Entry of certain Nonimmigrant Worker"
+  },
+  {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2026 Q2",
+   "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+   "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
    "amount": 16950000.0,
    "snippet": "Prescription Drug Pricing to American Patients; TRUMP AMERICA AI Act and policies related to AI proposals that impact health care to create a uniform national framework; 2027 Medicare Advantage and Pa"
   },
@@ -170900,8 +170225,8 @@
    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
    "period": "2026 Q2",
-   "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-   "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+   "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+   "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
    "amount": 16950000.0,
    "snippet": "the Creating Resources for Every American To Experiment with Artificial Intelligence (CREATE AI) Act Potential legislation similar to H.R. 8673/S. 4639, the Expanding Partnerships for Innovation and C"
   },
@@ -170909,8 +170234,8 @@
    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
    "period": "2026 Q2",
-   "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-   "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+   "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+   "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
    "amount": 16950000.0,
    "snippet": "2385, Creating Resources for Every American to Experiment with Artificial Intelligence (CREATE AI) Act of 2025 H.R. 2794/S. 1367, The No Fakes Act H.R. 3148, App Store Accountability Act H.R. 3209, Ap"
   },
@@ -170918,8 +170243,8 @@
    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
    "period": "2026 Q2",
-   "filing_uuid": "764a12ac-4f82-4114-94aa-393afac18268",
-   "url": "https://lda.gov/filings/public/filing/764a12ac-4f82-4114-94aa-393afac18268/print/",
+   "filing_uuid": "4de35899-d796-49e2-a6b5-47fb845047c2",
+   "url": "https://lda.gov/filings/public/filing/4de35899-d796-49e2-a6b5-47fb845047c2/print/",
    "amount": 16950000.0,
    "snippet": "internet counterfeiting and digital piracy; IP issues relating to artificial intelligence; Global Internet Governance; policies and regulations restricting outbound data flows and data transfers; digi"
   },
@@ -262983,8 +262308,9 @@
    "bills": []
   },
   "CHAINALYSIS INC.": {
-   "filings": 4,
+   "filings": 5,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
