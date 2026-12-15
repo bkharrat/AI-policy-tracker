@@ -182,10 +182,16 @@
  "signals": {
   "days_since_action": 86,
   "bipartisan_share": 0.318,
-  "lobbying_filings": 818,
+  "lobbying_filings": 819,
   "momentum": 0.457
  },
  "lobbying": [
+  {
+   "client": "CHAINALYSIS INC.",
+   "registrant": "TWENTY-FIRST CENTURY GROUP, INC.",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/753b6bd3-4528-40c4-861d-c8f97e0babcd/print/"
+  },
   {
    "client": "A16Z CAPITAL MANAGEMENT LLC",
    "registrant": "RAAB GOVERNMENT STRATEGIES, LLC",
@@ -1079,12 +1085,6 @@
    "registrant": "INVARIANT LLC",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/46184f97-ac29-48cd-a764-83eb3e81d13c/print/"
-  },
-  {
-   "client": "RBC CAPITAL MARKETS, LLC",
-   "registrant": "RBC CAPITAL MARKETS, LLC",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/465a83e9-501f-4141-8d83-58ac91500de8/print/"
   }
  ],
  "similar_bills": [],
