@@ -20044,8 +20044,8 @@
 "stage": "passed_one_chamber",
 "cleared_committee": true,
 "state": "US",
-"last_action": "2026-12-14",
-"momentum": 0.597
+"last_action": "2026-12-15",
+"momentum": 0.598
 },
 {
 "id": "us-119-hr-2385",
@@ -20058,8 +20058,8 @@
 "stage": "passed_one_chamber",
 "cleared_committee": true,
 "state": "US",
-"last_action": "2026-12-14",
-"momentum": 0.597
+"last_action": "2026-12-15",
+"momentum": 0.598
 },
 {
 "id": "us-119-hr-5584",
@@ -20070,8 +20070,8 @@
 "stage": "passed_one_chamber",
 "cleared_committee": true,
 "state": "US",
-"last_action": "2026-12-14",
-"momentum": 0.597
+"last_action": "2026-12-15",
+"momentum": 0.598
 },
 {
 "id": "us-119-s-5171",
@@ -21192,6 +21192,20 @@
 "momentum": 0.3
 },
 {
+"id": "us-119-hr-11453",
+"identifier": "H.R. 11453",
+"title": "To establish independent oversight of artificial intelligence, duties for developers and deployers, protections for individuals affected by consequential decisions, and remedies for violations, and for other purposes.",
+"tier": 1,
+"topics": [
+"consequential-decisions"
+],
+"stage": "in_committee",
+"cleared_committee": false,
+"state": "US",
+"last_action": "2026-12-15",
+"momentum": 0.199
+},
+{
 "id": "us-119-hr-11406",
 "identifier": "H.R. 11406",
 "title": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial intelligence model testing, evaluation, and verification, establish artificial intelligence diplomacy with the People's Republic of China, and for other purposes.",
@@ -21260,16 +21274,17 @@
 {
 "id": "us-119-hr-11337",
 "identifier": "H.R. 11337",
-"title": "To prohibit persons from distributing certain AI-generated content to impersonate covered individuals in connection with commercial use, to provide medical advice, and for other purposes.",
+"title": "Stop Medical Deepfakes Act",
 "tier": 1,
 "topics": [
+"disclosure-labeling",
 "health-care"
 ],
 "stage": "in_committee",
 "cleared_committee": false,
 "state": "US",
 "last_action": "2026-12-10",
-"momentum": 0.199
+"momentum": 0.197
 },
 {
 "id": "us-119-s-5894",
@@ -24138,7 +24153,7 @@
 "cleared_committee": false,
 "state": "US",
 "last_action": "2026-07-23",
-"momentum": 0.122
+"momentum": 0.119
 },
 {
 "id": "us-119-s-5105",

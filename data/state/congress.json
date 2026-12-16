@@ -450,10 +450,15 @@
 "tier": "review",
 "title": "Health Care Extenders and Improvement Act"
 },
+"us-119-hr-11334": {
+"reason": "scattered AI terms only",
+"tier": "review",
+"title": "Department of Defense Civilian Protection Enhancement Act"
+},
 "us-119-hr-11337": {
-"reason": "AI term in title; no text available yet",
+"reason": "AI term in title, confirmed by the text",
 "tier": 1,
-"title": "To prohibit persons from distributing certain AI-generated content to impersonate covered individuals in connection with commercial use, to provide medical advice, and for other purposes."
+"title": "Stop Medical Deepfakes Act"
 },
 "us-119-hr-11406": {
 "reason": "AI term in title; no text available yet",
@@ -464,6 +469,11 @@
 "reason": "Reviewed individually: Requires HHS drug adherence guidelines to incorporate AI and machine learning technologies",
 "tier": 2,
 "title": "To amend the Public Health Service Act to direct the Secretary of Health and Human Services to establish drug adherence guidelines, and for other purposes."
+},
+"us-119-hr-11453": {
+"reason": "AI term in title; no text available yet",
+"tier": 1,
+"title": "To establish independent oversight of artificial intelligence, duties for developers and deployers, protections for individuals affected by consequential decisions, and remedies for violations, and fo"
 },
 "us-119-hr-1213": {
 "reason": "scattered AI terms only",
@@ -2376,7 +2386,7 @@
 "title": "Recognizing, from Chicago to Palestine to the Democratic Republic of the Congo to Puerto Rico, that the pain, violence, and oppression the global majority experiences are interconnected, acknowledges "
 },
 "us-119-hres-1286": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple resolution on trade policy",
 "tier": 0,
 "title": "Calling for a trade policy that supports workers, consumers, independent farmers, small businesses, and the environment."
 },
@@ -4025,6 +4035,11 @@
 "tier": 2,
 "title": "CLAIM Act"
 },
+"us-119-s-5889": {
+"reason": "scattered AI terms only",
+"tier": "review",
+"title": "Moratorium on AI Data Centers Act"
+},
 "us-119-s-5894": {
 "reason": "AI term in title; no text available yet",
 "tier": 1,
@@ -4176,7 +4191,7 @@
 "title": "A resolution expressing the sense of the Senate that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investo"
 }
 },
-"listed": 20690,
+"listed": 20761,
 "rules": "987dd8190527",
 "seen_update": {
 "us-119-hconres-37": "2026-11-12",
@@ -4221,7 +4236,7 @@
 "us-119-hr-10502": "2026-09-29",
 "us-119-hr-10515": "2026-09-29",
 "us-119-hr-10519": "2026-11-20",
-"us-119-hr-10530": "2026-11-13",
+"us-119-hr-10530": "2026-12-16",
 "us-119-hr-10538": "2026-12-01",
 "us-119-hr-10563": "2026-11-24",
 "us-119-hr-10567": "2026-10-05",
@@ -4264,14 +4279,16 @@
 "us-119-hr-11193": "2026-12-04",
 "us-119-hr-11216": "2026-12-08",
 "us-119-hr-1122": "2025-07-03",
-"us-119-hr-11270": "2026-12-15",
+"us-119-hr-11270": "2026-12-16",
 "us-119-hr-11301": "2026-12-12",
 "us-119-hr-11305": "2026-12-10",
 "us-119-hr-11312": "2026-12-10",
 "us-119-hr-11321": "2026-12-11",
-"us-119-hr-11337": "2026-12-11",
+"us-119-hr-11334": "2026-12-16",
+"us-119-hr-11337": "2026-12-16",
 "us-119-hr-11406": "2026-12-15",
 "us-119-hr-1142": "2025-06-04",
+"us-119-hr-11453": "2026-12-16",
 "us-119-hr-1213": "2026-11-13",
 "us-119-hr-1229": "2026-09-19",
 "us-119-hr-1283": "2025-07-08",
@@ -4280,7 +4297,7 @@
 "us-119-hr-1350": "2026-11-14",
 "us-119-hr-1368": "2026-11-14",
 "us-119-hr-1468": "2026-11-10",
-"us-119-hr-1520": "2026-12-15",
+"us-119-hr-1520": "2026-12-16",
 "us-119-hr-1569": "2026-02-04",
 "us-119-hr-1608": "2026-07-13",
 "us-119-hr-1664": "2026-11-20",
@@ -4304,7 +4321,7 @@
 "us-119-hr-2246": "2026-12-10",
 "us-119-hr-2347": "2026-12-09",
 "us-119-hr-238": "2025-02-20",
-"us-119-hr-2385": "2026-12-15",
+"us-119-hr-2385": "2026-12-16",
 "us-119-hr-2444": "2026-12-03",
 "us-119-hr-2556": "2026-08-31",
 "us-119-hr-2564": "2025-04-06",
@@ -4408,7 +4425,7 @@
 "us-119-hr-5388": "2026-09-19",
 "us-119-hr-5466": "2026-09-24",
 "us-119-hr-5511": "2026-11-10",
-"us-119-hr-5584": "2026-12-15",
+"us-119-hr-5584": "2026-12-16",
 "us-119-hr-5597": "2026-06-04",
 "us-119-hr-5664": "2026-11-17",
 "us-119-hr-5681": "2025-12-10",
@@ -4553,7 +4570,7 @@
 "us-119-hr-8671": "2026-09-29",
 "us-119-hr-8689": "2026-09-19",
 "us-119-hr-8706": "2026-12-09",
-"us-119-hr-8730": "2026-12-15",
+"us-119-hr-8730": "2026-12-16",
 "us-119-hr-8740": "2026-09-19",
 "us-119-hr-8747": "2026-10-05",
 "us-119-hr-8790": "2026-09-19",
@@ -4580,7 +4597,7 @@
 "us-119-hr-9169": "2026-07-16",
 "us-119-hr-9170": "2026-11-05",
 "us-119-hr-9183": "2026-11-17",
-"us-119-hr-9237": "2026-12-15",
+"us-119-hr-9237": "2026-12-16",
 "us-119-hr-9253": "2026-12-02",
 "us-119-hr-9279": "2026-06-23",
 "us-119-hr-9285": "2026-07-01",
@@ -4633,7 +4650,7 @@
 "us-119-hr-9915": "2026-10-28",
 "us-119-hr-9917": "2026-12-12",
 "us-119-hr-9922": "2026-08-14",
-"us-119-hr-9925": "2026-10-02",
+"us-119-hr-9925": "2026-12-15",
 "us-119-hr-993": "2026-07-30",
 "us-119-hr-9939": "2026-09-16",
 "us-119-hr-9948": "2026-09-03",
@@ -4653,7 +4670,7 @@
 "us-119-hres-1226": "2026-09-19",
 "us-119-hres-1255": "2026-09-19",
 "us-119-hres-1277": "2026-09-19",
-"us-119-hres-1286": "2026-12-02",
+"us-119-hres-1286": "2026-12-16",
 "us-119-hres-1288": "2026-09-19",
 "us-119-hres-1310": "2026-06-09",
 "us-119-hres-1339": "2026-08-10",
@@ -4859,7 +4876,7 @@
 "us-119-s-4414": "2026-09-08",
 "us-119-s-4424": "2026-09-08",
 "us-119-s-4429": "2026-12-11",
-"us-119-s-4441": "2026-09-08",
+"us-119-s-4441": "2026-12-16",
 "us-119-s-4456": "2026-11-20",
 "us-119-s-4461": "2026-08-10",
 "us-119-s-4476": "2026-05-20",
@@ -4983,6 +5000,7 @@
 "us-119-s-5856": "2026-12-14",
 "us-119-s-5861": "2026-12-12",
 "us-119-s-5886": "2026-12-12",
+"us-119-s-5889": "2026-12-16",
 "us-119-s-5894": "2026-12-11",
 "us-119-s-5896": "2026-12-11",
 "us-119-s-5927": "2026-12-11",
