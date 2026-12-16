@@ -7,7 +7,7 @@
  },
  "session": "119th Congress",
  "identifier": "H.R. 2385",
- "title": "CREATE AI Act of 2025",
+ "title": "CREATE AI Act of 2026",
  "summary": {
   "text": "The following analysis is based on  draft bill text  that was made available by the House of Representatives.    Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026 or the CREATE AI Act of 2026   This bill formally authorizes the National Science Foundation (NSF) to make permanent an existing pilot program that shares artificial intelligence (AI) resources with researchers and educators. This program is known as the National Artificial Intelligence Research Resource (NAIRR).  Specifically, if NSF determines that the NAIRR pilot program is successful, it must permanently establish the program in coordination with the National AI Initiative interagency committee. Under the bill, the NAIRR must connect U.S. researchers and educators to various resources (e.g., computational, educational, data, and software resources) provided by federal agencies, state governments, or nongovernment entities.  Those eligible to use NAIRR resources are (1) researchers, educators, and students based in the United States and affiliated with a U.S. institution of higher education, nonprofit, executive agency, or other specified entity; and (2) employees of U.S. executive agencies or federally funded research and development centers with a demonstrable mission need.  NSF may establish a fee schedule for access to the NAIRR, which must include a free tier of access and must ensure that the primary purpose of the NAIRR is to support research.  NSF is also authorized to select a nongovernment organization to operate the NAIRR. (NSF began soliciting proposals for entities to fill this role in September 2025.)  Further, the bill permits certain federal agencies to participate in and provide resources to the NAIRR and the NSF network of national AI research institutes.",
   "source": "crs",
@@ -16,11 +16,10 @@
  "tier": 1,
  "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
-  "government-use",
-  "task-forces-studies"
+  "government-use"
  ],
  "topics_overridden": false,
- "stage": "in_committee",
+ "stage": "passed_one_chamber",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -30,17 +29,21 @@
   {
    "stage": "introduced",
    "date": "2025-03-26"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-12-14"
   }
  ],
  "dates": {
   "introduced": "2025-03-26",
-  "last_action": "2026-06-25",
+  "last_action": "2026-12-14",
   "enacted": null,
   "effective": null,
   "session_ends": "2027-01-03"
  },
  "last_action": {
-  "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 29 - 0.",
+  "text": "Motion to reconsider laid on the table Agreed to without objection.",
   "chamber": null
  },
  "sponsors": [
@@ -269,10 +272,10 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 173,
+  "days_since_action": 2,
   "bipartisan_share": 0.243,
   "lobbying_filings": 117,
-  "momentum": 0.104
+  "momentum": 0.597
  },
  "lobbying": [
   {
@@ -987,8 +990,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
-   "retrieved_at": "2026-12-15T05:31:06Z"
+   "retrieved_at": "2026-12-16T04:00:47Z"
   }
  ],
- "updated_at": "2026-12-15T05:31:06Z"
+ "updated_at": "2026-12-16T04:00:47Z"
 }
