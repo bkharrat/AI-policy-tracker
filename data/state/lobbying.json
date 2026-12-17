@@ -4,8 +4,8 @@
 "2026": true
 },
 "cursor": {
-"2025": "2026-12-15T10:03:26-05:00",
-"2026": "2026-12-15T16:02:04-05:00"
+"2025": "2026-12-15T10:05:56-05:00",
+"2026": "2026-12-17T00:11:28-05:00"
 },
 "filings": {
 "00022630-493c-4002-b9ac-cd2a81520638": {
@@ -9319,6 +9319,20 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/0555434a-d65f-42ff-868f-32d45a5450a0/print/"
+},
+"05567833-630e-4f21-b65e-6f8fe892e591": {
+"ai": [],
+"amount": 250000.0,
+"bills": [],
+"client": "CBOE GLOBAL MARKETS, INC.",
+"client_id": 155343,
+"period": "2026 Q1",
+"posted": "2026-12-15T10:07:45-05:00",
+"registrant": "CBOE GLOBAL MARKETS, INC.",
+"registrant_id": 48510,
+"self": true,
+"type": "1A",
+"url": "https://lda.gov/filings/public/filing/05567833-630e-4f21-b65e-6f8fe892e591/print/"
 },
 "055800ac-6b44-4d6a-b72a-1679df04a32c": {
 "ai": [
@@ -128174,6 +128188,43 @@
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/467d8709-c9a7-4efc-9a7c-4c5ce32f5334/print/"
 },
+"4681ca24-21ad-483c-9501-161518330b60": {
+"ai": [
+"health record systems. Issues related to Genesis Mission and AI",
+"Launching the Genesis Mission E.O. 14409 - Promoting Advanced Artificial Intelligence Innovation and Security H.R.5885-- Guaranteeing Access and Innovation for National Artificial Intelligence Act of",
+"E.O. 14409 - Promoting Advanced Artificial Intelligence Innovation and Security S. 2296-- National Defense Authorization Act for Fiscal Year 2026 (NDAA) H.R. 8800-- National Defense Authorization Act",
+"14144 E.O. 14179 - Removing Barriers to American Leadership in Artificial Intelligence E.O. 14409 - Promoting Advanced Artificial Intelligence Innovation and Security Issues related to government IT m",
+"E.O. 14409 - Promoting Advanced Artificial Intelligence Innovation and Security Issues related to IT modernization, software development, procurement, cloud adoption, and security. Issues related to g",
+"adoption, IT and data center modernization, software assurance, artificial intelligence, and IT supply chain security. Issues relating to Artificial Intelligence and machine learning innovation policy",
+"intellectual property policy in trade agreements. Issues relating to Artificial Intelligence and related export controls.",
+"related to modernization of healthcare technology and use of Artificial Intelligence in healthcare. Issues related to eliminating Fraud, Waste, and Abuse. Issues related to Clinical Decision Support.",
+"E.O. 14179 - Removing Barriers to American Leadership in Artificial Intelligence E.O. 14179 - Removing Barriers to American Leadership in Artificial Intelligence H.R. 9340-- Ratepayer Protection Act I",
+"Issues related to Artificial Intelligence data centers. Issues related to Artificial Intelligence Action Plan."
+],
+"amount": 2000000.0,
+"bills": [
+"us-119-hr-2683",
+"us-119-hr-3447",
+"us-119-hr-5885",
+"us-119-hr-6875",
+"us-119-hr-8413",
+"us-119-hr-8800",
+"us-119-hr-9340",
+"us-119-s-1705",
+"us-119-s-2296",
+"us-119-s-3150",
+"us-119-s-3519"
+],
+"client": "ORACLE CORPORATION",
+"client_id": 135791,
+"period": "2026 Q2",
+"posted": "2026-12-16T17:26:47-05:00",
+"registrant": "ORACLE CORPORATION",
+"registrant_id": 30267,
+"self": true,
+"type": "2A",
+"url": "https://lda.gov/filings/public/filing/4681ca24-21ad-483c-9501-161518330b60/print/"
+},
 "468511f7-b90c-4a3e-b3e2-bd297ccab0da": {
 "ai": [],
 "amount": 260000.0,
@@ -177684,6 +177735,20 @@
 "self": false,
 "type": "3T",
 "url": "https://lda.gov/filings/public/filing/61ee71b1-d3c6-40c0-9b2d-827086773e7a/print/"
+},
+"61f0f8a8-35c6-4113-9bcb-d495c10491b5": {
+"ai": [],
+"amount": 180000.0,
+"bills": [],
+"client": "CBOE GLOBAL MARKETS, INC.",
+"client_id": 155343,
+"period": "2025 Q4",
+"posted": "2026-12-15T10:05:56-05:00",
+"registrant": "CBOE GLOBAL MARKETS, INC.",
+"registrant_id": 48510,
+"self": true,
+"type": "4A",
+"url": "https://lda.gov/filings/public/filing/61f0f8a8-35c6-4113-9bcb-d495c10491b5/print/"
 },
 "61f251d4-b3de-4664-b816-151f11e6a353": {
 "ai": [],
@@ -397329,6 +397394,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/dc513807-585f-4d6d-8b2d-5a523bdcffcf/print/"
 },
+"dc55022b-0842-403d-9d0c-ec08cd7670e9": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-s-5653"
+],
+"client": "TECO ENERGY",
+"client_id": 197505,
+"period": "2026 Q4",
+"posted": "2026-12-16T11:38:22-05:00",
+"registrant": "FTI GOVERNMENT AFFAIRS",
+"registrant_id": 401054971,
+"self": false,
+"type": "4T",
+"url": "https://lda.gov/filings/public/filing/dc55022b-0842-403d-9d0c-ec08cd7670e9/print/"
+},
 "dc55b2f2-724c-4414-b4b4-c5e788f27357": {
 "ai": [
 "Monitor issues related to innovation, technology, privacy, and artificial intelligence; monitor legislative and regulatory issues affecting the semiconductor industry."
@@ -414233,6 +414314,22 @@
 "self": false,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/e5813964-6a69-46f9-b8e6-e8039c5e7c84/print/"
+},
+"e5821df5-c2cf-47ed-aa30-1bcf079d8f85": {
+"ai": [
+"Democrats dedicated to upholding white supremacy. According to AI COPIOLIT AND GOOGLE AI MODE Verified Sources and Direct Links 1. Reconstruction Era (1865-1877) National Park Service The End of Recon"
+],
+"amount": null,
+"bills": [],
+"client": "FIGHTING APARTHEID CONFRONTATION TRANSFORMATION SYSTEMS, INC.",
+"client_id": 120208,
+"period": "2026 Q4",
+"posted": "2026-12-17T00:11:28-05:00",
+"registrant": "FIGHTING APARTHEID CONFRONTATION TRANSFORMATION SYSTEMS, INC.",
+"registrant_id": 14495,
+"self": true,
+"type": "Q4",
+"url": "https://lda.gov/filings/public/filing/e5821df5-c2cf-47ed-aa30-1bcf079d8f85/print/"
 },
 "e583f713-b587-4664-8ca2-a72e613322e6": {
 "ai": [
@@ -463172,6 +463269,7 @@
 "us-119-s-5932",
 "us-119-hr-11406",
 "us-119-s-5950",
-"us-119-s-5953"
+"us-119-s-5953",
+"us-119-hr-11453"
 ]
 }
