@@ -41742,7 +41742,7 @@
     "2025 Q4": 30000.0
    },
    "total_by_year": {
-    "2025": 15550000,
+    "2025": 15590000,
     "2026": 12410000
    },
    "bills": [
@@ -48585,7 +48585,7 @@
    "latest": "2026 Q3"
   },
   "NCTA THE INTERNET AND TELEVISION ASSOCIATION": {
-   "name": "NCTA-THE INTERNET AND TELEVISION ASSOCIATION",
+   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
    "names": [
     "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
     "NCTA-THE INTERNET AND TELEVISION ASSOCIATION"
@@ -49590,7 +49590,7 @@
    "latest": "2026 Q3"
   },
   "NEWS MEDIA ALLIANCE": {
-   "name": "NEWS/MEDIA ALLIANCE",
+   "name": "NEWS MEDIA ALLIANCE",
    "names": [
     "NEWS MEDIA ALLIANCE",
     "NEWS/MEDIA ALLIANCE"
@@ -80884,17 +80884,17 @@
     "SAREPTA THERAPEUTICS, INC."
    ],
    "ai_reports": 5,
-   "ai_spend": 1510000,
+   "ai_spend": 1550000,
    "ai_spend_by_period": {
     "2025 Q1": 320000.0,
     "2025 Q2": 260000.0,
     "2025 Q3": 430000.0,
     "2025 Q4": 230000.0,
-    "2026 Q1": 270000.0
+    "2026 Q1": 310000.0
    },
    "total_by_year": {
     "2025": 1240000,
-    "2026": 650000
+    "2026": 690000
    },
    "bills": [],
    "firms": [],
@@ -80903,7 +80903,7 @@
      "period": "2026 Q1",
      "registrant": "SAREPTA THERAPEUTICS, INC.",
      "text": "Scientific Innovation in Healthcare Gene Therapies Artificial Intelligence and Data Governance",
-     "url": "https://lda.gov/filings/public/filing/180006ef-c60d-44c9-918a-ea75812aa42a/print/"
+     "url": "https://lda.gov/filings/public/filing/5737aef3-cc49-4b76-a056-e906e9733c52/print/"
     },
     {
      "period": "2025 Q4",
@@ -86342,7 +86342,7 @@
  },
  "totals_complete": true,
  "spend_note": "Quarterly reports give one amount for all issues. An organization that lobbies in-house reports its own expenses, which include what it paid outside firms, so firms' fees from that organization are not added again. Amounts under $5,000 are reported as a range and counted as zero.",
- "retrieved_at": "2026-12-17T11:53:29Z",
+ "retrieved_at": "2026-12-18T11:34:49Z",
  "source": "Lobbying Disclosure Act LD-2 reports, https://lda.gov/api/v1/filings/",
  "disclaimer": "Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
  "amount_note": "reported for the whole filing, across all issues",
@@ -86371,6 +86371,7 @@
   "us-119-hr-10563": 2,
   "us-119-hr-10670": 1,
   "us-119-hr-10719": 1,
+  "us-119-hr-11270": 4,
   "us-119-hr-1569": 14,
   "us-119-hr-1608": 7,
   "us-119-hr-1734": 18,
@@ -86382,7 +86383,7 @@
   "us-119-hr-2087": 11,
   "us-119-hr-2152": 18,
   "us-119-hr-2246": 46,
-  "us-119-hr-2347": 13,
+  "us-119-hr-2347": 14,
   "us-119-hr-238": 11,
   "us-119-hr-2385": 117,
   "us-119-hr-2770": 6,
@@ -86500,7 +86501,7 @@
   "us-119-hr-8671": 10,
   "us-119-hr-8747": 2,
   "us-119-hr-8791": 3,
-  "us-119-hr-8800": 1741,
+  "us-119-hr-8800": 1742,
   "us-119-hr-8819": 5,
   "us-119-hr-8881": 1,
   "us-119-hr-8893": 2,
@@ -86692,7 +86693,7 @@
   "us-119-s-5576": 1,
   "us-119-s-5594": 1,
   "us-119-s-5604": 1,
-  "us-119-s-5653": 145,
+  "us-119-s-5653": 150,
   "us-119-s-644": 12,
   "us-119-s-703": 14
  },
@@ -88639,6 +88640,40 @@
     "amount": 10000.0
    }
   ],
+  "us-119-hr-11270": [
+   {
+    "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "d1821033-ea4b-477f-a148-ef0fce911e63",
+    "url": "https://lda.gov/filings/public/filing/d1821033-ea4b-477f-a148-ef0fce911e63/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "ELEPHANT BUTTE IRRIGATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "019b94ec-8675-41f5-8bcf-edb4cd69ea5a",
+    "url": "https://lda.gov/filings/public/filing/019b94ec-8675-41f5-8bcf-edb4cd69ea5a/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "LOUP BASIN IRRIGATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "439e17b5-8510-4e19-9a6f-3547c0c7c44b",
+    "url": "https://lda.gov/filings/public/filing/439e17b5-8510-4e19-9a6f-3547c0c7c44b/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "REPUBLICAN RIVER BASIN COALITION",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "7bfb49c9-8bf5-40e2-98a3-bb6bcb3cc407",
+    "url": "https://lda.gov/filings/public/filing/7bfb49c9-8bf5-40e2-98a3-bb6bcb3cc407/print/",
+    "amount": 10000.0
+   }
+  ],
   "us-119-hr-1569": [
    {
     "client": "AMERICAN TRUCKING ASSOCIATIONS",
@@ -90238,6 +90273,14 @@
    }
   ],
   "us-119-hr-2347": [
+   {
+    "client": "DNV USA, INC.",
+    "registrant": "DNV USA INC.",
+    "period": "2026 Q4",
+    "filing_uuid": "49868b8d-2716-4113-8a1a-a9ea8d683d25",
+    "url": "https://lda.gov/filings/public/filing/49868b8d-2716-4113-8a1a-a9ea8d683d25/print/",
+    "amount": 40000.0
+   },
    {
     "client": "AMERICAN ASSOCIATION OF SETTLEMENT CONSULTANTS",
     "registrant": "CAPITOL COUNSEL LLC",
@@ -118203,6 +118246,14 @@
   ],
   "us-119-hr-8800": [
    {
+    "client": "DNV USA, INC.",
+    "registrant": "DNV USA INC.",
+    "period": "2026 Q4",
+    "filing_uuid": "49868b8d-2716-4113-8a1a-a9ea8d683d25",
+    "url": "https://lda.gov/filings/public/filing/49868b8d-2716-4113-8a1a-a9ea8d683d25/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "HONEST SOLUTIONS",
     "registrant": "CREIGHTON STRATEGIES GROUP",
     "period": "2026 Q4",
@@ -119393,14 +119444,6 @@
     "filing_uuid": "06bd3d17-cfd5-400a-a4d9-660f75b5b8d4",
     "url": "https://lda.gov/filings/public/filing/06bd3d17-cfd5-400a-a4d9-660f75b5b8d4/print/",
     "amount": 200000.0
-   },
-   {
-    "client": "BAE SYSTEMS INC",
-    "registrant": "BAE SYSTEMS, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "ae59b75c-cf9c-4ffd-9a8b-f49b9b8c9e64",
-    "url": "https://lda.gov/filings/public/filing/ae59b75c-cf9c-4ffd-9a8b-f49b9b8c9e64/print/",
-    "amount": 1150000.0
    }
   ],
   "us-119-hr-8819": [
@@ -149315,6 +149358,14 @@
   ],
   "us-119-s-5653": [
    {
+    "client": "DNV USA, INC.",
+    "registrant": "DNV USA INC.",
+    "period": "2026 Q4",
+    "filing_uuid": "49868b8d-2716-4113-8a1a-a9ea8d683d25",
+    "url": "https://lda.gov/filings/public/filing/49868b8d-2716-4113-8a1a-a9ea8d683d25/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "TECO ENERGY",
     "registrant": "FTI GOVERNMENT AFFAIRS",
     "period": "2026 Q4",
@@ -150473,6 +150524,38 @@
     "filing_uuid": "7b489763-2ce9-46e3-bf28-d56bdbd8bc42",
     "url": "https://lda.gov/filings/public/filing/7b489763-2ce9-46e3-bf28-d56bdbd8bc42/print/",
     "amount": 300000.0
+   },
+   {
+    "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "d1821033-ea4b-477f-a148-ef0fce911e63",
+    "url": "https://lda.gov/filings/public/filing/d1821033-ea4b-477f-a148-ef0fce911e63/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "ELEPHANT BUTTE IRRIGATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "019b94ec-8675-41f5-8bcf-edb4cd69ea5a",
+    "url": "https://lda.gov/filings/public/filing/019b94ec-8675-41f5-8bcf-edb4cd69ea5a/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "LOUP BASIN IRRIGATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "439e17b5-8510-4e19-9a6f-3547c0c7c44b",
+    "url": "https://lda.gov/filings/public/filing/439e17b5-8510-4e19-9a6f-3547c0c7c44b/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "REPUBLICAN RIVER BASIN COALITION",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "7bfb49c9-8bf5-40e2-98a3-bb6bcb3cc407",
+    "url": "https://lda.gov/filings/public/filing/7bfb49c9-8bf5-40e2-98a3-bb6bcb3cc407/print/",
+    "amount": 10000.0
    }
   ],
   "us-119-s-644": [
@@ -193650,9 +193733,9 @@
    "client": "SAREPTA THERAPEUTICS, INC.",
    "registrant": "SAREPTA THERAPEUTICS, INC.",
    "period": "2026 Q1",
-   "filing_uuid": "180006ef-c60d-44c9-918a-ea75812aa42a",
-   "url": "https://lda.gov/filings/public/filing/180006ef-c60d-44c9-918a-ea75812aa42a/print/",
-   "amount": 270000.0,
+   "filing_uuid": "5737aef3-cc49-4b76-a056-e906e9733c52",
+   "url": "https://lda.gov/filings/public/filing/5737aef3-cc49-4b76-a056-e906e9733c52/print/",
+   "amount": 310000.0,
    "snippet": "Scientific Innovation in Healthcare Gene Therapies Artificial Intelligence and Data Governance"
   },
   {
@@ -262183,6 +262266,16 @@
     "us-119-s-5653"
    ]
   },
+  "CENTRAL PLATTE NATURAL RESOURCES DISTRICT": {
+   "filings": 1,
+   "periods": [
+    "2026 Q1"
+   ],
+   "bills": [
+    "us-119-hr-11270",
+    "us-119-s-5653"
+   ]
+  },
   "CENTRAL PUGET SOUND REGIONAL TRANSIT": {
    "filings": 2,
    "periods": [
@@ -270125,8 +270218,9 @@
    ]
   },
   "DNV USA, INC.": {
-   "filings": 4,
+   "filings": 5,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2025 Q3",
@@ -270134,7 +270228,9 @@
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-8800"
+    "us-119-hr-2347",
+    "us-119-hr-8800",
+    "us-119-s-5653"
    ]
   },
   "DOCUSIGN": {
@@ -271577,6 +271673,16 @@
     "us-119-s-4782",
     "us-119-s-4951",
     "us-119-s-5051"
+   ]
+  },
+  "ELEPHANT BUTTE IRRIGATION DISTRICT": {
+   "filings": 1,
+   "periods": [
+    "2026 Q1"
+   ],
+   "bills": [
+    "us-119-hr-11270",
+    "us-119-s-5653"
    ]
   },
   "ELEVANCE HEALTH, INC.": {
@@ -284989,6 +285095,16 @@
    ],
    "bills": [
     "us-119-hr-9170"
+   ]
+  },
+  "LOUP BASIN IRRIGATION DISTRICT": {
+   "filings": 1,
+   "periods": [
+    "2026 Q1"
+   ],
+   "bills": [
+    "us-119-hr-11270",
+    "us-119-s-5653"
    ]
   },
   "LOW CARBON INFRASTRUCTURE LP": {
@@ -300200,6 +300316,16 @@
     "us-119-hr-1",
     "us-119-hr-3838",
     "us-119-s-2296"
+   ]
+  },
+  "REPUBLICAN RIVER BASIN COALITION": {
+   "filings": 1,
+   "periods": [
+    "2026 Q1"
+   ],
+   "bills": [
+    "us-119-hr-11270",
+    "us-119-s-5653"
    ]
   },
   "RESEARCH AND EDUCATION COALITION FOR OCEAN SCIENCES": {
