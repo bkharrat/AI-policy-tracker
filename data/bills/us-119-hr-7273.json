@@ -1,0 +1,96 @@
+{
+ "id": "us-119-hr-7273",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 7273",
+ "title": "NASA Authorization Act",
+ "summary": {
+  "text": "The following analysis is based on  draft bill text  that was made available by the House of Representatives and may differ from the bill text as introduced.    NASA Authorization Act of 2026   This bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions.  For example, the bill explicitly requires NASA to maintain the capability for a continuous U.S. human presence in low-Earth orbit through FY2032. ( Low-Earth orbit  encompasses orbits that are relatively close to Earth, at a maximum altitude of approximately 2,000 kilometers.)  NASA must continue flights to the ISS, which sits in low-Earth orbit, to support the health and safety of ISS crew and make productive use of the station while it is operational. NASA must also continue to plan and administer the eventual transfer of research and operations from the ISS to one or more private, low-Earth orbit platforms and provide regular briefings to Congress on this process.  Within 30 days of enactment, NASA must submit to Congress an independent cost estimate for any capabilities procured to deorbit the ISS. (In 2024, NASA contracted with SpaceX for an ISS deorbit vehicle.)  Separately, the bill directs NASA to continue supporting the development of human-rated lunar landing capabilities and to maintain NASA’s rocket propulsion system testing capabilities. The bill also provides statutory authority for NASA’s development of a U.S. outpost on the surface of the moon.  Further, NASA must continue researching advanced air mobility, unmanned aircraft systems (i.e., drones), and hypersonic technologies.",
+  "source": "crs",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273/summary"
+ },
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "task-forces-studies"
+ ],
+ "topics_overridden": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-01-30"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-12-16"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-01-30",
+  "last_action": "2026-12-17",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Received in the Senate.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Babin, Brian [R-TX-36]",
+   "party": "R",
+   "role": "primary",
+   "district": "36"
+  },
+  {
+   "name": "Rep. Lofgren, Zoe [D-CA-18]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "18"
+  },
+  {
+   "name": "Rep. Haridopolos, Mike [R-FL-8]",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "8"
+  },
+  {
+   "name": "Rep. Foushee, Valerie P. [D-NC-4]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "4"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 1,
+  "bipartisan_share": 0.5,
+  "lobbying_filings": 0,
+  "momentum": 0.598
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/7273/text",
+ "has_text": true,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
+   "retrieved_at": "2026-12-18T15:23:34Z"
+  }
+ ],
+ "updated_at": "2026-12-18T15:23:34Z"
+}

@@ -73,10 +73,16 @@
  "signals": {
   "days_since_action": 71,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 145,
+  "lobbying_filings": 150,
   "momentum": 0.161
  },
  "lobbying": [
+  {
+   "client": "DNV USA, INC.",
+   "registrant": "DNV USA INC.",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/49868b8d-2716-4113-8a1a-a9ea8d683d25/print/"
+  },
   {
    "client": "TECO ENERGY",
    "registrant": "FTI GOVERNMENT AFFAIRS",
@@ -946,6 +952,30 @@
    "registrant": "XCEL ENERGY, INC",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/7b489763-2ce9-46e3-bf28-d56bdbd8bc42/print/"
+  },
+  {
+   "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/d1821033-ea4b-477f-a148-ef0fce911e63/print/"
+  },
+  {
+   "client": "ELEPHANT BUTTE IRRIGATION DISTRICT",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/019b94ec-8675-41f5-8bcf-edb4cd69ea5a/print/"
+  },
+  {
+   "client": "LOUP BASIN IRRIGATION DISTRICT",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/439e17b5-8510-4e19-9a6f-3547c0c7c44b/print/"
+  },
+  {
+   "client": "REPUBLICAN RIVER BASIN COALITION",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/7bfb49c9-8bf5-40e2-98a3-bb6bcb3cc407/print/"
   }
  ],
  "similar_bills": [],
