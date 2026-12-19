@@ -1,11 +1,12 @@
 {
  "api": "newspages",
  "days": {
-  "2026-12-13": 80
+  "2026-12-13": 80,
+  "2026-12-19": 1
  },
  "limit": "article pages opened to check bill numbers; one site at a time",
  "months": {
-  "2026-12": 80
+  "2026-12": 81
  },
  "runs": [
   {
@@ -21,6 +22,11 @@
   {
    "at": "2026-12-13T09:12:27Z",
    "calls": 54,
+   "job": "news"
+  },
+  {
+   "at": "2026-12-19T15:11:37Z",
+   "calls": 1,
    "job": "news"
   }
  ]
