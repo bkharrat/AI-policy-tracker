@@ -4,8 +4,8 @@
 "2026": true
 },
 "cursor": {
-"2025": "2026-12-17T16:34:13-05:00",
-"2026": "2026-12-18T05:12:10-05:00"
+"2025": "2026-12-18T10:21:48-05:00",
+"2026": "2026-12-19T05:55:31-05:00"
 },
 "filings": {
 "00022630-493c-4002-b9ac-cd2a81520638": {
@@ -6584,6 +6584,22 @@
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/03bd1332-4943-4fe5-b6b3-750541765f15/print/"
 },
+"03bd3601-474c-4c21-b563-5bcb832d977d": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "ASSOCIATION OF UNIVERSITIES FOR RESEARCH IN ASTRONOMY, INC.",
+"client_id": 55009,
+"period": "2026 Q2",
+"posted": "2026-07-17T12:01:17-04:00",
+"registrant": "ACTUM I, LLC",
+"registrant_id": 401106319,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/03bd3601-474c-4c21-b563-5bcb832d977d/print/"
+},
 "03bdf2d3-2f07-43fa-8509-7b4ecaed6f51": {
 "ai": [],
 "amount": 90000.0,
@@ -12187,6 +12203,7 @@
 "ai": [],
 "amount": 200000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-hr-9170",
 "us-119-s-4784"
@@ -12430,6 +12447,7 @@
 "bills": [
 "us-119-hr-1",
 "us-119-hr-5167",
+"us-119-hr-7273",
 "us-119-s-2342"
 ],
 "client": "NORTHROP GRUMMAN CORPORATION",
@@ -16151,6 +16169,7 @@
 "ai": [],
 "amount": 530000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-hr-9170",
 "us-119-hr-9624",
@@ -22800,6 +22819,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/0ce33960-9057-4ca3-ac74-01ade081a61e/print/"
 },
+"0ce3704d-ac1a-4112-9c3a-a41eb709a4d9": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "INTERLUNE CORPORATION",
+"client_id": 59255,
+"period": "2026 Q2",
+"posted": "2026-07-14T05:48:00-04:00",
+"registrant": "HOLLAND & KNIGHT LLP",
+"registrant_id": 18466,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/0ce3704d-ac1a-4112-9c3a-a41eb709a4d9/print/"
+},
 "0ce6e744-e056-492e-be2b-dcd1bd4e20ff": {
 "ai": [],
 "amount": 20000.0,
@@ -22900,6 +22935,7 @@
 "ai": [],
 "amount": 580000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-hr-9624",
 "us-119-s-4615",
@@ -26889,6 +26925,7 @@
 "bills": [
 "us-119-hr-1",
 "us-119-hr-5167",
+"us-119-hr-7273",
 "us-119-s-2342"
 ],
 "client": "NORTHROP GRUMMAN CORPORATION",
@@ -27972,6 +28009,22 @@
 "self": false,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/0fb00b46-4fe8-4844-b674-85abe2d8915c/print/"
+},
+"0fb2411c-0b66-4cd3-8ace-41f06c845f27": {
+"ai": [],
+"amount": 170000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "VANTOR PARENT INC",
+"client_id": 174790,
+"period": "2026 Q1",
+"posted": "2026-04-20T19:41:37-04:00",
+"registrant": "VANTOR PARENT INC",
+"registrant_id": 91796,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/0fb2411c-0b66-4cd3-8ace-41f06c845f27/print/"
 },
 "0fb3d26f-951a-4d3a-9175-33c25537fec8": {
 "ai": [
@@ -55056,7 +55109,8 @@
 ],
 "amount": 200000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-7273"
 ],
 "client": "AIR LINE PILOTS ASSOCIATION",
 "client_id": 100448,
@@ -56089,6 +56143,7 @@
 "ai": [],
 "amount": 80000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-s-4784"
 ],
@@ -57080,6 +57135,22 @@
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/1faaeb15-eac6-4eb9-8ace-941bc1c9320c/print/"
 },
+"1fab5a67-16fb-4f33-9432-827cb0363e35": {
+"ai": [],
+"amount": 7000.0,
+"bills": [
+"us-119-hr-2347"
+],
+"client": "NATIONAL STRUCTURED SETTLEMENTS TRADE ASSOCIATION",
+"client_id": 188418,
+"period": "2026 Q2",
+"posted": "2026-12-18T10:23:46-05:00",
+"registrant": "BOOK HILL PARTNERS",
+"registrant_id": 40041330,
+"self": false,
+"type": "2A",
+"url": "https://lda.gov/filings/public/filing/1fab5a67-16fb-4f33-9432-827cb0363e35/print/"
+},
 "1faccda6-990b-4072-89a1-eb23ff0edccd": {
 "ai": [
 "activities related to telecommunications, security equipment, artificial intelligence, biometric technology, privacy, supply chain security, law enforcement reform, Next Generation 911, research and d"
@@ -57571,6 +57642,22 @@
 "self": false,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/1fda6391-1ef5-4fb8-bc35-6bae74cd97d6/print/"
+},
+"1fdbe0b1-7dd6-4770-abd1-66d3cc69917f": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "INTUITIVE MACHINES, LLC",
+"client_id": 55210,
+"period": "2026 Q2",
+"posted": "2026-07-17T14:58:35-04:00",
+"registrant": "ACTUM I, LLC",
+"registrant_id": 401106319,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/1fdbe0b1-7dd6-4770-abd1-66d3cc69917f/print/"
 },
 "1fdc8264-91cf-4a80-a7e8-7b26c8d10a4e": {
 "ai": [
@@ -58874,6 +58961,7 @@
 "amount": 291000.0,
 "bills": [
 "us-119-hr-1",
+"us-119-hr-7273",
 "us-119-s-3923"
 ],
 "client": "UNIVERSITY OF WASHINGTON",
@@ -65571,6 +65659,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/24f5c594-1dde-4dd6-81f3-bfea3b750d35/print/"
 },
+"24f7df0c-6c21-47ba-b400-d24a735843b0": {
+"ai": [],
+"amount": 70000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+"client_id": 129637,
+"period": "2026 Q1",
+"posted": "2026-04-17T09:34:13-04:00",
+"registrant": "LEWIS-BURKE ASSOCIATES, LLC",
+"registrant_id": 22781,
+"self": false,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/24f7df0c-6c21-47ba-b400-d24a735843b0/print/"
+},
 "24fe13f6-41e2-4254-a08b-0aaf620c9853": {
 "ai": [],
 "amount": null,
@@ -66037,6 +66141,22 @@
 "self": false,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/25270f57-ad3d-4c47-bf49-1c8add67930b/print/"
+},
+"2527ff3b-4d93-4e87-a6d5-0dc7a0bb427e": {
+"ai": [],
+"amount": 100000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+"client_id": 55147,
+"period": "2026 Q3",
+"posted": "2026-10-14T15:28:47-04:00",
+"registrant": "ACTUM I, LLC",
+"registrant_id": 401106319,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/2527ff3b-4d93-4e87-a6d5-0dc7a0bb427e/print/"
 },
 "252f7941-f672-4889-8f1b-d272969fadb0": {
 "ai": [],
@@ -77608,6 +77728,22 @@
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/2b7d5660-f3aa-40a1-bfde-bdc094c764cf/print/"
 },
+"2b7e7f63-f2aa-45ee-8189-86bd724c3d21": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "THE REGENTS OF THE UNIVERSITY OF COLORADO",
+"client_id": 129691,
+"period": "2026 Q2",
+"posted": "2026-07-15T10:07:02-04:00",
+"registrant": "LEWIS-BURKE ASSOCIATES, LLC",
+"registrant_id": 22781,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/2b7e7f63-f2aa-45ee-8189-86bd724c3d21/print/"
+},
 "2b82be49-72c4-467c-8c48-8b9f644d520e": {
 "ai": [],
 "amount": 40000.0,
@@ -78470,6 +78606,22 @@
 "self": true,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/2bffe126-418e-4192-9c7d-3bda8adc8ac1/print/"
+},
+"2c075dc3-8c8f-4d7d-bce1-f561287ff2dc": {
+"ai": [],
+"amount": 90000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "AMENTUM HOLDINGS, INC.",
+"client_id": 205764,
+"period": "2026 Q1",
+"posted": "2026-04-20T10:29:13-04:00",
+"registrant": "AMENTUM HOLDINGS, INC.",
+"registrant_id": 401105604,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/2c075dc3-8c8f-4d7d-bce1-f561287ff2dc/print/"
 },
 "2c08ac94-2749-4aac-8f53-c0cafabd9160": {
 "ai": [
@@ -81678,6 +81830,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/2d9aacd9-1275-46af-a107-0a755c4913fa/print/"
 },
+"2d9df6e6-a4b9-4f3d-84a5-92a43311ee03": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "INTERLUNE CORPORATION",
+"client_id": 59255,
+"period": "2026 Q3",
+"posted": "2026-10-17T09:31:15-04:00",
+"registrant": "HOLLAND & KNIGHT LLP",
+"registrant_id": 18466,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/2d9df6e6-a4b9-4f3d-84a5-92a43311ee03/print/"
+},
 "2da0884a-e658-4835-ba7e-8e3395ddfc69": {
 "ai": [],
 "amount": 50000.0,
@@ -84345,6 +84513,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/2f44f19d-d0ff-41db-8fa0-9a45ad11fd22/print/"
 },
+"2f46a052-56b2-4b0a-bc22-0de7f526bdb0": {
+"ai": [],
+"amount": 450000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "PLANET LABS PBC",
+"client_id": 51611,
+"period": "2026 Q1",
+"posted": "2026-04-20T17:17:30-04:00",
+"registrant": "PLANET LABS PBC",
+"registrant_id": 401106659,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/2f46a052-56b2-4b0a-bc22-0de7f526bdb0/print/"
+},
 "2f490b05-df46-4c58-8b17-4fc72b90947c": {
 "ai": [],
 "amount": 45000.0,
@@ -85941,6 +86125,22 @@
 "self": false,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/30265ed7-f57b-4abf-b04c-ac246453cddf/print/"
+},
+"302a87e2-40d5-4106-9acd-354b73e4944c": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "INTUITIVE MACHINES, LLC",
+"client_id": 55210,
+"period": "2026 Q3",
+"posted": "2026-10-14T15:33:25-04:00",
+"registrant": "ACTUM I, LLC",
+"registrant_id": 401106319,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/302a87e2-40d5-4106-9acd-354b73e4944c/print/"
 },
 "302b7fba-1711-44c3-bd62-1b0ca3979fef": {
 "ai": [
@@ -90485,6 +90685,20 @@
 "self": false,
 "type": "3AY",
 "url": "https://lda.gov/filings/public/filing/327d7d47-59cd-4ad0-8d56-1aba74427740/print/"
+},
+"327e6ec3-6873-4067-8866-e6e7ee249e35": {
+"ai": [],
+"amount": null,
+"bills": [],
+"client": "NOW START COMMUNITY FOUNDATION",
+"client_id": 71080,
+"period": "2026 Q2",
+"posted": "2026-12-18T09:22:57-05:00",
+"registrant": "DHI CONSULTING GROUP, LLC",
+"registrant_id": 401105573,
+"self": false,
+"type": "2AY",
+"url": "https://lda.gov/filings/public/filing/327e6ec3-6873-4067-8866-e6e7ee249e35/print/"
 },
 "327eb900-e2cb-438f-b264-2b64a514a13e": {
 "ai": [],
@@ -104584,6 +104798,7 @@
 "ai": [],
 "amount": 160000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-s-4615"
 ],
@@ -105856,6 +106071,22 @@
 "self": true,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/3aa3c557-63b3-43e1-b5f3-324f3c8af5ea/print/"
+},
+"3aaabbf7-dff8-4faa-98ed-ddef91828c91": {
+"ai": [],
+"amount": 160000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "AEROVIRONMENT INC.",
+"client_id": 191038,
+"period": "2026 Q2",
+"posted": "2026-07-20T09:27:57-04:00",
+"registrant": "AEROVIRONMENT, INC.",
+"registrant_id": 400454169,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/3aaabbf7-dff8-4faa-98ed-ddef91828c91/print/"
 },
 "3aab9ac0-8c5a-4b31-9858-9a6a3fb2270a": {
 "ai": [
@@ -124914,6 +125145,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/44996876-d070-4188-a0ba-dd62df79225b/print/"
 },
+"449ada15-dbba-4245-b4e9-9f14c5234a5c": {
+"ai": [],
+"amount": 820000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "IMPULSE SPACE, INC.",
+"client_id": 69422,
+"period": "2026 Q2",
+"posted": "2026-07-20T16:58:33-04:00",
+"registrant": "IMPULSE SPACE, INC.",
+"registrant_id": 401109976,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/449ada15-dbba-4245-b4e9-9f14c5234a5c/print/"
+},
 "44a01ee5-0019-44e3-b804-8b852f2b317d": {
 "ai": [],
 "amount": 10000.0,
@@ -138284,6 +138531,7 @@
 "ai": [],
 "amount": 400000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-hr-9624",
 "us-119-s-4615",
@@ -143419,6 +143667,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/4e6f7fad-fcc5-40f0-87cb-31cf71cfd7bc/print/"
 },
+"4e75b43c-20f3-41a2-b5f7-9ab22c827f42": {
+"ai": [
+"Advocating for national AI legislation"
+],
+"amount": null,
+"bills": [],
+"client": "AI SALON",
+"client_id": 71134,
+"period": "2026 Q4",
+"posted": "2026-12-18T14:26:08-05:00",
+"registrant": "THE MAJORITY GROUP, LLC",
+"registrant_id": 400713141,
+"self": false,
+"type": "4T",
+"url": "https://lda.gov/filings/public/filing/4e75b43c-20f3-41a2-b5f7-9ab22c827f42/print/"
+},
 "4e78a50e-85c8-46ca-b24d-0a89f323cddd": {
 "ai": [],
 "amount": 30000.0,
@@ -144539,6 +144803,22 @@
 "self": false,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/4efb8dff-b79f-425e-bb2e-62423d7029aa/print/"
+},
+"4efd560c-1918-4eb4-ab15-8bf5f6b6ff0e": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "BLUE ORIGIN LLC",
+"client_id": 56272,
+"period": "2026 Q3",
+"posted": "2026-10-17T09:13:26-04:00",
+"registrant": "HOLLAND & KNIGHT LLP",
+"registrant_id": 18466,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/4efd560c-1918-4eb4-ab15-8bf5f6b6ff0e/print/"
 },
 "4efe9f05-4eff-4263-ad3f-147bc4c3a92f": {
 "ai": [
@@ -154154,7 +154434,8 @@
 ],
 "amount": 266000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-7273"
 ],
 "client": "AIR LINE PILOTS ASSOCIATION",
 "client_id": 100448,
@@ -160831,6 +161112,39 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/57e39404-6f3a-4902-a6b0-e310f06350eb/print/"
 },
+"57f0a67e-c1ef-4ad5-a1d7-f014b28b0098": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-hr-11270",
+"us-119-s-5653"
+],
+"client": "DESERT WATER AGENCY",
+"client_id": 190888,
+"period": "2026 Q1",
+"posted": "2026-12-18T09:13:06-05:00",
+"registrant": "WATER STRATEGIES, LLC",
+"registrant_id": 400434103,
+"self": false,
+"type": "1A",
+"url": "https://lda.gov/filings/public/filing/57f0a67e-c1ef-4ad5-a1d7-f014b28b0098/print/"
+},
+"57f1c44a-2b6f-4d50-b2ba-2c0f27736c36": {
+"ai": [],
+"amount": 160000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "AEROVIRONMENT INC.",
+"client_id": 191038,
+"period": "2026 Q3",
+"posted": "2026-10-20T16:49:41-04:00",
+"registrant": "AEROVIRONMENT, INC.",
+"registrant_id": 400454169,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/57f1c44a-2b6f-4d50-b2ba-2c0f27736c36/print/"
+},
 "57f1ef96-6acb-4d09-87c5-4aedc2b57222": {
 "ai": [],
 "amount": 36000.0,
@@ -161795,6 +162109,23 @@
 "self": false,
 "type": "4A",
 "url": "https://lda.gov/filings/public/filing/58798fda-6119-4590-8969-c5dcc416a78e/print/"
+},
+"5879c3d3-8181-420b-8069-e35bab2912c3": {
+"ai": [],
+"amount": 260000.0,
+"bills": [
+"us-119-hr-1",
+"us-119-hr-9339"
+],
+"client": "BERKSHIRE HATHAWAY ENERGY",
+"client_id": 132782,
+"period": "2026 Q2",
+"posted": "2026-12-18T16:16:11-05:00",
+"registrant": "BERKSHIRE HATHAWAY ENERGY",
+"registrant_id": 25237,
+"self": true,
+"type": "2A",
+"url": "https://lda.gov/filings/public/filing/5879c3d3-8181-420b-8069-e35bab2912c3/print/"
 },
 "587d86ba-6ea6-4e94-b9b2-030383ff302a": {
 "ai": [],
@@ -163241,6 +163572,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/59337d83-8c7f-4e7a-9660-980a4ddf6b74/print/"
 },
+"59339f2c-90c5-4bf7-8a53-d28fe28b533c": {
+"ai": [],
+"amount": 100000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+"client_id": 55147,
+"period": "2026 Q1",
+"posted": "2026-04-20T11:16:41-04:00",
+"registrant": "ACTUM I, LLC",
+"registrant_id": 401106319,
+"self": false,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/59339f2c-90c5-4bf7-8a53-d28fe28b533c/print/"
+},
 "5933a653-2ffc-4c0d-bbc2-6226480840b1": {
 "ai": [],
 "amount": 390000.0,
@@ -164321,6 +164668,22 @@
 "self": false,
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/59cd3e5b-626b-45de-9734-d4f152abc6c8/print/"
+},
+"59cd94ca-b2b1-452a-8adb-327547062fa8": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "ASSOCIATION OF UNIVERSITIES FOR RESEARCH IN ASTRONOMY, INC.",
+"client_id": 55009,
+"period": "2026 Q1",
+"posted": "2026-04-20T10:30:42-04:00",
+"registrant": "ACTUM I, LLC",
+"registrant_id": 401106319,
+"self": false,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/59cd94ca-b2b1-452a-8adb-327547062fa8/print/"
 },
 "59d5a519-4046-4549-abf4-766ce684b097": {
 "ai": [],
@@ -169012,6 +169375,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/5cb66d6e-2367-40f7-8979-e51a3a6e9c5f/print/"
 },
+"5cb8cda9-b018-494d-9802-3b6203a33a62": {
+"ai": [],
+"amount": 640000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "AEROSPACE INDUSTRIES ASSOCIATION OF AMERICA INC",
+"client_id": 100394,
+"period": "2026 Q1",
+"posted": "2026-04-15T12:00:25-04:00",
+"registrant": "AEROSPACE INDUSTRIES ASSOCIATION OF AMERICA, INC.",
+"registrant_id": 328,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/5cb8cda9-b018-494d-9802-3b6203a33a62/print/"
+},
 "5cb8e6d7-6ecc-4f72-950b-a67a6f97cf01": {
 "ai": [
 "Electric generation, transmission, and AI development"
@@ -171418,6 +171797,7 @@
 ],
 "amount": 90000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-s-4784"
 ],
@@ -174660,6 +175040,22 @@
 "self": true,
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/602c0642-6aa5-42bf-80e0-f7b2c899e0cc/print/"
+},
+"602d9557-22d7-4a64-8f0e-f5972628011d": {
+"ai": [],
+"amount": 70000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "CALIFORNIA INSTITUTE OF TECHNOLOGY",
+"client_id": 129637,
+"period": "2026 Q2",
+"posted": "2026-07-15T11:46:57-04:00",
+"registrant": "LEWIS-BURKE ASSOCIATES, LLC",
+"registrant_id": 22781,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/602d9557-22d7-4a64-8f0e-f5972628011d/print/"
 },
 "602e0c51-dfb4-4a27-9e48-e7397a954aa3": {
 "ai": [
@@ -182049,6 +182445,7 @@
 "ai": [],
 "amount": 140000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-hr-9624",
 "us-119-s-4615",
@@ -191053,6 +191450,23 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/68cab41d-91f2-4710-8232-226ce45872f2/print/"
 },
+"68cf4233-5526-46e4-a380-e3dda47c5dd2": {
+"ai": [],
+"amount": 260000.0,
+"bills": [
+"us-119-hr-1",
+"us-119-hr-9339"
+],
+"client": "BERKSHIRE HATHAWAY ENERGY",
+"client_id": 132782,
+"period": "2026 Q2",
+"posted": "2026-12-18T16:16:20-05:00",
+"registrant": "BERKSHIRE HATHAWAY ENERGY",
+"registrant_id": 25237,
+"self": true,
+"type": "2A",
+"url": "https://lda.gov/filings/public/filing/68cf4233-5526-46e4-a380-e3dda47c5dd2/print/"
+},
 "68d00240-27d4-44ce-b1ec-846fba42ea31": {
 "ai": [],
 "amount": 10000.0,
@@ -192519,6 +192933,22 @@
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/698a1ded-6040-4a28-bf0d-04b862e0f9de/print/"
 },
+"698c036c-adbe-494b-9c8b-8f6acce30599": {
+"ai": [],
+"amount": 820000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "IMPULSE SPACE, INC.",
+"client_id": 69422,
+"period": "2026 Q1",
+"posted": "2026-04-20T19:11:50-04:00",
+"registrant": "IMPULSE SPACE, INC.",
+"registrant_id": 401109976,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/698c036c-adbe-494b-9c8b-8f6acce30599/print/"
+},
 "6991699f-959c-4179-b95f-234d5c344299": {
 "ai": [
 "Issues related to cybersecurity, the Internet of Things and Artificial Intelligence"
@@ -193084,6 +193514,7 @@
 "ai": [],
 "amount": 60000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-s-4784"
 ],
@@ -197836,6 +198267,22 @@
 "type": "4A",
 "url": "https://lda.gov/filings/public/filing/6c2e275c-9872-4628-9d30-532bb944a7c2/print/"
 },
+"6c377a4d-85ec-4d96-b399-f74506b27ff9": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "REDWIRE SPACE, INC.",
+"client_id": 208959,
+"period": "2026 Q1",
+"posted": "2026-04-15T15:52:35-04:00",
+"registrant": "REDWIRE SPACE, INC.",
+"registrant_id": 401105968,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/6c377a4d-85ec-4d96-b399-f74506b27ff9/print/"
+},
 "6c3829c0-550e-42f2-9583-1922a62cb0d4": {
 "ai": [
 "AI Action Plan"
@@ -200101,6 +200548,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/6d8ac0c3-871a-439f-b001-e4765667f679/print/"
 },
+"6d8c6f4b-5cd1-42f5-8296-4d1cdb85a770": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "INTUITIVE MACHINES, LLC",
+"client_id": 55210,
+"period": "2026 Q1",
+"posted": "2026-04-20T11:19:57-04:00",
+"registrant": "ACTUM I, LLC",
+"registrant_id": 401106319,
+"self": false,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/6d8c6f4b-5cd1-42f5-8296-4d1cdb85a770/print/"
+},
 "6d8e831f-15dc-4952-951e-8bd82eb0b83f": {
 "ai": [],
 "amount": null,
@@ -202021,6 +202484,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/6e8f55ca-b041-4522-b1e4-ff77694bec95/print/"
 },
+"6e935b35-2e7b-4a7f-be52-2b7852b3d2d5": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "SOUTHWEST RESEARCH INSTITUTE",
+"client_id": 55145,
+"period": "2026 Q3",
+"posted": "2026-10-15T13:04:37-04:00",
+"registrant": "ACTUM I, LLC",
+"registrant_id": 401106319,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/6e935b35-2e7b-4a7f-be52-2b7852b3d2d5/print/"
+},
 "6e9426dd-f07f-4504-9c0c-369f90ab9f52": {
 "ai": [
 "liability for copyright infringing content generated by users Generative AI and copyright Generative AI and patents H.R. 2794 / S. 1367 - NO FAKES Act S. XXXX - Generative AI Copyright Disclosure Act",
@@ -202609,6 +203088,22 @@
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/6edce3a2-46d5-49a1-8bfb-ecd08f25c0cb/print/"
 },
+"6ee1833f-3443-45da-b9aa-50a30d0c673f": {
+"ai": [],
+"amount": 470000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "RELATIVITY SPACE",
+"client_id": 206781,
+"period": "2026 Q1",
+"posted": "2026-04-20T13:48:55-04:00",
+"registrant": "RELATIVITY SPACE",
+"registrant_id": 401105771,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/6ee1833f-3443-45da-b9aa-50a30d0c673f/print/"
+},
 "6ee258c7-ac54-4f80-9a95-e8cf68cab087": {
 "ai": [],
 "amount": 60000.0,
@@ -202827,6 +203322,22 @@
 "self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/6efc54f8-c510-44c0-aaca-6131fde1c64f/print/"
+},
+"6f0237d7-4c03-476e-8d96-a5a8aaaa009e": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "BLUE ORIGIN LLC",
+"client_id": 56272,
+"period": "2026 Q2",
+"posted": "2026-07-14T05:24:35-04:00",
+"registrant": "HOLLAND & KNIGHT LLP",
+"registrant_id": 18466,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/6f0237d7-4c03-476e-8d96-a5a8aaaa009e/print/"
 },
 "6f02efe0-212b-4b38-9594-f0b139f873a4": {
 "ai": [],
@@ -205780,6 +206291,20 @@
 "self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/707f176c-a356-4d58-b5a6-36d6c84c8484/print/"
+},
+"70817f90-6b7a-4281-abc3-47faa13ca89b": {
+"ai": [],
+"amount": 10000.0,
+"bills": [],
+"client": "INTER GLOBAL LEGAL",
+"client_id": 73786,
+"period": "2026 Q4",
+"posted": "2026-12-18T12:58:21-05:00",
+"registrant": "LATAM DEVELOPMENT GROUP LLC",
+"registrant_id": 401110758,
+"self": false,
+"type": "4@Y",
+"url": "https://lda.gov/filings/public/filing/70817f90-6b7a-4281-abc3-47faa13ca89b/print/"
 },
 "70847d3c-b350-475f-8f86-a76fd515e18a": {
 "ai": [],
@@ -214171,6 +214696,23 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/75318bb9-327c-4cc6-a626-a9bb4a8a3a7f/print/"
 },
+"7533edc3-f764-4f4b-b0b2-e191043d3da3": {
+"ai": [],
+"amount": 20000.0,
+"bills": [
+"us-119-hr-11270",
+"us-119-s-5653"
+],
+"client": "DIAMOND PLASTIC CORPORATION",
+"client_id": 190891,
+"period": "2026 Q1",
+"posted": "2026-12-18T16:30:11-05:00",
+"registrant": "WATER STRATEGIES, LLC",
+"registrant_id": 400434103,
+"self": false,
+"type": "1A",
+"url": "https://lda.gov/filings/public/filing/7533edc3-f764-4f4b-b0b2-e191043d3da3/print/"
+},
 "75343053-6508-4ed2-bfe3-f6d80dc9fd39": {
 "ai": [],
 "amount": 420000.0,
@@ -220212,6 +220754,7 @@
 "amount": 80000.0,
 "bills": [
 "us-119-hr-3838",
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-s-2296"
 ],
@@ -225083,6 +225626,20 @@
 "self": false,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/7b3b4166-c2cf-4dc9-9a91-88754e3d77af/print/"
+},
+"7b3b45ce-594a-400f-834d-0226d9a00214": {
+"ai": [],
+"amount": null,
+"bills": [],
+"client": "NOW START COMMUNITY FOUNDATION",
+"client_id": 71080,
+"period": "2026 Q3",
+"posted": "2026-12-18T09:24:06-05:00",
+"registrant": "DHI CONSULTING GROUP, LLC",
+"registrant_id": 401105573,
+"self": false,
+"type": "3AY",
+"url": "https://lda.gov/filings/public/filing/7b3b45ce-594a-400f-834d-0226d9a00214/print/"
 },
 "7b3ef4d4-9e78-49d5-9d3f-9e613e0fc86d": {
 "ai": [],
@@ -243530,6 +244087,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/85b045fb-1940-43c7-93a8-b75d359fe998/print/"
 },
+"85b05a58-72d6-4e06-a760-6278ae1f327e": {
+"ai": [],
+"amount": null,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "COMMERCIAL SPACE FEDERATION",
+"client_id": 55882,
+"period": "2026 Q2",
+"posted": "2026-07-14T05:33:06-04:00",
+"registrant": "HOLLAND & KNIGHT LLP",
+"registrant_id": 18466,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/85b05a58-72d6-4e06-a760-6278ae1f327e/print/"
+},
 "85b137ea-c23e-433b-96b5-4e1b79f2d34a": {
 "ai": [],
 "amount": 189000.0,
@@ -249394,6 +249967,20 @@
 "self": false,
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/892864a7-3824-416c-ad6b-413769e9de0c/print/"
+},
+"892cee11-f99f-4e68-8a00-a72a53d61d05": {
+"ai": [],
+"amount": 7000.0,
+"bills": [],
+"client": "NATIONAL STRUCTURED SETTLEMENTS TRADE ASSOCIATION",
+"client_id": 188418,
+"period": "2025 Q4",
+"posted": "2026-12-18T10:19:51-05:00",
+"registrant": "BOOK HILL PARTNERS",
+"registrant_id": 40041330,
+"self": false,
+"type": "4A",
+"url": "https://lda.gov/filings/public/filing/892cee11-f99f-4e68-8a00-a72a53d61d05/print/"
 },
 "892d6dc9-8836-4d48-9b3f-ed391a929510": {
 "ai": [],
@@ -260107,6 +260694,7 @@
 "ai": [],
 "amount": 510000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-hr-9624",
 "us-119-s-4615",
@@ -264369,6 +264957,22 @@
 "self": true,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/92019357-088f-4923-9696-35181b116b0d/print/"
+},
+"920330fd-85c6-4496-aef1-416590c5ed80": {
+"ai": [],
+"amount": 800000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "AEROSPACE INDUSTRIES ASSOCIATION OF AMERICA INC",
+"client_id": 100394,
+"period": "2026 Q2",
+"posted": "2026-07-17T10:22:09-04:00",
+"registrant": "AEROSPACE INDUSTRIES ASSOCIATION OF AMERICA, INC.",
+"registrant_id": 328,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/920330fd-85c6-4496-aef1-416590c5ed80/print/"
 },
 "9204e982-6aba-461d-a620-53813eed1e1b": {
 "ai": [],
@@ -273476,6 +274080,20 @@
 "self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/96f4eab0-8942-4b1b-a10a-707a9fca1b8f/print/"
+},
+"97092553-40ad-48e8-88cb-bce284ec9a18": {
+"ai": [],
+"amount": 15000.0,
+"bills": [],
+"client": "NICHE CONSULTING GROUP",
+"client_id": 73418,
+"period": "2026 Q3",
+"posted": "2026-12-18T14:53:58-05:00",
+"registrant": "WASHINGTON PREMIER GROUP",
+"registrant_id": 400558667,
+"self": false,
+"type": "3A",
+"url": "https://lda.gov/filings/public/filing/97092553-40ad-48e8-88cb-bce284ec9a18/print/"
 },
 "9713bb16-0fcf-481c-a66b-e466db29f671": {
 "ai": [],
@@ -289241,6 +289859,20 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/9fd465a9-0feb-4060-a70f-8cb13e787f4c/print/"
 },
+"9fdb9dc9-77b9-4e71-bb7b-ac3ae686a119": {
+"ai": [],
+"amount": 7000.0,
+"bills": [],
+"client": "NATIONAL STRUCTURED SETTLEMENTS TRADE ASSOCIATION",
+"client_id": 188418,
+"period": "2025 Q3",
+"posted": "2026-12-18T10:21:48-05:00",
+"registrant": "BOOK HILL PARTNERS",
+"registrant_id": 40041330,
+"self": false,
+"type": "3A",
+"url": "https://lda.gov/filings/public/filing/9fdb9dc9-77b9-4e71-bb7b-ac3ae686a119/print/"
+},
 "9fdcd1f5-e901-43f0-b4f3-56e0cac75983": {
 "ai": [],
 "amount": 20000.0,
@@ -290240,6 +290872,7 @@
 "ai": [],
 "amount": 60000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-s-4784"
 ],
@@ -302686,6 +303319,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/a7b12f65-2056-4046-a8df-157a3107c598/print/"
 },
+"a7b32a42-fb89-4c4d-9aca-7f6ee85192d9": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "THE BOEING COMPANY",
+"client_id": 71229,
+"period": "2026 Q1",
+"posted": "2026-04-20T12:11:00-04:00",
+"registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+"registrant_id": 401103475,
+"self": false,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/a7b32a42-fb89-4c4d-9aca-7f6ee85192d9/print/"
+},
 "a7b3987f-0649-4c03-84aa-89877bd3a83f": {
 "ai": [],
 "amount": 130000.0,
@@ -313845,6 +314494,7 @@
 "bills": [
 "us-119-hr-1",
 "us-119-hr-5167",
+"us-119-hr-7273",
 "us-119-s-2342"
 ],
 "client": "NORTHROP GRUMMAN CORPORATION",
@@ -316929,7 +317579,9 @@
 "af5400de-74a8-4833-b1c5-c3efc18c9063": {
 "ai": [],
 "amount": 240000.0,
-"bills": [],
+"bills": [
+"us-119-hr-7273"
+],
 "client": "AEROSPACE INDUSTRIES ASSOCIATION OF AMERICA INC",
 "client_id": 100394,
 "period": "2026 Q3",
@@ -321891,6 +322543,7 @@
 "ai": [],
 "amount": 510000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-hr-9170",
 "us-119-hr-9624",
@@ -323716,6 +324369,7 @@
 "ai": [],
 "amount": 390000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-hr-9624",
 "us-119-s-4615",
@@ -325284,6 +325938,7 @@
 "amount": 2700000.0,
 "bills": [
 "us-119-hr-5079",
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-s-2983",
 "us-119-s-4784"
@@ -325963,6 +326618,7 @@
 "us-119-hr-4213",
 "us-119-hr-5079",
 "us-119-hr-7147",
+"us-119-hr-7273",
 "us-119-s-2983"
 ],
 "client": "BOEING COMPANY",
@@ -329155,6 +329811,22 @@
 "self": true,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/b658d970-6bd4-421f-858d-3320ad8a1902/print/"
+},
+"b65aa383-07be-4211-9e64-41a88101e953": {
+"ai": [],
+"amount": null,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "COMMERCIAL SPACE FEDERATION",
+"client_id": 55882,
+"period": "2026 Q3",
+"posted": "2026-10-17T09:20:10-04:00",
+"registrant": "HOLLAND & KNIGHT LLP",
+"registrant_id": 18466,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/b65aa383-07be-4211-9e64-41a88101e953/print/"
 },
 "b65b55d3-fcf4-4eb5-a0d1-3902f9d6e5d6": {
 "ai": [],
@@ -347703,6 +348375,7 @@
 "amount": 80000.0,
 "bills": [
 "us-119-hr-3838",
+"us-119-hr-7273",
 "us-119-s-2296"
 ],
 "client": "BLUE ORIGIN",
@@ -351772,6 +352445,7 @@
 "ai": [],
 "amount": 90000.0,
 "bills": [
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-s-4784"
 ],
@@ -366761,6 +367435,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/cc75ac0e-35ad-49af-89f8-3fee47175686/print/"
 },
+"cc781a83-ac3e-4049-8668-59d6172e8620": {
+"ai": [],
+"amount": 100000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "THE JOHNS HOPKINS UNIVERSITY APPLIED PHYSICS LABORATORY LLC",
+"client_id": 55147,
+"period": "2026 Q2",
+"posted": "2026-07-17T12:19:28-04:00",
+"registrant": "ACTUM I, LLC",
+"registrant_id": 401106319,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/cc781a83-ac3e-4049-8668-59d6172e8620/print/"
+},
 "cc78a5ab-93d3-4714-89e2-82dd2be32681": {
 "ai": [],
 "amount": 40000.0,
@@ -369999,6 +370689,20 @@
 "self": false,
 "type": "3A",
 "url": "https://lda.gov/filings/public/filing/cdfa2999-8e35-4a11-99c0-42cc7fb36423/print/"
+},
+"cdfd0736-88f6-492e-bbd9-8949b705fa2c": {
+"ai": [],
+"amount": 10000.0,
+"bills": [],
+"client": "INTER GLOBAL LEGAL",
+"client_id": 73786,
+"period": "2026 Q4",
+"posted": "2026-12-18T12:55:54-05:00",
+"registrant": "LATAM DEVELOPMENT GROUP LLC",
+"registrant_id": 401110758,
+"self": false,
+"type": "4@Y",
+"url": "https://lda.gov/filings/public/filing/cdfd0736-88f6-492e-bbd9-8949b705fa2c/print/"
 },
 "cdfff5f4-6398-4ab8-8e38-723a2d7afb26": {
 "ai": [],
@@ -379906,6 +380610,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/d2f6626c-b3b6-4b0a-a272-a4a2f336e8a1/print/"
 },
+"d2f72ca9-2b07-49d6-950c-e9b881d05b4c": {
+"ai": [],
+"amount": 550000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "BLUE ORIGIN, LLC",
+"client_id": 199821,
+"period": "2026 Q1",
+"posted": "2026-04-20T18:08:44-04:00",
+"registrant": "BLUE ORIGIN, LLC",
+"registrant_id": 401103628,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/d2f72ca9-2b07-49d6-950c-e9b881d05b4c/print/"
+},
 "d2fba75c-8e7a-471a-8ffd-3f20c8c453d2": {
 "ai": [],
 "amount": null,
@@ -381508,6 +382228,20 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/d3c30fd5-d5b1-4bf2-9c1a-555e44f8e4a4/print/"
+},
+"d3c483be-f02f-4b92-a111-0b6aae14bdda": {
+"ai": [],
+"amount": 10000.0,
+"bills": [],
+"client": "INTER GLOBAL LEGAL",
+"client_id": 73786,
+"period": "2026 Q2",
+"posted": "2026-12-18T12:02:12-05:00",
+"registrant": "LATAM DEVELOPMENT GROUP LLC",
+"registrant_id": 401110758,
+"self": false,
+"type": "2A",
+"url": "https://lda.gov/filings/public/filing/d3c483be-f02f-4b92-a111-0b6aae14bdda/print/"
 },
 "d3c4b659-e309-4ef0-86b1-5bd27df89512": {
 "ai": [
@@ -383940,6 +384674,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/d5068071-9c39-4795-9a39-9221509ef5c7/print/"
 },
+"d5071f54-da87-4a0f-8527-1b1b7015ff4a": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "ASSOCIATION OF UNIVERSITIES FOR RESEARCH IN ASTRONOMY, INC.",
+"client_id": 55009,
+"period": "2026 Q3",
+"posted": "2026-10-14T15:17:41-04:00",
+"registrant": "ACTUM I, LLC",
+"registrant_id": 401106319,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/d5071f54-da87-4a0f-8527-1b1b7015ff4a/print/"
+},
 "d50e0e18-c859-4360-bd80-e75f47518a1c": {
 "ai": [],
 "amount": 150000.0,
@@ -384050,6 +384800,23 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/d51f05a5-66bd-4db8-a734-425ad68c7166/print/"
+},
+"d51f17bc-41dd-4ba9-86c4-887a1845a609": {
+"ai": [],
+"amount": 10000.0,
+"bills": [
+"us-119-hr-11270",
+"us-119-s-5653"
+],
+"client": "LOUP BASIN IRRIGATION DISTRICT",
+"client_id": 190878,
+"period": "2026 Q4",
+"posted": "2026-12-19T05:55:31-05:00",
+"registrant": "WATER STRATEGIES, LLC",
+"registrant_id": 400434103,
+"self": false,
+"type": "Q4",
+"url": "https://lda.gov/filings/public/filing/d51f17bc-41dd-4ba9-86c4-887a1845a609/print/"
 },
 "d52061db-e49f-4168-941c-fce44a6108ef": {
 "ai": [],
@@ -391318,7 +392085,8 @@
 "ai": [],
 "amount": 240000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-7273"
 ],
 "client": "AIR LINE PILOTS ASSOCIATION",
 "client_id": 100448,
@@ -405380,6 +406148,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/e015932b-367b-4519-b0b5-1b0fa1d56aae/print/"
 },
+"e0159e0a-ba7c-46c7-8e33-854cfac88c8e": {
+"ai": [],
+"amount": 800000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "AEROSPACE INDUSTRIES ASSOCIATION OF AMERICA INC",
+"client_id": 100394,
+"period": "2026 Q3",
+"posted": "2026-10-13T14:55:55-04:00",
+"registrant": "AEROSPACE INDUSTRIES ASSOCIATION OF AMERICA, INC.",
+"registrant_id": 328,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/e0159e0a-ba7c-46c7-8e33-854cfac88c8e/print/"
+},
 "e018905b-2150-453d-8cea-a43b2b0b44e2": {
 "ai": [],
 "amount": 50000.0,
@@ -406693,6 +407477,22 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/e0e91797-958b-4736-bd75-e8e2f97bb048/print/"
+},
+"e0ea7f2d-3bf7-413b-a8d2-eefb9e4cd21d": {
+"ai": [
+"Monitor issues relate to AI/SI, telecom, and spaceflight services and supporting infrastructure."
+],
+"amount": 50000.0,
+"bills": [],
+"client": "SPACEX",
+"client_id": 76085,
+"period": "2026 Q4",
+"posted": "2026-12-18T11:39:39-05:00",
+"registrant": "MEHLMAN CONSULTING, INC.",
+"registrant_id": 284950,
+"self": false,
+"type": "4T",
+"url": "https://lda.gov/filings/public/filing/e0ea7f2d-3bf7-413b-a8d2-eefb9e4cd21d/print/"
 },
 "e0eaf9c2-57ce-4167-99ef-4c0da09a412f": {
 "ai": [],
@@ -411097,6 +411897,22 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/e3b0b217-5f97-4065-99a8-acb0368157e1/print/"
+},
+"e3b22b8f-f1b2-4bdd-b4c1-cb5a03355cdd": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "SOUTHWEST RESEARCH INSTITUTE",
+"client_id": 55145,
+"period": "2026 Q1",
+"posted": "2026-04-20T11:04:06-04:00",
+"registrant": "ACTUM I, LLC",
+"registrant_id": 401106319,
+"self": false,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/e3b22b8f-f1b2-4bdd-b4c1-cb5a03355cdd/print/"
 },
 "e3b84529-38f9-4d0e-85f9-b4e14b32ad48": {
 "ai": [],
@@ -432666,6 +433482,22 @@
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/eeeb76a7-d363-4481-84a9-ca14cf8f6996/print/"
 },
+"eeebc8fd-2e1e-449a-853b-513241dfa64b": {
+"ai": [],
+"amount": 160000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "AEROVIRONMENT INC.",
+"client_id": 191038,
+"period": "2026 Q1",
+"posted": "2026-04-20T15:55:49-04:00",
+"registrant": "AEROVIRONMENT, INC.",
+"registrant_id": 400454169,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/eeebc8fd-2e1e-449a-853b-513241dfa64b/print/"
+},
 "eeef5013-86a5-46e5-a239-c472270147ad": {
 "ai": [],
 "amount": 90000.0,
@@ -441906,6 +442738,20 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/f407f1e2-3a97-44b6-bc43-1f7e05295bf0/print/"
 },
+"f40a15f7-a095-4cd5-ad9c-b0d0fe66dacf": {
+"ai": [],
+"amount": null,
+"bills": [],
+"client": "NOW START COMMUNITY FOUNDATION",
+"client_id": 71080,
+"period": "2026 Q1",
+"posted": "2026-12-18T01:32:59-05:00",
+"registrant": "DHI CONSULTING GROUP, LLC",
+"registrant_id": 401105573,
+"self": false,
+"type": "1AY",
+"url": "https://lda.gov/filings/public/filing/f40a15f7-a095-4cd5-ad9c-b0d0fe66dacf/print/"
+},
 "f40bf55e-1415-44a0-a71c-b811c9f1699f": {
 "ai": [
 "Copyright policy issues Government regulation of publications Artificial intelligence issues Copyright licensing issues Copyright issues related to peer reviewed journal articles Copyright registratio"
@@ -442835,6 +443681,20 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/f4871fb3-3adc-426a-8d96-df3a73108dbd/print/"
+},
+"f48ae793-9c11-4813-8dfc-76e4eaddb458": {
+"ai": [],
+"amount": null,
+"bills": [],
+"client": "NOW START COMMUNITY FOUNDATION",
+"client_id": 71080,
+"period": "2026 Q3",
+"posted": "2026-12-18T09:26:04-05:00",
+"registrant": "DHI CONSULTING GROUP, LLC",
+"registrant_id": 401105573,
+"self": false,
+"type": "3AY",
+"url": "https://lda.gov/filings/public/filing/f48ae793-9c11-4813-8dfc-76e4eaddb458/print/"
 },
 "f49304ba-b5f2-493f-a437-1f6c84fedb9d": {
 "ai": [],
@@ -448001,6 +448861,22 @@
 "self": false,
 "type": "4T",
 "url": "https://lda.gov/filings/public/filing/f7834701-265c-42a0-9df4-fc2af4b061f6/print/"
+},
+"f783744b-22a3-4d3c-bb0e-4c5c20c9173d": {
+"ai": [],
+"amount": 310000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "IMPULSE SPACE, INC.",
+"client_id": 69422,
+"period": "2026 Q3",
+"posted": "2026-10-20T16:23:05-04:00",
+"registrant": "IMPULSE SPACE, INC.",
+"registrant_id": 401109976,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/f783744b-22a3-4d3c-bb0e-4c5c20c9173d/print/"
 },
 "f7854405-8a3d-499d-8f85-a2237ca57147": {
 "ai": [],
@@ -457880,6 +458756,7 @@
 "amount": 2770000.0,
 "bills": [
 "us-119-hr-5079",
+"us-119-hr-7273",
 "us-119-hr-8800",
 "us-119-s-2983",
 "us-119-s-4784"
@@ -458243,6 +459120,22 @@
 "self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/fd6d8d71-b642-495a-9bff-e908152e3900/print/"
+},
+"fd6dc79b-8cf3-4dd6-b1dc-8bea9cfc6dcc": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-hr-7273"
+],
+"client": "SOUTHWEST RESEARCH INSTITUTE",
+"client_id": 55145,
+"period": "2026 Q2",
+"posted": "2026-07-17T12:16:02-04:00",
+"registrant": "ACTUM I, LLC",
+"registrant_id": 401106319,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/fd6dc79b-8cf3-4dd6-b1dc-8bea9cfc6dcc/print/"
 },
 "fd6de4da-1ff7-441f-85aa-6aff4d635e70": {
 "ai": [
@@ -463590,6 +464483,11 @@
 "us-119-s-5981",
 "us-119-s-5995",
 "us-119-s-5996",
-"us-119-s-6004"
+"us-119-s-6004",
+"us-119-hr-11563",
+"us-119-hr-11577",
+"us-119-hr-7273",
+"us-119-s-6035",
+"us-119-s-6062"
 ]
 }
