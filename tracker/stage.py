@@ -217,6 +217,8 @@ def legiscan_stage(bill: dict, today: date | None = None) -> StageResult:
     for h in r.history:
         if h["stage"] == "enacted" and signed and not partial:
             h["date"] = min(signed)[:10]
+    if bill.get("state") == "NY":
+        _ny_passed_both_on_floor_vote(r, hist)
     # A stage is never dated before the stage it follows (sources sometimes date an enrollment early).
     floor = ""
     for h in r.history:
@@ -243,6 +245,27 @@ def legiscan_stage(bill: dict, today: date | None = None) -> StageResult:
             r.reach("dead", last_date)
             r.flags.append("no governor action recorded within 90 days of the last action")
     return r
+
+
+_NY_PASSED = re.compile(r"^\s*passed (senate|assembly)\b", re.I)
+
+
+def _ny_passed_both_on_floor_vote(r: StageResult, hist: list[dict]) -> None:
+    """New York's record marks a bill enrolled on the day it is delivered to the governor, which can be months
+    after both chambers passed it (the governor calls bills in when ready to act). Date "passed both" from the
+    floor votes instead: the later of each chamber's last passage on or before that day. A bill recalled and
+    passed again counts from its final passage. Without a passage recorded in both chambers, nothing changes."""
+    step = next((h for h in r.history if h["stage"] == "passed_both"), None)
+    if not step or not step.get("date"):
+        return
+    last: dict[str, str] = {}
+    for h in hist:
+        on = (h.get("date") or "")[:10]
+        m = _NY_PASSED.search(h.get("action") or "")
+        if m and on and on <= step["date"]:
+            last[m.group(1).lower()] = on
+    if len(last) == 2:
+        step["date"] = max(last.values())
 
 
 _REFERRED = re.compile(r"\b(re-?)?referred to\b|\bassigned to\b.{0,60}\bcommittee\b", re.I)
