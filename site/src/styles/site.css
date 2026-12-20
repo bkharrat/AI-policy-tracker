@@ -448,6 +448,8 @@ details > summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; paddin
 .ledger time { font-size: 0.75rem; color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .ledger a { text-decoration: none; line-height: 1.4; }
 .ledger a:hover { text-decoration: underline; }
+/* Federal Register entries put type, agency and comment count in one line; let it wrap on phones. */
+.ledger .stage { white-space: normal; }
 .prose { max-width: 680px; }
 .prose h2 { margin: 36px 0 10px; font-size: 1.5rem; }
 .prose p { font-size: 1rem; line-height: 1.65; color: var(--ink-2); }

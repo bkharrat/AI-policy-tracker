@@ -7,7 +7,7 @@ import { geoPath } from "d3-geo";
 import { feature } from "topojson-client";
 import { presimplify, simplify, quantile } from "topojson-simplify";
 import us from "us-atlas/states-albers-10m.json";
-import { STATES, url, fmtNum, isLaw, bucket, stateBills, MAP_SUBJECTS, onSubject, broadRules } from "../lib/data";
+import { STATES, url, fmtNum, plural, isLaw, bucket, stateBills, MAP_SUBJECTS, onSubject, broadRules } from "../lib/data";
 interface Props { headingLevel?: "h2" | "h1"; id?: string }
 const { headingLevel = "h2", id = "where" } = Astro.props;
 const sb = stateBills();
@@ -81,8 +81,8 @@ const Heading = headingLevel;
       <svg viewBox="0 0 975 610" role="group" aria-label="Map of US states. Select a state for its bills.">
         <g class="shapes">
           {states.map((s: any) => (
-            <a href={url(`/states/${s.code.toLowerCase()}`)} aria-label={`${s.name}: ${OVERVIEW.classes.find((k) => k.key === OVERVIEW.of[s.code])!.label.toLowerCase()}, ${lawCount(s.code)} AI laws since 2025`}>
-              <title>{`${s.name}: ${fmtNum(lawCount(s.code))} AI laws since 2025`}</title>
+            <a href={url(`/states/${s.code.toLowerCase()}`)} aria-label={`${s.name}: ${OVERVIEW.classes.find((k) => k.key === OVERVIEW.of[s.code])!.label.replace(/^./, (c) => c.toLowerCase())}, ${plural(lawCount(s.code), "AI law")} since 2025`}>
+              <title>{`${s.name}: ${plural(lawCount(s.code), "AI law")} since 2025`}</title>
               <path d={s.d} style={fills(s.code)} />
             </a>
           ))}
