@@ -23706,7 +23706,7 @@
    "latest": "2026 Q1"
   },
   "CTIA THE WIRELESS ASSOCIATION": {
-   "name": "CTIA THE WIRELESS ASSOCIATION",
+   "name": "CTIA-THE WIRELESS ASSOCIATION",
    "names": [
     "CTIA - THE WIRELESS ASSOCIATION",
     "CTIA THE WIRELESS ASSOCIATION",
@@ -76706,7 +76706,7 @@
    },
    "total_by_year": {
     "2025": 200000,
-    "2026": 216000
+    "2026": 252000
    },
    "bills": [],
    "firms": [
@@ -86403,7 +86403,7 @@
  },
  "totals_complete": true,
  "spend_note": "Quarterly reports give one amount for all issues. An organization that lobbies in-house reports its own expenses, which include what it paid outside firms, so firms' fees from that organization are not added again. Amounts under $5,000 are reported as a range and counted as zero.",
- "retrieved_at": "2026-12-19T10:58:05Z",
+ "retrieved_at": "2026-12-20T11:05:39Z",
  "source": "Lobbying Disclosure Act LD-2 reports, https://lda.gov/api/v1/filings/",
  "disclaimer": "Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
  "amount_note": "reported for the whole filing, across all issues",
@@ -86432,7 +86432,7 @@
   "us-119-hr-10563": 2,
   "us-119-hr-10670": 1,
   "us-119-hr-10719": 1,
-  "us-119-hr-11270": 7,
+  "us-119-hr-11270": 24,
   "us-119-hr-1569": 14,
   "us-119-hr-1608": 7,
   "us-119-hr-1734": 18,
@@ -86755,7 +86755,7 @@
   "us-119-s-5576": 1,
   "us-119-s-5594": 1,
   "us-119-s-5604": 1,
-  "us-119-s-5653": 153,
+  "us-119-s-5653": 171,
   "us-119-s-644": 12,
   "us-119-s-703": 14
  },
@@ -88704,12 +88704,148 @@
   ],
   "us-119-hr-11270": [
    {
+    "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "cc7ceb76-9593-4dcf-aa80-c7c70b468c73",
+    "url": "https://lda.gov/filings/public/filing/cc7ceb76-9593-4dcf-aa80-c7c70b468c73/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "COLUMBIA BASIN PROJECT (FKA) WASHINGTON STATE WATER RESOURCES ASSOCIATION",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "cd1def3c-91c0-4862-b206-f3731e342702",
+    "url": "https://lda.gov/filings/public/filing/cd1def3c-91c0-4862-b206-f3731e342702/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "DESERT WATER AGENCY",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "93a8f5b2-f4f2-4f30-90cd-c9161c733ee2",
+    "url": "https://lda.gov/filings/public/filing/93a8f5b2-f4f2-4f30-90cd-c9161c733ee2/print/",
+    "amount": 30000.0
+   },
+   {
+    "client": "DIAMOND PLASTIC CORPORATION",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "73e985f5-ad4a-4abd-9584-6c176b1381c4",
+    "url": "https://lda.gov/filings/public/filing/73e985f5-ad4a-4abd-9584-6c176b1381c4/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "ELEPHANT BUTTE IRRIGATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "12d6b438-2dbf-4f04-a837-9e342243c708",
+    "url": "https://lda.gov/filings/public/filing/12d6b438-2dbf-4f04-a837-9e342243c708/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "FREEPORT-MCMORAN INC.",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "bcf35d29-b973-46f5-8dd8-cc1ac0f5a654",
+    "url": "https://lda.gov/filings/public/filing/bcf35d29-b973-46f5-8dd8-cc1ac0f5a654/print/",
+    "amount": 40000.0
+   },
+   {
+    "client": "GERING-FORT LARAMIE IRRIGATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "699b1524-2482-405c-a9b5-260ba26bddcb",
+    "url": "https://lda.gov/filings/public/filing/699b1524-2482-405c-a9b5-260ba26bddcb/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "GOSHEN IRRIGATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "0535fac8-a39c-4f58-983c-7afe18e4712d",
+    "url": "https://lda.gov/filings/public/filing/0535fac8-a39c-4f58-983c-7afe18e4712d/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "HOBAS PIPE, USA, INC.",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "d5965452-7500-4d3d-a2c2-a2a750cfb484",
+    "url": "https://lda.gov/filings/public/filing/d5965452-7500-4d3d-a2c2-a2a750cfb484/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "KANSAS AQUEDUCT COALITION, INC.",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "67881cbf-ee91-4ce7-afe9-373038697444",
+    "url": "https://lda.gov/filings/public/filing/67881cbf-ee91-4ce7-afe9-373038697444/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "KENNEWICK IRRIGATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "3ddaf25b-f608-45db-9a94-6452eb444d4b",
+    "url": "https://lda.gov/filings/public/filing/3ddaf25b-f608-45db-9a94-6452eb444d4b/print/",
+    "amount": 30000.0
+   },
+   {
     "client": "LOUP BASIN IRRIGATION DISTRICT",
     "registrant": "WATER STRATEGIES, LLC",
     "period": "2026 Q4",
     "filing_uuid": "d51f17bc-41dd-4ba9-86c4-887a1845a609",
     "url": "https://lda.gov/filings/public/filing/d51f17bc-41dd-4ba9-86c4-887a1845a609/print/",
     "amount": 10000.0
+   },
+   {
+    "client": "LOWER LOUP NATURAL RESOURCES DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "605ea74c-90ec-4319-8dd7-6bdaa6ec083b",
+    "url": "https://lda.gov/filings/public/filing/605ea74c-90ec-4319-8dd7-6bdaa6ec083b/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "MIDDLE RIO GRANDE CONSERVANCY DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "959a61a6-fd5c-44ea-9208-afca540d330c",
+    "url": "https://lda.gov/filings/public/filing/959a61a6-fd5c-44ea-9208-afca540d330c/print/",
+    "amount": 30000.0
+   },
+   {
+    "client": "REPUBLICAN RIVER BASIN COALITION",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "d0485890-715c-4608-a28a-55492345d8f5",
+    "url": "https://lda.gov/filings/public/filing/d0485890-715c-4608-a28a-55492345d8f5/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "SENTINEL FERTIGATION",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "ce45aa60-14e7-4cb0-bc67-22a8024f90da",
+    "url": "https://lda.gov/filings/public/filing/ce45aa60-14e7-4cb0-bc67-22a8024f90da/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "TWIN LOUPS RECLAMATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "0bae2e44-0ebc-4d6f-bb05-0e0f82f3f960",
+    "url": "https://lda.gov/filings/public/filing/0bae2e44-0ebc-4d6f-bb05-0e0f82f3f960/print/",
+    "amount": 30000.0
+   },
+   {
+    "client": "WATER PROFESSIONALS INTERNATIONAL",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "71082c83-9826-446e-82d2-59cbd6ad4f36",
+    "url": "https://lda.gov/filings/public/filing/71082c83-9826-446e-82d2-59cbd6ad4f36/print/",
+    "amount": 30000.0
    },
    {
     "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
@@ -149974,12 +150110,108 @@
   ],
   "us-119-s-5653": [
    {
+    "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "cc7ceb76-9593-4dcf-aa80-c7c70b468c73",
+    "url": "https://lda.gov/filings/public/filing/cc7ceb76-9593-4dcf-aa80-c7c70b468c73/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "CITY OF NEWPORT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "6afa6c7b-8f74-4c36-80bc-e0a9b52b7c3d",
+    "url": "https://lda.gov/filings/public/filing/6afa6c7b-8f74-4c36-80bc-e0a9b52b7c3d/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "COLUMBIA BASIN PROJECT (FKA) WASHINGTON STATE WATER RESOURCES ASSOCIATION",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "cd1def3c-91c0-4862-b206-f3731e342702",
+    "url": "https://lda.gov/filings/public/filing/cd1def3c-91c0-4862-b206-f3731e342702/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "DESERT WATER AGENCY",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "93a8f5b2-f4f2-4f30-90cd-c9161c733ee2",
+    "url": "https://lda.gov/filings/public/filing/93a8f5b2-f4f2-4f30-90cd-c9161c733ee2/print/",
+    "amount": 30000.0
+   },
+   {
+    "client": "DIAMOND PLASTIC CORPORATION",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "73e985f5-ad4a-4abd-9584-6c176b1381c4",
+    "url": "https://lda.gov/filings/public/filing/73e985f5-ad4a-4abd-9584-6c176b1381c4/print/",
+    "amount": 20000.0
+   },
+   {
     "client": "DNV USA, INC.",
     "registrant": "DNV USA INC.",
     "period": "2026 Q4",
     "filing_uuid": "49868b8d-2716-4113-8a1a-a9ea8d683d25",
     "url": "https://lda.gov/filings/public/filing/49868b8d-2716-4113-8a1a-a9ea8d683d25/print/",
     "amount": 40000.0
+   },
+   {
+    "client": "ELEPHANT BUTTE IRRIGATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "12d6b438-2dbf-4f04-a837-9e342243c708",
+    "url": "https://lda.gov/filings/public/filing/12d6b438-2dbf-4f04-a837-9e342243c708/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "FREEPORT-MCMORAN INC.",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "bcf35d29-b973-46f5-8dd8-cc1ac0f5a654",
+    "url": "https://lda.gov/filings/public/filing/bcf35d29-b973-46f5-8dd8-cc1ac0f5a654/print/",
+    "amount": 40000.0
+   },
+   {
+    "client": "GERING-FORT LARAMIE IRRIGATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "699b1524-2482-405c-a9b5-260ba26bddcb",
+    "url": "https://lda.gov/filings/public/filing/699b1524-2482-405c-a9b5-260ba26bddcb/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "GOSHEN IRRIGATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "0535fac8-a39c-4f58-983c-7afe18e4712d",
+    "url": "https://lda.gov/filings/public/filing/0535fac8-a39c-4f58-983c-7afe18e4712d/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "HOBAS PIPE, USA, INC.",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "d5965452-7500-4d3d-a2c2-a2a750cfb484",
+    "url": "https://lda.gov/filings/public/filing/d5965452-7500-4d3d-a2c2-a2a750cfb484/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "KANSAS AQUEDUCT COALITION, INC.",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "67881cbf-ee91-4ce7-afe9-373038697444",
+    "url": "https://lda.gov/filings/public/filing/67881cbf-ee91-4ce7-afe9-373038697444/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "KENNEWICK IRRIGATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "3ddaf25b-f608-45db-9a94-6452eb444d4b",
+    "url": "https://lda.gov/filings/public/filing/3ddaf25b-f608-45db-9a94-6452eb444d4b/print/",
+    "amount": 30000.0
    },
    {
     "client": "LOUP BASIN IRRIGATION DISTRICT",
@@ -149990,12 +150222,60 @@
     "amount": 10000.0
    },
    {
+    "client": "LOWER LOUP NATURAL RESOURCES DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "605ea74c-90ec-4319-8dd7-6bdaa6ec083b",
+    "url": "https://lda.gov/filings/public/filing/605ea74c-90ec-4319-8dd7-6bdaa6ec083b/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "MIDDLE RIO GRANDE CONSERVANCY DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "959a61a6-fd5c-44ea-9208-afca540d330c",
+    "url": "https://lda.gov/filings/public/filing/959a61a6-fd5c-44ea-9208-afca540d330c/print/",
+    "amount": 30000.0
+   },
+   {
+    "client": "REPUBLICAN RIVER BASIN COALITION",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "d0485890-715c-4608-a28a-55492345d8f5",
+    "url": "https://lda.gov/filings/public/filing/d0485890-715c-4608-a28a-55492345d8f5/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "SENTINEL FERTIGATION",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "ce45aa60-14e7-4cb0-bc67-22a8024f90da",
+    "url": "https://lda.gov/filings/public/filing/ce45aa60-14e7-4cb0-bc67-22a8024f90da/print/",
+    "amount": 10000.0
+   },
+   {
     "client": "TECO ENERGY",
     "registrant": "FTI GOVERNMENT AFFAIRS",
     "period": "2026 Q4",
     "filing_uuid": "dc55022b-0842-403d-9d0c-ec08cd7670e9",
     "url": "https://lda.gov/filings/public/filing/dc55022b-0842-403d-9d0c-ec08cd7670e9/print/",
     "amount": 40000.0
+   },
+   {
+    "client": "TWIN LOUPS RECLAMATION DISTRICT",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "0bae2e44-0ebc-4d6f-bb05-0e0f82f3f960",
+    "url": "https://lda.gov/filings/public/filing/0bae2e44-0ebc-4d6f-bb05-0e0f82f3f960/print/",
+    "amount": 30000.0
+   },
+   {
+    "client": "WATER PROFESSIONALS INTERNATIONAL",
+    "registrant": "WATER STRATEGIES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "71082c83-9826-446e-82d2-59cbd6ad4f36",
+    "url": "https://lda.gov/filings/public/filing/71082c83-9826-446e-82d2-59cbd6ad4f36/print/",
+    "amount": 30000.0
    },
    {
     "client": "ADVANCED ENERGY UNITED",
@@ -151027,150 +151307,6 @@
     "period": "2026 Q3",
     "filing_uuid": "ca6bcd2d-b46f-48a2-9777-ac5a9f8f3be9",
     "url": "https://lda.gov/filings/public/filing/ca6bcd2d-b46f-48a2-9777-ac5a9f8f3be9/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "THE WILLIAMS COMPANIES, INC.",
-    "registrant": "CASSIDY & ASSOCIATES, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "6f316b8a-ffce-4632-9507-5fa91be18e63",
-    "url": "https://lda.gov/filings/public/filing/6f316b8a-ffce-4632-9507-5fa91be18e63/print/",
-    "amount": 40000.0
-   },
-   {
-    "client": "TRINITY PUBLIC UTILITIES DISTRICT",
-    "registrant": "SUSAN STOHR",
-    "period": "2026 Q3",
-    "filing_uuid": "b8b18fed-5f9f-4471-9ec0-e64e838a7bc6",
-    "url": "https://lda.gov/filings/public/filing/b8b18fed-5f9f-4471-9ec0-e64e838a7bc6/print/",
-    "amount": 15000.0
-   },
-   {
-    "client": "TRUCKEE MEADOWS WATER AUTHORITY",
-    "registrant": "MARCUS G. FAUST, PC",
-    "period": "2026 Q3",
-    "filing_uuid": "6ad2945b-478f-483a-892b-e30303ab582a",
-    "url": "https://lda.gov/filings/public/filing/6ad2945b-478f-483a-892b-e30303ab582a/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "TRUCKEE RIVER FLOOD PROJECT",
-    "registrant": "MARCUS G. FAUST, PC",
-    "period": "2026 Q3",
-    "filing_uuid": "9667c458-c9b5-4f62-95d7-7201a5fa0742",
-    "url": "https://lda.gov/filings/public/filing/9667c458-c9b5-4f62-95d7-7201a5fa0742/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "TSMC ARIZONA",
-    "registrant": "SIGHTLINE ADVOCACY, LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "d35624a5-313f-474c-9142-ca9973a86275",
-    "url": "https://lda.gov/filings/public/filing/d35624a5-313f-474c-9142-ca9973a86275/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "UNITED ASSN OF JOURNEYMEN & APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY",
-    "registrant": "UNITED ASSN OF JOURNEYMEN & APPRENTICES OF THE PLUMBING & PIPEFITTING INDUSTRY",
-    "period": "2026 Q3",
-    "filing_uuid": "d7bc889a-4780-4dfa-93a6-c83a64551799",
-    "url": "https://lda.gov/filings/public/filing/d7bc889a-4780-4dfa-93a6-c83a64551799/print/",
-    "amount": 220000.0
-   },
-   {
-    "client": "UNITED STATES TELECOM ASSN",
-    "registrant": "UNITED STATES TELECOM ASSN",
-    "period": "2026 Q3",
-    "filing_uuid": "b2d41fc3-f2b3-4d10-8062-d2516bb8b3cf",
-    "url": "https://lda.gov/filings/public/filing/b2d41fc3-f2b3-4d10-8062-d2516bb8b3cf/print/",
-    "amount": 610000.0
-   },
-   {
-    "client": "VERIZON COMMUNICATIONS INC AND ITS SUBSIDIARIES",
-    "registrant": "MERCURY STRATEGIES, LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "e9d83447-02b3-4081-bb29-ce85edb6629d",
-    "url": "https://lda.gov/filings/public/filing/e9d83447-02b3-4081-bb29-ce85edb6629d/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "VERIZON COMMUNICATIONS INC AND VARIOUS SUBSIDIARIES",
-    "registrant": "VERIZON COMMUNICATIONS INC. AND VARIOUS SUBSIDIARIES",
-    "period": "2026 Q3",
-    "filing_uuid": "e53ba9d1-33c2-46f4-a0dd-bc8af036ae57",
-    "url": "https://lda.gov/filings/public/filing/e53ba9d1-33c2-46f4-a0dd-bc8af036ae57/print/",
-    "amount": 2820000.0
-   },
-   {
-    "client": "WASHINGTON COUNTY",
-    "registrant": "MARCUS G. FAUST, PC",
-    "period": "2026 Q3",
-    "filing_uuid": "17e8cf9c-7b96-4b7a-bee5-7e90c21ae62c",
-    "url": "https://lda.gov/filings/public/filing/17e8cf9c-7b96-4b7a-bee5-7e90c21ae62c/print/",
-    "amount": 10000.0
-   },
-   {
-    "client": "WATER AND SEWER DISTRIBUTORS OF AMERICA",
-    "registrant": "VAN SCOYOC ASSOCIATES",
-    "period": "2026 Q3",
-    "filing_uuid": "89eafb2b-2002-47b1-b7d8-dc1ebdadb42a",
-    "url": "https://lda.gov/filings/public/filing/89eafb2b-2002-47b1-b7d8-dc1ebdadb42a/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "WATERWAYS COUNCIL INC",
-    "registrant": "WATERWAYS COUNCIL, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "6578d8db-9cc5-4fae-b8e0-3b02f1f49bfd",
-    "url": "https://lda.gov/filings/public/filing/6578d8db-9cc5-4fae-b8e0-3b02f1f49bfd/print/",
-    "amount": 244604.0
-   },
-   {
-    "client": "WEBER BASIN WATER CONSERVANCY DISTRICT",
-    "registrant": "MARCUS G. FAUST, PC",
-    "period": "2026 Q3",
-    "filing_uuid": "8eedfad1-c409-431a-894f-e62e90d5e913",
-    "url": "https://lda.gov/filings/public/filing/8eedfad1-c409-431a-894f-e62e90d5e913/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "WOODSIDE ENERGY GROUP LTD",
-    "registrant": "WOODSIDE ENERGY GROUP LTD",
-    "period": "2026 Q3",
-    "filing_uuid": "10827f36-ca0d-4449-b7ae-45f63d27a6f4",
-    "url": "https://lda.gov/filings/public/filing/10827f36-ca0d-4449-b7ae-45f63d27a6f4/print/",
-    "amount": 440000.0
-   },
-   {
-    "client": "XCEL ENERGY INC",
-    "registrant": "XCEL ENERGY, INC",
-    "period": "2026 Q3",
-    "filing_uuid": "7b489763-2ce9-46e3-bf28-d56bdbd8bc42",
-    "url": "https://lda.gov/filings/public/filing/7b489763-2ce9-46e3-bf28-d56bdbd8bc42/print/",
-    "amount": 300000.0
-   },
-   {
-    "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
-    "registrant": "WATER STRATEGIES, LLC",
-    "period": "2026 Q1",
-    "filing_uuid": "d1821033-ea4b-477f-a148-ef0fce911e63",
-    "url": "https://lda.gov/filings/public/filing/d1821033-ea4b-477f-a148-ef0fce911e63/print/",
-    "amount": 10000.0
-   },
-   {
-    "client": "DESERT WATER AGENCY",
-    "registrant": "WATER STRATEGIES, LLC",
-    "period": "2026 Q1",
-    "filing_uuid": "57f0a67e-c1ef-4ad5-a1d7-f014b28b0098",
-    "url": "https://lda.gov/filings/public/filing/57f0a67e-c1ef-4ad5-a1d7-f014b28b0098/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "DIAMOND PLASTIC CORPORATION",
-    "registrant": "WATER STRATEGIES, LLC",
-    "period": "2026 Q1",
-    "filing_uuid": "7533edc3-f764-4f4b-b0b2-e191043d3da3",
-    "url": "https://lda.gov/filings/public/filing/7533edc3-f764-4f4b-b0b2-e191043d3da3/print/",
     "amount": 20000.0
    }
   ],
@@ -262940,8 +263076,9 @@
    ]
   },
   "CENTRAL PLATTE NATURAL RESOURCES DISTRICT": {
-   "filings": 1,
+   "filings": 2,
    "periods": [
+    "2026 Q4",
     "2026 Q1"
    ],
    "bills": [
@@ -264917,13 +265054,15 @@
    ]
   },
   "CITY OF NEWPORT": {
-   "filings": 2,
+   "filings": 3,
    "periods": [
+    "2026 Q4",
     "2025 Q3",
     "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1"
+    "us-119-hr-1",
+    "us-119-s-5653"
    ]
   },
   "CITY OF NEWPORT BEACH": {
@@ -266449,6 +266588,16 @@
    ],
    "bills": [
     "us-119-hr-1"
+   ]
+  },
+  "COLUMBIA BASIN PROJECT (FKA) WASHINGTON STATE WATER RESOURCES ASSOCIATION": {
+   "filings": 1,
+   "periods": [
+    "2026 Q4"
+   ],
+   "bills": [
+    "us-119-hr-11270",
+    "us-119-s-5653"
    ]
   },
   "COLUMBIA SOUTHERN UNIVERSITY": {
@@ -270324,8 +270473,9 @@
    ]
   },
   "DESERT WATER AGENCY": {
-   "filings": 3,
+   "filings": 4,
    "periods": [
+    "2026 Q4",
     "2026 Q1",
     "2025 Q3",
     "2025 Q2"
@@ -270471,8 +270621,9 @@
    ]
   },
   "DIAMOND PLASTIC CORPORATION": {
-   "filings": 1,
+   "filings": 2,
    "periods": [
+    "2026 Q4",
     "2026 Q1"
    ],
    "bills": [
@@ -272365,8 +272516,9 @@
    ]
   },
   "ELEPHANT BUTTE IRRIGATION DISTRICT": {
-   "filings": 1,
+   "filings": 2,
    "periods": [
+    "2026 Q4",
     "2026 Q1"
    ],
    "bills": [
@@ -275671,13 +275823,16 @@
    ]
   },
   "FREEPORT-MCMORAN INC.": {
-   "filings": 2,
+   "filings": 3,
    "periods": [
+    "2026 Q4",
     "2025 Q3",
     "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1"
+    "us-119-hr-1",
+    "us-119-hr-11270",
+    "us-119-s-5653"
    ]
   },
   "FRESENIUS KABI USA LLC": {
@@ -276741,6 +276896,16 @@
     "us-119-hr-1"
    ]
   },
+  "GERING-FORT LARAMIE IRRIGATION DISTRICT": {
+   "filings": 1,
+   "periods": [
+    "2026 Q4"
+   ],
+   "bills": [
+    "us-119-hr-11270",
+    "us-119-s-5653"
+   ]
+  },
   "GERONIMO POWER (FORMERLY KNOWN AS NATIONAL GRID RENEWABLES DEVELOPMENT, LLC)": {
    "filings": 4,
    "periods": [
@@ -277405,6 +277570,16 @@
     "us-119-hr-3838",
     "us-119-s-1071",
     "us-119-s-2296"
+   ]
+  },
+  "GOSHEN IRRIGATION DISTRICT": {
+   "filings": 1,
+   "periods": [
+    "2026 Q4"
+   ],
+   "bills": [
+    "us-119-hr-11270",
+    "us-119-s-5653"
    ]
   },
   "GOTENNA": {
@@ -279680,13 +279855,16 @@
    ]
   },
   "HOBAS PIPE, USA, INC.": {
-   "filings": 2,
+   "filings": 3,
    "periods": [
+    "2026 Q4",
     "2025 Q3",
     "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1"
+    "us-119-hr-1",
+    "us-119-hr-11270",
+    "us-119-s-5653"
    ]
   },
   "HOGAN LOVELLS CADWALADER ON BEHALF OF SKL ROBOTICS USA, INC.": {
@@ -283859,6 +284037,16 @@
     "us-119-s-4784"
    ]
   },
+  "KANSAS AQUEDUCT COALITION, INC.": {
+   "filings": 1,
+   "periods": [
+    "2026 Q4"
+   ],
+   "bills": [
+    "us-119-hr-11270",
+    "us-119-s-5653"
+   ]
+  },
   "KANSAS CITY KANSAS COMMUNITY COLLEGE": {
    "filings": 2,
    "periods": [
@@ -284048,13 +284236,16 @@
    ]
   },
   "KENNEWICK IRRIGATION DISTRICT": {
-   "filings": 2,
+   "filings": 3,
    "periods": [
+    "2026 Q4",
     "2025 Q3",
     "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1"
+    "us-119-hr-1",
+    "us-119-hr-11270",
+    "us-119-s-5653"
    ]
   },
   "KENTUCKY FARM BUREAU FEDERATION": {
@@ -285860,6 +286051,16 @@
    ],
    "bills": [
     "us-119-hr-1"
+   ]
+  },
+  "LOWER LOUP NATURAL RESOURCES DISTRICT": {
+   "filings": 1,
+   "periods": [
+    "2026 Q4"
+   ],
+   "bills": [
+    "us-119-hr-11270",
+    "us-119-s-5653"
    ]
   },
   "LPL FINANCIAL LLC": {
@@ -287944,6 +288145,16 @@
    "bills": [
     "us-119-hr-8800",
     "us-119-s-4784"
+   ]
+  },
+  "MIDDLE RIO GRANDE CONSERVANCY DISTRICT": {
+   "filings": 1,
+   "periods": [
+    "2026 Q4"
+   ],
+   "bills": [
+    "us-119-hr-11270",
+    "us-119-s-5653"
    ]
   },
   "MIDDLE STATES COMMISSION ON HIGHER EDUCATION": {
@@ -301049,8 +301260,9 @@
    ]
   },
   "REPUBLICAN RIVER BASIN COALITION": {
-   "filings": 1,
+   "filings": 2,
    "periods": [
+    "2026 Q4",
     "2026 Q1"
    ],
    "bills": [
@@ -303505,6 +303717,16 @@
    "bills": [
     "us-119-hr-1",
     "us-119-hr-5166"
+   ]
+  },
+  "SENTINEL FERTIGATION": {
+   "filings": 1,
+   "periods": [
+    "2026 Q4"
+   ],
+   "bills": [
+    "us-119-hr-11270",
+    "us-119-s-5653"
    ]
   },
   "SENTINELONE, INC.": {
@@ -312402,6 +312624,16 @@
    ],
    "bills": []
   },
+  "TWIN LOUPS RECLAMATION DISTRICT": {
+   "filings": 1,
+   "periods": [
+    "2026 Q4"
+   ],
+   "bills": [
+    "us-119-hr-11270",
+    "us-119-s-5653"
+   ]
+  },
   "TWINLOGIC STRATEGIES ON BEHALF OF SCIENCE APPLICATIONS INTERNATIONAL CORPORATION": {
    "filings": 7,
    "periods": [
@@ -316266,13 +316498,16 @@
    ]
   },
   "WATER PROFESSIONALS INTERNATIONAL": {
-   "filings": 2,
+   "filings": 3,
    "periods": [
+    "2026 Q4",
     "2025 Q3",
     "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1"
+    "us-119-hr-1",
+    "us-119-hr-11270",
+    "us-119-s-5653"
    ]
   },
   "WATER QUALITY ASSOCIATION": {
