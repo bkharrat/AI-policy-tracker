@@ -11,14 +11,14 @@
    "max_page": 17
   },
   "2": {
-   "next_page": 848,
-   "done": false,
+   "next_page": 867,
+   "done": true,
    "max_page": 866
   }
  },
- "backfill_done": false,
- "last_sync": null,
+ "backfill_done": true,
+ "last_sync": "2026-12-09T08:05:25",
  "incremental": null,
- "sessions_synced": "2026-12-19",
+ "sessions_synced": "2026-12-20",
  "backfill_started": "2026-12-09T08:05:25"
 }

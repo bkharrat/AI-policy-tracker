@@ -58,17 +58,119 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 1,
+  "days_since_action": 2,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 7,
-  "momentum": 0.598
+  "lobbying_filings": 24,
+  "momentum": 0.597
  },
  "lobbying": [
+  {
+   "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/cc7ceb76-9593-4dcf-aa80-c7c70b468c73/print/"
+  },
+  {
+   "client": "COLUMBIA BASIN PROJECT (FKA) WASHINGTON STATE WATER RESOURCES ASSOCIATION",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/cd1def3c-91c0-4862-b206-f3731e342702/print/"
+  },
+  {
+   "client": "DESERT WATER AGENCY",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/93a8f5b2-f4f2-4f30-90cd-c9161c733ee2/print/"
+  },
+  {
+   "client": "DIAMOND PLASTIC CORPORATION",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/73e985f5-ad4a-4abd-9584-6c176b1381c4/print/"
+  },
+  {
+   "client": "ELEPHANT BUTTE IRRIGATION DISTRICT",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/12d6b438-2dbf-4f04-a837-9e342243c708/print/"
+  },
+  {
+   "client": "FREEPORT-MCMORAN INC.",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/bcf35d29-b973-46f5-8dd8-cc1ac0f5a654/print/"
+  },
+  {
+   "client": "GERING-FORT LARAMIE IRRIGATION DISTRICT",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/699b1524-2482-405c-a9b5-260ba26bddcb/print/"
+  },
+  {
+   "client": "GOSHEN IRRIGATION DISTRICT",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/0535fac8-a39c-4f58-983c-7afe18e4712d/print/"
+  },
+  {
+   "client": "HOBAS PIPE, USA, INC.",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/d5965452-7500-4d3d-a2c2-a2a750cfb484/print/"
+  },
+  {
+   "client": "KANSAS AQUEDUCT COALITION, INC.",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/67881cbf-ee91-4ce7-afe9-373038697444/print/"
+  },
+  {
+   "client": "KENNEWICK IRRIGATION DISTRICT",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/3ddaf25b-f608-45db-9a94-6452eb444d4b/print/"
+  },
   {
    "client": "LOUP BASIN IRRIGATION DISTRICT",
    "registrant": "WATER STRATEGIES, LLC",
    "period": "2026 Q4",
    "url": "https://lda.gov/filings/public/filing/d51f17bc-41dd-4ba9-86c4-887a1845a609/print/"
+  },
+  {
+   "client": "LOWER LOUP NATURAL RESOURCES DISTRICT",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/605ea74c-90ec-4319-8dd7-6bdaa6ec083b/print/"
+  },
+  {
+   "client": "MIDDLE RIO GRANDE CONSERVANCY DISTRICT",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/959a61a6-fd5c-44ea-9208-afca540d330c/print/"
+  },
+  {
+   "client": "REPUBLICAN RIVER BASIN COALITION",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/d0485890-715c-4608-a28a-55492345d8f5/print/"
+  },
+  {
+   "client": "SENTINEL FERTIGATION",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/ce45aa60-14e7-4cb0-bc67-22a8024f90da/print/"
+  },
+  {
+   "client": "TWIN LOUPS RECLAMATION DISTRICT",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/0bae2e44-0ebc-4d6f-bb05-0e0f82f3f960/print/"
+  },
+  {
+   "client": "WATER PROFESSIONALS INTERNATIONAL",
+   "registrant": "WATER STRATEGIES, LLC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/71082c83-9826-446e-82d2-59cbd6ad4f36/print/"
   },
   {
    "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
@@ -118,8 +220,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
-   "retrieved_at": "2026-12-19T14:39:31Z"
+   "retrieved_at": "2026-12-20T14:44:36Z"
   }
  ],
- "updated_at": "2026-12-19T14:39:31Z"
+ "updated_at": "2026-12-20T14:44:36Z"
 }
