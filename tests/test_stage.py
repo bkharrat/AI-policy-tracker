@@ -204,3 +204,36 @@ def test_senate_referral_and_original_measures_count_as_in_committee():
     held = [{"actionDate": "2026-07-13", "text": "Introduced in Senate"},
             {"actionDate": "2026-07-14", "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 452."}]
     assert federal_stage(held, date(2027, 1, 3), date(2026, 12, 10)).stage == "introduced"
+
+
+def _passed_both(r):
+    return next(h["date"] for h in r.history if h["stage"] == "passed_both")
+
+
+def test_new_york_passed_both_is_dated_from_the_floor_votes_not_delivery_to_the_governor():
+    # The RAISE Act (S 6953-B): both chambers passed it June 12, 2025; it reached the governor Dec. 9.
+    acts = [("2025-03-27", "REFERRED TO INTERNET AND TECHNOLOGY"), ("2025-06-12", "PASSED SENATE"),
+            ("2025-06-12", "DELIVERED TO ASSEMBLY"), ("2025-06-12", "SUBSTITUTED FOR A6453B"),
+            ("2025-06-12", "PASSED ASSEMBLY"), ("2025-06-12", "RETURNED TO SENATE"),
+            ("2025-12-09", "DELIVERED TO GOVERNOR"), ("2025-12-19", "APPROVAL MEMO.76"),
+            ("2025-12-19", "SIGNED CHAP.699")]
+    prog = [("2025-03-27", 1), ("2025-03-27", 9), ("2025-06-12", 2), ("2025-12-09", 3), ("2025-12-19", 8)]
+    r = legiscan_stage(_ls("NY", acts, prog), date(2026, 12, 20))
+    assert r.stage == "enacted" and _passed_both(r) == "2025-06-12"
+    assert next(h["date"] for h in r.history if h["stage"] == "enacted") == "2025-12-19"
+    # Another state's enrollment date is left as its record has it.
+    assert _passed_both(legiscan_stage(_ls("CA", acts, prog), date(2026, 12, 20))) == "2025-12-09"
+
+
+def test_new_york_bill_passed_again_counts_from_its_last_passage():
+    acts = [("2025-06-02", "PASSED SENATE"), ("2025-06-05", "RECALLED FROM ASSEMBLY"),
+            ("2025-06-05", "AMENDED ON THIRD READING 1234A"), ("2025-06-09", "PASSED SENATE"),
+            ("2025-06-16", "PASSED ASSEMBLY"), ("2025-11-21", "DELIVERED TO GOVERNOR")]
+    r = legiscan_stage(_ls("NY", acts, [("2025-06-02", 2), ("2025-11-21", 3)]), date(2025, 11, 30))
+    assert r.stage == "passed_both" and _passed_both(r) == "2025-06-16"
+
+
+def test_new_york_without_both_passages_keeps_the_record_date():
+    acts = [("2025-06-12", "PASSED SENATE"), ("2025-12-09", "DELIVERED TO GOVERNOR")]
+    r = legiscan_stage(_ls("NY", acts, [("2025-06-12", 2), ("2025-12-09", 3)]), date(2025, 12, 10))
+    assert _passed_both(r) == "2025-12-09"
