@@ -95,176 +95,325 @@ export function filterChoices(p: Payload, f: Filters, names: { states: Record<st
 /* ---------------- The map model ---------------- */
 
 export type Node = { key: string; href: string; label: string; note: string; side: "L" | "R" | "B" | "A"; w: number; color: string; dot: string; square: boolean };
-export type Placed = Node & { x: number; y: number; bw: number; bh: number; fs: number; lines: string[] };
+/** A node with its place (center x, y in pixels) and its size, worked out from the font's real letter widths. */
+export type Placed = Node & { x: number; y: number; bw: number; bh: number; fs: number; lines: string[]; cut: boolean };
 export type Model = {
-  W: number; H: number; cx: number; cy: number;
-  legend: { l: string; r: string; m: string };
+  /** Width and height in CSS pixels; Hm is the height of the part around the center, above any bottom row. */
+  W: number; H: number; Hm: number; cx: number; cy: number;
+  center: { w: number; h: number; fs: number; lines: string[] };
+  legend: { l: string; r: string; m: string; plain: boolean };
   nodes: Placed[];
   rings: { rx: number; ry: number; label: string }[];
-  bottomLabel: string;
+  bottomLabel: string; bottomY: number;
   empty: string;
   shown: string;
+  /** What a screen reader hears after a filter change, and the map's name for assistive technology. */
+  live: string;
+  label: string;
 };
 
 const BLUE = "#1f4fa3", BRICK = "#9b3324", INK = "#2b2b2b", GRAY = "#6b655c";
 const orgHref = (p: Payload, o: number) => `${p.base}/lobbying/${p.orgs[o][1]}/`;
 const firmHref = (p: Payload, slug: string) => `${p.base}/lobbying/firms/${slug}/`;
 const billHref = (p: Payload, b: number) => `${p.base}/bills/${p.bills[b][0]}/`;
+const fmtN = (n: number) => n.toLocaleString("en-US");
+/** AP style: a name that ends in s takes only an apostrophe. */
+const poss = (s: string) => (/s$/i.test(s) ? `${s}'` : `${s}'s`);
 
-export function buildModel(p: Payload, f: Filters): Model {
-  const W = 1180, H = 640;
+/* Advance widths per 100px of font size for characters 32 to 126, measured in Chrome: IBM Plex Sans semibold
+   (the names; a little wider than the regular weight of the notes, so boxes err on the roomy side) and
+   Libre Caslon Display (the center name). They let the layout keep names apart before the browser draws them. */
+const SANS = [24,31,47,66,60,96,71,26,34,34,56,60,30,40,30,28,60,60,60,60,60,60,60,60,60,60,32,32,60,60,60,49,90,68,66,63,69,60,58,71,72,42,54,68,52,82,72,71,64,71,66,60,60,69,64,95,66,63,60,33,44,33,60,56,60,56,60,51,60,56,35,55,59,28,28,56,29,89,59,56,60,60,39,49,37,59,52,82,54,52,50,36,38,36,60];
+const DISP = [24,24,26,60,52,58,83,17,25,25,41,45,23,36,23,30,62,34,51,52,51,50,51,43,52,51,23,25,42,48,42,36,75,66,62,68,70,61,55,70,73,32,33,66,58,87,73,73,57,73,61,55,66,66,66,94,72,61,59,31,32,31,36,40,19,39,47,41,47,42,25,40,45,23,22,46,22,65,46,48,47,47,32,34,27,44,45,62,46,45,39,30,21,30,44];
+export function textWidth(s: string, size: number, table = SANS) {
+  let t = 0;
+  for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i) - 32; t += c >= 0 && c < 95 ? table[c] : 62; }
+  return (t * size) / 100;
+}
+/** Break text into at most `most` lines no wider than `max`; the last line ends in an ellipsis if text is left over.
+ *  `first` is extra room taken on the first line (the dot before a name). */
+function wrapText(s: string, size: number, max: number, most: number, table = SANS, first = 0) {
+  const out: string[] = [];
+  let line = "";
+  for (const word of s.split(/\s+/).filter(Boolean)) {
+    const next = line ? `${line} ${word}` : word;
+    if (line && textWidth(next, size, table) + (out.length ? 0 : first) > max) { out.push(line); line = word; } else line = next;
+  }
+  if (line) out.push(line);
+  if (out.length <= most) return { lines: out, cut: false };
+  let last = out.slice(most - 1).join(" ");
+  while (last.length > 1 && textWidth(`${last}…`, size, table) > max) last = last.slice(0, -1);
+  return { lines: [...out.slice(0, most - 1), `${last.replace(/[\s,;:.&–-]+$/, "")}…`], cut: true };
+}
+
+const SIDE_MAX = 9, BILL_SIDE_MAX = 10, FIRM_MAX = 18;
+
+export function buildModel(p: Payload, f: Filters, width = 1032): Model {
+  const W = Math.max(480, Math.round(width));
   let L: Node[] = [], R: Node[] = [], B: Node[] = [], A: Node[] = [];
-  let legend = { l: "", r: "", m: "" }, bottomLabel = "", empty = "", shown = "";
+  let legend = { l: "", r: "", m: "", plain: false }, bottomLabel = "", empty = "", shown = "", live = "";
   let ringMax = 0;
+  const c = p.center.name;
   const orgNode = (o: number, side: Node["side"], w: number, note: string, color: string): Node =>
     ({ key: `o:${o}`, href: orgHref(p, o), label: p.orgs[o][0], note, side, w, color, dot: color, square: false });
   if (p.kind === "org") {
     const t = ties(p, f);
+    const filtered = f.state !== "all" || f.topic !== "all";
     const mx = Math.max(1, ...t.same.concat(t.other).map((x) => x.shared));
     ringMax = mx;
-    L = t.same.slice(0, 9).map((x) => orgNode(x.o, "L", x.shared / mx, `same side on ${x.agree} of ${plural(x.shared, "bill")}`, BLUE));
-    R = t.other.slice(0, 9).map((x) => orgNode(x.o, "R", x.shared / mx, `other side on ${x.shared - x.agree} of ${plural(x.shared, "bill")}`, BRICK));
-    const filtered = f.state !== "all" || f.topic !== "all";
+    L = t.same.slice(0, SIDE_MAX).map((x) => orgNode(x.o, "L", x.shared / mx, `same side on ${x.agree} of ${plural(x.shared, "bill")}`, BLUE));
+    R = t.other.slice(0, SIDE_MAX).map((x) => orgNode(x.o, "R", x.shared / mx, `other side on ${x.shared - x.agree} of ${plural(x.shared, "bill")}`, BRICK));
+    let hasFirms = false, hasCo = false;
     if (!filtered) {
+      // Ties in Washington: firms it hired, then organizations whose federal reports named the same AI bills.
+      // An organization already on the map for its state positions is not drawn a second time.
+      const onMap = new Set([...L, ...R].map((n) => n.key));
       const room = L.length + R.length ? 6 : 12;
-      const firms = (p.firms ?? []).slice(0, Math.min(4, room)).map(([n, slug, c]) => ({ key: `f:${slug}`, href: firmHref(p, slug), label: n, note: "its lobbying firm", side: "B" as const, w: 0.5, color: INK, dot: "#121212", square: true }));
-      const co = (p.fed ?? []).slice(0, room - firms.length).map(([o, bs]) => orgNode(o, "B", 0.5, `named ${plural(bs.length, "same bill")} in Congress`, INK));
+      const firms = (p.firms ?? []).slice(0, Math.min(4, room)).map(([n, slug]): Node => ({ key: `f:${slug}`, href: firmHref(p, slug), label: n, note: "its lobbying firm", side: "B", w: 0.5, color: INK, dot: "#121212", square: true }));
+      const co = (p.fed ?? []).filter(([o]) => !onMap.has(`o:${o}`)).slice(0, room - firms.length)
+        .map(([o, bs]) => orgNode(o, "B", 0.5, `named ${bs.length} of the same bills`, INK));
       B = [...firms, ...co];
       if (!L.length && !R.length) { A = B.map((n, i) => ({ ...n, side: "A" as const, w: 1 - i / Math.max(1, B.length) })); B = []; }
-      bottomLabel = B.length ? "Below: its lobbying firms and organizations that named the same AI bills in Congress" : "";
     }
+    const hasSides = Object.keys(p.mine ?? {}).length > 0;
     if (L.length || R.length) {
-      legend = { l: `← On ${p.center.name}'s side · ${t.same.length}`, r: `${t.other.length} · On the other side →`, m: "Closer names shared more bills. Hover a name for the bills; click to go there." };
-      shown = `Showing the ${Math.min(9, Math.max(t.same.length, t.other.length))} closest on each side of ${t.same.length + t.other.length + t.split.length} organizations`;
-    } else if (A.length) {
-      legend = { l: "Ties in Washington", r: "", m: "Its lobbying firms and the organizations that named the same AI bills in Congress. Click a name to go there." };
-    }
-    if (!L.length && !R.length) {
-      empty = Object.keys(p.mine ?? {}).length
-        ? "No organization took a side on the same bills under these filters."
-        : `${p.center.name} took no recorded side on a state AI bill. What ties it to others is its federal lobbying: the firms it hired and the AI bills its reports named.`;
+      legend = { l: `${c.length <= 28 ? `On ${poss(c)} side` : "On the same side"} · ${fmtN(t.same.length)}`, r: `${fmtN(t.other.length)} · On the other side`, m: "Closer names shared more bills. Hover over or tab to a name to see the bills; click to go there.", plain: false };
+      const cut = L.length < t.same.length || R.length < t.other.length;
+      shown = [cut ? `Showing up to ${SIDE_MAX} on each side, those that shared the most bills` : "", t.split.length ? `${fmtN(t.split.length)} split evenly, not shown` : ""].filter(Boolean).join(" · ");
+      live = `${plural(t.bills, "bill")}: ${fmtN(t.same.length)} ${t.same.length === 1 ? "organization" : "organizations"} on ${poss(c)} side, ${fmtN(t.other.length)} on the other side.`;
+    } else {
+      const ev = t.split.length ? `the ${plural(t.split.length, "organization")} that took sides on the same bills agreed with ${c} as often as not, so none is on either side.` : "";
+      if (filtered) empty = ev ? `Under these filters, ${ev}` : "No other organization took a side on the same bills under these filters.";
+      else {
+        empty = ev ? ev[0].toUpperCase() + ev.slice(1) : hasSides ? `No other organization registered for or against the same state AI bills as ${c}.` : `${c} took no recorded side for or against a state AI bill.`;
+        hasFirms = A.some((n) => n.square); hasCo = A.some((n) => !n.square);
+        empty += A.length
+          ? ` The map shows its ties in Washington instead: ${[hasFirms ? "the lobbying firms it hired" : "", hasCo ? "organizations whose federal reports named the same AI bills" : ""].filter(Boolean).join(" and ")}.`
+          : " It has no ties in Washington on our records either, so there is no map to draw.";
+      }
+      live = empty;
+      if (A.length) legend = { l: "Ties in Washington", r: "", m: "Its lobbying firms and the organizations whose federal reports named the same AI bills. Click a name to go there.", plain: true };
     }
   } else if (p.kind === "firm") {
     const cl = p.clients ?? [];
     const fedOf = (o: number) => p.orgs[o][4];
     const mx = Math.max(1, ...cl.map(([o]) => fedOf(o)));
-    A = cl.slice().sort((a, b) => fedOf(b[0]) - fedOf(a[0]) || p.orgs[a[0]][0].localeCompare(p.orgs[b[0]][0])).slice(0, 18)
-      .map(([o]) => orgNode(o, "A", Math.sqrt(fedOf(o) / mx), fedOf(o) ? `${money(fedOf(o))} federal` : "no federal amount", INK));
-    legend = { l: "Its clients on AI", r: "", m: "Closer names reported more federal lobbying in quarters they lobbied on AI. Click a name to go there." };
-    shown = cl.length > 18 ? `Showing the 18 clients that reported the most, of ${cl.length}` : "";
+    A = cl.slice().sort((a, b) => fedOf(b[0]) - fedOf(a[0]) || p.orgs[a[0]][0].localeCompare(p.orgs[b[0]][0])).slice(0, FIRM_MAX)
+      .map(([o]) => orgNode(o, "A", Math.sqrt(fedOf(o) / mx), fedOf(o) ? `${money(fedOf(o))} federal, all issues` : "no federal amount", INK));
+    legend = { l: "Its clients on AI", r: "", m: "Closer names reported more federal lobbying in the quarters they lobbied on AI: their totals for all issues, not payments to this firm. Click a name to go there.", plain: true };
+    shown = cl.length > FIRM_MAX ? `Showing the ${FIRM_MAX} clients that reported the most, of ${fmtN(cl.length)}` : "";
+    if (!A.length) empty = `No client of ${c} is on our records.`;
   } else {
     const [pro, con] = p.sides[0] ?? [[], []];
     const act = (o: number) => p.orgs[o][2] + p.orgs[o][3];
     const mx = Math.max(1, ...pro.concat(con).map(act));
     const sortBy = (list: number[]) => list.slice().sort((a, b) => act(b) - act(a) || p.orgs[a][0].localeCompare(p.orgs[b][0]));
-    const note = (o: number) => `took sides on ${plural(act(o), "AI bill")}`;
-    L = sortBy(pro).slice(0, 10).map((o) => orgNode(o, "L", act(o) / mx, note(o), BLUE));
-    R = sortBy(con).slice(0, 10).map((o) => orgNode(o, "R", act(o) / mx, note(o), BRICK));
-    legend = { l: `← Registered for it · ${pro.length}`, r: `${con.length} · Registered against it →`, m: "Closer names took sides on more state AI bills overall. Click a name to go there." };
-    shown = pro.length > 10 || con.length > 10 ? `Showing up to 10 on each side of ${pro.length + con.length} organizations` : "";
+    const note = (o: number) => `took sides on ${plural(act(o), "state bill")}`;
+    L = sortBy(pro).slice(0, BILL_SIDE_MAX).map((o) => orgNode(o, "L", act(o) / mx, note(o), BLUE));
+    R = sortBy(con).slice(0, BILL_SIDE_MAX).map((o) => orgNode(o, "R", act(o) / mx, note(o), BRICK));
+    legend = { l: `Registered for it · ${fmtN(pro.length)}`, r: `${fmtN(con.length)} · Registered against it`, m: "Closer names took sides on more state AI bills overall. Click a name to go there.", plain: false };
+    shown = pro.length > BILL_SIDE_MAX || con.length > BILL_SIDE_MAX ? `Showing up to ${BILL_SIDE_MAX} on each side, those that took sides on the most state AI bills` : "";
+    if (!L.length && !R.length) empty = "No organization registered for or against this bill.";
   }
-  // ---- layout
-  const cx = 590, cy = B.length ? 285 : 315;
-  const R0 = 300, R1 = 510, YK = 0.5;
-  const placed: Placed[] = [];
-  const wrap = (s: string) => {
-    if (s.length <= 26) return [s];
-    const out: string[] = []; let a = "";
-    for (const w of s.split(" ")) { if ((a + " " + w).trim().length > 26 && a) { out.push(a); a = w; } else a = (a + " " + w).trim(); }
-    out.push(a);
-    return out.length > 2 ? [out[0], out[1] + "…"] : out;
+  const label = p.kind === "firm" ? `Map of ${poss(c)} clients on AI` : A.length ? `Map of ${poss(c)} ties in Washington`
+    : p.kind === "bill" ? `Map of organizations registered for ${c}, on the left, and against it, on the right`
+    : `Map of organizations on ${poss(c)} side of state AI bills, on the left, and on the other side, on the right`;
+  const placed = layout(p, W, L, R, A, B, ringMax, p.kind === "org");
+  if (p.kind === "org") {
+    // Say how many of its firms are drawn when not all fit (at most four, fewer if the bottom row runs out of room).
+    const firmsAll = (p.firms ?? []).length, firmsShown = placed.nodes.filter((n) => n.square).length;
+    const firmWords = firmsShown < firmsAll ? `${firmsShown} of its ${firmsAll} lobbying firms` : "its lobbying firms";
+    const row = placed.nodes.filter((n) => n.side === "B");
+    if (row.length) bottomLabel = `Below: ${[row.some((n) => n.square) ? firmWords : "", row.some((n) => !n.square) ? "organizations that named the same AI bills in Congress" : ""].filter(Boolean).join(" and ")}`;
+    if (A.length && firmsShown < firmsAll) shown = `Showing ${firmWords}`;
+  }
+  return { ...placed, legend, bottomLabel, empty, shown, live, label };
+}
+
+/* ---------------- Layout ----------------
+   Names sit on an ellipse around the center: the same side on the left arc, the other side on the right arc (or all
+   the way around when there are no sides), nearer the middle for higher weights. Overlapping boxes are pushed apart;
+   if they cannot all fit, the map grows taller and tries again, so no name ever covers another. */
+
+type Box = { x: number; y: number; bw: number; bh: number };
+const overlap = (a: Box, b: Box, gx: number, gy: number) => [(a.bw + b.bw) / 2 + gx - Math.abs(a.x - b.x), (a.bh + b.bh) / 2 + gy - Math.abs(a.y - b.y)];
+const GX = 10, GY = 4;
+
+function sizeNode(n: Node, W: number): Placed {
+  const fs = Math.round((13 + 3 * n.w) * 2) / 2;
+  const max = Math.min(215, Math.max(150, W * 0.2));
+  const { lines, cut } = wrapText(n.label, fs, max, 3, SANS, 13);
+  const nameW = Math.max(...lines.map((l, i) => textWidth(l, fs) + (i ? 0 : 13)));
+  return { ...n, fs, lines, cut, x: 0, y: 0, bw: Math.ceil(Math.max(nameW, textWidth(n.note, 11.5)) + 16), bh: Math.ceil(lines.length * fs * 1.2 + 23) };
+}
+
+function centerBox(p: Payload, W: number) {
+  const w = Math.min(310, Math.round(W * 0.3)), inner = w - 18, name = p.center.name;
+  let fs = 21, lines: string[] = [];
+  for (const s of [33, 28, 24, 21]) if (textWidth(name, s, DISP) <= inner) { fs = s; lines = [name]; break; }
+  if (!lines.length) for (const s of [28, 24, 21]) { const r = wrapText(name, s, inner, s === 21 ? 3 : 2, DISP); fs = s; lines = r.lines; if (!r.cut) break; }
+  const k = p.center.kicker.toUpperCase();
+  const kLines = Math.ceil((textWidth(k, 11) + k.length * 1.1) / inner);
+  const sLines = p.center.sub ? wrapText(p.center.sub, 13, inner, 4).lines.length : 0;
+  return { w, h: Math.ceil(20 + kLines * 14 + 6 + lines.length * fs * 1.05 + (sLines ? 8 + sLines * 18 : 0) + 4), fs, lines };
+}
+
+function relax(ns: Placed[], fixed: Box[], W: number, Hm: number, cx: number) {
+  const clampNode = (n: Placed) => {
+    n.x = Math.min(Math.max(n.x, n.bw / 2 + 2, n.side === "R" ? cx + 6 : -Infinity), W - n.bw / 2 - 2, n.side === "L" ? cx - 6 : Infinity);
+    n.y = Math.min(Math.max(n.y, n.bh / 2 + 2), Hm - n.bh / 2 - 2);
   };
-  const put = (n: Node, x: number, y: number) => {
-    const lines = wrap(n.label), fs = 13 + 4 * n.w;
-    const bw = Math.max(...lines.map((l) => l.length + 2), n.note.length * 0.85) * fs * 0.56 + 16;
-    placed.push({ ...n, x, y, lines, fs, bw, bh: lines.length * fs * 1.2 + 22 });
-  };
-  const arc = (list: Node[], a0: number, a1: number) => {
-    const m = list.length, mid = (m - 1) / 2;
-    const order = list.map((_, i) => i).sort((x, y) => Math.abs(x - mid) - Math.abs(y - mid));
-    list.forEach((n, i) => {
-      const slot = order[i], ang = m === 1 ? (a0 + a1) / 2 : a0 + (a1 - a0) * (slot / (m - 1));
-      const r = R0 + (1 - n.w) * (R1 - R0), rad = (ang * Math.PI) / 180;
-      put(n, cx + Math.cos(rad) * r, cy + Math.sin(rad) * r * YK);
-    });
-  };
-  if (A.length) A.forEach((n, i) => { const ang = ((-90 + (360 * i) / A.length) * Math.PI) / 180, r = 270 + (1 - n.w) * 220; put(n, cx + Math.cos(ang) * r, cy + Math.sin(ang) * r * 0.52); });
-  else { arc(L, 122, 238); arc(R, -58, 58); }
-  B.forEach((n, i) => { const span = Math.min(1060, B.length * 170); put(n, cx - span / 2 + span * ((i + 0.5) / B.length), H - 66); });
-  const fixedY = new Set(placed.filter((n) => n.side === "B"));
-  const center = { x: cx, y: cy, bw: 330, bh: 128 };
-  for (let it = 0; it < 90; it++) {
+  for (let it = 0; it < 300; it++) {
     let moved = false;
-    const all: { x: number; y: number; bw: number; bh: number }[] = [...placed, center];
-    for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) {
-      const a = all[i], b = all[j];
-      const ox = (a.bw + b.bw) / 2 + 6 - Math.abs(a.x - b.x), oy = (a.bh + b.bh) / 2 + 4 - Math.abs(a.y - b.y);
-      if (ox <= 0 || oy <= 0) continue;
-      moved = true;
-      const s = a === center ? 0 : b === center ? 1 : 0.5;
-      const vert = !(fixedY.has(a as Placed) || fixedY.has(b as Placed)) && oy < ox * 1.6;
-      if (vert) { const d = (a.y < b.y ? -1 : 1) * oy; a.y += d * s; b.y -= d * (1 - s); }
-      else { const d = (a.x < b.x ? -1 : 1) * ox; a.x += d * s; b.x -= d * (1 - s); }
+    for (let i = 0; i < ns.length; i++) {
+      const a = ns[i];
+      for (let j = i + 1; j < ns.length; j++) {
+        const b = ns[j], [ox, oy] = overlap(a, b, GX, GY);
+        if (ox <= 0 || oy <= 0) continue;
+        moved = true;
+        if (oy < ox * 1.6) { const d = ((a.y < b.y || (a.y === b.y && i < j)) ? -1 : 1) * (oy / 2 + 0.5); a.y += d; b.y -= d; }
+        else { const d = (a.x < b.x ? -1 : 1) * (ox / 2 + 0.5); a.x += d; b.x -= d; }
+      }
+      for (const o of fixed) {
+        const [ox, oy] = overlap(a, o, GX, GY);
+        if (ox <= 0 || oy <= 0) continue;
+        moved = true;
+        if (oy < ox * 1.6) a.y += (a.y < o.y ? -1 : 1) * (oy + 0.5); else a.x += (a.x < o.x ? -1 : 1) * (ox + 0.5);
+      }
     }
-    for (const n of placed) { n.x = Math.min(W - n.bw / 2 - 4, Math.max(n.bw / 2 + 4, n.x)); n.y = Math.min(H - 30 - n.bh / 2, Math.max(n.bh / 2 + 6, n.y)); }
+    ns.forEach(clampNode);
     if (!moved) break;
   }
-  const rings = p.kind === "org" && ringMax > 2 && L.length + R.length > 0
-    ? [ringMax, Math.max(2, Math.round(ringMax / 2)), 1].map((v) => { const r = R0 + (1 - v / ringMax) * (R1 - R0); return { rx: r, ry: r * YK, label: plural(v, "shared bill") }; })
-    : [];
-  return { W, H, cx, cy, legend, nodes: placed, rings, bottomLabel, empty, shown };
+}
+const clear = (ns: Box[], fixed: Box[]) => {
+  for (let i = 0; i < ns.length; i++) {
+    for (let j = i + 1; j < ns.length; j++) { const [ox, oy] = overlap(ns[i], ns[j], 2, 0); if (ox > 0 && oy > 0) return false; }
+    for (const o of fixed) { const [ox, oy] = overlap(ns[i], o, 2, 0); if (ox > 0 && oy > 0) return false; }
+  }
+  return true;
+};
+
+function layout(p: Payload, W: number, L: Node[], R: Node[], A: Node[], B: Node[], ringMax: number, withRings: boolean) {
+  const center = centerBox(p, W), cx = W / 2;
+  const sz = (list: Node[]) => list.map((n) => sizeNode(n, W));
+  const sL = sz(L), sR = sz(R), sA = sz(A);
+  // The bottom row keeps only the names that fit side by side.
+  let row = sz(B);
+  while (row.length && row.reduce((s, n) => s + n.bw + 14, -14) > W - 16) row = row.slice(0, -1);
+  const stack = (list: Placed[]) => list.reduce((s, n) => s + n.bh + GY, 0);
+  let Hm = Math.round(Math.max(center.h + 140, 360, sA.length ? stack(sA) * 0.55 + 40 : Math.max(stack(sL), stack(sR)) * 0.82 + 40));
+  const main = [...sL, ...sR, ...sA];
+  let cy = 0, YK = 0, R0 = 0, R1 = 0, labels: Box[] = [], ringVals: number[] = [];
+  for (let attempt = 0; attempt < 16; attempt++) {
+    cy = Hm / 2;
+    if (sA.length) {
+      R0 = center.w / 2 + 90; R1 = Math.max(R0 + 60, W / 2 - 95); YK = (Hm / 2 - 26) / R1;
+      sA.forEach((n, i) => {
+        const ang = ((-90 + (360 * i) / sA.length) * Math.PI) / 180, r = R0 + (1 - n.w) * (R1 - R0);
+        n.x = cx + Math.cos(ang) * r; n.y = cy + Math.sin(ang) * r * YK;
+      });
+    } else {
+      R0 = center.w / 2 + 112; R1 = Math.max(R0 + 60, W / 2 - 100); YK = (Hm / 2 - 24) / R1;
+      const arc = (list: Placed[], a0: number, a1: number) => {
+        const m = list.length, mid = (m - 1) / 2;
+        const order = list.map((_, i) => i).sort((x, y) => Math.abs(x - mid) - Math.abs(y - mid) || x - y);
+        list.forEach((n, i) => {
+          const slot = order[i], ang = m === 1 ? (a0 + a1) / 2 : a0 + (a1 - a0) * (slot / (m - 1));
+          const r = R0 + (1 - n.w) * (R1 - R0), rad = (ang * Math.PI) / 180;
+          n.x = cx + Math.cos(rad) * r; n.y = cy + Math.sin(rad) * r * YK;
+        });
+      };
+      arc(sL, 122, 238); arc(sR, -58, 58);
+    }
+    ringVals = withRings && ringMax > 2 && sL.length + sR.length > 0 ? [ringMax, Math.max(2, Math.round(ringMax / 2)), 1] : [];
+    labels = ringVals.map((v) => { const ry = (R0 + (1 - v / ringMax) * (R1 - R0)) * YK; return { x: cx, y: cy - ry, bw: textWidth(plural(v, "shared bill"), 11) + 14, bh: 16 }; });
+    const fixed = [{ x: cx, y: cy, bw: center.w + 4, bh: center.h + 4 }, ...labels];
+    relax(main, fixed, W, Hm, cx);
+    if (clear(main, fixed)) break;
+    Hm += 40;
+  }
+  // Bottom row, centered under the map.
+  let H = Hm, bottomY = 0;
+  if (row.length) {
+    const rh = Math.max(...row.map((n) => n.bh));
+    let x = cx - row.reduce((s, n) => s + n.bw + 14, -14) / 2;
+    for (const n of row) { n.x = x + n.bw / 2; n.y = Hm + 6 + rh / 2; x += n.bw + 14; }
+    bottomY = Hm + 6 + rh + 6;
+    H = bottomY + 30;
+  }
+  const rings = ringVals.map((v) => { const r = R0 + (1 - v / ringMax) * (R1 - R0); return { rx: r, ry: r * YK, label: plural(v, "shared bill") }; });
+  return { W, H: Math.ceil(H), Hm, cx, cy, center, nodes: [...main, ...row], rings, bottomY };
 }
 
-/** The map as HTML: an SVG layer for lines and rings, with names as links on top. Coordinates are percentages,
- *  so the map scales with its container. `hover` thickens one name's line and fades the rest. */
-export function renderMap(p: Payload, m: Model, hover = ""): string {
-  const pct = (v: number, of: number) => `${((v / of) * 100).toFixed(3)}%`;
-  const lines = m.nodes.map((n) => {
-    const on = hover === n.key, c = n.color === INK ? "#8f8a80" : n.color;
-    return `<line x1="${m.cx}" y1="${m.cy}" x2="${Math.round(n.x)}" y2="${Math.round(n.y)}" stroke="${c}" stroke-width="${on ? 2.5 : 1}" stroke-opacity="${on ? 0.9 : hover ? 0.12 : 0.32}"/>`;
-  }).join("");
-  const rings = m.rings.map((r) => `<ellipse cx="${m.cx}" cy="${m.cy}" rx="${r.rx}" ry="${r.ry}" fill="none" stroke="#e6e3dd" stroke-dasharray="3 5"/>`).join("");
-  const ringLabels = m.rings.map((r) => `<span class="sm-ring" style="top:${pct(m.cy - r.ry, m.H)}">${esc(r.label)}</span>`).join("");
-  const nodes = m.nodes.map((n) => `<a class="sm-node${hover === n.key ? " is-hover" : ""}" data-k="${esc(n.key)}" href="${esc(n.href)}" style="left:${pct(n.x, m.W)};top:${pct(n.y, m.H)};max-width:${Math.round(n.bw + 14)}px">`
-    + `<span class="sm-name" style="font-size:${n.fs.toFixed(1)}px;color:${n.color === INK ? "#2b2b2b" : n.color};font-weight:${n.w > 0.6 ? 600 : 500}"><i class="sm-dot${n.square ? " sq" : ""}" style="background:${n.dot}"></i>${esc(n.lines.join(" "))}</span>`
+/* ---------------- HTML ---------------- */
+
+/** The map as HTML: an SVG layer for lines and rings, the center, then the names as links in a sensible reading order
+ *  (each side from the closest out, then the bottom row). The browser lays it out again at the width it really gets;
+ *  without a script, a narrower map scales down evenly. */
+export function renderMap(p: Payload, m: Model): string {
+  if (!m.nodes.length) return "";
+  const pct = (v: number) => `${((v / m.W) * 100).toFixed(3)}%`;
+  // Sizes in "map pixels": --u is one pixel when the map gets the width it was laid out for, and shrinks evenly when
+  // it gets less (no script on a narrower screen), so nothing ever overlaps (see stance.css).
+  const u = (v: number) => `calc(var(--u) * ${Math.round(v * 10) / 10})`;
+  const lines = m.nodes.map((n) => `<line class="sm-ln" data-k="${esc(n.key)}" x1="${m.cx}" y1="${Math.round(m.cy)}" x2="${Math.round(n.x)}" y2="${Math.round(n.y)}" stroke="${n.color === INK ? "#8f8a80" : n.color}"/>`).join("");
+  const rings = m.rings.map((r) => `<ellipse cx="${m.cx}" cy="${Math.round(m.cy)}" rx="${Math.round(r.rx)}" ry="${Math.round(r.ry)}"/>`).join("");
+  const ringLabels = m.rings.map((r) => `<span class="sm-ring" style="top:${u(m.cy - r.ry)}">${esc(r.label)}</span>`).join("");
+  const nodes = m.nodes.map((n) => `<a class="sm-node" data-k="${esc(n.key)}" href="${esc(n.href)}"${n.cut ? ` aria-label="${esc(`${n.label}, ${n.note}`)}" title="${esc(n.label)}"` : ""} style="left:${pct(n.x)};top:${u(n.y)}">`
+    + `<span class="sm-name" style="font-size:${u(n.fs)};color:${n.color};font-weight:${n.w > 0.6 ? 600 : 500}"><i class="sm-dot${n.square ? " sq" : ""}" style="background:${n.dot}"></i>${n.lines.map(esc).join("<br>")}</span>`
     + `<span class="sm-note">${esc(n.note)}</span></a>`).join("");
   const c = p.center;
-  const centerSize = c.name.length > 30 ? 22 : c.name.length > 18 ? 27 : 33;
-  return `<svg class="sm-svg" viewBox="0 0 ${m.W} ${m.H}" preserveAspectRatio="none" aria-hidden="true"><line x1="${m.cx}" y1="10" x2="${m.cx}" y2="${m.H - 10}" stroke="#efede8"/>${rings}${lines}</svg>`
-    + ringLabels + nodes
-    + `<div class="sm-center" style="top:${pct(m.cy, m.H)}"><span class="sm-kicker">${esc(c.kicker)}</span><span class="sm-cname" style="font-size:${centerSize}px">${esc(c.name)}</span><span class="sm-sub">${esc(c.sub)}</span></div>`
-    + (m.bottomLabel ? `<span class="sm-bottom">${esc(m.bottomLabel)}</span>` : "");
+  return `<div class="sm-canvas" data-w="${m.W}" style="--w:${m.W};height:${u(m.H)}">`
+    + `<svg class="sm-svg" viewBox="0 0 ${m.W} ${m.H}" preserveAspectRatio="none" aria-hidden="true"><line class="sm-axis" x1="${m.cx}" y1="8" x2="${m.cx}" y2="${Math.round(m.Hm - 8)}"/><g class="sm-rings">${rings}</g>${lines}</svg>`
+    + `<div aria-hidden="true">${ringLabels}</div>`
+    + `<div class="sm-center" style="top:${u(m.cy)};width:${u(m.center.w)}"><span class="sm-kicker">${esc(c.kicker)}</span><span class="sm-cname" style="font-size:${u(m.center.fs)}">${m.center.lines.map(esc).join("<br>")}</span>${c.sub ? `<span class="sm-sub">${esc(c.sub)}</span>` : ""}</div>`
+    + nodes
+    + (m.bottomLabel ? `<span class="sm-bottom" style="top:${u(m.bottomY)}">${esc(m.bottomLabel)}</span>` : "")
+    + `</div>`;
 }
 
-/** The two columns shown instead of the map on narrow screens: same side and other side, every name a link. */
-export function renderColumns(p: Payload, f: Filters, limit = 8): string {
+/** The line above the map: who is on each side, and how to read it. Empty when there is no map. */
+export function renderLegend(m: Model): string {
+  if (!m.nodes.length) return "";
+  const { l, r, mid, plain } = { ...m.legend, mid: m.legend.m };
+  return `<span class="l${plain ? " plain" : ""}">${plain ? "" : '<span aria-hidden="true">← </span>'}${esc(l)}</span><span class="m">${esc(mid)}</span><span class="r">${esc(r)}${r ? '<span aria-hidden="true"> →</span>' : ""}</span>`;
+}
+
+/** The two columns shown instead of the map on narrow screens: same side and other side, every name a link.
+ *  They list as many names as the map does, so the "Showing ..." line above them holds for both. */
+export function renderColumns(p: Payload, f: Filters): string {
   const item = (href: string, key: string, name: string, note: string, w: number, color: string, right: boolean) =>
     `<li><a data-k="${esc(key)}" href="${esc(href)}"${right ? ' class="r"' : ""}><b>${esc(name)}</b><i style="width:${Math.max(6, Math.round(w * 100))}%;background:${color}"></i><span>${esc(note)}</span></a></li>`;
-  let lh = "", rh = "", left = "", right = "", more = 0;
+  let lh = "", rh = "", left = "", right = "", one = false;
   if (p.kind === "org") {
     const t = ties(p, f), mx = Math.max(1, ...t.same.concat(t.other).map((x) => x.shared));
-    lh = `← Same side · ${t.same.length}`; rh = `${t.other.length} · Other side →`;
-    left = t.same.slice(0, limit).map((x) => item(orgHref(p, x.o), `o:${x.o}`, p.orgs[x.o][0], `${x.agree} of ${plural(x.shared, "bill")}`, x.shared / mx, BLUE, false)).join("");
-    right = t.other.slice(0, limit).map((x) => item(orgHref(p, x.o), `o:${x.o}`, p.orgs[x.o][0], `${x.shared - x.agree} of ${plural(x.shared, "bill")}`, x.shared / mx, BRICK, true)).join("");
-    more = Math.max(0, t.same.length - limit) + Math.max(0, t.other.length - limit);
+    if (t.same.length || t.other.length) {
+      lh = `← Same side · ${fmtN(t.same.length)}`; rh = `${fmtN(t.other.length)} · Other side →`;
+      left = t.same.slice(0, SIDE_MAX).map((x) => item(orgHref(p, x.o), `o:${x.o}`, p.orgs[x.o][0], `${x.agree} of ${plural(x.shared, "bill")}`, x.shared / mx, BLUE, false)).join("");
+      right = t.other.slice(0, SIDE_MAX).map((x) => item(orgHref(p, x.o), `o:${x.o}`, p.orgs[x.o][0], `${x.shared - x.agree} of ${plural(x.shared, "bill")}`, x.shared / mx, BRICK, true)).join("");
+    } else if (f.state === "all" && f.topic === "all" && ((p.firms ?? []).length || (p.fed ?? []).length)) {
+      // No state sides in common: the same Washington ties the map shows.
+      one = true; lh = "Ties in Washington";
+      left = [...(p.firms ?? []).slice(0, 4).map(([n, slug]) => item(firmHref(p, slug), `f:${slug}`, n, "its lobbying firm", 0.5, "#2b2b2b", false)),
+        ...(p.fed ?? []).slice(0, 12 - Math.min(4, (p.firms ?? []).length)).map(([o, bs]) => item(orgHref(p, o), `o:${o}`, p.orgs[o][0], `named ${bs.length} of the same bills in Congress`, 0.5, "#2b2b2b", false))].join("");
+    } else return "";
   } else if (p.kind === "bill") {
     const [pro, con] = p.sides[0] ?? [[], []];
+    if (!pro.length && !con.length) return "";
     const act = (o: number) => p.orgs[o][2] + p.orgs[o][3], mx = Math.max(1, ...pro.concat(con).map(act));
     const sortBy = (list: number[]) => list.slice().sort((a, b) => act(b) - act(a) || p.orgs[a][0].localeCompare(p.orgs[b][0]));
-    lh = `← For · ${pro.length}`; rh = `${con.length} · Against →`;
-    left = sortBy(pro).slice(0, limit).map((o) => item(orgHref(p, o), `o:${o}`, p.orgs[o][0], plural(act(o), "state bill"), act(o) / mx, BLUE, false)).join("");
-    right = sortBy(con).slice(0, limit).map((o) => item(orgHref(p, o), `o:${o}`, p.orgs[o][0], plural(act(o), "state bill"), act(o) / mx, BRICK, true)).join("");
-    more = Math.max(0, pro.length - limit) + Math.max(0, con.length - limit);
+    lh = `← For · ${fmtN(pro.length)}`; rh = `${fmtN(con.length)} · Against →`;
+    left = sortBy(pro).slice(0, BILL_SIDE_MAX).map((o) => item(orgHref(p, o), `o:${o}`, p.orgs[o][0], plural(act(o), "state bill"), act(o) / mx, BLUE, false)).join("");
+    right = sortBy(con).slice(0, BILL_SIDE_MAX).map((o) => item(orgHref(p, o), `o:${o}`, p.orgs[o][0], plural(act(o), "state bill"), act(o) / mx, BRICK, true)).join("");
   } else {
-    const cl = (p.clients ?? []).slice().sort((a, b) => p.orgs[b[0]][4] - p.orgs[a[0]][4]);
+    const cl = (p.clients ?? []).slice().sort((a, b) => p.orgs[b[0]][4] - p.orgs[a[0]][4] || p.orgs[a[0]][0].localeCompare(p.orgs[b[0]][0]));
+    if (!cl.length) return "";
     const mx = Math.max(1, ...cl.map(([o]) => p.orgs[o][4]));
-    lh = `Clients · ${cl.length}`;
-    left = cl.slice(0, limit * 2).map(([o]) => item(orgHref(p, o), `o:${o}`, p.orgs[o][0], p.orgs[o][4] ? `${money(p.orgs[o][4])} federal` : "no federal amount", Math.sqrt(p.orgs[o][4] / mx), "#2b2b2b", false)).join("");
-    more = Math.max(0, cl.length - limit * 2);
+    one = true; lh = `Clients · ${fmtN(cl.length)}`;
+    left = cl.slice(0, FIRM_MAX).map(([o]) => item(orgHref(p, o), `o:${o}`, p.orgs[o][0], p.orgs[o][4] ? `${money(p.orgs[o][4])} federal, all issues` : "no federal amount", Math.sqrt(p.orgs[o][4] / mx), "#2b2b2b", false)).join("");
   }
-  return `<div class="sm-cols"><p class="sm-colh"><span class="l">${esc(lh)}</span><span class="r">${esc(rh)}</span></p>`
-    + `<div class="sm-colgrid"><ul>${left}</ul><ul>${right}</ul></div>`
-    + (more ? `<p class="sm-more">${more} more in the lists below.</p>` : "") + `</div>`;
+  return `<div class="sm-cols"><p class="sm-colh"><span class="l${one ? " plain" : ""}">${esc(lh)}</span><span class="r">${esc(rh)}</span></p>`
+    + `<div class="sm-colgrid${one ? " one" : ""}"><ul>${left}</ul>${one ? "" : `<ul>${right}</ul>`}</div></div>`;
 }
 
 /** What links a name on the map to the center, as rows for the hover card or the phone's bottom sheet. */
@@ -289,22 +438,22 @@ export function why(p: Payload, f: Filters, key: string): null | { kicker: strin
         title: split ? `${c} and ${name} agreed on ${tie.agree} of ${plural(tie.shared, "bill")} and split on the rest`
           : same ? `${c} and ${name} took the same side on ${tie.agree} of ${plural(tie.shared, "bill")}` : `${c} and ${name} took opposite sides on ${tie.shared - tie.agree} of ${plural(tie.shared, "bill")}`,
         heads: [c, name], rows,
-        foot: (tie.shared > 5 ? `${tie.shared - 5} more on the bills list below. ` : "") + "Taking the same side is agreement on the record, not proof the two worked together.",
+        foot: (tie.shared > 5 ? `Showing 5 of the ${tie.shared} bills. ` : "") + (same || split ? "Taking the same side is agreement on the record, not proof the two worked together." : ""),
         go: `Go to ${name}`, goHref: orgHref(p, o),
       };
     }
     const co = (p.fed ?? []).find(([x]) => x === o);
     if (co) return {
-      kicker: "In Congress", color: GRAY, title: `${c} and ${name} named ${plural(co[1].length, "same AI bill")} in their federal lobbying reports`,
+      kicker: "In Congress", color: GRAY, title: `${c} and ${name} named ${co[1].length} of the same AI bills in their federal lobbying reports`,
       heads: [c, name], rows: co[1].slice(0, 5).map((b) => ({ ref: p.bills[b][1], t: p.bills[b][2], href: billHref(p, b), a: "Named", ac: GRAY, b: "Named", bc: GRAY })),
-      foot: "A federal report names the bills lobbied on but not a position for or against.", go: `Go to ${name}`, goHref: orgHref(p, o),
+      foot: (co[1].length > 5 ? `Showing 5 of the ${co[1].length} bills. ` : "") + "A federal report names the bills lobbied on but not a position for or against.", go: `Go to ${name}`, goHref: orgHref(p, o),
     };
     return null;
   }
   if (p.kind === "org" && kind === "f") {
     const fm = (p.firms ?? []).find(([, slug]) => slug === raw);
     if (!fm) return null;
-    return { kicker: "Lobbying firm", color: "#121212", title: `${c} hired ${fm[0]} to lobby Congress`, heads: ["", ""], rows: [], foot: `${fm[0]} reported lobbying on AI for ${plural(fm[2], "client")}.`, go: `Go to ${fm[0]}`, goHref: firmHref(p, raw) };
+    return { kicker: "Lobbying firm", color: "#121212", title: `${c} hired ${fm[0]} to lobby the federal government`, heads: ["", ""], rows: [], foot: `${fm[0]} reported lobbying on AI for ${plural(fm[2], "client")}.`, go: `Go to ${fm[0]}`, goHref: firmHref(p, raw) };
   }
   if (p.kind === "firm" && kind === "o") {
     const o = +raw, name = p.orgs[o][0], cl = (p.clients ?? []).find(([x]) => x === o);
@@ -330,10 +479,12 @@ export function why(p: Payload, f: Filters, key: string): null | { kicker: strin
   return null;
 }
 
-export function renderWhy(w: NonNullable<ReturnType<typeof why>>, withButton = false): string {
+/** The card's inner HTML. On the map it is a hover card with no links (it never takes the pointer or the focus);
+ *  in the phone's bottom sheet (`sheet`) the bills are links and a "Go to" link ends it. */
+export function renderWhy(w: NonNullable<ReturnType<typeof why>>, sheet = false): string {
   const head = w.rows.length && w.heads[0]
-    ? `<div class="sm-wrow sm-whead"><span>Bill</span><span>${esc(w.heads[0])}</span><span>${esc(w.heads[1])}</span></div>` : "";
-  const rows = w.rows.map((r) => `<div class="sm-wrow"><span><a href="${esc(r.href)}"><b>${esc(r.ref)}</b></a> ${esc(r.t)}</span><span style="color:${r.ac}">${esc(r.a)}</span><span style="color:${r.bc}">${esc(r.b)}</span></div>`).join("");
-  return `<p class="sm-wk" style="color:${w.color}">${esc(w.kicker)}</p><p class="sm-wt">${esc(w.title)}</p>${head}${rows}<p class="sm-wf">${esc(w.foot)}</p>`
-    + (withButton ? `<a class="sm-go" href="${esc(w.goHref)}">${esc(w.go)}</a>` : "");
+    ? `<div class="sm-wrow sm-whead"><span>Bill</span><span title="${esc(w.heads[0])}">${esc(w.heads[0])}</span><span title="${esc(w.heads[1])}">${esc(w.heads[1])}</span></div>` : "";
+  const rows = w.rows.map((r) => `<div class="sm-wrow"><span>${sheet ? `<a href="${esc(r.href)}">${esc(r.ref)}</a>` : `<b>${esc(r.ref)}</b>`} <span class="sm-wn">${esc(r.t)}</span></span><span style="color:${r.ac}">${esc(r.a)}</span><span style="color:${r.bc}">${esc(r.b)}</span></div>`).join("");
+  return `<p class="sm-wk" style="color:${w.color}">${esc(w.kicker)}</p><p class="sm-wt"${sheet ? ' data-sheet-title' : ""}>${esc(w.title)}</p>${head}${rows}${w.foot ? `<p class="sm-wf">${esc(w.foot)}</p>` : ""}`
+    + (sheet ? `<a class="sm-go" href="${esc(w.goHref)}">${esc(w.go)}</a>` : "");
 }

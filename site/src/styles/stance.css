@@ -1,42 +1,93 @@
-/* "Who stands where" map. Same side is blue, the other side brick, as everywhere else on the site. */
+/* "Who stands where" map. Same side is blue, the other side brick, as everywhere else on the site.
+   Sizes here are mirrored in the layout code (src/lib/stance-core.ts: sizeNode, centerBox); change both together. */
 .stance { margin-top: 18px; }
+.stance [hidden] { display: none !important; }
 .sm-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; font-size: 14px; }
-.sm-filters label { display: inline-flex; align-items: center; gap: 8px; color: #5f5f5f; }
-.sm-filters select { min-height: 38px; border: 1px solid #121212; border-radius: 0; background: #fff; padding: 0 10px; font: 600 14px var(--text); color: #121212; }
-.sm-shown { margin-left: auto; font-size: 13px; color: #5f5f5f; }
-.sm-legend { display: grid; grid-template-columns: 1fr auto 1fr; gap: 16px; align-items: end; margin-top: 14px; font-size: 13.5px; }
+.sm-filters label { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; color: var(--ink-3); }
+.sm-filters select { min-height: 38px; min-width: 0; max-width: 100%; border: 1px solid var(--ink); border-radius: 0; background: var(--paper); padding: 0 10px; font: 600 14px var(--text); color: var(--ink); }
+.sm-shown { margin-left: auto; font-size: 13px; color: var(--ink-3); }
+.sm-shown.solo { margin: 0; max-width: none; }
+.sm-shown:empty { display: none; }
+.sm-legend { display: grid; grid-template-columns: 1fr minmax(0, 52ch) 1fr; gap: 16px; align-items: end; margin-top: 14px; font-size: 13.5px; line-height: 1.4; }
+.sm-legend:empty { display: none; }
 .sm-legend .l { color: #1f4fa3; font-weight: 700; }
+.sm-legend .l.plain { color: var(--ink); }
 .sm-legend .r { color: #9b3324; font-weight: 700; text-align: right; }
-.sm-legend .m { color: #5f5f5f; text-align: center; }
-.sm-empty { margin: 10px 0 0; padding: 12px 14px; background: #f5f4f1; font-size: 14.5px; line-height: 1.5; }
-.sm-map { position: relative; width: 100%; aspect-ratio: 1180 / 640; margin-top: 6px; border-top: 1px solid #e4e2dd; border-bottom: 1px solid #e4e2dd; }
-.sm-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.sm-ring { position: absolute; left: 50%; transform: translate(-50%, -50%); padding: 0 6px; background: #fff; font-size: 11px; color: #8f8a80; white-space: nowrap; }
-.sm-node { position: absolute; transform: translate(-50%, -50%); padding: 3px 6px; background: rgba(255,255,255,.92); text-align: center; line-height: 1.2; text-decoration: none; color: inherit; }
-.sm-node:hover .sm-name, .sm-node:focus-visible .sm-name, .sm-node.is-hover .sm-name { text-decoration: underline; text-underline-offset: 3px; }
-.sm-name { display: block; }
-.sm-note { display: block; margin-top: 2px; font-size: 11.5px; color: #6b655c; white-space: nowrap; }
-.sm-dot { display: inline-block; width: 7px; height: 7px; margin-right: 6px; vertical-align: 2px; border-radius: 50%; }
+.sm-legend .m { color: var(--ink-3); text-align: center; }
+.sm-empty { margin: 12px 0 0; padding: 12px 14px; background: var(--wash); font-size: 14.5px; line-height: 1.5; max-width: none; }
+.sm-live { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* The map. The layout is in pixels for a given width (--w on the canvas); every size inside is a multiple of --u,
+   which is 1px at that width and scales evenly when the map gets less room and no script lays it out again. */
+.sm-map { position: relative; margin-top: 6px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); container-type: inline-size; }
+.sm-canvas { --u: 1px; position: relative; width: 100%; }
+@supports (width: 1cqw) { .sm-canvas { --u: calc(100cqw / var(--w)); } }
+.sm-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.sm-axis { stroke: #efede8; }
+.sm-rings ellipse { fill: none; stroke: #e2dfd8; stroke-dasharray: 3 5; }
+.sm-ln { stroke-width: 1; stroke-opacity: .34; vector-effect: non-scaling-stroke; }
+.sm-map.has-hover .sm-ln { stroke-opacity: .12; }
+.sm-map .sm-ln.on { stroke-width: 2.5; stroke-opacity: .9; }
+.sm-ring { position: absolute; left: 50%; transform: translate(-50%, -50%); padding: 0 calc(var(--u) * 6); background: var(--paper); font-size: calc(var(--u) * 11); line-height: calc(var(--u) * 16); color: #6b655c; white-space: nowrap; }
+.sm-node { position: absolute; z-index: 1; transform: translate(-50%, -50%); padding: calc(var(--u) * 3) calc(var(--u) * 6); background: rgba(255, 255, 255, .92); text-align: center; white-space: nowrap; text-decoration: none; color: inherit; }
+.sm-name { display: block; line-height: 1.2; }
+.sm-note { display: block; margin-top: calc(var(--u) * 2); font-size: calc(var(--u) * 11.5); line-height: calc(var(--u) * 14); color: #6b655c; }
+.sm-node:hover, .sm-node.is-hover { z-index: 2; color: inherit; }
+.sm-node:hover .sm-name, .sm-node:focus-visible .sm-name, .sm-node.is-hover .sm-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.sm-node:focus-visible { z-index: 3; outline: 2px solid var(--ink); outline-offset: 1px; }
+.sm-dot { display: inline-block; width: calc(var(--u) * 7); height: calc(var(--u) * 7); margin-right: calc(var(--u) * 6); vertical-align: calc(var(--u) * 2); border-radius: 50%; }
 .sm-dot.sq { border-radius: 0; }
-.sm-center { position: absolute; left: 50%; transform: translate(-50%, -50%); width: 310px; padding: 10px 8px; background: #fff; text-align: center; pointer-events: none; }
-.sm-kicker { display: block; font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #5f5f5f; }
-.sm-cname { display: block; margin-top: 6px; font-family: var(--wordmark); line-height: 1.05; color: #121212; }
-.sm-sub { display: block; margin-top: 8px; font-size: 13px; line-height: 1.4; color: #5f5f5f; }
-.sm-bottom { position: absolute; left: 0; right: 0; bottom: 8px; text-align: center; font-size: 11.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #8f8a80; }
+.sm-center { position: absolute; left: 50%; transform: translate(-50%, -50%); padding: calc(var(--u) * 10) calc(var(--u) * 9); background: var(--paper); text-align: center; pointer-events: none; }
+.sm-kicker { display: block; font-size: calc(var(--u) * 11); line-height: calc(var(--u) * 14); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.sm-cname { display: block; margin-top: calc(var(--u) * 6); font-family: var(--wordmark); line-height: 1.05; color: var(--ink); white-space: nowrap; }
+.sm-sub { display: block; margin-top: calc(var(--u) * 8); font-size: calc(var(--u) * 13); line-height: calc(var(--u) * 18); color: var(--ink-3); }
+.sm-bottom { position: absolute; left: calc(var(--u) * 12); right: calc(var(--u) * 12); text-align: center; font-size: calc(var(--u) * 11.5); line-height: calc(var(--u) * 15); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #6b655c; }
+
+/* The hover card: beside the name on the outer side, never under the pointer. */
+.sm-card { position: absolute; z-index: 20; top: 0; left: 0; width: 340px; padding: 14px 16px; border: 1px solid var(--ink); background: var(--paper); box-shadow: 0 16px 32px rgba(0, 0, 0, .14); pointer-events: none; }
+.sm-wk { margin: 0; font-size: 11px; line-height: 1.3; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.sm-wt { margin: 5px 0 0; font-family: var(--display); font-size: 17px; font-weight: 700; line-height: 1.3; color: var(--ink); }
+.sm-wrow { display: grid; grid-template-columns: minmax(0, 1fr) 70px 70px; gap: 8px; align-items: baseline; margin-top: 6px; padding-top: 6px; border-top: 1px solid #efede8; font-size: 12.5px; line-height: 1.35; }
+.sm-wrow > span + span { font-weight: 600; }
+.sm-wrow b { font-weight: 600; color: var(--ink); }
+.sm-wn { color: var(--ink-3); }
+.sm-whead { margin-top: 10px; padding-top: 0; border-top: 0; font-size: 11px; color: var(--ink-3); }
+.sm-whead > span, .sm-whead > span + span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.sm-wf { margin: 9px 0 0; font-size: 12px; line-height: 1.45; color: var(--ink-3); }
+
+/* Phones: two columns instead of the map, and a bottom sheet instead of the hover card. */
 .sm-mobile { display: none; }
 @media (max-width: 760px) {
   .sm-map, .sm-legend { display: none; }
   .sm-mobile { display: block; }
   .sm-shown { margin-left: 0; }
 }
-.sm-cols .sm-colh { display: flex; justify-content: space-between; margin: 14px 0 0; padding-bottom: 6px; border-bottom: 1px solid #121212; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
-.sm-colh .l { color: #1f4fa3; } .sm-colh .r { color: #9b3324; }
+.sm-cols .sm-colh { display: flex; justify-content: space-between; gap: 12px; margin: 14px 0 0; padding-bottom: 6px; border-bottom: 1px solid var(--ink); font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; max-width: none; }
+.sm-colh .l { color: #1f4fa3; } .sm-colh .r { color: #9b3324; } .sm-colh .l.plain { color: var(--ink); }
 .sm-colgrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 14px; }
+.sm-colgrid.one { grid-template-columns: minmax(0, 1fr); }
 .sm-colgrid ul { list-style: none; margin: 0; padding: 0; }
-.sm-colgrid a { display: block; min-height: 56px; padding: 9px 0; border-bottom: 1px solid #e4e2dd; text-decoration: none; color: #121212; }
+.sm-colgrid a { display: block; min-height: 56px; padding: 9px 0; border-bottom: 1px solid var(--rule); text-decoration: none; color: var(--ink); overflow-wrap: anywhere; }
 .sm-colgrid a.r { text-align: right; }
 .sm-colgrid b { display: block; font-size: 14px; font-weight: 600; line-height: 1.25; }
 .sm-colgrid i { display: block; height: 4px; margin-top: 6px; }
 .sm-colgrid a.r i { margin-left: auto; }
 .sm-colgrid span { display: block; margin-top: 4px; font-size: 11.5px; color: #6b655c; }
-.sm-more { margin: 10px 0 0; font-size: 12.5px; color: #6b655c; }
+
+.sm-sheet { box-sizing: border-box; width: 100%; max-width: none; max-height: 86vh; margin: 0; padding: 0; border: 0; border-top: 1px solid var(--ink); background: var(--paper); color: var(--text-1); box-shadow: 0 -12px 28px rgba(0, 0, 0, .16); overflow-y: auto; overscroll-behavior: contain; }
+.sm-sheet:modal { inset: auto 0 0 0; max-width: none; max-height: 86vh; }
+.sm-sheet::backdrop { background: rgba(18, 18, 18, .42); }
+.sm-sheet-in { position: relative; padding: 10px 16px calc(22px + env(safe-area-inset-bottom, 0px)); }
+.sm-grip { display: block; width: 44px; height: 4px; margin: 0 auto 12px; background: var(--rule-2); }
+.sm-close { position: absolute; top: 14px; right: 10px; min-width: 44px; min-height: 44px; padding: 0 6px; border: 0; background: none; font: 600 14px var(--text); color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.sm-sheet .sm-wk { padding-right: 64px; min-height: 20px; }
+.sm-sheet .sm-wt { margin-top: 4px; font-size: 19px; }
+.sm-sheet .sm-wrow { grid-template-columns: minmax(0, 1fr) 62px 62px; gap: 6px; padding: 8px 0 0; font-size: 13px; }
+.sm-sheet .sm-whead { padding: 0 0 6px; border-bottom: 1px solid var(--ink); font-size: 11px; }
+.sm-sheet .sm-whead + .sm-wrow { border-top: 0; }
+.sm-sheet .sm-wrow a { font-weight: 600; color: var(--ink); }
+.sm-sheet .sm-wn { display: block; margin-top: 2px; font-size: 12px; }
+.sm-sheet .sm-wf { margin-top: 12px; }
+.sm-go { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 50px; margin-top: 14px; padding: 8px 12px; background: var(--ink); color: var(--paper); font-size: 15px; font-weight: 600; text-align: center; text-decoration: none; }
+.sm-go:hover, .sm-go:focus-visible { background: #333; color: var(--paper); }
+.sm-go:focus-visible { outline: 2px solid var(--enacted); outline-offset: 2px; }
