@@ -62,9 +62,11 @@ const fedActive = (f?.ai_reports ?? 0) > 0;
 
 // ---- Header: where it lobbied, and a plain lede built from the record.
 const stCodes = states.filter((s) => s.groups.length).map((s) => s.code);
-const places = [stCodes.length === 1 ? STATE_NAME(stCodes[0]) : stCodes.length ? `${stCodes.length} states` : "", fedActive ? "Congress" : ""].filter(Boolean).join(" and ");
+const NUM = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
+const places = [stCodes.length === 1 ? STATE_NAME(stCodes[0]) : stCodes.length ? `${NUM[stCodes.length] ?? stCodes.length} states` : "", fedActive ? "Congress" : ""].filter(Boolean).join(" and ");
 const kicker = places ? `AI lobbying in ${places}` : "AI lobbying, 2025–26";
-const num = (n: number) => (["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"][n] ?? n.toLocaleString("en-US"));
+const num = (n: number) => NUM[n] ?? n.toLocaleString("en-US");
+const stop = (s: string) => s.replace(/\.+$/, "") + ".";  // a name that ends in "Assoc." does not get a second period
 const pl = (n: number, one: string, many = one + "s") => `${num(n)} ${n === 1 ? one : many}`;
 const where = (codes: string[]) => (codes.length === 1 ? STATE_NAME(codes[0]) : `${num(codes.length)} states`);
 const fedSentence = f && f.ai_spend > 0 ? `Reported ${fmtMoney(f.ai_spend)} in federal lobbying in quarters it lobbied on AI, all issues.`
@@ -73,13 +75,16 @@ const lede: string[] = [];
 if (nSides) {
   lede.push(sup && opp ? `Registered for ${num(sup)} and against ${num(opp)} state AI bills in ${where(sideStates)}.`
     : sup ? `Registered for ${pl(sup, "state AI bill")} in ${where(sideStates)}.` : `Registered against ${pl(opp, "state AI bill")} in ${where(sideStates)}.`);
-  if (topSame.length && topOther.length) lede.push(`It most often took the same side as ${names(topSame)} and the opposite side from ${names(topOther)}.`);
-  else if (topSame.length) lede.push(`It most often took the same side as ${names(topSame)}.`);
-  else if (topOther.length) lede.push(`It most often took the opposite side from ${names(topOther)}.`);
+  if (topSame.length && topOther.length) lede.push(stop(`It most often took the same side as ${names(topSame)} and the opposite side from ${names(topOther)}`));
+  else if (topSame.length) lede.push(stop(`It most often took the same side as ${names(topSame)}`));
+  else if (topOther.length) lede.push(stop(`It most often took the opposite side from ${names(topOther)}`));
   if (fedSentence) lede.push(fedSentence);
 } else if (fedActive) {
   if (fedSentence) lede.push(fedSentence);
-  const named = fedBills.length ? `Its reports named ${pl(fedBills.length, "AI bill")} in Congress` : "";
+  // Bills whose main subject is AI; broad bills with an AI section are counted only when there are no others.
+  const mainAi = fedBills.filter((x) => x.bill.tier === 1).length;
+  const named = mainAi ? `Its reports named ${pl(mainAi, "bill")} in Congress whose main subject is AI`
+    : fedBills.length ? `Its reports named ${pl(fedBills.length, "bill")} in Congress with a section on AI` : "";
   const hired = firmList.length ? `${named ? "it" : "It"} hired ${pl(firmList.length, "outside lobbying firm")}` : "";
   if (named || hired) lede.push(`${[named, hired].filter(Boolean).join(", and ")}.`);
 } else if (statePositions) {
@@ -123,7 +128,7 @@ const lists: { key: string; title: string; items: Item[]; note?: string }[] = nS
   { key: "other", title: "On the other side", items: t.other.map((x) => orgItem(x, `${x.shared - x.agree} of ${plural(x.shared, "bill")}`)) },
   ...(t.split.length ? [{ key: "split", title: "Split evenly", items: t.split.map((x) => orgItem(x, `${x.agree} of ${plural(x.shared, "bill")}`)), note: "On the same side for half of the bills both took a side on, and on opposite sides for the other half." }] : []),
 ]) : [
-  ...(fedTies.length ? [{ key: "fed", title: "Named the same AI bills in Congress", items: fedTies.map((x) => ({ href: url(`/lobbying/${x.org.slug}/`), label: orgName(x.org.name), note: plural(x.bills.length, "bill") })), note: "Organizations whose federal reports named at least two of the same bills whose main subject is AI. A report names the bills lobbied on, not a position for or against." }] : []),
+  ...(fedTies.length ? [{ key: "fed", title: "Named the same AI bills in Congress", items: fedTies.map((x) => ({ href: url(`/lobbying/${x.org.slug}/`), label: orgName(x.org.name), note: plural(x.bills.length, "bill") })), note: "Organizations whose federal reports named at least two of the same bills whose main subject is AI. A report names the bills lobbied on and gives no position for or against." }] : []),
   ...(firmList.length ? [{ key: "firm", title: "Lobbying firms it hired", items: firmList.map(({ raw, firm }): Item => (firm ? { href: firmHref(firm), label: firm.name, note: plural(firm.clients.length, "AI client") } : { href: null, label: raw, note: "" })), note: "Outside firms named in its federal AI reports, with how many organizations each lobbied on AI for." }] : []),
 ];
 const statesOpen = statePositions <= 15;
@@ -184,7 +189,7 @@ const statesOpen = statePositions <= 15;
         </div>
       ))}
     </div>
-    {nSides > 0 && lists.length > 0 && <p class="ties-note">These lists cover {nSides === 1 ? "the state AI bill" : `all ${nSides} state AI bills`} {name} registered for or against, so the map's filters do not change them. Each count is out of the bills both organizations took a side on.</p>}
+    {nSides > 0 && lists.length > 0 && <p class="ties-note">These lists cover {nSides === 1 ? "the state AI bill" : nSides === 2 ? "both state AI bills" : `all ${num(nSides)} state AI bills`} {name} registered for or against, so the map's filters do not change them. Each count is out of the bills both organizations took a side on.</p>}
   </section>
 
   {rows.length > 0 && (

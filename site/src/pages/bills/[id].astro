@@ -2,7 +2,7 @@
 import Layout from "../../components/Layout.astro";
 import StanceMap from "../../components/StanceMap.astro";
 import { billPayload, sameFight, billSides, orgBySlug } from "../../lib/stance";
-import { newsForBill, bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, orgData, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, billRef, statusWords, type Bill, safeUrl } from "../../lib/data";
+import { newsForBill, bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, orgSlug, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, billRef, statusWords, type Bill, safeUrl } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
@@ -44,20 +44,19 @@ const lobOrgs = new Set(lob.map((l) => l.client.toUpperCase())).size;
 const lobTotal = bill.signals.lobbying_filings ?? lob.length;
 const lobData = isFed ? lobbying() : null;
 const posData = !isFed ? statePositions(bill.jurisdiction.code) : null;
-// One row per organization: a state record can list the same organization under two spellings
-// ("Internet Works" and "Internet.works"). Spellings that lead to one organization page count once, with
-// the position the organization page shows, so these lists agree with the map above.
+// One row per organization page, named as that page names it, with the position that page shows, so these
+// lists agree with the map above. A state record can list one organization under several spellings ("Internet
+// Works", "Internet.works"); entries that are not organizations (a ZIP code, a comment) have no page and are left out.
+const posRows = posData?.by_bill[bill.id] ?? [];
 const positions = (() => {
-  const rows = posData?.by_bill[bill.id] ?? [];
-  const slugs = orgData().slugs, out = new Map<string, (typeof rows)[number]>();
-  for (const r of rows) {
-    const slug = slugs[r.organization], k = slug ? `o:${slug}` : `n:${r.organization.toLowerCase()}`;
-    // The organization page's own record for this bill (any position, not only for or against).
-    const want = slug ? orgBySlug(slug)?.states[bill.jurisdiction.code]?.bills.find((b) => b.id === bill.id)?.position ?? null : null;
-    const have = out.get(k);
-    if (!have || (want && have.position !== want && r.position === want)) out.set(k, r);
+  const out = new Map<string, { slug: string; name: string; position: string }>();
+  for (const r of posRows) {
+    const slug = orgSlug(r.organization, bill.jurisdiction.code), o = slug ? orgBySlug(slug) : null;
+    if (!slug || !o || out.has(slug)) continue;
+    const position = o.states[bill.jurisdiction.code]?.bills.find((b) => b.id === bill.id)?.position;
+    if (position) out.set(slug, { slug, name: orgName(o.name), position });
   }
-  return [...out.values()];
+  return [...out.values()].sort((a, b) => a.name.localeCompare(b.name));
 })();
 const POS_ORDER = ["support", "oppose", "amend", "neutral", "lobbied", "monitor"] as const;
 const POS_LABEL: Record<string, string> = { support: "in support", oppose: "opposed", amend: "sought changes", neutral: "neutral or other", lobbied: "lobbied on it", monitor: "monitored it" };
@@ -178,10 +177,10 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
               {byPos.map((g) => (
                 <div class="positions">
                   <h3 class={`pos-${g.p}`}>{fmtNum(g.orgs.length)} {POS_LABEL[g.p]}</h3>
-                  <p>{g.orgs.map((x, i) => <>{i > 0 && ", "}{orgHref(x.organization) ? <a href={orgHref(x.organization)!}>{orgName(x.organization)}</a> : orgName(x.organization)}</>)}</p>
+                  <p>{g.orgs.map((x, i) => <>{i > 0 && ", "}<a href={url(`/lobbying/${x.slug}/`)}>{x.name}</a></>)}</p>
                 </div>
               ))}
-              <p class="note">Source: <a href={safeUrl(positions[0].source_url)}>{srcName}</a>, retrieved {apDate(posData.retrieved_at.slice(0, 10))}.</p>
+              <p class="note">Source: <a href={safeUrl(posRows[0].source_url)}>{srcName}</a>, retrieved {apDate(posData.retrieved_at.slice(0, 10))}.</p>
             </>
           ) : (
             <p class="quiet">No organization is on record about this bill in {posData.source ?? `${bill.jurisdiction.name}'s lobbying records`}.</p>

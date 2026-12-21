@@ -69,6 +69,12 @@ def test_an_academic_senate_is_an_organization():
     assert is_org("32BJ SEIU") and is_org("1199 SEIU United Healthcare Workers East")
     assert is_org("Faculty Senate of the University of Hawaii") and is_org("Associated Student Senate")
     assert not is_org("Please sponsor SB 3735 instead.") and is_org("Pleasant Valley Group")
+    for n in ["Mr", "Mr & Mrs Chris Wells", "home", "Law Firm", "My own practice", "representing my own professional opinion",
+              "individuals with disabilities", "Student at Calvert High School", "Myself, and the members owners of X"]:
+        assert not is_org(n), n
+    for n in ["Mrs. Smith's Bakeries", "Mr. Cooper Group", "Home Builders Association", "Students for Sensible Drug Policy",
+              "Law Firm Alliance", "Individual Development Fund"]:
+        assert is_org(n), n
 
 
 def test_same_day_records_keep_the_one_that_takes_a_side(tmp_path, monkeypatch):
@@ -98,3 +104,10 @@ def test_a_state_afl_cio_keeps_its_name():
     assert org_key("New York State AFL-CIO") == "NEW YORK STATE AFL CIO"
     assert org_key("California Labor Federation, AFL-CIO") == org_key("California Labor Federation")
     assert org_key("Towards Justice of Colorado (DBA Towards Justice)") == org_key("Towards Justice")
+
+
+def test_generic_names_are_split_by_state_and_initials_mean_one_body_per_state():
+    from tracker.orgs import state_key, GENERIC
+    assert state_key("IEA", "IL") == "ILLINOIS EDUCATION ASSOCIATION" and state_key("IEA", "CA") == "IEA"
+    assert state_key("SURJ", "MD") == state_key("Showing Up for Racial Justice Baltimore", "MD")
+    assert GENERIC.search("OFFICE OF THE GOVERNOR") and GENERIC.search("EL PASO COUNTY") and not GENERIC.search("TECHNET")

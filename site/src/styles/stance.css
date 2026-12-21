@@ -10,6 +10,7 @@
 .sm-shown:empty { display: none; }
 .sm-legend { display: grid; grid-template-columns: 1fr minmax(0, 52ch) 1fr; gap: 16px; align-items: end; margin-top: 14px; font-size: 13.5px; line-height: 1.4; }
 .sm-legend:empty { display: none; }
+.stance:not([data-ready]) .sm-hint { display: none; }
 .sm-legend .l { color: #1f4fa3; font-weight: 700; }
 .sm-legend .l.plain { color: var(--ink); }
 .sm-legend .r { color: #9b3324; font-weight: 700; text-align: right; }

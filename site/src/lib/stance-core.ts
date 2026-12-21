@@ -100,8 +100,9 @@ export type Placed = Node & { x: number; y: number; bw: number; bh: number; fs: 
 export type Model = {
   /** Width and height in CSS pixels; Hm is the height of the part around the center, above any bottom row. */
   W: number; H: number; Hm: number; cx: number; cy: number;
-  center: { w: number; h: number; fs: number; lines: string[]; sub: string };
-  legend: { l: string; r: string; m: string; plain: boolean };
+  center: { w: number; h: number; fs: number; lines: string[]; sub: string; kicker?: string };
+  /** `hint` describes the hover card, so it shows only once the script runs (see stance.css). */
+  legend: { l: string; r: string; m: string; plain: boolean; hint?: string };
   nodes: Placed[];
   rings: { rx: number; ry: number; label: string }[];
   bottomLabel: string; bottomY: number;
@@ -151,8 +152,8 @@ const SIDE_MAX = 9, BILL_SIDE_MAX = 10, FIRM_MAX = 18;
 export function buildModel(p: Payload, f: Filters, width = 1032): Model {
   const W = Math.max(480, Math.round(width));
   let L: Node[] = [], R: Node[] = [], B: Node[] = [], A: Node[] = [];
-  let legend = { l: "", r: "", m: "", plain: false }, bottomLabel = "", empty = "", shown = "", live = "";
-  let ringMax = 0, sub = p.center.sub;
+  let legend: Model["legend"] = { l: "", r: "", m: "", plain: false }, bottomLabel = "", empty = "", shown = "", live = "";
+  let ringMax = 0, sub = p.center.sub, kicker = p.center.kicker;
   const c = p.center.name;
   const orgNode = (o: number, side: Node["side"], w: number, note: string, color: string): Node =>
     ({ key: `o:${o}`, href: orgHref(p, o), label: p.orgs[o][0], note, side, w, color, dot: color, square: false });
@@ -160,7 +161,10 @@ export function buildModel(p: Payload, f: Filters, width = 1032): Model {
     const t = ties(p, f);
     const filtered = f.state !== "all" || f.topic !== "all";
     // Under filters the center says how many of its bills are left.
-    if (filtered) sub = `${fmtN(t.bills)} of ${plural(Object.keys(p.mine ?? {}).length, "state AI bill")}`;
+    if (filtered) {
+      sub = `${fmtN(t.bills)} of ${plural(Object.keys(p.mine ?? {}).length, "state AI bill")}`;
+      kicker = plural(new Set(centerBills(p, f).map((b) => p.bills[b][3])).size, "state");
+    }
     const mx = Math.max(1, ...t.same.concat(t.other).map((x) => x.shared));
     ringMax = mx;
     L = t.same.slice(0, SIDE_MAX).map((x) => orgNode(x.o, "L", x.shared / mx, `same side on ${x.agree} of ${plural(x.shared, "bill")}`, BLUE));
@@ -180,7 +184,7 @@ export function buildModel(p: Payload, f: Filters, width = 1032): Model {
     }
     const hasSides = Object.keys(p.mine ?? {}).length > 0;
     if (L.length || R.length) {
-      legend = { l: `${c.length <= 28 ? `On ${poss(c)} side` : "On the same side"} · ${fmtN(t.same.length)}`, r: `${fmtN(t.other.length)} · On the other side`, m: "Closer names shared more bills. Hover over or tab to a name to see the bills; click to go there.", plain: false };
+      legend = { l: `${c.length <= 28 ? `On ${poss(c)} side` : "On the same side"} · ${fmtN(t.same.length)}`, r: `${fmtN(t.other.length)} · On the other side`, m: "Closer names shared more bills. Click a name to go there.", hint: "Hover over or tab to a name to see the bills.", plain: false };
       const cut = L.length < t.same.length || R.length < t.other.length;
       shown = [cut ? `Showing up to ${SIDE_MAX} on each side, those that shared the most bills` : "", t.split.length ? `${fmtN(t.split.length)} split evenly and left off the map` : ""].filter(Boolean).join(" · ");
       live = `${plural(t.bills, "bill")}: ${fmtN(t.same.length)} ${t.same.length === 1 ? "organization" : "organizations"} on ${poss(c)} side, ${fmtN(t.other.length)} on the other side.`;
@@ -230,7 +234,7 @@ export function buildModel(p: Payload, f: Filters, width = 1032): Model {
     if (row.length) bottomLabel = `Below: ${[row.some((n) => n.square) ? firmWords : "", row.some((n) => !n.square) ? "organizations that named the same AI bills in Congress" : ""].filter(Boolean).join(" and ")}`;
     if (A.length && firmsShown < firmsAll) shown = `Showing ${firmWords}`;
   }
-  return { ...placed, legend, bottomLabel, empty, shown, live, label };
+  return { ...placed, center: { ...placed.center, kicker }, legend, bottomLabel, empty, shown, live, label };
 }
 
 /* ---------------- Layout ----------------
@@ -369,7 +373,7 @@ export function renderMap(p: Payload, m: Model): string {
   return `<div class="sm-canvas" data-w="${m.W}" style="--w:${m.W};height:${u(m.H)}">`
     + `<svg class="sm-svg" viewBox="0 0 ${m.W} ${m.H}" preserveAspectRatio="none" aria-hidden="true"><line class="sm-axis" x1="${m.cx}" y1="8" x2="${m.cx}" y2="${Math.round(m.Hm - 8)}"/><g class="sm-rings">${rings}</g>${lines}</svg>`
     + `<div aria-hidden="true">${ringLabels}</div>`
-    + `<div class="sm-center" style="top:${u(m.cy)};width:${u(m.center.w)}"><span class="sm-kicker">${esc(c.kicker)}</span><span class="sm-cname" style="font-size:${u(m.center.fs)}">${m.center.lines.map(esc).join("<br>")}</span>${m.center.sub ? `<span class="sm-sub">${esc(m.center.sub)}</span>` : ""}</div>`
+    + `<div class="sm-center" style="top:${u(m.cy)};width:${u(m.center.w)}"><span class="sm-kicker">${esc(m.center.kicker ?? c.kicker)}</span><span class="sm-cname" style="font-size:${u(m.center.fs)}">${m.center.lines.map(esc).join("<br>")}</span>${m.center.sub ? `<span class="sm-sub">${esc(m.center.sub)}</span>` : ""}</div>`
     + nodes
     + (m.bottomLabel ? `<span class="sm-bottom" style="top:${u(m.bottomY)}">${esc(m.bottomLabel)}</span>` : "")
     + `</div>`;
@@ -379,7 +383,7 @@ export function renderMap(p: Payload, m: Model): string {
 export function renderLegend(m: Model): string {
   if (!m.nodes.length) return "";
   const { l, r, mid, plain } = { ...m.legend, mid: m.legend.m };
-  return `<span class="l${plain ? " plain" : ""}">${plain ? "" : '<span aria-hidden="true">← </span>'}${esc(l)}</span><span class="m">${esc(mid)}</span><span class="r">${esc(r)}${r ? '<span aria-hidden="true"> →</span>' : ""}</span>`;
+  return `<span class="l${plain ? " plain" : ""}">${plain ? "" : '<span aria-hidden="true">← </span>'}${esc(l)}</span><span class="m">${esc(mid)}${m.legend.hint ? `<span class="sm-hint"> ${esc(m.legend.hint)}</span>` : ""}</span><span class="r">${esc(r)}${r ? '<span aria-hidden="true"> →</span>' : ""}</span>`;
 }
 
 /** The two columns shown instead of the map on narrow screens: same side and other side, every name a link.
@@ -450,7 +454,7 @@ export function why(p: Payload, f: Filters, key: string): null | { kicker: strin
     if (co) return {
       kicker: "In Congress", color: GRAY, title: `${c} and ${name} named ${co[1].length} of the same AI bills in their federal lobbying reports`,
       heads: [c, name], rows: co[1].slice(0, 5).map((b) => ({ ref: p.bills[b][1], t: p.bills[b][2], href: billHref(p, b), a: "Named", ac: GRAY, b: "Named", bc: GRAY })),
-      foot: (co[1].length > 5 ? `Showing 5 of the ${co[1].length} bills. ` : "") + "A federal report names the bills lobbied on but not a position for or against.", go: `Go to ${name}`, goHref: orgHref(p, o),
+      foot: (co[1].length > 5 ? `Showing 5 of the ${co[1].length} bills. ` : "") + "A federal report names the bills lobbied on and gives no position for or against.", go: `Go to ${name}`, goHref: orgHref(p, o),
     };
     return null;
   }
