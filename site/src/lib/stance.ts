@@ -153,7 +153,8 @@ class Builder {
 }
 const base = () => url("").replace(/\/$/, "");
 const placesOf = (o: Org) => {
-  const st = [...new Set([...orgSides(o).keys()].map((id) => billIndex().get(id)!.jurisdiction.code))];
+  // Every state where it is on record about an AI bill (any position), as the organization page's kicker counts them.
+  const st = Object.entries(o.states).filter(([, v]) => v.bills.some((b) => billIndex().has(b.id))).map(([code]) => code);
   const fed = (o.federal?.ai_reports ?? 0) > 0;
   const s = st.length === 1 ? STATES[st[0]] ?? st[0] : st.length ? `${st.length} states` : "";
   return [s, fed ? "Congress" : ""].filter(Boolean).join(" and ");
