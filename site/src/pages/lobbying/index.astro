@@ -47,9 +47,9 @@ const sideBar = (l: number, r: number, lt: string, rt: string) => ({ l, r, lt, r
 const orgRow = (o: Org): Row => {
   const c = sideCounts(o), n = c.sup + c.opp, fed = o.federal?.ai_spend ?? 0;
   const href = url(`/lobbying/${o.slug}/`), name = orgName(o.name);
-  if (!n) return { href, name, stat: fed ? `${money(fed)} federal` : "", bar: null, note: "No state sides; Congress only" };
+  if (!n) return { href, name, stat: fed ? `${money(fed)} federal, all issues` : "", bar: null, note: "No state sides; Congress only" };
   const t = ties(orgPayload(o), NO_FILTER);
-  return { href, name, stat: [plural(n, "state bill"), fed ? `${money(fed)} federal` : ""].filter(Boolean).join(" · "), bar: sideBar(t.same.length, t.other.length, `${t.same.length} same side`, `${t.other.length} other side`) };
+  return { href, name, stat: [plural(n, "state bill"), fed ? `${money(fed)} federal, all issues` : ""].filter(Boolean).join(" · "), bar: sideBar(t.same.length, t.other.length, `${t.same.length} same side`, `${t.other.length} other side`) };
 };
 const mostFights = [...all].map((o) => ({ o, n: (({ sup, opp }) => sup + opp)(sideCounts(o)) })).filter((x) => x.n > 0)
   .sort((a, b) => b.n - a.n || b.o.rank_spend - a.o.rank_spend || a.o.name.localeCompare(b.o.name)).slice(0, 5).map((x) => x.o);
@@ -65,7 +65,8 @@ const topFirms = [...allFirms].sort((a, b) => b.clients.length - a.clients.lengt
 const firmRows: Row[] = topFirms.map((f) => ({ href: firmHref(f), name: f.name, stat: `${plural(f.clients.length, "AI client")}${f.clients.length ? ", including " + f.clients.slice(0, 2).map((c) => orgName(c.name)).join(", ") : ""}`, bar: null }));
 const lists = [
   { id: "l-fights", title: "The organizations in the most fights", sub: "Organizations that registered a side on the most state AI bills. The bar counts organizations on its side and on the other side of those bills.", rows: mostFights.map(orgRow) },
-  { id: "l-companies", title: "AI companies", sub: "What the companies building AI did in the states, and how much they reported spending on federal lobbying.", rows: companies.map(orgRow) },
+  // Named by the organizations themselves, not sorted into a kind: the list is a handful of names people look up.
+  { id: "l-companies", title: `${companies.slice(0, 3).map((o) => orgName(o.name)).join(", ")} and others`, sub: "What each did on state AI bills, and its federal lobbying total for all issues in the quarters it lobbied on AI.", rows: companies.map(orgRow) },
   { id: "l-bills", title: "Bills people fought over", sub: "State bills with the most organizations registered for or against.", rows: billRows },
   { id: "l-firms", title: "Lobbying firms", sub: "Outside firms named most often in federal AI lobbying reports.", rows: firmRows },
 ].filter((l) => l.rows.length);
@@ -93,11 +94,11 @@ const updated = updatedOn();
   <form class="lsearch" role="search" action={url("/search/")} method="get" data-index={url("/lobbying/search-index.json")}>
     <label for="lq">Search {fmtNum(all.length)} organizations, {fmtNum(allFirms.length)} lobbying firms and AI bills</label>
     <div class="lbox">
-      <input id="lq" name="q" type="search" placeholder="Try OpenAI, a union, a lobbying firm or SB 53" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="lq-list" aria-autocomplete="list" />
+      <input id="lq" name="q" type="search" placeholder="Try OpenAI, a firm or SB 53" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="lq-list" aria-autocomplete="list" />
       <button type="submit">Search</button>
       <div class="lpop" id="lq-list" role="listbox" aria-label="Search results" hidden></div>
     </div>
-    <p class="lhelp" id="lq-status" aria-live="polite">Without JavaScript, this searches bills across the whole site.</p>
+    <p class="lhelp" id="lq-status" aria-live="polite"></p>
   </form>
 
   <div class="starts">
@@ -126,7 +127,7 @@ const updated = updatedOn();
       </section>
     ))}
   </div>
-  <p class="note">Sides are registered positions to support or oppose a state bill. "Sought changes," neutral and monitoring positions are not counted. Federal dollars are each filer's total for all issues in the quarters it reported lobbying on AI, and are not money spent on one bill or on AI alone.</p>
+  <p class="note">Sides are registered positions to support or oppose a state bill. "Sought changes," neutral and monitoring positions are not counted. Federal dollars are each filer's total for all issues in the quarters it reported lobbying on AI. They do not show money spent on one bill or on AI alone.</p>
 
   {sample && st && (st.same.length > 0 || st.other.length > 0) && (
     <section class="section howmap" aria-labelledby="hm-h">
@@ -271,6 +272,7 @@ const updated = updatedOn();
   const pop = document.getElementById("lq-list") as HTMLElement | null;
   const status = document.getElementById("lq-status");
   if (form && box && pop) {
+    if (status) status.textContent = "Type a name to see matches.";
     let idx: (Idx & { on: string[]; fn: string[]; bn: string[] }) | null = null;
     let loading: Promise<void> | null = null;
     let items: HTMLAnchorElement[] = [];
@@ -301,6 +303,16 @@ const updated = updatedOn();
       active = n;
       if (n >= 0) { box!.setAttribute("aria-activedescendant", items[n].id); items[n].scrollIntoView({ block: "nearest" }); } else box!.removeAttribute("aria-activedescendant");
     }
+    // Keep the popup inside the visible screen: bring the input to the top when it opens, then size the list to what is left.
+    function fit(scroll: boolean) {
+      const vh = window.visualViewport?.height ?? innerHeight;
+      if (scroll && box!.getBoundingClientRect().bottom > vh * 0.45) {
+        box!.scrollIntoView({ block: "start", behavior: "instant" as ScrollBehavior });
+        scrollBy(0, -12);
+      }
+      const room = vh - box!.getBoundingClientRect().bottom - 12;
+      pop!.style.maxHeight = `${Math.max(140, Math.min(room, vh * 0.7))}px`;
+    }
     function render() {
       const q = norm(box!.value);
       if (!idx || !q) { close(); return; }
@@ -308,14 +320,16 @@ const updated = updatedOn();
       const opt = (href: string, name: string, stat: string) => `<a role="option" id="lq-o${n++}" href="${esc(href)}" aria-selected="false"><span class="lq-n">${esc(name)}</span><span class="lq-s">${esc(stat)}</span></a>`;
       const grp = (title: string, rows: string) => (rows ? `<div role="group" aria-label="${title}"><div class="lq-g" aria-hidden="true">${title}</div>${rows}</div>` : "");
       const base = idx.u;
-      const o = hits(idx.on, q, 5).map((i) => { const [nm, sl, sd, fd] = idx!.o[i]; return opt(`${base}/lobbying/${sl}/`, nm, [sd ? pl(sd, "state bill") : "Congress only", fd ? `${money(fd)} federal` : ""].filter(Boolean).join(" · ")); }).join("");
+      const o = hits(idx.on, q, 5).map((i) => { const [nm, sl, sd, fd] = idx!.o[i]; return opt(`${base}/lobbying/${sl}/`, nm, [sd ? pl(sd, "state bill") : "Congress only", fd ? `${money(fd)} federal, all issues` : ""].filter(Boolean).join(" · ")); }).join("");
       const f = hits(idx.fn, q, 4).map((i) => { const [nm, sl, c] = idx!.f[i]; return opt(`${base}/lobbying/firms/${sl}/`, nm, pl(c, "AI client")); }).join("");
       const b = hits(idx.bn, q, 5).map((i) => { const [id, ref, nm, a, c] = idx!.b[i]; return opt(`${base}/bills/${id}/`, `${ref} ${nm}`, c < 0 ? `Named by ${pl(a, "organization")} in federal reports` : `${a} for · ${c} against`); }).join("");
       const html = grp("Organizations", o) + grp("Lobbying firms", f) + grp("Bills", b);
       pop!.innerHTML = html ? html + `<p class="lq-foot">Up and down arrows to move, Enter to open. Federal dollars are totals for all issues in quarters the organization lobbied on AI.</p>` : `<p class="lq-foot">No match. Press Enter to search the whole site.</p>`;
       items = [...pop!.querySelectorAll<HTMLAnchorElement>("a[role=option]")];
       active = -1;
+      const wasHidden = pop!.hidden;
       pop!.hidden = false; box!.setAttribute("aria-expanded", "true");
+      fit(wasHidden);
       if (status) status.textContent = items.length ? `${items.length} results. Use the up and down arrows to move.` : "No results.";
     }
     const start = () => { load().then(render); };
@@ -326,7 +340,7 @@ const updated = updatedOn();
       if (pop!.hidden || !items.length) { if (e.key === "ArrowDown" && box!.value) start(); return; }
       if (e.key === "ArrowDown") { e.preventDefault(); mark((active + 1) % items.length); }
       else if (e.key === "ArrowUp") { e.preventDefault(); mark(active <= 0 ? items.length - 1 : active - 1); }
-      else if (e.key === "Enter" && active >= 0) { e.preventDefault(); location.href = items[active].href; }
+      else if (e.key === "Enter") { e.preventDefault(); location.href = items[active >= 0 ? active : 0].href; }
     });
     document.addEventListener("click", (e) => { if (!form.contains(e.target as Node)) close(); });
     pop.addEventListener("mousedown", (e) => e.preventDefault());
@@ -338,17 +352,17 @@ const updated = updatedOn();
   .lsearch label { display: block; font-size: 0.85rem; color: var(--ink-3); margin-bottom: 6px; }
   .lbox { position: relative; display: flex; }
   .lbox input { flex: 1; min-width: 0; min-height: 58px; padding: 0 16px; border: 2px solid var(--ink); border-right: 0; border-radius: 0; font: 400 1.15rem var(--text); color: var(--ink); background: #fff; -webkit-appearance: none; appearance: none; }
-  .lbox input:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; }
+  .lbox input:focus, .lbox input:focus-visible { outline: 2px solid var(--enacted); outline-offset: 2px; box-shadow: none; }
   .lbox button { border: 2px solid var(--ink); border-radius: 0; background: var(--ink); color: #fff; font: 600 0.95rem var(--text); padding: 0 22px; cursor: pointer; }
   .lbox button:hover { background: #333; }
-  .lpop { position: absolute; z-index: 30; left: 0; right: 0; top: 100%; border: 2px solid var(--ink); border-top: 0; background: #fff; box-shadow: 0 16px 32px rgba(0,0,0,.12); max-height: 70vh; overflow-y: auto; }
+  .lpop { position: absolute; z-index: 30; left: 0; right: 0; top: 100%; box-sizing: border-box; max-width: 100%; border: 2px solid var(--ink); border-top: 0; background: #fff; box-shadow: 0 16px 32px rgba(0,0,0,.12); max-height: 70vh; overflow-y: auto; }
   .lpop[hidden] { display: none; }
-  .lq-g { padding: 10px 16px 3px; font-size: 0.7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #8f8a80; }
+  .lq-g { padding: 10px 16px 3px; font-size: 0.7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
   .lpop a[role=option] { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 9px 16px; text-decoration: none; color: var(--ink); min-height: 44px; }
   .lpop a[role=option][aria-selected=true], .lpop a[role=option]:hover { background: var(--wash); }
   .lq-n { font-size: 1rem; min-width: 0; }
   .lq-s { flex: none; font-size: 0.8rem; color: var(--ink-3); text-align: right; }
-  .lq-foot { margin: 0; padding: 8px 16px; border-top: 1px solid var(--rule); font-size: 0.75rem; color: #8f8a80; max-width: none; }
+  .lq-foot { margin: 0; padding: 8px 16px; border-top: 1px solid var(--rule); font-size: 0.75rem; color: var(--ink-3); max-width: none; }
   .lhelp { margin: 6px 0 0; font-size: 0.78rem; color: var(--ink-3); }
   .starts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 40px; margin-top: 48px; }
   .start { min-width: 0; }
@@ -365,6 +379,7 @@ const updated = updatedOn();
   .s-bar { flex: none; width: 190px; }
   .bar { display: flex; height: 8px; background: #efede8; }
   .bar i { display: block; min-width: 2px; }
+  .bar i[style*="flex:0 "] { min-width: 0; }
   .bar .bl { background: var(--enacted); }
   .bar .br { background: var(--vetoed); }
   .bar-t { white-space: nowrap; display: flex; justify-content: space-between; gap: 8px; margin-top: 3px; font-size: 0.7rem; color: var(--ink-3); }

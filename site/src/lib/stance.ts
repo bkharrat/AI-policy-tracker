@@ -76,19 +76,25 @@ export function firmName(raw: string): string {
   const base = raw.replace(/\s*\([^)]*\)/g, " ").replace(/\s*,?\s*\b(?:f\.?\s?k\.?\s?a\.?|d\.?\s?b\.?\s?a\.?|formerly)(?:\s|$).*$/i, "").replace(/\s+/g, " ").trim();
   // Filed names are usually all capitals; keep the short ones that are initials (DLA, BGR, CGCN, DC) as capitals.
   const acr = new Set(base.split(/[\s,]+/).map((w) => w.replace(/[^A-Za-z&+-]/g, "")).filter((w) => w === w.toUpperCase() && /[A-Z]/.test(w) && !FIRM_WORDS.has(w) && ((w.length <= 3 && !w.includes("-")) || (w.length === 4 && !/[AEIOU]/.test(w)))));
-  let n = orgName(base).replace(/-([a-z])/g, (_, c) => "-" + c.toUpperCase()).replace(/\bMc([a-z])/g, (_, c) => "Mc" + c.toUpperCase()).replace(/\bU\.s\.?(?=\s|$)/g, "U.S.")
+  let n = orgName(base, true).replace(/[-/+]([a-z])/g, (m, c) => m[0] + c.toUpperCase()).replace(/\b([A-Z]\d)([a-z])\b/g, (_, a, c) => a + c.toUpperCase()).replace(/\bMc([a-z])/g, (_, c) => "Mc" + c.toUpperCase()).replace(/\b([OD])'([a-z])/g, (_, a, c) => `${a}'${c.toUpperCase()}`).replace(/\bU\.s\.?(?=\s|$)/g, "U.S.")
+    .replace(/\s+L\.l\.c\.?(?=\s)/gi, "").replace(/\b([A-Z])\.([a-z])\./g, (_, a, b) => `${a}.${b.toUpperCase()}.`)
     .replace(/[A-Za-z&+]+/g, (w) => (acr.has(w.toUpperCase()) ? w.toUpperCase() : w));
-  for (let i = 0; i < 2; i++) n = n.replace(/,?\s+(?:LLC|L\.L\.C\.?|LLP|L\.L\.P\.?|PLLC|Inc\.?|Incorporated|P\.?C\.?|Corp\.?|Ltd\.?)\.?$/i, "").replace(/,\s*$/, "").trim();
-  return n || orgName(raw);
+  for (let i = 0; i < 2; i++) n = n.replace(/,?\s+(?:LLC|L\.L\.C\.?|LLP|L\.L\.P\.?|PLLC|Inc\.?|Incorporated|P\.?C\.?|P\.?A\.?|Corp\.?|Ltd\.?)\.?$/i, "").replace(/,\s*$/, "").replace(/(\w{4,})\.$/, "$1").trim();
+  return (n || orgName(raw)).replace(/\b(Arentfox|Grayrobinson|Mcguirewoods|McGuirewoods|Onmessage|Diroma|Laduca|Desimone|Dinino)\b/g, (w) => FIRM_CASE[w.toLowerCase()]);
 }
+/** Firms whose names carry a capital inside a word, which title case loses. */
+const FIRM_CASE: Record<string, string> = { arentfox: "ArentFox", grayrobinson: "GrayRobinson", mcguirewoods: "McGuireWoods", onmessage: "OnMessage", diroma: "DiRoma", laduca: "LaDuca", desimone: "DeSimone", dinino: "DiNino" };
 const slugify = (s: string) => s.toLowerCase().replace(/&/g, " and ").replace(/['’.]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+/** The firms named on its federal AI reports, leaving out its own name: a report it filed itself is in-house,
+ *  the same test the organization page's report ledger uses. */
+export const outsideFirms = (o: Org) => (o.federal?.firms ?? []).filter((r) => !o.aka.some((n) => n.toUpperCase() === r.toUpperCase()) && o.name.toUpperCase() !== r.toUpperCase());
 let _firms: Map<string, Firm> | null = null;
 let _firmByRaw: Map<string, Firm> | null = null;
 function buildFirms() {
   _firms = new Map(); _firmByRaw = new Map();
   const used = new Set<string>();
   const raws = new Map<string, Org[]>();
-  for (const o of orgs()) for (const r of o.federal?.firms ?? []) raws.set(r, [...(raws.get(r) ?? []), o]);
+  for (const o of orgs()) for (const r of outsideFirms(o)) raws.set(r, [...(raws.get(r) ?? []), o]);
   for (const [raw, clients] of [...raws.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))) {
     const name = firmName(raw);
     let slug = slugify(name) || "firm", n = 2;
@@ -101,7 +107,7 @@ function buildFirms() {
 export const firms = () => { if (!_firms) buildFirms(); return [..._firms!.values()]; };
 export const firmByRaw = (raw: string) => { if (!_firmByRaw) buildFirms(); return _firmByRaw!.get(raw) ?? null; };
 export const firmHref = (f: Firm) => url(`/lobbying/firms/${f.slug}/`);
-export const firmsOf = (o: Org) => (o.federal?.firms ?? []).map(firmByRaw).filter((f): f is Firm => !!f);
+export const firmsOf = (o: Org) => outsideFirms(o).map(firmByRaw).filter((f): f is Firm => !!f);
 
 /** State bills on which one client of the firm registered for and another against. */
 export function firmSplits(f: Firm) {
@@ -125,7 +131,9 @@ export function sameFight(id: string, limit = 6) {
   return [...shared.entries()].filter(([, n]) => n >= 5).map(([b, n]) => {
     const s = billSides(b), size = s.pro.length + s.con.length;
     return { bill: billIndex().get(b)!, shared: n, score: n / (on.size + size - n), pro: s.pro.length, con: s.con.length };
-  }).sort((a, b) => b.score - a.score || b.shared - a.shared).slice(0, limit);
+  }).sort((a, b) => b.score - a.score || b.shared - a.shared).slice(0, limit)
+    // Chosen by how much they overlap, then shown most shared organizations first.
+    .sort((a, b) => b.shared - a.shared || b.score - a.score);
 }
 
 /* ---- Payloads for the map (see stance-core.ts) ---- */
@@ -153,9 +161,12 @@ class Builder {
 }
 const base = () => url("").replace(/\/$/, "");
 const placesOf = (o: Org) => {
-  // Every state where it is on record about an AI bill (any position), as the organization page's kicker counts them.
-  const st = Object.entries(o.states).filter(([, v]) => v.bills.some((b) => billIndex().has(b.id))).map(([code]) => code);
-  const fed = (o.federal?.ai_reports ?? 0) > 0;
+  // Where it registered for or against a state AI bill, as the lede counts them; with no sides, every state where it
+  // is on record about an AI bill, as the page's kicker counts them.
+  const sideSt = [...new Set([...orgSides(o).keys()].map((id) => billIndex().get(id)!.jurisdiction.code))];
+  const st = sideSt.length ? sideSt : Object.entries(o.states).filter(([, v]) => v.bills.some((b) => billIndex().has(b.id))).map(([code]) => code);
+  // "And Congress" only when the map's center is about federal ties, with no state sides to count.
+  const fed = !sideSt.length && (o.federal?.ai_reports ?? 0) > 0;
   const s = st.length === 1 ? STATES[st[0]] ?? st[0] : st.length ? `${st.length} states` : "";
   return [s, fed ? "Congress" : ""].filter(Boolean).join(" and ");
 };
@@ -167,10 +178,10 @@ export function orgPayload(o: Org): Payload {
   for (const [id, v] of orgSides(o)) mine[B.bill(billIndex().get(id)!, true)] = v.pos;
   const fed = coNamed(o).slice(0, 20).map(({ org, bills: bs }) => [B.org(org), bs.map((b) => B.bill(b, false))] as [number, number[]]);
   const c = sideCounts(o), n = c.sup + c.opp;
-  const fedSpend = o.federal?.ai_spend ?? 0;
+  // The federal amount is left to the page's lede, where it can be described in full (all issues, AI quarters).
   return {
     kind: "org", base: base(),
-    center: { name: orgName(o.name), href: url(`/lobbying/${o.slug}/`), kicker: placesOf(o) || "Organization", sub: [n ? `${n} state AI ${n === 1 ? "bill" : "bills"}` : "No state sides", fedSpend ? `${fmt(fedSpend)} federal, all issues` : ""].filter(Boolean).join(" · "), self },
+    center: { name: orgName(o.name), href: url(`/lobbying/${o.slug}/`), kicker: placesOf(o) || "Organization", sub: n ? `For or against ${n} state AI ${n === 1 ? "bill" : "bills"}` : "No side on a state AI bill", self },
     orgs: B.orgs, bills: B.bills, sides: B.sides, mine,
     firms: firmsOf(o).map((f) => [f.name, f.slug, f.clients.length]),
     fed,
@@ -182,7 +193,7 @@ export function firmPayload(f: Firm): Payload {
   const clients = f.clients.map((o) => [B.org(o), fedAiBills(o).slice(0, 8).map((b) => B.bill(b, false))] as [number, number[]]);
   return {
     kind: "firm", base: base(),
-    center: { name: f.name, href: firmHref(f), kicker: "Lobbying firm · Washington", sub: `${f.clients.length} AI ${f.clients.length === 1 ? "client" : "clients"}` },
+    center: { name: f.name, href: firmHref(f), kicker: "Federal lobbying firm", sub: `${f.clients.length} AI ${f.clients.length === 1 ? "client" : "clients"}` },
     orgs: B.orgs, bills: B.bills, sides: B.sides, clients,
   };
 }

@@ -1,7 +1,7 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StanceMap from "../../components/StanceMap.astro";
-import { billPayload, sameFight, billSides, orgBySlug, orgSides } from "../../lib/stance";
+import { billPayload, sameFight, billSides, orgBySlug } from "../../lib/stance";
 import { newsForBill, bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, orgData, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, billRef, statusWords, type Bill, safeUrl } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
@@ -52,8 +52,8 @@ const positions = (() => {
   const slugs = orgData().slugs, out = new Map<string, (typeof rows)[number]>();
   for (const r of rows) {
     const slug = slugs[r.organization], k = slug ? `o:${slug}` : `n:${r.organization.toLowerCase()}`;
-    const rec = slug ? orgSides(orgBySlug(slug) ?? ({ states: {} } as any)).get(bill.id) : undefined;
-    const want = rec ? (rec.pos === "s" ? "support" : "oppose") : null;
+    // The organization page's own record for this bill (any position, not only for or against).
+    const want = slug ? orgBySlug(slug)?.states[bill.jurisdiction.code]?.bills.find((b) => b.id === bill.id)?.position ?? null : null;
     const have = out.get(k);
     if (!have || (want && have.position !== want && r.position === want)) out.set(k, r);
   }
@@ -140,7 +140,7 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
       {mapPayload && (
         <>
           <h2>Who stands where on this bill</h2>
-          <p class="section-note">{mapLine} Registering on the same side is agreement on the record, not coordination.</p>
+          <p class="section-note">{mapLine} Registering on the same side is agreement on the record. It does not show that the organizations worked together.</p>
           <StanceMap payload={mapPayload} heading="Who stands where on this bill" />
           {fights.length > 0 && (
             <div class="same-fight">

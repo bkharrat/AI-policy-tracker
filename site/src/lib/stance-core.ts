@@ -100,7 +100,7 @@ export type Placed = Node & { x: number; y: number; bw: number; bh: number; fs: 
 export type Model = {
   /** Width and height in CSS pixels; Hm is the height of the part around the center, above any bottom row. */
   W: number; H: number; Hm: number; cx: number; cy: number;
-  center: { w: number; h: number; fs: number; lines: string[] };
+  center: { w: number; h: number; fs: number; lines: string[]; sub: string };
   legend: { l: string; r: string; m: string; plain: boolean };
   nodes: Placed[];
   rings: { rx: number; ry: number; label: string }[];
@@ -152,22 +152,25 @@ export function buildModel(p: Payload, f: Filters, width = 1032): Model {
   const W = Math.max(480, Math.round(width));
   let L: Node[] = [], R: Node[] = [], B: Node[] = [], A: Node[] = [];
   let legend = { l: "", r: "", m: "", plain: false }, bottomLabel = "", empty = "", shown = "", live = "";
-  let ringMax = 0;
+  let ringMax = 0, sub = p.center.sub;
   const c = p.center.name;
   const orgNode = (o: number, side: Node["side"], w: number, note: string, color: string): Node =>
     ({ key: `o:${o}`, href: orgHref(p, o), label: p.orgs[o][0], note, side, w, color, dot: color, square: false });
   if (p.kind === "org") {
     const t = ties(p, f);
     const filtered = f.state !== "all" || f.topic !== "all";
+    // Under filters the center says how many of its bills are left.
+    if (filtered) sub = `${fmtN(t.bills)} of ${plural(Object.keys(p.mine ?? {}).length, "state AI bill")}`;
     const mx = Math.max(1, ...t.same.concat(t.other).map((x) => x.shared));
     ringMax = mx;
     L = t.same.slice(0, SIDE_MAX).map((x) => orgNode(x.o, "L", x.shared / mx, `same side on ${x.agree} of ${plural(x.shared, "bill")}`, BLUE));
     R = t.other.slice(0, SIDE_MAX).map((x) => orgNode(x.o, "R", x.shared / mx, `other side on ${x.shared - x.agree} of ${plural(x.shared, "bill")}`, BRICK));
     let hasFirms = false, hasCo = false;
     if (!filtered) {
-      // Ties in Washington: firms it hired, then organizations whose federal reports named the same AI bills.
-      // An organization already on the map for its state positions is not drawn a second time.
-      const onMap = new Set([...L, ...R].map((n) => n.key));
+      // Ties in Congress: firms it hired, then organizations whose federal reports named the same AI bills.
+      // An organization tied to it through state bills (same side, other side or split, drawn or not) is left out, so
+      // every name in this row is explained by the federal reports alone.
+      const onMap = new Set([...t.same, ...t.other, ...t.split].map((x) => `o:${x.o}`));
       const room = L.length + R.length ? 6 : 12;
       const firms = (p.firms ?? []).slice(0, Math.min(4, room)).map(([n, slug]): Node => ({ key: `f:${slug}`, href: firmHref(p, slug), label: n, note: "its lobbying firm", side: "B", w: 0.5, color: INK, dot: "#121212", square: true }));
       const co = (p.fed ?? []).filter(([o]) => !onMap.has(`o:${o}`)).slice(0, room - firms.length)
@@ -179,7 +182,7 @@ export function buildModel(p: Payload, f: Filters, width = 1032): Model {
     if (L.length || R.length) {
       legend = { l: `${c.length <= 28 ? `On ${poss(c)} side` : "On the same side"} · ${fmtN(t.same.length)}`, r: `${fmtN(t.other.length)} · On the other side`, m: "Closer names shared more bills. Hover over or tab to a name to see the bills; click to go there.", plain: false };
       const cut = L.length < t.same.length || R.length < t.other.length;
-      shown = [cut ? `Showing up to ${SIDE_MAX} on each side, those that shared the most bills` : "", t.split.length ? `${fmtN(t.split.length)} split evenly, not shown` : ""].filter(Boolean).join(" · ");
+      shown = [cut ? `Showing up to ${SIDE_MAX} on each side, those that shared the most bills` : "", t.split.length ? `${fmtN(t.split.length)} split evenly and left off the map` : ""].filter(Boolean).join(" · ");
       live = `${plural(t.bills, "bill")}: ${fmtN(t.same.length)} ${t.same.length === 1 ? "organization" : "organizations"} on ${poss(c)} side, ${fmtN(t.other.length)} on the other side.`;
     } else {
       const ev = t.split.length ? `the ${plural(t.split.length, "organization")} that took sides on the same bills agreed with ${c} as often as not, so none is on either side.` : "";
@@ -188,11 +191,11 @@ export function buildModel(p: Payload, f: Filters, width = 1032): Model {
         empty = ev ? ev[0].toUpperCase() + ev.slice(1) : hasSides ? `No other organization registered for or against the same state AI bills as ${c}.` : `${c} took no recorded side for or against a state AI bill.`;
         hasFirms = A.some((n) => n.square); hasCo = A.some((n) => !n.square);
         empty += A.length
-          ? ` The map shows its ties in Washington instead: ${[hasFirms ? "the lobbying firms it hired" : "", hasCo ? "organizations whose federal reports named the same AI bills" : ""].filter(Boolean).join(" and ")}.`
-          : " It has no ties in Washington on our records either, so there is no map to draw.";
+          ? ` The map shows its ties in Congress instead: ${[hasFirms ? "the lobbying firms it hired" : "", hasCo ? "organizations whose federal reports named the same AI bills" : ""].filter(Boolean).join(" and ")}.`
+          : " It has no ties in Congress on our records either, so there is no map to draw.";
       }
       live = empty;
-      if (A.length) legend = { l: "Ties in Washington", r: "", m: "Its lobbying firms and the organizations whose federal reports named the same AI bills. Click a name to go there.", plain: true };
+      if (A.length) legend = { l: "Ties in Congress", r: "", m: "Its lobbying firms and the organizations whose federal reports named the same AI bills. Click a name to go there.", plain: true };
     }
   } else if (p.kind === "firm") {
     const cl = p.clients ?? [];
@@ -200,7 +203,7 @@ export function buildModel(p: Payload, f: Filters, width = 1032): Model {
     const mx = Math.max(1, ...cl.map(([o]) => fedOf(o)));
     A = cl.slice().sort((a, b) => fedOf(b[0]) - fedOf(a[0]) || p.orgs[a[0]][0].localeCompare(p.orgs[b[0]][0])).slice(0, FIRM_MAX)
       .map(([o]) => orgNode(o, "A", Math.sqrt(fedOf(o) / mx), fedOf(o) ? `${money(fedOf(o))} federal, all issues` : "no federal amount", INK));
-    legend = { l: "Its clients on AI", r: "", m: "Closer names reported more federal lobbying in the quarters they lobbied on AI: their totals for all issues, not payments to this firm. Click a name to go there.", plain: true };
+    legend = { l: "Its clients on AI", r: "", m: "Closer names reported more federal lobbying, all issues, in the quarters they lobbied on AI. Click a name to go there.", plain: true };
     shown = cl.length > FIRM_MAX ? `Showing the ${FIRM_MAX} clients that reported the most, of ${fmtN(cl.length)}` : "";
     if (!A.length) empty = `No client of ${c} is on our records.`;
   } else {
@@ -215,10 +218,10 @@ export function buildModel(p: Payload, f: Filters, width = 1032): Model {
     shown = pro.length > BILL_SIDE_MAX || con.length > BILL_SIDE_MAX ? `Showing up to ${BILL_SIDE_MAX} on each side, those that took sides on the most state AI bills` : "";
     if (!L.length && !R.length) empty = "No organization registered for or against this bill.";
   }
-  const label = p.kind === "firm" ? `Map of ${poss(c)} clients on AI` : A.length ? `Map of ${poss(c)} ties in Washington`
+  const label = p.kind === "firm" ? `Map of ${poss(c)} clients on AI` : A.length ? `Map of ${poss(c)} ties in Congress`
     : p.kind === "bill" ? `Map of organizations registered for ${c}, on the left, and against it, on the right`
     : `Map of organizations on ${poss(c)} side of state AI bills, on the left, and on the other side, on the right`;
-  const placed = layout(p, W, L, R, A, B, ringMax, p.kind === "org");
+  const placed = layout(p, W, L, R, A, B, ringMax, p.kind === "org", sub);
   if (p.kind === "org") {
     // Say how many of its firms are drawn when not all fit (at most four, fewer if the bottom row runs out of room).
     const firmsAll = (p.firms ?? []).length, firmsShown = placed.nodes.filter((n) => n.square).length;
@@ -247,15 +250,15 @@ function sizeNode(n: Node, W: number): Placed {
   return { ...n, fs, lines, cut, x: 0, y: 0, bw: Math.ceil(Math.max(nameW, textWidth(n.note, 11.5)) + 16), bh: Math.ceil(lines.length * fs * 1.2 + 23) };
 }
 
-function centerBox(p: Payload, W: number) {
+function centerBox(p: Payload, W: number, sub: string) {
   const w = Math.min(310, Math.round(W * 0.3)), inner = w - 18, name = p.center.name;
   let fs = 21, lines: string[] = [];
   for (const s of [33, 28, 24, 21]) if (textWidth(name, s, DISP) <= inner) { fs = s; lines = [name]; break; }
   if (!lines.length) for (const s of [28, 24, 21]) { const r = wrapText(name, s, inner, s === 21 ? 3 : 2, DISP); fs = s; lines = r.lines; if (!r.cut) break; }
   const k = p.center.kicker.toUpperCase();
   const kLines = Math.ceil((textWidth(k, 11) + k.length * 1.1) / inner);
-  const sLines = p.center.sub ? wrapText(p.center.sub, 13, inner, 4).lines.length : 0;
-  return { w, h: Math.ceil(20 + kLines * 14 + 6 + lines.length * fs * 1.05 + (sLines ? 8 + sLines * 18 : 0) + 4), fs, lines };
+  const sLines = sub ? wrapText(sub, 13, inner, 4).lines.length : 0;
+  return { w, h: Math.ceil(20 + kLines * 14 + 6 + lines.length * fs * 1.05 + (sLines ? 8 + sLines * 18 : 0) + 4), fs, lines, sub };
 }
 
 function relax(ns: Placed[], fixed: Box[], W: number, Hm: number, cx: number) {
@@ -293,8 +296,8 @@ const clear = (ns: Box[], fixed: Box[]) => {
   return true;
 };
 
-function layout(p: Payload, W: number, L: Node[], R: Node[], A: Node[], B: Node[], ringMax: number, withRings: boolean) {
-  const center = centerBox(p, W), cx = W / 2;
+function layout(p: Payload, W: number, L: Node[], R: Node[], A: Node[], B: Node[], ringMax: number, withRings: boolean, sub: string) {
+  const center = centerBox(p, W, sub), cx = W / 2;
   const sz = (list: Node[]) => list.map((n) => sizeNode(n, W));
   const sL = sz(L), sR = sz(R), sA = sz(A);
   // The bottom row keeps only the names that fit side by side.
@@ -366,7 +369,7 @@ export function renderMap(p: Payload, m: Model): string {
   return `<div class="sm-canvas" data-w="${m.W}" style="--w:${m.W};height:${u(m.H)}">`
     + `<svg class="sm-svg" viewBox="0 0 ${m.W} ${m.H}" preserveAspectRatio="none" aria-hidden="true"><line class="sm-axis" x1="${m.cx}" y1="8" x2="${m.cx}" y2="${Math.round(m.Hm - 8)}"/><g class="sm-rings">${rings}</g>${lines}</svg>`
     + `<div aria-hidden="true">${ringLabels}</div>`
-    + `<div class="sm-center" style="top:${u(m.cy)};width:${u(m.center.w)}"><span class="sm-kicker">${esc(c.kicker)}</span><span class="sm-cname" style="font-size:${u(m.center.fs)}">${m.center.lines.map(esc).join("<br>")}</span>${c.sub ? `<span class="sm-sub">${esc(c.sub)}</span>` : ""}</div>`
+    + `<div class="sm-center" style="top:${u(m.cy)};width:${u(m.center.w)}"><span class="sm-kicker">${esc(c.kicker)}</span><span class="sm-cname" style="font-size:${u(m.center.fs)}">${m.center.lines.map(esc).join("<br>")}</span>${m.center.sub ? `<span class="sm-sub">${esc(m.center.sub)}</span>` : ""}</div>`
     + nodes
     + (m.bottomLabel ? `<span class="sm-bottom" style="top:${u(m.bottomY)}">${esc(m.bottomLabel)}</span>` : "")
     + `</div>`;
@@ -392,10 +395,11 @@ export function renderColumns(p: Payload, f: Filters): string {
       left = t.same.slice(0, SIDE_MAX).map((x) => item(orgHref(p, x.o), `o:${x.o}`, p.orgs[x.o][0], `${x.agree} of ${plural(x.shared, "bill")}`, x.shared / mx, BLUE, false)).join("");
       right = t.other.slice(0, SIDE_MAX).map((x) => item(orgHref(p, x.o), `o:${x.o}`, p.orgs[x.o][0], `${x.shared - x.agree} of ${plural(x.shared, "bill")}`, x.shared / mx, BRICK, true)).join("");
     } else if (f.state === "all" && f.topic === "all" && ((p.firms ?? []).length || (p.fed ?? []).length)) {
-      // No state sides in common: the same Washington ties the map shows.
-      one = true; lh = "Ties in Washington";
+      // No state sides in common: the same ties in Congress the map shows, leaving out anyone tied through state bills.
+      one = true; lh = "Ties in Congress";
+      const tied = new Set([...t.same, ...t.other, ...t.split].map((x) => x.o));
       left = [...(p.firms ?? []).slice(0, 4).map(([n, slug]) => item(firmHref(p, slug), `f:${slug}`, n, "its lobbying firm", 0.5, "#2b2b2b", false)),
-        ...(p.fed ?? []).slice(0, 12 - Math.min(4, (p.firms ?? []).length)).map(([o, bs]) => item(orgHref(p, o), `o:${o}`, p.orgs[o][0], `named ${bs.length} of the same bills in Congress`, 0.5, "#2b2b2b", false))].join("");
+        ...(p.fed ?? []).filter(([o]) => !tied.has(o)).slice(0, 12 - Math.min(4, (p.firms ?? []).length)).map(([o, bs]) => item(orgHref(p, o), `o:${o}`, p.orgs[o][0], `named ${bs.length} of the same bills in Congress`, 0.5, "#2b2b2b", false))].join("");
     } else return "";
   } else if (p.kind === "bill") {
     const [pro, con] = p.sides[0] ?? [[], []];
@@ -438,7 +442,7 @@ export function why(p: Payload, f: Filters, key: string): null | { kicker: strin
         title: split ? `${c} and ${name} agreed on ${tie.agree} of ${plural(tie.shared, "bill")} and split on the rest`
           : same ? `${c} and ${name} took the same side on ${tie.agree} of ${plural(tie.shared, "bill")}` : `${c} and ${name} took opposite sides on ${tie.shared - tie.agree} of ${plural(tie.shared, "bill")}`,
         heads: [c, name], rows,
-        foot: (tie.shared > 5 ? `Showing 5 of the ${tie.shared} bills. ` : "") + (same || split ? "Taking the same side is agreement on the record, not proof the two worked together." : ""),
+        foot: (tie.shared > 5 ? `Showing 5 of the ${tie.shared} bills. ` : "") + (same || split ? "Taking the same side is agreement on the record. It does not show that the two worked together." : ""),
         go: `Go to ${name}`, goHref: orgHref(p, o),
       };
     }
@@ -461,7 +465,7 @@ export function why(p: Payload, f: Filters, key: string): null | { kicker: strin
     return {
       kicker: "Client", color: "#121212", title: `${name} hired ${c}`, heads: [name, ""],
       rows: (cl?.[1] ?? []).slice(0, 5).map((b) => ({ ref: p.bills[b][1], t: p.bills[b][2], href: billHref(p, b), a: "Named", ac: GRAY, b: "", bc: GRAY })),
-      foot: `${fed ? `${money(fed)} in federal lobbying in quarters it lobbied on AI, all issues. ` : ""}${sup + opp ? `On state AI bills: ${sup} for, ${opp} against.` : "No recorded side on a state AI bill."}`,
+      foot: `${(cl?.[1] ?? []).length ? "The bills are those its federal AI reports named, through any firm or in-house. " : ""}${fed ? `${money(fed)} in federal lobbying in quarters it lobbied on AI, all issues. ` : ""}${sup + opp ? `On state AI bills: ${sup} for, ${opp} against.` : "No recorded side on a state AI bill."}`,
       go: `Go to ${name}`, goHref: orgHref(p, o),
     };
   }

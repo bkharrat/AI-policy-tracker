@@ -22,8 +22,8 @@ const hasMap = model.nodes.length > 0;
   {choices && <script type="application/json" data-stance-names set:html={JSON.stringify(FILTER_NAMES).replace(/</g, "\\u003c")}></script>}
   {choices && (
     <div class="sm-filters">
-      <label>Where <select data-filter="state" autocomplete="off">{choices.states.map((o) => <option value={o.v}>{`${o.t} (${o.n})`}</option>)}</select></label>
-      <label>Topic <select data-filter="topic" autocomplete="off">{choices.topics.map((o) => <option value={o.v}>{`${o.t} (${o.n})`}</option>)}</select></label>
+      <label hidden data-needs-js>Where <select data-filter="state" autocomplete="off">{choices.states.map((o) => <option value={o.v}>{`${o.t} (${o.n})`}</option>)}</select></label>
+      <label hidden data-needs-js>Topic <select data-filter="topic" autocomplete="off">{choices.topics.map((o) => <option value={o.v}>{`${o.t} (${o.n})`}</option>)}</select></label>
       <span class="sm-shown" data-shown>{model.shown}</span>
     </div>
   )}

@@ -2,8 +2,8 @@
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
 import StanceMap from "../../components/StanceMap.astro";
-import { orgs, orgData, url, fmtMoney, fmtDate, apDate, plural, STATE_NAME, POSITION_LABEL, TOPICS, orgName, plainName, billRef, statusWords, bucket, type Org, type Bill, safeUrl } from "../../lib/data";
-import { billIndex, orgPayload, orgSides, sideCounts, billSides, firmByRaw, firmHref, coNamed, type Firm } from "../../lib/stance";
+import { orgs, orgData, url, fmtMoney, apDate, plural, STATE_NAME, POSITION_LABEL, TOPICS, orgName, plainName, billRef, statusWords, bucket, type Org, type Bill, safeUrl } from "../../lib/data";
+import { billIndex, orgPayload, orgSides, sideCounts, billSides, firmByRaw, firmHref, coNamed, outsideFirms, type Firm } from "../../lib/stance";
 import { ties, NO_FILTER } from "../../lib/stance-core";
 
 export function getStaticPaths() {
@@ -34,7 +34,8 @@ const topSame = leaders(t.same, (x) => x.agree);
 const topOther = leaders(t.other, (x) => x.shared - x.agree);
 const names = (list: { o: number }[]) => list.map((x) => pname(x.o)).join(" and ");
 const fedTies = coNamed(o);
-const firmList = (f?.firms ?? []).map((raw) => ({ raw, firm: firmByRaw(raw) as Firm | null }));
+// Outside firms only: a report the organization filed under its own name is in-house, not a firm it hired.
+const firmList = (f ? outsideFirms(o) : []).map((raw) => ({ raw, firm: firmByRaw(raw) as Firm | null }));
 const hasMap = t.same.length + t.other.length + t.split.length > 0 || (payload.fed?.length ?? 0) > 0 || (payload.firms?.length ?? 0) > 0;
 
 // ---- Quarterly federal spending in quarters with AI lobbying, 2025 Q1 through the latest quarter on record.
@@ -63,27 +64,29 @@ const fedActive = (f?.ai_reports ?? 0) > 0;
 const stCodes = states.filter((s) => s.groups.length).map((s) => s.code);
 const places = [stCodes.length === 1 ? STATE_NAME(stCodes[0]) : stCodes.length ? `${stCodes.length} states` : "", fedActive ? "Congress" : ""].filter(Boolean).join(" and ");
 const kicker = places ? `AI lobbying in ${places}` : "AI lobbying, 2025–26";
-const where = (codes: string[]) => (codes.length === 1 ? STATE_NAME(codes[0]) : `${codes.length} states`);
+const num = (n: number) => (["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"][n] ?? n.toLocaleString("en-US"));
+const pl = (n: number, one: string, many = one + "s") => `${num(n)} ${n === 1 ? one : many}`;
+const where = (codes: string[]) => (codes.length === 1 ? STATE_NAME(codes[0]) : `${num(codes.length)} states`);
 const fedSentence = f && f.ai_spend > 0 ? `Reported ${fmtMoney(f.ai_spend)} in federal lobbying in quarters it lobbied on AI, all issues.`
-  : fedActive ? `It appears in ${plural(f!.ai_reports, "federal lobbying report")} on AI since 2025.` : "";
+  : fedActive ? `It appears in ${pl(f!.ai_reports, "federal lobbying report")} on AI since 2025.` : "";
 const lede: string[] = [];
 if (nSides) {
-  lede.push(sup && opp ? `Registered for ${sup} and against ${opp} state AI bills in ${where(sideStates)}.`
-    : sup ? `Registered for ${plural(sup, "state AI bill")} in ${where(sideStates)}.` : `Registered against ${plural(opp, "state AI bill")} in ${where(sideStates)}.`);
+  lede.push(sup && opp ? `Registered for ${num(sup)} and against ${num(opp)} state AI bills in ${where(sideStates)}.`
+    : sup ? `Registered for ${pl(sup, "state AI bill")} in ${where(sideStates)}.` : `Registered against ${pl(opp, "state AI bill")} in ${where(sideStates)}.`);
   if (topSame.length && topOther.length) lede.push(`It most often took the same side as ${names(topSame)} and the opposite side from ${names(topOther)}.`);
   else if (topSame.length) lede.push(`It most often took the same side as ${names(topSame)}.`);
   else if (topOther.length) lede.push(`It most often took the opposite side from ${names(topOther)}.`);
   if (fedSentence) lede.push(fedSentence);
 } else if (fedActive) {
   if (fedSentence) lede.push(fedSentence);
-  const named = fedBills.length ? `Its reports named ${plural(fedBills.length, "AI bill")} in Congress` : "";
-  const hired = firmList.length ? `${named ? "it" : "It"} hired ${plural(firmList.length, "outside lobbying firm")}` : "";
+  const named = fedBills.length ? `Its reports named ${pl(fedBills.length, "AI bill")} in Congress` : "";
+  const hired = firmList.length ? `${named ? "it" : "It"} hired ${pl(firmList.length, "outside lobbying firm")}` : "";
   if (named || hired) lede.push(`${[named, hired].filter(Boolean).join(", and ")}.`);
 } else if (statePositions) {
   // State positions that are not sides: sought changes, neutral, monitored, lobbied on.
   const VERB: Record<string, string> = { amend: "sought changes to", neutral: "was neutral on", monitor: "monitored", lobbied: "lobbied on" };
   const n = (p: string) => states.reduce((m, s) => m + (s.groups.find((g) => g.p === p)?.rows.length ?? 0), 0);
-  const parts = ["amend", "neutral", "monitor", "lobbied"].filter((p) => n(p)).map((p, i) => `${VERB[p]} ${i === 0 ? plural(n(p), "AI bill") : n(p)}`);
+  const parts = ["amend", "neutral", "monitor", "lobbied"].filter((p) => n(p)).map((p, i) => `${VERB[p]} ${i === 0 ? pl(n(p), "AI bill") : num(n(p))}`);
   const list = parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}` : parts[0];
   lede.push(`In ${where(stCodes)} it ${list}, without registering for or against any.`);
 }
@@ -125,7 +128,7 @@ const lists: { key: string; title: string; items: Item[]; note?: string }[] = nS
 ];
 const statesOpen = statePositions <= 15;
 ---
-<Layout title={`${name}: AI lobbying`} description={`What ${o.name} spent lobbying on AI and which AI bills it lobbied on in Congress and the states.`}>
+<Layout title={`${name}: AI lobbying`} description={`Where ${name} stood on AI bills in Congress and the states, who took the same side and the other side, and what it reported in federal lobbying.`}>
 <div class="orgpage">
   <header class="page-head org-head">
     <p class="crumbs"><a href={url("/lobbying")}>‹ Lobbying</a></p>
@@ -140,7 +143,7 @@ const statesOpen = statePositions <= 15;
     {hasMap ? (
       <>
         <StanceMap payload={payload} />
-        {nSides > 0 && <p class="wsw-note">Same side means both registered for, or both against, the same state bill. That is agreement on the record, not proof the two worked together.</p>}
+        {nSides > 0 && <p class="wsw-note">Same side means both registered for, or both against, the same state bill. That is agreement on the record. It does not show that the two worked together.</p>}
       </>
     ) : (
       <p class="wsw-empty">{noMapText}</p>
@@ -233,7 +236,7 @@ const statesOpen = statePositions <= 15;
                   <ul class="org-bills">{g.rows.map((r) => (
                     <li>
                       <a href={url(`/bills/${r.bill!.id}`)}><span class="id">{r.bill!.identifier}</span> {plainName(r.bill!)}</a>
-                      <span class="sub"><StageBadge stage={r.bill!.stage} bill={r.bill!} /> {r.date && <span class="tabular">Position as of {fmtDate(r.date)}</span>}</span>
+                      <span class="sub"><StageBadge stage={r.bill!.stage} bill={r.bill!} /> {r.date && <span class="tabular">Position as of {apDate(r.date)}</span>}</span>
                     </li>
                   ))}</ul>
                 </div>
@@ -308,7 +311,7 @@ const statesOpen = statePositions <= 15;
   <aside class="why">
     <h2>About these numbers</h2>
     <p>{data.federal.spend_note} Federal records come from the Senate's Lobbying Disclosure Act database; state records come from each state's own filings, named on this page.</p>
-    <p>A side is a registered position for or against a state bill. Taking the same side as another organization is agreement on the record, not proof they worked together. Federal reports name the bills lobbied on but give no position.</p>
+    <p>A side is a registered position for or against a state bill. Taking the same side as another organization is agreement on the record. It does not show that they worked together. Federal reports name the bills lobbied on but give no position.</p>
     <p class="links"><a href={url("/lobbying#how")}>Where we found these numbers</a></p>
   </aside>
 </div>
@@ -380,7 +383,7 @@ const statesOpen = statePositions <= 15;
   .orgpage .tl.split ol { columns: 3 260px; column-gap: 32px; }
   .orgpage .tl.split li { break-inside: avoid; }
   .orgpage .tl h3 { margin: 0 0 4px; display: flex; justify-content: space-between; gap: 12px; padding-bottom: 6px; border-bottom: 1px solid var(--ink); font-family: var(--text); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
-  .orgpage .tl h3 .n { color: #8f8a80; font-variant-numeric: tabular-nums; }
+  .orgpage .tl h3 .n { color: var(--ink-3); font-variant-numeric: tabular-nums; }
   .orgpage .tl.same h3 { color: #1f4fa3; }
   .orgpage .tl.other h3 { color: #9b3324; }
   .orgpage .tl.split h3 { color: var(--stopped); }

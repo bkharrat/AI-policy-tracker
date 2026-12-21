@@ -49,7 +49,7 @@ const rows = clients.map(clientRow);
 <Layout title={`${firm.name}: lobbying firm`} description={`${firm.name} is named as the lobbying firm on federal AI reports for ${plural(clients.length, "client")}. Who its clients are and which AI bills they named.`}>
   <header class="page-head">
     <p class="crumbs"><a href={url("/lobbying")}>‹ Lobbying</a> · <a href={url("/lobbying/firms/")}>All lobbying firms</a></p>
-    <p class="kicker">Lobbying firm · Washington</p>
+    <p class="kicker">Federal lobbying firm</p>
     <h1>{firm.name}</h1>
     <p class="quiet small aka">Filed as {firm.raw}</p>
     <p class="lede">{lede}</p>
@@ -63,13 +63,13 @@ const rows = clients.map(clientRow);
 
   <section class="section">
     <h2>Its clients</h2>
-    <p class="quiet small">Each client appears on the side it shares with others on state bills. Sharing a side is agreement on the record, not coordination.</p>
+    <p class="quiet small">Every client named this firm on a federal AI lobbying report. Hiring the same firm does not mean two clients agree on a bill.</p>
     <StanceMap payload={firmPayload(firm)} heading="Its clients" />
   </section>
 
   <section class="section">
     <h2>Clients<span class="count">{clients.length}</span></h2>
-    <p class="quiet small">Federal lobbying is each client's total for all issues, in the quarters it lobbied on AI. It is not money paid to this firm or spent on AI alone.</p>
+    <p class="quiet small">Federal lobbying is each client's total for all issues in the quarters it lobbied on AI. In a quarter when a client filed its own report, the amount is its own spending; when it did not, the amount is what its outside firms reported being paid, which can include this firm. None of it is money spent on AI alone.</p>
     <ul class="firm-clients">
       {rows.slice(0, VISIBLE).map(({ o, spend, side }) => (
         <li><a href={url(`/lobbying/${o.slug}/`)}>{orgName(o.name)}</a>
@@ -139,7 +139,7 @@ const rows = clients.map(clientRow);
 
   <aside class="why">
     <h2>About these numbers</h2>
-    <p>Firms are the outside registrants named on organizations' federal AI lobbying reports, filed under the Lobbying Disclosure Act. Each dollar figure on this page is the client's own total for all issues in the quarters it lobbied on AI. We have no figures for what this firm was paid.</p>
+    <p>Firms are the outside registrants named on organizations' federal AI lobbying reports, filed under the Lobbying Disclosure Act. Each dollar figure on this page is a client's total for all issues in the quarters it lobbied on AI. In a quarter when the client filed its own report, that is its own spending; when it did not, it is what its outside firms reported being paid, which can include this firm.</p>
     <p>Registering with the same firm does not mean clients agree. Where clients took sides on state bills, the map and the table above show who landed where.</p>
     <p class="links"><a href={url("/lobbying#how")}>Where we found these numbers</a></p>
   </aside>

@@ -14,6 +14,18 @@ addEventListener("pointerdown", (e) => { lastPointer = e.pointerType; }, { captu
 
 /* ---- The bottom sheet: one dialog for the whole page, made the first time it is needed. ---- */
 let sheet: HTMLDialogElement | null = null, opener: HTMLElement | null = null;
+// Keep the page still behind the sheet: both the root and the body stop scrolling (iOS Safari scrolls the body).
+// Every way out (Close, a tap on the backdrop, Escape, a link, coming back from history) runs unlockPage.
+function lockPage() {
+  document.documentElement.style.overflow = "hidden";
+  document.body.style.overflow = "hidden";
+}
+function unlockPage() {
+  document.documentElement.style.removeProperty("overflow");
+  document.body.style.removeProperty("overflow");
+}
+addEventListener("pagehide", unlockPage);
+addEventListener("pageshow", () => { if (!sheet?.open) unlockPage(); });
 const canSheet = typeof HTMLDialogElement === "function" && "showModal" in HTMLDialogElement.prototype;
 function openSheet(html: string, from: HTMLElement) {
   if (!sheet) {
@@ -25,7 +37,7 @@ function openSheet(html: string, from: HTMLElement) {
     // A tap on the dimmed page around the sheet lands on the dialog itself, not on its contents.
     d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
     d.addEventListener("close", () => {
-      document.documentElement.style.removeProperty("overflow");
+      unlockPage();
       opener?.focus({ preventScroll: true });
       opener = null;
     });
@@ -36,7 +48,7 @@ function openSheet(html: string, from: HTMLElement) {
   const body = sheet.querySelector("[data-sheet-body]")!;
   body.innerHTML = html;
   body.querySelector("[data-sheet-title]")?.setAttribute("id", "sm-sheet-title");
-  document.documentElement.style.overflow = "hidden";
+  lockPage();
   sheet.showModal();
   sheet.querySelector<HTMLElement>(".sm-close")!.focus();
 }
@@ -52,6 +64,8 @@ function setup(root: HTMLElement) {
   const one = <T extends HTMLElement = HTMLElement>(s: string) => root.querySelector<T>(s);
   const mapEl = one("[data-map]"), legendEl = one("[data-legend]"), emptyEl = one("[data-empty]"), shownEl = one("[data-shown]"), mobileEl = one("[data-mobile]"), liveEl = one("[data-live]");
   const selects = [...root.querySelectorAll<HTMLSelectElement>("select[data-filter]")];
+  // The filters do nothing without this script, so they stay hidden until it runs.
+  root.querySelectorAll<HTMLElement>("[data-needs-js]").forEach((el) => { el.hidden = false; });
   if (!mapEl) return;
 
   let f: Filters = { ...NO_FILTER };

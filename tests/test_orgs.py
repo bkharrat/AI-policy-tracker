@@ -64,6 +64,11 @@ def test_an_academic_senate_is_an_organization():
     from tracker.orgs import is_org
     assert is_org("Academic Senate for California Community Colleges")
     assert not is_org("California State Senate")
+    for n in ["60618", "60618-1604", "19147"]:
+        assert not is_org(n), n
+    assert is_org("32BJ SEIU") and is_org("1199 SEIU United Healthcare Workers East")
+    assert is_org("Faculty Senate of the University of Hawaii") and is_org("Associated Student Senate")
+    assert not is_org("Please sponsor SB 3735 instead.") and is_org("Pleasant Valley Group")
 
 
 def test_same_day_records_keep_the_one_that_takes_a_side(tmp_path, monkeypatch):
@@ -84,3 +89,12 @@ def test_same_day_records_keep_the_one_that_takes_a_side(tmp_path, monkeypatch):
     out = {o["key"]: o for o in orgs.build()["orgs"]}
     assert out["SECURITY INDUSTRY ASSOCIATION"]["states"]["CO"]["bills"][0]["position"] == "support"
     assert out["ACME"]["states"]["CO"]["bills"][0]["position"] == "monitor"  # a newer record still wins
+
+
+def test_a_state_afl_cio_keeps_its_name():
+    from tracker.orgs import org_key
+    assert org_key("Colorado AFL-CIO") == "COLORADO AFL CIO" != org_key("Colorado")
+    assert org_key("IL AFL-CIO") == org_key("Illinois AFL-CIO") == "ILLINOIS AFL CIO"
+    assert org_key("New York State AFL-CIO") == "NEW YORK STATE AFL CIO"
+    assert org_key("California Labor Federation, AFL-CIO") == org_key("California Labor Federation")
+    assert org_key("Towards Justice of Colorado (DBA Towards Justice)") == org_key("Towards Justice")

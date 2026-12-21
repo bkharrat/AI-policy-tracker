@@ -344,9 +344,11 @@ export function apDate(d: string | null | undefined, year = true): string {
 }
 
 /** Organization names as filed are sometimes all capitals: "PHARMACEUTICAL RESEARCH ... (PhRMA)" reads as "Pharmaceutical Research ... (PhRMA)". */
-export function orgName(name: string): string {
+export function orgName(name: string, oneWord = false): string {
   const core = name.replace(/\(.*?\)/g, "");
-  if (core !== core.toUpperCase() || !/[A-Z]{3}/.test(core)) return name;
+  // Mixed case is kept as filed, and so is a single all-capital word, which is nearly always initials (CMS, ACLU-IL);
+  // `oneWord` sets one word in title case too (lobbying firm names such as "PRASAM").
+  if (core !== core.toUpperCase() || !/[A-Z]{3}/.test(core) || (!oneWord && !/\s/.test(core.trim()))) return name;
   const small = new Set(["and", "of", "for", "the", "in", "on", "to", "a", "an"]);
   return name.replace(/\(.*?\)|[^\s()]+/g, (w, i) => {
     if (w.startsWith("(")) return w;
