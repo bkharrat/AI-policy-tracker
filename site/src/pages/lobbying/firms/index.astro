@@ -1,0 +1,60 @@
+---
+import Layout from "../../../components/Layout.astro";
+import { url, fmtNum, plural, orgName } from "../../../lib/data";
+import { firms, firmHref, sideCounts } from "../../../lib/stance";
+
+const rows = firms().map((f) => ({
+  f,
+  top: f.clients.slice(0, 3),
+  sided: f.clients.filter((o) => { const c = sideCounts(o); return c.sup + c.opp > 0; }).length,
+})).sort((a, b) => b.f.clients.length - a.f.clients.length || a.f.name.localeCompare(b.f.name));
+---
+<Layout title="Lobbying firms" description="Outside lobbying firms named on organizations' federal AI lobbying reports, and the clients each one is named for.">
+  <header class="page-head">
+    <p class="crumbs"><a href={url("/lobbying")}>‹ Lobbying</a></p>
+    <p class="kicker">Lobbying firms · Washington</p>
+    <h1>Lobbying firms</h1>
+    <p class="lede">{fmtNum(rows.length)} outside firms are named on organizations' federal AI lobbying reports for 2025 and 2026. Each firm is listed with the clients that named it and how many of those clients also took sides on state AI bills.</p>
+  </header>
+
+  <section class="section">
+    <label class="firm-find">Find a firm <input type="search" id="firm-find" placeholder="e.g. Akin, Mehlman" autocomplete="off" /></label>
+    <p class="quiet small" id="firm-count" aria-live="polite"></p>
+    <div class="table-scroll">
+      <table class="table" id="firm-table">
+        <thead><tr><th scope="col">Firm</th><th scope="col" class="num">AI clients</th><th scope="col" class="c3">Biggest clients by federal AI spending</th><th scope="col" class="num c4">Clients with state sides</th></tr></thead>
+        <tbody>
+          {rows.map(({ f, top, sided }) => (
+            <tr data-name={`${f.name} ${f.raw}`.toLowerCase()}>
+              <th scope="row"><a href={firmHref(f)}>{f.name}</a></th>
+              <td class="num">{f.clients.length}</td>
+              <td class="c3">{top.map((o, i) => <><a href={url(`/lobbying/${o.slug}/`)}>{orgName(o.name)}</a>{i < top.length - 1 ? ", " : ""}</>)}</td>
+              <td class="num c4">{sided}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Clients are ranked by each one's total federal lobbying for all issues in the quarters it lobbied on AI. We have no figures for what firms were paid. Registering with the same firm does not mean clients agree.</p>
+  </section>
+</Layout>
+
+<style>
+  .firm-find { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; font-size: 0.85rem; color: var(--ink-2); }
+  .firm-find input { font: inherit; padding: 7px 10px; border: 1px solid var(--ink-3); border-radius: 0; background: #fff; min-width: 240px; }
+  .firm-find input:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+  @media (max-width: 640px) { .c3, .c4 { display: none; } .firm-find input { min-width: 0; flex: 1; } }
+</style>
+
+<script is:inline>
+  (function () {
+    var box = document.getElementById("firm-find"), rows = document.querySelectorAll("#firm-table tbody tr"), out = document.getElementById("firm-count");
+    if (!box) return;
+    function run() {
+      var q = box.value.trim().toLowerCase(), n = 0;
+      rows.forEach(function (r) { var ok = !q || r.getAttribute("data-name").indexOf(q) > -1; r.hidden = !ok; if (ok) n++; });
+      out.textContent = q ? n + " of " + rows.length + " firms match." : "";
+    }
+    box.addEventListener("input", run);
+  })();
+</script>
