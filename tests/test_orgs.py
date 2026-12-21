@@ -58,3 +58,29 @@ def test_two_federal_spellings_of_one_organization_are_added_up(tmp_path, monkey
     g = [o for o in out if o["key"] == "GOOGLE"][0]
     assert g["federal"]["ai_reports"] == 3 and g["federal"]["bills"] == [{"id": "us-119-s-1", "reports": 3}]
     assert g["federal_total"] == 2000
+
+
+def test_an_academic_senate_is_an_organization():
+    from tracker.orgs import is_org
+    assert is_org("Academic Senate for California Community Colleges")
+    assert not is_org("California State Senate")
+
+
+def test_same_day_records_keep_the_one_that_takes_a_side(tmp_path, monkeypatch):
+    import json
+    from tracker import orgs
+    data = tmp_path / "data"
+    (data / "bills").mkdir(parents=True)
+    (data / "state_lobbying").mkdir()
+    (data / "bills" / "co-2025-sb-4.json").write_text(json.dumps({"id": "co-2025-sb-4", "tier": 1, "stage": "enacted",
+        "title": "An AI bill", "identifier": "SB4", "jurisdiction": {"code": "CO"}}))
+    rows = [{"organization": "Security Industry Association", "position": "support", "date": "2025-08-23"},
+            {"organization": "Security Industry Association (SIA)", "position": "monitor", "date": "2025-08-23"},
+            {"organization": "Acme Corp", "position": "support", "date": "2025-08-01"},
+            {"organization": "Acme Corp", "position": "monitor", "date": "2025-08-23"}]
+    (data / "state_lobbying" / "co.json").write_text(json.dumps({"state": "CO", "by_bill": {"co-2025-sb-4": rows}}))
+    monkeypatch.setattr(orgs, "DATA", data)
+    monkeypatch.setattr(orgs, "BILLS", data / "bills")
+    out = {o["key"]: o for o in orgs.build()["orgs"]}
+    assert out["SECURITY INDUSTRY ASSOCIATION"]["states"]["CO"]["bills"][0]["position"] == "support"
+    assert out["ACME"]["states"]["CO"]["bills"][0]["position"] == "monitor"  # a newer record still wins

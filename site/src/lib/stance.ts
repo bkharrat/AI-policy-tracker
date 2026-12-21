@@ -27,6 +27,9 @@ export const sideCounts = (o: Org) => {
   return { sup, opp };
 };
 
+let _bySlug: Map<string, Org> | null = null;
+export const orgBySlug = (slug: string) => (_bySlug ??= new Map(orgs().map((o) => [o.slug, o] as const))).get(slug) ?? null;
+
 /** For each state bill: the organizations registered for it and against it. */
 let _sides: Map<string, { pro: Org[]; con: Org[] }> | null = null;
 export function billSides(id: string) {

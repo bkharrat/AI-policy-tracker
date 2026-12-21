@@ -1,8 +1,8 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StanceMap from "../../components/StanceMap.astro";
-import { billPayload, sameFight, billSides } from "../../lib/stance";
-import { newsForBill, bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, billRef, statusWords, type Bill, safeUrl } from "../../lib/data";
+import { billPayload, sameFight, billSides, orgBySlug, orgSides } from "../../lib/stance";
+import { newsForBill, bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, orgData, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, billRef, statusWords, type Bill, safeUrl } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
@@ -44,7 +44,21 @@ const lobOrgs = new Set(lob.map((l) => l.client.toUpperCase())).size;
 const lobTotal = bill.signals.lobbying_filings ?? lob.length;
 const lobData = isFed ? lobbying() : null;
 const posData = !isFed ? statePositions(bill.jurisdiction.code) : null;
-const positions = posData?.by_bill[bill.id] ?? [];
+// One row per organization: a state record can list the same organization under two spellings
+// ("Internet Works" and "Internet.works"). Spellings that lead to one organization page count once, with
+// the position the organization page shows, so these lists agree with the map above.
+const positions = (() => {
+  const rows = posData?.by_bill[bill.id] ?? [];
+  const slugs = orgData().slugs, out = new Map<string, (typeof rows)[number]>();
+  for (const r of rows) {
+    const slug = slugs[r.organization], k = slug ? `o:${slug}` : `n:${r.organization.toLowerCase()}`;
+    const rec = slug ? orgSides(orgBySlug(slug) ?? ({ states: {} } as any)).get(bill.id) : undefined;
+    const want = rec ? (rec.pos === "s" ? "support" : "oppose") : null;
+    const have = out.get(k);
+    if (!have || (want && have.position !== want && r.position === want)) out.set(k, r);
+  }
+  return [...out.values()];
+})();
 const POS_ORDER = ["support", "oppose", "amend", "neutral", "lobbied", "monitor"] as const;
 const POS_LABEL: Record<string, string> = { support: "in support", oppose: "opposed", amend: "sought changes", neutral: "neutral or other", lobbied: "lobbied on it", monitor: "monitored it" };
 const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.position === p) })).filter((g) => g.orgs.length);

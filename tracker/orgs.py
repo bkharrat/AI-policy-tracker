@@ -61,12 +61,15 @@ ALIASES = {
 
 # Legislators and legislative offices sign up to testify too; they are not lobbying organizations.
 NOT_ORGS = re.compile(
-    r"^(the )?(\w+ )?(state )?(senate|house of (delegates|representatives)|general assembly|legislature)\b|"
+    r"^(the )?(?!academic )(\w+ )?(state )?(senate|house of (delegates|representatives)|general assembly|legislature)\b|"
     r"\b(office of|offices of) (delegate|senator|representative|assemblymember)|^(senator|delegate|representative|"
     r"assemblymember|speaker|president of the senate)\b|^(self|none|n/?a|retired|concerned citizen|individual)$|"
     r"^state public advoca(cy|te)$",
     re.I,
 )
+
+
+_SIDE = {"support": 2, "oppose": 2, "amend": 1}
 
 
 def is_org(name: str) -> bool:
@@ -193,8 +196,12 @@ def build() -> dict:
                 o = org(row["organization"])
                 stt = o["states"].setdefault(st, {"bills": {}, "spend": None})
                 cur = stt["bills"].get(rid)
-                if not cur or (row.get("date") or "") >= (cur.get("date") or ""):
-                    stt["bills"][rid] = {"position": row.get("position", "lobbied"), "date": row.get("date")}
+                new = {"position": row.get("position", "lobbied"), "date": row.get("date")}
+                # The newest record wins. Two records from the same day (two lobbyists for one organization, one
+                # filing "support" and the other "monitor") keep the one that takes a side.
+                if not cur or (new["date"] or "") > (cur["date"] or "") or (
+                        (new["date"] or "") == (cur["date"] or "") and _SIDE.get(new["position"], 0) >= _SIDE.get(cur["position"], 0)):
+                    stt["bills"][rid] = new
         for name, sp in spending.items():
             k = org_key(name)
             if k in orgs and st in orgs[k]["states"]:
