@@ -1,0 +1,27 @@
+---
+// "Who stands where": the chosen name in the middle, the same side on the left, the other side on the right.
+// Server-rendered from the same functions the browser uses to redraw it (src/lib/stance-core.ts).
+import { buildModel, renderMap, renderColumns, filterChoices, NO_FILTER, type Payload } from "../lib/stance-core";
+import { FILTER_NAMES } from "../lib/stance";
+import "../styles/stance.css";
+interface Props { payload: Payload; heading?: string }
+const { payload, heading = "Who stands where" } = Astro.props;
+const model = buildModel(payload, NO_FILTER);
+const choices = payload.kind === "org" && Object.keys(payload.mine ?? {}).length ? filterChoices(payload, NO_FILTER, FILTER_NAMES) : null;
+const json = JSON.stringify(payload).replace(/</g, "\\u003c");
+---
+<section class="stance" data-stance aria-label={heading}>
+  <script type="application/json" data-stance-payload set:html={json}></script>
+  <script type="application/json" data-stance-names set:html={JSON.stringify(FILTER_NAMES)}></script>
+  {choices && (
+    <div class="sm-filters">
+      <label>Where <select data-filter="state">{choices.states.map((o) => <option value={o.v}>{`${o.t} (${o.n})`}</option>)}</select></label>
+      <label>Topic <select data-filter="topic">{choices.topics.map((o) => <option value={o.v}>{`${o.t} (${o.n})`}</option>)}</select></label>
+      <span class="sm-shown" data-shown>{model.shown}</span>
+    </div>
+  )}
+  <div class="sm-legend" data-legend><span class="l">{model.legend.l}</span><span class="m">{model.legend.m}</span><span class="r">{model.legend.r}</span></div>
+  {model.empty && <p class="sm-empty" data-empty>{model.empty}</p>}
+  <div class="sm-map" data-map set:html={renderMap(payload, model)}></div>
+  <div class="sm-mobile" data-mobile set:html={renderColumns(payload, NO_FILTER)}></div>
+</section>

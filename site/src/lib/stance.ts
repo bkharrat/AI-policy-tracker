@@ -1,0 +1,204 @@
+// Build-time data for the "Who stands where" maps: who registered for or against which state bills,
+// which lobbying firms worked for whom, and which AI bills organizations named in federal reports.
+// Everything comes from data/orgs.json and the bill files, the same records the rest of the site shows.
+import { orgs, bills, url, orgName, billRef, plainName, statusWords, apDate, STATES, TOPICS, type Org, type Bill } from "./data";
+import type { Payload, Pos } from "./stance-core";
+
+let _byId: Map<string, Bill> | null = null;
+export const billIndex = () => (_byId ??= new Map(bills().map((b) => [b.id, b] as const)));
+
+/** One organization's registered positions on state AI bills: support or oppose only.
+ *  "Sought changes", "neutral", "monitored" and "lobbied on" are not sides and are left out. */
+const _pos = new Map<Org, Map<string, { pos: Pos; date: string | null }>>();
+export function orgSides(o: Org) {
+  let m = _pos.get(o);
+  if (!m) {
+    m = new Map();
+    for (const s of Object.values(o.states)) for (const b of s.bills) {
+      if ((b.position === "support" || b.position === "oppose") && billIndex().has(b.id)) m.set(b.id, { pos: b.position === "support" ? "s" : "o", date: b.date ?? null });
+    }
+    _pos.set(o, m);
+  }
+  return m;
+}
+export const sideCounts = (o: Org) => {
+  let sup = 0, opp = 0;
+  for (const v of orgSides(o).values()) v.pos === "s" ? sup++ : opp++;
+  return { sup, opp };
+};
+
+/** For each state bill: the organizations registered for it and against it. */
+let _sides: Map<string, { pro: Org[]; con: Org[] }> | null = null;
+export function billSides(id: string) {
+  if (!_sides) {
+    _sides = new Map();
+    for (const o of orgs()) for (const [bid, v] of orgSides(o)) {
+      const s = _sides.get(bid) ?? { pro: [], con: [] };
+      (v.pos === "s" ? s.pro : s.con).push(o);
+      _sides.set(bid, s);
+    }
+  }
+  return _sides.get(id) ?? { pro: [], con: [] };
+}
+
+/** Bills in Congress whose main subject is AI (tier 1) that this organization's federal reports named, most reports first.
+ *  Broad bills with an AI section (budget and defense bills) are left out: most reports on them are about other parts. */
+export function fedAiBills(o: Org): Bill[] {
+  return (o.federal?.bills ?? [])
+    .filter((b) => billIndex().get(b.id)?.tier === 1)
+    .sort((a, b) => (b.reports ?? 0) - (a.reports ?? 0))
+    .map((b) => billIndex().get(b.id)!);
+}
+
+/** Organizations whose federal reports named at least `min` of the same AI bills (tier 1) as this one. */
+let _fedBy: Map<string, Org[]> | null = null;
+export function coNamed(o: Org, min = 2) {
+  if (!_fedBy) {
+    _fedBy = new Map();
+    for (const x of orgs()) for (const b of fedAiBills(x)) (_fedBy.get(b.id) ?? _fedBy.set(b.id, []).get(b.id)!).push(x);
+  }
+  const acc = new Map<Org, Bill[]>();
+  for (const b of fedAiBills(o)) for (const x of _fedBy.get(b.id) ?? []) if (x !== o) acc.set(x, [...(acc.get(x) ?? []), b]);
+  return [...acc.entries()].filter(([, bs]) => bs.length >= min)
+    .sort((a, b) => b[1].length - a[1].length || (b[0].federal?.ai_spend ?? 0) - (a[0].federal?.ai_spend ?? 0))
+    .map(([org, bs]) => ({ org, bills: bs }));
+}
+
+/* ---- Lobbying firms (outside registrants named in an organization's federal AI reports) ---- */
+
+export type Firm = { slug: string; name: string; raw: string; clients: Org[] };
+/** "MEHLMAN CONSULTING, INC." reads as "Mehlman Consulting"; "DLA PIPER LLP (US)" as "DLA Piper". */
+const FIRM_WORDS = new Set(["THE", "AND", "FOR", "OF", "LAW", "NEW", "ONE", "TWO", "BIG", "RED", "BAY", "OAK", "SUN", "KEY", "ALL", "MAP", "ACT", "WAY", "ART", "AIR", "SEA", "HUB", "BOX", "TOP", "CAP", "DE", "LA", "LE", "VAN", "VON", "DEL", "DI", "MAC", "ST", "ON", "IN", "AT", "TO", "BY", "A", "AN", "INC", "LLC", "LLP", "CO", "PC", "LTD", "GOV", "PRO", "TAX", "FIG", "OWL", "ELM", "ASH", "ACE", "AXE", "FOX", "JET", "ROW", "SIX", "TEN", "WIN", "YES", "NOW", "GAP", "POP", "ROI", "MARK", "MR", "TOM", "TIM", "TAI", "RUN", "OH", "OFF", "NET", "LOT", "LIZ", "IVY", "FAY", "ECK", "ARK", "SIO", "BRYN", "WYNN", "LYNN", "GLYN", "FLYNN"]);
+export function firmName(raw: string): string {
+  const base = raw.replace(/\s*\([^)]*\)/g, " ").replace(/\s*,?\s*\b(?:f\.?\s?k\.?\s?a\.?|d\.?\s?b\.?\s?a\.?|formerly)(?:\s|$).*$/i, "").replace(/\s+/g, " ").trim();
+  // Filed names are usually all capitals; keep the short ones that are initials (DLA, BGR, CGCN, DC) as capitals.
+  const acr = new Set(base.split(/[\s,]+/).map((w) => w.replace(/[^A-Za-z&+-]/g, "")).filter((w) => w === w.toUpperCase() && /[A-Z]/.test(w) && !FIRM_WORDS.has(w) && ((w.length <= 3 && !w.includes("-")) || (w.length === 4 && !/[AEIOU]/.test(w)))));
+  let n = orgName(base).replace(/-([a-z])/g, (_, c) => "-" + c.toUpperCase()).replace(/\bMc([a-z])/g, (_, c) => "Mc" + c.toUpperCase()).replace(/\bU\.s\.?(?=\s|$)/g, "U.S.")
+    .replace(/[A-Za-z&+]+/g, (w) => (acr.has(w.toUpperCase()) ? w.toUpperCase() : w));
+  for (let i = 0; i < 2; i++) n = n.replace(/,?\s+(?:LLC|L\.L\.C\.?|LLP|L\.L\.P\.?|PLLC|Inc\.?|Incorporated|P\.?C\.?|Corp\.?|Ltd\.?)\.?$/i, "").replace(/,\s*$/, "").trim();
+  return n || orgName(raw);
+}
+const slugify = (s: string) => s.toLowerCase().replace(/&/g, " and ").replace(/['’.]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+let _firms: Map<string, Firm> | null = null;
+let _firmByRaw: Map<string, Firm> | null = null;
+function buildFirms() {
+  _firms = new Map(); _firmByRaw = new Map();
+  const used = new Set<string>();
+  const raws = new Map<string, Org[]>();
+  for (const o of orgs()) for (const r of o.federal?.firms ?? []) raws.set(r, [...(raws.get(r) ?? []), o]);
+  for (const [raw, clients] of [...raws.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))) {
+    const name = firmName(raw);
+    let slug = slugify(name) || "firm", n = 2;
+    while (used.has(slug)) slug = `${slugify(name)}-${n++}`;
+    used.add(slug);
+    const f: Firm = { slug, name, raw, clients: clients.sort((a, b) => (b.federal?.ai_spend ?? 0) - (a.federal?.ai_spend ?? 0) || a.name.localeCompare(b.name)) };
+    _firms.set(slug, f); _firmByRaw.set(raw, f);
+  }
+}
+export const firms = () => { if (!_firms) buildFirms(); return [..._firms!.values()]; };
+export const firmByRaw = (raw: string) => { if (!_firmByRaw) buildFirms(); return _firmByRaw!.get(raw) ?? null; };
+export const firmHref = (f: Firm) => url(`/lobbying/firms/${f.slug}/`);
+export const firmsOf = (o: Org) => (o.federal?.firms ?? []).map(firmByRaw).filter((f): f is Firm => !!f);
+
+/** State bills on which one client of the firm registered for and another against. */
+export function firmSplits(f: Firm) {
+  const out: { bill: Bill; pro: Org[]; con: Org[] }[] = [];
+  const ids = new Set(f.clients.flatMap((o) => [...orgSides(o).keys()]));
+  for (const id of ids) {
+    const pro = f.clients.filter((o) => orgSides(o).get(id)?.pos === "s"), con = f.clients.filter((o) => orgSides(o).get(id)?.pos === "o");
+    if (pro.length && con.length) out.push({ bill: billIndex().get(id)!, pro, con });
+  }
+  return out.sort((a, b) => (b.pro.length + b.con.length) - (a.pro.length + a.con.length) || a.bill.id.localeCompare(b.bill.id));
+}
+
+/** Other state bills on which many of the same organizations registered: at least 5 shared, most overlap first. */
+let _orgBills: Map<Org, string[]> | null = null;
+export function sameFight(id: string, limit = 6) {
+  const me = billSides(id), on = new Set([...me.pro, ...me.con]);
+  if (!on.size) return [];
+  if (!_orgBills) { _orgBills = new Map(); for (const o of orgs()) _orgBills.set(o, [...orgSides(o).keys()]); }
+  const shared = new Map<string, number>();
+  for (const o of on) for (const b of _orgBills.get(o) ?? []) if (b !== id) shared.set(b, (shared.get(b) ?? 0) + 1);
+  return [...shared.entries()].filter(([, n]) => n >= 5).map(([b, n]) => {
+    const s = billSides(b), size = s.pro.length + s.con.length;
+    return { bill: billIndex().get(b)!, shared: n, score: n / (on.size + size - n), pro: s.pro.length, con: s.con.length };
+  }).sort((a, b) => b.score - a.score || b.shared - a.shared).slice(0, limit);
+}
+
+/* ---- Payloads for the map (see stance-core.ts) ---- */
+
+const place = (b: Bill) => (b.jurisdiction.level === "federal" ? "US" : b.jurisdiction.code);
+class Builder {
+  orgs: Payload["orgs"] = []; bills: Payload["bills"] = []; sides: Payload["sides"] = [];
+  private oi = new Map<Org, number>(); private bi = new Map<string, number>();
+  org(o: Org) {
+    let i = this.oi.get(o);
+    if (i === undefined) { const c = sideCounts(o); i = this.orgs.length; this.orgs.push([orgName(o.name), o.slug, c.sup, c.opp, o.federal?.ai_spend ?? 0]); this.oi.set(o, i); }
+    return i;
+  }
+  bill(b: Bill, withSides: boolean) {
+    let i = this.bi.get(b.id);
+    if (i === undefined) {
+      i = this.bills.length;
+      this.bills.push([b.id, billRef(b), plainName(b), place(b), statusWords(b), b.topics]);
+      const s = withSides ? billSides(b.id) : { pro: [], con: [] };
+      this.sides.push([s.pro.map((o) => this.org(o)), s.con.map((o) => this.org(o))]);
+      this.bi.set(b.id, i);
+    }
+    return i;
+  }
+}
+const base = () => url("").replace(/\/$/, "");
+const placesOf = (o: Org) => {
+  const st = [...new Set([...orgSides(o).keys()].map((id) => billIndex().get(id)!.jurisdiction.code))];
+  const fed = (o.federal?.ai_reports ?? 0) > 0;
+  const s = st.length === 1 ? STATES[st[0]] ?? st[0] : st.length ? `${st.length} states` : "";
+  return [s, fed ? "Congress" : ""].filter(Boolean).join(" and ");
+};
+
+export function orgPayload(o: Org): Payload {
+  const B = new Builder();
+  const self = B.org(o);
+  const mine: Record<number, Pos> = {};
+  for (const [id, v] of orgSides(o)) mine[B.bill(billIndex().get(id)!, true)] = v.pos;
+  const fed = coNamed(o).slice(0, 20).map(({ org, bills: bs }) => [B.org(org), bs.map((b) => B.bill(b, false))] as [number, number[]]);
+  const c = sideCounts(o), n = c.sup + c.opp;
+  const fedSpend = o.federal?.ai_spend ?? 0;
+  return {
+    kind: "org", base: base(),
+    center: { name: orgName(o.name), href: url(`/lobbying/${o.slug}/`), kicker: placesOf(o) || "Organization", sub: [n ? `${n} state AI ${n === 1 ? "bill" : "bills"}` : "No state sides", fedSpend ? `${fmt(fedSpend)} federal` : ""].filter(Boolean).join(" · "), self },
+    orgs: B.orgs, bills: B.bills, sides: B.sides, mine,
+    firms: firmsOf(o).map((f) => [f.name, f.slug, f.clients.length]),
+    fed,
+  };
+}
+
+export function firmPayload(f: Firm): Payload {
+  const B = new Builder();
+  const clients = f.clients.map((o) => [B.org(o), fedAiBills(o).slice(0, 8).map((b) => B.bill(b, false))] as [number, number[]]);
+  return {
+    kind: "firm", base: base(),
+    center: { name: f.name, href: firmHref(f), kicker: "Lobbying firm · Washington", sub: `${f.clients.length} AI ${f.clients.length === 1 ? "client" : "clients"}` },
+    orgs: B.orgs, bills: B.bills, sides: B.sides, clients,
+  };
+}
+
+/** A state bill's map, or null when no organization registered for or against it. */
+export function billPayload(b: Bill): Payload | null {
+  const s = billSides(b.id);
+  if (b.jurisdiction.level === "federal" || !(s.pro.length + s.con.length)) return null;
+  const B = new Builder();
+  B.bill(b, true);
+  const dates: Record<number, string> = {};
+  for (const o of [...s.pro, ...s.con]) { const d = orgSides(o).get(b.id)?.date; if (d) dates[B.org(o)] = apDate(d); }
+  return {
+    kind: "bill", base: base(),
+    center: { name: billRef(b), href: url(`/bills/${b.id}/`), kicker: `${STATES[b.jurisdiction.code] ?? b.jurisdiction.code} bill · ${statusWords(b)}`, sub: plainName(b).length > 60 ? plainName(b).slice(0, 58).replace(/\s+\S*$/, "") + " …" : plainName(b) },
+    orgs: B.orgs, bills: B.bills, sides: B.sides, dates,
+  };
+}
+
+const fmt = (n: number) => (n >= 1e6 ? `$${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1)}M` : n >= 1e3 ? `$${Math.round(n / 1e3)}K` : `$${Math.round(n)}`);
+
+/** Names for the filters: state codes and topic slugs as words. */
+export const FILTER_NAMES = { states: { ...STATES, US: "Congress" } as Record<string, string>, topics: Object.fromEntries(Object.entries(TOPICS).map(([k, v]) => [k, v.label])) };
