@@ -1,6 +1,8 @@
 ---
 import Layout from "../../components/Layout.astro";
-import { newsForBill, bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, type Bill, safeUrl } from "../../lib/data";
+import StanceMap from "../../components/StanceMap.astro";
+import { billPayload, sameFight, billSides } from "../../lib/stance";
+import { newsForBill, bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, billRef, statusWords, type Bill, safeUrl } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
@@ -47,6 +49,12 @@ const POS_ORDER = ["support", "oppose", "amend", "neutral", "lobbied", "monitor"
 const POS_LABEL: Record<string, string> = { support: "in support", oppose: "opposed", amend: "sought changes", neutral: "neutral or other", lobbied: "lobbied on it", monitor: "monitored it" };
 const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.position === p) })).filter((g) => g.orgs.length);
 const nFor = positions.filter((x) => x.position === "support").length, nAgainst = positions.filter((x) => x.position === "oppose").length;
+const mapPayload = !isFed ? billPayload(bill) : null;
+const sidesNow = mapPayload ? billSides(bill.id) : null;
+const mapFor = sidesNow?.pro.length ?? 0, mapAgainst = sidesNow?.con.length ?? 0;
+const orgsN = (n: number) => (n === 1 ? "1 organization" : `${fmtNum(n)} organizations`);
+const mapLine = mapPayload ? (mapFor && mapAgainst ? `${orgsN(mapFor)} registered for it and ${fmtNum(mapAgainst)} against.` : mapFor ? `${orgsN(mapFor)} registered for it and none against.` : `${orgsN(mapAgainst)} registered against it and none for it.`) : "";
+const fights = mapPayload ? sameFight(bill.id) : [];
 const votes = [...bill.votes].sort((a, b) => a.date.localeCompare(b.date));
 const chamber = (c: string) => (c === "upper" ? "Senate" : c === "lower" ? (isFed ? "House" : bill.jurisdiction.code === "CA" || bill.jurisdiction.code === "NY" ? "Assembly" : "House") : c);
 const updated = updatedOn();
@@ -112,6 +120,33 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
               })}</tbody>
             </table>
           </div>
+        </>
+      )}
+
+      {mapPayload && (
+        <>
+          <h2>Who stands where on this bill</h2>
+          <p class="section-note">{mapLine} Registering on the same side is agreement on the record, not coordination.</p>
+          <StanceMap payload={mapPayload} heading="Who stands where on this bill" />
+          {fights.length > 0 && (
+            <div class="same-fight">
+              <h3>The same fight on other bills</h3>
+              <p class="section-note">Many of the same organizations registered on these bills as on this one.</p>
+              <div class="table-scroll">
+                <table class="table">
+                  <thead><tr><th scope="col">Bill</th><th scope="col" class="num">Same organizations</th><th scope="col">Registered for and against</th><th scope="col">Outcome</th></tr></thead>
+                  <tbody>{fights.map((f) => (
+                    <tr>
+                      <td><a href={url(`/bills/${f.bill.id}/`)}>{billRef(f.bill)}</a><br /><span class="quiet small">{plainName(f.bill)}</span></td>
+                      <td class="num tabular">{fmtNum(f.shared)}</td>
+                      <td><div class="sf-bar" role="img" aria-label={`${f.pro} for, ${f.con} against`}><span class="sf-n">{fmtNum(f.pro)}</span><span class="sf-track">{f.pro > 0 && <i class="enacted" style={`flex:${f.pro} 1 0`}></i>}{f.con > 0 && <i class="vetoed" style={`flex:${f.con} 1 0`}></i>}</span><span class="sf-n">{fmtNum(f.con)}</span></div></td>
+                      <td>{statusWords(f.bill)}</td>
+                    </tr>
+                  ))}</tbody>
+                </table>
+              </div>
+            </div>
+          )}
         </>
       )}
 
@@ -203,3 +238,13 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
     </aside>
   </div>
 </Layout>
+
+<style>
+  .same-fight { margin-top: 28px; }
+  .same-fight h3 { font-size: 1.05rem; margin: 0 0 6px; }
+  .sf-bar { display: flex; align-items: center; gap: 8px; min-width: 150px; }
+  .sf-track { display: flex; flex: 1; height: 10px; gap: 2px; }
+  .sf-track i { display: block; min-width: 2px; }
+  .sf-n { font-size: 0.82rem; min-width: 1.6em; font-variant-numeric: tabular-nums; }
+  .sf-n:first-child { text-align: right; }
+</style>
