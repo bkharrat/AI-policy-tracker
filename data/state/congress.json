@@ -1,12 +1,12 @@
 {
 "candidates": {
 "us-119-hconres-37": {
-"reason": "no core AI terms (weak terms only, or none)",
+"reason": "Reviewed individually: Concurrent resolution on a racial healing commission; not AI",
 "tier": 0,
 "title": "Urging the establishment of a United States Commission on Truth, Racial Healing, and Transformation."
 },
 "us-119-hjres-143": {
-"reason": "dense AI section inside a broader bill",
+"reason": "Reviewed individually: Omnibus joint resolution with an operative Title IX criminalizing AI-based impersonation of federal officials",
 "tier": 2,
 "title": "Resolution Act."
 },
@@ -16,8 +16,8 @@
 "title": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14."
 },
 "us-119-hr-1000": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Cyber workforce bill; AI is one item in the list defining cyber-relevant areas",
+"tier": 0,
 "title": "Cyber PIVOTT Act"
 },
 "us-119-hr-10024": {
@@ -46,8 +46,8 @@
 "title": "Wildfire Response and Readiness Act"
 },
 "us-119-hr-10069": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Military lands bill; AI is named alongside generic technologies and in a list of monitoring tools, with no AI-specific rule",
+"tier": 0,
 "title": "Military Readiness Through Resilient Lands Act"
 },
 "us-119-hr-10110": {
@@ -56,8 +56,8 @@
 "title": "Housing Price Transparency Act"
 },
 "us-119-hr-10130": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Army quantum initiative; quantum-enabled AI is one item in lists of quantum applications to assess",
+"tier": 0,
 "title": "Army Quantum Readiness Act"
 },
 "us-119-hr-10146": {
@@ -66,8 +66,8 @@
 "title": "AI Advertising Disclosure Act"
 },
 "us-119-hr-10150": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Botanical drug incentive bill; AI appears only in findings",
+"tier": 0,
 "title": "Advancing Botanical Drug Development Act of 2026"
 },
 "us-119-hr-10152": {
@@ -81,13 +81,13 @@
 "title": "Automotive National and Economic Security Act of 2026"
 },
 "us-119-hr-10164": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI tools are one item in a list of biomanufacturing study topics",
+"tier": 0,
 "title": "BEDROCK Act"
 },
 "us-119-hr-10170": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Memory chip assessment; AI is one example in a list of systems memory enables",
+"tier": 0,
 "title": "Memory Chip Competitiveness Assessment Act of 2026"
 },
 "us-119-hr-10180": {
@@ -96,8 +96,8 @@
 "title": "Self-Improving AI Monitoring Act"
 },
 "us-119-hr-10183": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Serbia policy bill; AI appears only in a finding about a Serbia-Iran AI cooperation memorandum",
+"tier": 0,
 "title": "SRBIJA Act"
 },
 "us-119-hr-10189": {
@@ -126,8 +126,8 @@
 "title": "QUIET Act"
 },
 "us-119-hr-10300": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Section 230 and ad-targeting bill; AI appears only in a technology-neutral list defining targeting computations",
+"tier": 0,
 "title": "Big Tech Accountability Act"
 },
 "us-119-hr-10315": {
@@ -136,8 +136,8 @@
 "title": "AI LABS Act"
 },
 "us-119-hr-10347": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Data science education grants; AI appears only in findings and as one subject in the data science education definition",
+"tier": 0,
 "title": "Data Science and Literacy Act of 2026"
 },
 "us-119-hr-10362": {
@@ -156,7 +156,7 @@
 "title": "SMARTER Act"
 },
 "us-119-hr-10417": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Requires the VA to disclose when it uses AI to interact with veterans",
 "tier": 1,
 "title": "VA AI Transparency Act of 2026"
 },
@@ -191,8 +191,8 @@
 "title": "Covered AI Prohibition Act"
 },
 "us-119-hr-10486": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Tornado warning program; AI and machine learning are only an example within one listed forecasting-model element",
+"tier": 0,
 "title": "Relief Without Delay Act"
 },
 "us-119-hr-10502": {
@@ -226,7 +226,7 @@
 "title": "Facial Recognition and Biometric Technology Moratorium Act of 2026"
 },
 "us-119-hr-10567": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Requires developers/operators of advanced AI systems to build in a human-controlled shutdown capability",
 "tier": 1,
 "title": "AI Emergency Button Act"
 },
@@ -241,8 +241,8 @@
 "title": "Energy Cost Fairness and Reliability Act of 2026"
 },
 "us-119-hr-10585": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Civilian Climate Corps; AI appears only in the findings",
+"tier": 0,
 "title": "Civilian Climate Corps for Jobs and Justice Act"
 },
 "us-119-hr-10594": {
@@ -251,18 +251,18 @@
 "title": "Reliable Artificial Intelligence Research Act of 2026"
 },
 "us-119-hr-10606": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Restricts automated license plate reader surveillance, a topic scope.md excludes; AI appears in findings and as one prong of the covered ALPR definition",
+"tier": 0,
 "title": "FLAFO Act"
 },
 "us-119-hr-10640": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Urban hospital grants; AI is one item in a list of technologies for training and technical assistance",
+"tier": 0,
 "title": "Urban Health Transformation Act of 2026"
 },
 "us-119-hr-10670": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: Prohibits Chinese AI models on government devices and in procurement",
+"tier": 1,
 "title": "China FIREWALL Act of 2026"
 },
 "us-119-hr-10675": {
@@ -271,8 +271,8 @@
 "title": "BUILD with Allies Act of 2026"
 },
 "us-119-hr-10684": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Bioenergy reauthorization; 'AI-ready data collection methods' is a passing example of best practices",
+"tier": 0,
 "title": "DOE Bioenergy Program Reauthorization Act"
 },
 "us-119-hr-10719": {
@@ -286,8 +286,8 @@
 "title": "CISA Securing AI Task Force Act"
 },
 "us-119-hr-10763": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Breast cancer risk bill; AI appears only in findings",
+"tier": 0,
 "title": "Know Your Risk Act"
 },
 "us-119-hr-10768": {
@@ -296,8 +296,8 @@
 "title": "To establish the Office of Artificial Intelligence and Emerging Technology Threats within the Executive Office of the President, and for other purposes."
 },
 "us-119-hr-10796": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: US-Israel defense technology cooperation; AI is one domain in a list of ten",
+"tier": 0,
 "title": "United States-Israel Defense Technology Cooperation Act"
 },
 "us-119-hr-10809": {
@@ -306,8 +306,8 @@
 "title": "Make Data Centers Pay Act"
 },
 "us-119-hr-10810": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Patient safety board bill; the NIST AI Risk Management Framework is one item in a list of security standards",
+"tier": 0,
 "title": "National Patient Safety Board Act of 2026"
 },
 "us-119-hr-10814": {
@@ -326,13 +326,13 @@
 "title": "Faster Clinical Trials Act"
 },
 "us-119-hr-10873": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Directs NIST activities on AI attacks",
 "tier": 1,
 "title": "AI Cyber Defense Act"
 },
 "us-119-hr-10905": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: Bans individualized and dynamic pricing and facial-recognition-based pricing at large grocery stores",
+"tier": 1,
 "title": "No Personal Data in Grocery Pricing Act"
 },
 "us-119-hr-10915": {
@@ -351,8 +351,8 @@
 "title": "Data Center Oversight Act"
 },
 "us-119-hr-10960": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Federal tech hiring bill; AI and machine learning are items in a list of technical job functions",
+"tier": 0,
 "title": "Keep Federal Tech Talent Act"
 },
 "us-119-hr-10981": {
@@ -391,13 +391,13 @@
 "title": "AI INSIGHT Act"
 },
 "us-119-hr-11090": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: an ocean science bill that lists AI among several technologies; no AI-specific provision",
+"tier": 0,
 "title": "BLUE GLOBE Act"
 },
 "us-119-hr-1111": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI is one item in a list of technologies an office studies for peacebuilding",
+"tier": 0,
 "title": "Department of Peacebuilding Act of 2025"
 },
 "us-119-hr-11157": {
@@ -421,8 +421,8 @@
 "title": "WARP Act of 2026"
 },
 "us-119-hr-1122": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "Reviewed individually: China technology transfer bill; AI is one industry in long lists defining technology and listed products",
+"tier": 0,
 "title": "China Technology Transfer Control Act of 2025"
 },
 "us-119-hr-11270": {
@@ -526,8 +526,8 @@
 "title": "Forest Data Modernization Act of 2025"
 },
 "us-119-hr-1229": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "Reviewed individually: US-Israel defense bill; AI is one item in a list of emerging technology areas for joint R&D",
+"tier": 0,
 "title": "United States-Israel Defense Partnership Act of 2025"
 },
 "us-119-hr-1283": {
@@ -536,28 +536,28 @@
 "title": "Protecting Our Children in an AI World Act of 2025"
 },
 "us-119-hr-1291": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Animal testing alternatives bill; AI is one example in lists of innovative methods",
+"tier": 0,
 "title": "HEARTS Act of 2025"
 },
 "us-119-hr-1326": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "Reviewed individually: DOE-USDA research bill; AI and machine learning are items in a list of focus areas",
+"tier": 0,
 "title": "DOE and USDA Interagency Research Act"
 },
 "us-119-hr-1350": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "Reviewed individually: DOE-NSF research coordination; AI is one item in a list of computational research areas",
+"tier": 0,
 "title": "DOE and NSF Interagency Research Act"
 },
 "us-119-hr-1368": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: DOE-NASA research coordination; machine learning is one item in a list of research focus areas",
+"tier": 0,
 "title": "DOE and NASA Interagency Research Coordination Act"
 },
 "us-119-hr-1468": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: PRC AI use is one of about ten required topics in a China Initiative report",
+"tier": 0,
 "title": "Protect America\u2019s Innovation and Economic Security from CCP Act"
 },
 "us-119-hr-1520": {
@@ -571,8 +571,8 @@
 "title": "CATCH Fentanyl Act"
 },
 "us-119-hr-1608": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: AI appears only as sub-items of a report on vehicular terrorism; no AI provision of its own",
+"tier": 0,
 "title": "Department of Homeland Security Vehicular Terrorism Prevention and Mitigation Act of 2025"
 },
 "us-119-hr-1664": {
@@ -581,8 +581,8 @@
 "title": "Deploying American Blockchains Act of 2025"
 },
 "us-119-hr-1679": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Investment promotion bill; AI is one example in a list of cutting-edge technologies",
+"tier": 0,
 "title": "Global Investment in American Jobs Act of 2025"
 },
 "us-119-hr-1692": {
@@ -596,8 +596,8 @@
 "title": "AI Accountability Act"
 },
 "us-119-hr-1705": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Agriculture technology bill; AI and machine learning software are items in lists of eligible precision agriculture technology",
+"tier": 0,
 "title": "Supporting Innovation in Agriculture Act of 2025"
 },
 "us-119-hr-1734": {
@@ -616,13 +616,13 @@
 "title": "Lower Costs for Everyday Americans Act"
 },
 "us-119-hr-1770": {
-"reason": "AI term in official summary and a dense AI section",
+"reason": "Reviewed individually: Title I creates a CPSC AI pilot program; the rest is blockchain/token studies",
 "tier": 2,
 "title": "Consumer Safety Technology Act"
 },
 "us-119-hr-1802": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Animal research bill; AI appears only in findings",
+"tier": 0,
 "title": "SPARE Act"
 },
 "us-119-hr-1923": {
@@ -631,8 +631,8 @@
 "title": "Modernizing Wildfire Safety and Prevention Act of 2025"
 },
 "us-119-hr-193": {
-"reason": "AI term in official summary and a dense AI section",
-"tier": 2,
+"reason": "Reviewed individually: Directs CMS guidance on Medicare payment for remote monitoring devices with AI components; AI is the bill's stated subject",
+"tier": 1,
 "title": "Maintaining Innovation and Safe Technologies Act"
 },
 "us-119-hr-1941": {
@@ -641,8 +641,8 @@
 "title": "Preventing Deepfakes of Intimate Images Act"
 },
 "us-119-hr-1985": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "Reviewed individually: Precision agriculture standards bill; AI's impact is one of five considerations, with no AI-specific requirement",
+"tier": 0,
 "title": "Promoting Precision Agriculture Act"
 },
 "us-119-hr-2087": {
@@ -656,8 +656,8 @@
 "title": "Duplicative Grant Consolidation Act"
 },
 "us-119-hr-2137": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Only permits the Board chairman to use AI in a study and data tracking; no AI rule",
+"tier": 0,
 "title": "Review Every Veterans Claim Act of 2025"
 },
 "us-119-hr-2152": {
@@ -686,33 +686,33 @@
 "title": "CREATE AI Act of 2026"
 },
 "us-119-hr-2444": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Supply chain bill; AI is one item in a list of technologies",
+"tier": 0,
 "title": "Promoting Resilient Supply Chains Act of 2025"
 },
 "us-119-hr-2556": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Resource assessment bill; AI is one item in a list of modeling and analytic technologies to acquire",
+"tier": 0,
 "title": "CORE Act of 2025"
 },
 "us-119-hr-2564": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: Criminalizes producing or distributing AI/digital-forgery intimate depictions",
+"tier": 1,
 "title": "Protect Victims of Digital Exploitation and Manipulation Act of 2025"
 },
 "us-119-hr-2613": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Pipeline R&D program; machine learning models are one item in a list of research areas",
+"tier": 0,
 "title": "Next Generation Pipelines Research and Development Act"
 },
 "us-119-hr-2756": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Biotechnology initiative; AI appears only as an example of convergent technologies and computational tools",
+"tier": 0,
 "title": "National Biotechnology Initiative Act of 2025"
 },
 "us-119-hr-2767": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Brain tumor survivorship grants; AI tools are only a permissive example within one grant activity",
+"tier": 0,
 "title": "BRAIN Act"
 },
 "us-119-hr-2770": {
@@ -726,8 +726,8 @@
 "title": "NO FAKES Act of 2025"
 },
 "us-119-hr-2971": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Wildlife monitoring bill; AI is one item in a list of eligible technologies",
+"tier": 0,
 "title": "YOUNG Act of 2025"
 },
 "us-119-hr-3029": {
@@ -766,12 +766,12 @@
 "title": "To amend the Communications Act of 1934 to establish technical and procedural standards for artificial or prerecorded voice systems created through generative artificial intelligence, and for other pu"
 },
 "us-119-hr-3405": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: LLM conversation transcripts are one item in a list of records to be produced to Congress",
+"tier": 0,
 "title": "Suspending Transfer of Property for Improper Trump Use Act"
 },
 "us-119-hr-3434": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Sets DoD procurement and data-use rules for foundation model, AI and cloud providers",
 "tier": 1,
 "title": "Protecting AI and Cloud Competition in Defense Act of 2025"
 },
@@ -801,8 +801,8 @@
 "title": "Improving Seniors\u2019 Timely Access to Care Act of 2026"
 },
 "us-119-hr-3536": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI is one item in a long list of critical technologies",
+"tier": 0,
 "title": "CRISIS Act of 2025"
 },
 "us-119-hr-3539": {
@@ -816,8 +816,8 @@
 "title": "DEFIANCE Act of 2025"
 },
 "us-119-hr-3571": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: VA backlog report; automated decision support technology is only an example in one report item",
+"tier": 0,
 "title": "Veterans Administration Backlog Accountability Act of 2025"
 },
 "us-119-hr-3633": {
@@ -826,8 +826,8 @@
 "title": "Digital Asset Market Clarity Act"
 },
 "us-119-hr-3638": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Electric supply chain study; AI appears only as context for a foreign-threat consideration",
+"tier": 0,
 "title": "Electric Supply Chain Act"
 },
 "us-119-hr-3647": {
@@ -841,8 +841,8 @@
 "title": "Small Business Artificial Intelligence Advancement Act"
 },
 "us-119-hr-3697": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Rural conversion report; AI's workforce effects are one of ten listed report elements, like other study lists where AI is one item",
+"tier": 0,
 "title": "RAVES Reporting Act of 2025"
 },
 "us-119-hr-3707": {
@@ -856,8 +856,8 @@
 "title": "Sustaining America\u2019s Fisheries for the Future Act of 2025"
 },
 "us-119-hr-3771": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Coastal flooding forecast program; machine learning is one item in lists of modeling approaches to evaluate",
+"tier": 0,
 "title": "Protecting Coasts and Cities from Severe Weather Act"
 },
 "us-119-hr-3775": {
@@ -916,13 +916,13 @@
 "title": "To prohibit the Secretary of Defense from entering into software source code contracts with entities with certain relationships with China, and for other purposes."
 },
 "us-119-hr-3983": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: VA claims bill; a permissive line that the Board chairman may use technology 'including AI' to track data is a passing mention",
+"tier": 0,
 "title": "Veterans Claims Quality Improvement Act of 2025"
 },
 "us-119-hr-3989": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Military language bill; AI appears only in findings",
+"tier": 0,
 "title": "Fluent Forces Act"
 },
 "us-119-hr-3996": {
@@ -931,7 +931,7 @@
 "title": "Medicare Transaction Fraud Prevention Act"
 },
 "us-119-hr-4107": {
-"reason": "dense AI section inside a broader bill",
+"reason": "Reviewed individually: Golden Dome missile defense bill that directs and funds ($76 million) an AI and machine learning data fusion platform",
 "tier": 2,
 "title": "GOLDEN DOME Act of 2025"
 },
@@ -951,18 +951,18 @@
 "title": "No Adversarial AI Act"
 },
 "us-119-hr-4155": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Agricultural research bill; AI is one example in the digital agriculture priority area",
+"tier": 0,
 "title": "American Agricultural Security Research Act of 2025"
 },
 "us-119-hr-4275": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Coast Guard authorization; AI/ML tools are one enabler in a list for an uncrewed-systems data concept, and drones are excluded",
+"tier": 0,
 "title": "Coast Guard Authorization Act of 2025"
 },
 "us-119-hr-4278": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Foreign digital tax bill; AI appears only in findings",
+"tier": 0,
 "title": "Protect U.S. Companies from Foreign Regulatory Taxation Act"
 },
 "us-119-hr-4302": {
@@ -971,13 +971,13 @@
 "title": "Improving Atmospheric River Forecasts Act"
 },
 "us-119-hr-4321": {
-"reason": "dense AI section inside a broader bill",
+"reason": "Reviewed individually: DoD TBI digital-health strategy that must identify gaps addressable by AI and analyze AI-based capability efforts",
 "tier": 2,
 "title": "SMART for TBI Act"
 },
 "us-119-hr-4350": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Critical minerals research bill; AI and machine learning are two permissive items in a list of fundable research activities (judgment call)",
+"tier": 0,
 "title": "Unearth America\u2019s Future Act"
 },
 "us-119-hr-4416": {
@@ -991,8 +991,8 @@
 "title": "To amend chapters 4, 10, and 131 of title 5, United States Code, as necessary to keep those chapters current and to correct related technical errors."
 },
 "us-119-hr-4473": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: US-Israel health research program; AI is one item in lists of focus areas and in a definition",
+"tier": 0,
 "title": "BIRD Health Act of 2025"
 },
 "us-119-hr-4503": {
@@ -1006,12 +1006,12 @@
 "title": "Cooper Davis and Devin Norring Act"
 },
 "us-119-hr-4610": {
-"reason": "dense AI section inside a broader bill",
+"reason": "Reviewed individually: Africa tech-diplomacy bill whose strategy and summit provisions specifically target AI development, investment, talent and research",
 "tier": 2,
 "title": "BRIDGE Africa Act"
 },
 "us-119-hr-4628": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Criminalizes AI-based impersonation of federal officials",
 "tier": 1,
 "title": "AI Impersonation Prevention Act of 2025"
 },
@@ -1021,7 +1021,7 @@
 "title": "Stop AI Price Gouging and Wage Fixing Act of 2025"
 },
 "us-119-hr-4651": {
-"reason": "dense AI section inside a broader bill",
+"reason": "Reviewed individually: ICE/CBP body camera bill requiring policies on use of AI and facial recognition to record or review footage",
 "tier": 2,
 "title": "Immigration Enforcement Staff Body Camera Accountability Act"
 },
@@ -1036,8 +1036,8 @@
 "title": "Facial Recognition Act of 2025"
 },
 "us-119-hr-471": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI appears only as an example of wildfire data tools and in a list of emerging technologies",
+"tier": 0,
 "title": "Fix Our Forests Act"
 },
 "us-119-hr-4801": {
@@ -1046,8 +1046,8 @@
 "title": "Unleashing AI Innovation in Financial Services Act"
 },
 "us-119-hr-4860": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: US-Taiwan defense innovation; AI is one item in a list of capabilities",
+"tier": 0,
 "title": "U.S.-Taiwan Defense Innovation Partnership Act"
 },
 "us-119-hr-4873": {
@@ -1061,13 +1061,13 @@
 "title": "Deceptive Practices and Voter Intimidation Prevention Act of 2025"
 },
 "us-119-hr-4920": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: BIS IT modernization; AI appears only in a sense of Congress statement",
+"tier": 0,
 "title": "BIS IT Modernization Act"
 },
 "us-119-hr-4936": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Scam task force; AI is only one member's area of expertise",
+"tier": 0,
 "title": "TRAPS Act"
 },
 "us-119-hr-4954": {
@@ -1076,8 +1076,8 @@
 "title": "Keep Call Centers in America Act of 2025"
 },
 "us-119-hr-4965": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Career counseling bill; AI is one example in a list of allowable uses",
+"tier": 0,
 "title": "Counseling for Career Choice Act"
 },
 "us-119-hr-4974": {
@@ -1096,7 +1096,7 @@
 "title": "No Advanced Chips for the CCP Act of 2025."
 },
 "us-119-hr-5045": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: HHS grant program for research on generative AI in health care",
 "tier": 1,
 "title": "HEALTH AI Act"
 },
@@ -1116,8 +1116,8 @@
 "title": "Weather Act Reauthorization Act of 2025"
 },
 "us-119-hr-5090": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: HONOR Act rewrites UCMJ Art. 117a chiefly to criminalize distributing AI/digital-forgery intimate images",
+"tier": 1,
 "title": "HONOR Act"
 },
 "us-119-hr-5166": {
@@ -1146,8 +1146,8 @@
 "title": "Protect Elections from Deceptive AI Act"
 },
 "us-119-hr-5287": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: China semiconductor monitoring report; AI chipmaking is one element of a chip-manufacturing assessment",
+"tier": 0,
 "title": "China Advanced Technology Monitoring Act"
 },
 "us-119-hr-5288": {
@@ -1176,8 +1176,8 @@
 "title": "NSF AI Education Act of 2025"
 },
 "us-119-hr-5356": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Infrastructure bank bill; AI appears only as an example in a broadband infrastructure definition",
+"tier": 0,
 "title": "National Infrastructure Bank Act of 2025"
 },
 "us-119-hr-5360": {
@@ -1206,28 +1206,28 @@
 "title": "LIFT AI Act"
 },
 "us-119-hr-5597": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI data center energy demand appears only as a commission topic; data center energy is excluded",
+"tier": 0,
 "title": "BECCS Advancement Commission Act of 2025"
 },
 "us-119-hr-5664": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Musician royalty fund; AI appears only in a definition excluding generative AI from 'artist', with no AI regulation",
+"tier": 0,
 "title": "Living Wage for Musicians Act of 2025"
 },
 "us-119-hr-5681": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Terrorist-content reporting bill; AI software is only one of five categories in a moderation-report breakdown",
+"tier": 0,
 "title": "STOP HATE Act of 2025"
 },
 "us-119-hr-5686": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Battery detector tax credit; AI is one of several qualifying detection technologies in a list",
+"tier": 0,
 "title": "Battery Fire Prevention Act"
 },
 "us-119-hr-5744": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Fentanyl sales study; machine learning is only an example of provider detection models in one study item",
+"tier": 0,
 "title": "Targeting Online Sales of Fentanyl Act"
 },
 "us-119-hr-5764": {
@@ -1266,13 +1266,13 @@
 "title": "CLEAN VA Act"
 },
 "us-119-hr-5967": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Scam task force; generative AI companies are one industry sector in the membership list",
+"tier": 0,
 "title": "Strategic Task Force on Scam Prevention Act"
 },
 "us-119-hr-6075": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Water infrastructure bill; AI tools are one item in a list of eligible innovative technologies",
+"tier": 0,
 "title": "Water Infrastructure Modernization Act of 2025"
 },
 "us-119-hr-6077": {
@@ -1286,8 +1286,8 @@
 "title": "AI for ALL Act"
 },
 "us-119-hr-6179": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Data center energy efficiency bill; AI appears only in findings about data center demand",
+"tier": 0,
 "title": "Clean Cloud Act of 2025"
 },
 "us-119-hr-6197": {
@@ -1306,7 +1306,7 @@
 "title": "China AI Power Report Act"
 },
 "us-119-hr-6304": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Codifies a national AI action plan, regulatory-barrier review and NIST report on AI security risks and bias",
 "tier": 1,
 "title": "AI for America Act"
 },
@@ -1316,8 +1316,8 @@
 "title": "AI Fraud Deterrence Act"
 },
 "us-119-hr-6322": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Export control whistleblower program covering all violations; AI chips appear only in the findings",
+"tier": 0,
 "title": "Stop Stealing our Chips Act"
 },
 "us-119-hr-6326": {
@@ -1351,8 +1351,8 @@
 "title": "Ban AI Denials in Medicare Act"
 },
 "us-119-hr-6371": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: Restricts employer use of automated decision systems",
+"tier": 1,
 "title": "No Robot Bosses Act"
 },
 "us-119-hr-6402": {
@@ -1361,8 +1361,8 @@
 "title": "Ensuring Safe and Ethical AI Development Through SAFE AI Research Grants"
 },
 "us-119-hr-6425": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Scam strategy bill; AI appears in findings and as an example of data modernization tools",
+"tier": 0,
 "title": "National Strategy for Combating Scams Act of 2025"
 },
 "us-119-hr-6461": {
@@ -1376,18 +1376,18 @@
 "title": "SAFE BOTs Act"
 },
 "us-119-hr-6529": {
-"reason": "no core AI terms (weak terms only, or none)",
+"reason": "Reviewed individually: a conference and report on electricity costs of large loads; scope.md excludes data-center energy measures",
 "tier": 0,
 "title": "Protecting Families from AI Data Center Energy Costs Act"
 },
 "us-119-hr-6530": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Requires DoD cybersecurity training to cover AI-specific cybersecurity challenges",
 "tier": 1,
 "title": "AI Training for National Security Act"
 },
 "us-119-hr-6571": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: the whole bill requires federal officials to label content made with generative AI",
+"tier": 1,
 "title": "REAL Act"
 },
 "us-119-hr-6573": {
@@ -1396,18 +1396,18 @@
 "title": "AI Talent Act"
 },
 "us-119-hr-6591": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Computer science grant bill; AI is a list item in the CS definition, an example in priorities, and one permissive grant use (judgment call)",
+"tier": 0,
 "title": "Computer Science for All Act of 2025"
 },
 "us-119-hr-6621": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: House companion of the Workforce of the Future Act: AI jobs-impact reports and AI workforce grants",
+"tier": 1,
 "title": "Workforce of the Future Act of 2025"
 },
 "us-119-hr-6624": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Synthetic DNA sequence export license; 'designed by humans or AI' only describes the sequences covered, not an AI rule",
+"tier": 0,
 "title": "Biological Intellectual Property Protection Act of 2025"
 },
 "us-119-hr-6646": {
@@ -1416,8 +1416,8 @@
 "title": "Empowering App-Based Workers Act"
 },
 "us-119-hr-6676": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Industrial competitiveness grants; AI is one item in a list of eligible measures",
+"tier": 0,
 "title": "State Industrial Competitiveness Act of 2025"
 },
 "us-119-hr-67": {
@@ -1426,13 +1426,13 @@
 "title": "Modernizing Retrospective Regulatory Review"
 },
 "us-119-hr-6707": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: CFIUS-style review bill; AI is one item in a list of strategically important sectors",
+"tier": 0,
 "title": "CFIUSMCA Act"
 },
 "us-119-hr-6846": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Drone threat bill; AI is one item in a list of drone capabilities",
+"tier": 0,
 "title": "DEFEND Act"
 },
 "us-119-hr-6875": {
@@ -1481,8 +1481,8 @@
 "title": "AI in Health Care Efficiency and Study Act"
 },
 "us-119-hr-7103": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Veterans emerging tech program; AI is only an example of an emerging technology",
+"tier": 0,
 "title": "Improving Emerging Tech Opportunities for Veterans Act"
 },
 "us-119-hr-7110": {
@@ -1501,8 +1501,8 @@
 "title": "Artificial Intelligence Public Awareness and Education Campaign Act"
 },
 "us-119-hr-7153": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Agriculture national security bill; AI is one item in a list of threats to assess",
+"tier": 0,
 "title": "Agriculture and National Security Act of 2026"
 },
 "us-119-hr-7158": {
@@ -1516,8 +1516,8 @@
 "title": "TRAIN Act"
 },
 "us-119-hr-7218": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: CHAT Act requiring age verification and minor protections for companion AI chatbots",
+"tier": 1,
 "title": "CHAT Act"
 },
 "us-119-hr-7223": {
@@ -1546,13 +1546,13 @@
 "title": "AI for Secure Networks Act"
 },
 "us-119-hr-730": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Math modeling education; AI appears only in findings",
+"tier": 0,
 "title": "Mathematical and Statistical Modeling Education Act"
 },
 "us-119-hr-7323": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Defense technology hubs; AI is one item in lists of emerging technologies",
+"tier": 0,
 "title": "Defense Technology Hubs Act of 2026"
 },
 "us-119-hr-7434": {
@@ -1566,8 +1566,8 @@
 "title": "GSIB Act of 2026"
 },
 "us-119-hr-752": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Machine learning platforms are one item in a list of methane research areas",
+"tier": 0,
 "title": "Methane Emissions Mitigation Research and Development Act"
 },
 "us-119-hr-7539": {
@@ -1576,18 +1576,18 @@
 "title": "SAFE Act"
 },
 "us-119-hr-7540": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: US-Israel defense cooperation bill; AI is one item in a list of technology areas",
+"tier": 0,
 "title": "United States-Israel FUTURES Act of 2026"
 },
 "us-119-hr-7547": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: DOD-USDA research bill; AI applications are one example within a list of research areas",
+"tier": 0,
 "title": "DOD and USDA Interagency Research Act"
 },
 "us-119-hr-7558": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Medical image sharing plan; AI appears only as a cost-effectiveness consideration",
+"tier": 0,
 "title": "AIMS Act of 2025"
 },
 "us-119-hr-7567": {
@@ -1601,13 +1601,13 @@
 "title": "AI Workforce Training Act"
 },
 "us-119-hr-7635": {
-"reason": "no core AI terms (weak terms only, or none)",
+"reason": "Reviewed individually: CHARGE Act bans imports of Chinese energy storage systems; 'Generative Energy' is not AI",
 "tier": 0,
 "title": "CHARGE Act"
 },
 "us-119-hr-7688": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: DPA modernization; AI is one field in a list for a covered technology definition",
+"tier": 0,
 "title": "DPA Modernization Act of 2026"
 },
 "us-119-hr-7696": {
@@ -1616,7 +1616,7 @@
 "title": "AI Cyber Grid Protection Resilient Development Act of 2026"
 },
 "us-119-hr-7697": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Directs a State Department strategy, pilots and partnerships to advance AI-enabled grid technologies",
 "tier": 1,
 "title": "International AI Energy Grid Modernization Strategy Act"
 },
@@ -1661,8 +1661,8 @@
 "title": "Data Center Community Impact Act"
 },
 "us-119-hr-7873": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Taiwan energy bill; AI appears only in findings about energy demand",
+"tier": 0,
 "title": "Taiwan Energy Security and Anti-Embargo Act of 2026"
 },
 "us-119-hr-7889": {
@@ -1696,7 +1696,7 @@
 "title": "Momnibus Act"
 },
 "us-119-hr-7977": {
-"reason": "dense AI section inside a broader bill",
+"reason": "Reviewed individually: Energy omnibus whose permitting portal section gives Congress access to the data, fine-tuning and prompt configurations of agency AI systems used in environmental review",
 "tier": 2,
 "title": "Energy Bills Relief Act"
 },
@@ -1721,23 +1721,23 @@
 "title": "GUARDRAILS Act"
 },
 "us-119-hr-8036": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Export controls coordination; AI is one item in a list of PRC technology sectors",
+"tier": 0,
 "title": "Interagency Coordination in Export Controls Act of 2026"
 },
 "us-119-hr-8037": {
-"reason": "AI term in title but the text never mentions AI",
-"tier": "review",
+"reason": "Reviewed individually: Despite its title, the bill limits litigation over data center permits and never regulates AI (data center exclusion)",
+"tier": 0,
 "title": "Protect American AI Act of 2026"
 },
 "us-119-hr-8048": {
-"reason": "AI term in title but the text never mentions AI",
-"tier": "review",
+"reason": "Reviewed individually: 'AI/AN' means American Indian/Alaska Native; the text has no AI content",
+"tier": 0,
 "title": "AI/AN CAPTA"
 },
 "us-119-hr-8053": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: DPA emerging technology bill; AI is one field in a list for a definition",
+"tier": 0,
 "title": "DPA Emerging Technology Act of 2026"
 },
 "us-119-hr-8094": {
@@ -1746,18 +1746,18 @@
 "title": "AI Foundation Model Transparency Act of 2026"
 },
 "us-119-hr-8102": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Workforce accountability bill; machine learning is only an example of analysis states may use",
+"tier": 0,
 "title": "Workforce Investments Accountability Act"
 },
 "us-119-hr-8168": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: AI is mentioned once, as one subject of a terrorism threat assessment; no AI provision of its own",
+"tier": 0,
 "title": "Major Non-NATO Ally Terror Threat Assessment Act"
 },
 "us-119-hr-8170": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Chip equipment export control bill; AI appears only in a sense of Congress",
+"tier": 0,
 "title": "MATCH Act"
 },
 "us-119-hr-8183": {
@@ -1771,13 +1771,13 @@
 "title": "A Stronger Workforce for America Act of 2026"
 },
 "us-119-hr-8212": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI is one item in a list of STEM training topics for diplomats",
+"tier": 0,
 "title": "Tech Diplomacy Training Act"
 },
 "us-119-hr-8229": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: Prohibits surveillance-based price setting with automated decision systems for groceries",
+"tier": 1,
 "title": "Lower Grocery Prices Act"
 },
 "us-119-hr-8278": {
@@ -1786,13 +1786,13 @@
 "title": "Fostering the Use of Technology to Uphold Regulatory Effectiveness in Supervision Act"
 },
 "us-119-hr-8283": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Targets model-extraction attacks on closed-source US AI models via assessments, an attackers list and export-control measures",
 "tier": 1,
 "title": "Deterring American AI Model Theft Act of 2026"
 },
 "us-119-hr-8284": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: BIS advisory committee bill; AI is one example in a computing-technologies committee topic",
+"tier": 0,
 "title": "Bureau of Industry and Security License Administration Enhancement Act"
 },
 "us-119-hr-8287": {
@@ -1811,8 +1811,8 @@
 "title": "Tech to Save Moms Act"
 },
 "us-119-hr-8320": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: 6G diplomacy bill; AI appears in a sense-of-Congress clause and as one emerging technology in a report item",
+"tier": 0,
 "title": "USA 6G Global Leadership Act"
 },
 "us-119-hr-8323": {
@@ -1821,8 +1821,8 @@
 "title": "SOUL Act of 2026"
 },
 "us-119-hr-8327": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Accessibility bill; AI is one example in a list of emerging technologies for an FCC report",
+"tier": 0,
 "title": "Communications, Video, and Technology Accessibility Act of 2026"
 },
 "us-119-hr-8345": {
@@ -1856,13 +1856,13 @@
 "title": "SECURE Data Act"
 },
 "us-119-hr-8450": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Whale protection pilot; AI-enabled tools are only an example of technologies to evaluate",
+"tier": 0,
 "title": "Save Willy Act of 2026"
 },
 "us-119-hr-8462": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI appears only in lists within quantum research and computing plans",
+"tier": 0,
 "title": "National Quantum Initiative Reauthorization Act"
 },
 "us-119-hr-8479": {
@@ -1876,8 +1876,8 @@
 "title": "Data Driven Suicide Prevention and Outreach Act of 2026"
 },
 "us-119-hr-8488": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: regulates where data centers are built, not AI systems; scope.md excludes data-center siting",
+"tier": 0,
 "title": "AI Data Center Site Selection Transparency Act of 2026"
 },
 "us-119-hr-8495": {
@@ -1896,23 +1896,23 @@
 "title": "To amend the Public Health Service Act to update quality standards for mammography facilities for the use of AI systems, and for other purposes."
 },
 "us-119-hr-8559": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Research-security bill; AI is one example of national-security R&D in a list with biotech and quantum",
+"tier": 0,
 "title": "To amend the National Defense Authorization Act for Fiscal Year 2021 to prohibit certain institutions of higher education from receiving research and development awards, and for other purposes."
 },
 "us-119-hr-8560": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Vehicle technologies R&D; machine learning appears only as items in lists of research activities",
+"tier": 0,
 "title": "Shifting Forward Vehicle Technologies Research and Development Act"
 },
 "us-119-hr-8604": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Language access board; AI is a sub-element of interpreter standards and language access obligations, with no AI-specific rule",
+"tier": 0,
 "title": "Language Access Board Act of 2026"
 },
 "us-119-hr-8623": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: GUARD Act: age verification and disclosures for AI chatbots, ban on minors using AI companions, new chatbot crimes",
+"tier": 1,
 "title": "GUARD Act"
 },
 "us-119-hr-8664": {
@@ -1926,13 +1926,13 @@
 "title": "Bank Fraud Technology Advancement Act of 2026"
 },
 "us-119-hr-8689": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Export control strategy 'should include, as appropriate' use of AI tools as one hortatory element",
+"tier": 0,
 "title": "Strategic Export Controls and Border Security Enhancement Act"
 },
 "us-119-hr-8706": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Energy storage bill; AI capabilities are one item in a list of research goals",
+"tier": 0,
 "title": "Better Energy Storage and Safety Act"
 },
 "us-119-hr-8730": {
@@ -1941,8 +1941,8 @@
 "title": "Connected Vehicle Security Act of 2026"
 },
 "us-119-hr-8740": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Iranian immigration relief bill; AI appears only in findings",
+"tier": 0,
 "title": "Iranian Temporary Immigration Relief Act"
 },
 "us-119-hr-8747": {
@@ -1951,8 +1951,8 @@
 "title": "K\u201312 AI Literacy and Readiness Act of 2026"
 },
 "us-119-hr-8790": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Geothermal R&D bill; machine learning algorithms are only an example of advanced tools for locating resources",
+"tier": 0,
 "title": "Next-Generation Geothermal Research and Development Act"
 },
 "us-119-hr-8791": {
@@ -1971,13 +1971,13 @@
 "title": "Federal Artificial Intelligence Risk Management Act of 2026"
 },
 "us-119-hr-8846": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI is one item in a list of forecasting improvements",
+"tier": 0,
 "title": "Tornado Preparedness Act"
 },
 "us-119-hr-8870": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Surface transportation bill; AI is one example of education technologies in a report item",
+"tier": 0,
 "title": "BUILD America 250 Act"
 },
 "us-119-hr-8881": {
@@ -2021,7 +2021,7 @@
 "title": "Protect Working Musicians Act of 2026"
 },
 "us-119-hr-9086": {
-"reason": "dense AI section inside a broader bill",
+"reason": "Reviewed individually: Foreign Service reform bill with a dedicated section (Sec. 615) requiring AI responsible-use and AI-oversight training and assigning AI governance duties",
 "tier": 2,
 "title": "Foreign Service Modernization Act"
 },
@@ -2031,8 +2031,8 @@
 "title": "Advancing Menopause Care and Mid-Life Women\u2019s Health Act"
 },
 "us-119-hr-9102": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Biomanufacturing bill; AI appears only in findings",
+"tier": 0,
 "title": "BINSA Act"
 },
 "us-119-hr-9112": {
@@ -2056,8 +2056,8 @@
 "title": "CONSENT Act"
 },
 "us-119-hr-9169": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: PKD research working group; AI is only an example of new technologies to integrate",
+"tier": 0,
 "title": "PKD Cures Act"
 },
 "us-119-hr-9170": {
@@ -2121,8 +2121,8 @@
 "title": "Workforce for AI Trust Act"
 },
 "us-119-hr-9339": {
-"reason": "AI term in official summary and a dense AI section",
-"tier": 2,
+"reason": "Reviewed individually: the whole bill is an Energy Department assessment of using AI on the power grid",
+"tier": 1,
 "title": "Affordable Innovation for the Grid Act"
 },
 "us-119-hr-9341": {
@@ -2146,8 +2146,8 @@
 "title": "Data Infrastructure Energy Measurement and Standards Act"
 },
 "us-119-hr-9381": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: Directs BLS to collect statistics on AI use in the workplace",
+"tier": 1,
 "title": "AWARE Act"
 },
 "us-119-hr-9396": {
@@ -2161,17 +2161,17 @@
 "title": "Stop Spying Bosses Act"
 },
 "us-119-hr-9419": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Data center energy and water bill; AI appears only in findings and policy statements",
+"tier": 0,
 "title": "Power and Water for Families Act of 2026"
 },
 "us-119-hr-9427": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Directs GAO to study the impacts of artificial intelligence on the workforce",
 "tier": 1,
 "title": "AI Workforce Impact Study Act of 2026"
 },
 "us-119-hr-9439": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Directs NIST to run a pilot and voluntary standards for disclosure and provenance of AI-generated content",
 "tier": 1,
 "title": "Voluntary Consumer AI Disclosure Pilot Act"
 },
@@ -2181,13 +2181,13 @@
 "title": "Artificial Intelligence Data Center Moratorium Act"
 },
 "us-119-hr-9477": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Requires designated frontier AI model developers to report AI incidents to Commerce",
 "tier": 1,
 "title": "AI Incident Reporting Act"
 },
 "us-119-hr-9482": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: Data-broker ban on selling health/location data; AI appears only as a clarifying example (AI prompts) inside the health-data definition, with no AI section",
+"tier": 0,
 "title": "Health and Location Data Protection Act of 2026"
 },
 "us-119-hr-9495": {
@@ -2211,13 +2211,13 @@
 "title": "Cloud Security Act"
 },
 "us-119-hr-9566": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: CBP pilot program using an AI anomaly-detection algorithm at Arizona ports of entry",
 "tier": 1,
 "title": "To establish a pilot program for use by U.S. Customs and Border Protection at land ports of entry along the Arizona border to assess the use of artificial intelligence through an anomaly detection alg"
 },
 "us-119-hr-9578": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: Requires AI-generated content to be labeled as AI-generated",
+"tier": 1,
 "title": "Spot the Fakes Act"
 },
 "us-119-hr-9586": {
@@ -2256,8 +2256,8 @@
 "title": "Blocking CCP Spy Tech Act of 2026"
 },
 "us-119-hr-9696": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Diagnostic safety research bill; AI appears only as examples of data-science tools and in the HHS Chief AI Officer consultation role",
+"tier": 0,
 "title": "Saving Lives and Reducing Health Care Waste by Improving Diagnosis in Medicine Act"
 },
 "us-119-hr-9706": {
@@ -2291,8 +2291,8 @@
 "title": "Conversational AI Services Act"
 },
 "us-119-hr-9780": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: A-10 bill; AI-enabled aircraft appear alongside autonomous and adjunct aircraft in an experimentation plan, which scope excludes as drones/autonomy",
+"tier": 0,
 "title": "BRRRRT Act of 2026"
 },
 "us-119-hr-9862": {
@@ -2321,7 +2321,7 @@
 "title": "Collaboration on Adversarial Threats and Security Risks Act"
 },
 "us-119-hr-9915": {
-"reason": "dense AI section inside a broader bill",
+"reason": "Reviewed individually: Bans undisclosed scraping bots, including bots posing as humans for generative AI services",
 "tier": 2,
 "title": "Stealth Bot Prohibition Act"
 },
@@ -2331,7 +2331,7 @@
 "title": "AI Kill Switch Act"
 },
 "us-119-hr-9922": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Requires AI disclaimers on political ads using generative AI",
 "tier": 1,
 "title": "AI Transparency in Elections Act of 2026"
 },
@@ -2341,18 +2341,18 @@
 "title": "FRONTIER Act"
 },
 "us-119-hr-993": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "Reviewed individually: AI is one item in a list of border technologies a plan may consider",
+"tier": 0,
 "title": "Emerging Innovative Border Technologies Act"
 },
 "us-119-hr-9939": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Bars AI data centers on federal lands; data center siting is excluded",
+"tier": 0,
 "title": "No AI Data Centers on Federal Lands Act"
 },
 "us-119-hr-9948": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: AI chatbot youth mental health task force, research grants, and ban on AI chatbots with addictive design for youth",
+"tier": 1,
 "title": "Addictive Design Act of 2026"
 },
 "us-119-hr-9953": {
@@ -2376,7 +2376,7 @@
 "title": "AI Ads Act"
 },
 "us-119-hres-1001": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple resolution of inquiry; AI chat transcripts are only a records category",
 "tier": 0,
 "title": "Of inquiry requesting the President and directing the Secretary of State to transmit to the House of Representatives certain documents in their possession relating to the Administration's stance on Gr"
 },
@@ -2391,7 +2391,7 @@
 "title": "Expressing the sense of the House of Representatives with respect to the use of artificial intelligence in the financial services and housing industries."
 },
 "us-119-hres-1028": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple sense-of-the-House resolution on billionaire oligarchs; excluded",
 "tier": 0,
 "title": "Expressing the sense of the House of Representatives that the United States must act urgently to end the political and economic dominance of billionaire oligarchs, halt the corporate subsidies and tax"
 },
@@ -2416,22 +2416,22 @@
 "title": "Expressing the sense of the House of Representatives that President Donald Trump, his Special Envoy Steven Witkoff, and all Federal officials must comply with the Foreign Emoluments Clause of the Cons"
 },
 "us-119-hres-1223": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple House resolution with no AI content",
 "tier": 0,
 "title": "Expressing support for the designation of Undiagnosed Awareness Month."
 },
 "us-119-hres-1226": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple resolution condemning a presidential social media post; excluded as a simple resolution",
 "tier": 0,
 "title": "Original Resolution Condemning President Donald J. Trump for his disgraceful, despicable, and disrespectful social media post depicting himself as Jesus Christ, diminishing the dignity of the Presiden"
 },
 "us-119-hres-1255": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Ceremonial Teacher Appreciation Week resolution",
 "tier": 0,
 "title": "Supporting the designation of the week of May 4 through May 8, 2026, as \"Teacher Appreciation Week\"."
 },
 "us-119-hres-1277": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple House resolution with no AI content",
 "tier": 0,
 "title": "Recognizing, from Chicago to Palestine to the Democratic Republic of the Congo to Puerto Rico, that the pain, violence, and oppression the global majority experiences are interconnected, acknowledges "
 },
@@ -2441,7 +2441,7 @@
 "title": "Calling for a trade policy that supports workers, consumers, independent farmers, small businesses, and the environment."
 },
 "us-119-hres-1288": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple House resolution with no AI content",
 "tier": 0,
 "title": "Supporting the designation of May 14, 2026, as \"National Scam Survivor Day\"."
 },
@@ -2466,7 +2466,7 @@
 "title": "Expressing the sense of the House of Representatives that every American and community impacted by the construction or operation of an artificial intelligence data center should have the right to tran"
 },
 "us-119-hres-152": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple resolution on US-Canada partnership with no AI provision",
 "tier": 0,
 "title": "Reaffirming the deep and steadfast United States-Canada partnership and the ties that bind the two countries in support of economic and national security."
 },
@@ -2491,7 +2491,7 @@
 "title": "Honoring the contributions of Indian Americans and supporting the designation of July as \"Indian American Heritage Month\"."
 },
 "us-119-hres-1642": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple House resolution on AI-market bailouts; non-binding and excluded by scope",
 "tier": 0,
 "title": "Expressing the sense of the House of Representatives that Congress must refuse to provide any additional funds or exceptional regulatory support to companies or financial institutions facing insolvenc"
 },
@@ -2541,7 +2541,7 @@
 "title": "Recognizing that the retirement of nonintermittent electric generation facilities, before facilities with equal or greater reliability attributes are available, is a threat to the reliability of the U"
 },
 "us-119-hres-291": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Commemorative simple resolution on Bulgarian-American Heritage Month",
 "tier": 0,
 "title": "Urging the people of the United States to observe the month of March 2025 as \"Bulgarian-American Heritage Month\"."
 },
@@ -2561,7 +2561,7 @@
 "title": "Supporting the goals and ideals of Mathematics and Statistics Awareness Month."
 },
 "us-119-hres-357": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple resolution of inquiry; AI chat transcripts are only a records category",
 "tier": 0,
 "title": "Of inquiry requesting the President and directing the Secretary of State to transmit to the House of Representatives any record created on or after January 20, 2025, under the control of the President"
 },
@@ -2576,7 +2576,7 @@
 "title": "Supporting the designation of May 8, 2025, as \"National Scam Survivor Day\"."
 },
 "us-119-hres-411": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple sense-of-the-House resolution on US-Israel defense cooperation; excluded",
 "tier": 0,
 "title": "Expressing the sense of the House of Representatives on the enduring alliance between the United States and Israel and the necessity of expanding defense cooperation to address evolving threats."
 },
@@ -2591,7 +2591,7 @@
 "title": "Adopting the Rules of the House of Representatives for the One Hundred Nineteenth Congress, and for other purposes."
 },
 "us-119-hres-694": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple House resolution opposing CMS use of AI for Medicare coverage; simple resolutions are excluded",
 "tier": 0,
 "title": "Expressing the sense of the House of Representatives that the Centers for Medicare & Medicaid Services should halt the pilot program and should not jeopardize seniors' access to critical health care b"
 },
@@ -2606,7 +2606,7 @@
 "title": "Of inquiry requesting the President of the United States to furnish certain information to the House of Representatives relating to the Department of Government Efficiency's access to and usage of NUM"
 },
 "us-119-hres-704": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple House resolution opposing the WISeR Medicare model; simple resolutions are excluded",
 "tier": 0,
 "title": "Expressing the sense of the House of Representatives that the Wasteful and Inappropriate Service Reduction Model undermines beneficiary access to health care and should not be implemented."
 },
@@ -2616,7 +2616,7 @@
 "title": "Calling on the United States to champion a regional artificial intelligence strategy in the Americas to foster inclusive artificial intelligence systems that combat biases within marginalized groups a"
 },
 "us-119-hres-867": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Commemorative simple resolution for STEM Day with no AI provision",
 "tier": 0,
 "title": "Acknowledging November 8, 2025, as \"National Science, Technology, Engineering, and Mathematics (STEM) Day\"."
 },
@@ -2631,8 +2631,8 @@
 "title": "Condemning antisemitism in all its forms, including the proliferation and amplification of antisemitic content on artificial intelligence (AI) platforms, urging robust, transparent safeguards for AI, "
 },
 "us-119-s-1010": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: CAMPUS Act; AI appears only in a cross-reference to a definition in the AI Initiative Act",
+"tier": 0,
 "title": "CAMPUS Act"
 },
 "us-119-s-1033": {
@@ -2646,7 +2646,7 @@
 "title": "FIGHT China Act of 2025"
 },
 "us-119-s-1071": {
-"reason": "AI term in official summary and a dense AI section",
+"reason": "Reviewed individually: FY2026 NDAA containing many operative AI sections (e.g., AI model assessment, AI Futures Steering Committee, AI security guidance)",
 "tier": 2,
 "title": "National Defense Authorization Act for Fiscal Year 2026"
 },
@@ -2676,13 +2676,13 @@
 "title": "Artificial Intelligence and Critical Technology Workforce Framework Act of 2025"
 },
 "us-119-s-1330": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Brain tumor survivorship grants; AI tools are only a permissive example within one grant activity",
+"tier": 0,
 "title": "BRAIN Act"
 },
 "us-119-s-1346": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Defense quantum bill; quantum-enabled machine learning is one item in a list of quantum applications",
+"tier": 0,
 "title": "Defense Quantum Acceleration Act of 2025"
 },
 "us-119-s-1367": {
@@ -2696,8 +2696,8 @@
 "title": "TAME Extreme Weather and Wildfires Act"
 },
 "us-119-s-1387": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Biotechnology initiative; AI appears only as an example of computational tools and convergent technologies",
+"tier": 0,
 "title": "National Biotechnology Initiative Act of 2025"
 },
 "us-119-s-1396": {
@@ -2711,8 +2711,8 @@
 "title": "Health Tech Investment Act"
 },
 "us-119-s-140": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Wildfire bill; AI appears only in struck text listing emerging technologies to prioritize",
+"tier": 0,
 "title": "Wildfire Prevention Act of 2026"
 },
 "us-119-s-146": {
@@ -2726,38 +2726,38 @@
 "title": "Fix Our Forests Act"
 },
 "us-119-s-1473": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Export control whistleblower program covering all violations; AI chips appear only in the findings",
+"tier": 0,
 "title": "Stop Stealing our Chips Act"
 },
 "us-119-s-1475": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Data center efficiency bill; AI appears only in a finding about data center demand",
+"tier": 0,
 "title": "Clean Cloud Act of 2025"
 },
 "us-119-s-1484": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Weather forecasting bill; AI and machine learning appear only in lists of emerging technologies and workforce skills",
+"tier": 0,
 "title": "FORECAST Act of 2025"
 },
 "us-119-s-1492": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Blockchain bill; AI is one item in a list of issues",
+"tier": 0,
 "title": "Deploying American Blockchains Act of 2025"
 },
 "us-119-s-1541": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Shipping bill; AI is one example of state-of-the-art technology eligible for incentives",
+"tier": 0,
 "title": "SHIPS for America Act of 2025"
 },
 "us-119-s-1553": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: PREVAIL Act patent bill; AI appears only in findings citing the NSCAI",
+"tier": 0,
 "title": "PREVAIL Act"
 },
 "us-119-s-1582": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: GENIUS Act; AI is one of four topics in a request for comment on illicit-finance detection methods",
+"tier": 0,
 "title": "GENIUS Act"
 },
 "us-119-s-1602": {
@@ -2781,8 +2781,8 @@
 "title": "Protection Against Foreign Adversarial Artificial Intelligence Act of 2025"
 },
 "us-119-s-168": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "Reviewed individually: Directs revenue from the AI infrastructure executive order to debt reduction; does not regulate AI",
+"tier": 0,
 "title": "Energy for America\u2019s Economic Future Act"
 },
 "us-119-s-1699": {
@@ -2796,13 +2796,13 @@
 "title": "Chip Security Act"
 },
 "us-119-s-1748": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Kids Online Safety Act; AI appears only inside the algorithmic ranking system definition for feed rules, consistent with earlier feed-algorithm calls",
+"tier": 0,
 "title": "Kids Online Safety Act"
 },
 "us-119-s-1754": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: PLA technology acquisition bill; AI is one item in a list of technologies",
+"tier": 0,
 "title": "Preventing PLA Acquisition of United States Technology Act of 2025"
 },
 "us-119-s-1775": {
@@ -2831,8 +2831,8 @@
 "title": "Leadership in CET Act"
 },
 "us-119-s-1837": {
-"reason": "AI term in official summary and a dense AI section",
-"tier": 2,
+"reason": "Reviewed individually: the whole bill creates a civil remedy for intimate digital forgeries (deepfakes)",
+"tier": 1,
 "title": "DEFIANCE Act of 2025"
 },
 "us-119-s-1871": {
@@ -2841,8 +2841,8 @@
 "title": "Emerging Innovative Border Technologies Act"
 },
 "us-119-s-1978": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Defense technology hubs; AI is one item in lists of emerging technologies",
+"tier": 0,
 "title": "Defense Technology Hubs Act of 2025"
 },
 "us-119-s-1992": {
@@ -2861,8 +2861,8 @@
 "title": "Medicare Transaction Fraud Prevention Act"
 },
 "us-119-s-2081": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: the whole bill concerns civil liability and transparency for AI developers",
+"tier": 1,
 "title": "RISE Act of 2025"
 },
 "us-119-s-2117": {
@@ -2881,7 +2881,7 @@
 "title": "Algorithmic Accountability Act of 2025"
 },
 "us-119-s-2177": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Bars federal agencies from acquiring or using AI developed by foreign adversaries",
 "tier": 1,
 "title": "No Adversarial AI Act"
 },
@@ -2896,8 +2896,8 @@
 "title": "Reducing Homelessness Through Program Reform Act"
 },
 "us-119-s-2262": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "Reviewed individually: Reported substitute deleted the CAPTCHA provision aimed at AI-generated comments; the remaining text has no AI provision",
+"tier": 0,
 "title": "American Voices in Federal Lands Act"
 },
 "us-119-s-2296": {
@@ -2906,8 +2906,8 @@
 "title": "National Defense Authorization Act for Fiscal Year 2026"
 },
 "us-119-s-2316": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Drug-sales reporting bill; noting whether a report came from human or algorithmic moderation is a technology-neutral data field, not AI regulation (judgment call)",
+"tier": 0,
 "title": "Cooper Davis and Devin Norring Act"
 },
 "us-119-s-232": {
@@ -2921,7 +2921,7 @@
 "title": "Intelligence Authorization Act for Fiscal Year 2026"
 },
 "us-119-s-2346": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: EAC voluntary guidelines and study on AI risks in election administration",
 "tier": 1,
 "title": "Preparing Election Administrators for AI Act"
 },
@@ -2936,13 +2936,13 @@
 "title": "PROACTIV Artificial Intelligence Data Act of 2025"
 },
 "us-119-s-2388": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Water infrastructure grants; AI optimization tools are one item in a list of eligible technologies",
+"tier": 0,
 "title": "Water Infrastructure Modernization Act of 2025"
 },
 "us-119-s-2389": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Military nuclear reactor pilot; co-location with AI data centers is an energy/data center topic (excluded)",
+"tier": 0,
 "title": "ARMOR Act of 2025"
 },
 "us-119-s-2437": {
@@ -2981,17 +2981,17 @@
 "title": "Promoting Resilient Supply Chains Act of 2025"
 },
 "us-119-s-258": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Weather research bill; AI-supported data analysis is only an example within research criteria",
+"tier": 0,
 "title": "TORNADO Act"
 },
 "us-119-s-2600": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI is an example within a digital solutions definition and one governance element of a broader DSB study",
+"tier": 0,
 "title": "A bill to require a Defense Science Board study on optimal organizational structure for digital solutions."
 },
 "us-119-s-2604": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Requires DoD to establish an Artificial General Intelligence Steering Committee",
 "tier": 1,
 "title": "A bill to require the Secretary of Defense to establish the Artificial General Intelligence Steering Committee, and for other purposes."
 },
@@ -3016,18 +3016,18 @@
 "title": "Cloud LAB Act of 2025"
 },
 "us-119-s-2694": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Agriculture national security bill; AI is one item in lists of emerging technologies and issues",
+"tier": 0,
 "title": "Agriculture and National Security Act"
 },
 "us-119-s-2695": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Synthetic biology research bill; AI is one of several computational methods in a list of program purposes",
+"tier": 0,
 "title": "Synthetic Biology Advancement Act of 2025"
 },
 "us-119-s-2697": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Biotech safety research program; AI convergence is one permissive topic in a list",
+"tier": 0,
 "title": "National Biotechnology Safety Act"
 },
 "us-119-s-2714": {
@@ -3081,23 +3081,23 @@
 "title": "Right to Override Act"
 },
 "us-119-s-3015": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Water research act; AI industry is added only to a declaration of purpose",
+"tier": 0,
 "title": "AWRC Act of 2025"
 },
 "us-119-s-3029": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: DOE-NASA research coordination; machine learning is one item in a list of research areas",
+"tier": 0,
 "title": "DOE and NASA Interagency Research Coordination Act"
 },
 "us-119-s-305": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: SBA loan bill; AI business tools are only an example of eligible business software",
+"tier": 0,
 "title": "Small Business Technological Act of 2025"
 },
 "us-119-s-306": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI is one item in a list of emerging techniques for fire weather research",
+"tier": 0,
 "title": "Fire Ready Nation Act of 2025"
 },
 "us-119-s-3062": {
@@ -3141,8 +3141,8 @@
 "title": "Improving Atmospheric River Forecasts Act"
 },
 "us-119-s-3262": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: NATO counter-drone strategy; AI is only an example of next-generation technology, and drones are excluded",
+"tier": 0,
 "title": "A bill to require the Secretary of Defense to develop and implement a strategy to field an integrated air defense system to bolster the capability of NATO to defeat unmanned aerial systems and deter R"
 },
 "us-119-s-3269": {
@@ -3151,8 +3151,8 @@
 "title": "Liquid Cooling for AI Act of 2025"
 },
 "us-119-s-3275": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: Restricts federal procurement of humanoid robots, defined as AI-integrated machines, from countries of concern (judgment call)",
+"tier": 1,
 "title": "Humanoid ROBOT Act of 2025"
 },
 "us-119-s-3292": {
@@ -3171,8 +3171,8 @@
 "title": "Health Care Cybersecurity and Resiliency Act of 2026"
 },
 "us-119-s-3319": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: Requires Labor/Commerce/Education reports on AI's impact on jobs and funds workforce training for AI-affected industries",
+"tier": 1,
 "title": "Workforce of the Future Act of 2025"
 },
 "us-119-s-3336": {
@@ -3191,8 +3191,8 @@
 "title": "QUIET Act"
 },
 "us-119-s-3355": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Scam strategy bill; AI appears in findings and as an example of data modernization tools",
+"tier": 0,
 "title": "National Strategy for Combating Scams Act of 2025"
 },
 "us-119-s-3374": {
@@ -3206,8 +3206,8 @@
 "title": "One Fair Price Act of 2025"
 },
 "us-119-s-3399": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Digital trade bill; AI is an example within one trade negotiating objective on emerging technologies",
+"tier": 0,
 "title": "Digital Trade Promotion Act of 2025"
 },
 "us-119-s-3410": {
@@ -3216,13 +3216,13 @@
 "title": "A bill to establish Federal agency technology and artificial intelligence talent teams to improve competitive service hiring practices, and for other purposes."
 },
 "us-119-s-3452": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Synthetic DNA export license bill; 'designed by humans or AI systems' only describes covered sequences and does not regulate AI",
+"tier": 0,
 "title": "Biological Intellectual Property Protection Act of 2025"
 },
 "us-119-s-3454": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: GUARD Act authorizes DoD National Security and Defense AI research institutes",
+"tier": 1,
 "title": "GUARD Act of 2025"
 },
 "us-119-s-3468": {
@@ -3231,7 +3231,7 @@
 "title": "National Programmable Cloud Laboratories Network Act of 2025"
 },
 "us-119-s-3495": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Artificial Intelligence Scam Prevention Act targeting AI-enabled impersonation fraud",
 "tier": 1,
 "title": "Artificial Intelligence Scam Prevention Act"
 },
@@ -3271,13 +3271,13 @@
 "title": "AI for Mainstreet Act"
 },
 "us-119-s-3597": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Quantum reauthorization; AI appears as a permissive comparison point for quantum use cases and in lists of emerging technologies",
+"tier": 0,
 "title": "National Quantum Initiative Reauthorization Act of 2026"
 },
 "us-119-s-3619": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: DoD cyber workforce strategy; AI work roles are one item in a list of strategy elements, with no AI system regulated or studied",
+"tier": 0,
 "title": "Department of Defense Comprehensive Cyber Workforce Strategy Act of 2026"
 },
 "us-119-s-3680": {
@@ -3291,7 +3291,7 @@
 "title": "ePermit Act"
 },
 "us-119-s-3809": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Authorizes NSF grand challenge prizes for artificial intelligence research",
 "tier": 1,
 "title": "AI Grand Challenges Act of 2026"
 },
@@ -3301,17 +3301,17 @@
 "title": "CLEAR Act"
 },
 "us-119-s-3854": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Weather model computing bill; AI is one item in an 'advanced computing techniques' definition and a lab-selection factor",
+"tier": 0,
 "title": "Advanced Weather Model Computing Development Act"
 },
 "us-119-s-3855": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: US-Israel defense technology bill; AI is one item in a list of cooperation areas",
+"tier": 0,
 "title": "United States-Israel Framework for Upgraded Technologies, Unified Research, and Enhanced Security (FUTURES) Act of 2026"
 },
 "us-119-s-3888": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Commerce to develop AI training resources and grants for small businesses",
 "tier": 1,
 "title": "Small Business Artificial Intelligence Training Act of 2026"
 },
@@ -3321,8 +3321,8 @@
 "title": "RECEIPTS Act"
 },
 "us-119-s-3912": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Drought information reauthorization; AI and machine learning are only examples of forecasting technologies",
+"tier": 0,
 "title": "NIDIS Reauthorization Act of 2026"
 },
 "us-119-s-3923": {
@@ -3336,7 +3336,7 @@
 "title": "Future of Artificial Intelligence Innovation Act of 2026"
 },
 "us-119-s-3957": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Supports NSF education and professional development programs on artificial intelligence",
 "tier": 1,
 "title": "NSF AI Education Act of 2026"
 },
@@ -3381,7 +3381,7 @@
 "title": "Artificial Intelligence-Ready Data Act"
 },
 "us-119-s-4113": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Prohibits certain DoD uses of AI (nuclear launch, domestic surveillance, lethal autonomy without human judgment)",
 "tier": 1,
 "title": "AI Guardrails Act of 2026"
 },
@@ -3391,8 +3391,8 @@
 "title": "Research and Oversight of AI in Courts Act of 2026"
 },
 "us-119-s-4179": {
-"reason": "AI term in title but the text never mentions AI",
-"tier": "review",
+"reason": "Reviewed individually: AI/AN here means American Indian and Alaska Native; child abuse grant bill",
+"tier": 0,
 "title": "AI/AN CAPTA"
 },
 "us-119-s-4199": {
@@ -3416,13 +3416,13 @@
 "title": "Mined in America Act of 2026"
 },
 "us-119-s-4281": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Chip export control alignment bill; AI appears only in findings",
+"tier": 0,
 "title": "Multilateral Alignment of Technology Controls on Hardware (MATCH) Act"
 },
 "us-119-s-4322": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Accessibility bill; AI is one item in a list of emerging technologies for a report",
+"tier": 0,
 "title": "Communications, Video, and Technology Accessibility Act of 2026"
 },
 "us-119-s-4378": {
@@ -3431,13 +3431,13 @@
 "title": "Protecting American Taxpayers Act"
 },
 "us-119-s-438": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Cyber workforce bill; AI is one item in the list defining cyber-relevant areas",
+"tier": 0,
 "title": "Cyber PIVOTT Act of 2025"
 },
 "us-119-s-4382": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Workforce data grants; AI and machine learning are only parenthetical examples of emerging technology",
+"tier": 0,
 "title": "Workforce Data Enhancement Act"
 },
 "us-119-s-4402": {
@@ -3446,8 +3446,8 @@
 "title": "A bill to require a report on the use of artificial intelligence with respect to access to unminimized information collected pursuant to the Foreign Intelligence Surveillance Act of 1978, and for othe"
 },
 "us-119-s-4406": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Geothermal R&D; machine learning is only an example of advanced tools",
+"tier": 0,
 "title": "Next-Generation Geothermal Research and Development Act"
 },
 "us-119-s-4407": {
@@ -3461,8 +3461,8 @@
 "title": "LIFT AI Act"
 },
 "us-119-s-4424": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: University foreign funding restriction; AI is one of three listed research fields (with biotech and quantum)",
+"tier": 0,
 "title": "A bill to amend the National Defense Authorization Act for Fiscal Year 2021 to prohibit certain institutions of higher education from receiving research and development awards, and for other purposes."
 },
 "us-119-s-4429": {
@@ -3491,13 +3491,13 @@
 "title": "Workforce Transparency Act of 2026"
 },
 "us-119-s-4503": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Menopause care bill; AI devices are only an example inside a general HHS oversight duty",
+"tier": 0,
 "title": "Advancing Menopause Care and Mid-Life Women\u2019s Health Act"
 },
 "us-119-s-4527": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Veterans emerging-tech education bill; AI is only an example of emerging technology",
+"tier": 0,
 "title": "Improving Emerging Tech Opportunities for Veterans Act of 2026"
 },
 "us-119-s-4528": {
@@ -3531,13 +3531,13 @@
 "title": "Digital Opportunity Foundation Act of 2026"
 },
 "us-119-s-4607": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: DOD-USDA research bill; AI and machine learning are an example within one research area",
+"tier": 0,
 "title": "DOD and USDA Interagency Research Act"
 },
 "us-119-s-4610": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Geothermal bill; AI appears only in deleted findings about energy demand",
+"tier": 0,
 "title": "Pacific POWER Act"
 },
 "us-119-s-4615": {
@@ -3546,8 +3546,8 @@
 "title": "Intelligence Authorization Act for Fiscal Year 2027"
 },
 "us-119-s-4626": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Supplement safety website bill; AI label-scanning tools are one possible improvement in a list to review",
+"tier": 0,
 "title": "PERFECT Act of 2026"
 },
 "us-119-s-4627": {
@@ -3556,38 +3556,38 @@
 "title": "FARM AI Act of 2026"
 },
 "us-119-s-4633": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Unmanned and autonomous systems strategy (drones, an excluded topic); AI integration is one listed element",
+"tier": 0,
 "title": "Unmanned and Autonomous Systems Strategy Act of 2026"
 },
 "us-119-s-4635": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: Survivor leave and insurance protections bill; 'deepfake' appears only inside a definition of intimate-image abuse and nothing regulates AI content",
+"tier": 0,
 "title": "SAFE for Survivors Act of 2026"
 },
 "us-119-s-4656": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Sets rules for secure and accountable AI use by the Department of Defense",
 "tier": 1,
 "title": "Secure and Accountable Military AI Act of 2026"
 },
 "us-119-s-4678": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: SIMS Act criminalizes chatbots that simulate minors in sexually explicit conversation",
+"tier": 1,
 "title": "SIMS Act"
 },
 "us-119-s-4682": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: the whole bill sets human-judgment and oversight rules for military AI and autonomous weapons",
+"tier": 1,
 "title": "Ultimate Human Responsibility in Defense Systems Act of 2026"
 },
 "us-119-s-4683": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: Directs DoD to assess the effects of AI integration on warfighter readiness",
+"tier": 1,
 "title": "WARP Act of 2026"
 },
 "us-119-s-4685": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Investment restriction bill; AI is one item in a list of covered industries",
+"tier": 0,
 "title": "Ending Double Dealing Act of 2026"
 },
 "us-119-s-4695": {
@@ -3601,7 +3601,7 @@
 "title": "HALO Act of 2026"
 },
 "us-119-s-4707": {
-"reason": "AI term in title, confirmed by the text",
+"reason": "Reviewed individually: Sets DoD policy and review requirements for AI capabilities and AI-enabled autonomous weapons",
 "tier": 1,
 "title": "Responsible Artificial Intelligence Defense Act of 2026"
 },
@@ -3651,8 +3651,8 @@
 "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026"
 },
 "us-119-s-4781": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI appears only in a finding about Export-Import Bank investment areas",
+"tier": 0,
 "title": "Make More in America Act of 2026"
 },
 "us-119-s-4784": {
@@ -3676,8 +3676,8 @@
 "title": "No Robot Bosses Act"
 },
 "us-119-s-4835": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: BIS licensing bill; AI is one topic in a list for technical advisory committees",
+"tier": 0,
 "title": "Bureau of Industry and Security License Administration Enhancement Act"
 },
 "us-119-s-4855": {
@@ -3696,8 +3696,8 @@
 "title": "Aging with Artificial Intelligence Act of 2026"
 },
 "us-119-s-4930": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Unmanned systems command-and-control assessment; AI-enabled targeting is one item in a list, and drones are excluded",
+"tier": 0,
 "title": "Unmanned System Command and Control Integration Assessment Act of 2026"
 },
 "us-119-s-4938": {
@@ -3711,8 +3711,8 @@
 "title": "Health and Location Data Protection Act of 2026"
 },
 "us-119-s-4949": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: WRDA 2026; AI appears only in a congressional purpose statement about the AI industry",
+"tier": 0,
 "title": "Water Resources Development Act of 2026"
 },
 "us-119-s-4952": {
@@ -3736,8 +3736,8 @@
 "title": "Language Access for All Act of 2026"
 },
 "us-119-s-4989": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Diagnostic safety bill; AI appears only as examples of tools to consider and as a consulted officer, with no AI-specific requirement",
+"tier": 0,
 "title": "Saving Lives and Reducing Health Care Waste by Improving Diagnosis in Medicine Act"
 },
 "us-119-s-4991": {
@@ -3776,8 +3776,8 @@
 "title": "Data Center Tax Accountability and Disclosure Act of 2026"
 },
 "us-119-s-5055": {
-"reason": "dense AI section inside a broader bill",
-"tier": 2,
+"reason": "Reviewed individually: the bill creates a workforce transition board and fund in response to AI adoption, financed from AI infrastructure",
+"tier": 1,
 "title": "National Workforce Transition Fund Act of 2026"
 },
 "us-119-s-5057": {
@@ -3851,8 +3851,8 @@
 "title": "PHD Talent Act of 2026"
 },
 "us-119-s-5220": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Vehicle technology R&D bill; machine learning is one item in lists of research areas",
+"tier": 0,
 "title": "Clean Transportation Jobs and Development Act of 2026"
 },
 "us-119-s-5225": {
@@ -3866,8 +3866,8 @@
 "title": "For Our Republic Act"
 },
 "us-119-s-524": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI tools are one item in a list of enablers for an uncrewed systems concept of operations",
+"tier": 0,
 "title": "Coast Guard Authorization Act of 2025"
 },
 "us-119-s-5252": {
@@ -3876,8 +3876,8 @@
 "title": "BLADE Act"
 },
 "us-119-s-5273": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Fisheries science bill; AI-enabled eDNA samplers are one option in lists of emerging technologies",
+"tier": 0,
 "title": "Fisheries Science Modernization Act of 2026"
 },
 "us-119-s-5283": {
@@ -3896,8 +3896,8 @@
 "title": "Robotics Supply Chain Improvement Act"
 },
 "us-119-s-5316": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Biomanufacturing bill; AI appears only in findings",
+"tier": 0,
 "title": "BINSA Act"
 },
 "us-119-s-5342": {
@@ -3941,8 +3941,8 @@
 "title": "Health CARE Act of 2026"
 },
 "us-119-s-5506": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: National talent strategy; AI appears only alongside automation and emerging technologies in lists of affected workers",
+"tier": 0,
 "title": "National Talent Strategy Act of 2026"
 },
 "us-119-s-5518": {
@@ -3956,13 +3956,13 @@
 "title": "Agricultural Act of 2026"
 },
 "us-119-s-5531": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Community grant bill; AI addiction treatment is one item in a list of eligible uses",
+"tier": 0,
 "title": "IRL Act"
 },
 "us-119-s-554": {
-"reason": "AI term in official summary only",
-"tier": "review",
+"reason": "Reviewed individually: US-Israel defense partnership; AI is one item in a list of emerging technology areas",
+"tier": 0,
 "title": "United States-Israel Defense Partnership Act of 2025"
 },
 "us-119-s-5541": {
@@ -3981,8 +3981,8 @@
 "title": "Quality Educator Partnership Act"
 },
 "us-119-s-5567": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI appears only in findings about job losses",
+"tier": 0,
 "title": "Civilian Climate Corps for Jobs and Justice Act"
 },
 "us-119-s-5570": {
@@ -3996,7 +3996,7 @@
 "title": "Artificial Intelligence Risk Management and Security Act of 2026"
 },
 "us-119-s-5594": {
-"reason": "dense AI section inside a broader bill",
+"reason": "Reviewed individually: Privacy agency bill that makes automated decision system use a regulated high-risk data practice requiring risk assessments and impact evaluations",
 "tier": 2,
 "title": "Data Protection Act of 2026"
 },
@@ -4011,8 +4011,8 @@
 "title": "Improving Species Recovery Act"
 },
 "us-119-s-5611": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Serbia policy bill; AI appears only in findings",
+"tier": 0,
 "title": "SRBIJA Act"
 },
 "us-119-s-5648": {
@@ -4041,8 +4041,8 @@
 "title": "Ending Forced Arbitration of Children Online Act of 2026"
 },
 "us-119-s-5723": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Arbitration bill; AI is one item in a list of digital products",
+"tier": 0,
 "title": "No Forced Arbitration for Child Sexual Exploitation and Cyber Injuries Act"
 },
 "us-119-s-5752": {
@@ -4061,8 +4061,8 @@
 "title": "Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act"
 },
 "us-119-s-579": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: DOE quantum bill; AI and machine learning appear only in technology lists",
+"tier": 0,
 "title": "Department of Energy Quantum Leadership Act of 2025"
 },
 "us-119-s-5824": {
@@ -4071,8 +4071,8 @@
 "title": "Defense Artificial Intelligence Oversight Act of 2026"
 },
 "us-119-s-5834": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: Health workforce bill; AI-enabled tools are one item in a list of simulation training methods",
+"tier": 0,
 "title": "Health Workforce Pipeline Act of 2026"
 },
 "us-119-s-5856": {
@@ -4166,8 +4166,8 @@
 "title": "Modernizing Retrospective Regulatory Review Act"
 },
 "us-119-s-652": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: AI appears only in a parenthetical about methods of analyzing public communications",
+"tier": 0,
 "title": "Protecting Patients from Deceptive Drug Ads Act"
 },
 "us-119-s-703": {
@@ -4176,8 +4176,8 @@
 "title": "CATCH Fentanyl Act"
 },
 "us-119-s-787": {
-"reason": "scattered AI terms only",
-"tier": "review",
+"reason": "Reviewed individually: VA commission bill; AI in health care is one item in a list of member expertise",
+"tier": 0,
 "title": "VetPAC Act of 2025"
 },
 "us-119-s-891": {
@@ -4201,12 +4201,12 @@
 "title": "A concurrent resolution urging the establishment of a United States Commission on Truth, Racial Healing, and Transformation."
 },
 "us-119-sconres-30": {
-"reason": "AI term in title, confirmed by the text",
-"tier": 1,
+"reason": "Reviewed individually: a non-binding resolution on data-center electricity costs; scope.md excludes both",
+"tier": 0,
 "title": "A concurrent resolution expressing the sense of Congress that the Ratepayer Protection Pledge announced on March 4, 2026, reflects sound national policy to protect ratepayers in the United States, pro"
 },
 "us-119-sres-158": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple Senate resolution on paraprofessional pay with no AI provision",
 "tier": 0,
 "title": "A resolution expressing the sense of the Senate that paraprofessionals and education support staff should have fair compensation, benefits, and working conditions."
 },
@@ -4226,7 +4226,7 @@
 "title": "A resolution affirming the critical importance of preserving the United States' advantage in artificial intelligence and ensuring that the United States achieves and maintains artificial intelligence "
 },
 "us-119-sres-569": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Commemorative simple resolution on the Year of Math",
 "tier": 0,
 "title": "A resolution expressing support for declaring 2026 the \"Year of Math\" in the United States."
 },
@@ -4241,7 +4241,7 @@
 "title": "A resolution supporting the observation of National Trafficking and Modern Slavery Prevention Month during the period beginning on January 1, 2026, and ending on February 1, 2026, to raise awareness o"
 },
 "us-119-sres-652": {
-"reason": "simple or ceremonial resolution",
+"reason": "Reviewed individually: Simple resolution on the US-Japan alliance",
 "tier": 0,
 "title": "A resolution recognizing the importance of the United States-Japan Alliance and welcoming the visit of Prime Minister Takaichi Sanae to the United States."
 },
@@ -4277,7 +4277,7 @@
 }
 },
 "listed": 21010,
-"rules": "987dd8190527",
+"rules": "01a4c5566c58",
 "seen_update": {
 "us-119-hconres-37": "2026-11-12",
 "us-119-hjres-143": "2026-09-08",
@@ -4364,18 +4364,15 @@
 "us-119-hr-11193": "2026-12-04",
 "us-119-hr-11216": "2026-12-08",
 "us-119-hr-1122": "2025-07-03",
-"us-119-hr-11270": "2026-12-20",
+"us-119-hr-11270": "2026-12-21",
 "us-119-hr-11301": "2026-12-16",
-"us-119-hr-11305": "2026-12-10",
-"us-119-hr-11312": "2026-12-10",
 "us-119-hr-11321": "2026-12-18",
-"us-119-hr-11334": "2026-12-16",
 "us-119-hr-11337": "2026-12-16",
 "us-119-hr-11339": "2026-12-19",
 "us-119-hr-11374": "2026-12-18",
 "us-119-hr-11406": "2026-12-15",
 "us-119-hr-1142": "2025-06-04",
-"us-119-hr-11424": "2026-12-20",
+"us-119-hr-11424": "2026-12-21",
 "us-119-hr-11453": "2026-12-16",
 "us-119-hr-11474": "2026-12-18",
 "us-119-hr-11476": "2026-12-18",
@@ -4394,7 +4391,7 @@
 "us-119-hr-1520": "2026-12-18",
 "us-119-hr-1569": "2026-02-04",
 "us-119-hr-1608": "2026-07-13",
-"us-119-hr-1664": "2026-12-20",
+"us-119-hr-1664": "2026-12-21",
 "us-119-hr-1679": "2026-09-08",
 "us-119-hr-1692": "2026-07-13",
 "us-119-hr-1694": "2026-11-25",
@@ -4411,9 +4408,9 @@
 "us-119-hr-2087": "2026-11-18",
 "us-119-hr-2101": "2025-04-04",
 "us-119-hr-2137": "2026-09-19",
-"us-119-hr-2152": "2026-12-20",
+"us-119-hr-2152": "2026-12-21",
 "us-119-hr-2246": "2026-12-10",
-"us-119-hr-2347": "2026-12-20",
+"us-119-hr-2347": "2026-12-21",
 "us-119-hr-238": "2025-02-20",
 "us-119-hr-2385": "2026-12-17",
 "us-119-hr-2444": "2026-12-03",
@@ -4458,7 +4455,7 @@
 "us-119-hr-3835": "2026-10-10",
 "us-119-hr-3838": "2026-10-14",
 "us-119-hr-3854": "2026-07-13",
-"us-119-hr-3857": "2026-12-20",
+"us-119-hr-3857": "2026-12-21",
 "us-119-hr-3919": "2026-10-23",
 "us-119-hr-3921": "2026-10-02",
 "us-119-hr-3961": "2025-07-22",
@@ -4543,7 +4540,7 @@
 "us-119-hr-6306": "2025-12-11",
 "us-119-hr-6322": "2026-09-19",
 "us-119-hr-6326": "2025-12-09",
-"us-119-hr-633": "2026-12-20",
+"us-119-hr-633": "2026-12-21",
 "us-119-hr-6334": "2026-12-12",
 "us-119-hr-6337": "2026-09-08",
 "us-119-hr-6356": "2026-09-19",
@@ -4585,7 +4582,7 @@
 "us-119-hr-7223": "2026-11-20",
 "us-119-hr-7226": "2026-02-10",
 "us-119-hr-7270": "2026-02-18",
-"us-119-hr-7273": "2026-12-19",
+"us-119-hr-7273": "2026-12-21",
 "us-119-hr-7294": "2026-09-19",
 "us-119-hr-730": "2026-07-13",
 "us-119-hr-7323": "2026-02-10",
@@ -4596,7 +4593,7 @@
 "us-119-hr-7540": "2026-09-19",
 "us-119-hr-7547": "2026-09-12",
 "us-119-hr-7558": "2026-05-07",
-"us-119-hr-7567": "2026-12-20",
+"us-119-hr-7567": "2026-12-21",
 "us-119-hr-7576": "2026-07-21",
 "us-119-hr-7635": "2026-03-11",
 "us-119-hr-7688": "2026-09-19",
@@ -4611,7 +4608,7 @@
 "us-119-hr-7832": "2026-09-19",
 "us-119-hr-7858": "2026-09-19",
 "us-119-hr-7873": "2026-09-19",
-"us-119-hr-7889": "2026-12-20",
+"us-119-hr-7889": "2026-12-21",
 "us-119-hr-7896": "2026-11-18",
 "us-119-hr-7907": "2026-06-25",
 "us-119-hr-7968": "2026-07-01",
@@ -4634,7 +4631,7 @@
 "us-119-hr-8210": "2026-11-28",
 "us-119-hr-8212": "2026-09-19",
 "us-119-hr-8229": "2026-05-01",
-"us-119-hr-8278": "2026-12-20",
+"us-119-hr-8278": "2026-12-21",
 "us-119-hr-8283": "2026-09-19",
 "us-119-hr-8284": "2026-09-19",
 "us-119-hr-8287": "2026-09-19",
@@ -4662,19 +4659,19 @@
 "us-119-hr-8604": "2026-11-11",
 "us-119-hr-8623": "2026-09-19",
 "us-119-hr-8664": "2026-09-19",
-"us-119-hr-8671": "2026-12-20",
+"us-119-hr-8671": "2026-12-21",
 "us-119-hr-8689": "2026-09-19",
 "us-119-hr-8706": "2026-12-09",
-"us-119-hr-8730": "2026-12-19",
+"us-119-hr-8730": "2026-12-21",
 "us-119-hr-8740": "2026-09-19",
 "us-119-hr-8747": "2026-10-05",
 "us-119-hr-8790": "2026-09-19",
 "us-119-hr-8791": "2026-09-19",
-"us-119-hr-8800": "2026-12-20",
+"us-119-hr-8800": "2026-12-21",
 "us-119-hr-8819": "2026-09-19",
 "us-119-hr-8846": "2026-09-19",
 "us-119-hr-8870": "2026-09-30",
-"us-119-hr-8881": "2026-12-20",
+"us-119-hr-8881": "2026-12-21",
 "us-119-hr-8893": "2026-12-15",
 "us-119-hr-8915": "2026-12-12",
 "us-119-hr-8926": "2026-06-29",
@@ -4687,12 +4684,12 @@
 "us-119-hr-9102": "2026-10-02",
 "us-119-hr-9112": "2026-10-30",
 "us-119-hr-9125": "2026-11-12",
-"us-119-hr-915": "2026-12-20",
+"us-119-hr-915": "2026-12-21",
 "us-119-hr-9155": "2026-06-25",
 "us-119-hr-9169": "2026-07-16",
 "us-119-hr-9170": "2026-11-05",
 "us-119-hr-9183": "2026-11-17",
-"us-119-hr-9237": "2026-12-17",
+"us-119-hr-9237": "2026-12-21",
 "us-119-hr-9253": "2026-12-02",
 "us-119-hr-9279": "2026-06-23",
 "us-119-hr-9285": "2026-07-01",
@@ -4781,7 +4778,7 @@
 "us-119-hres-1686": "2026-12-11",
 "us-119-hres-1689": "2026-12-17",
 "us-119-hres-1694": "2026-12-11",
-"us-119-hres-1705": "2026-12-18",
+"us-119-hres-1705": "2026-12-21",
 "us-119-hres-255": "2025-05-13",
 "us-119-hres-281": "2025-12-05",
 "us-119-hres-286": "2025-06-03",
@@ -4795,7 +4792,7 @@
 "us-119-hres-397": "2026-06-01",
 "us-119-hres-411": "2025-06-09",
 "us-119-hres-417": "2025-06-28",
-"us-119-hres-5": "2026-09-29",
+"us-119-hres-5": "2026-12-21",
 "us-119-hres-694": "2025-09-24",
 "us-119-hres-696": "2025-09-18",
 "us-119-hres-701": "2025-09-23",
@@ -4822,7 +4819,7 @@
 "us-119-s-1399": "2025-12-05",
 "us-119-s-140": "2026-11-17",
 "us-119-s-146": "2026-09-08",
-"us-119-s-1462": "2026-12-20",
+"us-119-s-1462": "2026-12-21",
 "us-119-s-1473": "2026-07-18",
 "us-119-s-1475": "2026-09-08",
 "us-119-s-1484": "2026-09-08",
@@ -4830,7 +4827,7 @@
 "us-119-s-1541": "2026-09-08",
 "us-119-s-1553": "2026-08-10",
 "us-119-s-1582": "2026-07-29",
-"us-119-s-1602": "2026-12-20",
+"us-119-s-1602": "2026-12-21",
 "us-119-s-1621": "2026-04-13",
 "us-119-s-1633": "2026-09-08",
 "us-119-s-1638": "2026-09-08",
@@ -4842,13 +4839,13 @@
 "us-119-s-1775": "2025-12-05",
 "us-119-s-1792": "2026-12-17",
 "us-119-s-1816": "2026-10-02",
-"us-119-s-1829": "2026-12-20",
+"us-119-s-1829": "2026-12-21",
 "us-119-s-1833": "2026-08-10",
 "us-119-s-1837": "2026-08-10",
 "us-119-s-1871": "2025-06-13",
 "us-119-s-1978": "2025-10-28",
 "us-119-s-1992": "2026-07-14",
-"us-119-s-2": "2026-12-20",
+"us-119-s-2": "2026-12-21",
 "us-119-s-2066": "2025-12-05",
 "us-119-s-2081": "2026-09-08",
 "us-119-s-2117": "2025-12-05",
@@ -4858,7 +4855,7 @@
 "us-119-s-2214": "2025-09-19",
 "us-119-s-2234": "2025-08-01",
 "us-119-s-2262": "2026-11-14",
-"us-119-s-2296": "2026-12-20",
+"us-119-s-2296": "2026-12-21",
 "us-119-s-2316": "2026-10-20",
 "us-119-s-232": "2026-11-18",
 "us-119-s-2342": "2026-04-16",
@@ -4867,7 +4864,7 @@
 "us-119-s-2381": "2026-12-09",
 "us-119-s-2388": "2026-09-08",
 "us-119-s-2389": "2025-09-19",
-"us-119-s-2437": "2026-12-20",
+"us-119-s-2437": "2026-12-21",
 "us-119-s-2455": "2026-08-10",
 "us-119-s-2488": "2026-02-11",
 "us-119-s-2495": "2026-09-08",
@@ -4885,7 +4882,7 @@
 "us-119-s-2695": "2026-11-20",
 "us-119-s-2697": "2025-09-22",
 "us-119-s-2714": "2026-09-08",
-"us-119-s-2722": "2026-12-20",
+"us-119-s-2722": "2026-12-21",
 "us-119-s-2740": "2025-11-06",
 "us-119-s-2750": "2026-09-08",
 "us-119-s-2766": "2026-09-08",
@@ -4943,7 +4940,7 @@
 "us-119-s-3888": "2026-11-18",
 "us-119-s-3902": "2026-03-13",
 "us-119-s-3912": "2026-09-08",
-"us-119-s-3923": "2026-12-20",
+"us-119-s-3923": "2026-12-21",
 "us-119-s-3952": "2026-09-08",
 "us-119-s-3957": "2026-09-08",
 "us-119-s-3982": "2026-09-08",
@@ -4980,7 +4977,7 @@
 "us-119-s-4527": "2026-05-29",
 "us-119-s-4528": "2026-08-08",
 "us-119-s-4559": "2026-10-05",
-"us-119-s-4570": "2026-12-20",
+"us-119-s-4570": "2026-12-21",
 "us-119-s-4586": "2026-07-29",
 "us-119-s-4591": "2026-08-10",
 "us-119-s-4592": "2026-09-08",
@@ -5009,7 +5006,7 @@
 "us-119-s-4770": "2026-11-17",
 "us-119-s-4774": "2026-12-18",
 "us-119-s-4781": "2026-08-21",
-"us-119-s-4784": "2026-12-20",
+"us-119-s-4784": "2026-12-21",
 "us-119-s-4825": "2026-09-01",
 "us-119-s-4831": "2026-07-14",
 "us-119-s-4833": "2026-07-15",
