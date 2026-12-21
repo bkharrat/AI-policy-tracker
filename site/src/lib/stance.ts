@@ -170,7 +170,7 @@ export function orgPayload(o: Org): Payload {
   const fedSpend = o.federal?.ai_spend ?? 0;
   return {
     kind: "org", base: base(),
-    center: { name: orgName(o.name), href: url(`/lobbying/${o.slug}/`), kicker: placesOf(o) || "Organization", sub: [n ? `${n} state AI ${n === 1 ? "bill" : "bills"}` : "No state sides", fedSpend ? `${fmt(fedSpend)} federal` : ""].filter(Boolean).join(" · "), self },
+    center: { name: orgName(o.name), href: url(`/lobbying/${o.slug}/`), kicker: placesOf(o) || "Organization", sub: [n ? `${n} state AI ${n === 1 ? "bill" : "bills"}` : "No state sides", fedSpend ? `${fmt(fedSpend)} federal, all issues` : ""].filter(Boolean).join(" · "), self },
     orgs: B.orgs, bills: B.bills, sides: B.sides, mine,
     firms: firmsOf(o).map((f) => [f.name, f.slug, f.clients.length]),
     fed,
