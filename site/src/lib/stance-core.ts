@@ -163,7 +163,8 @@ export function buildModel(p: Payload, f: Filters, width = 1032): Model {
     // Under filters the center says how many of its bills are left.
     if (filtered) {
       sub = `${fmtN(t.bills)} of ${plural(Object.keys(p.mine ?? {}).length, "state AI bill")}`;
-      kicker = plural(new Set(centerBills(p, f).map((b) => p.bills[b][3])).size, "state");
+      const ns = new Set(centerBills(p, f).map((b) => p.bills[b][3])).size;
+      kicker = `${["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"][ns] ?? fmtN(ns)} ${ns === 1 ? "state" : "states"}`;
     }
     const mx = Math.max(1, ...t.same.concat(t.other).map((x) => x.shared));
     ringMax = mx;

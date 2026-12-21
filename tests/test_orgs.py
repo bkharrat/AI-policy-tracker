@@ -70,7 +70,8 @@ def test_an_academic_senate_is_an_organization():
     assert is_org("Faculty Senate of the University of Hawaii") and is_org("Associated Student Senate")
     assert not is_org("Please sponsor SB 3735 instead.") and is_org("Pleasant Valley Group")
     for n in ["Mr", "Mr & Mrs Chris Wells", "home", "Law Firm", "My own practice", "representing my own professional opinion",
-              "individuals with disabilities", "Student at Calvert High School", "Myself, and the members owners of X"]:
+              "individuals with disabilities", "Student at Calvert High School", "Myself, and the members owners of X",
+              "I am a staff at a provider agency", "CCAN Volunteer", "Ella Zhu, LCSW", "NOT APPLICABLE", "Representing Deaf Community"]:
         assert not is_org(n), n
     for n in ["Mrs. Smith's Bakeries", "Mr. Cooper Group", "Home Builders Association", "Students for Sensible Drug Policy",
               "Law Firm Alliance", "Individual Development Fund"]:
@@ -110,4 +111,7 @@ def test_generic_names_are_split_by_state_and_initials_mean_one_body_per_state()
     from tracker.orgs import state_key, GENERIC
     assert state_key("IEA", "IL") == "ILLINOIS EDUCATION ASSOCIATION" and state_key("IEA", "CA") == "IEA"
     assert state_key("SURJ", "MD") == state_key("Showing Up for Racial Justice Baltimore", "MD")
+    assert state_key("IAC", "CT") == state_key("Insurance Association of CT", "CT") != state_key("IAC", "NY")
+    assert state_key("AARP CT", "CT") == state_key("AARP Connecticut", "CT") and state_key("MD Psychological Association", "MD") == "MARYLAND PSYCHOLOGICAL ASSOCIATION"
+    assert state_key("CCIA, IRPOA", "IL") == state_key("I.R.P.O.A.", "IL") == state_key("Illinois Rental Property Owners Association", "IL")
     assert GENERIC.search("OFFICE OF THE GOVERNOR") and GENERIC.search("EL PASO COUNTY") and not GENERIC.search("TECHNET")

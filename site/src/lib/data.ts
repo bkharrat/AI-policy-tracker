@@ -356,7 +356,8 @@ export function orgName(name: string, oneWord = false): string {
   const small = new Set(["and", "of", "for", "the", "in", "on", "to", "a", "an"]);
   return name.replace(/\(.*?\)|[^\s()]+/g, (w, i) => {
     if (w.startsWith("(")) return w;
-    if (/^(AI|USA|US|IBM|AARP|AFL-CIO|PAC|LLC|NAACP|SEIU|ACLU|AT&T|PhRMA|II|III|IV)$/i.test(w) && w === w.toUpperCase()) return w;
+    if (/^(AI|USA|US|IBM|AARP|AFL-CIO|PAC|LLC|NAACP|SEIU|ACLU|AT&T|PhRMA|II|III|IV|ADP|NAMI|NAMIC|CT|BC|NPD|RXN)[,.]?$/i.test(w) && w === w.toUpperCase()) return w;
+    if (/\d/.test(w)) return w;  // "32BJ", "3M"
     const l = w.toLowerCase();
     return i > 0 && small.has(l) ? l : l.charAt(0).toUpperCase() + l.slice(1);
   });

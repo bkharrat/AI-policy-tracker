@@ -127,7 +127,9 @@ ALIASES = {
     "MO COALITION AGAINST DOMESTIC AND SEXUAL VIOLENCE": "MISSOURI COALITION AGAINST DOMESTIC AND SEXUAL VIOLENCE",
     "MO COALITION AGAINST DOMESTIC SEXUAL VIOLENCE": "MISSOURI COALITION AGAINST DOMESTIC AND SEXUAL VIOLENCE",
     "AFSCME 31": "AFSCME COUNCIL 31", "COMMON CAUSE MD": "COMMON CAUSE MARYLAND",
-    "OFFICE OF THE STATE PROSECUTOR": "MARYLAND OFFICE OF THE STATE PROSECUTOR",
+    "CALIFORNIA FEDERATION OF TEACHERS": "CFT A UNION OF EDUCATORS AND CLASSIFIED PROFESSIONALS AFT",
+    "CFT A UNION OF EDUCATORS AND CLASSIFIED PROFESSIONALS": "CFT A UNION OF EDUCATORS AND CLASSIFIED PROFESSIONALS AFT",
+    "CALIFORNIA FOOD PRODUCERS": "CALIFORNIA LEAGUE OF FOOD PRODUCERS",
     **{k: "FRIENDS AND FAMILY OF KAITLYNN NICHOLE ELLER" for k in ("FRIENDS OF THE ELLER FAMILY",)},
     **{k: "FRIENDS AND FAMILY OF KAITLYNN NICHOLE ELLER" for k in (
         "FAMILY FRIEND OF KAITLYN ELLER", "FAMILY AND FRIENDS OF KAITLYNN NICHOLE ELLER", "FAMILY AND FRIENDS OF KAITLYNN ELLER",
@@ -147,6 +149,12 @@ STATE_ALIASES = {
         "IRPOA", "CCIA IRPOA", "SELF CCIA IRPOA", "CCIA ILLINOIS RENTAL PROPERTY OWNERS ASSOCIATION SELF")},
     **{("MD", k): "SHOWING UP FOR RACIAL JUSTICE BALTIMORE" for k in ("SURJ", "SURJ BALTIMORE", "SHOWING UP FOR RACIAL JUSTICE")},
     ("MD", "OFFICE OF THE PUBLIC DEFENDER"): "MARYLAND OFFICE OF THE PUBLIC DEFENDER",
+    ("MD", "OFFICE OF THE STATE PROSECUTOR"): "MARYLAND OFFICE OF THE STATE PROSECUTOR",
+    ("CT", "IAC"): "INSURANCE ASSOCIATION OF CT", ("CT", "NAMI"): "NAMI CONNECTICUT", ("IL", "NAMI"): "NAMI ILLINOIS",
+    ("IL", "IASSW"): "ILLINOIS ASSOCIATION OF SCHOOL SOCIAL WORKERS", ("IL", "ILAIMH ORG"): "ILAIMH",
+    ("IL", "ACLU"): "ACLU OF ILLINOIS", ("IL", "IBCA"): "ILLINOIS BROADBAND AND CABLE ASSOCIATION",
+    ("IL", "DHS"): "IL DEPT HUMAN SERVICES", ("IL", "SIU SYSTEM"): "SOUTHERN ILLINOIS UNIVERSITY",
+    ("IL", "TEACH PLUS"): "TEACH PLUS ILLINOIS", ("CO", "NEW ERA"): "NEW ERA COLORADO",
     ("MD", "COMMON CAUSE"): "COMMON CAUSE MARYLAND",
     ("CT", "CSMS"): "CT STATE MEDICAL SOCIETY", ("CT", "FCMA"): "FAIRFIELD COUNTY MED ASSN",
     ("CT", "PAWC"): "PEDIATRIC ASSOC WESTREN CT", ("CT", "EPIC"): "ELECTRONIC PRIVACY INFORMATION CENTER",
@@ -167,10 +175,19 @@ STATE_NAMES = {
 }
 
 
+# Illinois witness slips that name the rental owners' association among others ("CCIA, IRPOA", "I.R.P.O.A.").
+STATE_PATTERNS = [("IL", re.compile(r"\bIRPOA\b|^I R P O A$"), "ILLINOIS RENTAL PROPERTY OWNERS ASSOCIATION")]
+
+
 def state_key(name: str, st: str) -> str:
     """The key for a name in one state's records, before any split of generic names."""
     k = org_key(name)
-    return STATE_ALIASES.get((st, k), k)
+    k = STATE_ALIASES.get((st, k), k)
+    for s_, pat, to in STATE_PATTERNS:
+        if s_ == st and pat.search(k):
+            k = to
+    # The state's own initials mean the state: "AARP CT" in Connecticut's records is AARP Connecticut.
+    return re.sub(rf"\b{st}\b", STATE_NAMES[st].upper(), k) if st in STATE_NAMES else k
 
 
 # Legislators and legislative offices sign up to testify too; they are not lobbying organizations.
@@ -183,7 +200,9 @@ NOT_ORGS = re.compile(
     r"^please\b|"  # a comment typed into the organization box
     # A person, not an organization: "Mr", "Mr & Mrs Chris Wells", "My own practice", "Student at Calvert High School".
     r"^(mr|mrs|ms|dr)\.?(\s*(&|and)\s*(mr|mrs|ms)\.?\b.*)?$|^(home|sefl|law firm|law office)$|\bmy (own|employees)\b|"
-    r"^myself\b|^individuals? with\b|^individual \w+ supporter$|^student at\b",
+    r"^myself\b|^individuals? with\b|^individual \w+ supporter$|^student at\b|^i am\b|^representing\b|\bvolunteer$|"
+    r"\blcsw\b|\bschool parent$|^not applicable$|"
+    r"^sdo$",  # Connecticut: filed by a legislator's office
     re.I,
 )
 
@@ -239,7 +258,7 @@ def display_name(names: list[str], key: str | None = None) -> str:
     """The best spelling among those seen: a spelling of the key itself beats a misspelling joined to it by ALIASES;
     mixed case beats ALL CAPS; initials kept in capitals beat initials in title case ("NRDC" over "Nrdc"), and a word
     in title case beats the same word shouting ("Common Cause" over "Common CAUSE"); then the tidiest, the shortest."""
-    caps = {w for n in names for w in re.findall(r"[A-Za-z0-9]+", n) if w == w.upper() and re.search("[A-Z]", w) and len(w) <= 6}
+    caps = {w for n in names for w in re.findall(r"[A-Za-z0-9]+", n) if w == w.upper() and re.search("[A-Z]", w) and len(w) <= 4}
     titled = {w.upper() for n in names for w in re.findall(r"[A-Za-z]+", n) if w != w.upper()}
 
     def odd_case(n: str) -> int:
