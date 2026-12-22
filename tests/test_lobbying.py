@@ -444,6 +444,8 @@ def test_other_names_of_a_bill_stand_beside_its_number():
     ('"HR 1 Lower Energy Costs Act (Scalise)', []),
     # made up for the rule: no filing has these yet
     ("H.R. 6875, H.R. 2474 (118th Congress)", []),
+    ("S. 2750; H.R. 2474 (118th Congress)", ["s-2750"]),
+    ("S. 2750, Artificial Intelligence Act (AI SANDBOX Act of 2023)", []),
     ("S. 2750 and the Kids Online Safety Act", ["s-2750"]),
     ("S. 2750 SANDBOX Act, amending the Export Control Reform Act of 2018", ["s-2750"]),
     ("HR 6875AI OVERWATCH Act", ["hr-6875"]),

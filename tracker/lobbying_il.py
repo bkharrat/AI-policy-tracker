@@ -59,6 +59,7 @@ import certifi
 import requests
 from bs4 import BeautifulSoup
 
+from .files import lost_bills
 from .orgs import is_org, state_key
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -683,6 +684,8 @@ def main(argv: list[str] | None = None) -> int:
                 tmp.write_text(json.dumps(c))
                 tmp.replace(cache_path)
         by_bill, individuals = collect(fetcher, bills, warn=warn, progress=say, cache=cache, fresh=fresh, save=save)
+        if lost := lost_bills(args.out, by_bill, args.bills):
+            raise SourceError(f"no slips now on {', '.join(lost)}, which had some; if that is right, take them out of {args.out}")
     except (SourceError, requests.RequestException, OSError) as e:
         print(f"Illinois witness slips: {e}. {args.out} was left as it was.", file=sys.stderr)
         return 1

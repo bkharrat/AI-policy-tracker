@@ -82,7 +82,7 @@ NEXT_ITEM = re.compile(r";|(?<![\w.])(?:H\. ?R\.|HR|S\.) ?(?:X{2,}|_{2,}|\d)")  
 IN_PAREN = re.compile(r"[\s/,&]*(?:(?:and|or)[\s/,&]*)*", re.I)  # what stands between bill numbers in one parenthesis
 # Two items run together: "S.1792H.R.3460", "S. 2750SANDBOX Act".
 GLUED = re.compile(r"(?<![\w.'’])((?:H\.? ?R\.?|S\.?) ?\d{1,5})(?=H\.? ?R\.? ?\d|S\. ?\d|(?!(?:TH|ST|ND|RD|[KMG]W|[KMG]HZ)\b)[A-Z]{2,})")
-OWN_TITLE = re.compile(r".*?\bAct\b(?:,? (?:of )?20\d\d)?", re.I)  # up to the first title's end: a later title's year is not ours
+OWN_TITLE = re.compile(r".*?\bAct\b(?:,? (?:of )?20\d\d)?(?:\s*\([^()]*\bAct,? (?:of )?20\d\d\))?", re.I)  # up to the first title's end: a later title's year is not ours
 WHOLE_LIST = re.compile(r"\s*[-–—,]?\s*[(\[]?\s*(?:the )?(?:11[0-8]th|previous|prior|last) Congress", re.I)  # "H.R. 6371, H.R. 2474 (118th Congress)"
 # The same, before the number: "118th Congress: S. 1213: ..." (a heading that covers the bills listed after it),
 # "118th Congress S. 1213", and "Recycling Infrastructure and Accessibility Act of 2023 (S. 1189, H.R. 6159)".
@@ -354,7 +354,7 @@ def named_bills(text: str | None, year: int | None, titles: dict[str, BillTitle]
             continue
         # The Congress after the last number of a bare list is every number's.
         run = i
-        while run + 1 < len(found) and re.fullmatch(r"\s*(?:,|/|&|;)?\s*(?:and|or)?\s*", text[found[run][1]:found[run + 1][0]]):
+        while run + 1 < len(found) and re.fullmatch(r"\s*(?:,|/|&)?\s*(?:and|or)?\s*", text[found[run][1]:found[run + 1][0]]):
             run += 1
         if run > i and WHOLE_LIST.match(text[found[run][1]:found[run][1] + 40]):
             continue

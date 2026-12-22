@@ -882,14 +882,14 @@ def redirects(old: dict, new: dict, known: dict[str, str]) -> dict[str, str]:
     for o in old.get("orgs", []):
         if o["slug"] in have:
             continue
-        votes: dict[str, int] = {}
+        votes: dict[str, int] = {}  # one per name and bill, so the state where it filed most decides
         for st in list(o["states"]) or [None]:
             for n in [o["name"], *o["aka"]]:
                 to = (new["state_slugs"].get(st) or {}).get(n) or (by_key.get(state_key(n, st)) if st else None) or (
                     new["slugs"].get(n) or by_key.get(org_key(n)))
                 # The page must hold this organization's own records: the same name in another state is someone else.
                 if to and (st or "US") in where.get(to, ()):
-                    votes[to] = votes.get(to, 0) + 1
+                    votes[to] = votes.get(to, 0) + max(1, len((o["states"].get(st) or {}).get("bills") or ()) if st else 1)
         if votes:
             moves[o["slug"]] = max(sorted(votes), key=votes.get)
     out = {}
