@@ -10,16 +10,16 @@ export const billIndex = () => (_byId ??= new Map(bills().map((b) => [b.id, b] a
 /** Every support or oppose position an organization has on a tracked state bill.
  *  "Sought changes", "neutral", "monitored" and "lobbied on" are not sides and are left out. */
 type Side = { pos: Pos; date: string | null };
-const _pos = new Map<Org, { main: Map<string, Side>; broad: Map<string, Side> }>();
+const _pos = new Map<Org, { main: Map<string, Side>; broad: Map<string, Side>; early: Map<string, Side> }>();
 function sidesOf(o: Org) {
   let m = _pos.get(o);
   if (!m) {
-    m = { main: new Map(), broad: new Map() };
+    m = { main: new Map(), broad: new Map(), early: new Map() };
     for (const s of Object.values(o.states)) for (const b of s.bills) {
       const bill = billIndex().get(b.id);
       if (!bill || b.for_client || (b.position !== "support" && b.position !== "oppose")) continue;
       const added = positionNote(b.id)?.ai_added;  // a position taken before the bill had any AI language is not compared
-      (bill.tier === 1 && !(added && b.date && b.date < added) ? m.main : m.broad).set(b.id, { pos: b.position === "support" ? "s" : "o", date: b.date ?? null });
+      (bill.tier !== 1 ? m.broad : added && b.date && b.date < added ? m.early : m.main).set(b.id, { pos: b.position === "support" ? "s" : "o", date: b.date ?? null });
     }
     _pos.set(o, m);
   }
@@ -28,9 +28,12 @@ function sidesOf(o: Org) {
 /** Its sides on state bills whose main subject is AI (tier 1). These are the only sides the maps compare: a side on a
  *  broader bill with an AI section (a budget, a traffic-camera program) usually says nothing about AI. */
 export const orgSides = (o: Org) => sidesOf(o).main;
-/** Its sides on broader state bills that have an AI section (tier 2), and sides taken before a bill had any AI language:
- *  shown on those bills' pages, never compared. */
+/** Its sides on broader state bills that have an AI section (tier 2): shown on those bills' pages, never compared. */
 export const broadSides = (o: Org) => sidesOf(o).broad;
+/** Its sides on bills mainly about AI, taken before those bills had any AI language: shown on their pages, never compared. */
+export const earlySides = (o: Org) => sidesOf(o).early;
+/** The date of its side on one bill, whichever kind it is. */
+const sideDate = (o: Org, id: string) => (orgSides(o).get(id) ?? broadSides(o).get(id) ?? earlySides(o).get(id))?.date;
 export const sideCounts = (o: Org) => {
   let sup = 0, opp = 0;
   for (const v of orgSides(o).values()) v.pos === "s" ? sup++ : opp++;
@@ -45,7 +48,7 @@ let _sides: Map<string, { pro: Org[]; con: Org[] }> | null = null;
 export function billSides(id: string) {
   if (!_sides) {
     _sides = new Map();
-    for (const o of orgs()) for (const [bid, v] of [...orgSides(o), ...broadSides(o)]) {
+    for (const o of orgs()) for (const [bid, v] of [...orgSides(o), ...broadSides(o), ...earlySides(o)]) {
       const s = _sides.get(bid) ?? { pro: [], con: [] };
       (v.pos === "s" ? s.pro : s.con).push(o);
       _sides.set(bid, s);
@@ -214,11 +217,11 @@ export function billPayload(b: Bill): Payload | null {
   if (b.jurisdiction.level === "federal" || !(s.pro.length + s.con.length)) return null;
   // No map when every side was taken before the bill had any AI language: the list below the map still shows them.
   const added = positionNote(b.id)?.ai_added;
-  if (added && [...s.pro, ...s.con].every((o) => { const d = (orgSides(o).get(b.id) ?? broadSides(o).get(b.id))?.date; return !!d && d < added; })) return null;
+  if (added && [...s.pro, ...s.con].every((o) => { const d = sideDate(o, b.id); return !!d && d < added; })) return null;
   const B = new Builder();
   B.bill(b, true);
   const dates: Record<number, string> = {};
-  for (const o of [...s.pro, ...s.con]) { const d = (orgSides(o).get(b.id) ?? broadSides(o).get(b.id))?.date; if (d) dates[B.org(o)] = apDate(d); }
+  for (const o of [...s.pro, ...s.con]) { const d = sideDate(o, b.id); if (d) dates[B.org(o)] = apDate(d); }
   return {
     kind: "bill", base: base(),
     center: { name: billRef(b), href: url(`/bills/${b.id}/`), kicker: `${STATES[b.jurisdiction.code] ?? b.jurisdiction.code} bill · ${statusWords(b)}`, sub: plainName(b).length > 60 ? plainName(b).slice(0, 58).replace(/\s+\S*$/, "") + " …" : plainName(b) },

@@ -144,8 +144,9 @@ export const earlierText = (b?: OrgBill) => {
   const e = b?.earlier;
   if (!e) return "";
   // A span of dates (Colorado, Iowa) ends when the position changed; a hearing record only shows the side on that day.
+  // Two of an organization's lobbyists can differ for a while, so the earlier side may end after the later one began.
   const word = e.until && b!.date && e.until >= b!.date ? "until" : "as of";
-  return `${e.position === "support" ? "supported it" : "opposed it"} ${e.until ? `${word} ${apDate(e.until)}` : "earlier"}`;
+  return `${e.until && b!.date && e.until > b!.date ? "also " : ""}${e.position === "support" ? "supported it" : "opposed it"} ${e.until ? `${word} ${apDate(e.until)}` : "earlier"}`;
 };
 export type Org = {
   key: string; slug: string; name: string; aka: string[];

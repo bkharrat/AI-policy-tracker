@@ -16,7 +16,7 @@ const num = (n: number) => (["no", "one", "two", "three", "four", "five", "six",
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 let lede = `Reported lobbying the federal government on AI for ${plural(clients.length, "client")} in 2025 and 2026.`;
 if (withSides.length) {
-  lede += ` ${cap(num(withSides.length))} of ${clients.length === 1 ? "that client" : "those clients"} also took sides on state AI bills`;
+  lede += ` ${clients.length === 1 ? "That client" : `${cap(num(withSides.length))} of those clients`} also took sides on state AI bills`;
   lede += splits.length ? `, and on ${splits.length === 1 ? "one bill" : `${num(splits.length)} bills`} they took opposite sides.` : ".";
 }
 
@@ -38,7 +38,7 @@ const shownActs = acts.slice(0, LIMIT);
 const VISIBLE = 12;
 const sideText = (o: (typeof clients)[number]) => {
   const c = sideCounts(o);
-  const parts = [c.sup ? `${plural(c.sup, "state AI bill")} for` : null, c.opp ? `${c.opp} against` : null].filter(Boolean);
+  const parts = [c.sup ? `${plural(c.sup, "state AI bill")} for` : null, c.opp ? `${plural(c.opp, "state AI bill")} against` : null].filter(Boolean);
   return c.sup && c.opp ? `${c.sup} state ${c.sup === 1 ? "bill" : "bills"} for, ${c.opp} against` : parts.join("");
 };
 const clientRow = (o: (typeof clients)[number]) => (

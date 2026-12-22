@@ -3,7 +3,7 @@ import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
 import StanceMap from "../../components/StanceMap.astro";
 import { orgs, orgData, url, fmtMoney, apDate, plural, STATE_NAME, POSITION_LABEL, TOPICS, orgName, plainName, billRef, statusWords, bucket, earlierText, conditionText, type Org, type Bill, safeUrl } from "../../lib/data";
-import { billIndex, orgPayload, orgSides, broadSides, sideCounts, billSides, firmByRaw, firmHref, coNamed, outsideFirms, type Firm } from "../../lib/stance";
+import { billIndex, orgPayload, orgSides, broadSides, earlySides, sideCounts, billSides, firmByRaw, firmHref, coNamed, outsideFirms, type Firm } from "../../lib/stance";
 import { ties, NO_FILTER } from "../../lib/stance-core";
 
 export function getStaticPaths() {
@@ -20,7 +20,7 @@ const payload = orgPayload(o);
 const t = ties(payload, NO_FILTER);
 const { sup, opp } = sideCounts(o);
 const nSides = sup + opp;
-const nBroad = broadSides(o).size;
+const nBroad = broadSides(o).size, nEarly = earlySides(o).size;
 const sideStates = [...new Set([...orgSides(o).keys()].map((id) => byId.get(id)!.jurisdiction.code))];
 const pname = (i: number) => payload.orgs[i][0];
 const pslug = (i: number) => payload.orgs[i][1];
@@ -74,9 +74,11 @@ const pl = (n: number, one: string, many = one + "s") => `${num(n)} ${n === 1 ? 
 const where = (codes: string[]) => (codes.length === 1 ? STATE_NAME(codes[0]) : `${num(codes.length)} states`);
 const fedSentence = f && f.ai_spend > 0 ? `Its federal lobbying reports that mention AI total ${fmtMoney(f.ai_spend)}, for every issue on those reports.`
   : fedActive ? `It appears in ${pl(f!.ai_reports, "federal lobbying report")} on AI since 2025.` : "";
+// Sides taken before a bill had any AI language say nothing about AI, so they are told apart and not counted.
+const earlyText = `${nEarly === 1 ? "One side it took came" : `${num(nEarly).replace(/^./, (c) => c.toUpperCase())} sides it took came`} before the bill had any AI language, so ${nEarly === 1 ? "it is" : "they are"} not counted.`;
 const lede: string[] = [];
 if (nSides) {
-  lede.push(sup && opp ? `On record for ${num(sup)} and against ${num(opp)} state AI bills in ${where(sideStates)}.`
+  lede.push(sup && opp ? `On record for ${num(sup)} and against ${pl(opp, "state AI bill")} in ${where(sideStates)}.`
     : sup ? `On record for ${pl(sup, "state AI bill")} in ${where(sideStates)}.` : `On record against ${pl(opp, "state AI bill")} in ${where(sideStates)}.`);
   if (topSame.length && topOther.length) lede.push(stop(`It most often took the same side as ${names(topSame)} and the opposite side from ${names(topOther)}`));
   else if (topSame.length) lede.push(stop(`It most often took the same side as ${names(topSame)}`));
@@ -103,7 +105,8 @@ if (nSides) {
   if (ownN) lede.push(ownN === 1 ? `It ${parts[0].replace(/ one$/, "")} one bill in ${where(ownIn)} that is about AI or has a section on it.`
     : `On ${where(ownIn)} bills about AI or with a section on it, it ${list}.`.replace(/^On (\w+ states) bills/, "On bills in $1"));
   if (forClients) lede.push(`It filed positions on ${pl(forClients, "bill")} for clients, which are not counted as its own.`);
-  if (nBroad) lede.push("It took no side on a bill mainly about AI.");
+  if (nEarly) lede.push(earlyText);
+  else if (nBroad) lede.push("It took no side on a bill mainly about AI.");
   else if (stCodes.length === 1 && stCodes[0] === "NY") lede.push("New York's reports do not ask whether a filer is for or against a bill.");
 }
 
@@ -115,6 +118,7 @@ const noMapText = [
   fedActive ? "Its federal AI reports name no outside lobbying firm, and no other organization's reports named two or more of the same AI bills." : "It filed no federal AI lobbying reports.",
   "There is no one to place beside it on a map.",
   nBroad ? `It took a side on ${pl(nBroad, "broader bill")} with a section on AI.` : "",
+  nEarly && !lede.includes(earlyText) ? earlyText : "",
   !nSides && statePositions ? "Its state positions are listed below." : "",
 ].filter(Boolean).join(" ");
 
@@ -231,7 +235,7 @@ const statesOpen = statePositions <= 15;
           <details class="more-rows" data-more><summary><span class="o">Show all <span data-more-n>{rows.length}</span> bills</span><span class="c">Show fewer</span></summary></details>
         )}
       </div>
-      <p class="note">Counts include every organization on record for or against {rows.length === 1 ? "the bill" : "each bill"}, {name} among them.{rows.length > 1 && " Bills with the most organizations on record come first."}{nBroad > 0 && ` ${name} also took a side on ${pl(nBroad, "broader bill")} with a section on AI. ${nBroad === 1 ? "It is" : "They are"} in the state records below and not counted here.`}</p>
+      <p class="note">Counts include every organization on record for or against {rows.length === 1 ? "the bill" : "each bill"}, {name} among them.{rows.length > 1 && " Bills with the most organizations on record come first."}{nBroad > 0 && ` ${name} also took a side on ${pl(nBroad, "broader bill")} with a section on AI. ${nBroad === 1 ? "It is" : "They are"} in the state records below and not counted here.`}{nEarly > 0 && ` ${earlyText}`}</p>
     </section>
   )}
 
