@@ -15,9 +15,7 @@ jobs:
       CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
       LEGISCAN_API_KEY: ${{ secrets.LEGISCAN_API_KEY }}
       LDA_API_KEY: ${{ secrets.LDA_API_KEY }}
-      CA_ANALYSIS_CACHE: raw/ca_analyses.json
-      NY_LOBBY_CACHE: raw/ny_lobbying_rows.json
-      IL_SLIPS_CACHE: raw/il_slips.json
+      CA_ANALYSIS_CACHE: raw/ca_analyses_v2.json
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -74,15 +72,17 @@ jobs:
       - name: State lobbying records on tracked bills (one module per state with bill-level data)
         id: lobbying_states
         continue-on-error: true
-        # A slow state source must not hold up the bill update: each state gets 15 minutes and keeps its
-        # last saved records if it runs out, and the whole step stops after 75 minutes.
-        timeout-minutes: 75
+        # A slow state source must not hold up the bill update: each state gets 25 minutes and keeps its
+        # last saved records if it runs out, and the whole step stops after 100 minutes. Illinois, Missouri and
+        # New York need an hour or more each and are read by slow-states.yml.
+        timeout-minutes: 100
         run: |
           failed=""
           for m in tracker/lobbying_??.py; do
             st=$(basename "$m" .py)
+            case "$st" in lobbying_il|lobbying_mo|lobbying_ny) continue ;; esac
             echo "::group::$st"
-            timeout 900 python -m "tracker.$st" || failed="$failed $st"
+            timeout 1500 python -m "tracker.$st" || failed="$failed $st"
             echo "::endgroup::"
           done
           if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi
@@ -124,8 +124,15 @@ jobs:
         with:
           path: raw
           key: raw2-${{ github.run_id }}
-      - name: Report any failed source (sends GitHub's failure email)
-        if: steps.fr.outcome == 'failure' || steps.ls.outcome == 'failure' || steps.os.outcome == 'failure' || steps.text.outcome == 'failure' || steps.congress.outcome == 'failure'
+      # Another data job may have pushed while this one ran. Rebuild the organizations on the latest main, so the last
+      # job to finish never leaves out what another one read.
+      - name: Rebuild organizations on the latest data
         run: |
-          echo "Federal Register: ${{ steps.fr.outcome }} / LegiScan: ${{ steps.ls.outcome }} / Open States: ${{ steps.os.outcome }} / Congress: ${{ steps.congress.outcome }} / Text: ${{ steps.text.outcome }}"
+          git fetch -q origin main && git reset -q --hard FETCH_HEAD
+          python -m tracker.orgs
+          .github/scripts/commit-data.sh "Organizations update $(date -u +%F)" data/orgs.json data/org_redirects.json
+      - name: Report any failed source (sends GitHub's failure email)
+        if: steps.fr.outcome == 'failure' || steps.ls.outcome == 'failure' || steps.os.outcome == 'failure' || steps.text.outcome == 'failure' || steps.congress.outcome == 'failure' || steps.lobbying_states.outcome == 'failure'
+        run: |
+          echo "Federal Register: ${{ steps.fr.outcome }} / LegiScan: ${{ steps.ls.outcome }} / Open States: ${{ steps.os.outcome }} / Congress: ${{ steps.congress.outcome }} / Text: ${{ steps.text.outcome }} / State lobbying: ${{ steps.lobbying_states.outcome }}"
           exit 1

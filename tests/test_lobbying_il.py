@@ -111,6 +111,9 @@ def clock(monkeypatch):
 
 
 EXPECTED_ROWS = [
+    # One slip for and one against at its last hearing: kept, with no side.
+    {"organization": "Glenview Parents for Privacy", "position": "neutral", "date": "2025-04-29", "lobbyist": None,
+     "source_url": slip_url(300002, "opp"), "comment": il.TIED},
     {"organization": "Illinois Widget Council", "position": "support", "date": "2025-03-19", "lobbyist": None,
      "source_url": slip_url(300001, "prop")},
     {"organization": "Kankakee Widget Works", "position": "neutral", "date": "2025-03-19", "lobbyist": None,
@@ -250,7 +253,7 @@ def test_summarize_keeps_each_organizations_latest_position():
     rows, individuals = il.summarize(slips)
     # Prairie Data Coalition moved from oppose to support; Lakeshore Hospital Association moved to support on the
     # amendment and is spelled as most of its slips spell it; Glenview Parents for Privacy filed both ways at
-    # its last hearing and is left out; Rosa Delgado, Tomas Brandt, Dana Whitfield and Casey O'Rourke are people.
+    # its last hearing and has no side; Rosa Delgado, Tomas Brandt, Dana Whitfield and Casey O'Rourke are people.
     assert rows == EXPECTED_ROWS
     assert individuals == EXPECTED_INDIVIDUALS
 
@@ -416,3 +419,120 @@ def test_collect_reuses_cached_bills_until_they_are_stale():
     cache = {"il-2025-hb-1": {"at": datetime.now(timezone.utc).isoformat(), "slips": slips}}
     by_bill, _ = il.collect(NoFetch(), {"il-2025-hb-1": (104, "HB", 1)}, cache=cache)  # nothing is fetched
     assert by_bill.get("il-2025-hb-1") == il.summarize(slips)[0] or not il.summarize(slips)[0]
+
+
+# --- Slips as filed on tracked bills, with the filers' names changed ------------------------------------------------
+
+def slip(name, firm, representing, position, when="2026-03-19 14:00", legdocid=207722, on_bill=True):
+    return {"name": name, "firm": firm, "representing": representing, "position": position, "when": when, "on_bill": on_bill,
+            "url": il.tab_url("HB", 4980, 166376, 18, 114, legdocid=legdocid, tabname=il.TABS[position])}
+
+
+def rows(slips, entries=None, employers=()):
+    known = {**il.who_is_named(slips), "employers": {il.group_key(e) for e in employers}}
+    return {r["organization"]: r for r in il.summarize(slips, known, entries)[0]}
+
+
+@pytest.mark.parametrize("firm", ["DHS", "IL Dept. Human Services", "DCFS", "Village of Downers Grove", "DuPage County", "University of Illinois",
+                                  "Carbondale high school", "Rochester CUSD 3A", "RUSH University Medical Center", "Brown University", "D97"])
+def test_a_workplace_with_nobody_represented_is_not_an_organizations_position(firm):
+    assert il.organization("Avery Quinlan", firm, "") is None  # HB 4980: "IL Dept. Human Services||Proponent", from an employee
+    assert il.organization("Avery Quinlan", firm, "N/A") is None
+
+
+@pytest.mark.parametrize("firm", ["TechNet", "Illinois Academy of Family Physicians", "MVCC Adjunct Faculty Union", "HOPE of Ogle County", "Ekö",
+                                  "Illinois Digital Educators Alliance", "Village Church of Wheaton", "Forest Hills Village MHC Resident Associatioin",
+                                  "Family Resources", "Keepataw Homes LLC"])
+def test_a_firm_that_is_an_organization_speaks_for_itself(firm):
+    assert il.organization("Avery Quinlan", firm, "") == firm
+
+
+def test_a_public_body_counts_when_some_slip_names_it():
+    slips = [slip("Avery Quinlan", "Central Management Services", "", "oppose"), slip("Jun Park", "CMS", "CMS", "oppose"),
+             slip("Rosa Delgado", "DHS", "", "support")]
+    assert list(rows(slips)) == ["Central Management Services"]
+    assert il.organization("Avery Quinlan-- Mayor of Macomb", "City of Macomb", "") == "City of Macomb"
+
+
+def test_a_companys_employee_is_not_the_company():
+    slips = [slip("Avery Quinlan", "Caterpillar", "", "neutral")]
+    assert rows(slips, employers=["Caterpillar"]) == {}
+
+
+def test_organizations_that_read_like_people():
+    assert il.organization("Avery Quinlan", "Public Citizen", "Public Citizen") == "Public Citizen"  # SB 150
+    assert il.organization("Apart Research", "Ashgro Inc.", "Apart Research") == "Apart Research"  # HB 3506
+    # HB 4248: the lobbyist typed his own name, misspelled; on HB 3506 he named the Chamber.
+    slips = [slip("Avery Quinlan", "Chamber of Progress", "Avery Quinlann", "oppose"),
+             slip("Avery Quinlan", "Chamber of Progress", "Chamber of Progress", "oppose", "2025-03-20 10:00")]
+    assert rows(slips[:1]) == {} and rows(slips)["Chamber of Progress"]["date"] == "2026-03-19"
+
+
+@pytest.mark.parametrize("representing", [
+    "self, students and teachers", "Selfu", "sefl", "Quentin Reul, Ph.D.", "Nina Corwin, MA, LCSW", "60618-1604", "home", "Consultant",
+    "Please sponsor SB 3735 instead. Biometric data is the most unique kind of data", "Sangamon Valley Parent", "Educator, NEA"])
+def test_people_descriptions_and_placeholders_are_not_organizations(representing):
+    assert il.organization("Avery Quinlan", "Self", representing) is None
+
+
+def test_self_typed_next_to_an_organization():
+    assert il.organization("Avery Quinlan", "", "Self, Carmenta Education") == "Carmenta Education"
+    assert il.organization("Avery Quinlan", "", "Love is Key Counseling PLLC; Self") == "Love is Key Counseling PLLC"
+
+
+def test_a_tie_goes_to_the_position_most_slips_give():
+    # SB 317: TechNet filed against it three times, and once for it by mistake at the last hearing.
+    slips = [slip("Jun Park", "Anderson Legislative Consulting Ltd.", "TechNet", "oppose", "2026-05-13 14:00", 210930, False),
+             slip("Avery Quinlan", "TechNet", "", "oppose", "2026-05-20 14:30", 211135, False),
+             slip("Avery Quinlan", "TechNet", "", "support", "2026-05-27 10:00", 197589),
+             slip("Avery Quinlan", "TechNet", "", "oppose", "2026-05-27 10:00", 197589)]
+    r = rows(slips)["TechNet"]
+    assert (r["position"], r["date"]) == ("oppose", "2026-05-27") and "comment" not in r and r["source_url"].endswith("tabname=opp")
+    # HB 3021: against and no position at one hearing, and nothing else to go by.
+    r = rows([slip("Jun Park", "Illinois Broadband & Cable Association", "Illinois Broadband & Cable Association", p) for p in ("oppose", "neutral")])
+    assert r["Illinois Broadband & Cable Association"]["position"] == "neutral" and r["Illinois Broadband & Cable Association"]["comment"] == il.TIED
+
+
+def test_an_earlier_side_is_kept_when_the_latest_position_is_neutral():
+    # HB 4248: the insurers' council under two spellings.
+    slips = [slip("Avery Quinlan", "", "ILLINOIS LIFE & HEALTH INSURANCE COUNCIL", "oppose", "2026-03-24 16:00"),
+             slip("Avery Quinlan", "", "ILLINOIS LIFE & HEALTH INSURANCE COUNCIL", "oppose", "2026-05-21 10:00", 211000, False),
+             slip("Avery Quinlan", "IL Life and Health Insurance Council", "", "neutral", "2026-05-22 08:00", 211050, False)]
+    [r] = rows(slips).values()
+    assert (r["position"], r["date"], r["earlier"]) == ("neutral", "2026-05-22", {"position": "oppose", "until": "2026-05-21"})
+    [r] = rows(slips[:2]).values()
+    assert "earlier" not in r
+
+
+def test_curated_entries_name_the_organization_or_nobody():
+    slips = [slip("Avery Quinlan", "Sarah's Inn", "Domestic Violence", "support"), slip("Jun Park", "Brady and Peck LLC", "", "oppose")]
+    assert list(rows(slips, {("sarah's inn", "domestic violence"): "Sarah's Inn", ("brady and peck llc", ""): None})) == ["Sarah's Inn"]
+
+
+def test_the_curated_file(tmp_path):
+    c = il.load_curated()
+    assert c["since"]["il-2025-sb-1920"] == "2025-05-08" and 211419 in c["skip"]
+    assert c["entries"][("il-2025-hb-1806", "iarf", "community mental health providers")] == "Illinois Association of Rehabilitation Facilities"
+    doc = json.loads(il.CURATED.read_text(encoding="utf-8"))
+    assert all(e["why"] for e in doc["entries"] + doc["dropped_amendments"] + list(doc["became_ai_bills"].values())) and all(doc["employers"].values())
+    bad = tmp_path / "c.json"
+    for text_ in ("{", "{}", '{"became_ai_bills": {}, "dropped_amendments": [{}], "entries": [], "employers": {}}'):
+        bad.write_text(text_)
+        with pytest.raises(il.SourceError):
+            il.load_curated(bad)
+
+
+def test_slips_from_before_a_bill_was_about_ai_and_on_tabled_amendments_are_left_out():
+    from datetime import datetime, timezone
+
+    class NoFetch:
+        def get(self, url):
+            raise AssertionError(f"fetched {url}")
+
+    now = datetime.now(timezone.utc).isoformat()
+    cache = {"il-2025-sb-1920": {"at": now, "slips": [  # an American Sign Language bill until May 8, 2025
+                 slip("Jun Park", "Illinois Network of Centers for Independent Living", "Illinois Network of Centers for Independent Living", "oppose", "2025-04-30 14:00"),
+                 slip("Avery Quinlan", "OpenAI", "OpenAI", "support", "2025-05-14 15:00", 205000, False)]},
+             "il-2025-hb-2949": {"at": now, "slips": [slip("Jun Park", "IARF", "Community I/DD and BH Providers", "support", "2026-05-31 10:00", 211419, False)]}}
+    by_bill, _ = il.collect(NoFetch(), {"il-2025-sb-1920": (104, "SB", 1920), "il-2025-hb-2949": (104, "HB", 2949)}, cache=cache)
+    assert {b: [r["organization"] for r in v] for b, v in by_bill.items()} == {"il-2025-sb-1920": ["OpenAI"]}

@@ -2,7 +2,7 @@
 import Layout from "../../components/Layout.astro";
 import StanceMap from "../../components/StanceMap.astro";
 import { billPayload, sameFight, billSides, orgBySlug } from "../../lib/stance";
-import { newsForBill, bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, orgSlug, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, billRef, statusWords, type Bill, safeUrl } from "../../lib/data";
+import { newsForBill, bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, orgSlugs, isResolution, stageLabel, summaries, plainName, fmtId, apDate, positionNote, earlierText, conditionText, updatedOn, orgName, billRef, statusWords, type Bill, safeUrl } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
@@ -49,24 +49,25 @@ const posData = !isFed ? statePositions(bill.jurisdiction.code) : null;
 // Works", "Internet.works"); entries that are not organizations (a ZIP code, a comment) have no page and are left out.
 const posRows = posData?.by_bill[bill.id] ?? [];
 const positions = (() => {
-  const out = new Map<string, { slug: string; name: string; position: string }>();
-  for (const r of posRows) {
-    const slug = orgSlug(r.organization, bill.jurisdiction.code), o = slug ? orgBySlug(slug) : null;
+  const out = new Map<string, { slug: string; name: string; position: string; was: string }>();
+  for (const slug of posRows.flatMap((r) => orgSlugs(r.organization, bill.jurisdiction.code, bill.id))) {
+    const o = orgBySlug(slug);
     if (!slug || !o || out.has(slug)) continue;
-    const position = o.states[bill.jurisdiction.code]?.bills.find((b) => b.id === bill.id)?.position;
-    if (position) out.set(slug, { slug, name: orgName(o.name), position });
+    const rec = o.states[bill.jurisdiction.code]?.bills.find((b) => b.id === bill.id);
+    if (rec?.position) out.set(slug, { slug, name: orgName(o.name), position: rec.for_client ? "client" : rec.position, was: [conditionText(rec.condition), earlierText(rec), rec.comment ? "filed on more than one side" : ""].filter(Boolean).join("; ") });
   }
   return [...out.values()].sort((a, b) => a.name.localeCompare(b.name));
 })();
-const POS_ORDER = ["support", "oppose", "amend", "neutral", "lobbied", "monitor"] as const;
-const POS_LABEL: Record<string, string> = { support: "in support", oppose: "opposed", amend: "sought changes", neutral: "neutral or other", lobbied: "lobbied on it", monitor: "monitored it" };
+const POS_ORDER = ["support", "oppose", "amend", "neutral", "lobbied", "monitor", "client"] as const;
+const POS_LABEL: Record<string, string> = { support: "in support", oppose: "opposed", amend: "sought changes", neutral: "neutral or other", lobbied: "lobbied on it", monitor: "monitored it", client: "filed by a lobbying or law firm for a client" };
+const note = positionNote(bill.id);
 const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.position === p) })).filter((g) => g.orgs.length);
 const nFor = positions.filter((x) => x.position === "support").length, nAgainst = positions.filter((x) => x.position === "oppose").length;
 const mapPayload = !isFed ? billPayload(bill) : null;
 const sidesNow = mapPayload ? billSides(bill.id) : null;
 const mapFor = sidesNow?.pro.length ?? 0, mapAgainst = sidesNow?.con.length ?? 0;
 const orgsN = (n: number) => (n === 1 ? "1 organization" : `${fmtNum(n)} organizations`);
-const mapLine = mapPayload ? (mapFor && mapAgainst ? `${orgsN(mapFor)} registered for it and ${fmtNum(mapAgainst)} against.` : mapFor ? `${orgsN(mapFor)} registered for it and none against.` : `${orgsN(mapAgainst)} registered against it and none for it.`) : "";
+const mapLine = mapPayload ? (mapFor && mapAgainst ? `${orgsN(mapFor)} on record for it and ${fmtNum(mapAgainst)} against.` : mapFor ? `${orgsN(mapFor)} on record for it and none against.` : `${orgsN(mapAgainst)} on record against it and none for it.`) : "";
 const fights = mapPayload ? sameFight(bill.id) : [];
 const votes = [...bill.votes].sort((a, b) => a.date.localeCompare(b.date));
 const chamber = (c: string) => (c === "upper" ? "Senate" : c === "lower" ? (isFed ? "House" : bill.jurisdiction.code === "CA" || bill.jurisdiction.code === "NY" ? "Assembly" : "House") : c);
@@ -139,15 +140,15 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
       {mapPayload && (
         <>
           <h2>Who stands where on this bill</h2>
-          <p class="section-note">{mapLine} Registering on the same side is agreement on the record. It does not show that the organizations worked together.</p>
+          <p class="section-note">{mapLine}{bill.tier === 2 && " This is a broader bill with a section on AI. A position here is on the whole bill and may have nothing to do with AI, so it is not counted when organizations are compared."}{note?.note && ` ${note.note}`}{note?.ai_added && ` This bill had no AI language until ${apDate(note.ai_added)}. Positions taken before then were on an earlier version and are not counted when organizations are compared.`} Being on the same side is agreement on the record. It does not show that the organizations worked together.</p>
           <StanceMap payload={mapPayload} heading="Who stands where on this bill" />
           {fights.length > 0 && (
             <div class="same-fight">
               <h3>The same fight on other bills</h3>
-              <p class="section-note">Many of the same organizations registered on these bills as on this one.</p>
+              <p class="section-note">State bills mainly about AI on which at least five of the same organizations took a side.</p>
               <div class="table-scroll">
                 <table class="table">
-                  <thead><tr><th scope="col">Bill</th><th scope="col" class="num">Same organizations</th><th scope="col">Registered for and against</th><th scope="col">Outcome</th></tr></thead>
+                  <thead><tr><th scope="col">Bill</th><th scope="col" class="num">Same organizations</th><th scope="col">For and against</th><th scope="col">Outcome</th></tr></thead>
                   <tbody>{fights.map((f) => (
                     <tr>
                       <td><a href={url(`/bills/${f.bill.id}/`)}>{billRef(f.bill)}</a><br /><span class="quiet small">{plainName(f.bill)}</span></td>
@@ -168,6 +169,8 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
           <h2>Who weighed in</h2>
           {positions.length > 0 ? (
             <>
+              {note?.ai_added && <p class="section-note">This bill had no AI language until {apDate(note.ai_added)}. Positions taken before then were on an earlier version, so they say nothing about AI.</p>}
+              {bill.tier === 2 && <p class="section-note">This is a broader bill with a section on AI. Organizations here may have been interested in other parts of it.</p>}
               <p class="section-note">{posData.note ?? "Latest recorded position per organization."}</p>
               {(nFor + nAgainst) > 0 && (
                 <div class="sides-bar" role="img" aria-label={`${nFor} in support, ${nAgainst} opposed`}>
@@ -177,13 +180,13 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
               {byPos.map((g) => (
                 <div class="positions">
                   <h3 class={`pos-${g.p}`}>{fmtNum(g.orgs.length)} {POS_LABEL[g.p]}</h3>
-                  <p>{g.orgs.map((x, i) => <>{i > 0 && ", "}<a href={url(`/lobbying/${x.slug}/`)}>{x.name}</a></>)}</p>
+                  <p>{g.orgs.map((x, i) => <>{i > 0 && ", "}<a href={url(`/lobbying/${x.slug}/`)}>{x.name}</a>{x.was && ` (${x.was})`}</>)}</p>
                 </div>
               ))}
               <p class="note">Source: <a href={safeUrl(posRows[0].source_url)}>{srcName}</a>, retrieved {apDate(posData.retrieved_at.slice(0, 10))}.</p>
             </>
           ) : (
-            <p class="quiet">No organization is on record about this bill in {posData.source ?? `${bill.jurisdiction.name}'s lobbying records`}.</p>
+            <p class="quiet">We have no organization's position on this bill. That can mean no one took one, that it had no hearing, or that the record names no organizations. Source checked: {srcName}.</p>
           )}
         </>
       )}

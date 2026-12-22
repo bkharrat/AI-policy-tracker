@@ -2,8 +2,8 @@
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
 import StanceMap from "../../components/StanceMap.astro";
-import { orgs, orgData, url, fmtMoney, apDate, plural, STATE_NAME, POSITION_LABEL, TOPICS, orgName, plainName, billRef, statusWords, bucket, type Org, type Bill, safeUrl } from "../../lib/data";
-import { billIndex, orgPayload, orgSides, sideCounts, billSides, firmByRaw, firmHref, coNamed, outsideFirms, type Firm } from "../../lib/stance";
+import { orgs, orgData, url, fmtMoney, apDate, plural, STATE_NAME, POSITION_LABEL, TOPICS, orgName, plainName, billRef, statusWords, bucket, earlierText, conditionText, type Org, type Bill, safeUrl } from "../../lib/data";
+import { billIndex, orgPayload, orgSides, broadSides, earlySides, sideCounts, billSides, firmByRaw, firmHref, coNamed, outsideFirms, type Firm } from "../../lib/stance";
 import { ties, NO_FILTER } from "../../lib/stance-core";
 
 export function getStaticPaths() {
@@ -20,6 +20,7 @@ const payload = orgPayload(o);
 const t = ties(payload, NO_FILTER);
 const { sup, opp } = sideCounts(o);
 const nSides = sup + opp;
+const nBroad = broadSides(o).size, nEarly = earlySides(o).size;
 const sideStates = [...new Set([...orgSides(o).keys()].map((id) => byId.get(id)!.jurisdiction.code))];
 const pname = (i: number) => payload.orgs[i][0];
 const pslug = (i: number) => payload.orgs[i][1];
@@ -57,7 +58,9 @@ const states = Object.entries(o.states).map(([code, s]) => ({
     .filter((g) => g.rows.length),
 })).filter((s) => s.groups.length || s.spend);
 const statePositions = states.reduce((n, s) => n + s.groups.reduce((m, g) => m + g.rows.length, 0), 0);
-const totalFed = f?.total_by_year ? Object.values(f.total_by_year).reduce((a, b) => a + b, 0) : null;
+const totalAll = f?.total_by_year ? Object.values(f.total_by_year).reduce((a, b) => a + b, 0) : null;
+// Left out when it is below the AI figure: its own report for a quarter can be smaller than a firm's fee for the same quarter.
+const totalFed = totalAll != null && totalAll >= (f?.ai_spend ?? 0) ? totalAll : null;
 const fedActive = (f?.ai_reports ?? 0) > 0;
 
 // ---- Header: where it lobbied, and a plain lede built from the record.
@@ -69,12 +72,14 @@ const num = (n: number) => NUM[n] ?? n.toLocaleString("en-US");
 const stop = (s: string) => s.replace(/\.+$/, "") + ".";  // a name that ends in "Assoc." does not get a second period
 const pl = (n: number, one: string, many = one + "s") => `${num(n)} ${n === 1 ? one : many}`;
 const where = (codes: string[]) => (codes.length === 1 ? STATE_NAME(codes[0]) : `${num(codes.length)} states`);
-const fedSentence = f && f.ai_spend > 0 ? `Reported ${fmtMoney(f.ai_spend)} in federal lobbying in quarters it lobbied on AI, all issues.`
+const fedSentence = f && f.ai_spend > 0 ? `Its federal lobbying reports that mention AI total ${fmtMoney(f.ai_spend)}, for every issue on those reports.`
   : fedActive ? `It appears in ${pl(f!.ai_reports, "federal lobbying report")} on AI since 2025.` : "";
+// Sides taken before a bill had any AI language say nothing about AI, so they are told apart and not counted.
+const earlyText = `${nEarly === 1 ? "One side it took came" : `${num(nEarly).replace(/^./, (c) => c.toUpperCase())} sides it took came`} before the bill had any AI language, so ${nEarly === 1 ? "it is" : "they are"} not counted.`;
 const lede: string[] = [];
 if (nSides) {
-  lede.push(sup && opp ? `Registered for ${num(sup)} and against ${num(opp)} state AI bills in ${where(sideStates)}.`
-    : sup ? `Registered for ${pl(sup, "state AI bill")} in ${where(sideStates)}.` : `Registered against ${pl(opp, "state AI bill")} in ${where(sideStates)}.`);
+  lede.push(sup && opp ? `On record for ${num(sup)} and against ${pl(opp, "state AI bill")} in ${where(sideStates)}.`
+    : sup ? `On record for ${pl(sup, "state AI bill")} in ${where(sideStates)}.` : `On record against ${pl(opp, "state AI bill")} in ${where(sideStates)}.`);
   if (topSame.length && topOther.length) lede.push(stop(`It most often took the same side as ${names(topSame)} and the opposite side from ${names(topOther)}`));
   else if (topSame.length) lede.push(stop(`It most often took the same side as ${names(topSame)}`));
   else if (topOther.length) lede.push(stop(`It most often took the opposite side from ${names(topOther)}`));
@@ -85,26 +90,39 @@ if (nSides) {
   const mainAi = fedBills.filter((x) => x.bill.tier === 1).length;
   const named = mainAi ? `Its reports named ${pl(mainAi, "bill")} in Congress whose main subject is AI`
     : fedBills.length ? `Its reports named ${pl(fedBills.length, "bill")} in Congress with a section on AI` : "";
-  const hired = firmList.length ? `${named ? "it" : "It"} hired ${pl(firmList.length, "outside lobbying firm")}` : "";
+  const hired = firmList.length ? `${named ? "it" : "It"} hired ${pl(firmList.length, "outside firm")} that reported lobbying on AI for it` : "";
   if (named || hired) lede.push(`${[named, hired].filter(Boolean).join(", and ")}.`);
 } else if (statePositions) {
   // State positions that are not sides: sought changes, neutral, monitored, lobbied on.
-  const VERB: Record<string, string> = { amend: "sought changes to", neutral: "was neutral on", monitor: "monitored", lobbied: "lobbied on" };
-  const n = (p: string) => states.reduce((m, s) => m + (s.groups.find((g) => g.p === p)?.rows.length ?? 0), 0);
-  const parts = ["amend", "neutral", "monitor", "lobbied"].filter((p) => n(p)).map((p, i) => `${VERB[p]} ${i === 0 ? pl(n(p), "AI bill") : num(n(p))}`);
+  // Support and opposition reach this branch only on broader bills with an AI section, which are not compared.
+  const VERB: Record<string, string> = { support: "supported", oppose: "opposed", amend: "sought changes to", neutral: "commented on or was neutral on", monitor: "monitored", lobbied: "lobbied on" };
+  // A firm that filed for a client did not take the position itself, so those filings are told apart.
+  const own = states.map((s) => ({ code: s.code, rows: s.groups.flatMap((g) => g.rows.filter((r) => !r.for_client).map(() => g.p)) }));
+  const n = (p: string) => own.reduce((m, s) => m + s.rows.filter((x) => x === p).length, 0);
+  const ownN = own.reduce((m, s) => m + s.rows.length, 0), ownIn = own.filter((s) => s.rows.length).map((s) => s.code), forClients = statePositions - ownN;
+  const parts = ["support", "oppose", "amend", "neutral", "monitor", "lobbied"].filter((p) => n(p)).map((p) => `${VERB[p]} ${num(n(p))}`);
   const list = parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}` : parts[0];
-  lede.push(`In ${where(stCodes)} it ${list}, without registering for or against any.`);
+  if (ownN) lede.push(ownN === 1 ? `It ${parts[0].replace(/ one$/, "")} one bill in ${where(ownIn)} that is about AI or has a section on it.`
+    : `On ${where(ownIn)} bills about AI or with a section on it, it ${list}.`.replace(/^On (\w+ states) bills/, "On bills in $1"));
+  if (forClients) lede.push(`It filed positions on ${pl(forClients, "bill")} for clients, which are not counted as its own.`);
+  if (nEarly) lede.push(earlyText);
+  else if (nBroad) lede.push("It took no side on a bill mainly about AI.");
+  else if (stCodes.length === 1 && stCodes[0] === "NY") lede.push("New York's reports do not ask whether a filer is for or against a bill.");
 }
 
 // Why there is no map, when there is nothing to place on it.
 const noMapText = [
-  nSides ? `No other organization registered for or against the same ${nSides === 1 ? "bill" : "bills"}.` : `${name} registered no support or opposition on a state AI bill.`,
+  nSides ? `No other organization took a side on the same ${nSides === 1 ? "bill" : "bills"}.`
+    : stCodes.length === 1 && stCodes[0] === "NY" ? "New York's reports name the bills lobbied on and do not ask for a position, so there are no sides to show."
+    : nEarly ? "" : `We have no record of ${name} taking a side on a state bill mainly about AI.`,
   fedActive ? "Its federal AI reports name no outside lobbying firm, and no other organization's reports named two or more of the same AI bills." : "It filed no federal AI lobbying reports.",
   "There is no one to place beside it on a map.",
+  nBroad ? `It took a side on ${pl(nBroad, "broader bill")} with a section on AI.` : "",
+  nEarly && !lede.includes(earlyText) ? earlyText : "",
   !nSides && statePositions ? "Its state positions are listed below." : "",
 ].filter(Boolean).join(" ");
 
-// ---- The bills behind the map: every state bill it registered for or against, biggest fights first.
+// ---- The bills behind the map: every AI-focused state bill it took a side on, biggest fights first.
 const rows = [...orgSides(o)].map(([id, v]) => {
   const b = byId.get(id)!, s = billSides(id);
   return { b, pos: v.pos, date: v.date, pro: s.pro.length, con: s.con.length };
@@ -114,7 +132,7 @@ const tableNames = {
   s: Object.fromEntries(sideStates.map((c) => [c, STATE_NAME(c)])),
   t: Object.fromEntries([...new Set(rows.flatMap((r) => r.b.topics))].filter((k) => TOPICS[k]).map((k) => [k, TOPICS[k].label])),
 };
-const caption = `${plural(rows.length, "state AI bill")} ${name} registered for or against${rows.length > 1 ? ", biggest fights first" : ""}.`;
+const caption = `${plural(rows.length, "state AI bill")} ${name} took a side on${rows.length > 1 ? ", biggest fights first" : ""}.`;
 const pct = (n: number, of: number) => `${of ? ((n / of) * 100).toFixed(1) : 0}%`;
 
 // The lists beside the record: who took the same side and the other side (all of its state bills), or for an
@@ -129,7 +147,7 @@ const lists: { key: string; title: string; items: Item[]; note?: string }[] = nS
   ...(t.split.length ? [{ key: "split", title: "Split evenly", items: t.split.map((x) => orgItem(x, `${x.agree} of ${plural(x.shared, "bill")}`)), note: "On the same side for half of the bills both took a side on, and on opposite sides for the other half." }] : []),
 ]) : [
   ...(fedTies.length ? [{ key: "fed", title: "Named the same AI bills in Congress", items: fedTies.map((x) => ({ href: url(`/lobbying/${x.org.slug}/`), label: orgName(x.org.name), note: plural(x.bills.length, "bill") })), note: "Organizations whose federal reports named at least two of the same bills whose main subject is AI. A report names the bills lobbied on and gives no position for or against." }] : []),
-  ...(firmList.length ? [{ key: "firm", title: "Lobbying firms it hired", items: firmList.map(({ raw, firm }): Item => (firm ? { href: firmHref(firm), label: firm.name, note: plural(firm.clients.length, "AI client") } : { href: null, label: raw, note: "" })), note: "Outside firms named in its federal AI reports, with how many organizations each lobbied on AI for." }] : []),
+  ...(firmList.length ? [{ key: "firm", title: "Lobbying firms it hired", items: firmList.map(({ raw, firm }): Item => (firm ? { href: firmHref(firm), label: firm.name, note: plural(firm.clients.length, "AI client") } : { href: null, label: raw, note: "" })), note: "Outside firms that reported lobbying on AI for it, with how many organizations each did that for." }] : []),
 ];
 const statesOpen = statePositions <= 15;
 ---
@@ -148,7 +166,7 @@ const statesOpen = statePositions <= 15;
     {hasMap ? (
       <>
         <StanceMap payload={payload} />
-        {nSides > 0 && <p class="wsw-note">Same side means both registered for, or both against, the same state bill. That is agreement on the record. It does not show that the two worked together.</p>}
+        {nSides > 0 && <p class="wsw-note">Same side means both are on record for, or both against, the same state bill. Only bills mainly about AI count. That is agreement on the record. It does not show that the two worked together.</p>}
       </>
     ) : (
       <p class="wsw-empty">{noMapText}</p>
@@ -161,10 +179,10 @@ const statesOpen = statePositions <= 15;
           <div><dt>State AI bills for</dt><dd class="for tabular">{sup}</dd></div>
           <div><dt>State AI bills against</dt><dd class="against tabular">{opp}</dd></div>
           <div>
-            <dt>Federal lobbying</dt>
-            <dd class="tabular">{fedActive ? fmtMoney(f!.ai_spend) : "None"}<small>{fedActive ? `In quarters it lobbied on AI, all issues; ${plural(f!.ai_reports, "report")} since 2025${f!.ai_spend > 0 ? "" : ". Amounts under $5,000 count as zero"}` : "No federal AI reports"}</small></dd>
+            <dt>Federal reports on AI</dt>
+            <dd class="tabular">{fedActive ? fmtMoney(f!.ai_spend) : "None"}<small>{fedActive ? `Total on ${plural(f!.ai_reports, "report")} since 2025 that mention AI, for every issue on them${f!.ai_spend > 0 ? "" : ". Amounts under $5,000 count as zero"}` : "No federal AI reports"}</small></dd>
           </div>
-          <div><dt>Outside lobbying firms</dt><dd class="tabular">{firmList.length}<small>{firmList.length ? "Named in its federal AI reports" : fedActive ? "None named in its federal AI reports" : "None on record"}</small></dd></div>
+          <div><dt>Outside lobbying firms</dt><dd class="tabular">{firmList.length}<small>{firmList.length ? "Reported lobbying on AI for it" : fedActive ? "None reported lobbying on AI for it" : "None on record"}</small></dd></div>
         </dl>
         <dl class="rec-more">
           {totalFed != null && <div><dt>All federal lobbying, 2025–26</dt><dd><b class="tabular">{fmtMoney(totalFed)}</b> on every issue</dd></div>}
@@ -189,23 +207,23 @@ const statesOpen = statePositions <= 15;
         </div>
       ))}
     </div>
-    {nSides > 0 && lists.length > 0 && <p class="ties-note">These lists cover {nSides === 1 ? "the state AI bill" : nSides === 2 ? "both state AI bills" : `all ${num(nSides)} state AI bills`} {name} registered for or against, so the map's filters do not change them. Each count is out of the bills both organizations took a side on.</p>}
+    {nSides > 0 && lists.length > 0 && <p class="ties-note">These lists cover {nSides === 1 ? "the state AI bill" : nSides === 2 ? "both state AI bills" : `all ${num(nSides)} state AI bills`} {name} took a side on, so the map's filters do not change them. Each count is out of the bills both organizations took a side on.</p>}
   </section>
 
   {rows.length > 0 && (
     <section class="section bills-behind" id="bills">
-      <h2>{hasMap ? "The bills behind the map" : "The bills it registered for or against"}</h2>
+      <h2>{hasMap ? "The bills behind the map" : "The bills it took a side on"}</h2>
       <div class="bt-wrap" data-bills>
         <table class="bt" data-names={JSON.stringify(tableNames)} data-name={name}>
           <caption data-caption>{caption}</caption>
-          <thead><tr><th class="c-ref" scope="col">Bill</th><th class="c-name" scope="col">What it does</th><th class="c-pos" scope="col">Its position</th><th class="c-who" scope="col">Everyone who registered</th><th class="c-out" scope="col">Outcome</th></tr></thead>
+          <thead><tr><th class="c-ref" scope="col">Bill</th><th class="c-name" scope="col">What it does</th><th class="c-pos" scope="col">Its position</th><th class="c-who" scope="col">Everyone on record</th><th class="c-out" scope="col">Outcome</th></tr></thead>
           <tbody>{rows.map((r, i) => (
             <tr class={i >= LIMIT ? "more" : undefined} data-state={r.b.jurisdiction.code} data-topics={r.b.topics.join(" ")}>
               <td class="ref"><a href={url(`/bills/${r.b.id}/`)}>{billRef(r.b)}</a></td>
               <td class="name">{plainName(r.b)}</td>
               <td class={`pos pos-${r.pos}`}><b>{r.pos === "s" ? "For" : "Against"}</b>{r.date && <span>{apDate(r.date)}</span>}</td>
               <td class="who">
-                <span class="ml">Everyone who registered</span>
+                <span class="ml">Everyone on record</span>
                 <span class="bar" role="img" aria-label={`${r.pro} for, ${r.con} against`}>{r.pro > 0 && <i class="f" style={`width:${pct(r.pro, r.pro + r.con)}`}></i>}{r.con > 0 && <i class="a" style={`width:${pct(r.con, r.pro + r.con)}`}></i>}</span>
                 <span class="bar-l tabular"><span>{r.pro} for</span><span>{r.con} against</span></span>
               </td>
@@ -217,7 +235,7 @@ const statesOpen = statePositions <= 15;
           <details class="more-rows" data-more><summary><span class="o">Show all <span data-more-n>{rows.length}</span> bills</span><span class="c">Show fewer</span></summary></details>
         )}
       </div>
-      <p class="note">Counts include every organization on record for or against {rows.length === 1 ? "the bill" : "each bill"}, {name} among them.{rows.length > 1 && " Bills with the most organizations on record come first."}</p>
+      <p class="note">Counts include every organization on record for or against {rows.length === 1 ? "the bill" : "each bill"}, {name} among them.{rows.length > 1 && " Bills with the most organizations on record come first."}{nBroad > 0 && ` ${name} also took a side on ${pl(nBroad, "broader bill")} with a section on AI. ${nBroad === 1 ? "It is" : "They are"} in the state records below and not counted here.`}{nEarly > 0 && ` ${earlyText}`}</p>
     </section>
   )}
 
@@ -225,7 +243,7 @@ const statesOpen = statePositions <= 15;
     states.length > 0 && (
       <section class="section by-state">
         <h2>Every position it filed in the states<span class="count">{plural(statePositions, "position")}</span></h2>
-        <p class="quiet small">Every state record for {name}, sides and otherwise. Only registered support and opposition count as a side on the map; sought changes, neutral, monitored and lobbied on do not.</p>
+        <p class="quiet small">Every state record for {name}, sides and otherwise. Only support and opposition on bills mainly about AI count as a side on the map. Sought changes, neutral, monitored and lobbied on do not, and neither do broader bills with a section on AI.</p>
         {states.map((s) => {
           const n = s.groups.reduce((m, g) => m + g.rows.length, 0);
           return (
@@ -241,12 +259,12 @@ const statesOpen = statePositions <= 15;
                   <ul class="org-bills">{g.rows.map((r) => (
                     <li>
                       <a href={url(`/bills/${r.bill!.id}`)}><span class="id">{r.bill!.identifier}</span> {plainName(r.bill!)}</a>
-                      <span class="sub"><StageBadge stage={r.bill!.stage} bill={r.bill!} /> {r.date && <span class="tabular">Position as of {apDate(r.date)}</span>}</span>
+                      <span class="sub"><StageBadge stage={r.bill!.stage} bill={r.bill!} /> {r.bill!.tier === 2 && <span class="t2">Broad bill with an AI section</span>} {r.date && <span class="tabular">Position as of {apDate(r.date)}</span>}{r.condition && <span>{conditionText(r.condition).replace(/^./, (c) => c.toUpperCase())}</span>}{r.earlier && <span>It {earlierText(r)}</span>}{r.comment && <span>{r.comment}</span>}{r.for_client && <span>Filed for a client, so it is not counted as this firm's own side</span>}</span>
                     </li>
                   ))}</ul>
                 </div>
               ))}
-              <p class="quiet small">Source: <a href={safeUrl(data.states[s.code]?.source_url)}>{data.states[s.code]?.source}</a>.{s.code === "TX" && " Texas records are incomplete at the moment."}</p>
+              <p class="quiet small">Source: <a href={safeUrl(data.states[s.code]?.source_url)}>{data.states[s.code]?.source}</a>.</p>
             </details>
           );
         })}
@@ -256,8 +274,8 @@ const statesOpen = statePositions <= 15;
     <>
       {f && shownQ.length > 1 && f.ai_spend > 0 && (
         <section class="section">
-          <h2>Federal spending by quarter</h2>
-          <p class="quiet small">Reported for all issues, in the quarters this organization lobbied Congress on AI. Empty quarters had no AI lobbying on record.</p>
+          <h2>Its federal AI reports by quarter</h2>
+          <p class="quiet small">Totals on its reports that mention AI, for every issue on those reports. A quarter can be higher than this if another of its reports did not mention AI. Empty quarters had no AI report.</p>
           <svg class="qchart" viewBox={`0 0 ${W} ${H + 26}`} role="img" aria-label={`Quarterly federal lobbying spending, peaking at ${fmtMoney(vals[peak])} in ${shownQ[peak]}`}>
             <line x1="0" x2={W} y1={H} y2={H} class="base" />
             {shownQ.map((q, i) => {
@@ -290,7 +308,7 @@ const statesOpen = statePositions <= 15;
       {nSides > 0 && firmList.length > 0 && (
         <section class="section">
           <h2>Lobbying firms it hired<span class="count">{firmList.length}</span></h2>
-          <p class="quiet small">Outside firms named in its federal AI reports, with how many organizations each lobbied on AI for.</p>
+          <p class="quiet small">Outside firms that reported lobbying on AI for it, with how many organizations each did that for.</p>
           <ul class="firm-cols">{firmList.map(({ raw, firm }) => (
             <li>{firm ? <a href={firmHref(firm)}>{firm.name}</a> : <span>{raw}</span>}{firm && <span class="fc tabular">{plural(firm.clients.length, "AI client")}</span>}</li>
           ))}</ul>
@@ -315,8 +333,8 @@ const statesOpen = statePositions <= 15;
 
   <aside class="why">
     <h2>About these numbers</h2>
-    <p>{data.federal.spend_note} Federal records come from the Senate's Lobbying Disclosure Act database; state records come from each state's own filings, named on this page.</p>
-    <p>A side is a registered position for or against a state bill. Taking the same side as another organization is agreement on the record. It does not show that they worked together. Federal reports name the bills lobbied on but give no position.</p>
+    <p>{data.federal.spend_note}{f?.method === "C" && ` ${name} reports under the tax-code definition of lobbying, whose totals also include state and grassroots lobbying.`} Federal records come from the Senate's Lobbying Disclosure Act database; state records come from each state's own filings, named on this page.</p>
+    <p>A side is a position for or against a state bill mainly about AI, taken from the public record: a lobbyist's filing, a committee sign-in, written testimony or a legislature's own bill analysis. Taking the same side as another organization is agreement on the record. It does not show that they worked together. Federal reports name the bills lobbied on but give no position.</p>
     <p class="links"><a href={url("/lobbying#how")}>Where we found these numbers</a></p>
   </aside>
 </div>
@@ -346,8 +364,8 @@ const statesOpen = statePositions <= 15;
       }
       if (cap) {
         cap.textContent = state !== "all" || topic !== "all"
-          ? `${n} of the ${bills(total)} ${name} registered for or against` + (state !== "all" ? `, in ${names.s[state] ?? state}` : "") + (topic !== "all" ? `, on ${(names.t[topic] ?? topic).toLowerCase()}` : "") + (n > 1 ? ", biggest fights first." : ".")
-          : `${bills(total)} ${name} registered for or against${total > 1 ? ", biggest fights first" : ""}.`;
+          ? `${n} of the ${bills(total)} ${name} took a side on` + (state !== "all" ? `, in ${names.s[state] ?? state}` : "") + (topic !== "all" ? `, on ${(names.t[topic] ?? topic).toLowerCase()}` : "") + (n > 1 ? ", biggest fights first." : ".")
+          : `${bills(total)} ${name} took a side on${total > 1 ? ", biggest fights first" : ""}.`;
       }
       if (more) { more.hidden = n <= LIMIT; if (moreN) moreN.textContent = String(n); }
     };

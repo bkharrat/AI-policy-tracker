@@ -87,12 +87,16 @@ def test_latest_amendment_replaces_earlier_reports():
     assert out["by_bill"] == {} and [e["client"] for e in out["ai_general"]] == ["C2"]
 
 
+TITLES = {"us-119-s-146": "TAKE IT DOWN Act", "us-119-hr-633": "TAKE IT DOWN Act", "us-119-hr-9381": "Chip Security Act",
+          "us-119-s-2938": "Artificial Intelligence Risk Evaluation Act of 2025", "us-119-s-1748": "Kids Online Safety Act"}
+
+
 def _bill(rid, **extra):
     rec = json.loads((ROOT / "schema" / "example-bill.json").read_text())
     rec.pop("_note")
     _, congress, kind, num = rid.split("-")
     rec.update(id=rid, jurisdiction={"code": "US", "name": "Congress", "level": "federal"}, session="119th Congress",
-               identifier=f"{kind.upper()} {num}", **extra)
+               identifier=f"{kind.upper()} {num}", **{"title": TITLES.get(rid, rec["title"]), **extra})
     rec["dates"] = {**rec["dates"], "introduced": "2025-01-15"}  # before every fixture filing's quarter
     return rec
 
@@ -282,3 +286,225 @@ def test_a_report_is_not_attached_to_a_bill_introduced_after_its_quarter():
                "c": {"period": "2025 Q2", "posted": "2025-07-18T09:00:00-04:00", "bills": ["us-119-s-2296"]}}  # numbered July 15, named in the Q2 report
     out = lb.drop_later_bills(filings, {"us-119-hr-10515": "2026-09-21", "us-119-hr-1": "2025-05-20", "us-119-s-2296": "2025-07-15"})
     assert out["a"]["bills"] == ["us-119-hr-1"] and out["b"]["bills"] == ["us-119-hr-10515"] and out["c"]["bills"] == ["us-119-s-2296"]
+
+
+# --- Titles beside bill numbers. Every text below is copied from a filing on lda.gov, unless a comment says otherwise.
+
+def _titles(**names):
+    """Titles as load_titles() builds them; keys are written hr_3434 or s_1213, values are the title or (title, tier)."""
+    fixes = lb.load_corrections()
+    out = lb.Titles()
+    for k, t in names.items():
+        rid, (title, tier) = "us-119-" + k.replace("_", "-"), t if isinstance(t, tuple) else (t, 1)
+        out[rid] = lb.BillTitle(title, tier, fixes["other_names"].get(rid, ()), fixes["wrong_names"].get(rid, ()))
+    return out
+
+
+OURS = _titles(
+    hr_3434="Protecting AI and Cloud Competition in Defense Act of 2025", hr_7576="AI Workforce Training Act",
+    hr_5584="LIFT AI Act", hr_3775="AI Training Extension Act of 2025", s_2714=("CHAT Act", 2), s_3339="AI Workforce PREPARE Act",
+    hr_6879="RESTRICT Act", s_3680="Eliminating Bias in Algorithmic Systems Act of 2026", hr_6371="No Robot Bosses Act",
+    s_3410="A bill to establish Federal agency technology and artificial intelligence talent teams to improve competitive service hiring practices, and for other purposes.",
+    s_2381="PROACTIV Artificial Intelligence Data Act of 2025", hr_4142="No Adversarial AI Act")
+
+
+@pytest.mark.parametrize("text,rid", [
+    ("H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026\nS. 2296 - The National Defense Authorization Act", "hr-3434"),
+    ("Monitor H.R. 7576 Farm, Food, and National Security Act of 2026 (Farm Bill) and Senate Agricultural Act of 2026", "hr-7576"),
+    ("supported the forestry title provisions in the Farm Bill (H.R. 7576); H.R. 4669 the FEMA Reform Act", "hr-7576"),
+    ("H.R. 5584 - Medicaid Third Party Liability Act - Rep. Burgess, Michael", "hr-5584"),
+    ("H.R. 3775 - Fair Prescription Drug Prices for Americans Act - Rep. Van Drew, Jefferson", "hr-3775"),
+    ("Potential legislation similar to H.R. 5077/S. 2714, the Creating Resources for Every American To Experiment with Artificial Intelligence (CREATE AI) Act", "s-2714"),
+    ("H.R. 6621/S. 3339 - Workforce of the Future Act of 2025", "s-3339"),
+    ("Freedom for Agriculture Repair and Maintenance Act (FARM Act); H.R.6879, Farm Freedom to Repair Act; FY 2026", "hr-6879"),
+    ("S. 3680 - Paid Family and Medical Leave (PFML) Tax Credit Extension and Enhancement Act", "s-3680"),
+    ("Gene Therapy\nHR 6371 - budget neutrality bill\nS. 1546/H.R. 3152 The Patent Eligibility Restoration Act", "hr-6371"),
+    ("that legacy is at risk. REUNITING FAMILIES ACT (S. 3410 / H.R. 6565): Letter to Congress", "s-3410"),
+    ("S.2381/H.R.1944, the 10 Percent Credit Card Interest Rate Cap Act - all provisions", "s-2381"),
+])
+def test_a_number_beside_another_bills_title_is_not_our_bill(text, rid):
+    assert f"us-119-{rid}" not in lb.bill_refs(text, 2026, OURS)
+
+
+def test_dropped_numbers_are_kept_for_a_person_to_check():
+    refs, titled, dropped = lb.named_bills("H.R. 5584 - Medicaid Third Party Liability Act; H.R. 4142 - No Adversarial AI Act", 2026, OURS)
+    assert refs == titled == ["us-119-hr-4142"] and dropped[0][0] == "us-119-hr-5584" and "Medicaid Third Party" in dropped[0][1]
+
+
+@pytest.mark.parametrize("text,title", [
+    ("H.R. 9999, Nurture Originals, Foster Art, and Keep Entertainment Safe Act of 2025", "NO FAKES Act of 2025"),
+    ("H.R. 9999 - GUARD Financial Data Act; HR 8413 - SECURE Data Act", "Guidelines for Use, Access, and Responsible Disclosure of Financial Data Act"),
+    ("H.R. 9999, FSGG Appropriations Act", "Financial Services and General Government Appropriations Act, 2027"),
+    ("the Tax on Wall Street Speculation Act\nOPPOSE- CLARITY Act (H.R. 9999)", "Digital Asset Market Clarity Act"),
+    ("H.R. 9999 - Promoting US Standards and Countering Foreign Adversary Influence on Standards Act", "Promoting United States Leadership in Standards Act of 2025"),
+    ("H.R. 9999 FRONTEIR Act.", "FRONTIER Act"), ("H.R. 9999 - Chips Security Act;", "Chip Security Act"),
+    ("Supporting modernization of the Medicare program and H.R. 9999.", "Health Tech Investment Act"),  # no title: nothing contradicts it
+    ("H.R. 9999, S. 3374 SAFE Chips Act of 2025", "GAIN AI Act of 2025"),  # the title belongs to the second number
+    ("Safeguarding American Innovation Act (H.R. 9999)", "To prohibit the Secretary of Defense from entering into software source code contracts"),
+])
+def test_a_bills_title_is_recognized_in_the_ways_reports_write_it(text, title):
+    assert "us-119-hr-9999" in lb.bill_refs(text, 2026, _titles(hr_9999=(title, 2)))
+
+
+def test_other_names_and_broad_bills_keep_their_numbers():
+    names = _titles(hr_2347=("Bipartisan American Affordability and Jobs Act of 2026", 2), hr_1=("An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.", 2),
+                    hr_3838=("Streamlining Procurement for Effective Execution and Delivery and National Defense Authorization Act for Fiscal Year 2026", 2))
+    text = "H.R. 2347 - Survivor Justice Tax Prevention Act\nH.R. 1 - Working Families Tax Cut\nH.R. 3838 - Speed Things Up Act"
+    assert lb.bill_refs(text, 2026, names) == ["us-119-hr-2347", "us-119-hr-1", "us-119-hr-3838"]
+
+
+@pytest.mark.parametrize("text,want", [
+    ("118th Congress: S. 1213: the Training America's Workforce Act. 119th Congress: S. 1300", ["s-1300"]),
+    ("supported 118th Congress S. 1213", []),
+    ("the Recycling Infrastructure and Accessibility Act of 2023 (S.1189, H.R.6159) and the Steward Act (S. 1194)", ["s-1194"]),
+    ("BOLD Infrastructure for Alzheimer's Reauthorization Act (S. 3775/ H.R. 7218 - P.L. 118-142); S. 5", ["s-5"]),
+    ("H.R. 5885 - GAIN AI Act; CHIPS and Science Act (Public Law 117-167)", ["hr-5885"]),  # a law named further on is another matter
+])
+def test_an_earlier_congress_named_before_the_number(text, want):
+    assert lb.bill_refs(text, 2026) == [f"us-119-{w}" for w in want]
+
+
+def _filing(texts, income=None, expenses=None, flag=None, client="ACME INC", registrant="FIRM LLC", **extra):
+    return {"filing_uuid": "u", "filing_type": "Q3", "filing_year": 2026, "filing_period": "third_quarter", "dt_posted": "2026-10-20T10:00:00-04:00",
+            "income": income, "expenses": expenses, "registrant": {"id": 1, "name": registrant}, "client": {"id": 2, "name": client, "client_self_select": flag},
+            "lobbying_activities": [{"description": t} for t in texts], **extra}
+
+
+def test_a_number_alone_does_not_make_a_report_about_ai(tmp_path, monkeypatch):
+    monkeypatch.setattr(lb, "BILLS", tmp_path)
+    _write_bills(tmp_path, ["us-119-hr-4640"], title="Stop AI Price Gouging and Wage Fixing Act of 2025", tier=1)
+    titles, terms = lb.load_titles(tmp_path), load_terms()
+
+    def orgs(text):
+        rec = lb.parse_filing(_filing([text], income="10000.00"), set(titles), terms, titles)
+        out = lb.build_output({"filings": {"u": rec} if rec else {}, "backfilled": {}})
+        return out["orgs"], out["by_bill"]
+    assert orgs("Basel III and liquidity rules; H.R. 4640") == ({}, {})  # no title, nothing about AI
+    found, by_bill = orgs("H.R. 4640, Stop AI Price Gouging and Wage Fixing Act")
+    assert found["ACME"]["ai_reports"] == 1 and "us-119-hr-4640" in by_bill
+    found, by_bill = orgs("Artificial intelligence policy; H.R. 4640")
+    assert found["ACME"]["bills"] == [{"id": "us-119-hr-4640", "reports": 1}]
+
+
+def test_only_firms_whose_own_report_is_about_ai_are_listed(tmp_path, monkeypatch):
+    monkeypatch.setattr(lb, "BILLS", tmp_path)
+    _write_bills(tmp_path, ["us-119-hr-1"], title="An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.", tier=2)
+
+    def rec(firm, n, bills=(), ai=(), client="AMAZON.COM"):
+        return {**_rec("Q3", "2026-10-20T10:00:00-04:00", bills=bills, ai=ai), "registrant": firm, "registrant_id": n, "client": client, "self": False}
+    out = lb.build_output({"backfilled": {}, "filings": {
+        "tax": rec("CAPITOL TAX PARTNERS, LLP", 1, bills=["us-119-hr-1"]), "ai": rec("MINDSET ADVOCACY, LLC", 2, ai=["AI policy"], bills=["us-119-hr-1"]),
+        "own": rec("AMAZON.COM", 3, ai=["AI policy"])}})  # its own expenses typed into the income box
+    assert out["orgs"]["AMAZON"]["firms"] == ["MINDSET ADVOCACY, LLC"]
+
+
+def test_in_house_is_decided_by_the_amount_given():
+    assert lb.is_self(_filing([], expenses="90000.00", flag=False))  # Shanda Asset Management, flagged as a firm's client
+    assert not lb.is_self(_filing([], income="40000.00", flag=True))  # Loper Consulting for the American Medical Association
+    assert lb.is_self(_filing([], flag=True)) and not lb.is_self(_filing([], flag=False)) and not lb.is_self(_filing([]))
+    assert lb.is_self(_filing([], flag=False, expenses_method="A"))  # under $5,000: no amount, but a method for expenses
+
+
+def test_expense_method_is_kept_for_in_house_reports():
+    own = _filing(["AI policy"], expenses="16480000.00", flag=True, client="CHAMBER", registrant="CHAMBER", expenses_method="C")
+    assert lb.parse_filing(own, set(), load_terms())["method"] == "C" and lb.total_row(own)[1][-1] == "C"
+    assert "method" not in lb.parse_filing(_filing(["AI policy"], income="10000.00"), set(), load_terms())
+    filings = {"a": {**_rec("Q3", "2026-10-20T10:00:00-04:00", ai=["AI policy"]), "client": "CHAMBER", "registrant": "CHAMBER", "self": True, "method": "C"}}
+    assert lb.build_output({"filings": filings, "backfilled": {}})["orgs"]["CHAMBER"]["method"] == "C"
+    old_row, new_row = [0, "", 5000.0, 1, "CHAMBER", "2026 Q2"], [0, "", 5000.0, 1, "CHAMBER", "2026 Q4", "A"]  # rows saved before and after
+    out = lb.build_output({"filings": filings, "backfilled": {}, "totals": {"1|2|2026 Q2": old_row, "1|2|2026 Q4": new_row}})
+    assert out["orgs"]["CHAMBER"]["method"] == "A" and out["orgs"]["CHAMBER"]["total_by_year"] == {"2026": 10000}
+
+
+def test_a_bills_own_title_and_year_win_over_a_mention_of_the_last_congress():
+    titles = _titles(hr_3514=("Improving Seniors’ Timely Access to Care Act of 2025", 2), s_1816=("Improving Seniors’ Timely Access to Care Act of 2025", 2))
+    text = ("(SUSTAIN) 340B Act draft legislation from 118th Congress - all provisions. "
+            "H.R. 3514 & S. 1816 - Improving Seniors' Timely Access to Care Act of 2025 H.R.1 - One Big Beautiful Bill Act")
+    assert lb.bill_refs(text, 2025, titles) == ["us-119-hr-3514", "us-119-s-1816", "us-119-hr-1"]
+
+
+def test_other_names_of_a_bill_stand_beside_its_number():
+    titles = _titles(hr_3633=("Digital Asset Market Clarity Act", 2), hr_2347=("Survivor Justice Tax Prevention Act", 2))
+    text = "Cryptocurrency Regulatory Structures Clarity Act -- HR 3633 Securing Innovation in Financial Regulations Act -- HR 3690"
+    assert "us-119-hr-3633" in lb.bill_refs(text, 2025, titles)
+    assert lb.bill_refs("H.R. 2347, Survivor Justice Tax Act", 2025, titles) == ["us-119-hr-2347"]
+
+
+@pytest.mark.parametrize("text, want", [
+    # the year belongs to the next item, not to our bill
+    ("H.R. 2794 / S. 1367 - NO FAKES Act S. XXXX - Generative AI Copyright Disclosure Act of 2024", ["hr-2794", "s-1367"]),
+    ("the Protecting AI and Cloud Competition in Defense Act of 2025 (H.R. 3434 / S. 1775), the Multi-Cloud Innovation and "
+     "Advancement Act of 2023 (S. 2871)", ["hr-3434", "s-1775"]),
+    ("(\"AI OVERWATCH Act\") (H.R. 6875 - 119th Congress) App Store Freedom Act (H.R. 3209 - 118th Congress)", ["hr-6875"]),
+    ("AI Whistleblower Protection Act(S.1792H.R.3460), TEST AI Act(S. 1633)", ["s-1792", "hr-3460", "s-1633"]),
+    ("S. 2750SANDBOX Act - AI regulation", ["s-2750"]),
+    # and here it is the title of every number in the parentheses
+    ("Affordable Connectivity Program Extension Act of 2024 (H.R.6929/H.Res. 1119/S. 3565)", []),
+    ("Links to Expand Tailored and Effective (COMPLETE) Care Act (S. 1378/ H.R. 5819)", ["hr-5819"]),
+    ('"HR 1 Lower Energy Costs Act (Scalise)', []),
+    # made up for the rule: no filing has these yet
+    ("H.R. 6875, H.R. 2474 (118th Congress)", []),
+    ("S. 2750; H.R. 2474 (118th Congress)", ["s-2750"]),
+    ("S. 2750, Artificial Intelligence Act (AI SANDBOX Act of 2023)", []),
+    ("S. 2750 and the Kids Online Safety Act", ["s-2750"]),
+    ("S. 2750 SANDBOX Act, amending the Export Control Reform Act of 2018", ["s-2750"]),
+    ("HR 6875AI OVERWATCH Act", ["hr-6875"]),
+])
+def test_which_title_and_year_go_with_a_number(text, want):
+    titles = _titles(hr_1=("To provide for reconciliation pursuant to title II of H. Con. Res. 14.", 2), s_3565=("SUCCESS for BEAD Act", 2),
+                     s_1378=("TAME Extreme Weather and Wildfires Act", 2), hr_2794="NO FAKES Act of 2025", s_1367="NO FAKES Act of 2025",
+                     hr_3434="Protecting AI and Cloud Competition in Defense Act of 2025", s_1775="Protecting AI and Cloud Competition in Defense Act of 2025",
+                     hr_6875="AI OVERWATCH Act", s_1792="AI Whistleblower Protection Act", hr_3460="AI Whistleblower Protection Act", s_2750="SANDBOX Act")
+    assert lb.bill_refs(text, 2026, titles) == [f"us-119-{w}" for w in want]
+
+
+def test_ai_and_data_centers_as_two_issues_or_a_tracked_bills_title(tmp_path):
+    _write_bills(tmp_path, ["us-119-s-4214"], title="Artificial Intelligence Data Center Moratorium Act", tier=2)
+    _write_bills(tmp_path, ["us-119-hr-6529"], title="Protecting Families from AI Data Center Energy Costs Act", tier=0)  # reviewed: out of scope
+    terms, ours = load_terms(), lb.load_titles(tmp_path).data_centers
+    for text in ("-Privacy\n-Online advertising and platform transparency\n-Artificial Intelligence\n-Data Centers", "-Artificial Intelligence -Data Centers",
+                 "-- Lobbied against the Artificial Intelligence Data Center Moratorium Act (S.4214 and H.R. 9442)"):
+        assert lb.ai_snippet(text, terms, ours), text
+    for text in ("Permitting for AI data centers", "Power for artificial intelligence\ndata centers", "HR 6529 Protecting Families from AI Data Center Energy Costs Act"):
+        assert lb.ai_snippet(text, terms, ours) is None, text
+
+
+def test_corrections_file_and_how_it_is_applied():
+    fixes = lb.load_corrections()
+    assert fixes["filings"] and all(len(u) == 36 for u in fixes["filings"])
+    filings = {"x": {**_rec("Q3", "", bills=["us-119-hr-1", "us-119-hr-3434"], ai=["According to AI COPIOLIT AND GOOGLE", "AI policy"]), "self": False}}
+    why = {"reason": "r", "quote": "According to AI COPIOLIT"}
+    small = {"filings": {"x": {"drop_bills": {"us-119-hr-3434": why}, "not_ai": [why]}, "gone": {"drop_bills": {}}}, "self": {"9|1": {"self": True, **why}}}
+    out = lb.apply_corrections(filings, small)["x"]
+    assert out["bills"] == ["us-119-hr-1"] and out["ai"] == ["AI policy"] and out["self"] is True
+    assert filings["x"]["bills"] == ["us-119-hr-1", "us-119-hr-3434"]  # the stored report is left as it was read
+    assert lb.correct_totals({"9|1|2026 Q3": [0, "", 5.0, 0, "C1", "2026 Q3"], "9|2|2026 Q3": [0, "", 5.0, 0, "C2", "2026 Q3"]}, small) == {
+        "9|1|2026 Q3": [0, "", 5.0, 1, "C1", "2026 Q3"], "9|2|2026 Q3": [0, "", 5.0, 0, "C2", "2026 Q3"]}
+
+
+def test_a_correction_without_a_quote_is_refused(tmp_path, monkeypatch):
+    bad = {"other_names": {}, "wrong_names": {}, "self": {}, "filings": {"u": {"drop_bills": {"us-119-hr-1": {"reason": "typed wrong"}}}}}
+    (tmp_path / "c.json").write_text(json.dumps(bad))
+    monkeypatch.setattr(lb, "CORRECTIONS_FILE", tmp_path / "c.json")
+    with pytest.raises(ValueError, match="needs a reason and a quote"):
+        lb.load_corrections()
+
+
+def test_rebuild_keeps_the_retrieval_date_and_can_leave_bill_records_alone(env):
+    env()
+    out = _load(env.dir / "lobbying.json")
+    out["retrieved_at"] = "2026-12-01T00:00:00Z"
+    (env.dir / "lobbying.json").write_text(json.dumps(out))
+    stale = _load(env.dir / "bills" / "us-119-s-146.json")
+    stale["lobbying"] = []
+    (env.dir / "bills" / "us-119-s-146.json").write_text(json.dumps(stale))
+    env("--rebuild", "--no-attach")
+    assert _load(env.dir / "lobbying.json") == out and _load(env.dir / "bills" / "us-119-s-146.json")["lobbying"] == []
+
+
+def test_catch_up_searches_numbers_joined_by_a_slash(env):
+    """The LDA text search reads "3514/S.1816" as one word, so "S.1816" alone does not find it."""
+    env()
+    _write_bills(env.dir / "bills", ["us-119-s-1816", "us-119-hr-3514"], title="Improving Seniors' Timely Access to Care Act of 2025")
+    queries = [q["filing_specific_lobbying_issues"] for q, _ in env().calls if "filing_specific_lobbying_issues" in q]
+    assert len(queries) == 4 and all('"3514/S.1816"' in q and '"1816/H.R. 3514"' in q for q in queries)

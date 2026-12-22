@@ -19,13 +19,28 @@ Each analysis ends with lists of organizations under headings that vary by house
 "REGISTERED SUPPORT / OPPOSITION:" then "Support", "Opposition" or "Oppose", "Oppose Unless Amended",
 "Support if Amended" (Assembly); "SUPPORT:" / "OPPOSITION:" (Senate committees); "SUPPORT: (Verified 9/9/2025)"
 (Senate floor); "Support: <first name>" or "Support: name; name" (some Senate committees). Assembly floor and
-Appropriations analyses have no lists, and a "Concerns" list has no position. For each bill the newest analysis
-whose lists name at least one organization is used, newest by ANALYSIS_DATE then TRANS_UPDATE then ANALYSIS_ID.
-Support is "support", Opposition "oppose", and "Support if amended" or "Oppose unless amended" "amend". Markers
-such as "(sponsor)", "(co-source)" or "(UNREG)" are dropped from names, and a sponsor marker always means "support".
-Organizations named in earlier analyses but not in that one are not kept.
-Each row is dated by its analysis's ANALYSIS_DATE. Individual analyses have no public address of their own, so
-source_url is the bill's analysis page on leginfo.
+Appropriations analyses have no lists, and a "Concerns" list has no position. For each bill the newest lists are
+used, newest by the day they were checked (see Dates), then ANALYSIS_DATE, TRANS_UPDATE and ANALYSIS_ID. If they say
+"None received", or the analysis says the registered positions no longer apply (AB 2653, whose text was replaced),
+the bill has no rows: an older list is not brought back. Support is "support", Opposition "oppose", and "Support if
+amended" or "Oppose unless amended" "amend". Markers such as "(sponsor)", "(co-source)" or "(UNREG)" are dropped
+from names, and a sponsor marker always means "support". Organizations named in earlier analyses but not in that one
+are not kept, and officeholders listed by name ("Attorney General ...") are people, so they are left out.
+
+Senate floor analyses put everyone who is opposed in one OPPOSITION list, while Assembly committees (and some Senate
+ones, with inline markers) list "Oppose unless amended" apart. A row taken from an undivided list therefore carries
+`condition`: {"text": "unless amended", "as_of": date} when the last analysis that made the distinction, in its lists
+or in its text (TEXT_CONDITIONS), put the organization there ("if amended" when that was "Support if amended", unless
+the amendment was then made: CONDITIONS_MET). Where the used analysis itself says so in its text, the row is "amend";
+those few, and organizations named only in the text, are listed in FROM_TEXT with a quote
+that must still be in the document. An "amend" row has `earlier` when a previous analysis that makes the distinction
+had the organization under plain Support or Opposition.
+
+Dates. ANALYSIS_DATE is no guide to when a position was taken: the Senate republishes a floor analysis months later
+(SB 53's of 2026-07-21 has the list of September 2025). A row's date is the day the list was checked, printed as
+"(Verified 9/9/2025)", or ANALYSIS_DATE where nothing is printed, in the oldest of the consecutive analyses that
+have exactly the same list. Individual analyses have no public address of their own, so source_url is the bill's
+analysis page on leginfo.
 
 Spending. Cal-Access (https://www.sos.ca.gov/campaign-lobbying/cal-access-resources/raw-data-campaign-finance-
 and-lobbying-activity) exports its database nightly as https://campaignfinance.cdn.sos.ca.gov/dbwebexport.zip
@@ -35,11 +50,12 @@ and CalAccess/DATA/SMRY_CD.TSV (summary lines: FILING_ID, AMEND_ID, LINE_ITEM, F
 compressed). Tab-delimited, UTF-8, CRLF, header row; dates like "4/16/2025 12:00:00 AM". A Form 635 (lobbyist
 employer or lobbying coalition, quarterly) codes its "Summary of Payments This Period" as F635 lines A
 (in-house employee lobbyists), B (lobbying firms), C (activity expenses), D (other payments to influence),
-ABCD (grand total) and E (PUC activities), per the Cal-Access CAL format 2.01. The filed ABCD line is zero or
-differs from A+B+C+D on about 2% of 2025-26 reports, so the total here adds A to D. Each report counts once, at
-its latest amendment; where an employer filed more than one report for a quarter (by THRU_DATE), the one filed
-last counts. Totals are kept only for organizations in by_bill whose name matches a filer's exactly after
-normalizing case, punctuation, "&" and a trailing "; The".
+ABCD (grand total) and E (PUC activities), per the Cal-Access CAL format 2.01. The filed ABCD line is used, being
+the filer's own total: where it differs from A+B+C+D the lines often repeat an amount (Public Risk Innovation's
+2026 Q3 report has line D inside line B). Some filers leave it at zero, and then A to D are added. Each report counts
+once, at its latest amendment; where an employer filed more than one report for a quarter (by THRU_DATE), the one
+filed filed last counts. Totals are kept only for organizations in by_bill whose name matches a filer's exactly after
+normalizing case, punctuation, "&" and names turned around ("; The", "WEST HOLLYWOOD, CITY OF").
 
 Output: data/state_lobbying/ca.json in the shape set by docs/state-lobbying-module-spec.md.
 Usage: python -m tracker.lobbying_ca [--bills DIR] [--out FILE] [--no-spending]
@@ -87,6 +103,7 @@ SMRY_MEMBER = "CalAccess/DATA/SMRY_CD.TSV"
 CVR_COLUMNS = ("FILING_ID", "AMEND_ID", "FORM_TYPE", "FILER_ID", "FILER_NAML", "RPT_DATE", "FROM_DATE", "THRU_DATE")
 SMRY_COLUMNS = ("FILING_ID", "AMEND_ID", "LINE_ITEM", "FORM_TYPE", "AMOUNT_A")
 PAYMENT_LINES = ("A", "B", "C", "D")
+TOTAL_LINE = "ABCD"  # the filer's own total of those lines
 SPENDING_YEARS = (2025, 2026)
 SPENDING_PERIOD = "2025-2026"
 
@@ -94,7 +111,7 @@ SOURCE = ("California Legislature, registered support and opposition in committe
           f"(BILL_ANALYSIS_TBL, {PUBINFO})")
 SPENDING_SOURCE = f"California Secretary of State, Cal-Access Form 635 reports ({CALACCESS})"
 NOTE = ("Positions are the registered support and opposition lists in each bill's newest committee or floor "
-        "analysis that has them, dated by that analysis")
+        "analysis that has them, dated by the day the Legislature's staff first checked that list")
 SPENDING_NOTE = (", and spending is each organization's reported Form 635 lobbying payments for all issues, never "
                  "a figure for one bill")
 USER_AGENT = "ai-policy-tracker"
@@ -341,7 +358,14 @@ _AFTER = re.compile(r"""^(?:-+\s*end\s*-+|\*{3,}|(?:analysis\s+)?prepared\s+by\b
     |no\s+vote\s+recorded|source\s*:|sponsor\s*:
     |amendments?\s*:|note\s*:|this\s+bill\b|existing\s+law\b|digest\b|purpose\s+of)""", re.I | re.X)
 _LABEL = re.compile(r"^[A-Z][A-Z0-9 .,&'/()-]{2,}:(?:\s|$)")  # "ASSEMBLY FLOOR: 50-17, 9/8/25", "AYES:", "SUBJECT:"
+# Section titles on a line of their own, in capitals so that an organization called "Purpose" is not one of them.
+_TITLE = re.compile(r"^(?:PURPOSE|HISTORY|BACKGROUND|COMMENTS?|DISCUSSION|ANALYSIS|DIGEST|DESCRIPTION|VOTES?|SUMMARY)$")
 _VERIFIED = re.compile(r"^\(\s*(?:verified\s*)?[\d/\s]+\)\s*", re.I)
+_VERIFIED_DATE = re.compile(r"\(\s*(?:verified\s*)?(\d{1,2})/(\d{1,2})/(\d{4}|\d\d)\s*\)", re.I)
+# "registered support and opposition are no longer applicable": the lists that follow are for a text that is gone.
+# "Their opposition arguments ... may no longer apply" (AB 1331) is about arguments, and leaves the list standing.
+_VOID = re.compile(r"\b(?:support\s+(?:and|or|/)\s*opposition|positions?|letters?)(?:\s+on\s+file)?\s+"
+                   r"(?:is|are|do|does)\s+(?:therefore\s+)?no\s+longer\s+(?:applicable|apply|valid|relevant)\b", re.I)
 _NONE = re.compile(r"""^(?:none
     |none\s+(?:received?|submitted|on\s+file|known|registered|at\s+this\s+time)(?:\s+at\s+this\s+time)?
     |no\s+(?:registered\s+)?(?:support|opposition|position)s?(?:\s+(?:received|on\s+file))?
@@ -365,7 +389,99 @@ _GLUED = re.compile(r"""^(?P<item>.*[)\].a-z])
 _DROPPED_NOTE = re.compile(r"^\s*(?:unreg(?:istered)?\.?|(?:to\s+|on\s+)?(?:a\s+)?(?:prior|previous)\s+version\b.*"
                            r"|verified\b.*)\s*$", re.I)
 POSITION = {"support": "support", "opposition": "oppose", "oppose": "oppose", "opposed": "oppose", "neutral": "neutral"}
-MAX_WORDS = 18  # longer items are prose, which ends a list
+MAX_WORDS = 18  # longer items are prose, which ends a list, unless they are written like a name
+# A name has only capitalized words and these: "Child Abuse Prevention Center and its Affiliates Safe Kids California,
+# Prevent Child Abuse California and the California Family Resource Association" (SB 1276) is one entry of 19 words.
+_NAME_LINKS = {"and", "its", "of", "the", "for", "in", "a", "an", "at", "on", "to", "by", "with", "de", "la", "del",
+               "y"}
+# Names filed under their first letter: "San Diego; County of", "West Hollywood, City of", "Children's Partnership,
+# the".
+_LEAD_WORDS = r"(?:the|(?:city|county|town|city\s+and\s+county)\s+of)"
+_INVERTED = re.compile(rf"^(?P<name>[^;]*?[^;,\s])\s*[;,]\s*(?P<lead>{_LEAD_WORDS})$", re.I)
+_LEAD = re.compile(rf"^{_LEAD_WORDS}$", re.I)
+_OPEN_BRACKET = re.compile(r"\s*\([^()]*$")  # "Asian Pacific Islander American Public Affairs Association ("
+
+# Officeholders listed by name. The office alone ("Riverside County District Attorney") is an institution and stays.
+_OFFICE = (r"(?:(?:lieutenant\s+)?governor|attorney\s+general|(?:city|county|district)\s+attorney"
+           r"|(?:state\s+)?(?:treasurer|controller)|insurance\s+commissioner|secretary\s+of\s+state|senator"
+           r"|assembly\s?(?:member|woman|man)|superintendent\s+of\s+public\s+instruction|mayor|sheriff"
+           r"|council\s?(?:member|woman|man)|supervisor)")
+_WHO = r"[A-Z][\w.\u2019'-]*(?:\s+[A-Z][\w.\u2019'-]*){1,3}"
+_OFFICEHOLDER = re.compile(rf"^(?:(?:[A-Z][\w.]*\s+)*(?i:{_OFFICE}),?\s+(?P<after>{_WHO})"
+                           rf"|(?P<before>{_WHO}),\s+(?:[A-Z][\w.]*\s+)*(?i:{_OFFICE})(?:\s+of\s+.*)?)$")
+
+# Entries the analyses misprint, as printed: the organizations meant. Each was read in the document named.
+MISPRINTS = {
+    # Senate floor analyses of AB 512 (391892 and 392860) run two entries together and list Local Health Plans of
+    # California again on the next line; the Senate Health analysis of 2025-07-07 has them on two lines.
+    "California Chamber of Commerce Local Health Plans of California": ["California Chamber of Commerce"],
+    # SB 253's Senate floor analysis (392768): the Assembly's three name the bill's one opponent "Kohn Law Group".
+    "Kohn Law Office of California": ["Kohn Law Group of California"],
+    # AB 1331 (392309 to 405735): the last word is missing; the bill's four earlier analyses print it.
+    "California Association of Sheet Metal & Air Conditioning Contractors National":
+        ["California Association of Sheet Metal & Air Conditioning Contractors National Association"],
+    # SB 1276 (406440): "and its Affiliates" followed by the affiliates' names, one of which has its own entry.
+    "Child Abuse Prevention Center and its Affiliates Safe Kids California, Prevent Child Abuse California and the "
+    "California Family Resource Association": ["Child Abuse Prevention Center and its Affiliates"],
+}
+_MISSPELLED = {"Assoc": "Association", "Assocation": "Association", "Associaiton": "Association",
+               "Califonia": "California",
+               "Sillicon": "Silicon", "Techology": "Technology"}
+
+# What an analysis says in its text and not in its lists, by BILL_ID. `quote` is copied from the analysis whose
+# ANALYSIS_ID is `read`, and an entry counts only while the used analysis still contains it, so a republished copy
+# keeps it and a rewritten one drops it (with a warning).
+FROM_TEXT = {
+    "202520260AB1988": [{  # its list says "None on file"
+        "organization": "California Broadband & Video Association", "position": "amend", "read": "396282",
+        "quote": "California Broadband & Video Association (CalBroadband) opposes this bill unless amended"}],
+    "202520260AB2487": [{  # not in its Opposition list
+        "organization": "California Federation of Teachers", "position": "amend", "read": "395020",
+        "quote": "California Federation of Teachers (CFT) also expressed concerns, opposing AB 2487 unless amended."}],
+    "202520260SB1217": [{  # the bill's sponsor, named in the header and not in the Support list
+        "organization": "California Survivor Coalition", "position": "support", "read": "396373",
+        "quote": "Source: California Survivor Coalition"}],
+    # Listed under an undivided OPPOSITION heading; the text gives the condition.
+    "202520260AB723": [{
+        "organization": "California Association of Realtors", "position": "amend", "read": "392885",
+        "quote": "The California Association of Realtors opposed this bill unless amended"}],
+    "202520260AB1979": [{
+        "organization": "Scripps Health", "position": "amend", "read": "405000",
+        "quote": "Scripps Health writes in an oppose-unless-amended position"}],
+    "202520260AB682": [{  # the Assembly's analysis of 2025-09-10: "have taken an oppose unless amended position"
+        "organization": name, "position": "amend", "read": "392882",
+        "quote": "Oppose unless amended. The California Association of Health Plans (CAHP) and the Association of "
+                 "California Life and Health Insurance Companies (ACLHIC) write"}
+        for name in ("California Association of Health Plans",
+                     "Association of California Life and Health Insurance Companies")],
+    "202520260SB468": [{
+        "organization": "California Hospital Association", "position": "amend", "read": "384050",
+        "quote": "The California Hospital Association writes in an oppose-unless-amended position"}],
+}
+
+
+# Conditions an analysis gives only in its text, by BILL_ID: one that lists those organizations under a plain heading.
+# Read like the lists it separates: the condition stands as of that analysis.
+TEXT_CONDITIONS = {
+    "202520260SB1119": [{
+        "organization": "American Innovators Network", "condition": "unless amended", "read": "403468",
+        "quote": "American Innovators Network, which represents startups and developers, has an oppose-unless-amended "
+                 "position."}],
+    "202520260SB1142": [{
+        "organization": "Motion Picture Association", "condition": "unless amended", "read": "394775",
+        "quote": "The Motion Picture Association writes in an oppose-unless-amended position."}],
+}
+# Supporters who had asked for an amendment that was then made, so their condition is not shown.
+CONDITIONS_MET = {
+    # Asked for legislative appointments to the commission (401958). The author agreed there, and the text of
+    # 2026-07-02 has them; the floor analysis then lists Encode in support.
+    "202520260SB813": ("Encode",),
+    # "support if amended", for a local agency employer on the advisory panel (400252, 2026-06-16). The text of
+    # 2026-06-18 adds a member "representing a city, county, special district, or local educational agency", and the
+    # analysis of 2026-06-26 lists all four in support.
+    "202520260AB2545": ("California State Association of Counties", "Urban Counties of California",
+                        "League of California Cities", "Association of California School Administrators"),
+}
 
 
 def _squash(s: str) -> str:
@@ -380,6 +496,12 @@ def heading(line: str):
     word = m["word"].lower()
     position = None if word.startswith("concern") else "amend" if m["cond"] else POSITION[word]
     return position, _VERIFIED.sub("", m["rest"].strip())
+
+
+def upright(name: str) -> str:
+    """"County of San Diego" for "San Diego; County of"; any other name as it is."""
+    m = _INVERTED.match(name)
+    return f"{m['lead'][:1].upper()}{m['lead'][1:]} {m['name']}" if m else name
 
 
 def clean_item(item: str):
@@ -400,7 +522,7 @@ def clean_item(item: str):
         elif not _DROPPED_NOTE.match(text):
             return m.group(0)
         return ""
-    item = _PAREN.sub(note, item).strip(" ;,:")
+    item = _OPEN_BRACKET.sub("", _PAREN.sub(note, item)).strip(" ;,:")
     m = _TRAILING.search(item)
     if m:
         sponsor, amend = sponsor or bool(m["sponsor"]), amend or bool(m["amend"])
@@ -410,16 +532,50 @@ def clean_item(item: str):
         item = item[:-1].rstrip()
     if not item or _NONE.match(item) or _INDIVIDUALS.match(item):
         return None
+    item = upright(item)
+    item = re.sub(r"\b(?:" + "|".join(_MISSPELLED) + r")\b", lambda w: _MISSPELLED[w[0]], item)
     return item, sponsor, amend
 
 
-def parse_positions(lines: list[str]) -> list[tuple[str, str]]:
-    """(organization, position) for each entry of the support and opposition lists, in document order, each
-    organization once (its first entry). An empty list means the document has no lists, or only empty ones."""
+def entries(line: str) -> list[str]:
+    """A list line's entries, split at semicolons. "Brea; City of" is one entry whose name is turned around."""
+    pieces = []
+    for piece in line.split(";"):
+        if pieces and _LEAD.match(piece.strip()):
+            pieces[-1] = f"{pieces[-1].strip()}; {piece.strip()}"
+        else:
+            pieces.append(piece)
+    return pieces
+
+
+def _is_prose(piece: str) -> bool:
+    words = re.findall(r"[^\W\d_][\w\u2019'.-]*", piece)
+    if len(piece.split()) <= MAX_WORDS:
+        return False
+    return (len(piece.split()) > 2 * MAX_WORDS or piece.rstrip()[-1:] in ".:?!\u201d\""
+            or any(w[0].islower() and w not in _NAME_LINKS for w in words))
+
+
+def is_officeholder(name: str) -> bool:
+    """True for a person named with an elected office: "Attorney General Rob Bonta", "David Chiu, San Francisco City
+    Attorney"."""
+    m = _OFFICEHOLDER.match(name)
+    return bool(m) and not _ORG_WORDS.search(m["after"] or m["before"] or "")
+
+
+def parse_lists(lines: list[str]) -> dict:
+    """What a document's support and opposition lists hold:
+    rows      [organization, position, condition] per entry, in document order, each organization once (its first
+              entry); condition is "unless amended", "if amended" or None
+    read      True if the document has the lists and they could be read, even if they say "None received" or count
+              only individuals; False if it has no lists, or a heading with nothing under it
+    verified  the date printed beside the headings, "2025-09-09", or None
+    void      True if the document says the registered positions no longer apply"""
     lines = [_squash(x) for x in lines]
     banners = [i for i, x in enumerate(lines) if _BANNER.match(x)]
     start = banners[-1] + 1 if banners else 0  # with a banner, a heading before it is prose
-    found, seen, position = [], set(), False  # position False: not inside a list
+    found, seen, position, condition, verified = [], set(), False, None, None  # position False: not inside a list
+    sections = []  # entries read under each Support or Opposition heading, "None received" and "2 individuals" included
     expanded = []
     for line in lines[start:]:
         m = _GLUED.match(line)
@@ -429,28 +585,70 @@ def parse_positions(lines: list[str]) -> list[tuple[str, str]]:
             continue
         head = heading(line)
         if head:
+            m = _HEADING.match(line)
+            condition = f"{m['cond'].lower()} amended" if m["cond"] else None
+            for d in _VERIFIED_DATE.finditer(line[:60]):
+                verified = max(verified or "", _iso(d) or "") or None
             position, line = head
+            if position is not None:
+                sections.append(0)
             if not line:
                 continue
-        elif _BANNER.match(line) or _AFTER.match(line) or _LABEL.match(line) or line.endswith(":"):
+        elif (_BANNER.match(line) or _AFTER.match(line) or _LABEL.match(line) or _TITLE.match(line)
+              or line.endswith(":")):
             position = False
             continue
         if position is False:
             continue
-        pieces = line.split(";") if ";" in line else [line]
-        if any(len(p.split()) > MAX_WORDS for p in pieces):
+        pieces = entries(line)
+        if any(_is_prose(p) for p in pieces):
+            position = False
+            continue
+        if position is not None:
+            sections[-1] += 1
+        if _NONE.match(line):  # nothing under this heading: what follows is the next part of the document
             position = False
             continue
         for piece in pieces:
             entry = clean_item(piece)
             if position is None or entry is None:
                 continue
-            name, sponsor, amend = entry
-            key = name.casefold()
-            if key not in seen:
-                seen.add(key)
-                found.append((name, "support" if sponsor else "amend" if amend else position))
-    return found
+            printed, sponsor, amend = entry
+            mark = _condition(piece) if amend else condition
+            for name in MISPRINTS.get(printed, [printed]):
+                key = name.casefold()
+                if key not in seen and not is_officeholder(name):
+                    seen.add(key)
+                    found.append([name, "support" if sponsor else "amend" if amend else position,
+                                  None if sponsor else mark])
+    return {"rows": found, "read": bool(found) or bool(sections) and all(sections), "verified": verified,
+            "void": any(_VOID.search(x) for x in lines)}
+
+
+def _condition(piece: str) -> str:
+    return "if amended" if re.search(r"\bif\s+amended\b", piece, re.I) else "unless amended"
+
+
+def _iso(m) -> str | None:
+    year = int(m[3]) + (2000 if len(m[3]) == 2 else 0)
+    try:
+        return date(year, int(m[1]), int(m[2])).isoformat()
+    except ValueError:
+        return None
+
+
+def parse_positions(lines: list[str]) -> list[tuple[str, str]]:
+    """(organization, position) for each entry of the lists. Empty if there are none, or they name nobody."""
+    return [(name, position) for name, position, _ in parse_lists(lines)["rows"]]
+
+
+def said_in_text(bill_id: str, lines: list[str]) -> dict[str, list[list[str]]]:
+    """What the curated entries of a bill say of this document, where it has their quote: "said", [organization,
+    position] from FROM_TEXT, and "conditions", [organization, condition] from TEXT_CONDITIONS."""
+    text = " ".join(" ".join(lines).split()) if bill_id in FROM_TEXT or bill_id in TEXT_CONDITIONS else ""
+    return {"said": [[e["organization"], e["position"]] for e in FROM_TEXT.get(bill_id, ()) if e["quote"] in text],
+            "conditions": [[e["organization"], e["condition"]] for e in TEXT_CONDITIONS.get(bill_id, ())
+                           if e["quote"] in text]}
 
 
 # ---------------------------------------------------------------- bills and analyses
@@ -540,12 +738,27 @@ def _cache_path() -> Path | None:
     return Path(p) if p else None
 
 
+# Part of every cache key, so results of older reading rules are not used. Raise the number when they change; an
+# edit to the curated tables changes it by itself.
+_READER = f"r3-{zlib.crc32(repr((FROM_TEXT, TEXT_CONDITIONS, MISPRINTS, _MISSPELLED)).encode()):08x}"
+
+
 def _load_cache() -> dict:
     p = _cache_path()
     try:
-        return json.loads(p.read_text()) if p and p.exists() else {}
+        cache = json.loads(p.read_text()) if p and p.exists() else {}
     except ValueError:
         return {}
+    return {k: v for k, v in cache.items() if k.startswith(_READER + "|")}
+
+
+def _save_cache(cache: dict) -> None:
+    p = _cache_path()
+    if p:
+        p.parent.mkdir(parents=True, exist_ok=True)
+        tmp = p.with_name(p.name + ".tmp")
+        tmp.write_text(json.dumps(cache, ensure_ascii=False))
+        tmp.replace(p)
 
 
 _ORG_WORDS = re.compile(r"\b(?:guild|association|voters|institute|coalition|council|union|alliance|society|foundation|"
@@ -586,10 +799,47 @@ def tidy_names(rows: list[dict]) -> list[dict]:
     return kept
 
 
+# Analyses that never have lists: passed over when looking back through a bill's earlier lists.
+_LISTLESS = re.compile(r"assembly\s+floor|appropriations", re.I)
+
+
+# Names one bill's analyses use for the same organization, in _match_key's form.
+_SAME_NAME = {"encode ai": "encode",
+              "american telemedicine association ata action": "american telemedicine association"}
+
+
+def _match_key(name: str) -> str:
+    """The form organizations are matched in between two analyses of one bill, which differ in brackets and legal
+    endings: "Technet" and "TechNet", "Civil Justice Association of California (CJAC)" and the same without."""
+    s = norm_name(re.sub(r"\([^()]*\)", " ", name)).removeprefix("the ")
+    s = re.sub(r"(?: (?:inc|llc|corporation|afl cio))+$", "", s) or norm_name(name)
+    return _SAME_NAME.get(s, s)
+
+
+def _day(row: dict, parsed: dict) -> str:
+    """When this analysis's list was checked: the date printed beside it, or the analysis's own date. A printed
+    date after the analysis is a misprint."""
+    made, checked = row["ANALYSIS_DATE"][:10], parsed["verified"]
+    return checked if checked and checked <= made else made
+
+
+def _content(parsed: dict) -> set[tuple[str, str]]:
+    """The list's content, for telling whether another analysis has the same one."""
+    return {(_match_key(name), position) for name, position, _ in parsed["rows"]}
+
+
+def _separates(row: dict, parsed: dict) -> bool:
+    """True if this analysis lists "Oppose unless amended" apart from plain opposition: Assembly committees always
+    do when they have any, Senate committees sometimes, Senate floor analyses never."""
+    return row["HOUSE"] == "A" or any(condition for _, _, condition in parsed["rows"])
+
+
 def pick_positions(rows: list[dict], bills: dict, read_doc, cache: dict | None = None) -> tuple[dict, dict]:
-    """by_bill from analysis rows: a bill's rows come only from its newest analysis that has support or
-    opposition lists (analyses are tried newest first, and the first with a non-empty list is used). An
-    organization an earlier analysis named and the newest list dropped is therefore not shown. read_doc(row)
+    """by_bill from analysis rows: a bill's rows come only from its newest support and opposition lists, newest by
+    the day they were checked (a floor analysis republished in 2026 with a list of September 9, 2025 gives way to the
+    committee analysis of September 10). If those lists name nobody, or the analysis says they no longer apply, the
+    bill has none. Earlier analyses are read for since when the same list has stood (the rows' date), and for what
+    those that list "Oppose unless amended" apart say of each organization (condition and earlier). read_doc(row)
     returns the document's bytes; cache maps analysis id and update time to already parsed lists."""
     cache = {} if cache is None else cache
     per_bill: dict[str, list[dict]] = {}
@@ -599,31 +849,65 @@ def pick_positions(rows: list[dict], bills: dict, read_doc, cache: dict | None =
             per_bill.setdefault(bills[key], []).append(row)
     by_bill, stats = {}, {"analyses": sum(map(len, per_bill.values())), "read": 0, "unreadable": 0, "cached": 0,
                           "bills_with_analyses": len(per_bill)}
+    seen: dict[str, dict | None] = {}  # this run's results, so an analysis is read (and counted) once
+
+    def lists(row: dict) -> dict | None:
+        """parse_lists and said_in_text for one analysis, or None if the document can't be read."""
+        ck = f"{_READER}|{row['ANALYSIS_ID']}|{row.get('TRANS_UPDATE') or ''}"
+        if ck in seen:
+            return seen[ck]
+        if ck in cache:
+            stats["cached"] += 1
+        else:
+            stats["read"] += 1
+            try:
+                lines = document_lines(read_doc(row))
+            except ValueError as e:
+                stats["unreadable"] += 1
+                print(f"California lobbying: skipped {row['SOURCE_DOC']} ({row['BILL_ID']}): {e}", file=sys.stderr)
+                seen[ck] = None
+                return None
+            cache[ck] = {**parse_lists(lines), **said_in_text(row["BILL_ID"], lines)}
+        seen[ck] = cache[ck]
+        return seen[ck]
+
     for rid in sorted(per_bill):
-        merged: dict[str, dict] = {}
-        url = None
-        for row in sorted(per_bill[rid], key=_newest_first, reverse=True):
-            ck = f"{row['ANALYSIS_ID']}|{row.get('TRANS_UPDATE') or ''}"
-            if ck in cache:
-                found = [tuple(x) for x in cache[ck]]
-                stats["cached"] += 1
-            else:
-                stats["read"] += 1
-                try:
-                    found = parse_positions(document_lines(read_doc(row)))
-                except ValueError as e:
-                    stats["unreadable"] += 1
-                    print(f"California lobbying: skipped {row['SOURCE_DOC']} ({row['BILL_ID']}): {e}", file=sys.stderr)
-                    continue
-                cache[ck] = [list(x) for x in found]
-            if not found:
+        ordered = sorted(per_bill[rid], key=_newest_first, reverse=True)
+        used, parsed = None, {}
+        for row in ordered:
+            if used and row["ANALYSIS_DATE"][:10] <= _day(used, parsed):
+                break  # no list left can be newer than the one held
+            found = lists(row)
+            if found and (found["read"] or found["void"]) and (not used or _day(row, found) > _day(used, parsed)):
+                used, parsed = row, found
+        if not used or parsed["void"] or not (parsed["rows"] or parsed["said"]):
+            continue
+        older = [r for r in ordered if r is not used and not _LISTLESS.search(r["COMMITTEE_NAME"] or "")]
+        since, same = _day(used, parsed), _content(parsed)
+        for r in older:
+            earlier = lists(r)
+            if not earlier or not earlier["read"]:
                 continue
-            url = ANALYSIS_PAGE.format(bill_id=row["BILL_ID"])
-            for org, pos in found:
-                merged.setdefault(org.casefold(), {"organization": org, "position": pos,
-                                                   "date": row["ANALYSIS_DATE"][:10], "lobbyist": None,
-                                                   "source_url": url})
-            break
+            if earlier["void"] or _content(earlier) != same:
+                break
+            since = min(since, _day(r, earlier))
+        url = ANALYSIS_PAGE.format(bill_id=used["BILL_ID"])
+        merged = {name.casefold(): {"organization": name, "position": position, "date": since, "lobbyist": None,
+                                    "source_url": url} for name, position, _ in parsed["rows"]}
+        for name, position in parsed["said"]:
+            if name.casefold() in merged:
+                merged[name.casefold()]["position"] = position
+            else:
+                merged[name.casefold()] = {"organization": name, "position": position, "date": _day(used, parsed),
+                                           "lobbyist": None, "source_url": url}
+        if len(parsed["said"]) < len(FROM_TEXT.get(used["BILL_ID"], ())):
+            print(f"California lobbying: a FROM_TEXT quote for {used['BILL_ID']} is not in its newest analysis "
+                  f"({used['ANALYSIS_ID']}) and was not used; read that analysis again", file=sys.stderr)
+        readable = [(r, x) for r in older if (x := lists(r)) and x["read"] and not x["void"]]
+        if not _separates(used, parsed):
+            met = {_match_key(n) for n in CONDITIONS_MET.get(used["BILL_ID"], ())}
+            _add_conditions([r for r in merged.values() if _match_key(r["organization"]) not in met], readable)
+        _add_earlier(list(merged.values()), [(r, x) for r, x in readable if _separates(r, x)])
         rows_out = tidy_names(list(merged.values()))
         if rows_out:
             by_bill[rid] = sorted(rows_out, key=lambda x: (x["organization"].casefold(), x["organization"]))
@@ -633,6 +917,36 @@ def pick_positions(rows: list[dict], bills: dict, read_doc, cache: dict | None =
         raise SourceError(f"no support or opposition list found in {stats['read']} analyses; their layout may "
                           f"have changed")
     return by_bill, stats
+
+
+def _add_conditions(rows: list[dict], older: list[tuple[dict, dict]]) -> None:
+    """Give each row from an undivided list the condition it had in the last analysis that lists those apart or gives
+    its condition in the text (older holds the bill's earlier analyses, newest first). An organization that analysis
+    has under plain Support or Opposition gets none, and neither does one that now supports the bill and opposed it
+    "unless amended" before: its condition was met."""
+    said = {}
+    for row, parsed in older:
+        listed = [(name, condition) for name, _, condition in parsed["rows"]] if _separates(row, parsed) else []
+        for name, condition in [*parsed["conditions"], *listed]:  # the text explains the list, so it goes first
+            said.setdefault(_match_key(name), (condition, _day(row, parsed)))
+    for r in rows:
+        condition, day = said.get(_match_key(r["organization"]), (None, None))
+        if condition and (r["position"] == "oppose" or r["position"] == "support" and condition == "if amended"):
+            # An opponent last listed apart as "support if amended" had been a conditional supporter: say so in full.
+            text = "had supported it if amended" if r["position"] == "oppose" and condition == "if amended" else condition
+            r["condition"] = {"text": text, "as_of": day}
+
+
+def _add_earlier(rows: list[dict], dividing: list[tuple[dict, dict]]) -> None:
+    """Give each "amend" row the side it was last on before, as an analysis that lists conditions apart had it."""
+    side = {}
+    for row, parsed in dividing:
+        for name, position, _ in parsed["rows"]:
+            if position in ("support", "oppose"):
+                side.setdefault(_match_key(name), {"position": position, "until": _day(row, parsed)})
+    for r in rows:
+        if r["position"] == "amend" and _match_key(r["organization"]) in side:
+            r["earlier"] = side[_match_key(r["organization"])]
 
 
 def newest_daily(fetcher: Fetcher):
@@ -681,12 +995,18 @@ def collect_positions(bills: dict, fetcher: Fetcher) -> tuple[dict, dict]:
             origin[row["ANALYSIS_ID"]] = z
             rows.append(row)
     rows = list({r["ANALYSIS_ID"]: r for r in rows}.values())  # sources cover different sessions; just in case
-    cache = _load_cache()
-    result = pick_positions(rows, bills, lambda row: origin[row["ANALYSIS_ID"]].read(row["SOURCE_DOC"]), cache)
-    if _cache_path():
-        _cache_path().parent.mkdir(parents=True, exist_ok=True)
-        _cache_path().write_text(json.dumps(cache))
-    return result
+    cache, reads = _load_cache(), 0
+
+    def read_doc(row: dict) -> bytes:
+        nonlocal reads
+        reads += 1
+        if reads % 50 == 0:  # the first run reads several hundred; one that is stopped carries on the next night
+            _save_cache(cache)
+        return origin[row["ANALYSIS_ID"]].read(row["SOURCE_DOC"])
+    try:
+        return pick_positions(rows, bills, read_doc, cache)
+    finally:
+        _save_cache(cache)
 
 
 # ---------------------------------------------------------------- spending (Cal-Access Form 635)
@@ -752,17 +1072,20 @@ def one_per_quarter(reports: dict[str, dict]) -> dict[str, dict]:
 
 
 def read_payments(lines, reports: dict[str, dict]) -> dict[str, float]:
-    """{filing id: lines A+B+C+D} from SMRY_CD lines (header first), for the given reports' amendments."""
+    """{filing id: payments} from SMRY_CD lines (header first), for the given reports' amendments: the filed total,
+    or lines A+B+C+D where that is zero or missing."""
     lines = iter(lines)
     col = _columns(next(lines, b""), SMRY_COLUMNS, "SMRY_CD")
     width = max(col.values()) + 1
     wanted = {(fid, str(r["amend"])) for fid, r in reports.items()}
     totals: dict[str, float] = {}
+    filed: dict[str, float] = {}
     for line in lines:
         if b"\tF635\t" not in line:
             continue
         f = line.split(b"\t")
-        if len(f) < width or f[col["FORM_TYPE"]] != b"F635" or f[col["LINE_ITEM"]].decode() not in PAYMENT_LINES:
+        if len(f) < width or f[col["FORM_TYPE"]] != b"F635" or f[col["LINE_ITEM"]].decode() not in (
+                *PAYMENT_LINES, TOTAL_LINE):
             continue
         f = [x.decode("utf-8", errors="replace") for x in f]
         key = (f[col["FILING_ID"]].strip(), f[col["AMEND_ID"]].strip())
@@ -772,8 +1095,9 @@ def read_payments(lines, reports: dict[str, dict]) -> dict[str, float]:
             amount = float(f[col["AMOUNT_A"]] or 0)
         except ValueError:
             raise SourceError(f"SMRY_CD amount {f[col['AMOUNT_A']]!r} is not a number") from None
-        totals[key[0]] = totals.get(key[0], 0.0) + amount
-    return totals
+        into = filed if f[col["LINE_ITEM"]] == TOTAL_LINE else totals
+        into[key[0]] = into.get(key[0], 0.0) + amount
+    return {fid: filed.get(fid) or totals.get(fid, 0.0) for fid in {**totals, **filed}}
 
 
 def norm_name(name: str) -> str:
@@ -793,7 +1117,7 @@ def employer_totals(reports: dict[str, dict], payments: dict[str, float]) -> dic
         latest_name[r["filer"]] = r["name"]
     totals: dict[str, float] = {}
     for fid, r in reports.items():
-        key = norm_name(latest_name[r["filer"]])
+        key = norm_name(upright(latest_name[r["filer"]]))
         if key:
             totals[key] = totals.get(key, 0.0) + payments.get(fid, 0.0)
     return totals
@@ -811,9 +1135,10 @@ def last_quarter(reports: dict[str, dict]) -> tuple[int, int] | None:
 def spending_basis(quarter) -> str:
     months = {1: "March", 2: "June", 3: "September", 4: "December"}
     through = f"{months[quarter[1]]} {quarter[0]}" if quarter else "the latest quarter filed"
-    return ("Form 635 Summary of Payments, lines A-D (payments to in-house employee lobbyists, payments to lobbying "
-            f"firms, activity expenses, other payments to influence), added over quarterly reports for January 2025 "
-            f"through {through}, latest amendment of each; all issues")
+    return ("Form 635 Summary of Payments, the filed total of lines A-D (payments to in-house employee lobbyists, "
+            "payments to lobbying firms, activity expenses, other payments to influence) or the lines added up where "
+            f"that total was left at zero, over quarterly reports for January 2025 through {through}, latest "
+            "amendment of each; all issues")
 
 
 def match_spending(by_bill: dict, totals: dict[str, float], basis: str) -> dict[str, dict]:

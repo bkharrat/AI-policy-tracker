@@ -2,31 +2,30 @@
  "state": "CT",
  "source": "Connecticut General Assembly, written testimony submitted for committee public hearings",
  "source_url": "https://www.cga.ct.gov/aspx/CGADisplayTestimonies/CGADisplayTestimony.aspx?bill=SB-00002&doc_year=2025",
- "retrieved_at": "2026-12-21T18:44:42Z",
+ "retrieved_at": "2026-12-22T03:01:37Z",
  "kinds": [
-  "positions",
-  "bills"
+  "positions"
  ],
- "note": "Each row is written testimony filed for a committee public hearing on the bill, with the stance the submitter picked (supports, opposes, or general comments as neutral); 'lobbied' means the organization filed testimony but picked no stance. The organization is the affiliation the submitter typed, so some rows are members or staff writing for themselves; anonymous filings and legislators are left out.",
+ "note": "Each row is written testimony filed for a committee public hearing on the bill, with the stance the submitter picked: supports, opposes, or general comments (shown as neutral). Where the letter itself takes another position, such as opposed unless amended, the letter's is shown. Legislators and people who wrote only for themselves are left out.",
  "by_bill": {
   "ct-2025-hb-06846": [
    {
     "organization": "ACLU-CT",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-07",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gaedata/TMY/2025HB-06846-R000207-Zaccagnino,%20Jess,%20Policy%20Counsel-ACLU-CT--TMY.PDF"
    },
    {
     "organization": "CBIA",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-07",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gaedata/TMY/2025HB-06846-R000207-Amarone,%20Paul,%20Public%20Policy%20Associate-CBIA--TMY.PDF"
    },
    {
-    "organization": "Center for Democracy - Tech.",
-    "position": "lobbied",
+    "organization": "Center for Democracy & Technology",
+    "position": "neutral",
     "date": "2025-02-07",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gaedata/TMY/2025HB-06846-R000207-Branum,%20Becca-Center%20for%20Democracy%20-%20Tech.--TMY.PDF"
@@ -53,13 +52,6 @@
     "source_url": "https://www.cga.ct.gov/2025/gaedata/TMY/2025HB-06846-R000207-Lucy,%20Anna,%20External%20Affairs%20VP-NECTA-Opposes-TMY.PDF"
    },
    {
-    "organization": "Northeast-TechNet",
-    "position": "lobbied",
-    "date": "2025-02-07",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gaedata/TMY/2025HB-06846-R000207-Gilrein,%20Christopher,%20Executive%20Director-Northeast-TechNet--TMY.PDF"
-   },
-   {
     "organization": "Office of Secretary of the State",
     "position": "support",
     "date": "2025-02-07",
@@ -75,10 +67,17 @@
    },
    {
     "organization": "SEEC",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-07",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gaedata/TMY/2025HB-06846-R000207-Kief,%20Shannon,%20Legal%20Program%20Manager-SEEC--TMY.PDF"
+   },
+   {
+    "organization": "TechNet",
+    "position": "neutral",
+    "date": "2025-02-07",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gaedata/TMY/2025HB-06846-R000207-Gilrein,%20Christopher,%20Executive%20Director-Northeast-TechNet--TMY.PDF"
    }
   ],
   "ct-2025-hb-06947": [
@@ -98,7 +97,7 @@
    },
    {
     "organization": "CT Realtors",
-    "position": "lobbied",
+    "position": "oppose",
     "date": "2025-02-18",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/hsgdata/TMY/2025HB-06947-R000218-Heckman,%20Jim,%20General%20Counsel-CT%20Realtors--TMY.PDF"
@@ -111,13 +110,6 @@
     "source_url": "https://www.cga.ct.gov/2025/hsgdata/TMY/2025HB-06947-R040218-Sabin,%20Eli,%20Legislative%20Coordinator-CT%20Voices%20for%20Children-Supports-TMY.PDF"
    },
    {
-    "organization": "Grtr Enfield Landlord Assoc.",
-    "position": "oppose",
-    "date": "2025-02-18",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/hsgdata/TMY/2025HB-06947-R000218-Januszewski,%20Paul%20J-Grtr%20Enfield%20Landlord%20Assoc.-Opposes-TMY.PDF"
-   },
-   {
     "organization": "HBRA of CT",
     "position": "oppose",
     "date": "2025-02-18",
@@ -125,14 +117,7 @@
     "source_url": "https://www.cga.ct.gov/2025/hsgdata/TMY/2025HB-06947-R000218-Perras,%20Jim,%20CEO-HBRA%20of%20CT-Opposes-TMY.PDF"
    },
    {
-    "organization": "Healthy Living Care co",
-    "position": "support",
-    "date": "2025-02-18",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/hsgdata/TMY/2025HB-06947-R000218-Hicks,%20Constance,%20Ms-Healthy%20Living%20Care%20co-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Partnership for Strong Comm",
+    "organization": "Partnership for Strong Communities",
     "position": "support",
     "date": "2025-02-18",
     "lobbyist": null,
@@ -151,13 +136,6 @@
     "date": "2025-02-18",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/hsgdata/TMY/2025HB-06947-R000218-Nugent,%20Monika,%20Public%20Policy%20Associate-The%20Alliance-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Two Paths Investment Partners",
-    "position": "oppose",
-    "date": "2025-02-18",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/hsgdata/TMY/2025HB-06947-R000218-Sosnow,%20Peter,%20Principal-Two%20Paths%20Investment%20Partners-Opposes-TMY.PDF"
    }
   ],
   "ct-2025-hb-07209": [
@@ -198,7 +176,7 @@
    },
    {
     "organization": "HBRA of CT",
-    "position": "oppose",
+    "position": "amend",
     "date": "2025-03-17",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/juddata/TMY/2025HB-07209-R000317-Perras,%20Jim,%20CEO-HBRA%20of%20CT-Opposes-TMY.PDF"
@@ -211,38 +189,38 @@
     "source_url": "https://www.cga.ct.gov/2025/juddata/TMY/2025HB-07209-R000317-Tong,%20William,%20Attorney%20General-Office%20of%20the%20Attorney%20General-Supports-TMY.PDF"
    },
    {
+    "organization": "Partnership for Strong Communities",
+    "position": "neutral",
+    "date": "2025-03-17",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/juddata/TMY/2025HB-07209-R000317-Peltier,%20Amy,%20Coalition%20and%20Advocacy%20Director-The%20Partnership%20-PSC---TMY.PDF"
+   },
+   {
     "organization": "PESP",
     "position": "support",
     "date": "2025-03-17",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/juddata/TMY/2025HB-07209-R000317-Noble,%20Chris,%20Policy%20Director-PESP-Supports-TMY.PDF"
-   },
-   {
-    "organization": "The Partnership -PSC-",
-    "position": "lobbied",
-    "date": "2025-03-17",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/juddata/TMY/2025HB-07209-R000317-Peltier,%20Amy,%20Coalition%20and%20Advocacy%20Director-The%20Partnership%20-PSC---TMY.PDF"
    }
   ],
   "ct-2025-sb-00002": [
    {
     "organization": "AARP CT",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Erlingheuser,%20John,%20Senior%20Director%20of%20Advocacy-AARP%20CT--TMY.PDF"
    },
    {
     "organization": "Accenture",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Toomey,%20Carol,%20Managing%20Director-Accenture--TMY.PDF"
    },
    {
     "organization": "ACLU-CT",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-McGuire,%20David,%20Executive%20Director-ACLU-CT--TMY.PDF"
@@ -256,14 +234,14 @@
    },
    {
     "organization": "AFSCME Council 4",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Leavy,%20Zak,%20Legislative%20Associate%20Director-AFSCME%20Council%204--TMY.PDF"
    },
    {
     "organization": "AFT",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Murray,%20Bradford,%20Deputy%20Director-AFT--TMY.PDF"
@@ -277,7 +255,7 @@
    },
    {
     "organization": "APCIA",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Baldwin,%20Kristina,%20Vice%20President-APCIA--TMY.PDF"
@@ -291,24 +269,31 @@
    },
    {
     "organization": "Business Software Alliance",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Pensyl,%20Megan,%20Policy%20Director-Business%20Software%20Alliance--TMY.PDF"
    },
    {
     "organization": "CBIA",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Davis,%20Christopher,%20Vice%20President,%20Public%20Policy-CBIA--TMY.PDF"
    },
    {
     "organization": "CCFOI",
-    "position": "lobbied",
+    "position": "amend",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Deroches,%20David,%20Member%20of%20the%20Board-CCFOI--TMY.PDF"
+   },
+   {
+    "organization": "Center for Democracy & Technology",
+    "position": "amend",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Scherer,%20Matthew,%20Senior%20Counsel-Workers%20Rights-Ctr%20for%20Democracy--TMY.PDF"
    },
    {
     "organization": "Chamber of Progress",
@@ -326,17 +311,31 @@
    },
    {
     "organization": "Connecticut AFL-CIO",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Hawthorne,%20Ed,%20President-Connecticut%20AFL-CIO--TMY.PDF"
    },
    {
     "organization": "Connecticut Bankers Association",
-    "position": "oppose",
+    "position": "amend",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Mongellow,%20Thomas,%20President%20-%20CEO-Connecticut%20Bankers%20Association-Opposes-TMY.PDF"
+   },
+   {
+    "organization": "Connecticut Children's",
+    "position": "oppose",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Anonymous,%20Anonymous-Connecticut%20Children%20s-Opposes-TMY.PDF"
+   },
+   {
+    "organization": "Connecticut Hospital Association",
+    "position": "oppose",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Anonymous,%20Anonymous-Connecticut%20Hospital%20Association-Opposes-TMY.PDF"
    },
    {
     "organization": "Connecticut Voices for Children",
@@ -347,49 +346,49 @@
    },
    {
     "organization": "Consumer Reports",
-    "position": "lobbied",
+    "position": "amend",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Gedye,%20Grace,%20Policy%20Analyst-Consumer%20Reports--TMY.PDF"
    },
    {
     "organization": "CRVCC",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Olander,%20Jessica,%20President-CRVCC--TMY.PDF"
    },
    {
     "organization": "CT Association of Health Plans",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Halpin,%20Susan,%20Executive%20Director-CT%20Association%20of%20Health%20Plans--TMY.PDF"
    },
    {
     "organization": "CT Conf of Ind Colleges",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Widness,%20Jennifer,%20President-CT%20Conf%20of%20Ind%20Colleges--TMY.PDF"
    },
    {
     "organization": "CT Department of Labor",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Bartolomeo,%20Dante,%20Commissioner-CT%20Department%20of%20Labor--TMY.PDF"
    },
    {
     "organization": "CT REALTORS",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Heckman,%20Jim,%20General%20Counsel-CT%20REALTORS--TMY.PDF"
    },
    {
     "organization": "Ct Retail Network",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Phelan,%20Tim,%20President-Ct%20Retail%20Network--TMY.PDF"
@@ -410,20 +409,20 @@
    },
    {
     "organization": "DAS",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Gilman,%20Michelle,%20Commissioner-DAS--TMY.PDF"
    },
    {
     "organization": "DECD",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-OKeefe,%20Daniel,%20Commissioner-DECD--TMY.PDF"
    },
    {
-    "organization": "Easie -soEasie.com-",
+    "organization": "Easie (soEasie.com)",
     "position": "support",
     "date": "2025-02-26",
     "lobbyist": null,
@@ -438,35 +437,35 @@
    },
    {
     "organization": "FOI Commission",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Murphy,%20Colleen,%20Executive%20Director-FOI%20Commission--TMY.PDF"
    },
    {
     "organization": "Future of Privacy Forum",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Rice,%20Tatiana,%20Director%20of%20AI%20Legislation-Future%20of%20Privacy%20Forum--TMY.PDF"
    },
    {
     "organization": "Hartford HealthCare",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Orlando,%20Dr.%20Rocco,%20Senior%20Advisor-Hartford%20HealthCare--TMY.PDF"
    },
    {
     "organization": "Insurance Association of CT",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-George,%20Eric,%20President-Insurance%20Association%20of%20CT--TMY.PDF"
    },
    {
     "organization": "LeadingAge Connecticut",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Morelli,%20Mag,%20President-LeadingAge%20Connecticut--TMY.PDF"
@@ -480,28 +479,28 @@
    },
    {
     "organization": "NAACP CT State Conference",
-    "position": "lobbied",
+    "position": "amend",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Betts,%20Corrie,%20NAACP%20of%20Connecticut-NAACP%20CT%20State%20Conference--TMY.PDF"
    },
    {
     "organization": "NAMIC",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Nicolopolous,%20Chris,%20Senior%20Regional%20Vice%20President-NAMIC--TMY.PDF"
    },
    {
     "organization": "NECTA",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Lucey,%20Anna,%20External%20Affairs%20VP-NECTA--TMY.PDF"
    },
    {
     "organization": "Office of Chief Public Defender",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-DelBarba,%20John,%20Assistant%20Legal%20Counsel-Office%20of%20Chief%20Public%20Defender--TMY.PDF"
@@ -515,7 +514,7 @@
    },
    {
     "organization": "Office of Workforce Strategy",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Vallieres,%20Kelli-Marie,%20Chief%20Workforce%20Officer-Office%20of%20Workforce%20Strategy--TMY.PDF"
@@ -549,13 +548,6 @@
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Keenan,%20Dan,%20VP%20Government%20Relations-Trinity%20Health%20Of%20New%20England-Opposes-TMY.PDF"
    },
    {
-    "organization": "Univ. New Haven - CT AI Alliance",
-    "position": "support",
-    "date": "2025-02-26",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Behzadan,%20Vahid-Univ.%20New%20Haven%20-%20CT%20AI%20Alliance-Supports-TMY.PDF"
-   },
-   {
     "organization": "VRSim Inc.",
     "position": "support",
     "date": "2025-02-26",
@@ -563,39 +555,32 @@
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Wallace,%20Matthew,%20CEO%20-%20President-VRSim%20Inc.-Supports-TMY.PDF"
    },
    {
-    "organization": "VRSim-Inc.",
-    "position": "support",
-    "date": "2025-02-26",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Zboray,%20David,%20Operations%20Manager-VRSim-Inc.-Supports-TMY.PDF"
-   },
-   {
     "organization": "WestCOG",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Pickering,%20Francis,%20Executive%20Director-WestCOG--TMY.PDF"
    },
    {
     "organization": "Workday",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Laufer,%20Monica,%20Senior%20Policy%20Manager-Workday--TMY.PDF"
    },
    {
-    "organization": "Workers Rights-Ctr for Democracy",
-    "position": "lobbied",
-    "date": "2025-02-26",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Scherer,%20Matthew,%20Senior%20Counsel-Workers%20Rights-Ctr%20for%20Democracy--TMY.PDF"
-   },
-   {
     "organization": "Yale New Haven Health",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-Blake,%20Jacqueline-Yale%20New%20Haven%20Health--TMY.PDF"
+   },
+   {
+    "organization": "Yale University",
+    "position": "neutral",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-00002-R000226-University,%20Yale--TMY.PDF"
    },
    {
     "organization": "Yankee Institute",
@@ -608,31 +593,52 @@
   "ct-2025-sb-01249": [
    {
     "organization": "AFSCME Council 4",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-14",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Leavy,%20Zak,%20Lobbyist-AFSCME%20Council%204--TMY.PDF"
    },
    {
     "organization": "AFT Connecticut",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-14",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Garrity,%20Bill,%20Vice%20Pres%20for%20Public%20Employees-AFT%20Connecticut--TMY.PDF"
    },
    {
+    "organization": "CBIA",
+    "position": "support",
+    "date": "2025-02-14",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Davis,%20Christopher,%20Vice%20President-Public%20Policy-CBIA-Supports-TMY.PDF"
+   },
+   {
     "organization": "CCIC",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-14",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Widness,%20Jennifer,%20President-CCIC--TMY.PDF"
    },
    {
+    "organization": "Chamber of Progress",
+    "position": "support",
+    "date": "2025-02-14",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-January,%20Brianna,%20Director-Government%20Relations-Chamber%20of%20Progress-Supports-TMY.PDF"
+   },
+   {
     "organization": "Connecticut AFL-CIO",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-14",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Hawthorne,%20Ed,%20President-Connecticut%20AFL-CIO--TMY.PDF"
+   },
+   {
+    "organization": "Connecticut Hospital Association",
+    "position": "support",
+    "date": "2025-02-14",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Anonymous,%20Anonymous-Connecticut%20Hospital%20Association-Supports-TMY.PDF"
    },
    {
     "organization": "Consumer Federation of America",
@@ -649,6 +655,13 @@
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Halpin,%20Susan,%20Executive%20Director-CT%20Association%20of%20Health%20Plans-Supports-TMY.PDF"
    },
    {
+    "organization": "CT State Medical Society",
+    "position": "neutral",
+    "date": "2025-02-14",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Anonymous,%20Anonymous-CT%20State%20Medical%20Society--TMY.PDF"
+   },
+   {
     "organization": "CT Trial Lawyers Association",
     "position": "support",
     "date": "2025-02-14",
@@ -663,13 +676,6 @@
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-OKeefe,%20Daniel,%20Commissioner-DECD-Supports-TMY.PDF"
    },
    {
-    "organization": "Government Relations-Chamber of Progress",
-    "position": "support",
-    "date": "2025-02-14",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-January,%20Brianna,%20Director-Government%20Relations-Chamber%20of%20Progress-Supports-TMY.PDF"
-   },
-   {
     "organization": "Griffin Hospital",
     "position": "support",
     "date": "2025-02-14",
@@ -678,14 +684,14 @@
    },
    {
     "organization": "IAC",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-14",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-George,%20Eric,%20President-IAC--TMY.PDF"
    },
    {
     "organization": "LeadingAge Connecticut",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-14",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Morelli,%20Mag,%20President-LeadingAge%20Connecticut--TMY.PDF"
@@ -699,7 +705,7 @@
    },
    {
     "organization": "Motor Transport Assoc. of CT",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-14",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Blair,%20John,%20President-Motor%20Transport%20Assoc.%20of%20CT--TMY.PDF"
@@ -712,25 +718,11 @@
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Ahn,%20Jean-Nuvance%20Health-Supports-TMY.PDF"
    },
    {
-    "organization": "Public Policy-CBIA",
-    "position": "support",
-    "date": "2025-02-14",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Davis,%20Christopher,%20Vice%20President-Public%20Policy-CBIA-Supports-TMY.PDF"
-   },
-   {
     "organization": "Trinity Health Of New England",
     "position": "support",
     "date": "2025-02-14",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Keenan,%20Dan,%20VP%20Government%20Relations-Trinity%20Health%20Of%20New%20England-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Univ. New Haven - CT AI Alliance",
-    "position": "support",
-    "date": "2025-02-14",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01249-R000214-Behzadan,%20Vahid-Univ.%20New%20Haven%20-%20CT%20AI%20Alliance-Supports-TMY.PDF"
    },
    {
     "organization": "Workday",
@@ -749,25 +741,25 @@
   ],
   "ct-2025-sb-01295": [
    {
-    "organization": "Connecticut Voices for Children",
-    "position": "support",
+    "organization": "CBIA",
+    "position": "neutral",
     "date": "2025-02-19",
     "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01295-R000219-Clarkin,%20Carmen,%20Research%20-%20Policy%20Associate-Connecticut%20Voices%20for%20Children-Supports-TMY.PDF"
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01295-R000219-Davis,%20Christopher,%20Vice%20President-Public%20Policy-CBIA--TMY.PDF"
    },
    {
-    "organization": "Government Relations-Chamber of Progress",
+    "organization": "Chamber of Progress",
     "position": "oppose",
     "date": "2025-02-19",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01295-R000219-January,%20Brianna,%20Director-Government%20Relations-Chamber%20of%20Progress-Opposes-TMY.PDF"
    },
    {
-    "organization": "Northeast-TechNet",
-    "position": "lobbied",
+    "organization": "Connecticut Voices for Children",
+    "position": "support",
     "date": "2025-02-19",
     "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01295-R000219-Gilrein,%20Christopher,%20Executive%20Director-Northeast-TechNet--TMY.PDF"
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01295-R000219-Clarkin,%20Carmen,%20Research%20-%20Policy%20Associate-Connecticut%20Voices%20for%20Children-Supports-TMY.PDF"
    },
    {
     "organization": "Office of the Attorney General",
@@ -777,15 +769,15 @@
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01295-R000219-Tong,%20William,%20Attorney%20General-Office%20of%20the%20Attorney%20General-Supports-TMY.PDF"
    },
    {
-    "organization": "Public Policy-CBIA",
-    "position": "lobbied",
+    "organization": "TechNet",
+    "position": "neutral",
     "date": "2025-02-19",
     "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01295-R000219-Davis,%20Christopher,%20Vice%20President-Public%20Policy-CBIA--TMY.PDF"
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01295-R000219-Gilrein,%20Christopher,%20Executive%20Director-Northeast-TechNet--TMY.PDF"
    },
    {
     "organization": "WestCOG",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-19",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01295-R000219-Pickering,%20Francis,%20Executive%20Director-WestCOG--TMY.PDF"
@@ -807,18 +799,25 @@
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Baldwin,%20Kristina,%20Vice%20President-APCIA-Opposes-TMY.PDF"
    },
    {
+    "organization": "CBIA",
+    "position": "oppose",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Davis,%20Christopher,%20Vice%20President-Public%20Policy-CBIA-Opposes-TMY.PDF"
+   },
+   {
+    "organization": "Center for Democracy & Technology",
+    "position": "support",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Null,%20Eric,%20Co-Director-Privacy%20Program-Center%20for%20Democracy-Supports-TMY.PDF"
+   },
+   {
     "organization": "Chamber of Progress",
     "position": "oppose",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-January,%20Brianna,%20Director-Chamber%20of%20Progress-Opposes-TMY.PDF"
-   },
-   {
-    "organization": "CIPP-US-RMAI",
-    "position": "oppose",
-    "date": "2025-02-26",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Rosenkoetter,%20Eric,%20Attorney-%20CIPP-US-RMAI-Opposes-TMY.PDF"
    },
    {
     "organization": "Connecticut Bankers Association",
@@ -828,8 +827,15 @@
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Mongellow,%20Thomas,%20President%20and%20CEO-Connecticut%20Bankers%20Association-Opposes-TMY.PDF"
    },
    {
+    "organization": "Connecticut Hospital Association",
+    "position": "oppose",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Anonymous,%20Anonymous-Connecticut%20Hospital%20Association-Opposes-TMY.PDF"
+   },
+   {
     "organization": "CT Association of Health Plans",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Halpin,%20Susan,%20Executive%20Director-CT%20Association%20of%20Health%20Plans--TMY.PDF"
@@ -850,31 +856,17 @@
    },
    {
     "organization": "DCP",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Cafferelli,%20Bryan,%20Commissioner-DCP--TMY.PDF"
    },
    {
-    "organization": "Director-Privacy Program-Center for Democracy",
-    "position": "support",
-    "date": "2025-02-26",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Null,%20Eric,%20Co-Director-Privacy%20Program-Center%20for%20Democracy-Supports-TMY.PDF"
-   },
-   {
     "organization": "Future of Privacy Forum",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Francis,%20Jordan,%20Policy%20Counsel-Future%20of%20Privacy%20Forum--TMY.PDF"
-   },
-   {
-    "organization": "Government Affairs-National Insurance Crime Bureau",
-    "position": "oppose",
-    "date": "2025-02-26",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Handler,%20Howard,%20Sr%20Director-Government%20Affairs-National%20Insurance%20Crime%20Bureau-Opposes-TMY.PDF"
    },
    {
     "organization": "IAC",
@@ -899,7 +891,7 @@
    },
    {
     "organization": "NAACP of CT State Conference",
-    "position": "lobbied",
+    "position": "amend",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Betts,%20Corrie,%20NAACP%20of%20Connecticut-NAACP%20of%20CT%20State%20Conference--TMY.PDF"
@@ -910,6 +902,13 @@
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Nicopolous,%20Chris,%20Senior%20Regional%20Vice%20President-NAMIC-Opposes-TMY.PDF"
+   },
+   {
+    "organization": "National Insurance Crime Bureau",
+    "position": "oppose",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Handler,%20Howard,%20Sr%20Director-Government%20Affairs-National%20Insurance%20Crime%20Bureau-Opposes-TMY.PDF"
    },
    {
     "organization": "NECTA",
@@ -924,13 +923,6 @@
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Tong,%20William,%20Attorney%20General-Office%20of%20the%20Attorney%20General-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Public Policy-CBIA",
-    "position": "oppose",
-    "date": "2025-02-26",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Davis,%20Christopher,%20Vice%20President-Public%20Policy-CBIA-Opposes-TMY.PDF"
    },
    {
     "organization": "RMAI",
@@ -948,14 +940,14 @@
    },
    {
     "organization": "TechNet",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Gilrein,%20Christopher,%20Executive%20Director%20Northeast-TechNet--TMY.PDF"
    },
    {
     "organization": "WestCOG",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-02-26",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/gldata/TMY/2025SB-01356-R000226-Pickering,%20Francis,%20Executive%20Director-WestCOG--TMY.PDF"
@@ -978,7 +970,7 @@
    },
    {
     "organization": "Division of Criminal Justice",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-03-10",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/juddata/TMY/2025SB-01440-R000310-Griffin,%20Patrick,%20Chief%20States%20Attorney-Division%20of%20Criminal%20Justice--TMY.PDF"
@@ -1008,7 +1000,7 @@
   "ct-2025-sb-01484": [
    {
     "organization": "ACLI",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-03-11",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/labdata/TMY/2025SB-01484-R000311-Rickard,%20Jill,%20Vice%20President-ACLI--TMY.PDF"
@@ -1036,7 +1028,7 @@
    },
    {
     "organization": "APCIA",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-03-11",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/labdata/TMY/2025SB-01484-R000311-Baldwin,%20Kristina,%20Vice%20President-APCIA--TMY.PDF"
@@ -1056,15 +1048,29 @@
     "source_url": "https://www.cga.ct.gov/2025/labdata/TMY/2025SB-01484-R000311-Hawthorne,%20Ed,%20President-Connecticut%20AFL-CIO-Supports-TMY.PDF"
    },
    {
+    "organization": "Connecticut Hospital Association",
+    "position": "oppose",
+    "date": "2025-03-11",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/labdata/TMY/2025SB-01484-R000311-Anonymous,%20Anonymous-Connecticut%20Hospital%20Association-Opposes-TMY.PDF"
+   },
+   {
     "organization": "IAC",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-03-11",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/labdata/TMY/2025SB-01484-R000311-George,%20Eric,%20President-IAC--TMY.PDF"
    },
    {
+    "organization": "Judicial Branch",
+    "position": "neutral",
+    "date": "2025-03-11",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2025/labdata/TMY/2025SB-01484-R000311-External%20Affairs,%20Judicial%20Branch--TMY.PDF"
+   },
+   {
     "organization": "NAMIC",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-03-11",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/labdata/TMY/2025SB-01484-R000311-Nicolopolous,%20Chris,%20Senior%20Regional%20Vice%20President-NAMIC--TMY.PDF"
@@ -1078,7 +1084,7 @@
    },
    {
     "organization": "WestCOG",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2025-03-11",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2025/labdata/TMY/2025SB-01484-R000311-Pickering,%20Francis,%20Executive%20Director-WestCOG--TMY.PDF"
@@ -1101,7 +1107,7 @@
    },
    {
     "organization": "Aging - Disability Services",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Porter,%20Amy,%20Commissioner-Aging%20-%20Disability%20Services--TMY.PDF"
@@ -1114,28 +1120,7 @@
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Baldwin,%20Kristina,%20Vice%20President-APCIA-Opposes-TMY.PDF"
    },
    {
-    "organization": "Backus Hospital",
-    "position": "lobbied",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Nordgren,%20Tiffani,%20Registered%20Nurse-Backus%20Hospital--TMY.PDF"
-   },
-   {
-    "organization": "BC NPD-BC",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Pillai,%20Seema,%20DNP%20RN%20MBA%20NEA-BC%20NPD-BC-Supports-TMY.PDF"
-   },
-   {
     "organization": "CABE",
-    "position": "oppose",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-McCarthy,%20Patrice,%20Executive%20Director-CABE-Opposes-TMY.PDF"
-   },
-   {
-    "organization": "CABE and CAPSS",
     "position": "oppose",
     "date": "2026-03-03",
     "lobbyist": null,
@@ -1150,7 +1135,7 @@
    },
    {
     "organization": "CBIA",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Amarone,%20Paul,%20Senior%20Policy%20Director-CBIA--TMY.PDF"
@@ -1167,7 +1152,7 @@
     "position": "support",
     "date": "2026-03-03",
     "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Kolek,%20Melanie,%20Legal%20Counsel-CEA-Supports-TMY.PDF"
+    "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Dias,%20Kate,%20President-CEA-Supports-TMY.PDF"
    },
    {
     "organization": "CHCA District 1199 NUHHCE",
@@ -1198,13 +1183,6 @@
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-CHA,%20CHA-Connecticut%20Hospital%20Association-Opposes-TMY.PDF"
    },
    {
-    "organization": "Connecticut State Marshal",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Quinn,%20Arthur-Connecticut%20State%20Marshal-Supports-TMY.PDF"
-   },
-   {
     "organization": "COST",
     "position": "oppose",
     "date": "2026-03-03",
@@ -1213,14 +1191,14 @@
    },
    {
     "organization": "CSCU",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Maduko,%20O.%20John,%20Chancellor-CSCU--TMY.PDF"
    },
    {
     "organization": "CSDE",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Tucker,%20Charlene,%20Commissioner-CSDE--TMY.PDF"
@@ -1234,14 +1212,14 @@
    },
    {
     "organization": "CT Conf of Ind Colleges",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Widness,%20Jennifer,%20President-CT%20Conf%20of%20Ind%20Colleges--TMY.PDF"
    },
    {
     "organization": "CT Department of Labor",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Bartolomeo,%20Dante,%20Commissioner-CT%20Department%20of%20Labor--TMY.PDF"
@@ -1255,21 +1233,21 @@
    },
    {
     "organization": "DAS",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Gilman,%20Michelle,%20Commmissioner-DAS--TMY.PDF"
    },
    {
     "organization": "Department of Public Health",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Juthani,%20Manisha,%20Commissioner-Department%20of%20Public%20Health--TMY.PDF"
    },
    {
     "organization": "Dept of Developmental Services",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Scheff,%20Jordan,%20Commissioner-Dept%20of%20Developmental%20Services--TMY.PDF"
@@ -1290,28 +1268,28 @@
    },
    {
     "organization": "DMHAS",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Navarretta,%20Nancy,%20Commissioner-DMHAS--TMY.PDF"
    },
    {
     "organization": "DSS",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Barton%20Reeves,%20Andrea,%20Commissioner-DSS--TMY.PDF"
    },
    {
     "organization": "Elara Caring",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Sanca,%20Bree,%20VP%20of%20Behavioral%20Health-Elara%20Caring--TMY.PDF"
    },
    {
     "organization": "Healthcare at Home",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Wodatch,%20Tracy,%20President%20and%20CEO-Healthcare%20at%20Home--TMY.PDF"
@@ -1322,13 +1300,6 @@
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-George,%20Eric,%20President-Insurance%20Association%20of%20CT-Opposes-TMY.PDF"
-   },
-   {
-    "organization": "L and M Nurses Union AFTCT",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Bustamante,%20Sara,%20Nurse-L%20and%20%20M%20Nurses%20Union%20AFTCT-Supports-TMY.PDF"
    },
    {
     "organization": "L-M Hospital RNs",
@@ -1345,8 +1316,8 @@
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Morelli,%20Mag,%20President-LeadingAge%20CT%20-%20RI-Opposes-TMY.PDF"
    },
    {
-    "organization": "Middlesex County Chamber of C",
-    "position": "lobbied",
+    "organization": "Middlesex County Chamber of Commerce",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Stafford,%20Haley-Middlesex%20County%20Chamber%20of%20C--TMY.PDF"
@@ -1360,7 +1331,7 @@
    },
    {
     "organization": "NHFT Local 933",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Blatteau,%20Leslie,%20President-NHFT%20Local%20933--TMY.PDF"
@@ -1374,7 +1345,7 @@
    },
    {
     "organization": "Office of Workforce Strategy",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Vallieres,%20Kelli-Marie,%20Chief%20Workforce%20Officer-Office%20of%20Workforce%20Strategy--TMY.PDF"
@@ -1387,32 +1358,11 @@
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Brown,%20Nate,%20Business%20Manager-Operating%20Engineers%20Local%20478-Supports-TMY.PDF"
    },
    {
-    "organization": "Plainville Fire Department",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Donovan,%20Erica-Plainville%20Fire%20Department-Supports-TMY.PDF"
-   },
-   {
     "organization": "ReadyCT",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-n,%20Shannon,%20Executive%20Director-ReadyCT--TMY.PDF"
-   },
-   {
-    "organization": "School Nurse-Town of Meriden",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Lyons,%20Victoria,%20RN-School%20Nurse-Town%20of%20Meriden-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Serv Representative-CEA",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Thibodeau,%20Ed,%20Uni-Serv%20Representative-CEA-Supports-TMY.PDF"
    },
    {
     "organization": "State Marshal Association of CT",
@@ -1443,15 +1393,8 @@
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Shang,%20Ivan,%20Organizer-UFCW%20Local%20919-Supports-TMY.PDF"
    },
    {
-    "organization": "UNITE HERE Local 11",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R000303-Martell,%20Marta,%20Former%20SkyChefs%20worker%20in%20PHX-UNITE%20HERE%20Local%2011-Supports-TMY.PDF"
-   },
-   {
     "organization": "University of New Haven",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05003-R010303-DeCalro,%20John,%20Dir%20Mast%20Prog%20in%20Crim%20Just-University%20of%20New%20Haven--TMY.PDF"
@@ -1488,14 +1431,14 @@
    },
    {
     "organization": "Crisp Cannabis",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-02-23",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026HB-05222-R000223-Simonow,%20Andrew,%20President-Crisp%20Cannabis--TMY.PDF"
    },
    {
     "organization": "CT Energy Marketers Association",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-02-23",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026HB-05222-R000223-Herb,%20Chris,%20President-CT%20Energy%20Marketers%20Association--TMY.PDF"
@@ -1519,7 +1462,7 @@
     "position": "oppose",
     "date": "2026-02-23",
     "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026HB-05222-R000223-Omar,%20Sohair,%20Public%20Member-CT%20State%20Board%20of%20Accountancy-Opposes-TMY.PDF"
+    "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026HB-05222-R010223-Egan,%20Timothy,%20Chair-CT%20State%20Board%20of%20Accountancy-Opposes-TMY.PDF"
    },
    {
     "organization": "Dept. of Consumer Protection",
@@ -1527,13 +1470,6 @@
     "date": "2026-02-23",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026HB-05222-R010223-Cafferelli,%20Bryan,%20Commissioner-Dept.%20of%20Consumer%20Protection-Supports-TMY.PDF"
-   },
-   {
-    "organization": "State Board of Accountancy",
-    "position": "oppose",
-    "date": "2026-02-23",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026HB-05222-R000223-Schuyler,%20John,%20Board%20Member-State%20Board%20of%20Accountancy-Opposes-TMY.PDF"
    }
   ],
   "ct-2026-hb-05312": [
@@ -1552,8 +1488,15 @@
     "source_url": "https://www.cga.ct.gov/2026/juddata/TMY/2026HB-05312-R000302-Lestock,%20Jake-CTIA-Opposes-TMY.PDF"
    },
    {
+    "organization": "Judicial Branch",
+    "position": "neutral",
+    "date": "2026-03-02",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2026/juddata/TMY/2026HB-05312-R000302-External%20Affairs,%20Judicial%20Branch--TMY.PDF"
+   },
+   {
     "organization": "NECTA",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-02",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/juddata/TMY/2026HB-05312-R000302-Lucey,%20Anna%20P.,%20EVP%20Legislative%20-%20Ext%20Affairs-NECTA--TMY.PDF"
@@ -1569,7 +1512,7 @@
   "ct-2026-hb-05342": [
    {
     "organization": "ACLU-CT",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gaedata/TMY/2026HB-05342-R000304-Zaccagnino,%20Jess,%20Policy%20Counsel-ACLU-CT--TMY.PDF"
@@ -1589,6 +1532,13 @@
     "source_url": "https://www.cga.ct.gov/2026/gaedata/TMY/2026HB-05342-R000304-Perl,%20Stephanie,%20Board%20Member-CT%20Broadcasters%20Association-Opposes-TMY.PDF"
    },
    {
+    "organization": "Judicial Branch",
+    "position": "neutral",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2026/gaedata/TMY/2026HB-05342-R000304-External%20Affairs,%20Judicial%20Branch--TMY.PDF"
+   },
+   {
     "organization": "League of Women Voters of CT",
     "position": "support",
     "date": "2026-03-04",
@@ -1597,14 +1547,14 @@
    },
    {
     "organization": "NECTA",
-    "position": "lobbied",
+    "position": "amend",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gaedata/TMY/2026HB-05342-R000304-Lucey,%20Anna%20P.,%20EVP%20Legis%20-%20Ext%20Affairs-NECTA--TMY.PDF"
    },
    {
     "organization": "Office of Secretary of the State",
-    "position": "lobbied",
+    "position": "support",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gaedata/TMY/2026HB-05342-R000304-Thomas,%20Stephanie,%20Secretary%20of%20the%20State-Office%20of%20Secretary%20of%20the%20State--TMY.PDF"
@@ -1634,7 +1584,7 @@
    },
    {
     "organization": "Connecticut AFL-CIO",
-    "position": "lobbied",
+    "position": "oppose",
     "date": "2026-03-10",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gosdata/TMY/2026HB-05475-R000310-Hawthorne,%20Ed,%20President-Connecticut%20AFL-CIO--TMY.PDF"
@@ -1664,27 +1614,20 @@
    },
    {
     "organization": "DECD",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-10",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05497-R000310-O%20keefe,%20Daniel,%20Commissioner-DECD--TMY.PDF"
    },
    {
     "organization": "LeadingAge CT - RI",
-    "position": "support",
+    "position": "neutral",
     "date": "2026-03-10",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026HB-05497-R000310-Morelli,%20Mag,%20President-LeadingAge%20CT%20-%20RI-Supports-TMY.PDF"
    }
   ],
   "ct-2026-hb-05563": [
-   {
-    "organization": "AARP Connecticut",
-    "position": "support",
-    "date": "2026-03-18",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/juddata/TMY/2026HB-05563-R000318-Wilson,%20John,%20Volunteer%20State%20Pres.%20of%20AARP%20CT-AARP%20Connecticut-Support-TMY.PDF"
-   },
    {
     "organization": "AARP CT",
     "position": "support",
@@ -1715,7 +1658,7 @@
    },
    {
     "organization": "Department of Public Health",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-18",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/juddata/TMY/2026HB-05563-R000318-Juthani,%20Manisha,%20Commissioner-Department%20of%20Public%20Health--TMY.PDF"
@@ -1735,7 +1678,7 @@
     "source_url": "https://www.cga.ct.gov/2026/juddata/TMY/2026HB-05563-R000318-Reddick,%20Chaz,%20Organizer-Full%20citizens%20coalition-Supports-TMY.PDF"
    },
    {
-    "organization": "Macy-s Inc",
+    "organization": "Macy's Inc",
     "position": "support",
     "date": "2026-03-18",
     "lobbyist": null,
@@ -1759,21 +1702,21 @@
   "ct-2026-sb-00004": [
    {
     "organization": "ACLU-CT",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R010304-Zaccagnino,%20Jess,%20Policy%20Counsel-ACLU-CT--TMY.PDF"
    },
    {
     "organization": "AELP",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Garofalo,%20Pat,%20State%20and%20Local%20Policy%20Director-AELP--TMY.PDF"
    },
    {
     "organization": "AFL-CIO Tech Institute",
-    "position": "lobbied",
+    "position": "support",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Weise,%20Crystal,%20Policy%20-%20Programs%20Director-AFL-CIO%20Tech%20Institute--TMY.PDF"
@@ -1787,7 +1730,7 @@
    },
    {
     "organization": "Auto Innovators",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Butler,%20Malika,%20Director%20State%20Affairs-Auto%20Innovators--TMY.PDF"
@@ -1808,14 +1751,14 @@
    },
    {
     "organization": "CCIA",
-    "position": "oppose",
+    "position": "amend",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Sepe,%20Kyle,%20State%20Policy%20Manager-CCIA-Opposes-TMY.PDF"
    },
    {
     "organization": "Chamber of Progress",
-    "position": "oppose",
+    "position": "amend",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Dyall,%20Vidushi,%20Director%20of%20Legal%20Analysis-Chamber%20of%20Progress-Opposes-TMY.PDF"
@@ -1829,14 +1772,14 @@
    },
    {
     "organization": "Connecticut AFL-CIO",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Hawthorne,%20Ed,%20President-Connecticut%20AFL-CIO--TMY.PDF"
    },
    {
     "organization": "Connecticut Bankers Association",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Mongellow,%20Thomas,%20President%20-%20CEO-Connecticut%20Bankers%20Association--TMY.PDF"
@@ -1850,7 +1793,7 @@
    },
    {
     "organization": "Connecticut Hospital Association",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-CHA,%20CHA-Connecticut%20Hospital%20Association--TMY.PDF"
@@ -1871,35 +1814,49 @@
    },
    {
     "organization": "CT Association of Health Plans",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Halpin,%20Susan,%20Executive%20Director-CT%20Association%20of%20Health%20Plans--TMY.PDF"
    },
    {
     "organization": "CT Department of Transportation",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Eucalitto,%20Garrett,%20Commissioner-CT%20Department%20of%20Transportation--TMY.PDF"
    },
    {
+    "organization": "CT Police Chiefs Association",
+    "position": "support",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-CT%20Police%20Chiefs%20Association-Supports-TMY.PDF"
+   },
+   {
     "organization": "CT Restaurant - Hospitality Assc",
-    "position": "lobbied",
+    "position": "oppose",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Dolch,%20Scott,%20President-CT%20Restaurant%20-%20Hospitality%20Assc--TMY.PDF"
    },
    {
+    "organization": "Ct Retail Network",
+    "position": "neutral",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Phelan,%20Tim,%20President--TMY.PDF"
+   },
+   {
     "organization": "Dept. of Consumer Protection",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Cafferelli,%20Bryan,%20Commissioner-Dept.%20of%20Consumer%20Protection--TMY.PDF"
    },
    {
     "organization": "DESPP",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Higgins,%20Ronnell,%20Commissioner-DESPP--TMY.PDF"
@@ -1913,7 +1870,7 @@
    },
    {
     "organization": "FOI Commission",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Pearlman,%20Paula,%20Managing%20Director-FOI%20Commission--TMY.PDF"
@@ -1927,7 +1884,7 @@
    },
    {
     "organization": "LeadingAge CT - RI",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Morelli,%20Mag,%20President-LeadingAge%20CT%20-%20RI--TMY.PDF"
@@ -1948,14 +1905,14 @@
    },
    {
     "organization": "NECTA",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Lucey,%20Anna%20P.,%20EVP%20Legis%20-%20Ext%20Affairs-NECTA--TMY.PDF"
    },
    {
     "organization": "P-4 Council-CSEA SEIU Local 2001",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Lawrence,%20Jan,%20President-P-4%20Council-CSEA%20SEIU%20Local%202001--TMY.PDF"
@@ -1990,7 +1947,7 @@
    },
    {
     "organization": "United Food - Commercial Workers",
-    "position": "lobbied",
+    "position": "amend",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00004-R000304-Lyons,%20Rachel,%20Legislative%20Director-United%20Food%20-%20Commercial%20Workers--TMY.PDF"
@@ -2006,14 +1963,14 @@
    },
    {
     "organization": "4Cs SEIU 1973",
-    "position": "lobbied",
+    "position": "support",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Freeman,%20Seth,%20President-4Cs%20SEIU%201973--TMY.PDF"
    },
    {
     "organization": "AFSCME Council 4",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Leavy,%20Zak,%20Deputy%20Director-AFSCME%20Council%204--TMY.PDF"
@@ -2027,14 +1984,14 @@
    },
    {
     "organization": "American Staffing Assoc.",
-    "position": "lobbied",
+    "position": "oppose",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Malara,%20Toby,%20VP%20Government%20Relations-American%20Staffing%20Assoc.--TMY.PDF"
    },
    {
     "organization": "CBIA",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Davis,%20Christopher,%20Vice%20President%20of%20Public%20Policy-CBIA--TMY.PDF"
@@ -2069,7 +2026,7 @@
    },
    {
     "organization": "Connecticut AFL-CIO",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Hawthorne,%20Ed,%20President-Connecticut%20AFL-CIO--TMY.PDF"
@@ -2090,49 +2047,49 @@
    },
    {
     "organization": "Connecticut Hospital Association",
-    "position": "support",
+    "position": "amend",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-CHA,%20CHA-Connecticut%20Hospital%20Association-Supports-TMY.PDF"
    },
    {
     "organization": "Connecticut Voices for Children",
-    "position": "lobbied",
+    "position": "support",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Clarkin,%20Carmen,%20Special%20Initiatives%20Assistant-Connecticut%20Voices%20for%20Children--TMY.PDF"
    },
    {
     "organization": "CT Association of Health Plans",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Halpin,%20Susan,%20Executive%20Director-CT%20Association%20of%20Health%20Plans--TMY.PDF"
    },
    {
     "organization": "CT Conf of Ind Colleges",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Widness,%20Jennifer,%20President-CT%20Conf%20of%20Ind%20Colleges--TMY.PDF"
    },
    {
     "organization": "CT Department of Labor",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Bartolomeo,%20Dante,%20Commissioner-CT%20Department%20of%20Labor--TMY.PDF"
    },
    {
     "organization": "CT Restaurant - Hospitality Assc",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Dolch,%20Scott,%20President-CT%20Restaurant%20-%20Hospitality%20Assc--TMY.PDF"
    },
    {
     "organization": "CWA Local 1298",
-    "position": "lobbied",
+    "position": "support",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Weidlich%20Jr.,%20David-CWA%20Local%201298--TMY.PDF"
@@ -2146,49 +2103,49 @@
    },
    {
     "organization": "DAS",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Gilman,%20Michelle,%20Commissioner-DAS--TMY.PDF"
    },
    {
     "organization": "DECD",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-OKeefe,%20Daniel,%20Commissioner-DECD--TMY.PDF"
    },
    {
     "organization": "Dept. of Consumer Protection",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Cafferelli,%20Bryan,%20Commissioner-Dept.%20of%20Consumer%20Protection--TMY.PDF"
    },
    {
     "organization": "Fathom",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Freedman,%20Andrew,%20CEO-Fathom--TMY.PDF"
    },
    {
     "organization": "LeadingAge CT - RI",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Morelli,%20Mag,%20President-LeadingAge%20CT%20-%20RI--TMY.PDF"
    },
    {
     "organization": "Middlesex Health",
-    "position": "oppose",
+    "position": "amend",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Capece,%20Vincent,%20President%20-%20CEO-Middlesex%20Health-Opposes-TMY.PDF"
    },
    {
     "organization": "NECTA",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Lucey,%20Anna%20P.,%20EVP%20Legis%20-%20Ext%20Affairs-NECTA--TMY.PDF"
@@ -2202,21 +2159,21 @@
    },
    {
     "organization": "Office of Workforce Strategy",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Vallieres,%20Kelli-Marie,%20Chief%20Workforce%20Officer-Office%20of%20Workforce%20Strategy--TMY.PDF"
    },
    {
     "organization": "P-4 Council-CSEA SEIU Local 2001",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Lawrence,%20Jan,%20President-P-4%20Council-CSEA%20SEIU%20Local%202001--TMY.PDF"
    },
    {
     "organization": "ReadyCT",
-    "position": "lobbied",
+    "position": "support",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-n,%20Shannon,%20Executive%20Director-ReadyCT--TMY.PDF"
@@ -2229,20 +2186,6 @@
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Vitale,%20Rock,%20Easie%20Testimony%20-%20Support%20of%20SB5-soEasie.com-Supports-TMY.PDF"
    },
    {
-    "organization": "UConn Humanities Institute",
-    "position": "support",
-    "date": "2026-03-04",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Duane,%20Anna%20Mae,%20Director-UConn%20Humanities%20Institute-Supports-TMY.PDF"
-   },
-   {
-    "organization": "University of Connecticut",
-    "position": "support",
-    "date": "2026-03-04",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Murphy,%20John,%20Professor-University%20of%20Connecticut-Supports-TMY.PDF"
-   },
-   {
     "organization": "VRSim Inc",
     "position": "support",
     "date": "2026-03-04",
@@ -2251,37 +2194,44 @@
    },
    {
     "organization": "Yale New Haven Health",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-Mounds%20Jr,%20Paul-Yale%20New%20Haven%20Health--TMY.PDF"
+   },
+   {
+    "organization": "Yale University",
+    "position": "neutral",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00005-R000304-University,%20Yale--TMY.PDF"
    }
   ],
   "ct-2026-sb-00086": [
    {
     "organization": "4Cs SEIU 1973",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00086-R000304-Freeman,%20Seth,%20President-4Cs%20SEIU%201973--TMY.PDF"
    },
    {
     "organization": "AFL-CIO Tech Institute",
-    "position": "lobbied",
+    "position": "oppose",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00086-R000304-Weise,%20Crystal,%20Policy%20-%20Programs%20Director-AFL-CIO%20Tech%20Institute--TMY.PDF"
    },
    {
     "organization": "AFSCME Council 4",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00086-R000304-Leavy,%20Zak,%20Deputy%20Director-AFSCME%20Council%204--TMY.PDF"
    },
    {
     "organization": "CCFOI",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00086-R000304-DesRoches,%20David-CCFOI--TMY.PDF"
@@ -2302,21 +2252,21 @@
    },
    {
     "organization": "Connecticut Voices for Children",
-    "position": "lobbied",
+    "position": "support",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00086-R000304-Clarkin,%20Carmen,%20Special%20Initiatives%20Assistant-Connecticut%20Voices%20for%20Children--TMY.PDF"
    },
    {
     "organization": "CT Association of Health Plans",
-    "position": "lobbied",
+    "position": "support",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00086-R000304-Halpin,%20Susan,%20Executive%20Director-CT%20Association%20of%20Health%20Plans--TMY.PDF"
    },
    {
     "organization": "CWA Local 1298",
-    "position": "lobbied",
+    "position": "oppose",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00086-R000304-Weidlich%20Jr.,%20David-CWA%20Local%201298--TMY.PDF"
@@ -2337,14 +2287,14 @@
    },
    {
     "organization": "Judicial Branch",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00086-R000304-Affairs,%20External-Judicial%20Branch--TMY.PDF"
    },
    {
     "organization": "Microsoft",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00086-R000304-Sprung,%20Aimee,%20State%20Government%20Affairs-Microsoft--TMY.PDF"
@@ -2365,7 +2315,7 @@
    },
    {
     "organization": "P-4 Council-CSEA SEIU Local 2001",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gldata/TMY/2026SB-00086-R000304-Lawrence,%20Jan,%20President-P-4%20Council-CSEA%20SEIU%20Local%202001--TMY.PDF"
@@ -2381,14 +2331,14 @@
   "ct-2026-sb-00325": [
    {
     "organization": "ACLU-CT",
-    "position": "lobbied",
+    "position": "amend",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gosdata/TMY/2026SB-00325-R000303-Zaccagnino,%20Jess,%20Policy%20Counsel-ACLU-CT--TMY.PDF"
    },
    {
     "organization": "CABE",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gosdata/TMY/2026SB-00325-R000303-Heath,%20Gail,%20Admin%20Assist-CABE--TMY.PDF"
@@ -2402,7 +2352,7 @@
    },
    {
     "organization": "CCFOI",
-    "position": "oppose",
+    "position": "amend",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gosdata/TMY/2026SB-00325-R000303-Gil,%20Jodie-CCFOI-Opposes-TMY.PDF"
@@ -2423,24 +2373,24 @@
    },
    {
     "organization": "CSDE",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gosdata/TMY/2026SB-00325-R000303-Tucker,%20Charlene,%20Commissioner-CSDE--TMY.PDF"
    },
    {
-    "organization": "CT State College - Norwalk",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/gosdata/TMY/2026SB-00325-R000303-McWeeney,%20Drew%20Michael,%20Assistant%20Professor-CT%20State%20College%20-%20Norwalk-Supports-TMY.PDF"
-   },
-   {
     "organization": "FOI Commission",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/gosdata/TMY/2026SB-00325-R000303-Pearlman,%20Paula,%20Managing%20Director-FOI%20Commission--TMY.PDF"
+   },
+   {
+    "organization": "Judicial Branch",
+    "position": "neutral",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2026/gosdata/TMY/2026SB-00325-R000303-External%20Affairs,%20Judicial%20Branch--TMY.PDF"
    },
    {
     "organization": "NHFT Local 933",
@@ -2487,13 +2437,6 @@
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Whyte%20MD%20MPH,%20John-American%20Medical%20Association-Supports-TMY.PDF"
    },
    {
-    "organization": "Bennett Cancer Center",
-    "position": "lobbied",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Del%20Prete,%20Salvatore,%20MD%20Director%20Clinical%20research-Bennett%20Cancer%20Center--TMY.PDF"
-   },
-   {
     "organization": "BioCT",
     "position": "support",
     "date": "2026-03-03",
@@ -2522,39 +2465,39 @@
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Moore,%20Chris,%20Board%20Member-CCEP-Supports-TMY.PDF"
    },
    {
-    "organization": "Connecticut Children-s",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Lorenzoni,%20Raymond,%20Physician-Connecticut%20Children-s-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Connecticut Hospital Association",
-    "position": "oppose",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-CHA,%20CHA-Connecticut%20Hospital%20Association-Opposes-TMY.PDF"
-   },
-   {
-    "organization": "CPA",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Ramos,%20Maria%20Victoria,%20Clinical%20Psychologist-CPA-Supports-TMY.PDF"
-   },
-   {
-    "organization": "CSEP CT Urology CT Dermatology",
+    "organization": "Connecticut Dermatology and Dermatologic Surgery Society",
     "position": "support",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Osborn,%20Debbie,%20Exec%20Director-CSEP%20CT%20Urology%20CT%20Dermatology-Supports-TMY.PDF"
    },
    {
-    "organization": "CSMS",
+    "organization": "Connecticut Hospital Association",
+    "position": "amend",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-CHA,%20CHA-Connecticut%20Hospital%20Association-Opposes-TMY.PDF"
+   },
+   {
+    "organization": "Connecticut Psychological Association",
     "position": "support",
     "date": "2026-03-03",
     "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Hass,%20David,%20MD-CSMS-Supports-TMY.PDF"
+    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Ramos,%20Maria%20Victoria,%20Clinical%20Psychologist-CPA-Supports-TMY.PDF"
+   },
+   {
+    "organization": "Connecticut Society of Eye Physicians",
+    "position": "support",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Osborn,%20Debbie,%20Exec%20Director-CSEP%20CT%20Urology%20CT%20Dermatology-Supports-TMY.PDF"
+   },
+   {
+    "organization": "Connecticut Urology Society",
+    "position": "support",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Osborn,%20Debbie,%20Exec%20Director-CSEP%20CT%20Urology%20CT%20Dermatology-Supports-TMY.PDF"
    },
    {
     "organization": "CSSA",
@@ -2578,18 +2521,11 @@
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-CT%20ENT,%20CT%20ENT-CT%20ENT%20Society-Supports-TMY.PDF"
    },
    {
-    "organization": "CT Ortho Society",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Yannopoulos,%20Dr%20Aris,%20MD-CT%20Ortho%20Society-Supports-TMY.PDF"
-   },
-   {
     "organization": "CT Orthopaedic Society",
     "position": "support",
     "date": "2026-03-03",
     "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Wolf,%20Megan,%20MD%20FAAOS%20ABOSD-CT%20Orthopaedic%20Society-Supports-TMY.PDF"
+    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Carlson%20MD,%20Erik,%20President-CT%20Orthopaedic%20Society-Supports-TMY.PDF"
    },
    {
     "organization": "CT Parity Coalition",
@@ -2606,25 +2542,11 @@
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Abellard,%20Jessica,%20President-CT%20Psychiatric%20Society-Supports-TMY.PDF"
    },
    {
-    "organization": "CT Society of Eye Physicians",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Howard,%20Martha,%20MD-CT%20Society%20of%20Eye%20Physicians-Supports-TMY.PDF"
-   },
-   {
     "organization": "CT State Medical Society",
     "position": "support",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-CSMS,%20CSMS-CT%20State%20Medical%20Society-Supports-TMY.PDF"
-   },
-   {
-    "organization": "CTAFP CSMS",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Versailles,%20Stacy,%20MD-CTAFP%20CSMS-Supports-TMY.PDF"
    },
    {
     "organization": "CTAMFT",
@@ -2634,13 +2556,6 @@
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Rodriguez,%20Jaime,%20Advocacy%20Chair-CTAMFT-Supports-TMY.PDF"
    },
    {
-    "organization": "CTGI - Stamford office",
-    "position": "lobbied",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Beecher,%20Henrt,%20MD-CTGI%20-%20Stamford%20office--TMY.PDF"
-   },
-   {
     "organization": "EDPMA",
     "position": "support",
     "date": "2026-03-03",
@@ -2648,36 +2563,15 @@
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Freudenthal,%20William,%20Chair-EDPMA-Supports-TMY.PDF"
    },
    {
-    "organization": "Eye Physician and Surgeons",
-    "position": "lobbied",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Levinson,%20David,%20Retina%20surgeon-Eye%20Physician%20and%20Surgeons--TMY.PDF"
-   },
-   {
-    "organization": "Eye Physicians and Surgeons",
+    "organization": "Fairfield County Medical Association",
     "position": "support",
     "date": "2026-03-03",
     "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Voldman,%20Alexander,%20Physician-Eye%20Physicians%20and%20Surgeons-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Fairfield County Med Assn",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Smith%20MD,%20JoAnn%20M.,%20Trustee-Fairfield%20County%20Med%20Assn-Supports-TMY.PDF"
-   },
-   {
-    "organization": "FCMA",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Thomas,%20Kenneth,%20MD%20JD%20ACOG-FCMA-Supports-TMY.PDF"
+    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Lorenzoni,%20Raymond,%20Physician-Connecticut%20Children-s-Supports-TMY.PDF"
    },
    {
     "organization": "Greater Hartford Nephrology",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Geller,%20Ari,%20Managing%20Partner-Greater%20Hartford%20Nephrology--TMY.PDF"
@@ -2690,29 +2584,8 @@
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Mirza%20MD,%20Atique,%20President-HCMA-Supports-TMY.PDF"
    },
    {
-    "organization": "Heritage Internal Medicine",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Garrett,%20Marjorie,%20Dr-Heritage%20Internal%20Medicine-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Heritage Internal Medicine Assoc",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Garrett,%20Andrew,%20MD-Heritage%20Internal%20Medicine%20Assoc-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Nami",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Shami,%20Miri,%20Mom-Nami-Supports-TMY.PDF"
-   },
-   {
     "organization": "NAMI Connecticut",
-    "position": "lobbied",
+    "position": "support",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Burr,%20Thomas,%20Public%20Policy%20Manager-NAMI%20Connecticut--TMY.PDF"
@@ -2739,25 +2612,11 @@
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Zargar%20MD,%20Mariam,%20President-New%20England%20Orthopaedic%20Society-Supports-TMY.PDF"
    },
    {
-    "organization": "NOT APPLICABLE",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-degregorio,%20marc,%20MR-NOT%20APPLICABLE-Supports-TMY.PDF"
-   },
-   {
     "organization": "Off. of the Healthcare Advocate",
     "position": "support",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Holt,%20Kathleen,%20Healthcare%20Advocate-Off.%20of%20the%20Healthcare%20Advocate-Supports-TMY.PDF"
-   },
-   {
-    "organization": "PAWC",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Alon,%20Jamie,%20MD-PAWC-Supports-TMY.PDF"
    },
    {
     "organization": "PCMA",
@@ -2767,18 +2626,11 @@
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R010303-Hallemeier,%20Sam,%20Sr%20Director%20-%20State%20Affairs-PCMA-Opposes-TMY.PDF"
    },
    {
-    "organization": "Pediatric Assoc Westren CT",
+    "organization": "Pediatric Associates of Western CT",
     "position": "support",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Rothschild,%20Rachel,%20Physician-Pediatric%20Assoc%20Westren%20CT-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Primary Care of Westport",
-    "position": "lobbied",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Denowitz,%20Jill-Primary%20Care%20of%20Westport--TMY.PDF"
    },
    {
     "organization": "Pyramid Healthcare",
@@ -2788,13 +2640,6 @@
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Rosier,%20Collan,%20VP%20of%20Government%20Relations-Pyramid%20Healthcare-Supports-TMY.PDF"
    },
    {
-    "organization": "SDO",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Looney,%20Martin,%20Senate%20President%20Pro%20Tem-SDO-Supports-TMY.PDF"
-   },
-   {
     "organization": "Shatterproof",
     "position": "support",
     "date": "2026-03-03",
@@ -2802,53 +2647,25 @@
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Pendergrass,%20Kristen,%20Vice%20President%20State%20Policy-Shatterproof-Supports-TMY.PDF"
    },
    {
-    "organization": "SoNE Healthcaree",
-    "position": "lobbied",
+    "organization": "SoNE Health",
+    "position": "neutral",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Trumble,%20Lisa,%20President%20-%20CEO-SoNE%20Healthcaree--TMY.PDF"
    },
    {
     "organization": "Southern CT Vascular Center",
-    "position": "support",
+    "position": "amend",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Vaccino,%20John,%20VP%20FInance-Southern%20CT%20Vascular%20Center-Supports-TMY.PDF"
    },
    {
     "organization": "Stamford Health",
-    "position": "support",
+    "position": "amend",
     "date": "2026-03-03",
     "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Stumacher,%20Richard,%20Dr-Stamford%20Health-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Stamford Health Medical Group",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Hines,%20William,%20MD-Stamford%20Health%20Medical%20Group-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Stamford Hosp Stamford Health",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Acosta,%20Rod,%20MD-Stamford%20Hosp%20%20Stamford%20Health-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Stamford Hospital",
-    "position": "lobbied",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Markowicz,%20Daniel,%20Dr-Stamford%20Hospital--TMY.PDF"
-   },
-   {
-    "organization": "Stamford Pediatric Associates",
-    "position": "lobbied",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R010303-Henkind,%20Jennifer,%20MD-Stamford%20Pediatric%20Associates--TMY.PDF"
+    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Silard,%20Kathleen,%20President%20-%20CEO-Stamford%20Health--TMY.PDF"
    },
    {
     "organization": "The Alliance",
@@ -2858,36 +2675,8 @@
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Nugent,%20Monika,%20Manager%20Public%20Policy-The%20Alliance-Supports-TMY.PDF"
    },
    {
-    "organization": "The Vascular Experts",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Strachan,%20Jaime,%20MD-The%20Vascular%20Experts-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Trinity health of New England",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Zia,%20Aleena,%20Dr-Trinity%20health%20of%20New%20England-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Women-s Healthcare New England",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Pendyala,%20Sujata,%20DO-Women-s%20Healthcare%20New%20England-Supports-TMY.PDF"
-   },
-   {
-    "organization": "Year",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Walsh,%20Kevin,%20Dr-Year-Supports-TMY.PDF"
-   },
-   {
     "organization": "Young Skin",
-    "position": "support",
+    "position": "amend",
     "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/insdata/TMY/2026SB-00342-R000303-Young,%20Saryna,%20MD-Young%20Skin-Supports-TMY.PDF"
@@ -2917,7 +2706,7 @@
    },
    {
     "organization": "DECD",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-10",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/cedata/TMY/2026SB-00417-R000310-OKeefe,%20Daniel,%20Commissioner-DECD--TMY.PDF"
@@ -2926,7 +2715,7 @@
   "ct-2026-sb-00435": [
    {
     "organization": "32BJ SEIU",
-    "position": "lobbied",
+    "position": "support",
     "date": "2026-03-10",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026SB-00435-R000310-Palache,%20Rochelle-32BJ%20SEIU--TMY.PDF"
@@ -2975,7 +2764,7 @@
    },
    {
     "organization": "CHRO",
-    "position": "lobbied",
+    "position": "support",
     "date": "2026-03-10",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026SB-00435-R000310-Hughes,%20Tanya,%20Executive%20Director-CHRO--TMY.PDF"
@@ -3003,7 +2792,7 @@
    },
    {
     "organization": "CT Department of Labor",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-10",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026SB-00435-R000310-Bartolomeo,%20Dante,%20Commissioner-CT%20Department%20of%20Labor--TMY.PDF"
@@ -3031,14 +2820,14 @@
    },
    {
     "organization": "DAS",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-10",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026SB-00435-R000310-Gilman,%20Michelle,%20Commissioner-DAS--TMY.PDF"
    },
    {
     "organization": "DECD",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-10",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026SB-00435-R000310-O%20keefe,%20Daniel,%20Commissioner-DECD--TMY.PDF"
@@ -3049,6 +2838,13 @@
     "date": "2026-03-10",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026SB-00435-R000310-Gale,%20Carol,%20President-Hartford%20Federation%20of%20Teachers-Supports-TMY.PDF"
+   },
+   {
+    "organization": "Judicial Branch",
+    "position": "neutral",
+    "date": "2026-03-10",
+    "lobbyist": null,
+    "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026SB-00435-R000310-External%20Affairs,%20Judicial%20Branch--TMY.PDF"
    },
    {
     "organization": "Lumber Dealers Assn. of CT",
@@ -3066,7 +2862,7 @@
    },
    {
     "organization": "Office of Policy and Management",
-    "position": "lobbied",
+    "position": "neutral",
     "date": "2026-03-10",
     "lobbyist": null,
     "source_url": "https://www.cga.ct.gov/2026/labdata/TMY/2026SB-00435-R000310-Krayeski,%20David,%20Undersecretary%20-%20Labor%20Relations-Office%20of%20Policy%20and%20Management--TMY.PDF"
@@ -3101,13 +2897,6 @@
    }
   ],
   "ct-2026-sb-00477": [
-   {
-    "organization": "Connecticut opportunity",
-    "position": "support",
-    "date": "2026-03-16",
-    "lobbyist": null,
-    "source_url": "https://www.cga.ct.gov/2026/findata/TMY/2026SB-00477-R000316-Ruggiers,%20Jessica-Connecticut%20opportunity-Supports-TMY.PDF"
-   },
    {
     "organization": "Office of Policy and Management",
     "position": "oppose",

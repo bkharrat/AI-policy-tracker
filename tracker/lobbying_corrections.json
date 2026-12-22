@@ -1,0 +1,1894 @@
+{
+ "_note": "Corrections to federal lobbying reports, each made after reading the filing (https://lda.gov/filings/public/filing/<id>/print/). other_names: names in use for a bill besides its title. wrong_names: wording that shows a report means another bill with that number. filings: by filing id, the bill links to drop (drop_bills) and the snippets that are not about AI (not_ai, matched by the quote). self: by registrant id|client id, whether the reports are in-house (expenses) or an outside firm's (income), where the Senate's own flag is wrong.",
+ "other_names": {
+  "us-119-hr-2347": [
+   "Survivor Justice Tax Prevention Act",
+   "Survivor Justice Tax Act",
+   "Sexual Abuse Tax Act"
+  ],
+  "us-119-hr-3633": [
+   "Clarity Act"
+  ],
+  "us-119-hr-8210": [
+   "WIOA"
+  ],
+  "us-119-s-5526": [
+   "Farm Bill",
+   "Farm, Food"
+  ]
+ },
+ "wrong_names": {
+  "us-119-hr-1": [
+   "Lower Energy Costs"
+  ],
+  "us-119-hr-1770": [
+   "Equitable Community Access to Pharmacist"
+  ],
+  "us-119-hr-3447": [
+   "hydrogen powered vehicles"
+  ],
+  "us-119-hr-4640": [
+   "OTC Derivatives"
+  ],
+  "us-119-hr-5089": [
+   "Reducing Regulatory Burdens"
+  ],
+  "us-119-hr-6371": [
+   "budget neutrality"
+  ],
+  "us-119-hr-6461": [
+   "Black Lung"
+  ],
+  "us-119-hr-6571": [
+   "critical supply chain resiliency"
+  ],
+  "us-119-hr-7576": [
+   "Farm Bill",
+   "Farm, Food"
+  ],
+  "us-119-s-1378": [
+   "COMPLETE) Care"
+  ],
+  "us-119-s-2606": [
+   "Immigration Provisions"
+  ],
+  "us-119-s-3292": [
+   "Energy and Water",
+   "Department of Energy"
+  ],
+  "us-119-s-3339": [
+   "Workforce of the Future"
+  ],
+  "us-119-s-3565": [
+   "Affordable Connectivity Program"
+  ]
+ },
+ "filings": {
+  "973ed0b8-be5a-44dd-9df0-a9fa9da582d2": {
+   "client": "ALASKA POWER ASSOCIATION",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-7576": {
+     "reason": "Typed for H.R. 7567, the Farm Bill the report describes.",
+     "quote": "Act; supported the forestry title provisions in the Farm Bill (H.R. 7576); H.R. 4669 the FEMA Reform Act; H.R. 164 the POWER Act; H.R. 3657 the Hydropower"
+    }
+   }
+  },
+  "ad9c9bc6-83e9-4ac9-b848-2efbc4ca6576": {
+   "client": "ALASKA POWER ASSOCIATION",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-7576": {
+     "reason": "Typed for H.R. 7567, the Farm Bill the report describes.",
+     "quote": "Act; supported the forestry title provisions in the Farm Bill (H.R. 7576); H.R. 4669 the FEMA Reform Act; H.R. 164 the POWER Act; H.R. 3657 the Hydropower"
+    }
+   }
+  },
+  "7325931c-9c3f-4b03-99a1-320e2968e6b3": {
+   "client": "ALZHEIMER'S ASSOCIATION",
+   "period": "2025 Q1",
+   "drop_bills": {
+    "us-119-hr-7218": {
+     "reason": "The BOLD Infrastructure for Alzheimer's Reauthorization Act of 2024, already Public Law 118-142.",
+     "quote": "Infrastructure for Alzheimer's Reauthorization Act of 2024 (S. 3775/ H.R. 7218 - P.L. 118-142) Accelerating Access to Dementia & Alzheimers Provider Training (AADAPT)"
+    },
+    "us-119-s-3680": {
+     "reason": "The report gives this number to a paid family and medical leave tax credit bill.",
+     "quote": "(H.R. 7406) Paid Family and Medical Leave Tax Credit Extension Act (S. 3680) Paid Family and Medical Leave Tax Credit Extension and Enhancement Act (S. 400/H.R."
+    }
+   }
+  },
+  "5e4102f8-825b-4512-b8c1-486b1c6cc142": {
+   "client": "AMAZON CORPORATE",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "73a54927-d02b-4a12-9e12-5fb9decdf240": {
+   "client": "AMAZON CORPORATE",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "a31e3725-2bdf-4ee3-b25a-9bb18334a5f6": {
+   "client": "AMAZON CORPORATE",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "9a192528-753d-45f7-b75f-4a3492edfd0d": {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-3775": {
+     "reason": "The report gives this number to the Fair Prescription Drug Prices for Americans Act.",
+     "quote": "Price Relief Act - Rep. Khanna, Ro - Prescription drug patent reform H.R. 3775 - Fair Prescription Drug Prices for Americans Act - Rep. Van Drew, Jefferson -"
+    },
+    "us-119-hr-5584": {
+     "reason": "The report gives this number to the Medicaid Third Party Liability Act.",
+     "quote": "Act - Rep. Fitzpatrick, Brian - Medicare mental health services H.R. 5584 - Medicaid Third Party Liability Act - Rep. Burgess, Michael - Impact of Third Party"
+    }
+   }
+  },
+  "d2d41f8d-4727-4f32-95ce-f09344e548a0": {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-3775": {
+     "reason": "The report gives this number to the Fair Prescription Drug Prices for Americans Act.",
+     "quote": "Price Relief Act - Rep. Khanna, Ro - Prescription drug patent reform H.R. 3775 - Fair Prescription Drug Prices for Americans Act - Rep. Van Drew, Jefferson -"
+    },
+    "us-119-hr-5584": {
+     "reason": "The report gives this number to the Medicaid Third Party Liability Act.",
+     "quote": "- Rep. Arrington, Jodey - payment delivery requirements for MA plans H.R. 5584 - Medicaid Third Party Liability Act - Rep. Burgess, Michael - Impact of Third Party"
+    }
+   }
+  },
+  "0ec21133-8c61-407e-872d-dc08a2915e7d": {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-3775": {
+     "reason": "The report gives this number to the Fair Prescription Drug Prices for Americans Act.",
+     "quote": "Price Relief Act - Rep. Khanna, Ro - Prescription drug patent reform H.R. 3775 - Fair Prescription Drug Prices for Americans Act - Rep. Van Drew, Jefferson -"
+    },
+    "us-119-hr-5584": {
+     "reason": "The report gives this number to the Medicaid Third Party Liability Act.",
+     "quote": "Act - Rep. Panetta, Jimmy - MA provider directory requirements H.R. 5584 - Medicaid Third Party Liability Act - Rep. Burgess, Michael - Impact of Third Party"
+    }
+   }
+  },
+  "2c1e2648-d1da-4d3b-8f42-38a6c89632e2": {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-3775": {
+     "reason": "The report gives this number to the Fair Prescription Drug Prices for Americans Act.",
+     "quote": "Price Relief Act - Rep. Khanna, Ro - Prescription drug patent reform H.R. 3775 - Fair Prescription Drug Prices for Americans Act - Rep. Van Drew, Jefferson -"
+    },
+    "us-119-hr-5584": {
+     "reason": "The report gives this number to the Medicaid Third Party Liability Act.",
+     "quote": "Act - Rep. Panetta, Jimmy - MA provider directory requirements H.R. 5584 - Medicaid Third Party Liability Act - Rep. Burgess, Michael - Impact of Third Party"
+    }
+   }
+  },
+  "15c2ccfe-8aee-48d8-a7de-a06628474bbe": {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-3775": {
+     "reason": "The report gives this number to the Fair Prescription Drug Prices for Americans Act.",
+     "quote": "Price Relief Act - Rep. Khanna, Ro - Prescription drug patent reform H.R. 3775 - Fair Prescription Drug Prices for Americans Act - Rep. Van Drew, Jefferson -"
+    },
+    "us-119-hr-5584": {
+     "reason": "The report gives this number to the Medicaid Third Party Liability Act.",
+     "quote": "Act - Rep. Panetta, Jimmy - MA provider directory requirements H.R. 5584 - Medicaid Third Party Liability Act - Rep. Burgess, Michael - Impact of Third Party"
+    }
+   }
+  },
+  "ed91bb74-25b1-404e-a4ac-a9b346523193": {
+   "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-3775": {
+     "reason": "The report gives this number to the Fair Prescription Drug Prices for Americans Act.",
+     "quote": "Price Relief Act - Rep. Khanna, Ro - Prescription drug patent reform H.R. 3775 - Fair Prescription Drug Prices for Americans Act - Rep. Van Drew, Jefferson -"
+    },
+    "us-119-hr-5584": {
+     "reason": "The report gives this number to the Medicaid Third Party Liability Act.",
+     "quote": "Act - Rep. Panetta, Jimmy - MA provider directory requirements H.R. 5584 - Medicaid Third Party Liability Act - Rep. Burgess, Michael - Impact of Third Party"
+    }
+   }
+  },
+  "1f59298a-f5c9-4d0d-afb4-94c364d2be69": {
+   "client": "AMERICAN ACADEMY OF PEDIATRICS",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-5166": {
+     "reason": "The report gives this number to the Protecting Sensitive Locations Act.",
+     "quote": "of State Reauthorization Act Protecting Sensitive Locations Act (H.R.5166 / S.455) Establishing a Fixed Time Period of Admission and an Extension of Stay"
+    }
+   }
+  },
+  "7b77588e-ef63-4ad2-adcf-1af95ceb62f0": {
+   "client": "AMERICAN ACADEMY OF PEDIATRICS",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-5166": {
+     "reason": "The report gives this number to the Protecting Sensitive Locations Act.",
+     "quote": "of State Reauthorization Act Protecting Sensitive Locations Act (H.R.5166 / S.455) Federal HIV Guidelines Family Detention / DHS policies Unaccompanied Children's"
+    }
+   }
+  },
+  "c4915e30-fda6-44ce-8b78-c1b211894c2e": {
+   "client": "AMERICAN ACADEMY OF PEDIATRICS",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-5166": {
+     "reason": "The report gives this number to the Protecting Sensitive Locations Act.",
+     "quote": "bills (Labor HHS and SFOPS/NSRP) Protecting Sensitive Locations Act (H.R.5166 / S.455) Early Childhood Development programming Family Detention / DHS policies"
+    }
+   }
+  },
+  "f9a97611-7631-4080-ab57-00437d48ce72": {
+   "client": "AMERICAN ACADEMY OF PEDIATRICS",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-5166": {
+     "reason": "The report gives this number to the Protecting Sensitive Locations Act.",
+     "quote": "bills (Labor HHS and SFOPS/NSRP) Protecting Sensitive Locations Act (H.R.5166 / S.455) Early Childhood Development programming H-1Bs for the Physicians and Healthcare"
+    }
+   }
+  },
+  "feb757f8-2692-48ee-912b-fa3c41abe6bd": {
+   "client": "AMERICAN ACADEMY OF PEDIATRICS",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-5166": {
+     "reason": "The report gives this number to the Protecting Sensitive Locations Act.",
+     "quote": "Protecting Free Vaccines Act Protecting Sensitive Locations Act (H.R.5166/S.455) PROTECT Act / Tobacco Product Regulation and Enforcement (H.R.10069/S.5312)"
+    }
+   }
+  },
+  "3d207ca1-0d36-4dea-a158-ec7ef9193754": {
+   "client": "AMERICAN ASSOCIATION FOR JUSTICE",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-s-5238": {
+     "reason": "The report gives this number to the Ending Passenger Rail Forced Arbitration Act.",
+     "quote": "lobbying with regard to Amtrak and the use of forced arbitration. S.5238 - Ending Passenger Rail Forced Arbitration Act."
+    }
+   }
+  },
+  "dd4838a7-6709-4f93-8907-abef65a1de4a": {
+   "client": "AMERICAN COUNCIL OF LIFE INSURERS",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-5360": {
+     "reason": "The report gives this number to the Closing the Racial Wealth Gap Act.",
+     "quote": "Governance Through Diversity Act. Issue: diversity and inclusion. H.R. 5360 - Closing the Racial Wealth Gap Act. Issue: diversity and inclusion. H.R. 281 - Ensuring"
+    },
+    "us-119-s-3680": {
+     "reason": "The report gives this number to a paid family and medical leave tax credit bill.",
+     "quote": "Benefits-proposed tri-agency rule through HHS, Treasury and Labor. S.3680 - Paid Family and Medical Leave Tax Credit Extension and Enhancement Act Diversity and"
+    }
+   }
+  },
+  "7ee50a60-de53-4de9-b50f-c70e65ded141": {
+   "client": "AMERICAN COUNCIL OF LIFE INSURERS",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-5360": {
+     "reason": "The report gives this number to the Closing the Racial Wealth Gap Act.",
+     "quote": "Governance Through Diversity Act. Issue: diversity and inclusion. H.R. 5360 - Closing the Racial Wealth Gap Act. Issue: diversity and inclusion. H.R. 281 - Ensuring"
+    },
+    "us-119-s-3680": {
+     "reason": "The report gives this number to a paid family and medical leave tax credit bill.",
+     "quote": "Benefits-proposed tri-agency rule through HHS, Treasury and Labor. S.3680 - Paid Family and Medical Leave Tax Credit Extension and Enhancement Act Diversity and"
+    }
+   }
+  },
+  "f11fb96a-0d51-4e80-837d-715e6a9134ca": {
+   "client": "AMERICAN COUNCIL OF LIFE INSURERS",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-5360": {
+     "reason": "The report gives this number to the Closing the Racial Wealth Gap Act.",
+     "quote": "Governance Through Diversity Act. Issue: diversity and inclusion. H.R. 5360 - Closing the Racial Wealth Gap Act. Issue: diversity and inclusion. H.R. 281 - Ensuring"
+    },
+    "us-119-s-3680": {
+     "reason": "The report gives this number to a paid family and medical leave tax credit bill.",
+     "quote": "Benefits-proposed tri-agency rule through HHS, Treasury and Labor. S.3680 - Paid Family and Medical Leave Tax Credit Extension and Enhancement Act Diversity and"
+    }
+   }
+  },
+  "49b72d85-b0c7-4dae-b54b-7afde4c1ff5f": {
+   "client": "AMERICAN COUNCIL OF LIFE INSURERS",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-5360": {
+     "reason": "The report gives this number to the Closing the Racial Wealth Gap Act.",
+     "quote": "Governance Through Diversity Act. Issue: diversity and inclusion. H.R. 5360 - Closing the Racial Wealth Gap Act. Issue: diversity and inclusion. H.R. 281 - Ensuring"
+    },
+    "us-119-s-3680": {
+     "reason": "The report gives this number to a paid family and medical leave tax credit bill.",
+     "quote": "Benefits-proposed tri-agency rule through HHS, Treasury and Labor. S.3680 - Paid Family and Medical Leave Tax Credit Extension and Enhancement Act Diversity and"
+    }
+   }
+  },
+  "cf8e7370-fbf8-496c-b9c9-560a4b18fcb4": {
+   "client": "AMERICAN COUNCIL OF LIFE INSURERS",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-5360": {
+     "reason": "The report gives this number to the Closing the Racial Wealth Gap Act.",
+     "quote": "Governance Through Diversity Act. Issue: diversity and inclusion. H.R. 5360 - Closing the Racial Wealth Gap Act. Issue: diversity and inclusion. H.R. 281 - Ensuring"
+    },
+    "us-119-s-3680": {
+     "reason": "The report gives this number to a paid family and medical leave tax credit bill.",
+     "quote": "Benefits-proposed tri-agency rule through HHS, Treasury and Labor. S.3680 - Paid Family and Medical Leave Tax Credit Extension and Enhancement Act Diversity and"
+    }
+   }
+  },
+  "f8b0442d-8909-4782-b643-9223ad610581": {
+   "client": "AMERICAN LAND TITLE ASSOCIATION",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-1608": {
+     "reason": "The report gives this number to the Heirs Empowerment and Inheritance Rights Act.",
+     "quote": "Estate Inheritance Resolution and Succession Act of 2025, Whole bill HR 1608, Heirs Empowerment and Inheritance Rights Act of 2025, Whole bill HR 6644, 21st Century"
+    }
+   }
+  },
+  "330e05fc-23ff-4ed5-ac7c-6ee962441084": {
+   "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-4954": {
+     "reason": "The report gives this number to the Immigrants' Mental Health Act.",
+     "quote": "Budget Reconciliation bill H.R. 4393 The Dignity Act of 2025 H.R. 4954, Immigrants Mental Health Act draft legislation H.R. 2476 Mental Health for Latinos Act"
+    }
+   }
+  },
+  "f0a37eab-adc6-4409-a6e1-4c6550cf9bc6": {
+   "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-4954": {
+     "reason": "The report gives this number to the Immigrants' Mental Health Act.",
+     "quote": "Budget Reconciliation bill H.R. 4393 The Dignity Act of 2025 H.R. 4954, Immigrants Mental Health Act draft legislation Reintroduction of H.R. 9550, Taking"
+    }
+   }
+  },
+  "e9b2920d-1d09-4c6c-acb1-ca74cd3baaa8": {
+   "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-4954": {
+     "reason": "The report gives this number to the Immigrants' Mental Health Act.",
+     "quote": "H.R. 4393 The Dignity Act of 2025 H.R. 4954, Immigrants Mental Health Act draft legislation Reintroduction of H.R. 9550, Taking"
+    }
+   }
+  },
+  "fe14a043-e538-415f-9e08-9dd655a0cc7c": {
+   "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-4954": {
+     "reason": "The report gives this number to the Immigrants' Mental Health Act.",
+     "quote": "H.R. 4393 The Dignity Act of 2025 H.R. 4954, Immigrants Mental Health Act draft legislation Reintroduction of H.R. 9550, Taking"
+    }
+   }
+  },
+  "6336a8b2-47cd-4f59-a4ef-bb5dd0484c68": {
+   "client": "AMERICAN PSYCHOLOGICAL ASSOCIATION SERVICES INC.(FKA AMERICAN PSYCHOLOGICAL ASSN",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-4954": {
+     "reason": "The report gives this number to the Immigrants' Mental Health Act.",
+     "quote": "H.R. 4393 The Dignity Act of 2025 H.R. 4954, Immigrants Mental Health Act draft legislation Reintroduction of H.R. 9550, Taking"
+    }
+   }
+  },
+  "b15c7667-ab20-49ab-b9fc-1d4a10bd996e": {
+   "client": "AMERICAN TRUCKING ASSOCIATIONS",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-5332": {
+     "reason": "The report gives this number to the 2026 Commerce-Justice-Science appropriations bill.",
+     "quote": "related Agencies Act, 2026 - provisions related to EPA GHG3 rules; H.R. 5332 / S. 2354 - Commerce, Justice, Science, and Related Agencies Appropriations Act, 2026 -"
+    }
+   }
+  },
+  "9da96883-7b48-4eaa-a71f-7108a892de5a": {
+   "client": "AMERICAN TRUCKING ASSOCIATIONS",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-5332": {
+     "reason": "The report gives this number to the 2026 Commerce-Justice-Science appropriations bill.",
+     "quote": "related Agencies Act, 2026 - provisions related to EPA GHG3 rules; H.R. 5332 / S. 2354 - Commerce, Justice, Science, and Related Agencies Appropriations Act, 2026 -"
+    }
+   }
+  },
+  "b70edbd4-3a58-44e6-8488-990063206d6b": {
+   "client": "ASSOCIATED BUILDERS AND CONTRACTORS INC",
+   "period": "2025 Q1",
+   "drop_bills": {
+    "us-119-s-1213": {
+     "reason": "Listed under the 118th Congress: the Training America's Workforce Act.",
+     "quote": "Programs, generally. Pell Grant Programs, generally. 118th Congress: S. 1213: the Training America's Workforce Act. H.R. 2851: the National Apprenticeship Act. H.R."
+    }
+   }
+  },
+  "44165d79-b60f-4728-8edd-816932019f78": {
+   "client": "ASSOCIATED BUILDERS AND CONTRACTORS INC",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-s-1213": {
+     "reason": "Listed under the 118th Congress: the Training America's Workforce Act.",
+     "quote": "for High-Paying Skilled Trade Jobs of the Future. 118th Congress: S. 1213: the Training America's Workforce Act. H.R. 2851: the National Apprenticeship Act. H.R."
+    }
+   }
+  },
+  "ebe7803c-974e-4401-984c-b1fd930610fa": {
+   "client": "ASSOCIATED BUILDERS AND CONTRACTORS INC",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-s-1213": {
+     "reason": "Listed under the 118th Congress: the Training America's Workforce Act.",
+     "quote": "for High-Paying Skilled Trade Jobs of the Future. 118th Congress: S. 1213: the Training America's Workforce Act. H.R. 2851: the National Apprenticeship Act. H.R."
+    }
+   }
+  },
+  "241dbc3a-f495-47d7-b139-0b94a993cc7e": {
+   "client": "ASSOCIATED BUILDERS AND CONTRACTORS INC",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-s-1213": {
+     "reason": "Listed under the 118th Congress: the Training America's Workforce Act.",
+     "quote": "for High-Paying Skilled Trade Jobs of the Future. 118th Congress: S. 1213: the Training America's Workforce Act. H.R. 2851: the National Apprenticeship Act. H.R."
+    }
+   }
+  },
+  "89feea63-3f9f-4b4c-9758-6a4f33e68dca": {
+   "client": "ASSOCIATION OF CALIFORNIA EGG FARMERS",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-7576": {
+     "reason": "Typed for H.R. 7567, the Farm Bill the report describes.",
+     "quote": "Monitor H.R. 7576 Farm, Food, and National Security Act of 2026 (Farm Bill); and oppose H.R 4673 Save Our"
+    }
+   }
+  },
+  "e58c23b9-6725-4840-be3a-80177bead5dc": {
+   "client": "ASSOCIATION OF CALIFORNIA EGG FARMERS",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-7576": {
+     "reason": "Typed for H.R. 7567, the Farm Bill the report describes.",
+     "quote": "Monitor H.R. 7576 Farm, Food, and National Security Act of 2026 (Farm Bill) and Senate Agricultural Act of"
+    }
+   }
+  },
+  "7a7f2851-e9bd-4caa-9821-73b6cfa6dbdd": {
+   "client": "ASSOCIATION OF CALIFORNIA EGG FARMERS",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-7576": {
+     "reason": "Typed for H.R. 7567, the Farm Bill the report describes.",
+     "quote": "Monitor H.R. 7576 Farm, Food, and National Security Act of 2026 (Farm Bill) and Senate Agricultural Act of"
+    }
+   }
+  },
+  "1f2e6283-d846-4f7a-ad9d-61661bae92ea": {
+   "client": "ASSOCIATION OF EQUIPMENT MANUFACTURERS",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-6571": {
+     "reason": "The report gives this number to a supply-chain resiliency bill of an earlier Congress.",
+     "quote": "capacity. H.R.5188 - Congressional Trade Authority Act of 2023. H.R.6571 - To establish a critical supply chain resiliency and crisis response program in the"
+    }
+   }
+  },
+  "e19e61b0-c95f-4a2a-8de4-a4a4f5f5680e": {
+   "client": "BAE SYSTEMS, INC.",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "f668f506-e213-4e78-8b4f-5dea71a35436": {
+   "client": "BAE SYSTEMS, INC.",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "f03cc96f-d411-4ace-9901-2ba93fc5d944": {
+   "client": "BAE SYSTEMS, INC.",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "4fe459ab-c0d2-4282-828a-4b879aa203c2": {
+   "client": "BEEHIVE INDUSTRIES, LLC",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "c5086809-a13e-4e49-814b-cf75f03ee645": {
+   "client": "BEEHIVE INDUSTRIES, LLC",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "9d06aa51-0a6b-4295-a0ef-0539cfb4fd49": {
+   "client": "BEEHIVE INDUSTRIES, LLC",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "96f4eab0-8942-4b1b-a10a-707a9fca1b8f": {
+   "client": "CASA, INC.",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-s-2606": {
+     "reason": "The report gives this number to an immigration bill (with H.R. 1511).",
+     "quote": "and Renewing Immigration Provisions of the Immigration Act of 1929 (S.2606/H.R.1511)."
+    }
+   }
+  },
+  "fd98dbcd-9b4a-4760-bcfc-d3d66f30b676": {
+   "client": "CASE NEW HOLLAND INDUSTRIAL INC",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-6879": {
+     "reason": "The report gives this number to the Farm Freedom to Repair Act.",
+     "quote": "3068 Freedom for Agriculture Repair and Maintenance Act (FARM Act); H.R.6879, Farm Freedom to Repair Act; FY 2026 National Defense Authorization Act"
+    }
+   }
+  },
+  "ffb19680-90c2-4c66-8f31-fef45079e8f8": {
+   "client": "CASE NEW HOLLAND INDUSTRIAL INC",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-6879": {
+     "reason": "The report gives this number to the Farm Freedom to Repair Act.",
+     "quote": "3068 Freedom for Agriculture Repair and Maintenance Act (FARM Act); H.R.6879, Farm Freedom to Repair Act; FY 2026 National Defense Authorization Act"
+    }
+   }
+  },
+  "14d8dbb0-e390-4bbb-adf7-5ffc462a95b8": {
+   "client": "CASE NEW HOLLAND INDUSTRIAL INC",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-6879": {
+     "reason": "The report gives this number to the Farm Freedom to Repair Act.",
+     "quote": "3068 Freedom for Agriculture Repair and Maintenance Act (FARM Act); H.R.6879, Farm Freedom to Repair Act; FY 2026 National Defense Authorization Act"
+    }
+   }
+  },
+  "b59074b6-8c90-424c-97d9-dd65bf3bdb70": {
+   "client": "CASE NEW HOLLAND INDUSTRIAL INC",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-6879": {
+     "reason": "The report gives this number to the Farm Freedom to Repair Act.",
+     "quote": "3068 Freedom for Agriculture Repair and Maintenance Act (FARM Act); H.R. 6879, Farm Freedom to Repair Act; FY 2026 National Defense Authorization Act"
+    }
+   }
+  },
+  "60c57db1-0e12-4e8d-a464-00c334a914af": {
+   "client": "CF INDUSTRIES INC",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-7576": {
+     "reason": "Typed for H.R. 7567, the Farm Bill the report describes.",
+     "quote": "Issues related to Farm Bill reauthorization (H.R. 7576) Issues related to fertilizer market dynamics Issues related to Fertilizer Research Act"
+    }
+   }
+  },
+  "a6dd78b4-26d4-40f7-979b-043f77ab3360": {
+   "client": "CF INDUSTRIES INC",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-7576": {
+     "reason": "Typed for H.R. 7567, the Farm Bill the report describes.",
+     "quote": "Issues related to Farm Bill reauthorization (H.R. 7576); Agricultural Act of 2026 (Senate) Issues related to fertilizer market dynamics Issues"
+    }
+   }
+  },
+  "cd77f510-f0d8-416b-a11c-b304e8653c7d": {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2025 Q1",
+   "drop_bills": {
+    "us-119-hr-6461": {
+     "reason": "The National Climate Adaptation and Resilience Strategy Act of an earlier Congress, named as a model for new legislation.",
+     "quote": "Resilience for Security Act of 2023 Potential legislation similar to H.R. 6461/S.3531, National Climate Adaptation and Resilience Strategy Act Potential legislation"
+    },
+    "us-119-s-2714": {
+     "reason": "The CREATE AI Act of the 118th Congress, named as a model for new legislation.",
+     "quote": "Quantum Initiative Potential legislation similar to H.R. 5077/S. 2714, the Creating Resources for Every American To Experiment with Artificial Intelligence"
+    }
+   }
+  },
+  "9540c35a-5726-45ad-aa09-89283b86b0c0": {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-6461": {
+     "reason": "The National Climate Adaptation and Resilience Strategy Act of an earlier Congress, named as a model for new legislation.",
+     "quote": "by Americans (AMERICA) Act Potential legislation similar to H.R. 6461/S. 3531, National Climate Adaptation and Resilience Strategy Act Potential legislation"
+    },
+    "us-119-s-2714": {
+     "reason": "The CREATE AI Act of the 118th Congress, named as a model for new legislation.",
+     "quote": "Quantum Initiative Potential legislation similar to H.R. 5077/S. 2714, the Creating Resources for Every American To Experiment with Artificial Intelligence"
+    }
+   }
+  },
+  "4c04ee95-5e4b-43e5-9a78-41a2504de0f6": {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-6461": {
+     "reason": "The National Climate Adaptation and Resilience Strategy Act of an earlier Congress, named as a model for new legislation.",
+     "quote": "by Americans (AMERICA) Act Potential legislation similar to H.R. 6461/S. 3531, National Climate Adaptation and Resilience Strategy Act Potential legislation"
+    },
+    "us-119-s-2714": {
+     "reason": "The CREATE AI Act of the 118th Congress, named as a model for new legislation.",
+     "quote": "Quantum Initiative Potential legislation similar to H.R. 5077/S. 2714, the Creating Resources for Every American To Experiment with Artificial Intelligence"
+    }
+   }
+  },
+  "96338377-b266-4f3c-9cc7-bb1e0b8f4024": {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-6461": {
+     "reason": "The National Climate Adaptation and Resilience Strategy Act of an earlier Congress, named as a model for new legislation.",
+     "quote": "by Americans (AMERICA) Act Potential legislation similar to H.R. 6461/S. 3531, National Climate Adaptation and Resilience Strategy Act Potential legislation"
+    },
+    "us-119-s-2714": {
+     "reason": "The CREATE AI Act of the 118th Congress, named as a model for new legislation.",
+     "quote": "Quantum Initiative Potential legislation similar to H.R. 5077/S. 2714, the Creating Resources for Every American To Experiment with Artificial Intelligence"
+    }
+   }
+  },
+  "ccb8f0b2-7803-4e16-b48a-399d4429f7a1": {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-6461": {
+     "reason": "The National Climate Adaptation and Resilience Strategy Act of an earlier Congress, named as a model for new legislation.",
+     "quote": "by Americans (AMERICA) Act Potential legislation similar to H.R. 6461/S.3531, National Climate Adaptation and Resilience Strategy Act Potential legislation"
+    },
+    "us-119-s-2714": {
+     "reason": "The CREATE AI Act of the 118th Congress, named as a model for new legislation.",
+     "quote": "Quantum Initiative Potential legislation similar to H.R. 5077/S. 2714, the Creating Resources for Every American To Experiment with Artificial Intelligence"
+    }
+   }
+  },
+  "4de35899-d796-49e2-a6b5-47fb845047c2": {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-6461": {
+     "reason": "The National Climate Adaptation and Resilience Strategy Act of an earlier Congress, named as a model for new legislation.",
+     "quote": "by Americans (AMERICA) Act Potential legislation similar to H.R. 6461/S. 3531, National Climate Adaptation and Resilience Strategy Act Potential legislation"
+    },
+    "us-119-s-2714": {
+     "reason": "The CREATE AI Act of the 118th Congress, named as a model for new legislation.",
+     "quote": "Quantum Initiative Potential legislation similar to H.R. 5077/S. 2714, the Creating Resources for Every American To Experiment with Artificial Intelligence"
+    }
+   }
+  },
+  "3754d07c-7ecc-4531-85c0-e4c3de7642a6": {
+   "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-6461": {
+     "reason": "The National Climate Adaptation and Resilience Strategy Act of an earlier Congress, named as a model for new legislation.",
+     "quote": "by Americans (AMERICA) Act Potential legislation similar to H.R. 6461/S.3531, National Climate Adaptation and Resilience Strategy Act Potential legislation"
+    },
+    "us-119-s-2714": {
+     "reason": "The CREATE AI Act of the 118th Congress, named as a model for new legislation.",
+     "quote": "Quantum Initiative Potential legislation similar to H.R. 5077/S. 2714, the Creating Resources for Every American To Experiment with Artificial Intelligence"
+    }
+   }
+  },
+  "41e70456-5991-49e5-9ede-e7b16943ee13": {
+   "client": "CITIGROUP WASHINGTON INC.",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-s-2381": {
+     "reason": "The report gives this number to the 10 Percent Credit Card Interest Rate Cap Act.",
+     "quote": "Establishing National Innovation for U.S. Stablecoins (GENIUS) Act. S.2381/H.R.1944, the 10 Percent Credit Card Interest Rate Cap Act."
+    }
+   }
+  },
+  "19e9ff1f-4849-4228-8918-0a2552c62d17": {
+   "client": "CITIGROUP WASHINGTON INC.",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-s-2381": {
+     "reason": "The report gives this number to the 10 Percent Credit Card Interest Rate Cap Act.",
+     "quote": "Establishing National Innovation for U.S. Stablecoins (GENIUS) Act. S.2381/H.R.1944, the 10 Percent Credit Card Interest Rate Cap Act."
+    }
+   }
+  },
+  "d4c6a1f6-ad2b-4519-bbb4-6da01cc30cd8": {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-s-2381": {
+     "reason": "The report gives this number to the 10 Percent Credit Card Interest Rate Cap Act.",
+     "quote": "Act of 2025 - all provisions S.1582, GENIUS Act - all provisions S.2381/H.R.1944, the 10 Percent Credit Card Interest Rate Cap Act - all provisions"
+    }
+   }
+  },
+  "e76398fc-fba0-440f-9579-77cc45ab39fb": {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-s-2381": {
+     "reason": "The report gives this number to the 10 Percent Credit Card Interest Rate Cap Act.",
+     "quote": "Act of 2025 - all provisions S.1582, GENIUS Act - all provisions S.2381/H.R.1944, the 10 Percent Credit Card Interest Rate Cap Act - all provisions S.2999, the"
+    }
+   }
+  },
+  "1ab57d94-bc10-4254-8c19-010130b2db6c": {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-s-2381": {
+     "reason": "The report gives this number to the 10 Percent Credit Card Interest Rate Cap Act.",
+     "quote": "Act of 2025 - all provisions S.1582, GENIUS Act - all provisions S.2381/H.R.1944, the 10 Percent Credit Card Interest Rate Cap Act - all provisions S.2999, the"
+    }
+   }
+  },
+  "b744606b-d91e-49b6-8654-03ebd5ba4cc0": {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-s-2381": {
+     "reason": "The report gives this number to the 10 Percent Credit Card Interest Rate Cap Act.",
+     "quote": "Integrity and Regulation Management (FIRM) Act - all provisions S.2381/H.R.1944, the 10 Percent Credit Card Interest Rate Cap Act - all provisions"
+    }
+   }
+  },
+  "4e0e8fcb-6b94-48fb-bd95-80abcb0dcab3": {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-s-2381": {
+     "reason": "The report gives this number to the 10 Percent Credit Card Interest Rate Cap Act.",
+     "quote": "Integrity and Regulation Management (FIRM) Act - all provisions S.2381/H.R.1944, the 10 Percent Credit Card Interest Rate Cap Act - all provisions"
+    }
+   }
+  },
+  "ddd67174-7b65-4550-bd52-cc47357ae443": {
+   "client": "CITIGROUP WASHINGTON, INC.",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-s-2381": {
+     "reason": "The report gives this number to the 10 Percent Credit Card Interest Rate Cap Act.",
+     "quote": "Integrity and Regulation Management (FIRM) Act - all provisions S.2381/H.R.1944, the 10 Percent Credit Card Interest Rate Cap Act - all provisions"
+    }
+   }
+  },
+  "a58f8386-f1d3-41d6-9289-d7d75edb92e6": {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-6371": {
+     "reason": "The report describes a Medicare budget neutrality bill.",
+     "quote": "of 2021 Dr. Lorna Breen Health Care Provider Protection Act PREVAIL HR 6371 - budget neutrality bill EDUCATE Act - Murphy DEI Bill HR 2369 - VALID Act FDA final"
+    }
+   }
+  },
+  "e6531fc9-dfca-4aef-8cb8-0d813eb53736": {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-6371": {
+     "reason": "The report describes a Medicare budget neutrality bill.",
+     "quote": "Primary Care and Health Workforce Expansion Act Gene Therapy PREVAIL HR 6371 - budget neutrality bill HR 2369 - VALID Act FDA final rule on LDTs Pandemic All-Hazards"
+    }
+   }
+  },
+  "a0fcd8f8-93af-46d5-ba01-f882cea34f78": {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-6371": {
+     "reason": "The report describes a Medicare budget neutrality bill.",
+     "quote": "Act Primary Care and Health Workforce Expansion Act Gene Therapy HR 6371 - budget neutrality bill S. 1546/H.R. 3152 The Patent Eligibility Restoration Act Cures"
+    }
+   }
+  },
+  "f4dfdec3-d802-4136-a2c9-2ea8d016205f": {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-6371": {
+     "reason": "The report describes a Medicare budget neutrality bill.",
+     "quote": "Act Primary Care and Health Workforce Expansion Act Gene Therapy HR 6371 - budget neutrality bill S. 1546/H.R. 3152 The Patent Eligibility Restoration Act Cures"
+    }
+   }
+  },
+  "2a706610-6e55-44f1-b32b-a99c7de9aeeb": {
+   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-6371": {
+     "reason": "The report describes a Medicare budget neutrality bill.",
+     "quote": "Act Primary Care and Health Workforce Expansion Act Gene Therapy HR 6371 - budget neutrality bill S. 1546/H.R. 3152 The Patent Eligibility Restoration Act Cures"
+    }
+   }
+  },
+  "aacf2897-92cd-4f89-8cfc-84bf7785a086": {
+   "client": "CONFERENCE OF PROVINCIALS OF NORTH AMERICA",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-s-3410": {
+     "reason": "The report gives this number to the Reuniting Families Act.",
+     "quote": "oppression. Today, that legacy is at risk. REUNITING FAMILIES ACT (S. 3410 / H.R. 6565): Letter to Congress endorsing the Reuniting Families Act of 2025 that would"
+    }
+   }
+  },
+  "10f471b1-c0e0-4733-88ba-5f99d420b6a2": {
+   "client": "CONSUMER TECHNOLOGY ASSOCIATION",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-s-1699": {
+     "reason": "The AM for Every Vehicle Act, with H.R. 3413, of an earlier Congress.",
+     "quote": "issues relating to AM radio and the AM for Every Vehicle Act (S. 1699/H.R. 3413)"
+    }
+   }
+  },
+  "679cd563-8871-4b09-b7b3-c60ee9cad414": {
+   "client": "CONSUMER TECHNOLOGY ASSOCIATION",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-s-1699": {
+     "reason": "The AM for Every Vehicle Act, with H.R. 3413, of an earlier Congress.",
+     "quote": "issues relating to AM radio and the AM for Every Vehicle Act (S. 1699/H.R. 3413)"
+    }
+   }
+  },
+  "2e744fe3-4c9a-47b9-9014-644fc29a2b46": {
+   "client": "DPWN HOLDINGS (USA) INC. (FORMERLY KNOWN AS DEUTSCHE POST WORLD NET-USA, INC.)",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-3447": {
+     "reason": "The report gives this number to a bill on weight limits for hydrogen vehicles.",
+     "quote": "HR 3447: Authorize hydrogen powered vehicles to exceed certain weight limits in parity with"
+    }
+   }
+  },
+  "331923d6-0685-40a3-9038-b062e640a047": {
+   "client": "EDISON ELECTRIC INSTITUTE",
+   "period": "2025 Q1",
+   "drop_bills": {
+    "us-119-s-1399": {
+     "reason": "The report gives this number to the Building American Energy Security Act of an earlier Congress.",
+     "quote": "Reform Act of 2024; S. 2651, the SITE Act; S. 1456, the SPUR Act; S. 1399, the Building American Energy Security Act; S. 1521, Community and Hydropower"
+    }
+   }
+  },
+  "076b44f9-2147-45b0-a296-1d0e422bfd3c": {
+   "client": "ENTOMOLOGICAL SOCIETY OF AMERICA",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-s-1837": {
+     "reason": "The report gives this number to the Spotted Lanternfly Research and Development Act.",
+     "quote": "Issues pertaining to re-introduction, all provisions. H.R. 3867, S. 1837, Spotted Lanternfly Research and Development Act, Issues pertaining to re-introduction,"
+    }
+   }
+  },
+  "51b9daea-c905-4765-80af-535f7f41d935": {
+   "client": "FDD ACTION",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-s-4697": {
+     "reason": "The report gives this number to the Stop TNR Act of 2026.",
+     "quote": "Act of 2025, all provisions. S. 3181, REVOKE Act, all provisions. S. 4697, Stop TNR Act of 2026, all provisions. S. 4699, Guaranteeing Universal Access to"
+    }
+   }
+  },
+  "e5821df5-c2cf-47ed-aa30-1bcf079d8f85": {
+   "client": "FIGHTING APARTHEID CONFRONTATION TRANSFORMATION SYSTEMS, INC.",
+   "period": "2026 Q4",
+   "not_ai": [
+    {
+     "reason": "Names AI tools only as the source of its text; it does not lobby on AI.",
+     "quote": "According to AI COPIOLIT AND GOOGLE AI MODE"
+    }
+   ]
+  },
+  "c8ad056f-2324-4efa-9c6a-b34eaf1f72f4": {
+   "client": "FIRSTENERGY SERVICES COMPANY",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-3210": {
+     "reason": "The report gives this number to the Book Minimum Tax Repeal Act.",
+     "quote": "Act Implementation S. 1559. Book Minimum Tax Repeal Act (Barrasso) HR 3210 Book Minimum Tax Repeal Act (Arrington)\""
+    }
+   }
+  },
+  "dc10603a-9834-41b4-b3ff-2a6f2866c987": {
+   "client": "FIRSTENERGY SERVICES COMPANY",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-3210": {
+     "reason": "The report gives this number to the Book Minimum Tax Repeal Act.",
+     "quote": "Act Implementation S. 1559. Book Minimum Tax Repeal Act (Barrasso) HR 3210 Book Minimum Tax Repeal Act (Arrington)\""
+    }
+   }
+  },
+  "570e96e6-c38a-4d04-aabc-5997ce491eaa": {
+   "client": "FIRSTENERGY SERVICES COMPANY",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-3210": {
+     "reason": "The report gives this number to the Book Minimum Tax Repeal Act.",
+     "quote": "Act Implementation S. 1559. Book Minimum Tax Repeal Act (Barrasso) HR 3210 Book Minimum Tax Repeal Act (Arrington)\""
+    }
+   }
+  },
+  "36708f73-d90b-45f0-9186-ecbc31f89d6b": {
+   "client": "FIRSTENERGY SERVICES COMPANY",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-3210": {
+     "reason": "The report gives this number to the Book Minimum Tax Repeal Act.",
+     "quote": "changes to CAMT S. 1559. Book Minimum Tax Repeal Act (Barrasso) HR 3210 Book Minimum Tax Repeal Act (Arrington)"
+    }
+   }
+  },
+  "98e2bbc1-3b61-4a60-abf5-886fcc98a5ad": {
+   "client": "FIRSTENERGY SERVICES COMPANY",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-3210": {
+     "reason": "The report gives this number to the Book Minimum Tax Repeal Act.",
+     "quote": "changes to CAMT S. 1559. Book Minimum Tax Repeal Act (Barrasso) HR 3210 Book Minimum Tax Repeal Act (Arrington)"
+    }
+   }
+  },
+  "d66df058-ae90-4aab-97b0-020b8e690424": {
+   "client": "FIRSTENERGY SERVICES COMPANY",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-3210": {
+     "reason": "The report gives this number to the Book Minimum Tax Repeal Act.",
+     "quote": "changes to CAMT S. 1559. Book Minimum Tax Repeal Act (Barrasso) HR 3210 Book Minimum Tax Repeal Act (Arrington)"
+    }
+   }
+  },
+  "37e3570e-2ba9-4db7-95b9-8bace5a05115": {
+   "client": "HONEYWELL INTERNATIONAL",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-s-3292": {
+     "reason": "The report gives this number to the 2026 energy and water appropriations bill.",
+     "quote": "to Montreal Protocol (H.R.4779) FY26 Department of Energy (H.R.4553/S.3292) FY26 MilCon-VA Appropriations (H.R.3944) FY26 Ag.Leg Branch, MCVA Minibus (H.R.5371)"
+    }
+   }
+  },
+  "2200066d-d8e5-4443-ae06-253b8fbb1be8": {
+   "client": "INTERNATIONAL FRESH PRODUCE ASSOCIATION (FKA UNITED FRESH PRODUCE ASSOCIATION)",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-4873": {
+     "reason": "The report gives this number to the Food Supply Chain Capacity and Resiliency Act.",
+     "quote": "2720 strengthening Organic Agricultural Research (SOAR) Act of 2023; H. R. 4873 Food Supply Chain Capacity and Resiliency Act; HR 41 27 Fair Access to Agriculture"
+    }
+   }
+  },
+  "f690e797-9316-4baa-9000-98451db8544d": {
+   "client": "INTERNATIONAL FRESH PRODUCE ASSOCIATION (FKA UNITED FRESH PRODUCE ASSOCIATION)",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-4873": {
+     "reason": "The report gives this number to the Food Supply Chain Capacity and Resiliency Act.",
+     "quote": "2720 strengthening Organic Agricultural Research (SOAR) Act of 2023; H. R. 4873 Food Supply Chain Capacity and Resiliency Act; HR 41 27 Fair Access to Agriculture"
+    }
+   }
+  },
+  "718f68d9-6744-4cec-baec-2cf93362b597": {
+   "client": "INTERNATIONAL FRESH PRODUCE ASSOCIATION (FKA UNITED FRESH PRODUCE ASSOCIATION)",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-4873": {
+     "reason": "The report gives this number to the Food Supply Chain Capacity and Resiliency Act.",
+     "quote": "2720 strengthening Organic Agricultural Research (SOAR) Act of 2023; H. R. 4873 Food Supply Chain Capacity and Resiliency Act; HR 41 27 Fair Access to Agriculture"
+    }
+   }
+  },
+  "eb284ddf-6d76-4378-a4c2-67276f69666b": {
+   "client": "INTERNATIONAL FRESH PRODUCE ASSOCIATION (FKA UNITED FRESH PRODUCE ASSOCIATION)",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-4873": {
+     "reason": "The report gives this number to the Food Supply Chain Capacity and Resiliency Act.",
+     "quote": "2720 strengthening Organic Agricultural Research (SOAR) Act of 2023; H. R. 4873 Food Supply Chain Capacity and Resiliency Act; HR 41 27 Fair Access to Agriculture"
+    }
+   }
+  },
+  "6ed092b3-3c0c-4738-a1d8-90195bbe893d": {
+   "client": "INTERNATIONAL FRESH PRODUCE ASSOCIATION (FKA UNITED FRESH PRODUCE ASSOCIATION)",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-4873": {
+     "reason": "The report gives this number to the Food Supply Chain Capacity and Resiliency Act.",
+     "quote": "2720 strengthening Organic Agricultural Research (SOAR) Act of 2023; H. R. 4873 Food Supply Chain Capacity and Resiliency Act; HR 41 27 Fair Access to Agriculture"
+    }
+   }
+  },
+  "88a819c8-f2af-4cc6-a7a3-825f39504444": {
+   "client": "KROGER CO",
+   "period": "2025 Q1",
+   "drop_bills": {
+    "us-119-hr-1770": {
+     "reason": "The report gives this number to the Equitable Community Access to Pharmacist Services Act.",
+     "quote": "Pricing; S. 260, H.R. 704 - Promoting Access to Diabetic Shoes Act; H.R. 1770 - Equitable Community Access to Pharmacist Services Act; S. 127 - Pharmacy Benefit"
+    }
+   }
+  },
+  "740d9639-6954-4e80-8df6-1893e74d3663": {
+   "client": "KROGER CO",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-1770": {
+     "reason": "The report gives this number to the Equitable Community Access to Pharmacist Services Act.",
+     "quote": "Pricing; S. 260, H.R. 704 - Promoting Access to Diabetic Shoes Act; H.R. 1770 - Equitable Community Access to Pharmacist Services Act; S. 127 - Pharmacy Benefit"
+    }
+   }
+  },
+  "fe894dbb-ba94-4085-a5be-350df51c11fa": {
+   "client": "KROGER CO",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-1770": {
+     "reason": "The report gives this number to the Equitable Community Access to Pharmacist Services Act.",
+     "quote": "Pricing; S. 260, H.R. 704 - Promoting Access to Diabetic Shoes Act; H.R. 1770 - Equitable Community Access to Pharmacist Services Act; S. 127 - Pharmacy Benefit"
+    }
+   }
+  },
+  "6002274d-4f18-4eb8-ac85-676f28d8ec0f": {
+   "client": "KROGER CO",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-1770": {
+     "reason": "The report gives this number to the Equitable Community Access to Pharmacist Services Act.",
+     "quote": "Pricing; S. 260, H.R. 704 - Promoting Access to Diabetic Shoes Act; H.R. 1770 - Equitable Community Access to Pharmacist Services Act; S. 127 - Pharmacy Benefit"
+    }
+   }
+  },
+  "a45a2249-b9cd-4bd3-966b-42f8789cf072": {
+   "client": "KROGER CO",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-1770": {
+     "reason": "The report gives this number to the Equitable Community Access to Pharmacist Services Act.",
+     "quote": "Pricing; S. 260, H.R. 704 - Promoting Access to Diabetic Shoes Act; H.R. 1770 - Equitable Community Access to Pharmacist Services Act; S. 127 - Pharmacy Benefit"
+    }
+   }
+  },
+  "9ade456d-63ac-46ea-8d4a-4280b9b48118": {
+   "client": "KUWAIT & GULF LINK HOLDING",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "e441d916-cf10-4400-bcf7-b6728601a16a": {
+   "client": "KUWAIT & GULF LINK HOLDING",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "50496578-4fc4-42f4-b018-46a6bfee3083": {
+   "client": "KUWAIT & GULF LINK HOLDING",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "1d5b0a99-9418-4c3d-8288-9db0021a7d90": {
+   "client": "LOCKHEED MARTIN CORPORATION",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "44894ab4-80a1-4489-b131-7a72f8b7f2df": {
+   "client": "LOCKHEED MARTIN CORPORATION",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "834d0cd1-76c9-4f21-a901-7b3715f4e123": {
+   "client": "LOCKHEED MARTIN CORPORATION",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "4941daff-6249-423e-ad3f-1f2eeac7210c": {
+   "client": "MICHELIN NORTH AMERICA, INC.",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "141ee53c-a101-4bc3-b214-16f635dc9cc2": {
+   "client": "MICHELIN NORTH AMERICA, INC.",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "1407cc02-5554-49ff-ba35-475dcc27d847": {
+   "client": "MICHELIN NORTH AMERICA, INC.",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "ef0a3e74-a48a-496b-a5a5-9390d3cf43c5": {
+   "client": "NATIONAL GRID",
+   "period": "2025 Q1",
+   "drop_bills": {
+    "us-119-s-1399": {
+     "reason": "The report gives this number to the Building American Energy Security Act of an earlier Congress.",
+     "quote": "1 Lower Energy Costs Act; H.R. 3746, Fiscal Responsibilities Act; S. 1399, Building American Energy Security Act; S. 1456, Spur Permitting of Underdeveloped"
+    }
+   }
+  },
+  "7f9e064a-99d1-454a-9b3f-d9282f903a85": {
+   "client": "NOVELIS INC.",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-6159": {
+     "reason": "The report gives this number, with S. 1189, to a recycling act of 2023, an earlier Congress.",
+     "quote": "the Recycling Infrastructure and Accessibility Act of 2023 (S.1189/H.R.6159) and the Recycling and Composting Accountability Act (S.1194/H.R.4040)."
+    }
+   }
+  },
+  "1acaa145-c524-4baf-9f9d-7bdd4adcbee8": {
+   "client": "NOVELIS INC.",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-6159": {
+     "reason": "The report gives this number, with S. 1189, to a recycling act of 2023, an earlier Congress.",
+     "quote": "the Recycling Infrastructure and Accessibility Act of 2023 (S.1189/H.R.6159) and the Recycling and Composting Accountability Act (S.1194/H.R.4040)."
+    }
+   }
+  },
+  "1a1cbf0d-1924-4276-9055-02aecab52196": {
+   "client": "NOVELIS INC.",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-6159": {
+     "reason": "The report gives this number, with S. 1189, to a recycling act of 2023, an earlier Congress.",
+     "quote": "the Recycling Infrastructure and Accessibility Act of 2023 (S.1189, H.R.6159) and the Recycling and Composting Accountability Act (S.1194/H.R.4040), aka The Steward"
+    }
+   }
+  },
+  "99a76a76-cd63-441f-8ded-ccf9cfbb6e43": {
+   "client": "NOVELIS INC.",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-6159": {
+     "reason": "The report gives this number, with S. 1189, to a recycling act of 2023, an earlier Congress.",
+     "quote": "the Recycling Infrastructure and Accessibility Act of 2023 (S.1189, H.R.6159) and the Recycling and Composting Accountability Act (S.1194/H.R.4040), aka The Steward"
+    }
+   }
+  },
+  "fc872656-3c12-45e0-98b3-ee5605cc148d": {
+   "client": "PRIVORO",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "2340c1fe-fc37-4dc1-9abb-36f4efc2cdfa": {
+   "client": "PRIVORO",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "5704bafe-2011-49db-9b4b-78402d404bc8": {
+   "client": "PRIVORO",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "2e4fed14-5955-4c98-a901-b55a3139f01a": {
+   "client": "REAL ESTATE ROUNDTABLE",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-4640": {
+     "reason": "Listed among bank-capital rules beside S. 2155, a 2018 law; nothing on AI or pricing.",
+     "quote": "Regulations (Volker Rule, Credit Risk Retention, OTC Derivatives) H.R. 4640, S. 2155 Basel III, Liquidity Coverage Ration, HVCRE Rule, S. 2155, Basel III Endgame"
+    }
+   }
+  },
+  "a702749b-09ea-41b6-aebc-4897cbc0e316": {
+   "client": "REAL ESTATE ROUNDTABLE",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-4640": {
+     "reason": "Listed among bank-capital rules beside S. 2155, a 2018 law; nothing on AI or pricing.",
+     "quote": "Regulations (Volker Rule, Credit Risk Retention, OTC Derivatives) H.R. 4640, S. 2155 Basel III, Liquidity Coverage Ration, HVCRE Rule, S. 2155, Basel III Endgame"
+    }
+   }
+  },
+  "e7c1f8b4-4155-470d-af02-bfb288a58492": {
+   "client": "REAL ESTATE ROUNDTABLE",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-hr-4640": {
+     "reason": "Listed among bank-capital rules beside S. 2155, a 2018 law; nothing on AI or pricing.",
+     "quote": "Regulations (Volker Rule, Credit Risk Retention, OTC Derivatives) H.R. 4640, S. 2155 Basel III, Liquidity Coverage Ration, HVCRE Rule, S. 2155, Basel III Endgame"
+    }
+   }
+  },
+  "05685a02-243d-4dec-99bc-d8a34607b872": {
+   "client": "REAL ESTATE ROUNDTABLE",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-hr-4640": {
+     "reason": "Listed among bank-capital rules beside S. 2155, a 2018 law; nothing on AI or pricing.",
+     "quote": "Regulations (Volker Rule, Credit Risk Retention, OTC Derivatives) H.R. 4640, S. 2155 Basel III, Liquidity Coverage Ration, HVCRE Rule, S. 2155, Basel III Endgame"
+    }
+   }
+  },
+  "b35dd926-5768-4f09-8886-78cb8b04e566": {
+   "client": "REAL ESTATE ROUNDTABLE",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-4640": {
+     "reason": "Listed among bank-capital rules beside S. 2155, a 2018 law; nothing on AI or pricing.",
+     "quote": "Regulations (Volker Rule, Credit Risk Retention, OTC Derivatives) H.R. 4640, S. 2155 Basel III, Liquidity Coverage Ration, HVCRE Rule, S. 2155, Basel III Endgame"
+    }
+   }
+  },
+  "69313fd9-d81f-4f95-8124-aba23fd1d084": {
+   "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-s-3680": {
+     "reason": "The report gives this number to a paid family and medical leave tax credit bill.",
+     "quote": "- I-PLAN Act of 2025 H.R. 3089 - More Paid Leave for Americans Act S. 3680 - Paid Family and Medical Leave (PFML) Tax Credit Extension and Enhancement Act Pub. L."
+    }
+   }
+  },
+  "53b47c5e-0edf-4a79-a9b8-4a6c9cf87d2a": {
+   "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-s-3339": {
+     "reason": "Typed for S. 3319, the Senate companion of H.R. 6621, the Workforce of the Future Act.",
+     "quote": "Workforce for America Act of 2026 (WIOA Reauthorization) H.R. 6621/S. 3339 - Workforce of the Future Act of 2025 H.R. 1611/S. 2740 - Recommending Artificial"
+    }
+   }
+  },
+  "4adcb69f-1318-4585-9ef5-b82cf002e03d": {
+   "client": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-s-3339": {
+     "reason": "Typed for S. 3319, the Senate companion of H.R. 6621, the Workforce of the Future Act.",
+     "quote": "H.R. 6621/S. 3339 - Workforce of the Future Act of 2025 H.R. 1611/S. 2740 - Recommending Artificial"
+    }
+   }
+  },
+  "8437b9e4-fa76-44ca-ba54-ec93967d3e9b": {
+   "client": "SOUTHERN CALIFORNIA PUBLIC POWER AUTHORITY (SCPPA)",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-s-1699": {
+     "reason": "The Streamline Small Cell Deployment Act of an earlier Congress.",
+     "quote": "FCC 6GHz Spectrum Sharing; Streamline Small Cell Deployment Act (S.1699); S.2012 the Restoring Local Control Over Public Infrastructure Act. Energy related"
+    }
+   }
+  },
+  "0898d622-7072-4b3b-b5df-a61ae0bb1305": {
+   "client": "SOUTHERN CALIFORNIA PUBLIC POWER AUTHORITY (SCPPA)",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-s-1699": {
+     "reason": "The Streamline Small Cell Deployment Act of an earlier Congress.",
+     "quote": "FCC 6GHz Spectrum Sharing; Streamline Small Cell Deployment Act (S.1699); S.2012 the Restoring Local Control Over Public Infrastructure Act. Energy related"
+    }
+   }
+  },
+  "e5b1983d-c352-47d8-b8f9-ce1ebda6e65a": {
+   "client": "SOUTHERN CALIFORNIA PUBLIC POWER AUTHORITY (SCPPA)",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-s-1699": {
+     "reason": "The Streamline Small Cell Deployment Act of an earlier Congress.",
+     "quote": "FCC 6GHz Spectrum Sharing; Streamline Small Cell Deployment Act (S.1699); S.2012 the Restoring Local Control Over Public Infrastructure Act. Energy related"
+    }
+   }
+  },
+  "da635a73-5f44-47b2-a39a-1ecbd6729d94": {
+   "client": "SOUTHERN CALIFORNIA PUBLIC POWER AUTHORITY (SCPPA)",
+   "period": "2026 Q1",
+   "drop_bills": {
+    "us-119-s-1699": {
+     "reason": "The Streamline Small Cell Deployment Act of an earlier Congress.",
+     "quote": "FCC 6GHz Spectrum Sharing; Streamline Small Cell Deployment Act (S.1699); S.2012 the Restoring Local Control Over Public Infrastructure Act. Energy related"
+    }
+   }
+  },
+  "5e656efd-d574-4897-b802-7f80e232a593": {
+   "client": "SOUTHERN CALIFORNIA PUBLIC POWER AUTHORITY (SCPPA)",
+   "period": "2026 Q2",
+   "drop_bills": {
+    "us-119-s-1699": {
+     "reason": "The Streamline Small Cell Deployment Act of an earlier Congress.",
+     "quote": "FCC 6GHz Spectrum Sharing; Streamline Small Cell Deployment Act (S.1699); S.2012 the Restoring Local Control Over Public Infrastructure Act. Energy related"
+    }
+   }
+  },
+  "8204ae6b-60c5-446a-90b1-881df2662ade": {
+   "client": "SOUTHERN CALIFORNIA PUBLIC POWER AUTHORITY (SCPPA)",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-s-1699": {
+     "reason": "The Streamline Small Cell Deployment Act of an earlier Congress.",
+     "quote": "FCC 6GHz Spectrum Sharing; Streamline Small Cell Deployment Act (S.1699); S.2012 the Restoring Local Control Over Public Infrastructure Act. Energy related"
+    }
+   }
+  },
+  "adda6a8d-6ad3-4258-a151-ecc0180c0940": {
+   "client": "SOUTHERN METHODIST UNIVERSITY",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-s-3292": {
+     "reason": "The report gives this number to the 2026 energy and water appropriations bill.",
+     "quote": "5304 and S. 2587 Labor-H, H.R. 4552 and S.2465 T-HUD, H.R. 4553 and S.3292 Energy and Water, H.R. 4754 and S. 2431 Interior, H.R. 4213 (no senate bill) DHS"
+    }
+   }
+  },
+  "a302039b-7fe2-4d60-b8a5-a701b9c56b9a": {
+   "client": "SYNMAX INTELLIGENCE",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "Issues related to maritime domain awareness H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 H.R. 4016 - Department of"
+    }
+   }
+  },
+  "4554e06d-b85c-4060-9bbf-a4a47d7ff445": {
+   "client": "SYNMAX INTELLIGENCE",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "Issues related to maritime domain awareness H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 H.R. 4016 - Department of"
+    }
+   }
+  },
+  "88841765-79ae-49b3-8f05-96961d4962b8": {
+   "client": "THE ALS ASSOCIATION",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-4142": {
+     "reason": "The report gives this number to the 2026 agriculture appropriations bill.",
+     "quote": "number of ALS clinical trials by funding its own early phase trials. H.R. 4142 - Agriculture, Rural Development, Food and Drug Administration, and Related Agencies"
+    }
+   }
+  },
+  "1a6a033a-4caf-441f-b920-06f37c62b24b": {
+   "client": "UNITED LAUNCH ALLIANCE",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "95ca9488-ed8d-4193-988f-b5ec1063048a": {
+   "client": "UNITED LAUNCH ALLIANCE",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "bcc7baf7-49c5-4c52-8287-78fecbc06b3d": {
+   "client": "UNITED LAUNCH ALLIANCE",
+   "period": "2025 Q4",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "1c83f5ce-88e5-4417-8d35-214f8b17538d": {
+   "client": "WHOOP, INC.",
+   "period": "2025 Q2",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "c9142a15-4d8b-4ff0-a30c-33ab55e67014": {
+   "client": "WHOOP, INC.",
+   "period": "2025 Q3",
+   "drop_bills": {
+    "us-119-hr-3434": {
+     "reason": "Typed for H.R. 3838, the defense authorization bill the report describes.",
+     "quote": "H.R. 3434 - The National Defense Authorization Act for Fiscal Year 2026 S. 2296 - The National"
+    }
+   }
+  },
+  "04fcd540-b41d-4f97-936d-9be44fee5bdf": {
+   "client": "WORKERS INJURY LAW & ADVOCACY GROUP",
+   "period": "2026 Q3",
+   "drop_bills": {
+    "us-119-hr-6461": {
+     "reason": "A bill on Black Lung benefits, by the report's own description.",
+     "quote": "to treat under FECA HR 8822- Support preventing overpayments in FECA HR 6461 Supporting improving Black Lung benefits HR 8823, fraud in the FECA program HR 9869"
+    }
+   }
+  }
+ },
+ "self": {
+  "400746234|72898": {
+   "self": true,
+   "registrant": "AIDS UNITED",
+   "client": "AIDS UNITED",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: less than $5,000; Method A",
+   "filing": "8e310de6-2b1e-4154-91d9-d59c69b998c0"
+  },
+  "400545627|192740": {
+   "self": false,
+   "registrant": "LOPER CONSULTING LLC",
+   "client": "AMERICAN MEDICAL ASSOCIATION",
+   "reason": "Reports income: an outside firm or lobbyist, not the organization itself.",
+   "quote": "INCOME relating to lobbying activities: $40,000.00",
+   "filing": "2f7346ff-078e-4aba-8d63-8c54ea0bf111"
+  },
+  "401107364|54800": {
+   "self": true,
+   "registrant": "AMERICAN STATISTICAL ASSOCIATION",
+   "client": "AMERICAN STATISTICAL ASSOCIATION",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: less than $5,000; Method A",
+   "filing": "772cd317-daf0-44f8-a734-1f6b8e92e457"
+  },
+  "401104863|51532": {
+   "self": true,
+   "registrant": "APPLIED INTUITION",
+   "client": "APPLIED INTUITION",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $290,000.00; Method A",
+   "filing": "852e4e50-949f-4a12-b6ee-55cf92179096"
+  },
+  "401108565|60395": {
+   "self": true,
+   "registrant": "ASTRANIS",
+   "client": "ASTRANIS",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $330,000.00; Method A",
+   "filing": "38e1fd2d-b645-4aa4-be92-7a7e92118041"
+  },
+  "401110632|72985": {
+   "self": true,
+   "registrant": "AUTONOMOUS DEFENSE TECHNOLOGIES CORP",
+   "client": "AUTONOMOUS DEFENSE TECHNOLOGIES CORP",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $140,000.00; Method A",
+   "filing": "186ef35c-aed4-474a-b404-137e5922c748"
+  },
+  "401107675|56181": {
+   "self": true,
+   "registrant": "CALPORTLAND COMPANY",
+   "client": "CALPORTLAND COMPANY",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $290,000.00; Method A",
+   "filing": "7dfb735c-404c-41cb-82f9-264dc5f8bebf"
+  },
+  "401108799|61107": {
+   "self": true,
+   "registrant": "CINTAS",
+   "client": "CINTAS",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $480,000.00; Method A",
+   "filing": "d1226b83-d905-4570-ae02-ab1711be9f9e"
+  },
+  "400391825|190023": {
+   "self": false,
+   "registrant": "MR. MICHAEL COOPER",
+   "client": "CITY OF ENID",
+   "reason": "Reports income: an outside firm or lobbyist, not the organization itself.",
+   "quote": "INCOME relating to lobbying activities: $30,000.00",
+   "filing": "4cfc4343-a72b-484f-9916-ff1793e58c55"
+  },
+  "401107353|54818": {
+   "self": true,
+   "registrant": "CLASSIFIED POLITICAL CONSULTANTS LLC.",
+   "client": "CLASSIFIED POLITICAL CONSULTANTS LLC.",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: less than $5,000; Method A",
+   "filing": "a6facef1-b3a8-43c0-96f6-fe536ec543e5"
+  },
+  "401106815|52434": {
+   "self": true,
+   "registrant": "CSPI ACTION FUND",
+   "client": "CSPI ACTION FUND",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $10,288.00; Method A",
+   "filing": "70c37e0a-10cc-4937-b542-a73c892123d5"
+  },
+  "401108482|61968": {
+   "self": true,
+   "registrant": "CURIO",
+   "client": "CURIO",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $6,200.00; Method A",
+   "filing": "a6f3cb58-309a-495b-8917-4fbd7487aef2"
+  },
+  "401108896|61399": {
+   "self": true,
+   "registrant": "DH DIAGNOSTICS LLC",
+   "client": "DH DIAGNOSTICS, LLC",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $310000.00; Method A",
+   "filing": "77f26974-8802-4fab-adf4-06f17f18bfd1"
+  },
+  "401109092|63396": {
+   "self": true,
+   "registrant": "EARTHWORKS",
+   "client": "EARTHWORKS",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $40,000.00; Method B",
+   "filing": "32d21e2c-39f2-48df-a433-0cafcb572fd4"
+  },
+  "401107491|55962": {
+   "self": true,
+   "registrant": "ELUSYS THERAPEUTICS INC FKA NIGHTHAWK BIOSCIENCES, INC.",
+   "client": "ELUSYS THERAPEUTICS INC FKA NIGHTHAWK BIOSCIENCES, INC.",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $280,000.00; Method C",
+   "filing": "bf444198-65ce-4717-9283-00b79f6ad690"
+  },
+  "401109044|63183": {
+   "self": true,
+   "registrant": "FIREARMS POLICY COALITION, INC.",
+   "client": "FIREARMS POLICY COALITION, INC.",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $90,000.00; Method A",
+   "filing": "e9af16f8-4e35-4cd4-9021-0994af0a47a2"
+  },
+  "401107820|57002": {
+   "self": true,
+   "registrant": "GREENTECH MINERALS HOLDINGS LLC (FKA GREENMET CONSULTING)",
+   "client": "GREENTECH MINERALS HOLDINGS LLC (FKA GREENMET CONSULTING)",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: less than $5,000; Method A",
+   "filing": "179df2cc-3c71-47a8-846d-8e6544d145b9"
+  },
+  "401109913|68717": {
+   "self": true,
+   "registrant": "GRVTY, INC",
+   "client": "GRVTY, INC",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $142672.95; Method C",
+   "filing": "bbb381ee-fe32-4818-aa51-0ac6cbbc0507"
+  },
+  "401110101|69937": {
+   "self": true,
+   "registrant": "HIDDEN LEVEL, INC.",
+   "client": "HIDDEN LEVEL, INC.",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $204,000.00; Method A",
+   "filing": "4231fb46-d44e-4c7f-bf03-e5dd04ae7896"
+  },
+  "401110115|70193": {
+   "self": true,
+   "registrant": "INCLUSIVE ABUNDANCE ACTION",
+   "client": "INCLUSIVE ABUNDANCE ACTION",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: less than $5,000; Method A",
+   "filing": "be7aa42a-24b7-4bcb-a98d-debeb9e001bd"
+  },
+  "401106782|52349": {
+   "self": true,
+   "registrant": "KOPPERS INC.",
+   "client": "KOPPERS, INC.",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $260,000.00; Method C",
+   "filing": "e3fcedc5-6b01-42b0-b44a-8534c620a1f2"
+  },
+  "401107472|55541": {
+   "self": true,
+   "registrant": "LEAGUE OF SOUTHEASTERN CREDIT UNIONS",
+   "client": "LEAGUE OF SOUTHEASTERN CREDIT UNIONS",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $70,000.00; Method A",
+   "filing": "39b053d1-5045-4bb8-acd0-86ec770eeacf"
+  },
+  "401106251|212062": {
+   "self": true,
+   "registrant": "LPTV BROADCASTERS ASSOCIATION",
+   "client": "LPTV BROADCASTERS ASSOCIATION",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: less than $5,000; Method A",
+   "filing": "f015cc59-636b-4235-a82b-0ed3f9d7464a"
+  },
+  "401108272|59254": {
+   "self": true,
+   "registrant": "MARITIME TACTICAL SYSTEMS, INC. (MARTAC)",
+   "client": "MARITIME TACTICAL SYSTEMS, INC. (MARTAC)",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $120,000.00; Method A",
+   "filing": "df4b8a68-c789-49da-b76e-da9890d25892"
+  },
+  "401108737|63245": {
+   "self": true,
+   "registrant": "MTSI",
+   "client": "MTSI",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $120,000.00; Method A",
+   "filing": "25f72847-de63-4fc1-802d-9bce9cc49d01"
+  },
+  "401109508|66407": {
+   "self": true,
+   "registrant": "NATIONAL ALLIANCE TO END HOMELESSNESS",
+   "client": "NATIONAL ALLIANCE TO END HOMELESSNESS",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $30,000.00; Method A",
+   "filing": "6e0e273c-2542-48ba-8263-dcd32d62a463"
+  },
+  "401107346|58329": {
+   "self": true,
+   "registrant": "OKLO INC.",
+   "client": "OKLO INC.",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $250,000.00; Method A",
+   "filing": "9438209e-3e3b-4a8e-a4b9-b18f6529c551"
+  },
+  "401107115|53527": {
+   "self": true,
+   "registrant": "PAYWARD INC. (FORMERLY KNOWN AS PAYWARD INTERACTIVE, INC. D/B/A KRAKEN)",
+   "client": "PAYWARD INC. (FORMERLY KNOWN AS PAYWARD INTERACTIVE, INC. D/B/A KRAKEN)",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $480,000.00; Method A",
+   "filing": "e7eda1b6-0b6b-4611-a790-2810f275a4c7"
+  },
+  "401106549|51045": {
+   "self": true,
+   "registrant": "PROTON AG",
+   "client": "PROTON AG",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: less than $5,000; Method A",
+   "filing": "762e1a5a-be08-4b2b-8f27-0fbdae01b5b6"
+  },
+  "401108828|61171": {
+   "self": true,
+   "registrant": "ROCKET LP FKA RKT HOLDINGS",
+   "client": "ROCKET LP FKA RKT HOLDINGS",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $520,000.00; Method A",
+   "filing": "047c06a4-c8a9-4580-8e9e-7c1a8b6821f6"
+  },
+  "401107991|57699": {
+   "self": true,
+   "registrant": "SALEM MEDIA",
+   "client": "SALEM MEDIA",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $30,000.00; Method A",
+   "filing": "8b4a84fc-7900-4c54-ba89-7680a0a620ee"
+  },
+  "401109304|64560": {
+   "self": true,
+   "registrant": "SAVION",
+   "client": "SAVION",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $20,000.00; Method A",
+   "filing": "7e1b649b-01e4-4f92-b334-08934f5f6391"
+  },
+  "401109217|64275": {
+   "self": true,
+   "registrant": "SHANDA ASSET MANAGEMENT LLC",
+   "client": "SHANDA ASSET MANAGEMENT LLC",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $90,000.00; Method A",
+   "filing": "93cd4a32-ec81-4691-bf77-8539042024d3"
+  },
+  "401109739|67555": {
+   "self": true,
+   "registrant": "SUGAR CREEK PACKING COMPANY",
+   "client": "SUGAR CREEK PACKING COMPANY",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: less than $5,000; Method A",
+   "filing": "29e2af01-0124-4f6b-804d-b848113884af"
+  },
+  "401108098|58575": {
+   "self": true,
+   "registrant": "THE TORO COMPANY",
+   "client": "THE TORO COMPANY",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $100,000.00; Method A",
+   "filing": "3627a99e-bfd9-415a-a057-bee28586723b"
+  },
+  "401106716|51836": {
+   "self": true,
+   "registrant": "TRANSPARENCY INTERNATIONAL U.S. (A PROJECT OF THE FUND FOR CONSTITUTIONAL GOVT)",
+   "client": "TRANSPARENCY INTERNATIONAL U.S. (A PROJECT OF THE FUND FOR CONSTITUTIONAL GOVT)",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $30,000.00; Method A",
+   "filing": "28fdd527-0253-4e19-9090-22db9ee1e6fc"
+  },
+  "401110863|74140": {
+   "self": true,
+   "registrant": "UNITED EGG PRODUCERS",
+   "client": "UNITED EGG PRODUCERS",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $170,000.00; Method C",
+   "filing": "aa3fd177-567c-42f1-92a5-ff5e7a326edd"
+  },
+  "401107136|53624": {
+   "self": true,
+   "registrant": "VEOLIA NORTH AMERICA, LLC",
+   "client": "VEOLIA NORTH AMERICA, LLC",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $70,000.00; Method A",
+   "filing": "09a198b8-f751-404a-ac72-9deda4d50295"
+  },
+  "401107381|55251": {
+   "self": true,
+   "registrant": "VILLAGE PRACTICE MANAGEMENT COMPANY HOLDINGS, LLC",
+   "client": "VILLAGE PRACTICE MANAGEMENT COMPANY HOLDINGS, LLC",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $120,000.00; Method A",
+   "filing": "f1fa825f-5926-41bf-a1a5-2a48cebf131e"
+  },
+  "401110118|70215": {
+   "self": true,
+   "registrant": "VIRTUALITICS, INC.",
+   "client": "VIRTUALITICS, INC.",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $100,000.00; Method A",
+   "filing": "620ae72a-7147-42fa-a748-61758e1c7876"
+  },
+  "401107439|55228": {
+   "self": true,
+   "registrant": "WOODWELL CLIMATE RESEARCH CENTER",
+   "client": "WOODWELL CLIMATE RESEARCH CENTER",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $30,000.00; Method A",
+   "filing": "086ab886-8727-426d-90fa-dba97f3547a2"
+  },
+  "401106611|51603": {
+   "self": true,
+   "registrant": "WOOLPERT, INC.",
+   "client": "WOOLPERT, INC.",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $320,000.00; Method A",
+   "filing": "342feb72-a6af-4de3-97c1-8811a5318c1b"
+  },
+  "401108414|59668": {
+   "self": true,
+   "registrant": "WORLDPAY",
+   "client": "WORLDPAY",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $160,000.00; Method A",
+   "filing": "ba56f82e-01ac-4a3a-9c71-b0626062f070"
+  },
+  "401109575|66550": {
+   "self": true,
+   "registrant": "YAZAKI NORTH AMERICA",
+   "client": "YAZAKI NORTH AMERICA",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $150,000.00; Method A",
+   "filing": "31451b73-0910-404f-ad2f-c79edffa5241"
+  },
+  "401110866|74530": {
+   "self": true,
+   "registrant": "ZEBRA TECHNOLOGIES CORPORATION",
+   "client": "ZEBRA TECHNOLOGIES CORPORATION",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $120,000.00; Method A",
+   "filing": "cb0568ac-2e79-4afa-b5f5-dec0673e3f42"
+  },
+  "401109589|67362": {
+   "self": true,
+   "registrant": "ZOOM COMMUNICATIONS INC",
+   "client": "ZOOM COMMUNICATIONS, INC",
+   "reason": "Reports expenses, not income: its own in-house lobbying.",
+   "quote": "EXPENSE relating to lobbying activities: $50000.00; Method A",
+   "filing": "262b76fd-92d9-4fa0-bf4a-f63b9315c8ab"
+  }
+ }
+}

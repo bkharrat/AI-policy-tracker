@@ -146,22 +146,18 @@ def row(org, position, date, bill_id, lobbyist=None):
             "source_url": PAGE.format(bill_id)}
 
 
+# SB 9002 has no rows: its newest lists, of the Senate floor, say "None received".
 EXPECTED = {
-    "ca-2025-ab-9001": [row("Coastal Families for Safe Tech", "support", "2025-09-03", "202520260AB9001"),
-                        row("Golden Poppy Tech Council", "support", "2025-09-03", "202520260AB9001"),
-                        row("Harbor Light Workers Union", "support", "2025-09-03", "202520260AB9001"),
-                        row("Redwood Analytics Group", "support", "2025-09-03", "202520260AB9001"),
-                        row("Sierra Data Brokers Association", "oppose", "2025-09-03", "202520260AB9001"),
-                        row("Valley Retail Federation", "oppose", "2025-09-03", "202520260AB9001")],
+    "ca-2025-ab-9001": [row("Coastal Families for Safe Tech", "support", "2025-09-02", "202520260AB9001"),
+                        row("Golden Poppy Tech Council", "support", "2025-09-02", "202520260AB9001"),
+                        row("Harbor Light Workers Union", "support", "2025-09-02", "202520260AB9001"),
+                        row("Redwood Analytics Group", "support", "2025-09-02", "202520260AB9001"),
+                        row("Sierra Data Brokers Association", "oppose", "2025-09-02", "202520260AB9001"),
+                        row("Valley Retail Federation", "oppose", "2025-09-02", "202520260AB9001")],
     "ca-2025-ab-9004": [row("Harbor Light Workers Union", "support", "2026-04-18", "202520260AB9004"),
                         row("Redwood Analytics Group (RAG)", "amend", "2026-04-18", "202520260AB9004"),
                         row("Tidewater Credit Union League", "support", "2026-04-18", "202520260AB9004"),
                         row("Valley Retail Federation", "oppose", "2026-04-18", "202520260AB9004")],
-    "ca-2025-sb-9002": [row("Coastal Families for Safe Tech", "support", "2025-04-01", "202520260SB9002"),
-                        row("Harbor Light Workers Union", "support", "2025-04-01", "202520260SB9002"),
-                        row("Mesa Verde Public Defenders Association", "support", "2025-04-01", "202520260SB9002"),
-                        row("Sierra County Sheriffs’ Association", "oppose", "2025-04-01", "202520260SB9002"),
-                        row("Valley Police Chiefs Association", "oppose", "2025-04-01", "202520260SB9002")],
     "ca-2025-sb-9003": [row("Cascade Insurance Group", "amend", "2025-07-14", "202520260SB9003"),
                         row("Golden Poppy Tech Council", "support", "2025-07-14", "202520260SB9003"),
                         row("Northbay Pediatric Society", "support", "2025-07-14", "202520260SB9003"),
@@ -171,9 +167,10 @@ EXPECTED = {
                      row("The Pacific Tidewater Alliance", "support", "2027-03-10", "202720280SB5"),
                      row("Valley Retail Federation", "oppose", "2027-03-10", "202720280SB5")],
 }
-BASIS = ("Form 635 Summary of Payments, lines A-D (payments to in-house employee lobbyists, payments to lobbying "
-         "firms, activity expenses, other payments to influence), added over quarterly reports for January 2025 "
-         "through September 2026, latest amendment of each; all issues")
+BASIS = ("Form 635 Summary of Payments, the filed total of lines A-D (payments to in-house employee lobbyists, "
+         "payments to lobbying firms, activity expenses, other payments to influence) or the lines added up where that "
+         "total was left at zero, over quarterly reports for January 2025 through September 2026, latest amendment of "
+         "each; all issues")
 SPENDING = {"Golden Poppy Tech Council": 155750.5, "Harbor Light Workers Union": 20000.0,
             "Sierra Data Brokers Association": 5234.56, "The Pacific Tidewater Alliance": 9000.0}
 
@@ -306,6 +303,94 @@ def test_prose_ends_a_list():
     assert ca.parse_positions(lines) == [("Ridge Fund", "support")]
 
 
+# The lines below are copied from the analyses named, tabs included.
+SB1217 = ["Source:\tCalifornia Survivor Coalition", "", "Prior Legislation:\tSB 926 (Wahab), Ch. 289, Stats. of 2024", "",
+          "Support:\t3Strands Global Foundation; California District Attorneys Association; Multiple Individuals", "",
+          "Opposition:\tNone known \t ", "", "PURPOSE", "The purpose of this bill is to establish a Nonconsensual Intimate "
+          "Image Clearinghouse within the Department of Justice (DOJ)"]
+SB1276 = ["SUPPORT:\t(Verified 8/25/26)", "Hydee Feldstein Soto, Los Angeles City Attorney (source)",
+          "California Teachers Association", "Child Abuse Prevention Center and its Affiliates Safe Kids California, Prevent "
+          "Child Abuse California and the California Family Resource Association", "City of Sunnyvale", "Strength United",
+          "OPPOSITION:\t(Verified\t8/25/26)", "California Attorneys for Criminal Justice", "", "ASSEMBLY FLOOR:  78-0, 8/25/26"]
+
+
+def test_a_section_title_after_none_is_not_an_organization():
+    want = [("3Strands Global Foundation", "support"), ("California District Attorneys Association", "support")]
+    assert ca.parse_positions(SB1217) == want
+    # Either rule is enough: "None known" ends the list, and PURPOSE on its own line does.
+    assert ca.parse_positions(["Opposition:", "None known", "Somebody Else"]) == []
+    assert ca.parse_positions(["Support:", "Ridge Fund", "PURPOSE", "Mesa Council"]) == [("Ridge Fund", "support")]
+    assert ca.parse_positions(["Support:", "Purpose", "Ridge Fund"])[0] == ("Purpose", "support")
+
+
+def test_a_long_name_does_not_end_the_list():
+    assert ca.parse_positions(SB1276) == [
+        ("California Teachers Association", "support"), ("Child Abuse Prevention Center and its Affiliates", "support"),
+        ("City of Sunnyvale", "support"), ("Strength United", "support"),
+        ("California Attorneys for Criminal Justice", "oppose")]
+
+
+@pytest.mark.parametrize("line,want", [
+    ("San Diego; County of", ["County of San Diego"]), ("Brea; City of", ["City of Brea"]),
+    ("West Hollywood, City of", ["City of West Hollywood"]), ("Children's Partnership, the", ["The Children's Partnership"]),
+    ("Ridge Fund; Oakland; City of; Mesa Council", ["Ridge Fund", "City of Oakland", "Mesa Council"]),
+    ("City of McFarland; County of Tulare", ["City of McFarland", "County of Tulare"]),
+])
+def test_names_turned_around_are_one_organization(line, want):
+    assert ca.parse_positions(["Support", line]) == [(n, "support") for n in want]
+
+
+@pytest.mark.parametrize("printed,want", [
+    ("Asian Pacific Islander American Public Affairs Association (", "Asian Pacific Islander American Public Affairs Association"),
+    ("California Chamber of Commerce Local Health Plans of California ", "California Chamber of Commerce"),
+    ("California Association of Sheet Metal & Air Conditioning Contractors National",
+     "California Association of Sheet Metal & Air Conditioning Contractors National Association"),
+    ("Kohn Law Office of California ", "Kohn Law Group of California"),
+    ("Associaiton of California School Administrators", "Association of California School Administrators"),
+    ("SEIU Califonia", "SEIU California"),
+])
+def test_misprinted_names_are_corrected(printed, want):
+    assert ca.parse_positions(["OPPOSITION:\t(Verified\t9/5/25)", printed]) == [(want, "oppose")]
+
+
+@pytest.mark.parametrize("name,person", [
+    ("Attorney General Rob Bonta", True), ("Lieutenant Governor Eleni Kounalakis", True),
+    ("David Chiu, San Francisco City Attorney", True), ("Los Angeles City Attorney Hydee Feldstein Soto", True),
+    ("California State Treasurer, Fiona Ma", True), ("California State Treasurer", False),
+    ("Riverside County District Attorney", False), ("Merced County District Attorney Office", False),
+    ("San Francisco City Attorney's Office", False), ("Association of Orange County Deputy Sheriff's", False),
+    ("Sheriff's Employee Benefits Association", False), ("Asian Americans Advancing Justice Southern California", False),
+])
+def test_officeholders_are_not_organizations(name, person):
+    assert ca.is_officeholder(name) is person
+    assert ca.parse_positions(["Support", name, "Ridge Fund"])[-1:] == [("Ridge Fund", "support")]
+    assert len(ca.parse_positions(["Support", name, "Ridge Fund"])) == (1 if person else 2)
+
+
+def test_parse_lists_reports_dates_conditions_and_empty_lists():
+    got = ca.parse_lists(["SUPPORT:\t(Verified\t9/9/2025)", "Encode (co-source)", "OPPOSITION:\t(Verified\t9/9/25)", "Chamber of Progress"])
+    assert got == {"rows": [["Encode", "support", None], ["Chamber of Progress", "oppose", None]], "read": True,
+                   "verified": "2025-09-09", "void": False}
+    got = ca.parse_lists(["REGISTERED SUPPORT / OPPOSITION:", "Support if Amended", "Parent Collective", "Oppose Unless Amended", "TechNet",
+                          "Oppose", "America's Physician Groups (unless amended) "])
+    assert got["rows"] == [["Parent Collective", "amend", "if amended"], ["TechNet", "amend", "unless amended"],
+                           ["America's Physician Groups", "amend", "unless amended"]] and got["verified"] is None
+    empty = ["SUPPORT:\t(Verified\t6/17/26)", "None received", "", "OPPOSITION:\t(Verified\t6/17/26)", "None received", ""]
+    assert ca.parse_lists(empty) == {"rows": [], "read": True, "verified": "2026-06-17", "void": False}
+    assert not ca.parse_lists(["Support:", "", "Opposed:", "", "-- END --"])["read"]  # headings with nothing under them
+    assert not ca.parse_lists(["Arguments in Support", "The author writes."])["read"]
+
+
+@pytest.mark.parametrize("sentence,void", [
+    ("Because the bill will be amended in its entirety, registered support and opposition are no longer applicable. The prior "
+     "version of the bill was heard by the Labor and Employment Committee, where it passed 5-0.", True),  # AB 2653
+    ("Their opposition arguments, which may no longer apply to the current version of the bill, included: ", False),  # AB 1331
+    ("In opposition to the prior version of the bill, California Civil Liberties Advocacy argues:", False),  # AB 392
+])
+def test_an_analysis_can_say_its_lists_no_longer_apply(sentence, void):
+    assert ca.parse_lists([sentence, "REGISTERED SUPPORT / OPPOSITION:", "Support", "Ridge Fund"])["void"] is void
+
+
 # ---------------------------------------------------------------- matching bills
 
 @pytest.mark.parametrize("session,introduced,want", [
@@ -357,7 +442,7 @@ def test_changed_analysis_table_is_an_error():
     assert len(ca.read_analysis_table(raw + b"one ragged row\n")) == 12  # a stray bad row is skipped
 
 
-def test_pick_positions_merges_every_analysis_newest_position_first(tmp_path):
+def test_pick_positions_uses_each_bills_newest_lists(tmp_path):
     rows = ca.read_analysis_table((FIX / "BILL_ANALYSIS_TBL.dat").read_bytes())
     docs = {f"BILL_ANALYSIS_TBL_{n}.lob": lob(f"BILL_ANALYSIS_TBL_{n}.xml") for n in (1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12)}
     docs["BILL_ANALYSIS_TBL_10.lob"] = b"%PDF-1.4"
@@ -368,15 +453,207 @@ def test_pick_positions_merges_every_analysis_newest_position_first(tmp_path):
         return docs[r["SOURCE_DOC"]]
     cache, tracked = {}, ca.tracked(bills_dir(tmp_path))
     by_bill, stats = ca.pick_positions(rows, tracked, read_doc, cache)
-    # Each bill takes its rows from its newest analysis that has lists; older analyses are not read.
-    # The special-session and untracked analyses are never read.
+    # Each bill takes its rows from its newest lists. Older analyses are read for the date and for conditions, except
+    # where the newest lists say "None received" (SB 9002, analysis 6). The special-session and untracked analyses
+    # are never read.
     assert by_bill == {k: v for k, v in EXPECTED.items() if k != "ca-2027-sb-5"}
-    assert read[:2] == ["BILL_ANALYSIS_TBL_4.lob", "BILL_ANALYSIS_TBL_3.lob"] and len(read) == 8
-    assert stats == {"analyses": 10, "read": 8, "unreadable": 1, "cached": 0, "bills_with_analyses": 4}
+    assert read[:4] == [f"BILL_ANALYSIS_TBL_{n}.lob" for n in (4, 3, 2, 1)] and "BILL_ANALYSIS_TBL_5.lob" not in read
+    assert len(read) == len(set(read)) == 9
+    assert stats == {"analyses": 10, "read": 9, "unreadable": 1, "cached": 0, "bills_with_analyses": 4}
     # A second night reads nothing it has already parsed.
     read.clear()
     again, stats2 = ca.pick_positions(rows, tracked, read_doc, cache)
-    assert again == by_bill and read == ["BILL_ANALYSIS_TBL_10.lob"] and stats2["cached"] == 7
+    assert again == by_bill and read == ["BILL_ANALYSIS_TBL_10.lob"] and stats2["cached"] == 8
+
+
+# One bill's analyses, written as (house, committee, analysis date, lines), through pick_positions.
+FLOOR, PRIVACY = ("S", "Sen. Floor Analyses"), ("A", "Assembly Privacy and Consumer Protection")
+
+
+def from_lines(lines: list[str]) -> bytes:
+    text = "".join("<w:p><w:r><w:t xml:space='preserve'>" + x.replace("&", "&amp;").replace("\t", "</w:t><w:tab/><w:t xml:space='preserve'>")
+                   + "</w:t></w:r></w:p>" for x in lines)
+    return docx(('<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' + text
+                 + "</w:body></w:document>").encode())
+
+
+def pick(*analyses, bill_id="202520260AB9001"):
+    rows = [{"ANALYSIS_ID": str(i), "BILL_ID": bill_id, "HOUSE": house, "COMMITTEE_NAME": committee, "ACTIVE_FLG": "Y",
+             "ANALYSIS_DATE": day + " 00:00:00", "TRANS_UPDATE": day + " 10:00:00", "SOURCE_DOC": str(i)}
+            for i, ((house, committee), day, _) in enumerate(analyses)]
+    docs = {str(i): from_lines(lines) for i, (_, _, lines) in enumerate(analyses)}
+    by_bill, _ = ca.pick_positions(rows, {ca.bill_key(bill_id): "b"}, lambda r: docs[r["SOURCE_DOC"]])
+    return {r["organization"]: {k: r[k] for k in ("position", "date", "condition", "earlier") if k in r} for r in by_bill.get("b", [])}
+
+
+def floor(checked: str, support=(), oppose=()) -> list[str]:
+    return [f"SUPPORT:\t(Verified\t{checked})", *(support or ["None received"]), "",
+            f"OPPOSITION:\t(Verified\t{checked})", *(oppose or ["None received"]), "", "-- END --"]
+
+
+def test_a_row_is_dated_when_the_list_was_checked_not_when_it_was_republished():
+    # SB 53: signed September 29, 2025; its floor analysis was published again on July 21, 2026.
+    assert pick((FLOOR, "2026-07-21", floor("9/9/2025", ["Encode"]))) == {"Encode": {"position": "support", "date": "2025-09-09"}}
+    assert pick((FLOOR, "2026-07-21", floor("9/9/2026", ["Encode"])))["Encode"]["date"] == "2026-07-21"  # misprinted year
+    assert pick((PRIVACY, "2026-04-18", ["Support", "Encode"]))["Encode"]["date"] == "2026-04-18"
+
+
+def test_an_unchanged_list_keeps_its_first_date():
+    # AB 1331: the same names in the floor analyses of September 8, 2025 and August 24 and 28, 2026.
+    first = (FLOOR, "2025-09-08", floor("9/4/25", ["AFSCME California"], ["Airlines for America"]))
+    again = (FLOOR, "2026-08-28", floor("8/27/26", ["Afscme California"], ["Airlines for America"]))
+    assert {x["date"] for x in pick(again, first).values()} == {"2025-09-04"}
+    # A name added, or on the other side, makes it a new list; an analysis without lists in between does not.
+    longer = (FLOOR, "2026-08-28", floor("8/27/26", ["AFSCME California", "Encode"], ["Airlines for America"]))
+    assert {x["date"] for x in pick(longer, first).values()} == {"2026-08-27"}
+    between = (("S", "Senate Appropriations"), "2026-08-01", ["Staff notes that the bill has costs."])
+    assert {x["date"] for x in pick(again, between, first).values()} == {"2025-09-04"}
+
+
+def test_the_newest_list_is_the_one_checked_last():
+    # SB 53 again: the Assembly committee's list of September 10, 2025 is newer than the republished floor list.
+    got = pick((FLOOR, "2026-07-21", floor("9/9/2025", ["Encode"], ["Technet"])),
+               (PRIVACY, "2025-09-10", ["REGISTERED SUPPORT / OPPOSITION:", "Support", "Encode", "Elicit", "Oppose Unless Amended", "Technet"]))
+    assert got == {"Encode": {"position": "support", "date": "2025-09-10"}, "Elicit": {"position": "support", "date": "2025-09-10"},
+                   "Technet": {"position": "amend", "date": "2025-09-10"}}
+
+
+def test_newer_lists_that_name_nobody_leave_no_rows():
+    old = (PRIVACY, "2026-04-04", ["Support", "California Civil Liberties Advocacy", "Opposition", "None on file."])
+    assert pick(old) != {}
+    assert pick((FLOOR, "2026-06-18", floor("6/17/26")), old) == {}  # AB 1651
+    # A heading with nothing under it is not a statement that nobody has a position.
+    assert pick((FLOOR, "2026-06-18", ["Support:", "", "Opposed:", "", "-- END --"]), old) != {}
+
+
+def test_lists_declared_void_leave_no_rows():
+    old = (("A", "Assembly Labor and Employment"), "2026-04-06", ["Support", "TechEquity Action"])
+    void = (PRIVACY, "2026-04-19", ["Because the bill will be amended in its entirety, registered support and opposition are no "
+                                    "longer applicable.", "REGISTERED SUPPORT / OPPOSITION:", "Support", "TechEquity Action"])
+    assert pick(void, old) == {} and pick(old) != {}
+    # Lists made after that one count again.
+    assert list(pick((FLOOR, "2026-06-18", floor("6/17/26", ["Encode"])), void, old)) == ["Encode"]
+
+
+def test_condition_from_the_last_analysis_that_lists_it_apart():
+    # SB 1119, September 22, August 13 and June 13, 2026.
+    new = (FLOOR, "2026-09-22", floor("8/31/26", ["Children Now"], ["American Innovators Network", "Parent Collective", "Technet"]))
+    august = (PRIVACY, "2026-08-13", ["REGISTERED SUPPORT / OPPOSITION:", "Support", "Children Now", "Opposition", "American Innovators Network",
+                                      "Oppose Unless Amended", "TechNet"])
+    june = (("A", "Assembly Judiciary"), "2026-06-13", ["REGISTERED SUPPORT / OPPOSITION:", "Support if Amended", "Parent Collective", "Children Now",
+                                                       "Oppose Unless Amended", "American Innovators Network (AIN)", "Technet"])
+    may = (FLOOR, "2026-05-14", floor("5/14/26", [], ["Technet"]))
+    day = "2026-08-31"
+    assert pick(new, august, june, may) == {
+        "American Innovators Network": {"position": "oppose", "date": day},  # plain opposition in August
+        "Children Now": {"position": "support", "date": day},
+        "Parent Collective": {"position": "oppose", "date": day, "condition": {"text": "had supported it if amended", "as_of": "2026-06-13"}},
+        "Technet": {"position": "oppose", "date": day, "condition": {"text": "unless amended", "as_of": "2026-08-13"}}}
+    # An undivided list says nothing about conditions, and an opponent whose amendment was made is a supporter.
+    assert "condition" not in pick(new, may)["Technet"]
+    won = (FLOOR, "2026-09-22", floor("8/31/26", ["Technet"]))
+    assert pick(won, august)["Technet"] == {"position": "support", "date": day}
+    # Senate committees mark the names themselves (AB 512, Senate Health, July 7, 2025).
+    health = (("S", "Senate Health"), "2026-07-07", ["Oppose:\tTechnet (unless amended)"])
+    assert pick(new, health)["Technet"]["condition"] == {"text": "unless amended", "as_of": "2026-07-07"}
+
+
+def test_condition_given_only_in_the_text():
+    # SB 1119, August 13, 2026: under plain Opposition, with the condition in the text.
+    said = ("American Innovators Network, which represents startups and developers, has an oppose-unless-amended position. They "
+            "argue that annual risk assessments and independent audit requirements impose disproportionate costs on startups.")
+    new = (FLOOR, "2026-09-22", floor("8/31/26", [], ["American Innovators Network"]))
+    lists = ["REGISTERED SUPPORT / OPPOSITION:", "Support", "Children Now", "Opposition", "American Innovators Network"]
+    want = {"text": "unless amended", "as_of": "2026-08-13"}
+    assert pick(new, (PRIVACY, "2026-08-13", [said] + lists), bill_id="202520260SB1119")["American Innovators Network"]["condition"] == want
+    assert "condition" not in pick(new, (PRIVACY, "2026-08-13", lists), bill_id="202520260SB1119")["American Innovators Network"]
+    # SB 1142, April 3, 2026: a Senate committee with undivided lists.
+    said = "The Motion Picture Association writes in an oppose-unless-amended position. They argue for a definition of “generative AI tool”"
+    senate = ("S", "Senate Privacy, Digital Technologies, and Consumer Protection")
+    got = pick((("S", "Senate Judiciary"), "2026-04-18", ["SUPPORT", "None received", "OPPOSITION", "Motion Picture Association", "TechNet"]),
+               (senate, "2026-04-03", [said, "SUPPORT", "None received", "OPPOSITION", "Motion Picture Association", "TechNet", "Internet Works"]),
+               bill_id="202520260SB1142")
+    assert got["Motion Picture Association"]["condition"] == {"text": "unless amended", "as_of": "2026-04-03"}
+    assert "condition" not in got["TechNet"]
+
+
+@pytest.mark.parametrize("then,now", [
+    ("National Motorists Assoc", "National Motorists Association"),  # AB 289
+    ("American Telemedicine Association (unless amended)", "American Telemedicine Association, Ata Action"),  # AB 1979
+])
+def test_condition_is_found_under_another_form_of_the_name(then, now):
+    got = pick((FLOOR, "2025-09-08", floor("9/4/25", [], [now])), (PRIVACY, "2025-04-30", ["Oppose Unless Amended", then]))
+    assert got[now]["condition"] == {"text": "unless amended", "as_of": "2025-04-30"}
+
+
+def test_a_condition_that_was_met_is_not_shown():
+    # SB 813: Encode's "support if amended" of June 30, 2026 asked for appointments the text of July 2 has.
+    new = (FLOOR, "2026-09-22", floor("8/30/26", ["Encode"], ["Business Software Alliance"]))
+    june = (PRIVACY, "2026-06-30", ["Support If Amended", "Encode Ai Corporation", "Oppose Unless Amended", "Business Software Alliance"])
+    got = pick(new, june, bill_id="202520260SB813")
+    assert "condition" not in got["Encode"] and got["Business Software Alliance"]["condition"]["text"] == "unless amended"
+    assert pick(new, june)["Encode"]["condition"] == {"text": "if amended", "as_of": "2026-06-30"}  # any other bill
+
+
+def test_amend_rows_keep_the_side_they_came_from():
+    # SB 295: RealPage opposed in Assembly Judiciary on June 27, 2025 and "unless amended" on July 14.
+    june = (("A", "Assembly Judiciary"), "2025-06-27", ["Support", "Consumer Watchdog", "Opposition", "Realpage, INC."])
+    july = (PRIVACY, "2025-07-14", ["Support", "Consumer Watchdog", "Oppose Unless Amended", "Realpage, INC.", "Insurance Services Office, INC."])
+    got = pick(july, june)
+    assert got["Realpage, INC."] == {"position": "amend", "date": "2025-07-14", "earlier": {"position": "oppose", "until": "2025-06-27"}}
+    assert got["Insurance Services Office, INC."] == {"position": "amend", "date": "2025-07-14"}
+
+
+def test_positions_stated_only_in_the_text(capsys):
+    lists = ["REGISTERED SUPPORT / OPPOSITION:", "Support", "Didi Hirsch Mental Health Services (Sponsor)", "Opposition", "None on file"]
+    said = ["OPPOSE UNLESS AMENDED. California Broadband & Video Association (CalBroadband) opposes this bill unless amended stating "
+            "the current language risks capturing a broad range of lower-risk technologies"]
+    health = ("A", "Assembly Health")
+    got = pick((health, "2026-04-18", said + lists), bill_id="202520260AB1988")
+    assert got["California Broadband & Video Association"] == {"position": "amend", "date": "2026-04-18"} and len(got) == 2
+    assert capsys.readouterr().err == ""
+    # A newer analysis without the sentence: not used, and the log says so. Other bills are unaffected.
+    assert len(pick((health, "2026-04-18", lists), bill_id="202520260AB1988")) == 1
+    assert "FROM_TEXT" in capsys.readouterr().err
+    assert len(pick((health, "2026-04-18", said + lists))) == 1
+    # A listed opponent whose condition is in the text changes to "amend" (AB 723).
+    text = ["ARGUMENTS IN OPPOSITION:\tThe California Association of Realtors opposed this bill unless amended, writing, “The bill’s"]
+    assert pick((FLOOR, "2025-09-08", floor("9/4/25", [], ["California Association of Realtors"]) + text), bill_id="202520260AB723") == {
+        "California Association of Realtors": {"position": "amend", "date": "2025-09-04"}}
+
+
+def test_every_curated_entry_has_its_source():
+    for bill_id, items in ca.FROM_TEXT.items():
+        assert ca.bill_key(bill_id)
+        for e in items:
+            assert e["read"].isdigit() and e["position"] in ("support", "oppose", "amend") and len(e["quote"].split()) <= 30
+    for bill_id, items in ca.TEXT_CONDITIONS.items():
+        assert ca.bill_key(bill_id)
+        assert all(e["read"].isdigit() and e["condition"] in ("unless amended", "if amended") for e in items)
+
+
+def test_cache_of_older_reading_rules_is_not_used(tmp_path, monkeypatch):
+    path = tmp_path / "raw" / "ca.json"
+    monkeypatch.setenv("CA_ANALYSIS_CACHE", str(path))
+    ca._save_cache({"400001|2026-04-04 16:06:00": [["Old Name", "support"]], f"{ca._READER}|1|x": {"rows": []}})
+    assert ca._load_cache() == {f"{ca._READER}|1|x": {"rows": []}}
+
+
+def test_a_stopped_run_keeps_what_it_read(tmp_path, monkeypatch):
+    monkeypatch.setenv("CA_ANALYSIS_CACHE", str(tmp_path / "ca.json"))
+    live_like(monkeypatch)
+    real, reads = ca.RemoteZip.read, []
+
+    def read(self, name):
+        if name.endswith(".lob"):
+            reads.append(name)
+            if len(reads) == 4:
+                raise ca.SourceError("cut off")
+        return real(self, name)
+    monkeypatch.setattr(ca.RemoteZip, "read", read)
+    with pytest.raises(ca.SourceError, match="cut off"):
+        ca.collect_positions(ca.tracked(bills_dir(tmp_path)), ca.Fetcher())
+    assert len(ca._load_cache()) == 3
 
 
 def test_tidy_names():
@@ -398,7 +675,7 @@ def test_pick_positions_ignores_inactive_rows(tmp_path):
     def read_doc(r):
         return b"%PDF-1.4" if r["SOURCE_DOC"] == "BILL_ANALYSIS_TBL_10.lob" else lob(r["SOURCE_DOC"].replace(".lob", ".xml"))
     by_bill, _ = ca.pick_positions(rows, ca.tracked(bills_dir(tmp_path)), read_doc)
-    assert "2025-09-03" not in {x["date"] for x in by_bill["ca-2025-ab-9001"]}  # the inactive analysis is skipped
+    assert {x["date"] for x in by_bill["ca-2025-ab-9001"]} == {"2025-06-20"}  # the inactive analysis is skipped
 
 
 def test_pick_positions_errors_when_nothing_parses(tmp_path):
@@ -437,7 +714,18 @@ def test_one_report_per_filer_and_quarter():
     assert len(kept) == 13
 
 
-def test_read_payments_adds_lines_a_to_d():
+def test_read_payments_prefers_the_filed_total():
+    # Public Risk Innovation, 2026 Q3 (filing 3216549): line B includes the 204,920 of line D. NetChoice, 2025 Q1
+    # (3039369): no total filed. Los Angeles Unified, 2026 Q3 (3220439): a line is missing from the report.
+    def line(fid, item, amount):
+        return "\t".join([fid, "0", item, "SMRY", "F635", str(amount), "", "", ""]).encode()
+    lines = [smry_lines()[0], line("1", "B", 236747), line("1", "D", 204920), line("1", "ABCD", 236747),
+             line("2", "B", 30000), line("2", "ABCD", 0), line("3", "A", 53416.5), line("3", "D", 12477.06), line("3", "ABCD", 110893.56),
+             line("3", "E", 500)]
+    assert ca.read_payments(lines, {f: {"amend": 0} for f in "123"}) == {"1": 236747, "2": 30000, "3": 110893.56}
+
+
+def test_read_payments_adds_lines_a_to_d_without_one():
     kept = ca.one_per_quarter(ca.read_reports(cvr_lines()))
     pay = ca.read_payments(smry_lines(), kept)
     assert pay["3900002"] == 36000  # amendment 1, not 0
@@ -467,6 +755,13 @@ def test_spending_matches_by_bill_names_only():
     assert totals["unrelated widget makers"] == 777 and "cascade insurance group" not in totals  # only 2024
     spending = ca.match_spending(EXPECTED, totals, ca.spending_basis(ca.last_quarter(kept)))
     assert spending == {k: {"amount": v, "period": "2025-2026", "basis": BASIS} for k, v in SPENDING.items()}
+
+
+def test_a_filer_filed_under_its_first_letter_matches():
+    reports = {"1": {"filer": "E1", "name": "WEST HOLLYWOOD, CITY OF", "quarter": (2025, 1), "filed": 1}}
+    totals = ca.employer_totals(reports, {"1": 5000.0})
+    assert ca.match_spending({"b": [row("City of West Hollywood", "support", "2026-07-20", "x")]}, totals, "")[
+        "City of West Hollywood"]["amount"] == 5000
 
 
 def test_changed_calaccess_layout_is_an_error():
@@ -547,7 +842,7 @@ def test_main_writes_the_contract_shape(tmp_path, monkeypatch, capsys):
     urls = {r[1] for r in server.requests}
     assert ca.SESSION_ZIP.format(year=2027) not in urls
     assert not any(r[0] == "GET" and r[1] == ca.DAILY_ZIP.format(day="Mon") for r in server.requests)
-    assert "23 organizations' positions on 5 of 6 tracked bills" in capsys.readouterr().out
+    assert "18 organizations' positions on 4 of 6 tracked bills" in capsys.readouterr().out
 
 
 def test_main_without_spending(tmp_path, monkeypatch):

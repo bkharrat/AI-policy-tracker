@@ -2,11 +2,11 @@
  "state": "CO",
  "source": "Colorado Secretary of State, lobbyist positions on bills",
  "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
- "retrieved_at": "2026-12-21T18:43:49Z",
+ "retrieved_at": "2026-12-22T01:57:56Z",
  "kinds": [
   "positions"
  ],
- "note": "Positions that registered professional lobbyists reported for their clients: supporting, opposing, seeking amendments or monitoring, latest per organization.",
+ "note": "Positions that registered professional lobbyists reported for their clients: supporting, opposing, seeking amendments or monitoring. Each organization's latest position is shown. Where its lobbyists reported different ones, a side still open when the bill was finished counts over the others.",
  "by_bill": {
   "co-2025-hb-1004": [
    {
@@ -41,14 +41,21 @@
     "organization": "Bell Policy Center",
     "lobbyist": "Garcia, Efren",
     "position": "support",
-    "date": "2025-02-01",
+    "date": "2025-01-24",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Boulder Chamber",
+    "lobbyist": "Singer, Jonathan S",
+    "position": "monitor",
+    "date": "2025-01-10",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Boulder County",
     "lobbyist": "Laws, Summer",
     "position": "support",
-    "date": "2025-01-24",
+    "date": "2025-02-24",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -66,13 +73,6 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "CO Real Estate Alliance (CREA)",
-    "lobbyist": "PENN, JENNIFER L. (DOME STRATEGIES)",
-    "position": "oppose",
-    "date": "2025-04-28",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "COLOR Action Fund",
     "lobbyist": "Aligned Values ADvantage LLC",
     "position": "support",
@@ -80,7 +80,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO APARTMENT ASSOCIATION",
+    "organization": "Colorado Apartment Association",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "amend",
     "date": "2025-01-21",
@@ -97,11 +97,15 @@
     "organization": "Colorado Association of Realtors",
     "lobbyist": "Hopfer, Jason L. (JLH Consulting & Public Affairs, LLC)",
     "position": "monitor",
-    "date": "2025-01-20",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-03-26",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-03-31"
+    }
    },
    {
-    "organization": "COLORADO BANKERS ASSOCIATION",
+    "organization": "Colorado Bankers Association",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "monitor",
     "date": "2025-01-10",
@@ -132,7 +136,7 @@
     "organization": "Colorado Coalition for the Homeless",
     "lobbyist": "West, Andrew",
     "position": "support",
-    "date": "2025-01-15",
+    "date": "2025-02-02",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -144,7 +148,7 @@
    },
    {
     "organization": "Colorado Fiscal Institute",
-    "lobbyist": "Siegel Long Public Affairs, LLC",
+    "lobbyist": "SHEA, SOPHIE Renee",
     "position": "support",
     "date": "2025-01-14",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -199,29 +203,22 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Colorado Springs Chamber & EDC",
-    "lobbyist": "Weaver, Kachina Marin (Weaver Strategies, LLC)",
+    "organization": "CO Real Estate Alliance (CREA)",
+    "lobbyist": "PENN, JENNIFER L. (DOME STRATEGIES)",
     "position": "oppose",
-    "date": "2025-01-17",
+    "date": "2025-04-28",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Springs Chamber of Commerce and EDC",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "oppose",
-    "date": "2025-02-04",
+    "date": "2025-01-17",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Community Economic Defense Project",
     "lobbyist": "Gilman, Sam",
-    "position": "support",
-    "date": "2025-01-08",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Community Firm (Community Economic Defense Project)",
-    "lobbyist": "Salazar & Associates",
     "position": "support",
     "date": "2025-01-08",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -244,14 +241,7 @@
     "organization": "Counties & Commissioners Acting Together (CCAT)",
     "lobbyist": "Davidson, Thomas",
     "position": "support",
-    "date": "2025-01-24",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Counties and Commissioners Acting Together (CCAT)",
-    "lobbyist": "Scanlan, Julia",
-    "position": "support",
-    "date": "2025-01-24",
+    "date": "2025-02-28",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -272,14 +262,7 @@
     "organization": "Enterprise Community Partners",
     "lobbyist": "Hasstedt, Kinsey Lynn",
     "position": "support",
-    "date": "2025-01-30",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Enterprise Community Partners, Inc.",
-    "lobbyist": "Mendez, Barkis and Associates",
-    "position": "support",
-    "date": "2025-01-28",
+    "date": "2025-02-20",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -356,11 +339,11 @@
     "organization": "RealPage, Inc.",
     "lobbyist": "Semko, William M",
     "position": "oppose",
-    "date": "2025-02-18",
+    "date": "2025-02-20",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "ROCKY MOUNTAIN HOME ASSOCIATION",
+    "organization": "Rocky Mountain Home Association",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "amend",
     "date": "2025-01-23",
@@ -402,38 +385,10 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Soul2Soul Sisters",
-    "lobbyist": "SIEGEL, CAROLYN (Siegel Long Public Affairs, LLC)",
-    "position": "monitor",
-    "date": "2025-01-10",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "TechNet",
     "lobbyist": "Barko, Ruthie",
     "position": "monitor",
     "date": "2025-03-07",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Bell Policy Center",
-    "lobbyist": "Mantell, Joshua Aaron",
-    "position": "support",
-    "date": "2025-01-24",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Boulder Chamber",
-    "lobbyist": "Singer, Jonathan S",
-    "position": "monitor",
-    "date": "2025-01-10",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Women's Lobby of Colorado",
-    "lobbyist": "Bliesener, Emma (EB Public Affairs LLC)",
-    "position": "support",
-    "date": "2025-02-19",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -445,7 +400,7 @@
    },
    {
     "organization": "Towards Justice",
-    "lobbyist": "Westrick, Paul (Siegel Public Affairs, LLC)",
+    "lobbyist": "Seligman, David Hollis",
     "position": "support",
     "date": "2025-01-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -458,17 +413,17 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Urban Lan Conservancy",
-    "lobbyist": "Lo, Elizabeth (HB STRATEGIES)",
+    "organization": "Urban Land Conservancy",
+    "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "monitor",
     "date": "2025-01-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Urban Land Conservancy",
-    "lobbyist": "GOFF, ERIN E (HB Strategies)",
-    "position": "monitor",
-    "date": "2025-01-21",
+    "organization": "The Women's Lobby of Colorado",
+    "lobbyist": "Bliesener, Emma (EB Public Affairs LLC)",
+    "position": "support",
+    "date": "2025-02-19",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -482,7 +437,7 @@
     "organization": "Zillow Group, Inc",
     "lobbyist": "Vanderburg, Jeannie (The Capstone Group, LLC)",
     "position": "monitor",
-    "date": "2025-01-30",
+    "date": "2025-03-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    }
   ],
@@ -530,21 +485,14 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO BANKERS ASSOCIATION",
+    "organization": "Colorado Bankers Association",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "oppose",
-    "date": "2025-02-14",
+    "date": "2025-02-24",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Cable Telecommunications Association",
-    "lobbyist": "WEIST, JEFFREY D (Weist Capitol Group, Inc.)",
-    "position": "oppose",
-    "date": "2025-03-06",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Cable Television Association",
     "lobbyist": "Long, Laura Denise (Weist Capitol Group)",
     "position": "oppose",
     "date": "2025-03-06",
@@ -558,7 +506,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO COMPETITIVE COUNCIL",
+    "organization": "Colorado Competitive Council",
     "lobbyist": "Long, Laura Denise (Weist Capitol Group)",
     "position": "oppose",
     "date": "2025-02-18",
@@ -579,17 +527,10 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COMCAST",
+    "organization": "Comcast",
     "lobbyist": "Berry, Travis David (Politicalworks, LLC)",
     "position": "oppose",
-    "date": "2025-02-14",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COMCAST CABLE COMPANY",
-    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
-    "position": "oppose",
-    "date": "2025-02-14",
+    "date": "2025-02-27",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -615,16 +556,9 @@
    },
    {
     "organization": "Google LLC",
-    "lobbyist": "Hogan, Mary K (Fulcrum Group US)",
-    "position": "monitor",
-    "date": "2025-03-03",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Google LLC and its Affiliates",
     "lobbyist": "Larson, Colin",
     "position": "monitor",
-    "date": "2025-03-31",
+    "date": "2025-03-03",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -670,17 +604,17 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "United Airlines, Inc.",
-    "lobbyist": "Cordero, Mizraim S.",
-    "position": "oppose",
-    "date": "2025-02-01",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "US Chamber of Commerce",
     "lobbyist": "Gibson, Hazel (HG Strategies)",
     "position": "monitor",
     "date": "2025-02-25",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "United Airlines, Inc.",
+    "lobbyist": "Cordero, Mizraim S.",
+    "position": "oppose",
+    "date": "2025-02-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -700,15 +634,8 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "AIRBNB",
-    "lobbyist": "Burkhart, Amber Janelle (Headwaters Strategies)",
-    "position": "monitor",
-    "date": "2025-03-24",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Airbnb, Inc.",
-    "lobbyist": "Folsom, Alexandra",
+    "lobbyist": "Burkhart, Amber Janelle (Headwaters Strategies)",
     "position": "monitor",
     "date": "2025-03-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -735,6 +662,20 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
+    "organization": "The Bell Policy Center",
+    "lobbyist": "Mantell, Joshua Aaron",
+    "position": "support",
+    "date": "2025-02-19",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Boulder Chamber",
+    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
+    "position": "monitor",
+    "date": "2025-02-24",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
     "organization": "Colorado AFL-CIO",
     "lobbyist": "Dougherty, Dennis J",
     "position": "support",
@@ -743,9 +684,9 @@
    },
    {
     "organization": "Colorado Bankers Association",
-    "lobbyist": "Morgan, Alison Mim Kirk",
+    "lobbyist": "Colorado Legislative Strategies",
     "position": "oppose",
-    "date": "2025-02-24",
+    "date": "2025-03-04",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -770,10 +711,10 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO COMPETITIVE COUNCIL",
+    "organization": "Colorado Competitive Council",
     "lobbyist": "Long, Laura Denise (Weist Capitol Group)",
     "position": "oppose",
-    "date": "2025-03-01",
+    "date": "2025-03-04",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -792,13 +733,6 @@
    },
    {
     "organization": "Colorado Hotel & Lodging Association",
-    "lobbyist": "Sewald Hanfling Public Affairs",
-    "position": "oppose",
-    "date": "2025-03-20",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Hotel & Lodging Association (CHLA)",
     "lobbyist": "Hanfling, Josh (Sewald Hanfling Public Affairs)",
     "position": "oppose",
     "date": "2025-03-20",
@@ -815,7 +749,7 @@
     "organization": "Colorado Retail Council",
     "lobbyist": "Howes, Christopher Daniel (Howes Wolf)",
     "position": "oppose",
-    "date": "2025-03-07",
+    "date": "2025-04-03",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -833,15 +767,8 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COMCAST",
+    "organization": "Comcast",
     "lobbyist": "Berry, Travis David (Politicalworks, LLC)",
-    "position": "monitor",
-    "date": "2025-02-24",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COMCAST CABLE COMPANY",
-    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
     "position": "monitor",
     "date": "2025-02-24",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -871,7 +798,7 @@
     "organization": "DoorDash, Inc.",
     "lobbyist": "Capitol Focus, LLC",
     "position": "oppose",
-    "date": "2025-03-31",
+    "date": "2025-04-02",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -897,7 +824,7 @@
    },
    {
     "organization": "Expedia Group",
-    "lobbyist": "Terwey, Jaclyn Christine",
+    "lobbyist": "Nuechterlein, Samantha Anne (The Capstone Group, LLC)",
     "position": "monitor",
     "date": "2025-04-15",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -911,13 +838,6 @@
    },
    {
     "organization": "Google LLC",
-    "lobbyist": "Hogan, Mary K (Fulcrum Group US)",
-    "position": "monitor",
-    "date": "2025-03-03",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Google LLC and its Affiliates",
     "lobbyist": "Larson, Colin",
     "position": "amend",
     "date": "2025-03-31",
@@ -1008,38 +928,10 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "The Bell Policy Center",
-    "lobbyist": "Mantell, Joshua Aaron",
-    "position": "support",
-    "date": "2025-02-19",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Boulder Chamber",
-    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
-    "position": "monitor",
-    "date": "2025-02-24",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Women's Lobby of Colorado",
-    "lobbyist": "Bliesener, Emma (EB Public Affairs LLC)",
-    "position": "support",
-    "date": "2025-03-31",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Towards Justice",
-    "lobbyist": "Seligman, David Hollis",
-    "position": "support",
-    "date": "2025-02-01",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Towards Justice of Colorado (DBA Towards Justice)",
     "lobbyist": "DiSalvo, Nina Elizabeth",
     "position": "support",
-    "date": "2025-03-02",
+    "date": "2025-02-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1050,17 +942,21 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "United Airlines, Inc.",
-    "lobbyist": "Rogers, Thomas M III (Recht Kornfeld PC)",
-    "position": "oppose",
-    "date": "2025-03-10",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Verizon",
     "lobbyist": "Miller, Joshua S",
     "position": "amend",
-    "date": "2025-03-01",
+    "date": "2025-04-22",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-04-21"
+    }
+   },
+   {
+    "organization": "The Women's Lobby of Colorado",
+    "lobbyist": "Bliesener, Emma (EB Public Affairs LLC)",
+    "position": "support",
+    "date": "2025-03-31",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1072,13 +968,6 @@
    }
   ],
   "co-2025-sb-011": [
-   {
-    "organization": "AAA Colorado Auto Club Group",
-    "lobbyist": "Seman, John Paul Jr. (Colorado Advocates, Inc.)",
-    "position": "support",
-    "date": "2025-02-01",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
    {
     "organization": "American Council of Engineering Companies of Colorado",
     "lobbyist": "Wolf, Katie (Wolf Strategies, LLC)",
@@ -1108,7 +997,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "AURARIA HIGHER EDUCATION CENTER",
+    "organization": "Auraria Higher Education Center",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "amend",
     "date": "2025-02-04",
@@ -1118,6 +1007,13 @@
     "organization": "Aurora Water Department",
     "lobbyist": "Seman, John Paul Jr. (Colorado Advocates, Inc.)",
     "position": "monitor",
+    "date": "2025-01-08",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Auto Club Group- AAA Colorado",
+    "lobbyist": "Seman, John Paul Jr. (Colorado Advocates, Inc.)",
+    "position": "support",
     "date": "2025-01-08",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -1137,13 +1033,6 @@
    },
    {
     "organization": "Colorado Advocates",
-    "lobbyist": "HOLDREN, STEVEN D",
-    "position": "monitor",
-    "date": "2025-01-09",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Advocates, Inc",
     "lobbyist": "MILLER, KARA DIANNE (Gold Dome Access, LLC)",
     "position": "support",
     "date": "2025-02-28",
@@ -1160,7 +1049,7 @@
     "organization": "Colorado Association of Realtors",
     "lobbyist": "Wick, Karen (Swift Strategies LLC)",
     "position": "monitor",
-    "date": "2025-01-20",
+    "date": "2025-04-29",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1182,13 +1071,6 @@
     "lobbyist": "Eulberg, Dennis J (Colorado Professional Fire Fighters)",
     "position": "support",
     "date": "2025-01-08",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Professional Firefighters",
-    "lobbyist": "Allen, Jimmy",
-    "position": "support",
-    "date": "2025-01-10",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1221,23 +1103,9 @@
    },
    {
     "organization": "Counties & Commissioners Acting Together",
-    "lobbyist": "Gall, Amanda Leigh (Meridian Public Affairs, LLC)",
-    "position": "amend",
-    "date": "2025-02-11",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Counties & Commissioners Acting Together (CCAT)",
     "lobbyist": "Davidson, Thomas",
     "position": "monitor",
-    "date": "2025-01-17",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Counties and Commissioners Acting Together (CCAT)",
-    "lobbyist": "Scanlan, Julia",
-    "position": "monitor",
-    "date": "2025-01-17",
+    "date": "2025-04-29",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1258,7 +1126,7 @@
     "organization": "Housing Colorado",
     "lobbyist": "Attwood, Amy (Attwood Public Affairs)",
     "position": "monitor",
-    "date": "2025-01-31",
+    "date": "2025-02-05",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1293,14 +1161,7 @@
     "organization": "TechNet",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "support",
-    "date": "2025-01-13",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Auto Club Group- AAA Colorado",
-    "lobbyist": "Tanner, Cassie",
-    "position": "support",
-    "date": "2025-01-08",
+    "date": "2025-02-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1334,13 +1195,6 @@
   ],
   "co-2025-sb-022": [
    {
-    "organization": "AAA Colorado Auto Club Group",
-    "lobbyist": "Seman, John Paul Jr. (Colorado Advocates, Inc.)",
-    "position": "monitor",
-    "date": "2025-02-01",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "ACTION COLORADO (ACTION 22)",
     "lobbyist": "Beasley, Michael L (5280 Strategies)",
     "position": "support",
@@ -1362,6 +1216,13 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
+    "organization": "The Auto Club Group- AAA Colorado",
+    "lobbyist": "Seman, John Paul Jr. (Colorado Advocates, Inc.)",
+    "position": "monitor",
+    "date": "2025-01-15",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
     "organization": "Black Hills Corporation",
     "lobbyist": "Capitol Success Group",
     "position": "monitor",
@@ -1377,16 +1238,9 @@
    },
    {
     "organization": "Colorado Advocates",
-    "lobbyist": "HOLDREN, STEVEN D",
-    "position": "monitor",
-    "date": "2025-01-09",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Advocates, Inc",
     "lobbyist": "MILLER, KARA DIANNE (Gold Dome Access, LLC)",
     "position": "monitor",
-    "date": "2025-02-28",
+    "date": "2025-01-09",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1418,7 +1272,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO COMPETITIVE COUNCIL",
+    "organization": "Colorado Competitive Council",
     "lobbyist": "Long, Laura Denise (Weist Capitol Group)",
     "position": "support",
     "date": "2025-01-14",
@@ -1426,16 +1280,9 @@
    },
    {
     "organization": "Colorado Professional Fire Fighters",
-    "lobbyist": "Eulberg, Dennis J (Colorado Professional Fire Fighters)",
-    "position": "monitor",
-    "date": "2025-01-08",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Professional Firefighters",
     "lobbyist": "Allen, Jimmy",
     "position": "monitor",
-    "date": "2025-01-12",
+    "date": "2025-01-08",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1447,7 +1294,7 @@
    },
    {
     "organization": "Colorado Springs Utilities",
-    "lobbyist": "Means, Nicole",
+    "lobbyist": "Clark, Jacob Andrew",
     "position": "monitor",
     "date": "2025-01-08",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -1475,13 +1322,6 @@
    },
    {
     "organization": "Lockheed Martin Corp.",
-    "lobbyist": "Vorthmann, Chad",
-    "position": "support",
-    "date": "2025-01-01",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Lockheed Martin Space Systems Company",
     "lobbyist": "Rice, Joseph",
     "position": "support",
     "date": "2025-01-01",
@@ -1527,13 +1367,6 @@
     "lobbyist": "Colorado Legislative Strategies",
     "position": "monitor",
     "date": "2025-01-13",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Auto Club Group- AAA Colorado",
-    "lobbyist": "McKinley, John Skyler",
-    "position": "monitor",
-    "date": "2025-01-15",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1619,7 +1452,7 @@
     "organization": "COLORADO ASSOCIATION OF SCHOOL EXECUTIVES",
     "lobbyist": "Rosen, Elisabeth J (Political Advocacy, Inc)",
     "position": "monitor",
-    "date": "2025-02-14",
+    "date": "2025-03-10",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1654,19 +1487,12 @@
     "organization": "Colorado School District Self Insurance Pool",
     "lobbyist": "Rosen, Elisabeth J (Political Advocacy, Inc)",
     "position": "monitor",
-    "date": "2025-02-14",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COLORADO SCHOOL FOR THE DEAF AND BLIND",
-    "lobbyist": "Colorado Legislative Strategies",
-    "position": "monitor",
-    "date": "2025-02-07",
+    "date": "2025-03-10",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado School for the Deaf and the Blind",
-    "lobbyist": "Woodhouse, Caroline (Colorado Legislative Strategies)",
+    "lobbyist": "Colorado Legislative Strategies",
     "position": "monitor",
     "date": "2025-02-07",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -1689,7 +1515,7 @@
     "organization": "Denver Public Schools",
     "lobbyist": "Barkis, Anne Katherine (Mendez, Barkis and Associates)",
     "position": "amend",
-    "date": "2025-02-05",
+    "date": "2025-02-07",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1708,23 +1534,9 @@
    },
    {
     "organization": "Greeley-Evans Weld County School District 6",
-    "lobbyist": "Mendez, Barkis and Associates",
-    "position": "monitor",
-    "date": "2025-02-05",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Greeley-Evans Weld School District 6",
     "lobbyist": "Barkis, Anne Katherine (Mendez, Barkis and Associates)",
     "position": "monitor",
     "date": "2025-02-05",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "JLH Consulting & Public Affairs, LLC - Pikes Peak School District Alliance",
-    "lobbyist": "Schultz, Eliza J (Schultz Public Affairs, LLC)",
-    "position": "oppose",
-    "date": "2025-02-20",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1743,21 +1555,14 @@
    },
    {
     "organization": "Pikes Peak Area School District Alliance",
-    "lobbyist": "Hopfer, Jason L. (JLH Consulting & Public Affairs, LLC)",
-    "position": "amend",
-    "date": "2025-02-10",
+    "lobbyist": "Schultz, Eliza J (Schultz Public Affairs, LLC)",
+    "position": "oppose",
+    "date": "2025-02-20",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Poudre School District",
     "lobbyist": "Barkis, Anne Katherine (Mendez, Barkis and Associates)",
-    "position": "monitor",
-    "date": "2025-02-05",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Poudre School District R-1",
-    "lobbyist": "Mendez, Barkis and Associates",
     "position": "monitor",
     "date": "2025-02-05",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -1772,13 +1577,6 @@
    {
     "organization": "Security Industry Association",
     "lobbyist": "Waller, Donald Mark (Waller Consulting LLC)",
-    "position": "monitor",
-    "date": "2025-03-15",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Security Industry Association (SIA)",
-    "lobbyist": "Miklosi, Joe (Bridge Consulting, a Colorado Public Benefit Corporation)",
     "position": "monitor",
     "date": "2025-02-28",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -1810,7 +1608,7 @@
     "organization": "Adobe Inc.",
     "lobbyist": "Cornerstone Government Affairs, Inc.",
     "position": "monitor",
-    "date": "2025-05-01",
+    "date": "2025-05-05",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -1852,8 +1650,12 @@
     "organization": "Colorado Criminal Defense Bar",
     "lobbyist": "Gorman, Tristan (Gorman Consulting)",
     "position": "monitor",
-    "date": "2025-04-18",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-05-05",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-05-05"
+    }
    },
    {
     "organization": "Colorado District Attorneys' Council",
@@ -1866,20 +1668,13 @@
     "organization": "Colorado Organization for Victim Assistance",
     "lobbyist": "Capitol Focus, LLC",
     "position": "support",
-    "date": "2025-04-10",
+    "date": "2025-04-24",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Technology Association",
     "lobbyist": "Hanfling, Josh (Sewald Hanfling Public Affairs)",
     "position": "amend",
-    "date": "2025-04-14",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COLORADO TRIAL LAWYERS ASSCOCIATION",
-    "lobbyist": "Headwaters Strategies",
-    "position": "support",
     "date": "2025-04-14",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -1891,57 +1686,15 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COMCAST",
+    "organization": "Comcast",
     "lobbyist": "Berry, Travis David (Politicalworks, LLC)",
     "position": "monitor",
     "date": "2025-04-11",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COMCAST CABLE COMPANY",
-    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
-    "position": "monitor",
-    "date": "2025-04-11",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Motion Picture Assn of America - (MPAA)",
-    "lobbyist": "LaBriola, Lisa (HB Strategies)",
-    "position": "monitor",
-    "date": "2025-04-11",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Motion Picture Association of America -(MPAA)",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
-    "position": "monitor",
-    "date": "2025-04-11",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "MOTION PICURE ASSOCIATION OF AMERICA",
-    "lobbyist": "HACKENBERGER, MICKI M (HB Strategies)",
-    "position": "monitor",
-    "date": "2025-04-11",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "MPAA (Motion Picture Assciation of America)",
-    "lobbyist": "HB Strategies",
-    "position": "monitor",
-    "date": "2025-04-11",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "MPAA (Motion Picture Association of America)",
-    "lobbyist": "Green Turner, Joan Andrew (J. Andrew Green & Assoc., Inc.) (J. Andrew Green & Assoc., Inc.)",
-    "position": "monitor",
-    "date": "2025-04-11",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "MPAA (Motion Picture Associaton of America)",
-    "lobbyist": "Hackenberger, Carrie (HB Strategies)",
     "position": "monitor",
     "date": "2025-04-11",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -1961,17 +1714,17 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "The Women's Lobby of Colorado",
-    "lobbyist": "Bliesener, Emma (EB Public Affairs LLC)",
-    "position": "support",
-    "date": "2025-04-30",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Verizon",
     "lobbyist": "Miller, Joshua S",
     "position": "amend",
     "date": "2025-04-21",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Women's Lobby of Colorado",
+    "lobbyist": "Bliesener, Emma (EB Public Affairs LLC)",
+    "position": "support",
+    "date": "2025-04-30",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    }
   ],
@@ -2005,7 +1758,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Alkermes, Inc.",
+    "organization": "Alkermes Inc.",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "monitor",
     "date": "2025-05-02",
@@ -2014,20 +1767,6 @@
    {
     "organization": "Amazon",
     "lobbyist": "Grant, Cammie",
-    "position": "amend",
-    "date": "2025-04-30",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "AMAZON.COM",
-    "lobbyist": "O'Keefe, Margaret-Mary S (Clear Strategies)",
-    "position": "amend",
-    "date": "2025-04-29",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Amazon.com Services LLC",
-    "lobbyist": "Probst, Nicholas",
     "position": "amend",
     "date": "2025-04-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -2075,6 +1814,13 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
+    "organization": "The Boulder Chamber",
+    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
+    "position": "monitor",
+    "date": "2025-05-05",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
     "organization": "BSA Business Software Alliance, Inc d/b/a BSA | The Software Alliance",
     "lobbyist": "Brownstein Hyatt Farber Schreck, LLP",
     "position": "monitor",
@@ -2085,21 +1831,14 @@
     "organization": "Children's Hospital Colorado (CHCO)",
     "lobbyist": "Aponte Busam Public Affairs, Inc.",
     "position": "amend",
-    "date": "2025-04-29",
+    "date": "2025-04-30",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Cigna Corporate Services, LLC",
-    "lobbyist": "Wager, Jacob W",
-    "position": "support",
-    "date": "2025-05-01",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Cigna Group",
     "lobbyist": "Furman, Daniel",
     "position": "support",
-    "date": "2025-05-02",
+    "date": "2025-05-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -2124,7 +1863,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO APARTMENT ASSOCIATION",
+    "organization": "Colorado Apartment Association",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "amend",
     "date": "2025-05-06",
@@ -2152,7 +1891,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO BANKERS ASSOCIATION",
+    "organization": "Colorado Bankers Association",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "amend",
     "date": "2025-04-29",
@@ -2167,7 +1906,7 @@
    },
    {
     "organization": "Colorado BioScience Association",
-    "lobbyist": "Goodman, Amy Berenbaum",
+    "lobbyist": "Colorado Legislative Strategies",
     "position": "amend",
     "date": "2025-05-02",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -2187,14 +1926,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Colorado Chapter College of Emergency Physicans",
-    "lobbyist": "Jablan, Dan L (Cherry Point Strategies)",
-    "position": "amend",
-    "date": "2025-05-04",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COLORADO COMPETITIVE COUNCIL",
+    "organization": "Colorado Competitive Council",
     "lobbyist": "Long, Laura Denise (Weist Capitol Group)",
     "position": "amend",
     "date": "2025-04-23",
@@ -2257,13 +1989,6 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Colorado Orthopedics Society",
-    "lobbyist": "Jablan, Dan L (Cherry Point Strategies)",
-    "position": "amend",
-    "date": "2025-05-04",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Colorado Plaintiff Employment Lawyers Association",
     "lobbyist": "McCarthy, Danny (Futures Public Affairs)",
     "position": "oppose",
@@ -2293,7 +2018,7 @@
    },
    {
     "organization": "Colorado Springs Utilities",
-    "lobbyist": "Means, Nicole",
+    "lobbyist": "Clark, Jacob Andrew",
     "position": "monitor",
     "date": "2025-04-29",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -2315,13 +2040,6 @@
    {
     "organization": "Comcast",
     "lobbyist": "Peetz, Elizabeth A",
-    "position": "amend",
-    "date": "2025-04-29",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Common Spirit",
-    "lobbyist": "Rees, Totsy (REES CONSULTING AND PUBLIC AFFAIRS)",
     "position": "amend",
     "date": "2025-04-29",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -2352,13 +2070,6 @@
     "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
     "position": "amend",
     "date": "2025-04-29",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Consumer Technology Association c/o Multistate Associates",
-    "lobbyist": "BRANDEBERRY, JENIFER (BRANDEBERRY MCKENNA PUBLIC AFFAIRS)",
-    "position": "amend",
-    "date": "2025-04-30",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -2397,7 +2108,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "DENTAQUEST",
+    "organization": "DentaQuest",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "monitor",
     "date": "2025-05-02",
@@ -2414,6 +2125,13 @@
     "organization": "Denver Metro Chamber of Commerce",
     "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
     "position": "amend",
+    "date": "2025-04-29",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "THE DOCTORS COMPANY",
+    "lobbyist": "BROWN, RICHARD G (Richard G Brown Enterprises, Inc.)",
+    "position": "monitor",
     "date": "2025-04-29",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -2446,13 +2164,6 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Go West",
-    "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
-    "position": "amend",
-    "date": "2025-04-29",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Google LLC and its Affiliates",
     "lobbyist": "Larson, Colin",
     "position": "amend",
@@ -2461,9 +2172,9 @@
    },
    {
     "organization": "GoWest Credit Union Association",
-    "lobbyist": "March, Katie Alysa",
+    "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
     "position": "amend",
-    "date": "2025-04-30",
+    "date": "2025-04-29",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -2530,7 +2241,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "METROPOLITAN STATE UNIVERSITY OF DENVER",
+    "organization": "Metropolitan State University of Denver",
     "lobbyist": "The Capstone Group, LLC",
     "position": "amend",
     "date": "2025-05-01",
@@ -2545,13 +2256,6 @@
    },
    {
     "organization": "National Association of Theatre Owners (NATO)",
-    "lobbyist": "HACKENBERGER, MICKI M (HB Strategies)",
-    "position": "monitor",
-    "date": "2025-05-02",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "National Association of Theatre Owners - NATO",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "monitor",
     "date": "2025-05-02",
@@ -2565,20 +2269,6 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "NATO ( National Association of Theatre Owners)",
-    "lobbyist": "Green Turner, Joan Andrew (J. Andrew Green & Assoc., Inc.) (J. Andrew Green & Assoc., Inc.)",
-    "position": "monitor",
-    "date": "2025-05-02",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "NATO (National Association of Theatre Owners)",
-    "lobbyist": "Hackenberger, Carrie (HB Strategies)",
-    "position": "monitor",
-    "date": "2025-05-02",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Notarize LLC",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "monitor",
@@ -2586,14 +2276,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Notorize, LLC",
-    "lobbyist": "Green Turner, Joan Andrew (J. Andrew Green & Assoc., Inc.) (J. Andrew Green & Assoc., Inc.)",
-    "position": "monitor",
-    "date": "2025-05-02",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Optum, Inc.",
+    "organization": "Optum, Inc",
     "lobbyist": "O'Connell, Daniel T.",
     "position": "amend",
     "date": "2025-04-30",
@@ -2603,7 +2286,7 @@
     "organization": "RELX Inc.",
     "lobbyist": "HUDSON, LARRY G. Jr. (The Fulcrum Group US LLC)",
     "position": "monitor",
-    "date": "2025-04-28",
+    "date": "2025-05-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -2625,20 +2308,6 @@
     "lobbyist": "Colorado Legislative Strategies",
     "position": "amend",
     "date": "2025-04-30",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Boulder Chamber",
-    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
-    "position": "monitor",
-    "date": "2025-05-05",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "THE DOCTORS COMPANY",
-    "lobbyist": "BROWN, RICHARD G (Richard G Brown Enterprises, Inc.)",
-    "position": "monitor",
-    "date": "2025-04-29",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -2665,13 +2334,6 @@
    {
     "organization": "United Airlines",
     "lobbyist": "Raemdonck, Dieter (Recht Kornfeld PC)",
-    "position": "amend",
-    "date": "2025-04-29",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "United Airlines, Inc.",
-    "lobbyist": "Rogers, Thomas M III (Recht Kornfeld PC)",
     "position": "amend",
     "date": "2025-04-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -2705,23 +2367,9 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "US Chamber of Commerce",
-    "lobbyist": "Gibson, Hazel (HG Strategies)",
-    "position": "amend",
-    "date": "2025-05-02",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Verizon",
+    "organization": "Verizon Communications, Inc.",
     "lobbyist": "Miller, Joshua S",
     "position": "oppose",
-    "date": "2025-04-30",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Verizon Communications, Inc.",
-    "lobbyist": "Trimpa, Ted J. (Trimpa Group)",
-    "position": "amend",
     "date": "2025-04-30",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -2773,7 +2421,7 @@
     "organization": "AdventHealth",
     "lobbyist": "Brownstein Hyatt Farber Schreck, LLP",
     "position": "monitor",
-    "date": "2025-08-21",
+    "date": "2025-08-22",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -2786,13 +2434,6 @@
    {
     "organization": "Amazon",
     "lobbyist": "Grant, Cammie",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "AMAZON.COM",
-    "lobbyist": "O'Keefe, Margaret-Mary S (Clear Strategies)",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -2829,7 +2470,7 @@
     "organization": "August Policy Strategies",
     "lobbyist": "Gist, Sarah C (Touchstone Strategies LLC)",
     "position": "support",
-    "date": "2025-08-21",
+    "date": "2025-08-22",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -2840,7 +2481,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Axon Enterprise, Inc.",
+    "organization": "Axon Enterprise Inc.",
     "lobbyist": "Hanfling, Josh (Sewald Hanfling Public Affairs)",
     "position": "amend",
     "date": "2025-08-23",
@@ -2854,9 +2495,23 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
+    "organization": "The Boulder Chamber",
+    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
+    "position": "support",
+    "date": "2025-08-21",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
     "organization": "BSA Business Software Alliance, Inc d/b/a BSA | The Software Alliance",
     "lobbyist": "Brownstein Hyatt Farber Schreck, LLP",
     "position": "monitor",
+    "date": "2025-08-23",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "Computer & Communications Industry Association (CCIA)",
+    "lobbyist": "Downey, Aodhan",
+    "position": "amend",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -2904,28 +2559,14 @@
    },
    {
     "organization": "Cigna Corporate Services, LLC",
-    "lobbyist": "Wager, Jacob W",
+    "lobbyist": "Furman, Daniel",
     "position": "amend",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Cigna Group",
-    "lobbyist": "Hall & Evans, LLC",
-    "position": "amend",
-    "date": "2025-08-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "CITY AND COUNTY OF DENVER",
+    "organization": "City and County of Denver",
     "lobbyist": "Kelly-Bowry, Tanya (The Policy Matters LLC)",
-    "position": "monitor",
-    "date": "2025-08-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "City and County of Denver c/o The Policy Matters",
-    "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
     "position": "monitor",
     "date": "2025-08-20",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -2939,7 +2580,7 @@
    },
    {
     "organization": "Colorado AFL-CIO",
-    "lobbyist": "Lindgren, Robert Rolf",
+    "lobbyist": "Forseth, Kjersten (Red Rocks Strategies, LLC)",
     "position": "oppose",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -2969,12 +2610,12 @@
     "organization": "COLORADO ASSOCIATION OF SCHOOL EXECUTIVES",
     "lobbyist": "Rosen, Elisabeth J (Political Advocacy, Inc)",
     "position": "support",
-    "date": "2025-08-21",
+    "date": "2025-08-22",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Bankers Association",
-    "lobbyist": "Morgan, Alison Mim Kirk",
+    "lobbyist": "Colorado Legislative Strategies",
     "position": "monitor",
     "date": "2025-08-22",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -2988,7 +2629,7 @@
    },
    {
     "organization": "Colorado Center on Law and Policy",
-    "lobbyist": "Frontline Public Affairs (Miles Consulting, Inc.)",
+    "lobbyist": "Brennan, Charles Patrick",
     "position": "oppose",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -3004,7 +2645,7 @@
     "organization": "Colorado Concern",
     "lobbyist": "Campbell, Bia",
     "position": "oppose",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -3037,7 +2678,7 @@
    },
    {
     "organization": "Colorado Hospital Association",
-    "lobbyist": "Hopfer, Jason L. (JLH Consulting & Public Affairs, LLC)",
+    "lobbyist": "Frazier, Bridget",
     "position": "amend",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -3057,7 +2698,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO MUNICIPAL LEAGUE",
+    "organization": "Colorado Municipal League",
     "lobbyist": "Colorado Municipal League",
     "position": "support",
     "date": "2025-08-21",
@@ -3079,14 +2720,14 @@
    },
    {
     "organization": "Colorado Plaintiff Employment Lawyers Association",
-    "lobbyist": "Mendez, Barkis and Associates",
+    "lobbyist": "McCarthy, Danny (Futures Public Affairs)",
     "position": "oppose",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Retail Council",
-    "lobbyist": "Howes, Angela Baker (Howes Wolf)",
+    "lobbyist": "Howes Wolf",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -3123,28 +2764,14 @@
     "organization": "Comcast",
     "lobbyist": "Peetz, Elizabeth A",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COMCAST CABLE COMPANY",
-    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
-    "position": "amend",
-    "date": "2025-08-21",
+    "date": "2025-08-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "CommonSpirit",
     "lobbyist": "Mello, Jennifer Lakins (August Policy Strategies)",
     "position": "support",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Computer & Communications Industry Association (CCIA)",
-    "lobbyist": "Downey, Aodhan",
-    "position": "amend",
-    "date": "2025-08-21",
+    "date": "2025-08-23",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -3179,11 +2806,11 @@
     "organization": "CVS Health",
     "lobbyist": "Lee, Rachel Jacqueline (Gold Leaf Strategies, LLC)",
     "position": "support",
-    "date": "2025-08-21",
+    "date": "2025-08-22",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "DENTAQUEST",
+    "organization": "DentaQuest",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "monitor",
     "date": "2025-08-22",
@@ -3228,7 +2855,7 @@
     "organization": "Entertainment Software Association",
     "lobbyist": "Brownstein Hyatt Farber Schreck, LLP",
     "position": "monitor",
-    "date": "2025-08-21",
+    "date": "2025-08-23",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -3253,13 +2880,6 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Go West",
-    "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
-    "position": "monitor",
-    "date": "2025-08-20",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Google LLC",
     "lobbyist": "Fulcrum Group US LLC",
     "position": "amend",
@@ -3268,9 +2888,9 @@
    },
    {
     "organization": "GoWest Credit Union Association",
-    "lobbyist": "March, Katie Alysa",
+    "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
     "position": "monitor",
-    "date": "2025-08-21",
+    "date": "2025-08-20",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -3400,16 +3020,16 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Notorize, LLC",
-    "lobbyist": "Green Turner, Joan Andrew (J. Andrew Green & Assoc., Inc.) (J. Andrew Green & Assoc., Inc.)",
-    "position": "monitor",
-    "date": "2025-08-22",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Optum, Inc.",
     "lobbyist": "O'Connell, Daniel T.",
     "position": "monitor",
+    "date": "2025-08-25",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Payments Coalition",
+    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
+    "position": "amend",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -3418,13 +3038,6 @@
     "lobbyist": "MARCHUN, MARY E (The Capstone Group, LLC)",
     "position": "amend",
     "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Plaintiff Employment Lawyers Association - Colorado",
-    "lobbyist": "McCarthy, Danny (Futures Public Affairs)",
-    "position": "oppose",
-    "date": "2025-08-22",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -3485,7 +3098,7 @@
    },
    {
     "organization": "TechNet",
-    "lobbyist": "Wood, Andrew T.",
+    "lobbyist": "Colorado Legislative Strategies",
     "position": "amend",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -3495,20 +3108,6 @@
     "lobbyist": "Burkhart, Amber Janelle (Headwaters Strategies)",
     "position": "monitor",
     "date": "2025-08-23",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Boulder Chamber",
-    "lobbyist": "Singer, Jonathan S",
-    "position": "support",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Payments Coalition",
-    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
-    "position": "amend",
-    "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -3529,12 +3128,16 @@
     "organization": "Transfr Inc.",
     "lobbyist": "MacKillop, Meghan (Nexus Policy Group, Inc.)",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-26",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "support",
+     "until": "2025-08-25"
+    }
    },
    {
     "organization": "U.S. Chamber of Commerce",
-    "lobbyist": "Richards, Michael",
+    "lobbyist": "Gibson, Hazel (HG Strategies)",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -3547,24 +3150,17 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "United Airlines, Inc.",
-    "lobbyist": "Rogers, Thomas M III (Recht Kornfeld PC)",
-    "position": "amend",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "United HealthCare Services, Inc.",
     "lobbyist": "O'Connell, Daniel T.",
     "position": "monitor",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "UnitedHealth Group, Inc.",
     "lobbyist": "TIBBALS, KAYLA (Nexus Policy Group)",
     "position": "monitor",
-    "date": "2025-08-21",
+    "date": "2025-08-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -3575,22 +3171,8 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "US Chamber of Commerce",
-    "lobbyist": "Gibson, Hazel (HG Strategies)",
-    "position": "monitor",
-    "date": "2025-08-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Verizon",
-    "lobbyist": "Miller, Joshua S",
-    "position": "amend",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Verizon Communications Inc.",
-    "lobbyist": "Waggoner, Erin L",
+    "lobbyist": "Miller, Joshua S",
     "position": "amend",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -3607,6 +3189,13 @@
    {
     "organization": "Amazon",
     "lobbyist": "Grant, Cammie",
+    "position": "monitor",
+    "date": "2025-08-21",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Boulder Chamber",
+    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -3655,7 +3244,7 @@
    },
    {
     "organization": "Colorado Hospital Association",
-    "lobbyist": "Hopfer, Jason L. (JLH Consulting & Public Affairs, LLC)",
+    "lobbyist": "Frazier, Bridget",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -3676,13 +3265,6 @@
    },
    {
     "organization": "Comcast",
-    "lobbyist": "Peetz, Elizabeth A",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COMCAST CABLE COMPANY",
     "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
     "position": "monitor",
     "date": "2025-08-21",
@@ -3703,6 +3285,13 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
+    "organization": "The Payments Coalition",
+    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
+    "position": "monitor",
+    "date": "2025-08-21",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
     "organization": "T-MOBILE",
     "lobbyist": "BRADEN, Jerry R (Jerry R Braden Inc.)",
     "position": "monitor",
@@ -3717,36 +3306,15 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "The Boulder Chamber",
-    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Payments Coalition",
-    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "U.S. Chamber of Commerce",
-    "lobbyist": "Richards, Michael",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Verizon",
-    "lobbyist": "Miller, Joshua S",
+    "lobbyist": "Blanco, Michael",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Verizon Communications Inc.",
-    "lobbyist": "Waggoner, Erin L",
+    "lobbyist": "Miller, Joshua S",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -3761,15 +3329,8 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "AAA",
-    "lobbyist": "McKinley, John Skyler",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "AARP",
-    "lobbyist": "Moldovan, Karen",
+    "lobbyist": "Bowditch & Cassell Public Affairs",
     "position": "support",
     "date": "2025-08-20",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -3783,16 +3344,20 @@
    },
    {
     "organization": "ACLU of Colorado",
-    "lobbyist": "Robinson, Anaya D",
+    "lobbyist": "Hudson, Emma C (Emma Hudson Consulting LLC)",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-25",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "support",
+     "until": "2025-08-25"
+    }
    },
    {
     "organization": "ACTION COLORADO (ACTION 22)",
     "lobbyist": "Beasley, Michael L (5280 Strategies)",
     "position": "support",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -3803,17 +3368,10 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Advent Health",
+    "organization": "AdventHealth",
     "lobbyist": "Zheleznyak, Jacqueline",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "AdventHealth",
-    "lobbyist": "Brownstein Hyatt Farber Schreck, LLP",
-    "position": "monitor",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -3821,13 +3379,6 @@
     "lobbyist": "Brownstein Hyatt Farber Schreck, LLP",
     "position": "amend",
     "date": "2025-08-24",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "AFSCME",
-    "lobbyist": "HINGA, SEAN",
-    "position": "support",
-    "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -3839,20 +3390,6 @@
    },
    {
     "organization": "Amazon",
-    "lobbyist": "Grant, Cammie",
-    "position": "amend",
-    "date": "2025-08-24",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "AMAZON.COM",
-    "lobbyist": "O'Keefe, Margaret-Mary S (Clear Strategies)",
-    "position": "amend",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Amazon.com Services LLC",
     "lobbyist": "Probst, Nicholas",
     "position": "monitor",
     "date": "2025-08-25",
@@ -3873,6 +3410,13 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
+    "organization": "AFSCME",
+    "lobbyist": "HINGA, SEAN",
+    "position": "support",
+    "date": "2025-08-21",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
     "organization": "American Innovators Network",
     "lobbyist": "Mello, Jennifer Lakins (August Policy Strategies)",
     "position": "amend",
@@ -3881,14 +3425,7 @@
    },
    {
     "organization": "American Property Casualty Insurance Association",
-    "lobbyist": "BOYLE, PATRICK C (Nexus Policy Group)",
-    "position": "monitor",
-    "date": "2025-08-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "American Property Casualty Insurance Association (APCIA)",
-    "lobbyist": "Hall & Evans, LLC",
+    "lobbyist": "Furman, Daniel",
     "position": "oppose",
     "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -3904,7 +3441,7 @@
     "organization": "AT&T",
     "lobbyist": "O'Keefe, Margaret-Mary S (Clear Strategies)",
     "position": "oppose",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -3918,14 +3455,35 @@
     "organization": "AURORA ECONOMIC DEVELOPMENT COUNCIL",
     "lobbyist": "Beasley, Michael L (5280 Strategies)",
     "position": "support",
+    "date": "2025-08-25",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "AAA",
+    "lobbyist": "McKinley, John Skyler",
+    "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Axon Enterprise, Inc.",
+    "organization": "Axon Enterprise Inc.",
     "lobbyist": "Hanfling, Josh (Sewald Hanfling Public Affairs)",
     "position": "amend",
     "date": "2025-08-23",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Bell Policy Center",
+    "lobbyist": "Mantell, Joshua Aaron",
+    "position": "support",
+    "date": "2025-08-21",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Boulder Chamber",
+    "lobbyist": "Singer, Jonathan S",
+    "position": "amend",
+    "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -3939,6 +3497,17 @@
     "organization": "BSA Business Software Alliance, Inc d/b/a BSA | The Software Alliance",
     "lobbyist": "Brownstein Hyatt Farber Schreck, LLP",
     "position": "monitor",
+    "date": "2025-08-26",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-08-26"
+    }
+   },
+   {
+    "organization": "Computer & Communications Industry Association (CCIA)",
+    "lobbyist": "Downey, Aodhan",
+    "position": "amend",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -3958,7 +3527,7 @@
    },
    {
     "organization": "Charter Communications Operating, LLC",
-    "lobbyist": "Burkhart, Amber Janelle (Headwaters Strategies)",
+    "lobbyist": "Lee, John Lawrence",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -3967,32 +3536,22 @@
     "organization": "CHERRY CREEK SCHOOL DISTRICT",
     "lobbyist": "Beasley, Michael L (5280 Strategies)",
     "position": "support",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Cigna Corporate Services, LLC",
-    "lobbyist": "Wager, Jacob W",
+    "lobbyist": "Furman, Daniel",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-26",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-08-26"
+    }
    },
    {
-    "organization": "Cigna Group",
-    "lobbyist": "Hall & Evans, LLC",
-    "position": "monitor",
-    "date": "2025-08-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "CITY AND COUNTY OF DENVER",
-    "lobbyist": "Kelly-Bowry, Tanya (The Policy Matters LLC)",
-    "position": "monitor",
-    "date": "2025-08-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "City and County of Denver c/o The Policy Matters",
+    "organization": "City and County of Denver",
     "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
     "position": "monitor",
     "date": "2025-08-20",
@@ -4009,14 +3568,14 @@
     "organization": "COLOR Action Fund",
     "lobbyist": "Aligned Values ADvantage LLC",
     "position": "oppose",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado AFL-CIO",
     "lobbyist": "Lindgren, Robert Rolf",
     "position": "oppose",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -4051,15 +3610,19 @@
     "organization": "COLORADO ASSOCIATION OF SCHOOL EXECUTIVES",
     "lobbyist": "Rosen, Elisabeth J (Political Advocacy, Inc)",
     "position": "support",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO BANKERS ASSOCIATION",
+    "organization": "Colorado Bankers Association",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "monitor",
-    "date": "2025-08-22",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-26",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "support",
+     "until": "2025-08-26"
+    }
    },
    {
     "organization": "Colorado Bar Association",
@@ -4072,43 +3635,44 @@
     "organization": "Colorado Behavioral Healthcare Council",
     "lobbyist": "Bell, Veronica",
     "position": "monitor",
-    "date": "2025-08-21",
+    "date": "2025-08-22",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado BioScience Association",
-    "lobbyist": "Goodman, Amy Berenbaum",
+    "lobbyist": "Colorado Legislative Strategies",
     "position": "monitor",
-    "date": "2025-08-21",
+    "date": "2025-08-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Cable Telecommunications Association",
-    "lobbyist": "WEIST, JEFFREY D (Weist Capitol Group, Inc.)",
-    "position": "oppose",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Cable Television Association",
     "lobbyist": "Long, Laura Denise (Weist Capitol Group)",
     "position": "oppose",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Center on Law and Policy",
     "lobbyist": "Frontline Public Affairs (Miles Consulting, Inc.)",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-26",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "support",
+     "until": "2025-08-26"
+    }
    },
    {
     "organization": "Colorado Chamber of Commerce",
-    "lobbyist": "Dollar, Meghan (Colorado Chamber of Commerce)",
+    "lobbyist": "Beck, Rachel (Colorado Chamber of Commerce)",
     "position": "monitor",
-    "date": "2025-08-20",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-26",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-08-26"
+    }
    },
    {
     "organization": "Colorado Civil Justice League",
@@ -4132,16 +3696,16 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO COMPETITIVE COUNCIL",
-    "lobbyist": "Berry, Travis David (Politicalworks, LLC)",
-    "position": "monitor",
+    "organization": "Colorado Competitive Council",
+    "lobbyist": "Long, Laura Denise (Weist Capitol Group)",
+    "position": "oppose",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Concern",
-    "lobbyist": "Campbell, Bia",
-    "position": "monitor",
+    "lobbyist": "Hanfling, Josh (Sewald Hanfling Public Affairs)",
+    "position": "oppose",
     "date": "2025-08-22",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -4184,14 +3748,14 @@
     "organization": "Colorado Hospital Association",
     "lobbyist": "Hopfer, Jason L. (JLH Consulting & Public Affairs, LLC)",
     "position": "support",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Independent AI Coalition",
     "lobbyist": "Hopfer, Jason L. (JLH Consulting & Public Affairs, LLC)",
     "position": "support",
-    "date": "2025-08-21",
+    "date": "2025-08-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -4202,7 +3766,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO MUNICIPAL LEAGUE",
+    "organization": "Colorado Municipal League",
     "lobbyist": "Colorado Municipal League",
     "position": "amend",
     "date": "2025-08-21",
@@ -4210,16 +3774,9 @@
    },
    {
     "organization": "Colorado Organization for Latina Opportunity and Reproductive Rights",
-    "lobbyist": "Waligorski, Lydia",
-    "position": "support",
-    "date": "2025-08-20",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Organization for Latina Opportunity and Reproductive Rights (COLOR)",
     "lobbyist": "Martinez, Vanessa Hope",
     "position": "oppose",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -4231,14 +3788,18 @@
    },
    {
     "organization": "Colorado Plaintiff Employment Lawyers Association",
-    "lobbyist": "Mendez, Barkis and Associates",
-    "position": "support",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "lobbyist": "McCarthy, Danny (Futures Public Affairs)",
+    "position": "monitor",
+    "date": "2025-08-25",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "support",
+     "until": "2025-08-26"
+    }
    },
    {
     "organization": "Colorado Retail Council",
-    "lobbyist": "Howes, Angela Baker (Howes Wolf)",
+    "lobbyist": "Howes Wolf",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -4251,7 +3812,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO SCHOOL OF MINES",
+    "organization": "Colorado School of Mines",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "monitor",
     "date": "2025-08-26",
@@ -4289,35 +3850,21 @@
     "organization": "Comcast",
     "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COMCAST CABLE COMPANY",
-    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
-    "position": "amend",
-    "date": "2025-08-21",
+    "date": "2025-08-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "CommonSpirit",
     "lobbyist": "Mello, Jennifer Lakins (August Policy Strategies)",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Computer & Communications Industry Association (CCIA)",
-    "lobbyist": "Downey, Aodhan",
-    "position": "amend",
-    "date": "2025-08-21",
+    "date": "2025-08-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Consumer Data Industry Association",
     "lobbyist": "Brownstein Hyatt Farber Schreck, LLP",
     "position": "monitor",
-    "date": "2025-08-21",
+    "date": "2025-08-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -4331,8 +3878,12 @@
     "organization": "COPIC",
     "lobbyist": "BOYLE, PATRICK C (Nexus Policy Group)",
     "position": "monitor",
-    "date": "2025-08-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-26",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-08-26"
+    }
    },
    {
     "organization": "Corebridge Financial",
@@ -4356,7 +3907,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "DENTAQUEST",
+    "organization": "DentaQuest",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "monitor",
     "date": "2025-08-22",
@@ -4373,8 +3924,12 @@
     "organization": "Denver Metro Chamber of Commerce",
     "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
     "position": "monitor",
-    "date": "2025-08-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-26",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-08-26"
+    }
    },
    {
     "organization": "Denver Public Schools",
@@ -4408,7 +3963,7 @@
     "organization": "Elevance Health, and its Affiliates dba Anthem, Inc.",
     "lobbyist": "Orrange, Sara E (Orrange Political Strategies, LLC)",
     "position": "monitor",
-    "date": "2025-08-22",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -4447,29 +4002,19 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Go West",
-    "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Google LLC",
     "lobbyist": "Fulcrum Group US LLC",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Google LLC and its Affiliates",
-    "lobbyist": "Larson, Colin",
-    "position": "amend",
     "date": "2025-08-26",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-08-26"
+    }
    },
    {
     "organization": "GoWest Credit Union Association",
-    "lobbyist": "March, Katie Alysa",
+    "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -4490,9 +4035,9 @@
    },
    {
     "organization": "IBM",
-    "lobbyist": "Hackenberger, Carrie (HB Strategies)",
-    "position": "monitor",
-    "date": "2025-08-21",
+    "lobbyist": "GOFF, ERIN E (HB Strategies)",
+    "position": "oppose",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -4506,7 +4051,7 @@
     "organization": "Intermountain Healthcare",
     "lobbyist": "Staberg, Christine R (The Capstone Group, LLC)",
     "position": "monitor",
-    "date": "2025-08-21",
+    "date": "2025-08-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -4520,19 +4065,12 @@
     "organization": "Jefferson County",
     "lobbyist": "Hopfer, Jason L. (JLH Consulting & Public Affairs, LLC)",
     "position": "support",
-    "date": "2025-08-21",
+    "date": "2025-08-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Liberty Mutual",
     "lobbyist": "Bowditch & Cassell Public Affairs",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Liberty Mutual Group",
-    "lobbyist": "Cassell, Jennifer M (Bowditch & Cassell Public Affairs)",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -4548,7 +4086,7 @@
     "organization": "LITTLETON PUBLIC SCHOOLS",
     "lobbyist": "Beasley, Michael L (5280 Strategies)",
     "position": "support",
-    "date": "2025-08-21",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -4580,13 +4118,6 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Merck Sharpe & Dohme Corporation",
-    "lobbyist": "Howes Wolf",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Meta Platforms, Inc",
     "lobbyist": "Burkhart, Amber Janelle (Headwaters Strategies)",
     "position": "monitor",
@@ -4608,17 +4139,17 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "National Multiple Sclerosis Society",
-    "lobbyist": "Finseth, Lisbet Teske",
-    "position": "support",
-    "date": "2025-08-20",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "NATO ( National Association of Theatre Owners)",
     "lobbyist": "Green Turner, Joan Andrew (J. Andrew Green & Assoc., Inc.) (J. Andrew Green & Assoc., Inc.)",
     "position": "monitor",
     "date": "2025-08-22",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "National Multiple Sclerosis Society",
+    "lobbyist": "Finseth, Lisbet Teske",
+    "position": "support",
+    "date": "2025-08-20",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -4636,23 +4167,27 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Notorize, LLC",
-    "lobbyist": "Green Turner, Joan Andrew (J. Andrew Green & Assoc., Inc.) (J. Andrew Green & Assoc., Inc.)",
-    "position": "monitor",
-    "date": "2025-08-22",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "OpenAI",
     "lobbyist": "Barko, Ruthie",
     "position": "oppose",
-    "date": "2025-08-23",
+    "date": "2025-08-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Optum, Inc.",
     "lobbyist": "O'Connell, Daniel T.",
     "position": "monitor",
+    "date": "2025-08-25",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-08-25"
+    }
+   },
+   {
+    "organization": "The Payments Coalition",
+    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
+    "position": "amend",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -4660,14 +4195,7 @@
     "organization": "PayPal",
     "lobbyist": "MARCHUN, MARY E (The Capstone Group, LLC)",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Plaintiff Employment Lawyers Association - Colorado",
-    "lobbyist": "McCarthy, Danny (Futures Public Affairs)",
-    "position": "monitor",
-    "date": "2025-08-21",
+    "date": "2025-08-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -4700,17 +4228,14 @@
    },
    {
     "organization": "Security Industry Association",
-    "lobbyist": "Waller, Donald Mark (Waller Consulting LLC)",
-    "position": "support",
-    "date": "2025-08-23",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Security Industry Association (SIA)",
     "lobbyist": "Miklosi, Joe (Bridge Consulting, a Colorado Public Benefit Corporation)",
     "position": "monitor",
     "date": "2025-08-23",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "support",
+     "until": "2025-08-27"
+    }
    },
    {
     "organization": "SEIU Local 105",
@@ -4758,42 +4283,18 @@
     "organization": "TechNet",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-26",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-08-26"
+    }
    },
    {
     "organization": "Tesla Motors",
     "lobbyist": "Burkhart, Amber Janelle (Headwaters Strategies)",
     "position": "monitor",
     "date": "2025-08-23",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Bell Policy Center",
-    "lobbyist": "Mantell, Joshua Aaron",
-    "position": "support",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Boulder Chamber",
-    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Payments Coalition",
-    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
-    "position": "amend",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The White Line",
-    "lobbyist": "Lanzer, Francis (Lanzer Strategies LLC)",
-    "position": "monitor",
-    "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -4805,31 +4306,32 @@
    },
    {
     "organization": "Towards Justice",
-    "lobbyist": "Seligman, David Hollis",
-    "position": "support",
-    "date": "2025-08-01",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Towards Justice of Colorado (DBA Towards Justice)",
     "lobbyist": "DiSalvo, Nina Elizabeth",
     "position": "support",
-    "date": "2025-08-21",
+    "date": "2025-08-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Transfr Inc.",
     "lobbyist": "MacKillop, Meghan (Nexus Policy Group, Inc.)",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-26",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "support",
+     "until": "2025-08-25"
+    }
    },
    {
     "organization": "U.S. Chamber of Commerce",
-    "lobbyist": "Richards, Michael",
+    "lobbyist": "Blanco, Michael",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-28",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-08-28"
+    }
    },
    {
     "organization": "United Airlines",
@@ -4839,23 +4341,20 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "United Airlines, Inc.",
-    "lobbyist": "Rogers, Thomas M III (Recht Kornfeld PC)",
-    "position": "amend",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "United HealthCare Services, Inc.",
     "lobbyist": "O'Connell, Daniel T.",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-25",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-08-25"
+    }
    },
    {
     "organization": "UnitedHealth Group, Inc.",
-    "lobbyist": "MacKillop, Meghan (Nexus Policy Group, Inc.)",
-    "position": "monitor",
+    "lobbyist": "TIBBALS, KAYLA (Nexus Policy Group)",
+    "position": "oppose",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -4863,26 +4362,19 @@
     "organization": "University of Colorado Health",
     "lobbyist": "BOYLE, PATRICK C (Nexus Policy Group)",
     "position": "monitor",
-    "date": "2025-08-25",
+    "date": "2025-08-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "US Chamber of Commerce",
-    "lobbyist": "Gibson, Hazel (HG Strategies)",
-    "position": "amend",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Verizon",
+    "organization": "Verizon Communications Inc.",
     "lobbyist": "Miller, Joshua S",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Verizon Communications Inc.",
-    "lobbyist": "Waggoner, Erin L",
+    "organization": "The White Line",
+    "lobbyist": "Lanzer, Francis (Lanzer Strategies LLC)",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -4891,14 +4383,25 @@
     "organization": "Workday",
     "lobbyist": "The Capstone Group, LLC",
     "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2025-08-26",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-08-26"
+    }
    }
   ],
   "co-2025s1-sb-008": [
    {
     "organization": "Amazon",
     "lobbyist": "Grant, Cammie",
+    "position": "monitor",
+    "date": "2025-08-21",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Boulder Chamber",
+    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -4912,14 +4415,14 @@
    },
    {
     "organization": "Colorado Chamber of Commerce",
-    "lobbyist": "Dollar, Meghan (Colorado Chamber of Commerce)",
+    "lobbyist": "Beck, Rachel (Colorado Chamber of Commerce)",
     "position": "monitor",
     "date": "2025-08-20",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Hospital Association",
-    "lobbyist": "Hopfer, Jason L. (JLH Consulting & Public Affairs, LLC)",
+    "lobbyist": "Frazier, Bridget",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -4940,13 +4443,6 @@
    },
    {
     "organization": "Comcast",
-    "lobbyist": "Peetz, Elizabeth A",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COMCAST CABLE COMPANY",
     "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
     "position": "monitor",
     "date": "2025-08-21",
@@ -4974,20 +4470,6 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "TechNet",
-    "lobbyist": "Colorado Legislative Strategies",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Boulder Chamber",
-    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
-    "position": "monitor",
-    "date": "2025-08-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "The Payments Coalition",
     "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
     "position": "monitor",
@@ -4995,22 +4477,22 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "U.S. Chamber of Commerce",
-    "lobbyist": "Richards, Michael",
+    "organization": "TechNet",
+    "lobbyist": "Colorado Legislative Strategies",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Verizon",
-    "lobbyist": "Miller, Joshua S",
+    "organization": "U.S. Chamber of Commerce",
+    "lobbyist": "Blanco, Michael",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Verizon Communications Inc.",
-    "lobbyist": "Waggoner, Erin L",
+    "lobbyist": "Miller, Joshua S",
     "position": "monitor",
     "date": "2025-08-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -5124,9 +4606,9 @@
    },
    {
     "organization": "TechNet",
-    "lobbyist": "Wood, Andrew T.",
+    "lobbyist": "Colorado Legislative Strategies",
     "position": "oppose",
-    "date": "2026-01-26",
+    "date": "2026-02-02",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5181,13 +4663,6 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "AFSCME",
-    "lobbyist": "HINGA, SEAN",
-    "position": "monitor",
-    "date": "2026-01-14",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "America's Health Insurance Plans",
     "lobbyist": "Raemdonck, Dieter (Recht Kornfeld PC)",
     "position": "amend",
@@ -5195,17 +4670,17 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "American Academy of Pediatrics ( AAP)",
-    "lobbyist": "Aponte Busam Public Affairs, Inc.",
+    "organization": "American Academy of Pediatrics (AAP)",
+    "lobbyist": "Fearn, Austin (Aponte Public Affairs, Inc)",
     "position": "monitor",
     "date": "2026-02-06",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "American Academy of Pediatrics (AAP)",
-    "lobbyist": "Fearn, Austin (Aponte Public Affairs, Inc)",
+    "organization": "AFSCME",
+    "lobbyist": "Wills, Justin Dylan",
     "position": "monitor",
-    "date": "2026-02-06",
+    "date": "2026-01-14",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5251,20 +4726,6 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLO BEHAVIORAL HEALTHCARE COUNCIL",
-    "lobbyist": "Capitol Success Group",
-    "position": "support",
-    "date": "2026-02-06",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COLO MEDICAL SOCIETY",
-    "lobbyist": "JOHNSON, JERALD B (The Johnson Consulting Companies Inc.)",
-    "position": "monitor",
-    "date": "2026-02-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Colorado Academy of Family Physicians",
     "lobbyist": "Hinshaw, Isabel (Colorado Academy of Family Physicians)",
     "position": "support",
@@ -5303,7 +4764,7 @@
     "organization": "Colorado Behavioral Healthcare Council",
     "lobbyist": "Bell, Veronica",
     "position": "support",
-    "date": "2026-02-09",
+    "date": "2026-02-06",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5322,23 +4783,9 @@
    },
    {
     "organization": "Colorado Center on Law & Policy",
-    "lobbyist": "Pray, Bethany Suzanne",
-    "position": "support",
-    "date": "2026-02-18",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Center on Law and Policy",
     "lobbyist": "Frontline Public Affairs (Miles Consulting, Inc.)",
     "position": "support",
     "date": "2026-02-18",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Chamber",
-    "lobbyist": "O'Keefe, Margaret-Mary S (Clear Strategies)",
-    "position": "amend",
-    "date": "2026-02-05",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5350,16 +4797,9 @@
    },
    {
     "organization": "COLORADO CHIROPRATIC ASSOCIATION",
-    "lobbyist": "Beasley, Michael L (5280 Strategies)",
-    "position": "monitor",
-    "date": "2026-02-18",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COLORADO CHIROPRATIC ASSOCIATION -- 5280 Strategies",
     "lobbyist": "Peper, Dylan",
     "position": "monitor",
-    "date": "2026-02-25",
+    "date": "2026-02-18",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5371,7 +4811,7 @@
    },
    {
     "organization": "Colorado Hospital Association",
-    "lobbyist": "Frazier, Bridget",
+    "lobbyist": "Chafee, Tyler",
     "position": "monitor",
     "date": "2026-02-12",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -5380,7 +4820,7 @@
     "organization": "Colorado Immigrant Rights Coalition",
     "lobbyist": "Siegel Long Public Affairs, LLC",
     "position": "support",
-    "date": "2026-02-18",
+    "date": "2026-02-27",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5388,6 +4828,13 @@
     "lobbyist": "Rosen, Elisabeth J (Political Advocacy, Inc)",
     "position": "monitor",
     "date": "2026-02-17",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "COLO MEDICAL SOCIETY",
+    "lobbyist": "JOHNSON, JERALD B (The Johnson Consulting Companies Inc.)",
+    "position": "monitor",
+    "date": "2026-02-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5406,9 +4853,9 @@
    },
    {
     "organization": "Colorado Psychiatric Society",
-    "lobbyist": "Weaver, Anna (Colorado Psychiatric Society)",
+    "lobbyist": "Mendez, Barkis and Associates",
     "position": "support",
-    "date": "2026-02-16",
+    "date": "2026-03-30",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5463,13 +4910,6 @@
    {
     "organization": "Comcast",
     "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
-    "position": "monitor",
-    "date": "2026-02-04",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COMCAST CABLE COMPANY",
-    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
     "position": "monitor",
     "date": "2026-02-04",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -5546,7 +4986,7 @@
    },
    {
     "organization": "Mental Health Colorado",
-    "lobbyist": "Morse, Alan J (Morse Public Affairs, LLC)",
+    "lobbyist": "Buxton-Andrade, Wendy (Mental Health Colorado)",
     "position": "monitor",
     "date": "2026-02-06",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -5595,23 +5035,9 @@
    },
    {
     "organization": "Teladoc Health",
-    "lobbyist": "Gist, Sarah C (Touchstone Strategies LLC)",
-    "position": "monitor",
-    "date": "2026-02-14",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Teladoc Health, Inc.",
     "lobbyist": "76 Group",
     "position": "monitor",
-    "date": "2026-03-01",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Boulder Chamber",
-    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
-    "position": "monitor",
-    "date": "2026-02-09",
+    "date": "2026-02-14",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5674,30 +5100,16 @@
    },
    {
     "organization": "Boulder Chamber",
-    "lobbyist": "Cherry, Walker (Barnaby Street Holdings LLC.)",
+    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
     "position": "monitor",
     "date": "2026-02-12",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Children's Hospital Colorado",
-    "lobbyist": "Pike, Erica",
+    "lobbyist": "Stern, Ellen Steiner",
     "position": "amend",
     "date": "2026-02-27",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COLO BEHAVIORAL HEALTHCARE COUNCIL",
-    "lobbyist": "Capitol Success Group",
-    "position": "amend",
-    "date": "2026-02-17",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COLO MEDICAL SOCIETY",
-    "lobbyist": "JOHNSON, JERALD B (The Johnson Consulting Companies Inc.)",
-    "position": "monitor",
-    "date": "2026-02-11",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5725,7 +5137,7 @@
     "organization": "Colorado Behavioral Healthcare Council",
     "lobbyist": "Bell, Veronica",
     "position": "support",
-    "date": "2026-02-17",
+    "date": "2026-05-06",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5733,13 +5145,6 @@
     "lobbyist": "Frontline Public Affairs (Miles Consulting, Inc.)",
     "position": "support",
     "date": "2026-02-23",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Chamber",
-    "lobbyist": "O'Keefe, Margaret-Mary S (Clear Strategies)",
-    "position": "amend",
-    "date": "2026-04-09",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5757,7 +5162,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO COMMUNITY HEALTH NETWORK",
+    "organization": "Colorado Community Health Network",
     "lobbyist": "Frontline Public Affairs (Miles Consulting, Inc.)",
     "position": "support",
     "date": "2026-03-03",
@@ -5772,9 +5177,9 @@
    },
    {
     "organization": "Colorado Hospital Association",
-    "lobbyist": "Frazier, Bridget",
+    "lobbyist": "Chafee, Tyler",
     "position": "amend",
-    "date": "2026-02-19",
+    "date": "2026-03-19",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5782,6 +5187,13 @@
     "lobbyist": "Rosen, Elisabeth J (Political Advocacy, Inc)",
     "position": "amend",
     "date": "2026-02-17",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "COLO MEDICAL SOCIETY",
+    "lobbyist": "JOHNSON, JERALD B (The Johnson Consulting Companies Inc.)",
+    "position": "monitor",
+    "date": "2026-02-11",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5807,7 +5219,7 @@
    },
    {
     "organization": "Colorado Psychiatric Society",
-    "lobbyist": "Weaver, Anna (Colorado Psychiatric Society)",
+    "lobbyist": "Mendez, Barkis and Associates",
     "position": "support",
     "date": "2026-02-16",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -5851,7 +5263,7 @@
     "organization": "Denver Health",
     "lobbyist": "Howes Wolf",
     "position": "amend",
-    "date": "2026-02-01",
+    "date": "2026-04-17",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5877,16 +5289,9 @@
    },
    {
     "organization": "Google LLC",
-    "lobbyist": "Fulcrum Group US LLC",
-    "position": "amend",
-    "date": "2026-03-03",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Google LLC and its Affiliates",
     "lobbyist": "Larson, Colin",
     "position": "amend",
-    "date": "2026-03-31",
+    "date": "2026-03-03",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5933,9 +5338,9 @@
    },
    {
     "organization": "Mental Health Colorado",
-    "lobbyist": "Morse, Alan J (Morse Public Affairs, LLC)",
+    "lobbyist": "Buxton-Andrade, Wendy (Mental Health Colorado)",
     "position": "support",
-    "date": "2026-02-13",
+    "date": "2026-03-27",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -5975,23 +5380,9 @@
    },
    {
     "organization": "Teladoc Health",
-    "lobbyist": "Gist, Sarah C (Touchstone Strategies LLC)",
-    "position": "amend",
-    "date": "2026-02-23",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Teladoc Health, Inc.",
     "lobbyist": "Zvonek, Dustin (76 Group)",
     "position": "amend",
     "date": "2026-02-23",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Boulder Chamber",
-    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
-    "position": "monitor",
-    "date": "2026-02-27",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6010,8 +5401,8 @@
    },
    {
     "organization": "Violence Free Colorado",
-    "lobbyist": "Wolf, Katie (Wolf Strategies, LLC)",
-    "position": "monitor",
+    "lobbyist": "Howes Wolf",
+    "position": "support",
     "date": "2026-02-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -6024,13 +5415,6 @@
    }
   ],
   "co-2026-hb-1210": [
-   {
-    "organization": "ACLI",
-    "lobbyist": "Jablan, Dan L (Cherry Point Strategies)",
-    "position": "monitor",
-    "date": "2026-03-12",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
    {
     "organization": "ACLU of Colorado",
     "lobbyist": "Frosh, Ariane H",
@@ -6049,14 +5433,14 @@
     "organization": "Adobe Inc.",
     "lobbyist": "Cornerstone Government Affairs, Inc.",
     "position": "monitor",
-    "date": "2026-03-02",
+    "date": "2026-04-28",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "AdventHealth",
     "lobbyist": "Brownstein Hyatt Farber Schreck, LLP",
     "position": "monitor",
-    "date": "2026-03-12",
+    "date": "2026-04-28",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6064,13 +5448,6 @@
     "lobbyist": "Brownstein Hyatt Farber Schreck, LLP",
     "position": "amend",
     "date": "2026-04-21",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "AFSCME",
-    "lobbyist": "HINGA, SEAN",
-    "position": "support",
-    "date": "2026-02-16",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6088,10 +5465,24 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
+    "organization": "ACLI",
+    "lobbyist": "Jablan, Dan L (Cherry Point Strategies)",
+    "position": "monitor",
+    "date": "2026-03-12",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
     "organization": "American Economic Liberties Project",
     "lobbyist": "Bliesener, Emma (EB Public Affairs LLC)",
     "position": "support",
     "date": "2026-02-13",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "AFSCME",
+    "lobbyist": "Wills, Justin Dylan",
+    "position": "support",
+    "date": "2026-02-16",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6109,22 +5500,8 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "American Property Casualty Insurance Association (APCIA)",
-    "lobbyist": "Furman, Daniel (Furman Political Strategies)",
-    "position": "amend",
-    "date": "2026-03-03",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Archway Communities",
     "lobbyist": "Cornerstone Government Affairs, Inc.",
-    "position": "monitor",
-    "date": "2026-02-19",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Archways Communities",
-    "lobbyist": "Driscoll, Jim (Cornerstone Government Affairs)",
     "position": "monitor",
     "date": "2026-02-19",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -6138,13 +5515,6 @@
    },
    {
     "organization": "Associated Builders & Contractors Rocky Mountain Chapter",
-    "lobbyist": "Green Turner, Joan Andrew (J. Andrew Green & Assoc., Inc.) (J. Andrew Green & Assoc., Inc.)",
-    "position": "monitor",
-    "date": "2026-02-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Associated Builders and Contractors Rocky Mountain Chapter",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "monitor",
     "date": "2026-02-25",
@@ -6165,10 +5535,17 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
+    "organization": "The Bell Policy Center",
+    "lobbyist": "Mantell, Joshua Aaron",
+    "position": "support",
+    "date": "2026-02-25",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
     "organization": "Boulder Chamber",
-    "lobbyist": "Cherry, Walker (Barnaby Street Holdings LLC.)",
-    "position": "monitor",
-    "date": "2026-02-15",
+    "lobbyist": "Singer, Jonathan S",
+    "position": "oppose",
+    "date": "2026-04-21",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6194,7 +5571,7 @@
    },
    {
     "organization": "Colorado AFL-CIO",
-    "lobbyist": "Lindgren, Robert Rolf",
+    "lobbyist": "Dougherty, Dennis J",
     "position": "support",
     "date": "2026-02-18",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -6221,7 +5598,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO BANKERS ASSOCIATION",
+    "organization": "Colorado Bankers Association",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "oppose",
     "date": "2026-02-22",
@@ -6256,7 +5633,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO COMPETITIVE COUNCIL",
+    "organization": "Colorado Competitive Council",
     "lobbyist": "Long, Laura Denise (Weist Capitol Group)",
     "position": "oppose",
     "date": "2026-02-24",
@@ -6273,7 +5650,7 @@
     "organization": "Colorado FAIR Plan",
     "lobbyist": "Campbell, Kelly",
     "position": "monitor",
-    "date": "2026-03-11",
+    "date": "2026-05-05",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6285,35 +5662,32 @@
    },
    {
     "organization": "Colorado Hospital Association",
-    "lobbyist": "Frazier, Bridget",
+    "lobbyist": "Chafee, Tyler",
     "position": "monitor",
-    "date": "2026-02-19",
+    "date": "2026-03-19",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Hotel & Lodging Association",
-    "lobbyist": "Sewald Hanfling Public Affairs",
-    "position": "oppose",
-    "date": "2026-02-13",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Hotel & Lodging Association (CHLA)",
     "lobbyist": "Hanfling, Josh (Sewald Hanfling Public Affairs)",
     "position": "oppose",
-    "date": "2026-02-25",
+    "date": "2026-02-13",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Mortgage Lenders Association",
     "lobbyist": "Raemdonck, Dieter (Recht Kornfeld PC)",
     "position": "monitor",
-    "date": "2026-02-19",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2026-05-05",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2026-05-05"
+    }
    },
    {
     "organization": "Colorado Plaintiff Employment Lawyers Association",
-    "lobbyist": "Mendez, Barkis and Associates",
+    "lobbyist": "McCarthy, Danny (Futures Public Affairs)",
     "position": "support",
     "date": "2026-02-19",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -6322,26 +5696,19 @@
     "organization": "Colorado Restaurant Association",
     "lobbyist": "Hoover, Nicholas Adam",
     "position": "oppose",
-    "date": "2026-02-13",
+    "date": "2026-02-27",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Colorado Retail Council",
-    "lobbyist": "Howes, Christopher Daniel (Howes Wolf)",
+    "lobbyist": "Wolf, Katie (Wolf Strategies, LLC)",
     "position": "oppose",
     "date": "2026-02-16",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Colorado Springs Chamber & EDC",
-    "lobbyist": "Weaver, Kachina Marin (Weaver Strategies, LLC)",
-    "position": "oppose",
-    "date": "2026-03-02",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Colorado Springs Chamber of Commerce and EDC",
-    "lobbyist": "GOFF, ERIN E (HB Strategies)",
+    "lobbyist": "Weaver, Kachina Marin (Weaver Strategies, LLC)",
     "position": "oppose",
     "date": "2026-02-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -6371,7 +5738,7 @@
     "organization": "CommonSpirit",
     "lobbyist": "Rees, Totsy (REES CONSULTING AND PUBLIC AFFAIRS)",
     "position": "monitor",
-    "date": "2026-02-20",
+    "date": "2026-04-07",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6413,7 +5780,7 @@
     "organization": "DoorDash, Inc.",
     "lobbyist": "Capitol Focus, LLC",
     "position": "oppose",
-    "date": "2026-02-10",
+    "date": "2026-03-13",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6425,7 +5792,7 @@
    },
    {
     "organization": "Expedia Group",
-    "lobbyist": "Terwey, Jaclyn Christine",
+    "lobbyist": "Nuechterlein, Samantha Anne (The Capstone Group, LLC)",
     "position": "oppose",
     "date": "2026-03-02",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -6466,10 +5833,17 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
+    "organization": "The Home Depot",
+    "lobbyist": "Dillon, John",
+    "position": "oppose",
+    "date": "2026-03-11",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
     "organization": "Ibotta Inc",
     "lobbyist": "Hopfer, Jason L. (JLH Consulting & Public Affairs, LLC)",
     "position": "monitor",
-    "date": "2026-02-17",
+    "date": "2026-03-19",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6483,14 +5857,7 @@
     "organization": "Independent Electrical Contractors Rocky Mountain",
     "lobbyist": "Hicks, Jay (Hicks & Associates)",
     "position": "oppose",
-    "date": "2026-02-18",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Instacart",
-    "lobbyist": "Colorado Legislative Strategies",
-    "position": "oppose",
-    "date": "2026-02-24",
+    "date": "2026-03-05",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6530,13 +5897,6 @@
    },
    {
     "organization": "Lyft",
-    "lobbyist": "MARCHUN, MARY E (The Capstone Group, LLC)",
-    "position": "amend",
-    "date": "2026-04-18",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Lyft, Inc.",
     "lobbyist": "Avalos, Francisco",
     "position": "monitor",
     "date": "2026-03-20",
@@ -6546,7 +5906,7 @@
     "organization": "Maplebear Inc. d/b/a Instacart",
     "lobbyist": "Lynam, Jessica",
     "position": "oppose",
-    "date": "2026-02-28",
+    "date": "2026-04-24",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6554,13 +5914,6 @@
     "lobbyist": "Smith, Michael",
     "position": "oppose",
     "date": "2026-03-11",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "New Era",
-    "lobbyist": "Ordelheide, Melissa Beth (Siegel Long Public Affairs, LLC)",
-    "position": "support",
-    "date": "2026-03-02",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6578,10 +5931,10 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Plaintiff Employment Lawyers Association - Colorado",
-    "lobbyist": "McCarthy, Danny (Futures Public Affairs)",
-    "position": "support",
-    "date": "2026-02-19",
+    "organization": "The Payments Coalition",
+    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
+    "position": "oppose",
+    "date": "2026-05-11",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6589,13 +5942,6 @@
     "lobbyist": "Malecka, Joel",
     "position": "amend",
     "date": "2026-03-01",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "ROCKY MOUNTAIN INSURANCE INFORMATION",
-    "lobbyist": "WALKER, CAROLE",
-    "position": "amend",
-    "date": "2026-03-11",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6644,7 +5990,7 @@
     "organization": "Target Stores, INC",
     "lobbyist": "Hayes, Philip Kenneth (Populi Public Affairs LLC)",
     "position": "oppose",
-    "date": "2026-02-27",
+    "date": "2026-03-06",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6658,54 +6004,12 @@
     "organization": "TechNet",
     "lobbyist": "Wood, Andrew T.",
     "position": "oppose",
-    "date": "2026-02-19",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Bell Policy Center",
-    "lobbyist": "Mantell, Joshua Aaron",
-    "position": "support",
-    "date": "2026-02-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Boulder Chamber",
-    "lobbyist": "Singer, Jonathan S",
-    "position": "oppose",
-    "date": "2026-02-16",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Home Depot",
-    "lobbyist": "Dillon, John",
-    "position": "oppose",
-    "date": "2026-03-11",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Payments Coalition",
-    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
-    "position": "oppose",
-    "date": "2026-05-11",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Women's Foundation of Colorado",
-    "lobbyist": "Myrland, Louise V",
-    "position": "support",
-    "date": "2026-02-17",
+    "date": "2026-03-12",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Towards Justice",
     "lobbyist": "SIEGEL, CAROLYN (Siegel Long Public Affairs, LLC)",
-    "position": "support",
-    "date": "2026-02-24",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Towards Justice of Colorado (DBA Towards Justice)",
-    "lobbyist": "DiSalvo, Nina Elizabeth",
     "position": "support",
     "date": "2026-02-13",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -6728,21 +6032,7 @@
     "organization": "United Airlines",
     "lobbyist": "Raemdonck, Dieter (Recht Kornfeld PC)",
     "position": "oppose",
-    "date": "2026-02-18",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "United Airlines, Inc.",
-    "lobbyist": "Rogers, Thomas M III (Recht Kornfeld PC)",
-    "position": "oppose",
     "date": "2026-02-15",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "US Chamber of Commerce",
-    "lobbyist": "Gibson, Hazel (HG Strategies)",
-    "position": "oppose",
-    "date": "2026-05-07",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6804,10 +6094,10 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Apple Inc.",
+    "organization": "Apple Inc",
     "lobbyist": "Kester, Steven",
     "position": "monitor",
-    "date": "2026-03-06",
+    "date": "2026-05-06",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6828,14 +6118,14 @@
     "organization": "Blue Rising",
     "lobbyist": "Schultz, Eliza J (Schultz Public Affairs, LLC)",
     "position": "oppose",
-    "date": "2026-02-20",
+    "date": "2026-03-19",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "Children's Hospital Colorado (CHCO)",
     "lobbyist": "Aponte Busam Public Affairs, Inc.",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-05-05",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6847,16 +6137,9 @@
    },
    {
     "organization": "Cobalt",
-    "lobbyist": "Hatton, Kiera",
-    "position": "monitor",
-    "date": "2026-03-16",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COLO MEDICAL SOCIETY",
-    "lobbyist": "JOHNSON, JERALD B (The Johnson Consulting Companies Inc.)",
-    "position": "monitor",
-    "date": "2026-04-14",
+    "lobbyist": "Bliesener, Emma (EB Public Affairs LLC)",
+    "position": "oppose",
+    "date": "2026-04-22",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6870,7 +6153,7 @@
     "organization": "Colorado Academy of Nutrition and Dietetics",
     "lobbyist": "Gall, Amanda Leigh (Meridian Public Affairs, LLC)",
     "position": "support",
-    "date": "2026-04-09",
+    "date": "2026-04-20",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6884,7 +6167,7 @@
     "organization": "Colorado Alliance of Boys and Girls Clubs",
     "lobbyist": "MacKillop, Meghan (Nexus Policy Group, Inc.)",
     "position": "support",
-    "date": "2026-03-09",
+    "date": "2026-05-05",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6895,10 +6178,10 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO BANKERS ASSOCIATION",
+    "organization": "Colorado Bankers Association",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "monitor",
-    "date": "2026-02-24",
+    "date": "2026-03-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6954,7 +6237,14 @@
     "organization": "Colorado Hospital Association",
     "lobbyist": "Hopfer, Jason L. (JLH Consulting & Public Affairs, LLC)",
     "position": "monitor",
-    "date": "2026-02-25",
+    "date": "2026-04-27",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "COLO MEDICAL SOCIETY",
+    "lobbyist": "JOHNSON, JERALD B (The Johnson Consulting Companies Inc.)",
+    "position": "monitor",
+    "date": "2026-04-14",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -6975,14 +6265,7 @@
     "organization": "Comcast",
     "lobbyist": "BRANDEBERRY MCKENNA PUBLIC AFFAIRS",
     "position": "monitor",
-    "date": "2026-02-24",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "COMCAST CABLE COMPANY",
-    "lobbyist": "CHASE, SCOTT M (Politicalworks, LLC)",
-    "position": "monitor",
-    "date": "2026-02-24",
+    "date": "2026-03-27",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7010,13 +6293,6 @@
     "organization": "Google LLC",
     "lobbyist": "Fulcrum Group US LLC",
     "position": "amend",
-    "date": "2026-03-09",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Google LLC and its Affiliates",
-    "lobbyist": "Larson, Colin",
-    "position": "amend",
     "date": "2026-02-28",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -7028,17 +6304,17 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Instacart",
-    "lobbyist": "Colorado Legislative Strategies",
-    "position": "amend",
-    "date": "2026-02-24",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Internet Works",
     "lobbyist": "Barmore, David (Runway Strategies)",
     "position": "monitor",
     "date": "2026-05-01",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Kempe Foundation",
+    "lobbyist": "Nuechterlein, Samantha Anne (The Capstone Group, LLC)",
+    "position": "monitor",
+    "date": "2026-05-06",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7049,6 +6325,13 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
+    "organization": "Instacart",
+    "lobbyist": "Colorado Legislative Strategies",
+    "position": "amend",
+    "date": "2026-02-24",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
     "organization": "Mental Health Colorado",
     "lobbyist": "Buxton-Andrade, Wendy (Mental Health Colorado)",
     "position": "monitor",
@@ -7056,57 +6339,15 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Meta Platforms, Inc.",
+    "organization": "Meta Platforms, Inc",
     "lobbyist": "Diers, Tyler",
     "position": "amend",
     "date": "2026-05-07",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Motion Picture Association - (MPA)",
-    "lobbyist": "LaBriola, Lisa (HB Strategies)",
-    "position": "monitor",
-    "date": "2026-02-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Motion Picture Association-(MPA)",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
-    "position": "monitor",
-    "date": "2026-02-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "MPA (Motion Picture Assciation)",
-    "lobbyist": "HB Strategies",
-    "position": "monitor",
-    "date": "2026-02-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "MPA (Motion Picture Association)",
-    "lobbyist": "Lo, Elizabeth (HB STRATEGIES)",
-    "position": "monitor",
-    "date": "2026-02-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "MPA (Motion Picture Associaton)",
-    "lobbyist": "Hackenberger, Carrie (HB Strategies)",
-    "position": "monitor",
-    "date": "2026-02-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "MPA (MOTION PICURE ASSOCIATION)",
-    "lobbyist": "HACKENBERGER, MICKI M (HB Strategies)",
-    "position": "monitor",
-    "date": "2026-02-25",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "MPAA (Motion Picture Association of America)",
-    "lobbyist": "Green Turner, Joan Andrew (J. Andrew Green & Assoc., Inc.) (J. Andrew Green & Assoc., Inc.)",
     "position": "monitor",
     "date": "2026-02-25",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -7136,7 +6377,7 @@
     "organization": "Sondermind",
     "lobbyist": "Mendez, Barkis and Associates",
     "position": "amend",
-    "date": "2026-03-03",
+    "date": "2026-05-03",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7151,13 +6392,6 @@
     "lobbyist": "Colorado Legislative Strategies",
     "position": "amend",
     "date": "2026-03-11",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Kempe Foundation",
-    "lobbyist": "Nuechterlein, Samantha Anne (The Capstone Group, LLC)",
-    "position": "monitor",
-    "date": "2026-03-16",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7176,8 +6410,8 @@
    },
    {
     "organization": "Violence Free Colorado",
-    "lobbyist": "Wolf, Katie (Wolf Strategies, LLC)",
-    "position": "monitor",
+    "lobbyist": "Howes Wolf",
+    "position": "support",
     "date": "2026-02-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    }
@@ -7194,21 +6428,21 @@
     "organization": "Associated Governments of Northwest Colorado",
     "lobbyist": "Orf & Orf PC",
     "position": "oppose",
-    "date": "2026-02-05",
+    "date": "2026-02-12",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "ASSOCIATED GOVERNMENTS OF NORTHWEST COLORADO (AGNC)",
-    "lobbyist": "ORF, Dianna (Orf & Orf PC)",
-    "position": "oppose",
-    "date": "2026-02-05",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Axon Enterprise, Inc.",
+    "organization": "Axon Enterprise Inc.",
     "lobbyist": "Hanfling, Josh (Sewald Hanfling Public Affairs)",
     "position": "oppose",
-    "date": "2026-02-17",
+    "date": "2026-02-20",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Boulder Chamber",
+    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
+    "position": "monitor",
+    "date": "2026-02-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7250,14 +6484,14 @@
     "organization": "City of Commerce City",
     "lobbyist": "Hancock, Katie (The Policy Matters, LLC)",
     "position": "oppose",
-    "date": "2026-02-02",
+    "date": "2026-04-13",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
     "organization": "City of Fountain",
     "lobbyist": "Mutch, William Douglas (Mutch Government Relations)",
     "position": "oppose",
-    "date": "2026-02-02",
+    "date": "2026-04-06",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7299,7 +6533,7 @@
     "organization": "City of Woodland Park",
     "lobbyist": "Mutch, William Douglas (Mutch Government Relations)",
     "position": "oppose",
-    "date": "2026-02-02",
+    "date": "2026-04-06",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7334,7 +6568,7 @@
     "organization": "Colorado District Attorneys' Council",
     "lobbyist": "Dotter, Jessica (Colorado District Attorneys' Council)",
     "position": "oppose",
-    "date": "2026-02-06",
+    "date": "2026-02-20",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7348,7 +6582,7 @@
     "organization": "Colorado Immigrant Rights Coalition",
     "lobbyist": "Nurse, Christopher Jevaun",
     "position": "support",
-    "date": "2026-02-05",
+    "date": "2026-02-17",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7376,8 +6610,12 @@
     "organization": "Colorado Retail Council",
     "lobbyist": "Howes Wolf",
     "position": "amend",
-    "date": "2026-02-13",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+    "date": "2026-03-16",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt",
+    "earlier": {
+     "position": "oppose",
+     "until": "2026-03-16"
+    }
    },
    {
     "organization": "Colorado Springs Police Protective Association",
@@ -7408,7 +6646,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COUNTY OF WELD, COLORADO",
+    "organization": "County of Weld Colorado",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "oppose",
     "date": "2026-02-04",
@@ -7418,7 +6656,7 @@
     "organization": "County Sheriffs of Colorado",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "oppose",
-    "date": "2026-02-05",
+    "date": "2026-03-26",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7502,28 +6740,7 @@
     "organization": "Security Industry Association",
     "lobbyist": "Waller, Donald Mark (Waller Consulting LLC)",
     "position": "oppose",
-    "date": "2026-02-12",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Security Industry Association (SIA)",
-    "lobbyist": "Miklosi, Joe (Bridge Consulting, a Colorado Public Benefit Corporation)",
-    "position": "oppose",
     "date": "2026-01-31",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Boulder Chamber",
-    "lobbyist": "Singer, Jonathan S",
-    "position": "monitor",
-    "date": "2026-02-01",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The White Line",
-    "lobbyist": "Lanzer, Francis (Lanzer Strategies LLC)",
-    "position": "monitor",
-    "date": "2026-01-28",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7544,7 +6761,7 @@
     "organization": "Town of Monument",
     "lobbyist": "Mutch, William Douglas (Mutch Government Relations)",
     "position": "oppose",
-    "date": "2026-02-02",
+    "date": "2026-04-06",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7566,6 +6783,13 @@
     "lobbyist": "Kelly, Sloan (Sloan & Associates Public Affairs)",
     "position": "oppose",
     "date": "2026-04-02",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The White Line",
+    "lobbyist": "Lanzer, Francis (Lanzer Strategies LLC)",
+    "position": "monitor",
+    "date": "2026-01-28",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    }
   ],
@@ -7669,6 +6893,13 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
+    "organization": "The Arc of Colorado",
+    "lobbyist": "Barkis, Anne Katherine (Mendez, Barkis and Associates)",
+    "position": "support",
+    "date": "2026-05-12",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
     "organization": "ASCAP- American Society of Composers, Authors and Publishers",
     "lobbyist": "BRADEN, Jerry R (Jerry R Braden Inc.)",
     "position": "monitor",
@@ -7719,7 +6950,7 @@
    },
    {
     "organization": "Boulder Chamber",
-    "lobbyist": "Cherry, Walker (Barnaby Street Holdings LLC.)",
+    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
     "position": "monitor",
     "date": "2026-04-30",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -7728,7 +6959,7 @@
     "organization": "Boulder County",
     "lobbyist": "Laws, Summer",
     "position": "support",
-    "date": "2026-05-05",
+    "date": "2026-05-06",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7810,7 +7041,7 @@
    },
    {
     "organization": "Colorado AFL-CIO",
-    "lobbyist": "Lindgren, Robert Rolf",
+    "lobbyist": "Dougherty, Dennis J",
     "position": "amend",
     "date": "2026-04-02",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -7844,7 +7075,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "COLORADO BANKERS ASSOCIATION",
+    "organization": "Colorado Bankers Association",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "monitor",
     "date": "2026-05-01",
@@ -7852,7 +7083,7 @@
    },
    {
     "organization": "Colorado BioScience Association",
-    "lobbyist": "Goodman, Amy Berenbaum",
+    "lobbyist": "Colorado Legislative Strategies",
     "position": "amend",
     "date": "2026-05-07",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -7875,7 +7106,7 @@
     "organization": "Colorado Chamber of Commerce",
     "lobbyist": "Dollar, Meghan (Colorado Chamber of Commerce)",
     "position": "support",
-    "date": "2026-05-04",
+    "date": "2026-05-07",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -7929,7 +7160,7 @@
    },
    {
     "organization": "Colorado Hospital Association",
-    "lobbyist": "Frazier, Bridget",
+    "lobbyist": "Chafee, Tyler",
     "position": "support",
     "date": "2026-05-04",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -7957,7 +7188,7 @@
    },
    {
     "organization": "Colorado Plaintiff Employment Lawyers Association",
-    "lobbyist": "Mendez, Barkis and Associates",
+    "lobbyist": "McCarthy, Danny (Futures Public Affairs)",
     "position": "amend",
     "date": "2026-05-05",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -7971,13 +7202,6 @@
    },
    {
     "organization": "Colorado Society of Anesthesiologists (CSA)",
-    "lobbyist": "BUSAM, EDIE A (Aponte Public Affairs, Inc.)",
-    "position": "monitor",
-    "date": "2026-05-04",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Colorado Society of Anesthesiology (CSA)",
     "lobbyist": "Aponte Busam Public Affairs, Inc.",
     "position": "monitor",
     "date": "2026-05-04",
@@ -8082,6 +7306,13 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
+    "organization": "THE DOCTORS COMPANY",
+    "lobbyist": "BROWN, RICHARD G (Richard G Brown Enterprises, Inc.)",
+    "position": "monitor",
+    "date": "2026-05-01",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
     "organization": "Dominion Diagnostics (DD)",
     "lobbyist": "Aponte Busam Public Affairs, Inc.",
     "position": "monitor",
@@ -8118,16 +7349,9 @@
    },
    {
     "organization": "Google LLC",
-    "lobbyist": "Fulcrum Group US LLC",
-    "position": "support",
-    "date": "2026-05-04",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Google LLC and its Affiliates",
     "lobbyist": "Larson, Colin",
     "position": "support",
-    "date": "2026-05-31",
+    "date": "2026-05-04",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -8152,8 +7376,15 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Ibotta, Inc",
+    "organization": "Ibotta Inc",
     "lobbyist": "Rosen, Elisabeth J (Political Advocacy, Inc)",
+    "position": "monitor",
+    "date": "2026-05-04",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Independence Center (TIC)",
+    "lobbyist": "Aponte Busam Public Affairs, Inc.",
     "position": "monitor",
     "date": "2026-05-04",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -8188,16 +7419,9 @@
    },
    {
     "organization": "Lockheed Martin Corp.",
-    "lobbyist": "Vorthmann, Chad",
-    "position": "monitor",
-    "date": "2026-05-01",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "Lockheed Martin Space Systems Company",
     "lobbyist": "Rice, Joseph",
     "position": "monitor",
-    "date": "2026-06-15",
+    "date": "2026-05-01",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
@@ -8237,13 +7461,6 @@
    },
    {
     "organization": "NAIFA Colorado",
-    "lobbyist": "Mendez, Florangel M (Mendez Barkis and Associates)",
-    "position": "monitor",
-    "date": "2026-05-05",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "National Association of Insurance & Financial Advisers",
     "lobbyist": "Mendez, Barkis and Associates",
     "position": "monitor",
     "date": "2026-05-05",
@@ -8271,13 +7488,6 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Plaintiff Employment Lawyers Association - Colorado",
-    "lobbyist": "McCarthy, Danny (Futures Public Affairs)",
-    "position": "amend",
-    "date": "2026-05-05",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "Quest Diagnostics",
     "lobbyist": "MILLER, KARA DIANNE (Gold Dome Access, LLC)",
     "position": "monitor",
@@ -8295,11 +7505,11 @@
     "organization": "RELX Inc.",
     "lobbyist": "Fulcrum Group US LLC",
     "position": "monitor",
-    "date": "2026-04-01",
+    "date": "2026-05-04",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "RENAISSANCE LEARNING",
+    "organization": "Renaissance Learning",
     "lobbyist": "GOFF, ERIN E (HB Strategies)",
     "position": "monitor",
     "date": "2026-05-05",
@@ -8334,7 +7544,7 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "Stride, Inc.",
+    "organization": "Stride Inc.",
     "lobbyist": "Colorado Legislative Strategies",
     "position": "monitor",
     "date": "2026-05-05",
@@ -8350,41 +7560,6 @@
    {
     "organization": "TechNet",
     "lobbyist": "Wood, Andrew T.",
-    "position": "amend",
-    "date": "2026-05-05",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Arc of Colorado",
-    "lobbyist": "Barkis, Anne Katherine (Mendez, Barkis and Associates)",
-    "position": "support",
-    "date": "2026-05-12",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Boulder Chamber",
-    "lobbyist": "Hullinghorst, Lara Lee (Virtual Operations, LLC)",
-    "position": "monitor",
-    "date": "2026-05-05",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "THE DOCTORS COMPANY",
-    "lobbyist": "BROWN, RICHARD G (Richard G Brown Enterprises, Inc.)",
-    "position": "monitor",
-    "date": "2026-05-01",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Independence Center (TIC)",
-    "lobbyist": "Aponte Busam Public Affairs, Inc.",
-    "position": "monitor",
-    "date": "2026-05-04",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "The Women's Foundation of Colorado",
-    "lobbyist": "Myrland, Louise V",
     "position": "amend",
     "date": "2026-05-05",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
@@ -8439,23 +7614,9 @@
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {
-    "organization": "United Airlines, Inc.",
-    "lobbyist": "Rogers, Thomas M III (Recht Kornfeld PC)",
-    "position": "monitor",
-    "date": "2026-05-04",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
     "organization": "University of Colorado Health",
     "lobbyist": "MacKillop, Meghan (Nexus Policy Group, Inc.)",
     "position": "support",
-    "date": "2026-05-07",
-    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
-   },
-   {
-    "organization": "US Chamber of Commerce",
-    "lobbyist": "Gibson, Hazel (HG Strategies)",
-    "position": "monitor",
     "date": "2026-05-07",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
@@ -8464,6 +7625,13 @@
     "lobbyist": "Fulcrum Group US LLC",
     "position": "monitor",
     "date": "2026-05-04",
+    "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
+   },
+   {
+    "organization": "The Women's Foundation of Colorado",
+    "lobbyist": "Myrland, Louise V",
+    "position": "amend",
+    "date": "2026-05-05",
     "source_url": "https://www.coloradosos.gov/pubs/lobby/downloadFiles/prof_bills_5_years.txt"
    },
    {

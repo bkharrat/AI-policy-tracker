@@ -120,12 +120,39 @@ export function statePositions(code: string) {
   return _statePos[k];
 }
 
-export type OrgBill = { id: string; reports?: number; position?: string; date?: string | null };
+export type OrgBill = {
+  id: string; reports?: number; position?: string; date?: string | null;
+  /** The side it was on before it moved to a position that is not a side, and when that ended. */
+  earlier?: { position: "support" | "oppose"; until: string | null };
+  /** A term the source attached to the side when it last listed it separately ("unless amended"). */
+  condition?: { text: string; as_of: string | null };
+  /** A note from the reader when the record itself does not settle the position. */
+  comment?: string;
+  /** A lobbying or law firm that filed in its own name for a client: not the firm's own side. */
+  for_client?: boolean;
+};
+/** Bills that gained their AI language after organizations had already taken positions (data/position_notes.json,
+ *  checked by hand against the bill versions). Positions dated before `ai_added` were on text with no AI in it.
+ *  `note` is a sentence for readers about a list that was taken on an earlier version of the bill. */
+export type PositionNote = { ai_added?: string; why?: string; note?: string; url: string };
+let _notes: Record<string, PositionNote> | null = null;
+export const positionNote = (id: string): PositionNote | null => (_notes ??= readJSON<Record<string, PositionNote>>("position_notes.json", {}))[id] ?? null;
+/** "unless amended, as of June 24, 2026" */
+export const conditionText = (c?: OrgBill["condition"]) => (c ? `${c.text}${c.as_of ? `, as of ${apDate(c.as_of)}` : ""}` : "");
+/** "opposed it as of Aug. 26, 2025", for a position that followed an earlier side. */
+export const earlierText = (b?: OrgBill) => {
+  const e = b?.earlier;
+  if (!e) return "";
+  // A span of dates (Colorado, Iowa) ends when the position changed; a hearing record only shows the side on that day.
+  // Two of an organization's lobbyists can differ for a while, so the earlier side may end after the later one began.
+  const word = e.until && b!.date && e.until >= b!.date ? "until" : "as of";
+  return `${e.until && b!.date && e.until > b!.date ? "also " : ""}${e.position === "support" ? "supported it" : "opposed it"} ${e.until ? `${word} ${apDate(e.until)}` : "earlier"}`;
+};
 export type Org = {
   key: string; slug: string; name: string; aka: string[];
   federal: null | {
     ai_reports: number; ai_spend: number; ai_spend_by_period: Record<string, number>;
-    total_by_year: Record<string, number> | null; bills: OrgBill[]; firms: string[];
+    total_by_year: Record<string, number> | null; method?: string | null; bills: OrgBill[]; firms: string[];
     activities: { period: string; registrant: string; text: string; url: string }[]; latest: string | null;
   };
   states: Record<string, { bills: OrgBill[]; spend: { amount: number; period?: string; basis?: string } | null }>;
@@ -136,6 +163,10 @@ type OrgFile = {
   generated: string; slugs: Record<string, string>;
   /** Names that lead to another page in one state's records than they do overall ("Office of the Governor"). */
   state_slugs?: Record<string, Record<string, string>>;
+  /** Names that lead to another page on one bill than they do in the rest of that state's records ("EPIC" on Calif. AB 1979). */
+  bill_slugs?: Record<string, Record<string, string>>;
+  /** One filing made by several organizations: the pages of each, by state and name as filed. */
+  joint_slugs?: Record<string, Record<string, string[]>>;
   federal: { retrieved_at?: string; complete?: boolean; totals_complete?: boolean; disclaimer?: string; spend_note?: string };
   states: Record<string, { source: string; source_url: string; retrieved_at: string; kinds: string[]; note?: string }>;
   orgs: Org[];
@@ -147,7 +178,14 @@ export function orgData(): OrgFile {
 }
 export const orgs = () => orgData().orgs;
 /** The organization page's slug for a name as a source spelled it, in that source's state when given. */
-export const orgSlug = (name: string, state?: string) => (state && orgData().state_slugs?.[state]?.[name]) || orgData().slugs[name] || null;
+export const orgSlug = (name: string, state?: string, bill?: string) =>
+  (bill && orgData().bill_slugs?.[bill]?.[name]) || (state && orgData().state_slugs?.[state]?.[name]) || orgData().slugs[name] || null;
+/** Every organization page a filed name leads to: usually one, more when several organizations filed together. */
+export const orgSlugs = (name: string, state?: string, bill?: string): string[] => {
+  const many = state ? orgData().joint_slugs?.[state]?.[name] : undefined;
+  const one = orgSlug(name, state, bill);
+  return many?.length ? many : one ? [one] : [];
+};
 /** The organization page for a name as a source spelled it, if there is one. */
 export const orgHref = (name: string, state?: string) => (orgSlug(name, state) ? url(`/lobbying/${orgSlug(name, state)}`) : null);
 export const fmtMoney = (n: number | null | undefined) => {
@@ -158,7 +196,7 @@ export const fmtMoney = (n: number | null | undefined) => {
   return `$${Math.round(n)}`;
 };
 export const POSITION_LABEL: Record<string, string> = {
-  support: "Supported", oppose: "Opposed", amend: "Sought changes", neutral: "Neutral", monitor: "Monitored", lobbied: "Lobbied on",
+  support: "Supported", oppose: "Opposed", amend: "Sought changes", neutral: "Neutral or comments only", monitor: "Monitored", lobbied: "Lobbied on",
 };
 export const STATE_NAME = (code: string) => STATES[code] ?? code;
 

@@ -1,7 +1,7 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
-import { orgs, orgData, bills, url, fmtMoney, fmtNum, fmtDate, plural, STATE_NAME, statePositions, plainName, billRef, statusWords, orgName, updatedOn, type Bill, type Org, safeUrl } from "../../lib/data";
+import { orgs, orgData, bills, url, fmtMoney, fmtNum, fmtDate, apDate, plural, STATE_NAME, statePositions, plainName, billRef, statusWords, orgName, updatedOn, type Bill, type Org, safeUrl } from "../../lib/data";
 import { sideCounts, billSides, firms, firmHref, orgPayload } from "../../lib/stance";
 import { ties, NO_FILTER, money } from "../../lib/stance-core";
 
@@ -38,25 +38,28 @@ const mostLobbied = (fed: boolean) =>
     .slice(0, 8);
 const fedTop = mostLobbied(true);
 const stateTop = mostLobbied(false);
+const listAnd = (xs: string[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}` : xs[0] ?? "");
+const readOn = (c: string) => { const at = statePositions(c)?.retrieved_at; return at ? apDate(at.slice(0, 10)) : null; };
 const fedFresh = data.federal.retrieved_at ? fmtDate(data.federal.retrieved_at.slice(0, 10)) : null;
 
-// ---- Start lists. Every figure comes from the registered support/oppose positions on state bills (stance.ts).
+// ---- Start lists. Every figure comes from the support/oppose positions on state bills (stance.ts).
 type Row = { href: string; name: string; stat: string; bar: null | { l: number; r: number; lt: string; rt: string }; note?: string };
 const cut = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s);
 const sideBar = (l: number, r: number, lt: string, rt: string) => ({ l, r, lt, rt });
 const orgRow = (o: Org): Row => {
   const c = sideCounts(o), n = c.sup + c.opp, fed = o.federal?.ai_spend ?? 0;
   const href = url(`/lobbying/${o.slug}/`), name = orgName(o.name);
-  if (!n) return { href, name, stat: fed ? `${money(fed)} federal, all issues` : "", bar: null, note: "No state sides; Congress only" };
+  if (!n) return { href, name, stat: fed ? `${money(fed)} on federal AI reports` : "", bar: null, note: "No side on a state AI bill" };
   const t = ties(orgPayload(o), NO_FILTER);
-  return { href, name, stat: [plural(n, "state bill"), fed ? `${money(fed)} federal, all issues` : ""].filter(Boolean).join(" · "), bar: sideBar(t.same.length, t.other.length, `${t.same.length} same side`, `${t.other.length} other side`) };
+  return { href, name, stat: [plural(n, "state AI bill"), fed ? `${money(fed)} on federal AI reports` : ""].filter(Boolean).join(" · "), bar: sideBar(t.same.length, t.other.length, `${t.same.length} same side`, `${t.other.length} other side`) };
 };
 const mostFights = [...all].map((o) => ({ o, n: (({ sup, opp }) => sup + opp)(sideCounts(o)) })).filter((x) => x.n > 0)
   .sort((a, b) => b.n - a.n || b.o.rank_spend - a.o.rank_spend || a.o.name.localeCompare(b.o.name)).slice(0, 5).map((x) => x.o);
 const COMPANIES = ["openai", "anthropic", "google", "microsoft", "meta", "nvidia", "amazon"];
 const bySlug = new Map(all.map((o) => [o.slug, o] as const));
 const companies = COMPANIES.map((s) => bySlug.get(s)).filter((o): o is Org => !!o);
-const fought = bills().filter((b) => b.jurisdiction.level === "state")
+// Only bills whose main subject is AI: on a broader bill the fight is usually about something else.
+const fought = bills().filter((b) => b.jurisdiction.level === "state" && b.tier === 1)
   .map((b) => { const s = billSides(b.id); return { b, f: s.pro.length, a: s.con.length }; })
   .filter((x) => x.f + x.a > 0).sort((x, y) => (y.f + y.a) - (x.f + x.a) || x.b.id.localeCompare(y.b.id)).slice(0, 5);
 const billRows: Row[] = fought.map(({ b, f, a }) => ({ href: url(`/bills/${b.id}/`), name: cut(plainName(b), 64), stat: `${billRef(b)} · ${statusWords(b)}`, bar: sideBar(f, a, `${f} for`, `${a} against`) }));
@@ -64,11 +67,11 @@ const allFirms = firms();
 const topFirms = [...allFirms].sort((a, b) => b.clients.length - a.clients.length || a.name.localeCompare(b.name)).slice(0, 5);
 const firmRows: Row[] = topFirms.map((f) => ({ href: firmHref(f), name: f.name, stat: `${plural(f.clients.length, "AI client")}${f.clients.length ? ", including " + f.clients.slice(0, 2).map((c) => orgName(c.name)).join(", ") : ""}`, bar: null }));
 const lists = [
-  { id: "l-fights", title: "The organizations in the most fights", sub: "Organizations that registered a side on the most state AI bills. The bar counts organizations on its side and on the other side of those bills.", rows: mostFights.map(orgRow) },
+  { id: "l-fights", title: "The organizations in the most fights", sub: "Organizations on record for or against the most state AI bills. The bar counts organizations on its side and on the other side of those bills.", rows: mostFights.map(orgRow) },
   // Named by the organizations themselves, not sorted into a kind: the list is a handful of names people look up.
-  { id: "l-companies", title: `${companies.slice(0, 3).map((o) => orgName(o.name)).join(", ")} and others`, sub: "What each did on state AI bills, and its federal lobbying total for all issues in the quarters it lobbied on AI.", rows: companies.map(orgRow) },
-  { id: "l-bills", title: "Bills people fought over", sub: "State bills with the most organizations registered for or against.", rows: billRows },
-  { id: "l-firms", title: "Lobbying firms", sub: "Outside firms named most often in federal AI lobbying reports.", rows: firmRows },
+  { id: "l-companies", title: `${companies.slice(0, 3).map((o) => orgName(o.name)).join(", ")} and others`, sub: "What each did on state AI bills, and the total on its federal lobbying reports that mention AI, for every issue on those reports.", rows: companies.map(orgRow) },
+  { id: "l-bills", title: "Bills people fought over", sub: "State bills mainly about AI with the most organizations on record for or against.", rows: billRows },
+  { id: "l-firms", title: "Lobbying firms", sub: "Outside firms that reported lobbying on AI for the most organizations.", rows: firmRows },
 ].filter((l) => l.rows.length);
 
 // "How to read the map": the first organization on the first list, drawn with its own top names.
@@ -87,7 +90,7 @@ const updated = updatedOn();
   <header class="page-head">
     <p class="kicker">Lobbying on AI, 2025–26</p>
     <h1>See who stands with whom on AI bills</h1>
-    <p class="lede">Look up an organization, a lobbying firm or a state bill. You will see who registered on the same side of the same state bills, who registered on the other side, and which firms an organization named in its federal AI lobbying reports. Click any name to keep going.</p>
+    <p class="lede">Look up an organization, a lobbying firm or a state bill. You will see who took the same side on the same state AI bills, who took the other side, and which firms reported lobbying the federal government on AI for it. Click any name to keep going.</p>
     {updated && <p class="updated">Updated {updated}</p>}
   </header>
 
@@ -127,7 +130,7 @@ const updated = updatedOn();
       </section>
     ))}
   </div>
-  <p class="note">Sides are registered positions to support or oppose a state bill. "Sought changes," neutral and monitoring positions are not counted. Federal dollars are each filer's total for all issues in the quarters it reported lobbying on AI. They do not show money spent on one bill or on AI alone.</p>
+  <p class="note">A side is a position for or against a state bill mainly about AI, taken from the public record. "Sought changes," neutral and monitoring positions are not counted, and neither are broader bills with a section on AI. Federal dollars are the totals on each filer's reports that mention AI, for every issue on those reports. They do not show money spent on one bill or on AI alone.</p>
 
   {sample && st && (st.same.length > 0 || st.other.length > 0) && (
     <section class="section howmap" aria-labelledby="hm-h">
@@ -150,11 +153,11 @@ const updated = updatedOn();
           <div><b class="hm-l">Same side</b>{sameNames.map((n) => <span>{n}</span>)}</div>
           <div><b class="hm-r">Other side</b>{otherNames.map((n) => <span>{n}</span>)}</div>
         </div>
-        <p class="small quiet hm-cap">Example: {sampleName}, with the three organizations that most often registered on each side of the same state bills.</p>
+        <p class="small quiet hm-cap">Example: {sampleName}, with the three organizations that most often took each side of the same state AI bills.</p>
       </div>
       <div class="hm-text">
         <h2 id="hm-h">How to read the map</h2>
-        <p>The name you pick sits in the middle. Organizations that registered on the same side of the same state bills sit to the left. Organizations that registered on the other side sit to the right.</p>
+        <p>The name you pick sits in the middle. Organizations that took the same side on the same state AI bills sit to the left. Organizations that took the other side sit to the right.</p>
         <p>The closer a name sits to the middle, the more bills the two have in common. Hover a name to see which bills. Click it to move there.</p>
         <p class="small quiet">Taking the same side shows agreement on the record. It does not show that the groups worked together.</p>
       </div>
@@ -162,8 +165,8 @@ const updated = updatedOn();
   )}
 
   <div class="stat-row">
-    <div><b>{fmtNum(posTotal)}</b><span>recorded positions and filings on {fmtNum(posBills)} state AI bills</span></div>
-    <div><b>{stateCodes.length}</b><span>states publish records that tie lobbying to a bill</span></div>
+    <div><b>{fmtNum(posTotal)}</b><span>recorded positions and filings on {fmtNum(posBills)} state bills about AI or with a section on it</span></div>
+    <div><b>{stateCodes.length}</b><span>states whose bill-by-bill lobbying or testimony records we read</span></div>
     <div><b>{fmtNum(fedOrgs.length)}</b><span>organizations reported federal AI lobbying</span></div>
   </div>
 
@@ -172,7 +175,7 @@ const updated = updatedOn();
       <h2 id="spend-h">The biggest spenders</h2>
       <label class="lobby-find">Find an organization <input type="search" id="find" placeholder="e.g. Google, AARP" autocomplete="off" /></label>
     </div>
-    <p class="section-note" style="margin-top:8px">What each organization reported spending on federal lobbying in the quarters it lobbied on AI, plus state lobbying spending where a state reports it. Federal reports give one figure per quarter for every issue, so this is not money spent on AI alone. <a href="#how">Where we found these numbers</a></p>
+    <p class="section-note" style="margin-top:8px">The totals on each organization's federal lobbying reports that mention AI, plus state lobbying spending where a state reports it. Each report gives one figure for every issue on it, so this is not money spent on AI alone. <a href="#how">Where we found these numbers</a></p>
     <ol class="spend" id="spend-list">
       {ranked.map((o, i) => (
         <li data-name={`${o.name} ${o.aka.join(" ")}`.toLowerCase()} class={i >= 40 ? "more" : ""}>
@@ -217,8 +220,8 @@ const updated = updatedOn();
   <section class="section wash" style="padding:24px 28px" aria-labelledby="where-h">
     <div class="two-col" style="align-items:flex-start">
       <div>
-        <h2 id="where-h">Only {stateCodes.length} states show who lobbied on a bill</h2>
-        <p class="section-note" style="margin-top:8px">The other {50 - stateCodes.length} publish lobbying in ways that can't be tied to a specific bill: as totals, as scanned forms, or behind sites that forbid automated reading.</p>
+        <h2 id="where-h">State records, bill by bill</h2>
+        <p class="section-note" style="margin-top:8px">The {stateCodes.length} states whose records we read. Some others also record lobbying by bill, but bar automated reading or have not been added yet. Many publish only totals.</p>
       </div>
       <div>
         <table class="table">
@@ -233,11 +236,12 @@ const updated = updatedOn();
 
   <section class="section how" id="how" aria-labelledby="how-h">
     <h2 id="how-h">Where we found these numbers</h2>
-    <p>Congress: every quarterly report filed under the Lobbying Disclosure Act for 2025 and 2026 is read{fedFresh ? `, most recently on ${fedFresh}` : ""}. An organization counts as lobbying on AI when its report describes AI work or names a bill whose main subject is AI. Each report gives one amount for all issues. When an organization lobbies with its own staff, its report covers what it paid outside firms too, so those firms' fees are not added again. Amounts under $5,000 are reported as a range and counted as zero.</p>
-    <p>States: there is no national database. {stateCodes.length ? `${stateCodes.map(STATE_NAME).join(", ")} ${stateCodes.length === 1 ? "publishes" : "publish"} lobbying records by bill, and they are read every night.` : ""} Most other states publish lobbying only as totals, as scanned forms, or behind sites that forbid automated reading, so their bills show no lobbying records here.</p>
+    <p>Congress: every quarterly report filed under the Lobbying Disclosure Act for 2025 and 2026 is read{fedFresh ? `, most recently on ${fedFresh}` : ""}. An organization counts as lobbying on AI when one of its reports describes work on artificial intelligence, or gives the title of a bill whose main subject is AI. Facial recognition, automated decisions, and algorithmic or surveillance pricing count as AI here, even when the report does not use the word. A report that names only a broad bill with an AI section, such as the defense authorization bill, does not count unless it also describes AI work. Each report gives one amount for all issues. When an organization lobbies with its own staff, its report covers what it paid outside firms too, so those firms' fees are not added again. Amounts under $5,000 are reported as a range and counted as zero. If an organization's own report does not mention AI but its firm's does, only the firm's report is counted, so the organization's whole lobbying bill can be much larger. Some large filers, among them the U.S. Chamber of Commerce, the National Association of Realtors and the Business Roundtable, report under a tax-code definition whose total also includes state and grassroots lobbying.</p>
+    <p>States: there is no national database. We read records for {listAnd(stateCodes.map(STATE_NAME))}. Colorado, Iowa and New York records are lobbyists' own filings. The others are the record of who took a position at the legislature: committee sign-ins, witness lists, written testimony and the support and opposition lists in bill analyses. People who sign in for an organization may be members or staff, so a position is what the record shows and may not be an organization's formal policy.</p>
+    <p>A few other states, among them Massachusetts, Nebraska and Wisconsin, also record lobbying by bill, but their sites bar automated reading or we have not added them. Many publish only totals. Bills in those states show no lobbying records here, which does not mean no one lobbied on them.</p>
     <ul class="sources">
       <li><a href="https://lda.gov/">Senate Lobbying Disclosure Act database</a>{data.federal.disclaimer ? ` ${data.federal.disclaimer}` : ""}</li>
-      {stateCodes.map((c) => <li><a href={safeUrl(data.states[c].source_url)}>{data.states[c].source.replace(/ \([^)]*https?:[^)]*\)/g, "")}</a>{data.states[c].note ? ` ${data.states[c].note}` : ""}</li>)}
+      {stateCodes.map((c) => <li><a href={safeUrl(data.states[c].source_url)}>{data.states[c].source.replace(/ \([^)]*https?:[^)]*\)/g, "")}</a>{data.states[c].note ? ` ${data.states[c].note}` : ""}{readOn(c) ? ` Last read ${readOn(c)}.` : ""}</li>)}
     </ul>
   </section>
 </Layout>
@@ -266,7 +270,7 @@ const updated = updatedOn();
 
 <script>
   // Search box: fetches the index on first focus or input, groups matches, and follows the ARIA combobox pattern.
-  type Idx = { u: string; o: [string, string, number, number][]; f: [string, string, number][]; b: [string, string, string, number, number][] };
+  type Idx = { u: string; o: [string, string, number, number, number][]; f: [string, string, number][]; b: [string, string, string, number, number][] };
   const form = document.querySelector("form.lsearch") as HTMLFormElement | null;
   const box = document.getElementById("lq") as HTMLInputElement | null;
   const pop = document.getElementById("lq-list") as HTMLElement | null;
@@ -320,11 +324,11 @@ const updated = updatedOn();
       const opt = (href: string, name: string, stat: string) => `<a role="option" id="lq-o${n++}" href="${esc(href)}" aria-selected="false"><span class="lq-n">${esc(name)}</span><span class="lq-s">${esc(stat)}</span></a>`;
       const grp = (title: string, rows: string) => (rows ? `<div role="group" aria-label="${title}"><div class="lq-g" aria-hidden="true">${title}</div>${rows}</div>` : "");
       const base = idx.u;
-      const o = hits(idx.on, q, 5).map((i) => { const [nm, sl, sd, fd] = idx!.o[i]; return opt(`${base}/lobbying/${sl}/`, nm, [sd ? pl(sd, "state bill") : "Congress only", fd ? `${money(fd)} federal, all issues` : ""].filter(Boolean).join(" · ")); }).join("");
+      const o = hits(idx.on, q, 5).map((i) => { const [nm, sl, sd, fd, st] = idx!.o[i]; return opt(`${base}/lobbying/${sl}/`, nm, [sd ? pl(sd, "state AI bill") : st ? "No side on a state AI bill" : "Congress only", fd ? `${money(fd)} on federal AI reports` : ""].filter(Boolean).join(" · ")); }).join("");
       const f = hits(idx.fn, q, 4).map((i) => { const [nm, sl, c] = idx!.f[i]; return opt(`${base}/lobbying/firms/${sl}/`, nm, pl(c, "AI client")); }).join("");
       const b = hits(idx.bn, q, 5).map((i) => { const [id, ref, nm, a, c] = idx!.b[i]; return opt(`${base}/bills/${id}/`, `${ref} ${nm}`, c < 0 ? `Named by ${pl(a, "organization")} in federal reports` : `${a} for · ${c} against`); }).join("");
       const html = grp("Organizations", o) + grp("Lobbying firms", f) + grp("Bills", b);
-      pop!.innerHTML = html ? html + `<p class="lq-foot">Up and down arrows to move, Enter to open. Federal dollars are totals for all issues in quarters the organization lobbied on AI.</p>` : `<p class="lq-foot">No match. Press Enter to search the whole site.</p>`;
+      pop!.innerHTML = html ? html + `<p class="lq-foot">Up and down arrows to move, Enter to open. Federal dollars are totals on reports that mention AI, for every issue on them.</p>` : `<p class="lq-foot">No match. Press Enter to search the whole site.</p>`;
       items = [...pop!.querySelectorAll<HTMLAnchorElement>("a[role=option]")];
       active = -1;
       const wasHidden = pop!.hidden;

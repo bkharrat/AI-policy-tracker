@@ -14,7 +14,7 @@ const rows = firms().map((f) => ({
     <p class="crumbs"><a href={url("/lobbying")}>‹ Lobbying</a></p>
     <p class="kicker">Federal lobbying firms</p>
     <h1>Lobbying firms</h1>
-    <p class="lede">{fmtNum(rows.length)} outside firms are named on organizations' federal AI lobbying reports for 2025 and 2026. Each firm is listed with the clients that named it and how many of those clients also took sides on state AI bills.</p>
+    <p class="lede">{fmtNum(rows.length)} outside firms reported lobbying the federal government on AI for a client in 2025 or 2026. Each is listed with those clients and how many of them also took sides on state AI bills.</p>
   </header>
 
   <section class="section">
@@ -22,7 +22,7 @@ const rows = firms().map((f) => ({
     <p class="quiet small" id="firm-count" aria-live="polite"></p>
     <div class="table-scroll">
       <table class="table" id="firm-table">
-        <thead><tr><th scope="col">Firm</th><th scope="col" class="num">AI clients</th><th scope="col" class="c3">Clients that reported the most federal lobbying</th><th scope="col" class="num c4">Clients with state sides</th></tr></thead>
+        <thead><tr><th scope="col">Firm</th><th scope="col" class="num">AI clients</th><th scope="col" class="c3">Clients with the biggest AI-report totals</th><th scope="col" class="num c4">Clients with state sides</th></tr></thead>
         <tbody>
           {rows.map(({ f, top, sided }) => (
             <tr data-name={`${f.name} ${f.raw}`.toLowerCase()}>
@@ -35,7 +35,7 @@ const rows = firms().map((f) => ({
         </tbody>
       </table>
     </div>
-    <p class="note">Clients are ranked by each one's total federal lobbying for all issues in the quarters it lobbied on AI: its own reported spending, or, in a quarter when it filed no report of its own, what its outside firms reported being paid. Registering with the same firm does not mean clients agree.</p>
+    <p class="note">Clients are ranked by the total on their federal reports that mention AI, for every issue on those reports. Hiring the same firm does not mean clients agree.</p>
   </section>
 </Layout>
 

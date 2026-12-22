@@ -14,17 +14,31 @@ redirects to session/archives/measure_indiv_Archives.aspx after the session. It 
    and each piece of text goes to the column whose heading it sits under. Some organizations come prefixed
    "Testifying for ", which is dropped. Letters sent without the form have no cover block; those writers show
    up in the committee reports instead. Rows are dated by the hearing in the file name.
+   PERSONAL lists cover blocks that carry an organization's name over a letter written for the writer alone.
 2. Committee reports (ids MainContent_RepeaterCommRpt_CategoryLink_<n>), e.g.
    /sessions/session2026/CommReports/HB1782_HD1_HSCR147-26_.htm, Word-made HTML (windows-1252). Each says
    "Your Committee(s) received testimony in support of this measure from A; B; and two individuals", then the
    same "in opposition to" and "comments on" (also "written comments ...", "testimony with comments").
-   House lists use semicolons, Senate lists commas. The report itself is undated; its date is the status-table
-   line "Reported from ECD (Stand. Com. Rep. No. 147-26) ...". Conference reports list no testimony.
+   House lists use semicolons, Senate lists commas. The report itself is undated and is filed one to three weeks
+   after the hearing. The status-table line "Reported from ECD (Stand. Com. Rep. No. 147-26) ..." gives the
+   committee and filing date; the rows are dated by that committee's last hearing before it, read from the
+   testimony file names. Conference reports list no testimony.
+3. lobbying_hi_letters.json, kept by hand: the organizations' letters at hearings that ended without a committee
+   report (the bill was held). Such letters are on letterhead with no cover block, often scanned, so their
+   position has to be read. The file also corrects a committee report where the letter clearly says something
+   else or is left out of the list ("report" gives the report's word): reports file "Oppose Unless Amended" under
+   opposition and "supports the intent and offers comments" under support. Each entry quotes the words it rests on.
+   A side is recorded only where the letter says "support", "oppose" or "reject". One that opposes unless amended
+   or supports if amended, opposes only its own coverage, or asks only for a change is amend; "support with
+   amendments" is support; one that only offers comments, or asks for a deferral, is neutral. The program names on
+   stderr any later hearing that has no report and no entry there. It cannot tell when a later report is wrong.
 
-The year in a file's path (or its hearing date) picks the record: the 2026 page of a carried-over bill also links
-its 2025 files. Counts of individuals and legislators are left out, as are cover-block submitters whose
-organization is blank, "Individual" or their own name (unless that name looks like an organization's).
-Rows from both kinds are merged, keeping each organization's latest position per bill.
+The year in a file's path (or its hearing date) picks the record. A bill carried over from the first year of a
+legislature to the second has one record, usually the second year's, and that record takes the testimony of both
+years. Counts of individuals and legislators are left out, as are cover-block submitters whose organization is
+blank, "Individual" or their own name (unless that name looks like an organization's). Rows of all three kinds
+are merged under one name per organization (NAMES), keeping its latest position on each bill, with the last date
+it was on record for or against if it has since only commented.
 
 Output: data/state_lobbying/hi.json (contract: docs/state-lobbying-module-spec.md).
 Usage: python -m tracker.lobbying_hi [--bills data/bills] [--out data/state_lobbying/hi.json]
@@ -50,19 +64,21 @@ from pypdf import PdfReader
 ROOT = Path(__file__).resolve().parent.parent
 BILLS = ROOT / "data" / "bills"
 OUT = ROOT / "data" / "state_lobbying" / "hi.json"
+LETTERS = Path(__file__).with_name("lobbying_hi_letters.json")
 SITE = "https://data.capitol.hawaii.gov"
 MEASURE = SITE + "/session/measure_indiv.aspx?billtype={kind}&billnumber={number}&year={year}"
 HEADERS = {"User-Agent": "ai-policy-tracker (+https://github.com/bkharrat/AI-policy-tracker)"}
 INTERVAL = 1.0  # seconds between requests; the site states no rate
-SOURCE = "Hawaii State Legislature, committee hearing testimony (online testimony form) and committee reports"
-NOTE = ("Positions come from the Testifier Position on the Legislature's online testimony form and from committee "
-        "reports' lists of who testified in support, in opposition or with comments (comments are shown as neutral).")
+SOURCE = "Hawaii State Legislature, committee hearing testimony and committee reports"
+NOTE = ("Positions come from testimony at committee hearings: the position marked on the Legislature's testimony form, "
+        "committee reports' lists of who testified in support, in opposition or with comments, and organizations' "
+        "letters where a hearing led to no report. Dates are hearing dates. Comments are shown as neutral.")
 POSITIONS = {"Support": "support", "Oppose": "oppose", "Comments": "neutral"}
 COLUMNS = ("Submitted By", "Organization", "Testifier Position", "Testify")
 HEADER_RE = re.compile(r"Submitted By\s+Organization\s+Testifier Position\s+Testify")
-FILE_RE = re.compile(r"/([A-Z]+)(\d+)_(?:[A-Z]+\d+_)?TESTIMONY_[A-Z0-9-]+_(\d\d)-(\d\d)-(\d\d)_[^/]*$", re.I)
+FILE_RE = re.compile(r"/([A-Z]+)(\d+)_(?:[A-Z]+\d+_)?TESTIMONY_([A-Z0-9-]+)_(\d\d)-(\d\d)-(\d\d)_[^/]*$", re.I)
 REPORT_RE = re.compile(r"/sessions/session(\d{4})/CommReports/([A-Z]+)(\d+)_(?:[A-Z]+\d+_)*(HSCR|SSCR|CCR)(\d+(?:-\d+)?)_\.htm$", re.I)
-STATUS_RE = re.compile(r"(Stand|Conf)\.? Com\. Rep\. No\. (\d+(?:-\d+)?)")
+STATUS_RE = re.compile(r"(?:Reported from ([A-Z]{2,4}(?:/[A-Z]{2,4})*) \()?(Stand|Conf)\.? Com\. Rep\. No\. (\d+(?:-\d+)?)")
 SENTENCE_RE = re.compile(  # a list ends before the next "Your Committee" (one report drops the period) or at a
     # period before a capital, except one after an initial, "No." or "Inc."
     r"Your Committees? (?:has |have )?received (?:written )?(testimony|comments)( with comments)?"
@@ -83,6 +99,49 @@ PERSON_RE = re.compile(r"[A-Z][A-Za-z'’.-]*(?: [A-Z][A-Za-z'’.-]*){1,3}")
 ORG_WORD_RE = re.compile(r"\b(?:Inc|LLC|Alliance|Association|Coalition|Council|Union|Party|Center|Foundation|Network|"
                          r"Institute|Society|Group|Club|Company|Commission|Department|Office|Board|League|Media)\b|Hawai")
 
+# One body, several names. Left, a name as the records print it (as same() reduces it); right, the one name to file
+# it under, so that its later testimony replaces its earlier testimony. The letters behind each pair were read.
+NAMES = {
+    # All sent on the Department's letterhead as "Testimony of the Department of Commerce and Consumer Affairs".
+    "Office of Consumer Protection of the Department of Commerce and Consumer Affairs": "Department of Commerce and Consumer Affairs",
+    "Insurance Division of the Department of Commerce and Consumer Affairs": "Department of Commerce and Consumer Affairs",
+    "Department of Commerce and Consumer Affairs' Insurance Division": "Department of Commerce and Consumer Affairs",
+    "City and County of Honolulu Department of Customer Services": "Department of Customer Services of the City and County of Honolulu",
+    "Department of the Prosecuting Attorney for the City and County of Honolulu":
+        "Department of the Prosecuting Attorney of the City and County of Honolulu",
+    "Department of the Prosecuting Attorney, County of Maui": "Department of the Prosecuting Attorney of the County of Maui",
+    "Senior Advisor for Mental Health and the Justice System to the Governor": "Office of the Governor",  # Executive Chambers letterhead
+    "Mayor of the County of Hawaiʻi": "County of Hawaiʻi",  # "On behalf of the County of Hawaiʻi, I support ..."
+    "State Commission on the Status of Women": "Hawaii State Commission on the Status of Women",
+    "Enterprise Technology Services": "Office of Enterprise Technology Services",
+    "University of Hawaiʻi": "University of Hawaiʻi System",
+    "Children and Screens": "Children and Screens: Institute of Digital Media and Child Development",
+    "Hawaiʻi Government Employee Association, AFSCME Local 152, AFL-CIO":
+        "Hawaii Government Employees Association, AFSCME Local 152, AFL-CIO",
+    "Hawaii State Chapter of Childrens Justice Centers": "Children's Justice Center, Hawaiʻi State Chapter",
+    "PATH- People for Active Transportation Hawaii": "People for Active Transportation Hawaii",
+    "Cares": "CARES Community Advocacy Research Education Services",
+    "Health Eating + Active Living Statewide Coalition": "Healthy Eating + Active Living Coalition",  # the report's typing error
+    "Ohana Unity Parity": "Ohana Unity Party & Kingdom of The Hawaiian Islands",  # the report's typing error
+    "Kingdom of The Hawaiian Islands": "Ohana Unity Party & Kingdom of The Hawaiian Islands",
+    "Kingdom of The Hawaiian Islands & Ohana Unity Party": "Ohana Unity Party & Kingdom of The Hawaiian Islands",
+}
+# Two organizations typed into one Organization box.
+JOINED = {"50501 Hawaii and General Strike Hawaii": ("50501 Hawaii", "General Strike Hawaii")}
+# Cover blocks that name an organization the letter does not speak for: (file name, organization) -> why.
+PERSONAL = {
+    ("HB2137_TESTIMONY_ECD_02-06-26_.PDF", "SAG-AFTRA"):
+        'a member writing for himself: "I\'m a SAG-AFTRA Stunt Performer and I strongly support HB2137"',
+    ("HB1782_TESTIMONY_ECD_01-30-26_.PDF", "Hawaii School for Girls at La Pietra"):
+        'an employee writing for himself: "I work as the Educational Technologist at ..."',
+}
+# Names a committee report gives an organization whose letter carries another: (report file name, report's name) -> its name.
+REPORT_NAMES = {
+    # The only health letter in the hearing's file (page 7): "SHPDA supports SB3001 with comments". SHPDA is part of the department.
+    ("SB3001_SD1_SSCR2388_.htm", "Department of Health"): "State Health Planning and Development Agency",
+}
+SIDES = ("support", "oppose")
+
 logging.getLogger("pypdf").setLevel(logging.ERROR)  # malformed but readable PDFs log many warnings
 
 
@@ -100,6 +159,9 @@ def same(name: str) -> str:
     return re.sub(r"[^a-z0-9]", "", s)
 
 
+_NAMES = {same(k): v for k, v in NAMES.items()}
+
+
 def tracked(bills_dir: Path) -> dict[tuple[str, int, int], str | None]:
     """(type letters, number, session year) -> record id; None where two records share the key."""
     out: dict[tuple[str, int, int], str | None] = {}
@@ -113,22 +175,30 @@ def tracked(bills_dir: Path) -> dict[tuple[str, int, int], str | None]:
     return out
 
 
-def read_measure(html: str, base: str = SITE) -> tuple[list[str], list[str], dict[tuple[str, str, int], str]]:
-    """(testimony PDF URLs, committee report URLs, {(HSCR|SSCR|CCR, number, year): ISO date reported})."""
+def record(bills: dict, kind: str, number: int, year: int) -> str | None:
+    """The record for testimony given in a year: that year's, or for the first year of a legislature (odd) the next
+    year's, where a bill that was carried over is kept."""
+    key = (kind, number, year)
+    return bills[key] if key in bills else bills.get((kind, number, year + 1)) if year % 2 else None
+
+
+def read_measure(html: str, base: str = SITE) -> tuple[list[str], list[str], dict[tuple[str, str, int], tuple[str, frozenset]]]:
+    """(testimony PDF URLs, committee report URLs, {(HSCR|SSCR|CCR, number, year): (ISO date reported, committees)})."""
     soup = BeautifulSoup(html, "html.parser")
     if "Measure Status" not in (soup.title.get_text() if soup.title else ""):
         raise SourceError("page is not a measure status page; the site layout may have changed")
     links = [[urljoin(base + "/", a["href"]) for a in soup.find_all("a", id=re.compile(key), href=True)]
              for key in ("RepeaterTestimony_PdfLink", "RepeaterCommRpt_CategoryLink")]
-    dates: dict[tuple[str, str, int], str] = {}
+    dates: dict[tuple[str, str, int], tuple[str, frozenset]] = {}
     for tr in soup.find_all("tr"):
         cells = [clean(td.get_text(" ")) for td in tr.find_all("td")]
         d = len(cells) == 3 and re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{4})", cells[0])
         s = d and STATUS_RE.search(cells[2])
         if s:
-            kind = "CCR" if s.group(1) == "Conf" else {"H": "HSCR", "S": "SSCR"}.get(cells[1], "")
-            iso, key = f"{d.group(3)}-{int(d.group(1)):02d}-{int(d.group(2)):02d}", (kind, s.group(2), int(d.group(3)))
-            dates[key] = min(iso, dates.get(key, iso))
+            kind = "CCR" if s.group(2) == "Conf" else {"H": "HSCR", "S": "SSCR"}.get(cells[1], "")
+            iso, key = f"{d.group(3)}-{int(d.group(1)):02d}-{int(d.group(2)):02d}", (kind, s.group(3), int(d.group(3)))
+            new = (iso, frozenset((s.group(1) or "").split("/")) - {""})
+            dates[key] = min(new, dates.get(key, new), key=lambda x: (x[0], not x[1]))  # a line that names the committee
     return links[0], links[1], dates
 
 
@@ -204,10 +274,37 @@ def parse_report(data: bytes) -> list[tuple[str, list[str]]]:
     return out
 
 
-def hearing(url: str) -> tuple[str, int, str] | None:
-    """(type letters, number, ISO hearing date) from a testimony file name."""
+def hearing(url: str) -> tuple[str, int, str, frozenset] | None:
+    """(type letters, number, ISO hearing date, committees) from a testimony file name."""
     m = FILE_RE.search(url)
-    return (m.group(1).upper(), int(m.group(2)), f"20{m.group(5)}-{m.group(3)}-{m.group(4)}") if m else None
+    return (m.group(1).upper(), int(m.group(2)), f"20{m.group(6)}-{m.group(4)}-{m.group(5)}",
+            frozenset(m.group(3).upper().split("-"))) if m else None
+
+
+def heard(hearings: set, kind: str, number: int, reported: str, committees: frozenset) -> tuple | None:
+    """The hearing a committee report is about: the committee's last one on this bill in the year of the report, up
+    to the day it was filed. A bill heard by two committees together can be reported by one of them."""
+    found = [h for h in hearings if h[:2] == (kind, number) and h[2][:4] == reported[:4] and h[2] <= reported
+             and h[3] & committees]
+    return max(found, key=lambda h: h[2], default=None)
+
+
+def merge(rows: list[tuple[str, dict]]) -> dict[str, list[dict]]:
+    """One row per organization and bill: its latest position. Of two from one hearing the later in the list wins.
+    An organization that has since only commented keeps the last date it was on record for or against."""
+    history: dict[tuple[str, str], list[dict]] = {}
+    for rid, row in rows:
+        row = {**row, "organization": _NAMES.get(same(row["organization"]), row["organization"])}
+        history.setdefault((rid, same(row["organization"])), []).append(row)
+    by_bill: dict[str, list[dict]] = {}
+    for (rid, _), seen in history.items():
+        seen = list({r["date"]: r for r in sorted(seen, key=lambda r: r["date"])}.values())  # one row per hearing
+        row = seen[-1]
+        sides = [r for r in seen[:-1] if r["position"] in SIDES]
+        if row["position"] not in SIDES and sides:
+            row["earlier"] = {"position": sides[-1]["position"], "until": sides[-1]["date"]}
+        by_bill.setdefault(rid, []).append(row)
+    return {rid: sorted(by_bill[rid], key=lambda r: r["organization"].casefold()) for rid in sorted(by_bill)}
 
 
 class Fetcher:
@@ -217,11 +314,16 @@ class Fetcher:
         self.session, self.last = requests.Session(), 0.0
 
     def get(self, url: str) -> requests.Response:
-        time.sleep(max(0.0, self.last + INTERVAL - time.monotonic()))
-        try:
-            return self.session.get(url, headers=HEADERS, timeout=(30, 300))
-        finally:
-            self.last = time.monotonic()
+        for wait in (5, 20, None):  # the host sometimes drops a connection partway through a large PDF
+            time.sleep(max(0.0, self.last + INTERVAL - time.monotonic()))
+            try:
+                return self.session.get(url, headers=HEADERS, timeout=(30, 300))
+            except (requests.ConnectionError, requests.exceptions.ChunkedEncodingError):
+                if wait is None:
+                    raise
+                time.sleep(wait)
+            finally:
+                self.last = time.monotonic()
 
 
 def download(fetch: Fetcher, url: str) -> bytes | None:
@@ -237,7 +339,7 @@ def cover_rows(pdfs: list[str], bills: dict, fetch: Fetcher) -> list[tuple[str, 
     rows, read, seen = [], 0, 0
     named = sorted(((u, hearing(u)) for u in pdfs), key=lambda x: x[1][2] if x[1] else "")
     for url, h in named:
-        rid = h and bills.get((h[0], h[1], int(h[2][:4])))  # the year of the hearing picks the record
+        rid = h and record(bills, h[0], h[1], int(h[2][:4]))  # the year of the hearing picks the record
         data = download(fetch, url) if rid else None
         if not data:
             continue
@@ -249,40 +351,55 @@ def cover_rows(pdfs: list[str], bills: dict, fetch: Fetcher) -> list[tuple[str, 
         read, seen = read + 1, seen + len(blocks)
         for b in blocks:
             org, position = organization(b["submitter"], b["organization"]), POSITIONS.get(b["position"])
-            if org and position:
-                rows.append((rid, {"organization": org, "position": position, "date": h[2],
-                                   "lobbyist": b["submitter"] or None, "source_url": f"{url}#page={b['page']}"}))
+            if org and position and (url.rsplit("/", 1)[-1], org) not in PERSONAL:
+                rows += [(rid, {"organization": o, "position": position, "date": h[2],
+                                "lobbyist": b["submitter"] or None, "source_url": f"{url}#page={b['page']}"})
+                         for o in JOINED.get(org, (org,))]
     if read and not seen:
         raise SourceError("no testimony cover blocks found in any PDF; the cover sheet layout may have changed")
     return rows
 
 
-def report_rows(reports: list[str], dates: dict, bills: dict, fetch: Fetcher) -> list[tuple[str, dict]]:
-    rows, read, seen = [], 0, 0
+def letter_rows(path: Path, bills: dict) -> list[tuple[str, dict]]:
+    """The hand-kept letters on tracked bills, as rows."""
+    ids = set(bills.values())
+    return [(x["bill"], {"organization": x["organization"], "position": x["position"], "date": x["date"],
+                         "lobbyist": None, "source_url": x["source_url"]})
+            for x in json.loads(path.read_text()) if x["bill"] in ids]
+
+
+def report_rows(reports: list[str], dates: dict, hearings: set, bills: dict, fetch: Fetcher) -> tuple[list[tuple[str, dict]], set]:
+    """(rows from the committee reports, the hearings those reports are about)."""
+    rows, read, seen, covered = [], 0, 0, set()
     for url in reports:
         m = REPORT_RE.search(url)
         year = int(m.group(1)) if m else 0
-        rid = m and bills.get((m.group(2).upper(), int(m.group(3)), year))  # the year in the path picks the record
-        date = m and dates.get((m.group(4).upper(), m.group(5), year))
-        if rid and not date:
+        rid = m and record(bills, m.group(2).upper(), int(m.group(3)), year)  # the year in the path picks the record
+        reported = m and dates.get((m.group(4).upper(), m.group(5), year))
+        if rid and not reported:
             print(f"warning: no date for {url} on the measure page; skipped", file=sys.stderr)
-        data = download(fetch, url) if rid and date else None
+        data = download(fetch, url) if rid and reported else None
         if not data:
             continue
         sentences = parse_report(data)
         read, seen = read + 1, seen + len(sentences)
+        h = heard(hearings, m.group(2).upper(), int(m.group(3)), *reported)
+        if h:
+            covered.add(h)
+        elif any(names for _, names in sentences):
+            raise SourceError(f"no hearing found for {url}, so its testimony cannot be dated")
         for position, names in sentences:
-            rows += [(rid, {"organization": n, "position": position, "date": date, "lobbyist": None,
+            rows += [(rid, {"organization": REPORT_NAMES.get((url.rsplit("/", 1)[-1], n), n), "position": position, "date": h[2], "lobbyist": None,
                             "source_url": url}) for n in names]
     if read and not seen:
         raise SourceError("no testimony lists found in any committee report; the wording may have changed")
-    return sorted(rows, key=lambda r: r[1]["date"])
+    return rows, covered
 
 
-def build(bills: dict[tuple[str, int, int], str | None], fetch: Fetcher) -> dict[str, list[dict]]:
+def build(bills: dict[tuple[str, int, int], str | None], fetch: Fetcher, letters: Path = LETTERS) -> dict[str, list[dict]]:
     pdfs: dict[str, str] = {}  # lowercased URL -> URL; 2025 and 2026 pages link the same 2025 files
     reports: dict[str, str] = {}
-    dates: dict[tuple[str, str, int], str] = {}
+    dates: dict[tuple[str, str, int], tuple[str, frozenset]] = {}
     for kind, number, year in sorted(bills):
         url = MEASURE.format(kind=kind, number=number, year=year)
         r = fetch.get(url)
@@ -291,16 +408,17 @@ def build(bills: dict[tuple[str, int, int], str | None], fetch: Fetcher) -> dict
         testimony, reps, ds = read_measure(r.text)
         pdfs.update({u.lower(): u for u in testimony})
         reports.update({u.lower(): u for u in reps})
-        dates.update({k: min(v, dates.get(k, v)) for k, v in ds.items()})
-    latest: dict[tuple[str, str], dict] = {}
-    for rid, row in cover_rows(list(pdfs.values()), bills, fetch) + report_rows(list(reports.values()), dates, bills, fetch):
-        key = (rid, same(row["organization"]))
-        if key not in latest or row["date"] >= latest[key]["date"]:
-            latest[key] = row
-    by_bill: dict[str, list[dict]] = {}
-    for (rid, _), row in sorted(latest.items(), key=lambda x: (x[0][0], x[1]["organization"].casefold())):
-        by_bill.setdefault(rid, []).append(row)
-    return by_bill
+        dates.update({k: min(v, dates.get(k, v), key=lambda x: x[0]) for k, v in ds.items()})
+    hearings = {h: u for u in pdfs.values() if (h := hearing(u)) and record(bills, h[0], h[1], int(h[2][:4]))}
+    listed, covered = report_rows(list(reports.values()), dates, set(hearings), bills, fetch)
+    by_hand = letter_rows(letters, bills)
+    known = {x["source_url"].split("#")[0].lower() for _, x in by_hand}
+    for h, u in hearings.items():
+        if h not in covered and u.lower() not in known and h[2] < datetime.now(timezone.utc).date().isoformat():
+            print(f"note: no committee report yet for the hearing in {u}; if none comes, its letters need reading "
+                  f"into {letters.name}", file=sys.stderr)
+    # Of two rows from one hearing the letter read by hand wins over the committee report's, and that over the form's.
+    return merge(cover_rows(list(pdfs.values()), bills, fetch) + listed + by_hand)
 
 
 def write(out: Path, by_bill: dict) -> None:

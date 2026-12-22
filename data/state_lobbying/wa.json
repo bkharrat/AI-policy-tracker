@@ -2,11 +2,11 @@
  "state": "WA",
  "source": "Washington State Legislature bill reports",
  "source_url": "https://lawfilesext.leg.wa.gov/biennium/",
- "retrieved_at": "2026-12-21T19:46:33Z",
+ "retrieved_at": "2026-12-22T01:29:43Z",
  "kinds": [
   "positions"
  ],
- "note": "Testimony in support, in opposition or other at committee hearings, as summarized in staff bill reports.",
+ "note": "Testimony at committee hearings, as listed in House and Senate staff bill reports: in support, opposed or other. Dates are hearing dates.",
  "by_bill": {
   "wa-2025-hb-1168": [
    {
@@ -24,14 +24,7 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1168%20HBR%20TEDV%2025.htm"
    },
    {
-    "organization": "Lake Washington High School",
-    "position": "support",
-    "date": "2025-01-17",
-    "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1168%20HBR%20TEDV%2025.htm"
-   },
-   {
-    "organization": "TECHNET",
+    "organization": "TechNet",
     "position": "oppose",
     "date": "2025-01-17",
     "lobbyist": null,
@@ -63,9 +56,9 @@
    {
     "organization": "Association of Washington Business",
     "position": "oppose",
-    "date": "2025-01-17",
+    "date": "2026-02-20",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1170-S2.E%20HBR%20SA%2026.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1170-S2.E%20SBR%20WM%20TA%2026.htm"
    },
    {
     "organization": "Chamber of Progress",
@@ -77,30 +70,23 @@
    {
     "organization": "Foundation for Individual Rights and Expression",
     "position": "oppose",
-    "date": "2025-01-17",
+    "date": "2026-02-20",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1170-S2.E%20HBR%20SA%2026.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1170-S2.E%20SBR%20WM%20TA%2026.htm"
    },
    {
     "organization": "TechNet",
-    "position": "neutral",
-    "date": "2025-01-17",
+    "position": "support",
+    "date": "2026-02-27",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1170-S2.E%20HBR%20SA%2026.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1170-S2.E%20SBR%20WM%20TA%2026.htm"
    },
    {
     "organization": "Transparency Coalition.ai",
     "position": "support",
-    "date": "2025-01-17",
+    "date": "2026-02-20",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1170-S2.E%20HBR%20SA%2026.htm"
-   },
-   {
-    "organization": "WA TECHNOLOGY INDUSTRY ASSN",
-    "position": "oppose",
-    "date": "2025-01-17",
-    "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1170-S2.E%20HBR%20SA%2026.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1170-S2.E%20SBR%20WM%20TA%2026.htm"
    },
    {
     "organization": "Washington Retail Association",
@@ -112,21 +98,35 @@
    {
     "organization": "Washington State Attorney General's Office",
     "position": "neutral",
-    "date": "2025-01-17",
+    "date": "2026-02-27",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1170-S2.E%20HBR%20SA%2026.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1170-S2.E%20SBR%20WM%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington State Labor Council, AFL-CIO",
+    "position": "support",
+    "date": "2026-02-20",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1170-S2.E%20SBR%20WM%20TA%2026.htm"
    },
    {
     "organization": "Washington Technology Industry Association",
-    "position": "oppose",
-    "date": "2025-01-17",
+    "position": "support",
+    "date": "2026-02-27",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1170%20HBR%20TEDV%2025.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1170-S2.E%20SBR%20WM%20TA%2026.htm"
+   },
+   {
+    "organization": "WaTech",
+    "position": "neutral",
+    "date": "2026-02-27",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1170-S2.E%20SBR%20WM%20TA%2026.htm"
    }
   ],
   "wa-2025-hb-1205": [
    {
-    "organization": "AWB",
+    "organization": "Association of Washington Business",
     "position": "support",
     "date": "2025-02-04",
     "lobbyist": null,
@@ -151,13 +151,6 @@
    {
     "organization": "Association of Washington Health Care Plans",
     "position": "oppose",
-    "date": "2025-02-05",
-    "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1566%20HBR%20HCW%2025.htm"
-   },
-   {
-    "organization": "DO",
-    "position": "support",
     "date": "2025-02-05",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1566%20HBR%20HCW%2025.htm"
@@ -198,14 +191,14 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1566%20HBR%20HCW%2025.htm"
    },
    {
-    "organization": "WA State Medical Association",
+    "organization": "Washington State Hospital Association",
     "position": "support",
     "date": "2025-02-05",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1566%20HBR%20HCW%2025.htm"
    },
    {
-    "organization": "Washington State Hospital Association",
+    "organization": "Washington State Medical Association",
     "position": "support",
     "date": "2025-02-05",
     "lobbyist": null,
@@ -214,18 +207,53 @@
   ],
   "wa-2025-hb-1622": [
    {
-    "organization": "(WACOPS) Washington Council of Police and Sheriffs",
-    "position": "support",
-    "date": "2025-02-05",
+    "organization": "Association of Washington Business",
+    "position": "oppose",
+    "date": "2025-03-31",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1622-S.E%20HBR%20APH%2025.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
    },
    {
     "organization": "Association of Washington Cities",
     "position": "oppose",
-    "date": "2025-02-05",
+    "date": "2025-04-05",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1622-S.E%20HBR%20APH%2025.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "City of Port Orchard",
+    "position": "oppose",
+    "date": "2025-03-31",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "City of SeaTac",
+    "position": "support",
+    "date": "2025-04-05",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "IBEW 77",
+    "position": "support",
+    "date": "2025-03-28",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "Office of Financial Management",
+    "position": "neutral",
+    "date": "2025-04-05",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "SAG AFTRA",
+    "position": "support",
+    "date": "2025-03-31",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
    },
    {
     "organization": "Teamsters 117",
@@ -235,39 +263,60 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1622-S.E%20HBR%20APH%2025.htm"
    },
    {
-    "organization": "Washington Federation of State Employees",
+    "organization": "WA PUD Association",
+    "position": "oppose",
+    "date": "2025-04-05",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington Council of Police and Sheriffs",
     "position": "support",
     "date": "2025-02-05",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1622-S.E%20HBR%20APH%2025.htm"
+   },
+   {
+    "organization": "Washington Federation of State Employees",
+    "position": "support",
+    "date": "2025-04-05",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
    },
    {
     "organization": "Washington Public Employees Association",
     "position": "support",
-    "date": "2025-02-05",
+    "date": "2025-04-05",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1622-S.E%20HBR%20APH%2025.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
    },
    {
     "organization": "Washington Public Ports Association",
-    "position": "neutral",
-    "date": "2025-02-05",
+    "position": "oppose",
+    "date": "2025-03-31",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1622-S.E%20HBR%20APH%2025.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
    },
    {
     "organization": "Washington State Association of Counties",
     "position": "oppose",
-    "date": "2025-02-05",
+    "date": "2025-03-31",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1622-S.E%20HBR%20APH%2025.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
    },
    {
-    "organization": "Washington State Labor Council",
+    "organization": "Washington State Labor Council, AFL-CIO",
     "position": "support",
-    "date": "2025-02-05",
+    "date": "2025-04-05",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1622-S.E%20HBR%20APH%2025.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "WaTech",
+    "position": "neutral",
+    "date": "2025-03-31",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1622-S.E%20SBR%20WM%20TA%2025.htm"
    }
   ],
   "wa-2025-hb-1671": [
@@ -279,7 +328,7 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1671%20HBR%20TEDV%2025.htm"
    },
    {
-    "organization": "Allied Daily Newspapers and WSABroadcasters",
+    "organization": "Allied Daily Newspapers",
     "position": "neutral",
     "date": "2025-02-04",
     "lobbyist": null,
@@ -328,13 +377,6 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1671%20HBR%20TEDV%2025.htm"
    },
    {
-    "organization": "Lake Washington High School, Capitol Classroom",
-    "position": "support",
-    "date": "2025-02-04",
-    "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1671%20HBR%20TEDV%2025.htm"
-   },
-   {
     "organization": "State Privacy and Security Coalition",
     "position": "oppose",
     "date": "2025-02-04",
@@ -342,7 +384,7 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1671%20HBR%20TEDV%2025.htm"
    },
    {
-    "organization": "TECHNET",
+    "organization": "TechNet",
     "position": "oppose",
     "date": "2025-02-04",
     "lobbyist": null,
@@ -391,7 +433,14 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1671%20HBR%20TEDV%2025.htm"
    },
    {
-    "organization": "WTIA",
+    "organization": "Washington State Association of Broadcasters",
+    "position": "neutral",
+    "date": "2025-02-04",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1671%20HBR%20TEDV%2025.htm"
+   },
+   {
+    "organization": "Washington Technology Industry Association",
     "position": "oppose",
     "date": "2025-02-04",
     "lobbyist": null,
@@ -400,7 +449,7 @@
   ],
   "wa-2025-hb-1672": [
    {
-    "organization": "AWB",
+    "organization": "Association of Washington Business",
     "position": "oppose",
     "date": "2025-02-11",
     "lobbyist": null,
@@ -428,7 +477,7 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1672%20HBR%20LAWS%2025.htm"
    },
    {
-    "organization": "WA Assoc Sheriffs and Police Chiefs",
+    "organization": "Washington Association of Sheriffs and Police Chiefs",
     "position": "oppose",
     "date": "2025-02-11",
     "lobbyist": null,
@@ -442,6 +491,43 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1672%20HBR%20LAWS%2025.htm"
    }
   ],
+  "wa-2025-hb-1833": [
+   {
+    "organization": "Association of Washington Business",
+    "position": "support",
+    "date": "2025-02-25",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1833-S%20HBR%20APH%2025.htm"
+   },
+   {
+    "organization": "The Abundance Institute",
+    "position": "support",
+    "date": "2026-01-26",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1833-S2%20HBR%20APH%2026.htm"
+   },
+   {
+    "organization": "Washington Retail Association",
+    "position": "support",
+    "date": "2026-01-26",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/1833-S2%20HBR%20APH%2026.htm"
+   },
+   {
+    "organization": "Washington State Attorney General's Office",
+    "position": "neutral",
+    "date": "2026-02-27",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1833-S2%20SBR%20WM%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington Technology Industry Association",
+    "position": "support",
+    "date": "2026-02-27",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/1833-S2%20SBR%20WM%20TA%2026.htm"
+   }
+  ],
   "wa-2025-hb-2144": [
    {
     "organization": "Associated General Contractors (AGC)",
@@ -451,15 +537,15 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2144%20HBR%20LAWS%2026.htm"
    },
    {
-    "organization": "Association of Washington Cities",
-    "position": "neutral",
+    "organization": "Association of Washington Business",
+    "position": "oppose",
     "date": "2026-01-14",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2144%20HBR%20LAWS%2026.htm"
    },
    {
-    "organization": "AWB",
-    "position": "oppose",
+    "organization": "Association of Washington Cities",
+    "position": "neutral",
     "date": "2026-01-14",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2144%20HBR%20LAWS%2026.htm"
@@ -479,21 +565,21 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2144%20HBR%20LAWS%2026.htm"
    },
    {
-    "organization": "WA Assoc Sheriffs and Police Chiefs",
+    "organization": "Washington Association of Sheriffs and Police Chiefs",
     "position": "neutral",
     "date": "2026-01-14",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2144%20HBR%20LAWS%2026.htm"
    },
    {
-    "organization": "WA Retail Association",
+    "organization": "Washington Retail Association",
     "position": "oppose",
     "date": "2026-01-14",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2144%20HBR%20LAWS%2026.htm"
    },
    {
-    "organization": "washington state labor council, afl-cio",
+    "organization": "Washington State Labor Council, AFL-CIO",
     "position": "support",
     "date": "2026-01-14",
     "lobbyist": null,
@@ -509,15 +595,15 @@
   ],
   "wa-2025-hb-2157": [
    {
-    "organization": "Association of WA Healthcare Plans (AWHP)",
-    "position": "neutral",
+    "organization": "Association of Washington Business",
+    "position": "oppose",
     "date": "2026-01-14",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2157%20HBR%20TEDV%2026.htm"
    },
    {
-    "organization": "Association of Washington Business",
-    "position": "oppose",
+    "organization": "Association of Washington Health Care Plans",
+    "position": "neutral",
     "date": "2026-01-14",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2157%20HBR%20TEDV%2026.htm"
@@ -558,14 +644,7 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2157%20HBR%20TEDV%2026.htm"
    },
    {
-    "organization": "TECHNOLOGY NETWORK",
-    "position": "oppose",
-    "date": "2026-01-14",
-    "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2157%20HBR%20TEDV%2026.htm"
-   },
-   {
-    "organization": "WA TECHNOLOGY INDUSTRY ASSN",
+    "organization": "TechNet",
     "position": "oppose",
     "date": "2026-01-14",
     "lobbyist": null,
@@ -579,7 +658,7 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2157%20HBR%20TEDV%2026.htm"
    },
    {
-    "organization": "West",
+    "organization": "Washington Technology Industry Association",
     "position": "oppose",
     "date": "2026-01-14",
     "lobbyist": null,
@@ -637,13 +716,6 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2225-S.E%20HBR%20SA%2026.htm"
    },
    {
-    "organization": "Parents Rise",
-    "position": "support",
-    "date": "2026-01-14",
-    "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2225-S.E%20HBR%20SA%2026.htm"
-   },
-   {
     "organization": "Parents Rise!",
     "position": "support",
     "date": "2026-01-14",
@@ -686,13 +758,6 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2225-S.E%20HBR%20SA%2026.htm"
    },
    {
-    "organization": "WA TECHNOLOGY INDUSTRY ASSN",
-    "position": "oppose",
-    "date": "2026-01-14",
-    "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2225-S.E%20HBR%20SA%2026.htm"
-   },
-   {
     "organization": "Washington against sexual exploitation (WASE Forward)",
     "position": "support",
     "date": "2026-01-14",
@@ -723,6 +788,13 @@
    {
     "organization": "Washington State PTA",
     "position": "support",
+    "date": "2026-01-14",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2225-S.E%20HBR%20SA%2026.htm"
+   },
+   {
+    "organization": "Washington Technology Industry Association",
+    "position": "oppose",
     "date": "2026-01-14",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2225-S.E%20HBR%20SA%2026.htm"
@@ -837,11 +909,85 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2503%20HBR%20TEDV%2026.htm"
    },
    {
-    "organization": "Transparency Coalition",
+    "organization": "Transparency Coalition.ai",
     "position": "support",
     "date": "2026-01-21",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/2503%20HBR%20TEDV%2026.htm"
+   }
+  ],
+  "wa-2025-hb-2606": [
+   {
+    "organization": "WaTech",
+    "position": "support",
+    "date": "2026-02-18",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/2606%20SBR%20ENET%20TA%2026.htm"
+   }
+  ],
+  "wa-2025-sb-5094": [
+   {
+    "organization": "Association of Washington Business",
+    "position": "support",
+    "date": "2025-01-16",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5094%20SBR%20LAW%20TA%2025.htm"
+   },
+   {
+    "organization": "Coalition for Rights & Safety",
+    "position": "neutral",
+    "date": "2025-01-16",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5094%20SBR%20LAW%20TA%2025.htm"
+   },
+   {
+    "organization": "TechNet",
+    "position": "neutral",
+    "date": "2025-01-16",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5094%20SBR%20LAW%20TA%2025.htm"
+   },
+   {
+    "organization": "WA Voices",
+    "position": "oppose",
+    "date": "2025-01-16",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5094%20SBR%20LAW%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington Association of Criminal Defense Lawyers",
+    "position": "oppose",
+    "date": "2025-01-16",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5094%20SBR%20LAW%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington Association of Sheriffs and Police Chiefs",
+    "position": "support",
+    "date": "2025-01-16",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5094%20SBR%20LAW%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington Defender Association",
+    "position": "oppose",
+    "date": "2025-01-16",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5094%20SBR%20LAW%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington State Sentencing Guidelines Commission",
+    "position": "oppose",
+    "date": "2025-01-16",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5094%20SBR%20LAW%20TA%2025.htm"
+   },
+   {
+    "organization": "WBBA (WA Build Black Alliance)",
+    "position": "support",
+    "date": "2025-01-16",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5094%20SBR%20LAW%20TA%2025.htm"
    }
   ],
   "wa-2025-sb-5105": [
@@ -850,19 +996,30 @@
     "position": "neutral",
     "date": "2025-03-17",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E%20HBR%20CS%2025.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E%20HBR%20CS%2025.htm",
+    "earlier": {
+     "position": "support",
+     "until": "2025-01-16"
+    }
    },
    {
-    "organization": "Attorney General Office",
+    "organization": "City of Mercer Island",
     "position": "support",
-    "date": "2025-03-17",
+    "date": "2025-01-16",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E2%20HBR%20CS%2026.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5105-S.E2%20SBR%20APS%2026.htm"
+   },
+   {
+    "organization": "Coalition for Rights & Safety",
+    "position": "oppose",
+    "date": "2025-01-16",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5105-S.E2%20SBR%20APS%2026.htm"
    },
    {
     "organization": "King County Prosecutor's Office",
     "position": "support",
-    "date": "2025-03-17",
+    "date": "2026-02-19",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E2%20HBR%20CS%2026.htm"
    },
@@ -874,25 +1031,11 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E%20HBR%20CS%2025.htm"
    },
    {
-    "organization": "WA Assoc Sheriffs and Police Chiefs",
-    "position": "support",
-    "date": "2025-03-17",
+    "organization": "TechNet",
+    "position": "neutral",
+    "date": "2025-01-16",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E2%20HBR%20CS%2026.htm"
-   },
-   {
-    "organization": "WA Association of Prosecuting Attorneys",
-    "position": "support",
-    "date": "2025-03-17",
-    "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E2%20HBR%20CS%2026.htm"
-   },
-   {
-    "organization": "WA State Sentencing Guidelines Commission",
-    "position": "oppose",
-    "date": "2025-03-17",
-    "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E2%20HBR%20CS%2026.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5105-S.E2%20SBR%20APS%2026.htm"
    },
    {
     "organization": "WA Voices",
@@ -902,9 +1045,51 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E%20HBR%20CS%2025.htm"
    },
    {
-    "organization": "Washington Defender Association and Washington Association of Criminal Defense Lawyers",
+    "organization": "Washington against sexual exploitation (WASE Forward)",
+    "position": "support",
+    "date": "2025-01-16",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5105-S.E2%20SBR%20APS%2026.htm"
+   },
+   {
+    "organization": "Washington Association of Criminal Defense Lawyers",
     "position": "oppose",
-    "date": "2025-03-17",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E2%20HBR%20CS%2026.htm"
+   },
+   {
+    "organization": "Washington Association of Prosecuting Attorneys",
+    "position": "support",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E2%20HBR%20CS%2026.htm"
+   },
+   {
+    "organization": "Washington Association of Sheriffs and Police Chiefs",
+    "position": "support",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E2%20HBR%20CS%2026.htm"
+   },
+   {
+    "organization": "Washington Defender Association",
+    "position": "oppose",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E2%20HBR%20CS%2026.htm"
+   },
+   {
+    "organization": "Washington State Attorney General's Office",
+    "position": "support",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E2%20HBR%20CS%2026.htm"
+   },
+   {
+    "organization": "Washington State Sentencing Guidelines Commission",
+    "position": "oppose",
+    "date": "2026-02-19",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E2%20HBR%20CS%2026.htm"
    },
@@ -914,22 +1099,56 @@
     "date": "2025-03-17",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E%20HBR%20CS%2025.htm"
+   }
+  ],
+  "wa-2025-sb-5227": [
+   {
+    "organization": "Washington Association of Criminal Defense Lawyers",
+    "position": "neutral",
+    "date": "2025-01-27",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5227%20SBR%20LAW%20TA%2025.htm"
    },
    {
-    "organization": "WDA and WACDL",
-    "position": "oppose",
-    "date": "2025-03-17",
+    "organization": "Washington Association of Prosecuting Attorneys",
+    "position": "support",
+    "date": "2025-01-27",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5105-S.E2%20HBR%20CS%2026.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5227%20SBR%20LAW%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington Defender Association",
+    "position": "neutral",
+    "date": "2025-01-27",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5227%20SBR%20LAW%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington State Sentencing Guidelines Commission",
+    "position": "neutral",
+    "date": "2025-01-27",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5227%20SBR%20LAW%20TA%2025.htm"
    }
   ],
   "wa-2025-sb-5395": [
    {
-    "organization": "Assoc of WA Healthcare Plans",
+    "organization": "Association of Washington Health Care Plans",
     "position": "neutral",
     "date": "2026-02-18",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5395-S2.E%20HBR%20HCW%2026.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5395-S2.E%20HBR%20HCW%2026.htm",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-02-07"
+    }
+   },
+   {
+    "organization": "Coordinated Care",
+    "position": "oppose",
+    "date": "2025-02-07",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5395-S2.E%20SBR%20HA%2026.htm"
    },
    {
     "organization": "EvergreenHealth",
@@ -937,6 +1156,27 @@
     "date": "2026-02-18",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5395-S2.E%20HBR%20HCW%2026.htm"
+   },
+   {
+    "organization": "Kaiser Permanente",
+    "position": "oppose",
+    "date": "2025-02-07",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5395-S2.E%20SBR%20HA%2026.htm"
+   },
+   {
+    "organization": "King County Medical Society",
+    "position": "oppose",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5395-S2.E%20SBR%20HA%2026.htm"
+   },
+   {
+    "organization": "MultiCare Health System",
+    "position": "support",
+    "date": "2025-02-07",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5395-S2.E%20SBR%20HA%2026.htm"
    },
    {
     "organization": "Northwest Health Law Advocates",
@@ -950,21 +1190,120 @@
     "position": "neutral",
     "date": "2026-02-18",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5395-S2.E%20HBR%20HCW%2026.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5395-S2.E%20HBR%20HCW%2026.htm",
+    "earlier": {
+     "position": "oppose",
+     "until": "2025-02-07"
+    }
+   },
+   {
+    "organization": "Proliance Surgeons",
+    "position": "support",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5395-S2.E%20SBR%20HA%2026.htm"
    },
    {
     "organization": "Washington State Hospital Association",
     "position": "support",
-    "date": "2026-02-18",
+    "date": "2026-02-27",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5395-S2.E%20HBR%20HCW%2026.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5395-S2.E%20HBR%20APP%2026.htm"
    },
    {
     "organization": "Washington State Medical Association",
     "position": "support",
-    "date": "2026-02-18",
+    "date": "2026-02-27",
     "lobbyist": null,
-    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5395-S2.E%20HBR%20HCW%2026.htm"
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5395-S2.E%20HBR%20APP%2026.htm"
+   }
+  ],
+  "wa-2025-sb-5422": [
+   {
+    "organization": "Association of Washington Cities",
+    "position": "oppose",
+    "date": "2025-02-25",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5422%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "SEIU 925",
+    "position": "support",
+    "date": "2025-02-17",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5422%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "Teamsters 117",
+    "position": "support",
+    "date": "2025-02-17",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5422%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington Council of Police and Sheriffs",
+    "position": "support",
+    "date": "2025-02-17",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5422%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington Federation of State Employees",
+    "position": "support",
+    "date": "2025-02-25",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5422%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington Public Employees Association",
+    "position": "support",
+    "date": "2025-02-17",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5422%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington Public Ports Association",
+    "position": "neutral",
+    "date": "2025-02-17",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5422%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington State Association of Counties",
+    "position": "oppose",
+    "date": "2025-02-25",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5422%20SBR%20WM%20TA%2025.htm"
+   },
+   {
+    "organization": "Washington State Labor Council, AFL-CIO",
+    "position": "support",
+    "date": "2025-02-17",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5422%20SBR%20WM%20TA%2025.htm"
+   }
+  ],
+  "wa-2025-sb-5886": [
+   {
+    "organization": "Associated Students of the University of Washington",
+    "position": "support",
+    "date": "2026-02-20",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5886-S%20HBR%20CRJ%2026.htm"
+   },
+   {
+    "organization": "Associated Students of Washington State University",
+    "position": "support",
+    "date": "2026-02-20",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5886-S%20HBR%20CRJ%2026.htm"
+   },
+   {
+    "organization": "Transparency Coalition.ai",
+    "position": "support",
+    "date": "2026-02-20",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5886-S%20HBR%20CRJ%2026.htm"
    }
   ],
   "wa-2025-sb-5956": [
@@ -981,9 +1320,30 @@
     "date": "2026-02-18",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5956-S%20HBR%20ED%2026.htm"
+   },
+   {
+    "organization": "The Nexus of Privacy",
+    "position": "support",
+    "date": "2026-01-14",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5956-S%20SBR%20APS%2026.htm"
    }
   ],
   "wa-2025-sb-5984": [
+   {
+    "organization": "Conservative Ladies of America",
+    "position": "oppose",
+    "date": "2026-01-20",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5984-S.E%20SBR%20APS%2026.htm"
+   },
+   {
+    "organization": "Foundation for Individual Rights and Expression",
+    "position": "oppose",
+    "date": "2026-01-20",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5984-S.E%20SBR%20APS%2026.htm"
+   },
    {
     "organization": "Governor's Office",
     "position": "support",
@@ -999,11 +1359,32 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5984-S.E%20HBR%20TEDV%2026.htm"
    },
    {
+    "organization": "Social Media Victims Law Center",
+    "position": "support",
+    "date": "2026-01-20",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5984-S.E%20SBR%20APS%2026.htm"
+   },
+   {
     "organization": "TechNet",
     "position": "neutral",
     "date": "2026-02-20",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5984-S.E%20HBR%20TEDV%2026.htm"
+   },
+   {
+    "organization": "The Abundance Institute",
+    "position": "oppose",
+    "date": "2026-01-20",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5984-S.E%20SBR%20APS%2026.htm"
+   },
+   {
+    "organization": "The Carson J. Bride Effect",
+    "position": "support",
+    "date": "2026-01-20",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5984-S.E%20SBR%20APS%2026.htm"
    },
    {
     "organization": "The Nexus of Privacy",
@@ -1027,6 +1408,13 @@
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5984-S.E%20HBR%20TEDV%2026.htm"
    },
    {
+    "organization": "Washington Retail Association",
+    "position": "neutral",
+    "date": "2026-01-20",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5984-S.E%20SBR%20APS%2026.htm"
+   },
+   {
     "organization": "Washington State Attorney General's Office",
     "position": "support",
     "date": "2026-02-20",
@@ -1039,6 +1427,264 @@
     "date": "2026-02-20",
     "lobbyist": null,
     "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/House/5984-S.E%20HBR%20TEDV%2026.htm"
+   },
+   {
+    "organization": "Washington Technology Industry Association",
+    "position": "oppose",
+    "date": "2026-01-20",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5984-S.E%20SBR%20APS%2026.htm"
+   },
+   {
+    "organization": "WaTech",
+    "position": "support",
+    "date": "2026-01-20",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/5984-S.E%20SBR%20APS%2026.htm"
+   }
+  ],
+  "wa-2025-sb-6284": [
+   {
+    "organization": "Chamber of Progress",
+    "position": "oppose",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6284%20SBR%20WM%20TA%2026.htm"
+   },
+   {
+    "organization": "GSBA, Washington's LGBTQ+ Chamber of Commerce",
+    "position": "support",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6284%20SBR%20WM%20TA%2026.htm"
+   },
+   {
+    "organization": "Microsoft",
+    "position": "neutral",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6284%20SBR%20WM%20TA%2026.htm"
+   },
+   {
+    "organization": "National Association of Mutual Insurance Companies (NAMIC)",
+    "position": "neutral",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6284%20SBR%20WM%20TA%2026.htm"
+   },
+   {
+    "organization": "TechNet",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6284%20SBR%20WM%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington Bankers Association",
+    "position": "neutral",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6284%20SBR%20WM%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington State Hospital Association",
+    "position": "neutral",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6284%20SBR%20WM%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington Technology Industry Association",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6284%20SBR%20WM%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington's Credit Unions - GoWest",
+    "position": "neutral",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6284%20SBR%20WM%20TA%2026.htm"
+   }
+  ],
+  "wa-2025-sb-6312": [
+   {
+    "organization": "Chamber of Progress",
+    "position": "oppose",
+    "date": "2026-01-28",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6312%20SBR%20BTE%20TA%2026.htm"
+   },
+   {
+    "organization": "Northwest Grocery Retail Association",
+    "position": "oppose",
+    "date": "2026-01-28",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6312%20SBR%20BTE%20TA%2026.htm"
+   },
+   {
+    "organization": "The Nexus of Privacy",
+    "position": "support",
+    "date": "2026-01-28",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6312%20SBR%20BTE%20TA%2026.htm"
+   },
+   {
+    "organization": "UFCW 3000",
+    "position": "support",
+    "date": "2026-01-28",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6312%20SBR%20BTE%20TA%2026.htm"
+   },
+   {
+    "organization": "VusionGroup Inc",
+    "position": "oppose",
+    "date": "2026-01-28",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6312%20SBR%20BTE%20TA%2026.htm"
+   },
+   {
+    "organization": "WA People's Privacy",
+    "position": "support",
+    "date": "2026-01-28",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6312%20SBR%20BTE%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington Food Industry Association",
+    "position": "oppose",
+    "date": "2026-01-28",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6312%20SBR%20BTE%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington Retail Association",
+    "position": "oppose",
+    "date": "2026-01-28",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6312%20SBR%20BTE%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington State Labor Council, AFL-CIO",
+    "position": "support",
+    "date": "2026-01-28",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6312%20SBR%20BTE%20TA%2026.htm"
+   }
+  ],
+  "wa-2025-sb-6352": [
+   {
+    "organization": "Aircraft Owners and Pilots Association (AOPA)",
+    "position": "neutral",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "Alaska Airlines",
+    "position": "neutral",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "Association of Washington Cities",
+    "position": "neutral",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "ATU 587",
+    "position": "support",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "City of Kenmore",
+    "position": "neutral",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "City of Tacoma",
+    "position": "neutral",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "Delta Air Lines",
+    "position": "support",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "Fife RV",
+    "position": "neutral",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "Pacific Northwest Business Aviation Association (PNBAA)",
+    "position": "support",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "Port of Seattle",
+    "position": "support",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "Puget Sound Regional Council",
+    "position": "support",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "Turo",
+    "position": "neutral",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington Bikes",
+    "position": "support",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington Federation of State Employees",
+    "position": "support",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington State Auto Dealers Association",
+    "position": "neutral",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
+   },
+   {
+    "organization": "Washington State Transit Association",
+    "position": "support",
+    "date": "2026-02-19",
+    "lobbyist": null,
+    "source_url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bill%20Reports/Senate/6352%20SBR%20TRAN%20TA%2026.htm"
    }
   ]
  }

@@ -1,0 +1,2511 @@
+{
+ "about": "Who a Maryland witness spoke for, where the sign-up page does not say or names a lobbying firm, a job title or a person. Read by tracker/lobbying_md.py. Each entry was checked against the testimony file at its url; quote is copied from that file. A blank box is \"\". An empty organizations list drops the sign-up, and why says the reason. regulars are witnesses who speak for one organization every time, for sign-ups they filed no letter with.",
+ "regulars": [
+  {
+   "witness": "durkin, margaret",
+   "session": "2025RS",
+   "organization": "TechNet",
+   "why": "Leaves the box blank every time; all 18 of her letters this session are TechNet's.",
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1iVT_a6SgnHWSP8H6jiLDQy01XN6TF7ux.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share concerns on HB 1089, a new tax to be imposed"
+  },
+  {
+   "witness": "durkin, margaret",
+   "session": "2026RS",
+   "organization": "TechNet",
+   "why": "Leaves the box blank every time; all 22 of her letters this session are TechNet's.",
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/16maoo03yvNsIgmtJhs0ruQDcfEU4-3ZN.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 952."
+  }
+ ],
+ "signups": [
+  {
+   "bill": "md-2025-hb-1089",
+   "witness": "Abrams, Hanna",
+   "date": "2025-02-25",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1TzRFyYxLCCBbRxd7cjlFcx1jEEIHIXwo.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2025-hb-1089",
+   "witness": "De Campos, Eric",
+   "date": "2025-02-25",
+   "box": "",
+   "organizations": [
+    "National Insurance Crime Bureau (NICB)"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/14BZeYtALb3BzQmRhyYi0deEGS-jw8Mo3.pdf",
+   "quote": "The National Insurance Crime Bureau (NICB) is a national,"
+  },
+  {
+   "bill": "md-2025-hb-1089",
+   "witness": "durkin, margaret",
+   "date": "2025-02-25",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1iVT_a6SgnHWSP8H6jiLDQy01XN6TF7ux.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share concerns on HB 1089, a new tax to be imposed"
+  },
+  {
+   "bill": "md-2025-hb-1089",
+   "witness": "McDonough, Caitlin",
+   "date": "2025-02-25",
+   "box": "HJM",
+   "organizations": [
+    "Coalition for Sensible Public Records Access"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1U1IWVM_-1VljM_MVGcglJOFrxU3iGN6L.pdf",
+   "quote": "The Coalition for Sensible Public Records Access (CSPRA) is"
+  },
+  {
+   "bill": "md-2025-hb-1089",
+   "witness": "Vetter, Drew",
+   "date": "2025-02-25",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1iUJvUvt_JJ0Kt7hxXloNBnncinJOO0m4.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2025-hb-1089",
+   "witness": "Wiggins, Grason",
+   "date": "2025-02-25",
+   "box": "",
+   "organizations": [
+    "Maryland Chamber of Commerce"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1JSJ9HnaCUrUnOdYGc5Z7tvVBZl-Jwd2o.pdf",
+   "quote": "Founded in 1968, the Maryland Chamber of Commerce is"
+  },
+  {
+   "bill": "md-2025-hb-1314",
+   "witness": "(MD), State of Maryland",
+   "date": "2025-03-06",
+   "box": "",
+   "organizations": [
+    "Maryland Board of Social Work Examiners"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/hgo/1Dydl6DB-6BWj5lq5Re8W-rgTrhz3lyUw.pdf",
+   "quote": "Maryland Board of Social Work Examiners 4201 Patterson Ave"
+  },
+  {
+   "bill": "md-2025-hb-1314",
+   "witness": "State of, Maryland",
+   "date": "2025-03-06",
+   "box": "",
+   "organizations": [
+    "Maryland Board of Physical Therapy Examiners"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/hgo/1ObWHZcL8mvk2UJX4BqvzXQZ3Zl8FcI0Y.pdf",
+   "quote": "The Maryland Board of Physical Therapy Examiners (the “Board”)"
+  },
+  {
+   "bill": "md-2025-hb-1314",
+   "witness": "Kauffman, Danna",
+   "date": "2025-03-26",
+   "box": "",
+   "organizations": [],
+   "why": "No testimony on the page. She lobbies for several medical and senior care groups, so whom she spoke for is not known."
+  },
+  {
+   "bill": "md-2025-hb-1331",
+   "witness": "Abrams, Hanna",
+   "date": "2025-03-04",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/17QSlZ3g-wxMAw3s7j5b8BnurklkVKNZy.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2025-hb-1331",
+   "witness": "durkin, margaret",
+   "date": "2025-03-04",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1-1DYpKt6TPsxC7Ul548m3Ww5nTxYyqBP.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share our concerns on HB 1331."
+  },
+  {
+   "bill": "md-2025-hb-1331",
+   "witness": "RASMUSSEN, DENNIS",
+   "date": "2025-03-04",
+   "box": "The Rasmussen Group LLC",
+   "organizations": [
+    "Maryland Mortgage Bankers & Brokers Association, Inc."
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1Lwan0EUaJLLOP6wYJbTfk-vWszcQ_7Tq.pdf",
+   "quote": "Testimony offered on behalf of: MARYLAND MORTGAGE BANKERS &"
+  },
+  {
+   "bill": "md-2025-hb-1331",
+   "witness": "Vetter, Drew",
+   "date": "2025-03-04",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/12OHxRsMKX1tqHsgNNVxXWHu_r7oF4ONS.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2025-hb-1331",
+   "witness": "Wiggins, Grason",
+   "date": "2025-03-04",
+   "box": "",
+   "organizations": [
+    "Maryland Chamber of Commerce"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/12935TeOSGHSDzymjLCJgj9qVQ4eCBJjN.pdf",
+   "quote": "Founded in 1968, the Maryland Chamber of Commerce is"
+  },
+  {
+   "bill": "md-2025-hb-1407",
+   "witness": "durkin, margaret",
+   "date": "2025-03-04",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1aHFz1-DOAizPSimrtuFE09Eyid5EpBlB.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share our concerns on HB 1407."
+  },
+  {
+   "bill": "md-2025-hb-1425",
+   "witness": "durkin, margaret",
+   "date": "2025-03-11",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1Tdbzx6Fn2RJhWX47HzYfHz9jDX9QsPdy.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share our comments on HB 1425 related to artificial"
+  },
+  {
+   "bill": "md-2025-hb-1431",
+   "witness": "Finch, Molly",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [
+    "Quaker Voice of Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1JGtG1f8z030E0nDzS9oeGjUcOojPjFY3.pdf",
+   "quote": "on behalf of Quaker Voice of Maryland Organization email:"
+  },
+  {
+   "bill": "md-2025-hb-1431",
+   "witness": "Greene, Johntel",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [
+    "Prince George's County Municipal Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1jM8Y_ym68G2kj4Yqv015YbT7p7ME6QYo.pdf",
+   "quote": "The Prince George's County Municipal Association (PGCMA) writes on"
+  },
+  {
+   "bill": "md-2025-hb-1431",
+   "witness": "Jackson, Cathryn",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [
+    "CASA"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1a_NSCvZEmbAUzcIH4MUqAK5y264ooBF_.pdf",
+   "quote": "CASA urges a favorable report on House Bill 1431."
+  },
+  {
+   "bill": "md-2025-hb-1431",
+   "witness": "Kickenson, Jerry",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [
+    "Congregation Action Network"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/14e-33zvKoQec346B0xGmMarALty_KjFI.pdf",
+   "quote": "on behalf of the Congregation Action Network (CAN). The"
+  },
+  {
+   "bill": "md-2025-hb-1431",
+   "witness": "Liskin, Laurie",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [
+    "Indivisible Howard County"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1pPlnAB4JgVVwLniFW6xN0HzlATaJrD5J.pdf",
+   "quote": "Indivisible Howard County urges the committee to provide a"
+  },
+  {
+   "bill": "md-2025-hb-1431",
+   "witness": "Mansour, Erinn Camp",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [],
+   "why": "Her own letter; Quaker Voice of Maryland's was filed by Molly Finch."
+  },
+  {
+   "bill": "md-2025-hb-1431",
+   "witness": "Puentes, Erica",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [
+    "Solidaridad Action Committee, Gamma Alpha Chapter of Hermandad de Sigma Iota Alpha"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1FhNzzmK2O8zENcmlJuxZRoF0jpz6g0xr.pdf",
+   "quote": "The Solidaridad Action Committee (SAC) of the Gamma Alpha"
+  },
+  {
+   "bill": "md-2025-hb-376",
+   "witness": "Fiastro, John",
+   "date": "2025-02-11",
+   "box": "",
+   "organizations": [
+    "Cybersecurity Association, Inc."
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/hgo/1cHV2D2eSQkPsCdvKaoYuDOK7wepwlGCo.pdf",
+   "quote": "Cybersecurity Association, Inc. (CA), a statewide, nonprofit 501(c)(6) organization"
+  },
+  {
+   "bill": "md-2025-hb-5",
+   "witness": "durkin, margaret",
+   "date": "2025-02-04",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1k2JcOf6E0S3i5HOuK60jNs9mhZVfofSj.pdf",
+   "quote": "On behalf of TechNet, I’m writing to provide remarks on HB 5 related to artificial"
+  },
+  {
+   "bill": "md-2025-hb-525",
+   "witness": "Cross, Dr Cashenna A",
+   "date": "2025-02-04",
+   "box": "Councilwoman At-Large, Glenarden",
+   "organizations": [],
+   "why": "A city councilwoman speaking for herself; she lists no organization."
+  },
+  {
+   "bill": "md-2025-hb-525",
+   "witness": "durkin, margaret",
+   "date": "2025-02-04",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/wam/1j8pFFcwJwbBsYaDdPQTeMksUDucbN6jP.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 525 related to the use"
+  },
+  {
+   "bill": "md-2025-hb-589",
+   "witness": "durkin, margaret",
+   "date": "2025-02-11",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1M7HA7PIUPUCaqDVcqEdAqxOPRgM1mv7C.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 589 related to civil and"
+  },
+  {
+   "bill": "md-2025-hb-663",
+   "witness": "durkin, margaret",
+   "date": "2025-02-19",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1q_c9R3-WUBJ_1eqoi06fCmd9HLL4jK4Q.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 663 related to deepfakes."
+  },
+  {
+   "bill": "md-2025-hb-663",
+   "witness": "Mercer, Jennifer",
+   "date": "2025-02-19",
+   "box": "",
+   "organizations": [
+    "Reproductive Justice Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1I-bhDoUNB1dLvMzKXZ2z91zkTZ3jqTYI.pdf",
+   "quote": "Reproductive Justice Maryland supports House Bill 663 in keeping"
+  },
+  {
+   "bill": "md-2025-hb-697",
+   "witness": "Bagwell, Ashlie",
+   "date": "2025-02-13",
+   "box": "",
+   "organizations": [
+    "Maryland Chiropractic Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/hgo/1InrrXIzwJrj_MORgy1ka5icgRRno2u8X.pdf",
+   "quote": "on behalf of the Maryland Chiropractic Association House Bill"
+  },
+  {
+   "bill": "md-2025-hb-697",
+   "witness": "Kauffman, Danna",
+   "date": "2025-02-13",
+   "box": "",
+   "organizations": [],
+   "why": "No testimony on the page. She lobbies for several medical and senior care groups, so whom she spoke for is not known."
+  },
+  {
+   "bill": "md-2025-hb-740",
+   "witness": "Nelson, Timothy",
+   "date": "2025-02-11",
+   "box": "Brooks Pierce LLP / Maryland-DC-Delaware Broadcasters Association",
+   "organizations": [
+    "Maryland-DC-Delaware Broadcasters Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/wam/1qhjGnHYu-n5mIBUzetwzZ9xj8jiCA0ZX.pdf",
+   "quote": "on behalf of the Maryland-DC-Delaware Broadcasters Association Regarding House"
+  },
+  {
+   "bill": "md-2025-hb-817",
+   "witness": "Anleu, Brian",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "Apartment and Office Building Association of Metropolitan Washington (AOBA)"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ent/1WEimgnJgYJqr6qtC6kFbVc6RjVqr5lMj.pdf",
+   "quote": "The Apartment and Office Building Association (AOBA) of Metropolitan"
+  },
+  {
+   "bill": "md-2025-hb-817",
+   "witness": "Castelli, William",
+   "date": "2025-02-18",
+   "box": "Rifkin, Weiner, Livingston LLC",
+   "organizations": [
+    "Maryland REALTORS"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ent/17IxGJVwzztTZfB0oGiLRAnlA5iWau13U.pdf",
+   "quote": "Maryland REALTORS® oppose HB 817 which prohibits the use"
+  },
+  {
+   "bill": "md-2025-hb-817",
+   "witness": "durkin, margaret",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ent/1tuHPQjWk5aztGeL0GzJIqC_qEiAJIfYo.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share remarks on HB 817 related to the use of"
+  },
+  {
+   "bill": "md-2025-hb-817",
+   "witness": "Hill, Matt",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "Public Justice Center"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ent/1vKHHTLLP9HxP7M-PRiWzMlhPwUPoFz_L.pdf",
+   "quote": "C. Matthew Hill Public Justice Center 201 North Charles"
+  },
+  {
+   "bill": "md-2025-hb-817",
+   "witness": "Mercer, Jennifer",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "Pro Bono Resource Center of Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ent/1f293XErRoce46rjt7Zq9Zg_VAvl6ss7c.pdf",
+   "quote": "The Pro Bono Resource Center of Maryland (“PBRC”), an"
+  },
+  {
+   "bill": "md-2025-hb-817",
+   "witness": "Semko, Mike",
+   "date": "2025-02-18",
+   "box": "VP, RealPage",
+   "organizations": [
+    "RealPage, Inc"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ent/26115_02172025_141853-225.pdf",
+   "quote": "Vice President and Associate General Counsel for RealPage. I"
+  },
+  {
+   "bill": "md-2025-hb-820",
+   "witness": "Bagwell, Ashlie",
+   "date": "2025-02-13",
+   "box": "",
+   "organizations": [
+    "Maryland Chiropractic Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/hgo/1JCf5K99YtA3ROT_0QoJkwB4Pi4xxLbWL.pdf",
+   "quote": "on behalf of the Maryland Chiropractic Association House Bill"
+  },
+  {
+   "bill": "md-2025-hb-820",
+   "witness": "Favazza, John",
+   "date": "2025-02-13",
+   "box": "Manis Canning & Associates",
+   "organizations": [
+    "Licensed Clinical Professional Counselors of Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/hgo/1IstKG5hJ0QLS5xqFO9k7da_gBbvMdWIt.pdf",
+   "quote": "The Licensed Clinical Professional Counselors of Maryland (LCPCM) support"
+  },
+  {
+   "bill": "md-2025-hb-820",
+   "witness": "Kauffman, Danna",
+   "date": "2025-02-13",
+   "box": "",
+   "organizations": [],
+   "why": "No testimony on the page for this hearing; her letter for the later one is MedChi's."
+  },
+  {
+   "bill": "md-2025-hb-820",
+   "witness": "Steinberg, Deborah",
+   "date": "2025-02-13",
+   "box": "",
+   "organizations": [
+    "Legal Action Center"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/hgo/1TUO1KEng67wKH30gpPECQ4obFpzpBCZ1.pdf",
+   "quote": "The Legal Action Center (LAC) is a non-profit law"
+  },
+  {
+   "bill": "md-2025-hb-820",
+   "witness": "Kauffman, Danna",
+   "date": "2025-03-27",
+   "box": "",
+   "organizations": [
+    "MedChi"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1SZMHIUHb1UnsDyZVJS_u_jcyZPf6897k.pdf",
+   "quote": "MedChi The Maryland State Medical Society 1211 Cathedral Street"
+  },
+  {
+   "bill": "md-2025-hb-823",
+   "witness": "durkin, margaret",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1KdGG25gP2k0_ycp9YCApKAsWLcj3bNJM.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share concerns on HB 823 related to training"
+  },
+  {
+   "bill": "md-2025-hb-823",
+   "witness": "Vetter, Drew",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1htwdDNF2vHefbYijYkligzJpXpOnEa-s.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2025-hb-823",
+   "witness": "Wiggins, Grason",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "Maryland Chamber of Commerce"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/117T-Kevtbs8qcJxlwCtdMjiyfmlnnOMP.pdf",
+   "quote": "Founded in 1968, the Maryland Chamber of Commerce is"
+  },
+  {
+   "bill": "md-2025-hb-956",
+   "witness": "Abrams, Hanna",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1ZcyDz72N63f8LTxenuW3gc0xo_vumkhg.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2025-hb-956",
+   "witness": "durkin, margaret",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1NVfdLCGjugGPsZFUbeekO1mmq30uY-yU.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 956, which establishes"
+  },
+  {
+   "bill": "md-2025-hb-956",
+   "witness": "Fiastro, John",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "Cybersecurity Association, Inc."
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1xSSjW0epUHpasG88mqVYKP7aDCFs8_NF.pdf",
+   "quote": "Cybersecurity Association, Inc. (CA), a statewide, nonprofit 501(c)(6) organization"
+  },
+  {
+   "bill": "md-2025-hb-956",
+   "witness": "Kauffman, Danna",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "MedChi"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1m8FfQIin4sNQ0OX6EZ1ATe-Fnp2ZTurP.pdf",
+   "quote": "MedChi The Maryland State Medical Society 1211 Cathedral Street"
+  },
+  {
+   "bill": "md-2025-hb-956",
+   "witness": "Vetter, Drew",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/10QA0UjLAuWYmokFgc4owZI62qQXa9He3.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2025-hb-956",
+   "witness": "Wiggins, Grason",
+   "date": "2025-02-18",
+   "box": "",
+   "organizations": [
+    "Maryland Chamber of Commerce"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/ecm/1M6kfqo-i13RKMLkxQ1n__Kce2Wz8S8FY.pdf",
+   "quote": "Founded in 1968, the Maryland Chamber of Commerce is"
+  },
+  {
+   "bill": "md-2025-hb-956",
+   "witness": "Abrams, Hanna",
+   "date": "2025-03-20",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1s8TChNFjbT2CcdqlPKg0u3BjkZ4NgKVZ.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2025-hb-956",
+   "witness": "Fiastro, John",
+   "date": "2025-03-20",
+   "box": "",
+   "organizations": [
+    "Cybersecurity Association, Inc."
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1ctxkMXJfvAYrxbqCcdkt1LXD1lHMTTd-.pdf",
+   "quote": "Cybersecurity Association, Inc. (CA), a statewide, nonprofit 501(c)(6) organization"
+  },
+  {
+   "bill": "md-2025-hb-956",
+   "witness": "Vetter, Drew",
+   "date": "2025-03-20",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/14yh4l1e-tZDO-KNLWGBFGe1HOt8e9jjd.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2025-sb-1025",
+   "witness": "durkin, margaret",
+   "date": "2025-03-11",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1sDKkOGFI0AtHLDJyzqKQFRJ7nCyURCW-.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share our concerns on SB 1025."
+  },
+  {
+   "bill": "md-2025-sb-294",
+   "witness": "Fiastro, John",
+   "date": "2025-02-13",
+   "box": "",
+   "organizations": [
+    "Cybersecurity Association, Inc."
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/eee/1eA5FfTeEEOJTGHpcW-WcFcwFpV6_o-uL.pdf",
+   "quote": "Cybersecurity Association, Inc. (CA), a statewide, nonprofit 501(c)(6) organization"
+  },
+  {
+   "bill": "md-2025-sb-294",
+   "witness": "Clark, Andy",
+   "date": "2025-03-25",
+   "box": "",
+   "organizations": [
+    "University System of Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/hgo/1V4AIWP5W3FJ77fCSocSrCDjQMcw9XywO.pdf",
+   "quote": "University System of Maryland (USM) the opportunity to offer"
+  },
+  {
+   "bill": "md-2025-sb-360",
+   "witness": "Mercer, Jennifer",
+   "date": "2025-01-29",
+   "box": "",
+   "organizations": [
+    "Reproductive Justice Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/1-t9qRmFSOvf_udDJBYHEMQ54e_qKR3xw.pdf",
+   "quote": "Reproductive Justice Maryland supports Senate Bill 360 in keeping"
+  },
+  {
+   "bill": "md-2025-sb-361",
+   "witness": "Cross, Dr Cashenna A",
+   "date": "2025-02-26",
+   "box": "Councilwoman At-Large, Glenarden",
+   "organizations": [],
+   "why": "A city councilwoman speaking for herself; she lists no organization."
+  },
+  {
+   "bill": "md-2025-sb-361",
+   "witness": "durkin, margaret",
+   "date": "2025-02-26",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/eee/1KzGckpRQ90_h7E9F7hQkfV5uBnGUUcLk.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share our comments on SB 361 related to synthetic"
+  },
+  {
+   "bill": "md-2025-sb-361",
+   "witness": "Nelson, Timothy",
+   "date": "2025-02-26",
+   "box": "Brooks Pierce LLP / Maryland-DC-Delaware Broadcasters Association",
+   "organizations": [
+    "Maryland-DC-Delaware Broadcasters Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/eee/1nXhCunXjHYMn3vwzXICqGOra4Kd1wfSy.pdf",
+   "quote": "on behalf of the Maryland-DC-Delaware Broadcasters Association Regarding Senate"
+  },
+  {
+   "bill": "md-2025-sb-361",
+   "witness": "durkin, margaret",
+   "date": "2025-03-26",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/wam/1DEymcD_XW0cVK8QgLlBq05ki05T5q5hO.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share our comments on SB 361 related to synthetic"
+  },
+  {
+   "bill": "md-2025-sb-361",
+   "witness": "Nelson, Timothy",
+   "date": "2025-03-26",
+   "box": "Brooks Pierce LLP / Maryland-DC-Delaware Broadcasters Association",
+   "organizations": [
+    "Maryland-DC-Delaware Broadcasters Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/wam/1R7S7Jl5bsokDbnUe0zV4rH6CCbABWP_l.pdf",
+   "quote": "From: Maryland-DC-Delaware Broadcasters Association Tim Nelson, Counsel (tnelson@brookspierce.com) Re:"
+  },
+  {
+   "bill": "md-2025-sb-362",
+   "witness": "January, Brianna",
+   "date": "2025-01-29",
+   "box": "Director, State and Local Government Relations Northeast Region",
+   "organizations": [
+    "Chamber of Progress",
+    "Engine",
+    "Public Knowledge",
+    "Software & Information Industry Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/25636_01282025_16266-676.pdf",
+   "quote": "Sincerely, Chamber of Progress Engine Public Knowledge Software &"
+  },
+  {
+   "bill": "md-2025-sb-429",
+   "witness": "Bedell, Mark",
+   "date": "2025-02-19",
+   "box": "Superintendent, Anne Arundel County Public Schools",
+   "organizations": [
+    "Anne Arundel County Public Schools"
+   ],
+   "why": "The box gives the job title in front of or after the organization's name."
+  },
+  {
+   "bill": "md-2025-sb-429",
+   "witness": "CARRICK, SHARON",
+   "date": "2025-02-19",
+   "box": "",
+   "organizations": [
+    "Maryland Federation of Republican Women"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/bat/1jBux40h3TYSisEjtDc-WnVQ1XcLqLEgJ.pdf",
+   "quote": "members of the Maryland Federation of Republican Women support"
+  },
+  {
+   "bill": "md-2025-sb-429",
+   "witness": "Cross, Dr Cashenna A",
+   "date": "2025-02-19",
+   "box": "Councilwoman At-Large, Glenarden",
+   "organizations": [],
+   "why": "A city councilwoman speaking for herself; she lists no organization."
+  },
+  {
+   "bill": "md-2025-sb-429",
+   "witness": "Elliott, Robyn",
+   "date": "2025-02-19",
+   "box": "",
+   "organizations": [
+    "Maryland Assembly on School-Based Health Care",
+    "Maryland Association of School Health Nurses",
+    "Maryland School Counselor Association",
+    "Maryland Occupational Therapy Association",
+    "NASW Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/bat/1RRDgVyM6JcR8g7cL1KLI-oPnwh-PQiTZ.pdf",
+   "quote": "Maryland Assembly for School-Based Health Care Maryland Association of / Maryland Association of School Health Nurses Maryland School Counselors / Maryland School Counselors Association Maryland Occupational Therapy Association National / Maryland Occupational Therapy Association National Association of Social Workers / National Association of Social Workers – Maryland Chapter i"
+  },
+  {
+   "bill": "md-2025-sb-429",
+   "witness": "Fannon, Mary Pat",
+   "date": "2025-02-19",
+   "box": "",
+   "organizations": [
+    "Public School Superintendents' Association of Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/bat/27665_02182025_101131-175.pdf",
+   "quote": "marypat.fannon@pssam.org BILL: ​​ ​ SB 429/HB 504 TITLE: ​"
+  },
+  {
+   "bill": "md-2025-sb-429",
+   "witness": "Santelises, Sonja",
+   "date": "2025-02-19",
+   "box": "Baltimore City Public Schools, CEO",
+   "organizations": [
+    "Baltimore City Public Schools"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/bat/1aRtoaWuSopH-WfnaoTcKRq4dtyjc9gV4.pdf",
+   "quote": "The Baltimore City Public School System (City Schools) supports"
+  },
+  {
+   "bill": "md-2025-sb-609",
+   "witness": "Anleu, Brian",
+   "date": "2025-02-11",
+   "box": "",
+   "organizations": [
+    "Apartment and Office Building Association of Metropolitan Washington (AOBA)"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/1otyVfrWD1x6pEzxCOuhngqF4Tl79rHbe.pdf",
+   "quote": "The Apartment and Office Building Association (AOBA) of Metropolitan"
+  },
+  {
+   "bill": "md-2025-sb-609",
+   "witness": "Castelli, William",
+   "date": "2025-02-11",
+   "box": "Rifkin, Weiner, Livingston LLC",
+   "organizations": [
+    "Maryland REALTORS"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/1w9Jt8rRowTOQXN90IyMR8uq9l10Hre9w.pdf",
+   "quote": "Maryland REALTORS® oppose SB 609 which prohibits the use"
+  },
+  {
+   "bill": "md-2025-sb-609",
+   "witness": "Hill, Matt",
+   "date": "2025-02-11",
+   "box": "",
+   "organizations": [
+    "Public Justice Center"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/1a08gaQQMLLYjtHRqHHtfiknrwablv82X.pdf",
+   "quote": "C. Matthew Hill Public Justice Center 201 North Charles"
+  },
+  {
+   "bill": "md-2025-sb-609",
+   "witness": "Moran, Linda",
+   "date": "2025-02-11",
+   "box": "Mayor of Rockville",
+   "organizations": [
+    "City of Rockville"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/26185_02112025_16223-566.pdf",
+   "quote": "Testimony of the Mayor and Council of Rockville SB"
+  },
+  {
+   "bill": "md-2025-sb-655",
+   "witness": "Joshi, Anupam",
+   "date": "2025-02-11",
+   "box": "",
+   "organizations": [],
+   "why": "A dean's own letter: \"I write today to strongly support SB0655\"."
+  },
+  {
+   "bill": "md-2025-sb-685",
+   "witness": "Jones, Ricarra",
+   "date": "2025-02-26",
+   "box": "NAACP",
+   "organizations": [
+    "Maryland State Conference of the NAACP"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/eee/1__ILFgPDGZ83RfGa5JuGwoifpRbX5Ajx.pdf",
+   "quote": "The Maryland State Conference of the NAACP urges a"
+  },
+  {
+   "bill": "md-2025-sb-904",
+   "witness": "a, a",
+   "date": "2025-03-05",
+   "box": "",
+   "organizations": [
+    "Chesapeake Regional Information System for our Patients (CRISP)"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/bat/10E0ewWIWD9MxZQLT_OYiQ9NtjYjpRQPh.pdf",
+   "quote": "On behalf of the Chesapeake Regional Information System for"
+  },
+  {
+   "bill": "md-2025-sb-904",
+   "witness": "Abrams, Hanna",
+   "date": "2025-03-05",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/bat/1rMj_vJAhAwHcRa8h2cPyZY3lUGg2MOXB.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2025-sb-904",
+   "witness": "De Campos, Eric",
+   "date": "2025-03-05",
+   "box": "",
+   "organizations": [
+    "National Insurance Crime Bureau (NICB)"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/bat/1lRNuj2x2jRtz7tuj7sqJhr2SbBJA0jxR.pdf",
+   "quote": "The National Insurance Crime Bureau (NICB) is a national,"
+  },
+  {
+   "bill": "md-2025-sb-904",
+   "witness": "durkin, margaret",
+   "date": "2025-03-05",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/bat/1jeLLULQHWnePOOD2oyMaGGvL5nItZmly.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share concerns on SB 904, a new tax to be imposed"
+  },
+  {
+   "bill": "md-2025-sb-904",
+   "witness": "Peters, Deb",
+   "date": "2025-03-05",
+   "box": "Pinnacle Adviser, LLC",
+   "organizations": [
+    "Association of National Advertisers"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/bat/1rm0OqXwXB37wzBfr-cx0DyFJ-Dp08ioi.pdf",
+   "quote": "representing Americans for Digital Opportunity, powered by the Association of National Advertisers,"
+  },
+  {
+   "bill": "md-2025-sb-904",
+   "witness": "Snyder, Rebecca",
+   "date": "2025-03-05",
+   "box": "",
+   "organizations": [
+    "MDDC Press Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/bat/152u-WwQFYraR-5P-OBRolgMfQJQTos6k.pdf",
+   "quote": "Rebecca Snyder, Executive Director, MDDC Press Association Date: March"
+  },
+  {
+   "bill": "md-2025-sb-904",
+   "witness": "Vetter, Drew",
+   "date": "2025-03-05",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/bat/18C4fIH4_4L8ZdXPrE2JJIm6FtdST5DMB.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2025-sb-904",
+   "witness": "Wiggins, Grason",
+   "date": "2025-03-05",
+   "box": "",
+   "organizations": [
+    "Maryland Chamber of Commerce"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/bat/1G5Y3jiyTTdKucB_J0CQAALdks1ok5m6C.pdf",
+   "quote": "Founded in 1968, the Maryland Chamber of Commerce is"
+  },
+  {
+   "bill": "md-2025-sb-905",
+   "witness": "durkin, margaret",
+   "date": "2025-02-26",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/11ReUggoBPzKDmoTF3wyQJK5gVjCmUmJa.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share our comments on SB 905 related to artificial"
+  },
+  {
+   "bill": "md-2025-sb-906",
+   "witness": "Cross, Dr Cashenna A",
+   "date": "2025-03-07",
+   "box": "Councilwoman At-Large, Glenarden",
+   "organizations": [],
+   "why": "A city councilwoman speaking for herself; she lists no organization."
+  },
+  {
+   "bill": "md-2025-sb-936",
+   "witness": "Abrams, Hanna",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1DHGh5xTP5cy8RU0VNpCAVShLKdG9y_04.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2025-sb-936",
+   "witness": "durkin, margaret",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1IKjt8TrOWiO5114ZS1VC2_6ryxf-dM8F.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share remarks on SB 936 related to high-risk"
+  },
+  {
+   "bill": "md-2025-sb-936",
+   "witness": "Harris, Russell",
+   "date": "2025-02-27",
+   "box": "East Main Consulting",
+   "organizations": [],
+   "why": "A consultant giving his own views; he names no client.",
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1gb0h_1aRWaWOsLNnI28JD-PPwDnt52MG.pdf",
+   "quote": "I am Russell Harris. I’m testifying today because it"
+  },
+  {
+   "bill": "md-2025-sb-936",
+   "witness": "RASMUSSEN, DENNIS",
+   "date": "2025-02-27",
+   "box": "The Rasmussen Group LLC",
+   "organizations": [
+    "Maryland Mortgage Bankers & Brokers Association, Inc."
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1s7T6BDWjY9AOCegEfJWFCKN5pD1LcEjO.pdf",
+   "quote": "Testimony offered on behalf of: MARYLAND MORTGAGE BANKERS &"
+  },
+  {
+   "bill": "md-2025-sb-936",
+   "witness": "Riley, Denise",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [
+    "AFT-Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1IUVShQOSxCTKFAT2aExaWaljUhPIfXOu.pdf",
+   "quote": "On behalf of AFT Maryland’s over 18,000 members, I"
+  },
+  {
+   "bill": "md-2025-sb-936",
+   "witness": "Vetter, Drew",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1ajEVuoE4npI2biV4AY61JNUTYaoqNgbf.pdf",
+   "quote": "Maryland Tech Council Artificial Intelligence Policy Statement The continued"
+  },
+  {
+   "bill": "md-2025-sb-936",
+   "witness": "Wiggins, Grason",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [],
+   "why": "No testimony on the page; the Maryland Chamber of Commerce signed up separately."
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "bobrowski, anya",
+   "date": "2025-02-19",
+   "box": "CASA intern",
+   "organizations": [],
+   "why": "An intern; CASA signed up separately."
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "Carrington, Darrell",
+   "date": "2025-02-19",
+   "box": "Carrington & Associates, LLC",
+   "organizations": [
+    "City of Greenbelt"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/1zplxJI6QOPgwX0doJwIJaVExdLvfxzZD.pdf",
+   "quote": "The City of Greenbelt strongly supports Senate Bill 977,"
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "Chaudry, Zainab",
+   "date": "2025-02-19",
+   "box": "",
+   "organizations": [
+    "Council on American-Islamic Relations, Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/1Lpc14NnDqHu0W3-p0kUQ0vXMWSN4ATHl.pdf",
+   "quote": "On behalf of the Maryland office of the Council on American-Islamic Relations"
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "Greene, Johntel",
+   "date": "2025-02-19",
+   "box": "",
+   "organizations": [
+    "Prince George's County Municipal Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/186BRyCYj9Ctf25Fdrj3bKhhHmA4soz7x.pdf",
+   "quote": "The Prince George's County Municipal Association (PGCMA) writes on"
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "Jackson, Cathryn",
+   "date": "2025-02-19",
+   "box": "",
+   "organizations": [
+    "CASA"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/1FgxaFXVS4uHhMRUdsm3K2ze8Optojh6_.pdf",
+   "quote": "CASA urges a favorable report on Senate Bill 977."
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "Kickenson, Jerry",
+   "date": "2025-02-19",
+   "box": "",
+   "organizations": [
+    "Congregation Action Network"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/1jQOOVzPP5qiZsiLzreW_AU8RQy3geRNP.pdf",
+   "quote": "on behalf of the Congregation Action Network (CAN). The"
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "Rendall, Shari",
+   "date": "2025-02-19",
+   "box": "FARI",
+   "organizations": [
+    "Federation for American Immigration Reform (FAIR)"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/26810_02192025_131234-700.pdf",
+   "quote": "at the Federation for American Immigration Reform (FAIR). FAIR"
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "Robey, Erik",
+   "date": "2025-02-19",
+   "box": "",
+   "organizations": [
+    "Harford County Sheriff's Office"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jpr/1V0Z7m2xgqiMsFzi5IHDnb08Ea7mEYqA5.pdf",
+   "quote": "Respectfully Offered, Sheriff Jeffrey R. Gahler"
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "Carrington, Darrell",
+   "date": "2025-03-26",
+   "box": "Carrington & Associates, LLC",
+   "organizations": [
+    "City of Greenbelt"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1GhF5JV2M3CVTBTx1iEIJIdmVd_3yD0Yq.pdf",
+   "quote": "The City of Greenbelt strongly supports Senate Bill 977,"
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "Clark, Andy",
+   "date": "2025-03-26",
+   "box": "",
+   "organizations": [
+    "University System of Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1bm2kxC0tBbxemjjctR7ccA6EM6DMwcn6.pdf",
+   "quote": "University System of Maryland (USM) is comprised of twelve"
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "Hill, Matt",
+   "date": "2025-03-26",
+   "box": "",
+   "organizations": [
+    "Public Justice Center"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1dhb1XvPNHr_dWk8qdOW9FbS9LRAEIdDH.pdf",
+   "quote": "C. Matthew Hill Public Justice Center 201 North Charles"
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "Liskin, Laurie",
+   "date": "2025-03-26",
+   "box": "",
+   "organizations": [
+    "Indivisible Howard County"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/15Ws9q0C7Vc89d9ma5-SqI9YDzeVfxBwj.pdf",
+   "quote": "Indivisible Howard County urges the committee to provide a"
+  },
+  {
+   "bill": "md-2025-sb-977",
+   "witness": "Mansour, Erinn Camp",
+   "date": "2025-03-26",
+   "box": "",
+   "organizations": [
+    "Quaker Voice of Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/jud/1XxCQH-IxwucyZW-e9OciGjGO3xCGr12W.pdf",
+   "quote": "on behalf of Quaker Voice of Maryland Organization email:"
+  },
+  {
+   "bill": "md-2025-sb-987",
+   "witness": "durkin, margaret",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1iCc_RyD-kYW5NMbwDNx6ND8j2JghrPgo.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share our comments on SB 987."
+  },
+  {
+   "bill": "md-2025-sb-987",
+   "witness": "Kauffman, Danna",
+   "date": "2025-02-27",
+   "box": "",
+   "organizations": [
+    "MedChi"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2025/fin/1H9K6KOgOrZub-wfBySpsppH3knE-2bHK.pdf",
+   "quote": "MedChi The Maryland State Medical Society 1211 Cathedral Street"
+  },
+  {
+   "bill": "md-2026-hb-1057",
+   "witness": "Cross, Dr Cashenna A",
+   "date": "2026-03-04",
+   "box": "Councilwoman At-Large, Glenarden",
+   "organizations": [],
+   "why": "A city councilwoman speaking for herself; she lists no organization."
+  },
+  {
+   "bill": "md-2026-hb-1057",
+   "witness": "Jarrett, Beth",
+   "date": "2026-03-04",
+   "box": "",
+   "organizations": [
+    "Free State PTA"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/wam/1Q9OzSFi0KhYHELZrVBYosFDQB1ROQsvg.pdf",
+   "quote": "Free State PTA (FSPTA) represents over 70,000 volunteer members"
+  },
+  {
+   "bill": "md-2026-hb-1057",
+   "witness": "Riley, Denise",
+   "date": "2026-03-04",
+   "box": "",
+   "organizations": [
+    "AFT-Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/wam/1U4glbFAeCe56rzZfCV2jYDHUyQwXVKZk.pdf",
+   "quote": "AFT Maryland urges a favorable report on HB 1057"
+  },
+  {
+   "bill": "md-2026-hb-1153",
+   "witness": "Elliott, Robyn",
+   "date": "2026-03-05",
+   "box": "",
+   "organizations": [
+    "Maryland Assembly on School-Based Health Care"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1rOwCOS_lMsttkv_g6mlMdcV_0WOQHLBK.pdf",
+   "quote": "The Maryland Assembly on School-Based Health Care (MASBHC) supports"
+  },
+  {
+   "bill": "md-2026-hb-1153",
+   "witness": "Guzzone, Pam",
+   "date": "2026-03-05",
+   "box": "MGA",
+   "organizations": [],
+   "why": "A state delegate; MGA is the Maryland General Assembly.",
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1PDmm3LvxAHyEVRnXpJhXaseaFiDfitfo.pdf",
+   "quote": "I’m Delegate Pam Guzzone, representing Howard County’s District 13,"
+  },
+  {
+   "bill": "md-2026-hb-1153",
+   "witness": "Kauffman, Danna",
+   "date": "2026-03-05",
+   "box": "",
+   "organizations": [
+    "MedChi",
+    "Maryland Chapter of the American College of Emergency Physicians",
+    "Maryland Section of the American College of Obstetricians and Gynecologists",
+    "Maryland Chapter of the American Academy of Pediatrics"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1bO87UxSPwpDMwNPp4y6heXflymjszgDO.pdf",
+   "quote": "On behalf of MedChi, The Maryland State Medical Society, / the Maryland Chapter of the American College of Emergency Physicians, / the Maryland Section of The American College of Obstetricians / the Maryland Chapter of the American Academy of Pediatrics,"
+  },
+  {
+   "bill": "md-2026-hb-1153",
+   "witness": "Paddy, Michael",
+   "date": "2026-03-05",
+   "box": "Public Policy Partners",
+   "organizations": [
+    "Maryland Community Health System"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1SFwFcVWDRIEBeBpq3lE5j4282OnfXAH_.pdf",
+   "quote": "The Maryland Community Health System supports House Bill 1153"
+  },
+  {
+   "bill": "md-2026-hb-1153",
+   "witness": "Wise, Steve",
+   "date": "2026-03-05",
+   "box": "",
+   "organizations": [
+    "Maryland Academy of Family Physicians"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1qBg0aZJs7HtA2Xm1yyY2miZQ13TaWxcD.pdf",
+   "quote": "The Maryland Academy of Family Physicians (MDAFP) is the"
+  },
+  {
+   "bill": "md-2026-hb-1250",
+   "witness": "Abrams, Hanna",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1l3sOgBVjs1OkyMB3F8uUi-aLTmCbtNRo.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-hb-1250",
+   "witness": "durkin, margaret",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1D9H_Rqpo0vnahANE3a7eFMy0nB6RMDi-.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 1250."
+  },
+  {
+   "bill": "md-2026-hb-1250",
+   "witness": "Vetter, Drew",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1gFn6fYlPwqPJYOjI81C3x8rTO3tQa3uD.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2026-hb-1261",
+   "witness": "Abrams, Hanna",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/15BEoxV5L1FMvh8m8nAWec4H78sgZZFhF.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-hb-1261",
+   "witness": "durkin, margaret",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1swLRM3xBPIAFcyUO9gzSqtak05b3ZBsS.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 1261."
+  },
+  {
+   "bill": "md-2026-hb-1385",
+   "witness": "durkin, margaret",
+   "date": "2026-03-12",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/19UngBm5_w8gFDN580VGVCCdBrcNgca21.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 1385."
+  },
+  {
+   "bill": "md-2026-hb-1385",
+   "witness": "Kauffman, Danna",
+   "date": "2026-03-12",
+   "box": "",
+   "organizations": [
+    "MedChi"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1KLJ7W_ACjvQH69HJRFcoOyvwA6UKcYRP.pdf",
+   "quote": "MedChi The Maryland State Medical Society 1211 Cathedral Street"
+  },
+  {
+   "bill": "md-2026-hb-145",
+   "witness": "Cost, Pearson",
+   "date": "2026-02-04",
+   "box": "Brooks Pierce LLP / Maryland-DC-Delaware Broadcasters Association",
+   "organizations": [
+    "Maryland-DC-Delaware Broadcasters Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/gvc/1PIS4UBlijbG3PsMIUj16_-NSW48e3Wjg.pdf",
+   "quote": "Counsel to the Maryland-DC-Delaware Broadcasters Association Date: Submitted –"
+  },
+  {
+   "bill": "md-2026-hb-145",
+   "witness": "Cross, Dr Cashenna A",
+   "date": "2026-02-04",
+   "box": "Councilwoman At-Large, Glenarden",
+   "organizations": [],
+   "why": "A city councilwoman speaking for herself; she lists no organization."
+  },
+  {
+   "bill": "md-2026-hb-145",
+   "witness": "durkin, margaret",
+   "date": "2026-02-04",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/gvc/1RydYsHRB9wguYQnkrh3eHC01LtcvFbTK.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 145 pertaining to election"
+  },
+  {
+   "bill": "md-2026-hb-145",
+   "witness": "Plaut, Ari",
+   "date": "2026-02-04",
+   "box": "Law Offices of Boston and Plaut",
+   "organizations": [
+    "DISH Network",
+    "DIRECTV"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/gvc/1Ct0_xVr2EFUdJXq6L1yFM-YYVyEN9g8B.pdf",
+   "quote": "On behalf of DISH Network L.L.C. & DIRECTV, LLC"
+  },
+  {
+   "bill": "md-2026-hb-145",
+   "witness": "Snyder, Rebecca",
+   "date": "2026-02-04",
+   "box": "",
+   "organizations": [
+    "MDDC Press Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/gvc/142Ud35ujt5uZqPq-PeqVUGbl-7lmUCmk.pdf",
+   "quote": "Rebecca Snyder, Executive Director, MDDC Press Association Date: February"
+  },
+  {
+   "bill": "md-2026-hb-145",
+   "witness": "Soreng, Nancy",
+   "date": "2026-02-04",
+   "box": "",
+   "organizations": [
+    "League of Women Voters of Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/gvc/14vYSlQZTpgvzo4Elj3tO92geps1IY3y7.pdf",
+   "quote": "The League of Women Voters believes that democratic government"
+  },
+  {
+   "bill": "md-2026-hb-145",
+   "witness": "Turner, Rebecca",
+   "date": "2026-02-04",
+   "box": "",
+   "organizations": [
+    "Maryland Legislative Coalition"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/gvc/1X6nkRtjoCisIqzotDTLkOLJWevVXqmmd.pdf",
+   "quote": "on behalf of the Maryland Legislative Coalition. We are"
+  },
+  {
+   "bill": "md-2026-hb-1475",
+   "witness": "Castelli, William",
+   "date": "2026-03-03",
+   "box": "Rifkin, Weiner, Livingston LLC",
+   "organizations": [
+    "Maryland REALTORS"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1kbNW7sC8v0A1-hVjNMBZ10acTpmGOzmL.pdf",
+   "quote": "Maryland REALTORS® oppose HB 1475 which requires a disclosure"
+  },
+  {
+   "bill": "md-2026-hb-1475",
+   "witness": "durkin, margaret",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1zcp-PEBkbOvOePo7JSdVr_Sqt0MQwFkc.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 1475."
+  },
+  {
+   "bill": "md-2026-hb-1475",
+   "witness": "Gardner, LáVita",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "Uber Technologies, Inc."
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1wVjrZgzlUy7uQ7otl-f778SLHBuFCx4M.pdf",
+   "quote": "LáVita Gardner Public Policy Manager​ Uber"
+  },
+  {
+   "bill": "md-2026-hb-1475",
+   "witness": "Hill, Matt",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "Public Justice Center"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1uWv-Hg8M9wZF6FVrjJhGvamfxWk46qmH.pdf",
+   "quote": "C. Matthew Hill Public Justice Center 201 North Charles"
+  },
+  {
+   "bill": "md-2026-hb-148",
+   "witness": "Abrams, Hanna",
+   "date": "2026-02-10",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1hR-XSOUAfHmWrvwXvIqJzBL9N5enAAc9.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-hb-148",
+   "witness": "durkin, margaret",
+   "date": "2026-02-10",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1g4vdLrUmU1fH9sWzfr6atMWRO5XKqPpZ.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share concerns on HB 148."
+  },
+  {
+   "bill": "md-2026-hb-148",
+   "witness": "Garagiola, Rob",
+   "date": "2026-02-10",
+   "box": "Compass Advocacy",
+   "organizations": [
+    "Uber Technologies, Inc."
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1rV4Q31Ok8w6OPzaJ2fqoeVBfnNLbDiLy.pdf",
+   "quote": "Uber Technologies, Inc. February 10, 2026 The Honorable Delegate"
+  },
+  {
+   "bill": "md-2026-hb-148",
+   "witness": "O'Halloran, Mike",
+   "date": "2026-02-10",
+   "box": "",
+   "organizations": [],
+   "why": "No testimony on the page."
+  },
+  {
+   "bill": "md-2026-hb-148",
+   "witness": "RASMUSSEN, DENNIS",
+   "date": "2026-02-10",
+   "box": "The Rasmussen Group LLC",
+   "organizations": [
+    "Maryland Mortgage Bankers & Brokers Association, Inc."
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1IY71R5p0BWCQh3hw2AaqqBaYxVGIEuD3.pdf",
+   "quote": "Testimony offered on behalf of: MARYLAND MORTGAGE BANKERS &"
+  },
+  {
+   "bill": "md-2026-hb-148",
+   "witness": "Stokes, Megan",
+   "date": "2026-02-10",
+   "box": "",
+   "organizations": [
+    "CCIA"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/32987_02192026_145946-57.pdf",
+   "quote": "Computer & Communications Industry Association (CCIA), I write to​"
+  },
+  {
+   "bill": "md-2026-hb-148",
+   "witness": "Vetter, Drew",
+   "date": "2026-02-10",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1xyICDZKYmZDlfhl3vWdNXWh7Q-Uh_jcr.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2026-hb-1563",
+   "witness": "Kauffman, Danna",
+   "date": "2026-03-04",
+   "box": "",
+   "organizations": [
+    "LifeSpan Network",
+    "Maryland Chapter of the American College of Emergency Physicians"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1uNj5m5AMNZ3O6EBM7dLKSoX2VYwTP5YX.pdf https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1xsRuQod-rZEWiZCR228Q5ICkC4EM7C-9.pdf",
+   "quote": "On behalf of the LifeSpan Network, the largest and / The Maryland Chapter of the American College of Emergency Physicians"
+  },
+  {
+   "bill": "md-2026-hb-1563",
+   "witness": "Paddy, Michael",
+   "date": "2026-03-04",
+   "box": "Public Policy Partners",
+   "organizations": [
+    "Maryland Occupational Therapy Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1GYiegkxNz1OydXzuEG5JFNRwZzEIcgMJ.pdf",
+   "quote": "The Maryland Occupational Therapy Association (MOTA) supports House Bill"
+  },
+  {
+   "bill": "md-2026-hb-1563",
+   "witness": "State of, Maryland",
+   "date": "2026-03-04",
+   "box": "",
+   "organizations": [
+    "Maryland Health Care Commission"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1Rm-rfCLb_pV7ML40cD84-ibIgZpVKgzJ.pdf",
+   "quote": "the Maryland Health Care Commission respectfully requests a favorable"
+  },
+  {
+   "bill": "md-2026-hb-1563",
+   "witness": "Kauffman, Danna",
+   "date": "2026-03-25",
+   "box": "",
+   "organizations": [
+    "LifeSpan Network"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1tJr2OpC9ML3I7tjFXsxIncBgvQ-T6hA4.pdf",
+   "quote": "On behalf of the LifeSpan Network, the largest and"
+  },
+  {
+   "bill": "md-2026-hb-1563",
+   "witness": "Paddy, Michael",
+   "date": "2026-03-25",
+   "box": "Public Policy Partners",
+   "organizations": [
+    "Maryland Occupational Therapy Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1CaT5gapyfedVCOICdbHoc_cXiLxZmtWD.pdf",
+   "quote": "The Maryland Occupational Therapy Association (MOTA) supports House Bill"
+  },
+  {
+   "bill": "md-2026-hb-184",
+   "witness": "Abrams, Hanna",
+   "date": "2026-02-03",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/jud/1mJpSqkx7uRgAI_0iCvIvndF3icXo-U3f.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-hb-184",
+   "witness": "durkin, margaret",
+   "date": "2026-02-03",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/jud/1ZzbrMhVNcjjGosf75m3o2px7J1g3U1jE.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 184 on identity fraud by"
+  },
+  {
+   "bill": "md-2026-hb-314",
+   "witness": "durkin, margaret",
+   "date": "2026-02-04",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1VNhWb1QlalOnP0_Q8Q5VUvb4mHgo5CjD.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share concerns on HB 314."
+  },
+  {
+   "bill": "md-2026-hb-314",
+   "witness": "Hilberg, Trey",
+   "date": "2026-02-04",
+   "box": "Miles & Stockbridge",
+   "organizations": [
+    "Maryland State Bar Association, Business Law Section"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1CWJ7y5cLOcZqRBp7uLZ1oSzxrtdKImwi.pdf",
+   "quote": "MSBA Business Law Section Council House Bill 314 (Automation"
+  },
+  {
+   "bill": "md-2026-hb-314",
+   "witness": "O'Halloran, Mike",
+   "date": "2026-02-04",
+   "box": "",
+   "organizations": [
+    "NFIB"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1aZQS53R5twObg8EnRF3jwWwD6Pm2htt3.pdf",
+   "quote": "NFIB-Maryland – 60 West St., Suite 101 – Annapolis,"
+  },
+  {
+   "bill": "md-2026-hb-314",
+   "witness": "Vetter, Drew",
+   "date": "2026-02-04",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1je56i4XqkUhm3PLB9CHMXL_SmdJg6kyI.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2026-hb-434",
+   "witness": "Anleu, Brian",
+   "date": "2026-02-19",
+   "box": "",
+   "organizations": [
+    "Apartment and Office Building Association of Metropolitan Washington (AOBA)"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1XaAzho3mcXpanhbMRVZPrAIYcQKNwfnq.pdf",
+   "quote": "The Apartment and Office Building Association (AOBA) of Metropolitan"
+  },
+  {
+   "bill": "md-2026-hb-434",
+   "witness": "Castelli, William",
+   "date": "2026-02-19",
+   "box": "Rifkin, Weiner, Livingston LLC",
+   "organizations": [
+    "Maryland REALTORS"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/16yLKbp3dra0lLB2SNx5RsnNl-cBCE-4t.pdf",
+   "quote": "Maryland REALTORS® oppose HB 434 which prohibits the use"
+  },
+  {
+   "bill": "md-2026-hb-434",
+   "witness": "Jawando, Will",
+   "date": "2026-02-19",
+   "box": "Montgomery County Councilmember",
+   "organizations": [],
+   "why": "One council member's own letter; the county filed separately, for the bill with amendments.",
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/17ZoJbVXKmhluqQbnqUzEbXaZqsFS14-v.pdf",
+   "quote": "Montgomery County Councilmember Will Jawando Testimony Supporting HB0434 (Residential"
+  },
+  {
+   "bill": "md-2026-hb-530",
+   "witness": "Kocik, Jimara",
+   "date": "2026-02-18",
+   "box": "HCAS",
+   "organizations": [],
+   "why": "A parent writing about his or her own child.",
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/wam/1XU_kvz4L2JxnKOcdeL8a8ySLP-BAfZP0.pdf",
+   "quote": "I am a parent of a child who receives"
+  },
+  {
+   "bill": "md-2026-hb-530",
+   "witness": "Rice, Mat",
+   "date": "2026-02-18",
+   "box": "",
+   "organizations": [
+    "People on the Go Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/wam/1z_3YH4V0eDkPpBsfue_mv2tQrKDxD5_w.pdf",
+   "quote": "On behalf of: People on the Go Maryland People"
+  },
+  {
+   "bill": "md-2026-hb-711",
+   "witness": "Abrams, Hanna",
+   "date": "2026-02-24",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1ugihaL2ol627_cpRfkIZdRBaEA00TS55.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-hb-711",
+   "witness": "durkin, margaret",
+   "date": "2026-02-24",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1OPpythg_III2Ps1VfATj3oKvesjfzDSC.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 711."
+  },
+  {
+   "bill": "md-2026-hb-711",
+   "witness": "Enagonio, Liz",
+   "date": "2026-02-24",
+   "box": "",
+   "organizations": [
+    "Indivisible Bowie and Beyond"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1yyqCx16n_0Hug4HiGAlA2yNCdu-IUPY1.pdf",
+   "quote": "on behalf of Indivisible Bowie and Beyond (IBBMD). IBBMD"
+  },
+  {
+   "bill": "md-2026-hb-711",
+   "witness": "Kickenson, Jerry",
+   "date": "2026-02-24",
+   "box": "",
+   "organizations": [
+    "Jews United for Justice"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/186FPr2zEmGUevDddPf7LjItpm7bZ-puU.pdf",
+   "quote": "On behalf of JUFJ, I am submitting this testimony"
+  },
+  {
+   "bill": "md-2026-hb-711",
+   "witness": "Liskin, Laurie",
+   "date": "2026-02-24",
+   "box": "",
+   "organizations": [
+    "Indivisible Howard County"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1qVJsrH_vzn8E_JGMmTP5Ts6UOLWK6iuc.pdf",
+   "quote": "IndivisibleHoCoMD urges the committee to issue a favorable report"
+  },
+  {
+   "bill": "md-2026-hb-711",
+   "witness": "Manuel, Anne",
+   "date": "2026-02-24",
+   "box": "CCAN Action Fund volunteer",
+   "organizations": [],
+   "why": "A volunteer, not the CCAN Action Fund."
+  },
+  {
+   "bill": "md-2026-hb-711",
+   "witness": "Mascioli, William",
+   "date": "2026-02-24",
+   "box": "CCAN Volunteer",
+   "organizations": [],
+   "why": "A volunteer, not the organization."
+  },
+  {
+   "bill": "md-2026-hb-711",
+   "witness": "McDonough, Caitlin",
+   "date": "2026-02-24",
+   "box": "HJM",
+   "organizations": [
+    "Spokeo",
+    "PeopleFinders",
+    "BeenVerified",
+    "PeopleConnect"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1l6PheA5kszNrnTuwUPtwhq3pbnrrlaw1.pdf",
+   "quote": "Our firm represents a coalition of companies (i.e., Spokeo, PeopleFinders, BeenVerified, and People Connect)"
+  },
+  {
+   "bill": "md-2026-hb-712",
+   "witness": "durkin, margaret",
+   "date": "2026-02-25",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/jud/18dVZIo-LrPPCXlK0DMLFjiCjIUFvNlLR.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 712."
+  },
+  {
+   "bill": "md-2026-hb-883",
+   "witness": "Clark, Ashley",
+   "date": "2026-03-03",
+   "box": "Harris Jones & Malone, LLC",
+   "organizations": [
+    "Maryland Psychiatric Society"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1MpZ1d99L4Vb4UBqauGCZQdY9j9CY3QTS.pdf",
+   "quote": "MARYLAND PSYCHIATRIC SOCIETY February 19, 2026 OFFICERS 2025-2026 Ronald"
+  },
+  {
+   "bill": "md-2026-hb-883",
+   "witness": "durkin, margaret",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1N1cxi45G4pAlo38OrEU8TcKhNicQpv_V.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 883."
+  },
+  {
+   "bill": "md-2026-hb-883",
+   "witness": "Mills, Morgan",
+   "date": "2026-03-03",
+   "box": "Compass Government Relations",
+   "organizations": [
+    "NAMI Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1xBPXb7v-RQ6d4EhYdMLju44JqpmDAINS.pdf",
+   "quote": "NAMI Maryland and our 11 local affiliates across the"
+  },
+  {
+   "bill": "md-2026-hb-883",
+   "witness": "Vetter, Drew",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1AjbszTc3_PrNQvyVaK19cZLRUXOzZglQ.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2026-hb-883",
+   "witness": "durkin, margaret",
+   "date": "2026-04-01",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1l2OemWhpKd3eMq-pgiF949f7V-t7qzYH.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 883."
+  },
+  {
+   "bill": "md-2026-hb-883",
+   "witness": "Vetter, Drew",
+   "date": "2026-04-01",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1ehBfw7xZEmyBrTKZob3EZTLsCF30jjni.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2026-hb-895",
+   "witness": "Abrams, Hanna",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1XBZw6ND1K59ztxPh8qhrz78dsniiz1_b.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-hb-895",
+   "witness": "durkin, margaret",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1_0tKccDDw2ACoEXZJz0wFdlfKd95-m8D.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 895."
+  },
+  {
+   "bill": "md-2026-hb-895",
+   "witness": "Hicks, Myles",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "Office of the Governor"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1mNDkUuwJ18P7EssQ9-J2LhgCnX_tZ71E.pdf",
+   "quote": "On behalf of Governor Wes Moore, I urge a"
+  },
+  {
+   "bill": "md-2026-hb-924",
+   "witness": "Jarrett, Beth",
+   "date": "2026-03-04",
+   "box": "",
+   "organizations": [],
+   "why": "No testimony on the page."
+  },
+  {
+   "bill": "md-2026-hb-952",
+   "witness": "Abrams, Hanna",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1kOLYhGUYgtkqyFuEkg1l8DiTEISq5Klf.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-hb-952",
+   "witness": "durkin, margaret",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/16maoo03yvNsIgmtJhs0ruQDcfEU4-3ZN.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 952."
+  },
+  {
+   "bill": "md-2026-hb-952",
+   "witness": "Vetter, Drew",
+   "date": "2026-03-03",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/14lfhqYIvOtYpcytfbK0X2oE9LSq-17qi.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2026-hb-952",
+   "witness": "Abrams, Hanna",
+   "date": "2026-03-26",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1UNDpPVPfxeCLRJBBr1pUe4y_K3hX5xm-.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-hb-952",
+   "witness": "Vetter, Drew",
+   "date": "2026-03-26",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/12NTOKkHZldu5hldn1_zhZtDhe63GX0jc.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2026-hb-995",
+   "witness": "(MD), State of Maryland",
+   "date": "2026-02-25",
+   "box": "",
+   "organizations": [
+    "Maryland Board of Examiners of Psychologists"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1bso5qwnhMccmuHyGNNGdNVbtPTPFBvM4.pdf",
+   "quote": "The Maryland Board of Examiners of Psychologists (the “Board”)"
+  },
+  {
+   "bill": "md-2026-hb-995",
+   "witness": "Clark, Ashley",
+   "date": "2026-02-25",
+   "box": "Harris Jones & Malone, LLC",
+   "organizations": [
+    "Maryland Psychiatric Society"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1bxKEfMtRwQuFAeq2cahc8Acb_KCUZFqD.pdf",
+   "quote": "MARYLAND PSYCHIATRIC SOCIETY February 20, 2026 OFFICERS 2025-2026 Ronald"
+  },
+  {
+   "bill": "md-2026-hb-995",
+   "witness": "durkin, margaret",
+   "date": "2026-02-25",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1dG7SqJI-kc-H4s-cvpUsI46j-hYRB39V.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on HB 995."
+  },
+  {
+   "bill": "md-2026-hb-995",
+   "witness": "Mills, Morgan",
+   "date": "2026-02-25",
+   "box": "Compass Government Relations",
+   "organizations": [
+    "NAMI Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/hlt/1bi5mQu9USMHYfP4JYn8DZg__CC-RJAO0.pdf",
+   "quote": "NAMI Maryland and our 11 local affiliates across the"
+  },
+  {
+   "bill": "md-2026-sb-114",
+   "witness": "Mason, Michael",
+   "date": "2026-04-07",
+   "box": "Providence Strategies LLC",
+   "organizations": [
+    "Tyler Technologies, Inc."
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/gvc/1U9UoDNokQgUbFdf56E2bw8j3Bvf3Icru.pdf",
+   "quote": "Tyler Technologies, Inc. respectfully supports Senate Bill 114. This"
+  },
+  {
+   "bill": "md-2026-sb-141",
+   "witness": "durkin, margaret",
+   "date": "2026-01-21",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/eee/1HHWv8MEogOaKoc5FvKl-a-eHRMC7VaNa.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on SB 141 pertaining to election"
+  },
+  {
+   "bill": "md-2026-sb-141",
+   "witness": "Nelson, Timothy",
+   "date": "2026-01-21",
+   "box": "Brooks Pierce LLP / Maryland-DC-Delaware Broadcasters Association",
+   "organizations": [
+    "Maryland-DC-Delaware Broadcasters Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/eee/1DV3MbfIN8Qt1OzERgV2MncBeiJavy5oW.pdf",
+   "quote": "Counsel to the Maryland-DC-Delaware Broadcasters Association Date: January 19,"
+  },
+  {
+   "bill": "md-2026-sb-141",
+   "witness": "Snyder, Rebecca",
+   "date": "2026-01-21",
+   "box": "",
+   "organizations": [
+    "MDDC Press Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/eee/1Kf6_JhkhfnDYOAyJTYFSi2fbqA8bN3uH.pdf",
+   "quote": "Rebecca Snyder, Executive Director, MDDC Press Association Date: January"
+  },
+  {
+   "bill": "md-2026-sb-141",
+   "witness": "CARRICK, SHARON",
+   "date": "2026-04-01",
+   "box": "",
+   "organizations": [
+    "Maryland Federation of Republican Women"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/gvc/1stmTMp-o5oLeGWEiF4X9R5Vvoc4ZzlIJ.pdf",
+   "quote": "The Maryland Federation of Republican Women understands the goals"
+  },
+  {
+   "bill": "md-2026-sb-141",
+   "witness": "Cost, Pearson",
+   "date": "2026-04-01",
+   "box": "Brooks Pierce LLP / Maryland-DC-Delaware Broadcasters Association",
+   "organizations": [
+    "Maryland-DC-Delaware Broadcasters Association"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/gvc/1iQgjSVHwsbrB2rUtxIW4MQE6usti5gwu.pdf",
+   "quote": "Counsel to the Maryland-DC-Delaware Broadcasters Association Date: Submitted –"
+  },
+  {
+   "bill": "md-2026-sb-387",
+   "witness": "Abrams, Hanna",
+   "date": "2026-02-17",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1usDiumdzv4-3uUUOezOL5I2wPAs_K7LC.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-sb-387",
+   "witness": "durkin, margaret",
+   "date": "2026-02-17",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1FJGQwJgjONY2yLe-Rhx2Vl0jmvbcfytF.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on SB 387."
+  },
+  {
+   "bill": "md-2026-sb-387",
+   "witness": "Hicks, Myles",
+   "date": "2026-02-17",
+   "box": "",
+   "organizations": [],
+   "why": "A one-page summary of the bill; the Office of the Governor signed up separately."
+  },
+  {
+   "bill": "md-2026-sb-387",
+   "witness": "Abrams, Hanna",
+   "date": "2026-03-31",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1QEyR0-BGisBZjGH_wZpkHwLPpTf6rrzM.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-sb-387",
+   "witness": "durkin, margaret",
+   "date": "2026-03-31",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1qPvWKv9Stn8GQREX6Y_UuL6cihEGJSvb.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on SB 387."
+  },
+  {
+   "bill": "md-2026-sb-387",
+   "witness": "Gardner, LáVita",
+   "date": "2026-03-31",
+   "box": "",
+   "organizations": [
+    "Uber Technologies, Inc."
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/ecm/1XLBrnNOKYJslXNOTz-w7blYBDW5Oaj7o.pdf",
+   "quote": "LaVita Gardner Manager, Public Policy Uber Technologies, Inc."
+  },
+  {
+   "bill": "md-2026-sb-504",
+   "witness": "Abrams, Hanna",
+   "date": "2026-02-26",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1aHThRx5Lnqw2XyGIEJlUEAknZbUwDLWq.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-sb-504",
+   "witness": "durkin, margaret",
+   "date": "2026-02-26",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1A5iD25rIz61LsgeicpTFsIRhcdo3pakj.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on SB 504."
+  },
+  {
+   "bill": "md-2026-sb-504",
+   "witness": "Enagonio, Liz",
+   "date": "2026-02-26",
+   "box": "",
+   "organizations": [
+    "Indivisible Bowie and Beyond"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/18J0i4-XvR8JBBitmKpPCFH-UWGya1-HB.pdf",
+   "quote": "on behalf of Indivisible Bowie and Beyond (IBBMD). IBBMD"
+  },
+  {
+   "bill": "md-2026-sb-504",
+   "witness": "Kickenson, Jerry",
+   "date": "2026-02-26",
+   "box": "",
+   "organizations": [
+    "Jews United for Justice"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1ZeAw1Ui9tlXoqKzfuXuj-dOEOXo7ZCHv.pdf",
+   "quote": "On behalf of JUFJ, I am submitting this testimony"
+  },
+  {
+   "bill": "md-2026-sb-504",
+   "witness": "Liskin, Laurie",
+   "date": "2026-02-26",
+   "box": "",
+   "organizations": [
+    "Indivisible Howard County"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1YHaF5ldqy-sHHEAzGY5-syTgb5vNlYJT.pdf",
+   "quote": "IndivisibleHoCoMD urges the committee to issue a favorable report"
+  },
+  {
+   "bill": "md-2026-sb-504",
+   "witness": "Manuel, Anne",
+   "date": "2026-02-26",
+   "box": "CCAN Action Fund volunteer",
+   "organizations": [],
+   "why": "A volunteer, not the CCAN Action Fund."
+  },
+  {
+   "bill": "md-2026-sb-504",
+   "witness": "Mascioli, William",
+   "date": "2026-02-26",
+   "box": "CCAN Volunteer",
+   "organizations": [],
+   "why": "A volunteer, not the organization."
+  },
+  {
+   "bill": "md-2026-sb-597",
+   "witness": "Clark, Andy",
+   "date": "2026-03-11",
+   "box": "",
+   "organizations": [
+    "University System of Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/eee/1k0-m4w4xbIpyJ_2VGrkh00lLauFW8ro3.pdf",
+   "quote": "University System of Maryland (USM) is comprised of twelve"
+  },
+  {
+   "bill": "md-2026-sb-597",
+   "witness": "Darmody, Brian",
+   "date": "2026-03-11",
+   "box": "",
+   "organizations": [
+    "Association of University Research Parks (AURP)"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/eee/1dvJ_z00PEjMjMcas4cn27FyD1CPnxaWA.pdf",
+   "quote": "AURP is an international nonprofit membership organization of research"
+  },
+  {
+   "bill": "md-2026-sb-597",
+   "witness": "Joshi, Anupam",
+   "date": "2026-03-11",
+   "box": "",
+   "organizations": [],
+   "why": "No testimony on the page for this hearing; his testimony at the later one was UMBC's."
+  },
+  {
+   "bill": "md-2026-sb-597",
+   "witness": "Clark, Andy",
+   "date": "2026-03-31",
+   "box": "",
+   "organizations": [
+    "University System of Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/app/1k7HA-y2T1T8gJldcqW4TbrTsVbaF_q75.pdf",
+   "quote": "University System of Maryland (USM) to develop a statewide"
+  },
+  {
+   "bill": "md-2026-sb-597",
+   "witness": "Joshi, Anupam",
+   "date": "2026-03-31",
+   "box": "",
+   "organizations": [
+    "UMBC"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/app/1NGbTihhAm1YEVvP1DTKuwKusdb2YTKwQ.pdf",
+   "quote": "UMBC recognizes the potential of this bill to accelerate"
+  },
+  {
+   "bill": "md-2026-sb-720",
+   "witness": "Ferrell, Nathan",
+   "date": "2026-02-26",
+   "box": "",
+   "organizations": [
+    "Baltimore Teachers Union"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/eee/1YEn0_gY3MzWL5QL1BC8cIwXmG6dLqmtq.pdf",
+   "quote": "The Baltimore Teachers Union is writing in strong support"
+  },
+  {
+   "bill": "md-2026-sb-720",
+   "witness": "Jarrett, Beth",
+   "date": "2026-02-26",
+   "box": "",
+   "organizations": [
+    "Free State PTA"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/eee/1zePQcFr_jmsAtZcnWPeh5CnNEDG1bwD3.pdf",
+   "quote": "Free State PTA (FSPTA) represents over 70,000 volunteer members"
+  },
+  {
+   "bill": "md-2026-sb-720",
+   "witness": "Riley, Denise",
+   "date": "2026-02-26",
+   "box": "",
+   "organizations": [
+    "AFT-Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/eee/1CJfs3OXbuHz5Lr1yhU7jdatE52wMJtfl.pdf",
+   "quote": "AFT Maryland urges a favorable report on SB 720"
+  },
+  {
+   "bill": "md-2026-sb-720",
+   "witness": "Searle, Jacob",
+   "date": "2026-02-26",
+   "box": "Student at Calvert High School",
+   "organizations": [],
+   "why": "A student."
+  },
+  {
+   "bill": "md-2026-sb-720",
+   "witness": "Riley, Denise",
+   "date": "2026-04-01",
+   "box": "",
+   "organizations": [
+    "AFT-Maryland"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/wam/1iCF1iZxq1XbjpICGIPqC92rvgqB3gW2d.pdf",
+   "quote": "AFT Maryland urges a favorable report on SB 720"
+  },
+  {
+   "bill": "md-2026-sb-720",
+   "witness": "Searle, Brad",
+   "date": "2026-04-01",
+   "box": "LaMancha AI and Parent Advocate",
+   "organizations": [
+    "LaMancha AI"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/wam/1BZ4QNIHteaT5ThrKC-UmI6Cj4vAKUVfM.pdf",
+   "quote": "Brad Searle, Founder & CEO, LaMancha AI Position: FAVORABLE"
+  },
+  {
+   "bill": "md-2026-sb-797",
+   "witness": "Elliott, Robyn",
+   "date": "2026-03-04",
+   "box": "",
+   "organizations": [
+    "Maryland Assembly on School-Based Health Care"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1Mn1oEHhlTsCpfrflW60xnRu6GH5FHejV.pdf",
+   "quote": "The Maryland Assembly on School-Based Health Care (MASBHC) supports"
+  },
+  {
+   "bill": "md-2026-sb-797",
+   "witness": "Kauffman, Danna",
+   "date": "2026-03-04",
+   "box": "",
+   "organizations": [
+    "MedChi",
+    "Maryland Chapter of the American College of Emergency Physicians",
+    "Maryland Section of the American College of Obstetricians and Gynecologists",
+    "Maryland Chapter of the American Academy of Pediatrics"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1NNQhVTn5Z7okAkQgDmbXOvNXxCPHzXJ_.pdf",
+   "quote": "On behalf of MedChi, The Maryland State Medical Society, / the Maryland Chapter of the American College of Emergency Physicians, / the Maryland Section of The American College of Obstetricians / the Maryland Chapter of the American Academy of Pediatrics,"
+  },
+  {
+   "bill": "md-2026-sb-797",
+   "witness": "Paddy, Michael",
+   "date": "2026-03-04",
+   "box": "Public Policy Partners",
+   "organizations": [
+    "Maryland Community Health System"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/14JJDGd7XFsHkUTBLoarDhpuIjG4IGT9d.pdf",
+   "quote": "The Maryland Community Health System supports Senate Bill 797"
+  },
+  {
+   "bill": "md-2026-sb-797",
+   "witness": "Wise, Steve",
+   "date": "2026-03-04",
+   "box": "",
+   "organizations": [
+    "Maryland Academy of Family Physicians"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1jTjQ6H2E15HGWQg8ztY5zJjbBiUVeMIC.pdf",
+   "quote": "The Maryland Academy of Family Physicians (MDAFP) is the"
+  },
+  {
+   "bill": "md-2026-sb-8",
+   "witness": "Abrams, Hanna",
+   "date": "2026-01-22",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/jpr/16964DpesSxtNpOF1XFzKq7kHI-O1CbXX.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-sb-8",
+   "witness": "durkin, margaret",
+   "date": "2026-01-22",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/jpr/1-11iQb4GcSoGluIIWQ3cwrjpKfl_lvG5.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on SB 8 on identity fraud by"
+  },
+  {
+   "bill": "md-2026-sb-827",
+   "witness": "Abrams, Hanna",
+   "date": "2026-03-12",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1GvQ_uoeEmJcdt6aoV_jjRQ2We1hnu0LJ.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-sb-827",
+   "witness": "Baucum Colbert, Jordan",
+   "date": "2026-03-12",
+   "box": "M-NCPPC - Senior Government Analyst",
+   "organizations": [
+    "Maryland-National Capital Park and Planning Commission"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/19aZefbbYaogr8MmylwJplpwCvjBOboU1.pdf",
+   "quote": "The Maryland-National Capital Park and Planning Commission (“M-NCPPC” or"
+  },
+  {
+   "bill": "md-2026-sb-827",
+   "witness": "durkin, margaret",
+   "date": "2026-03-12",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1GFLioZ8kTpWH_Vg6LeudTIeXGuRgDQgT.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on SB 827."
+  },
+  {
+   "bill": "md-2026-sb-827",
+   "witness": "Vetter, Drew",
+   "date": "2026-03-12",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1QRocBy9M-f0--gIrwxN6s6DF5n40cEWn.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  },
+  {
+   "bill": "md-2026-sb-889",
+   "witness": "Abrams, Hanna",
+   "date": "2026-03-12",
+   "box": "",
+   "organizations": [
+    "Consumer Protection Division of the Maryland Office of the Attorney General"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1PGGa3Imuxu0-jllayt4uqicKem0vGJaJ.pdf",
+   "quote": "Consumer Protection Division of the Office of the Attorney General"
+  },
+  {
+   "bill": "md-2026-sb-889",
+   "witness": "durkin, margaret",
+   "date": "2026-03-12",
+   "box": "",
+   "organizations": [
+    "TechNet"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1q2CFCYaVOdo1cGsZaZjnIL1xN6QUaBEH.pdf",
+   "quote": "On behalf of TechNet, I’m writing to share comments on SB 889."
+  },
+  {
+   "bill": "md-2026-sb-889",
+   "witness": "Gardner, LáVita",
+   "date": "2026-03-12",
+   "box": "",
+   "organizations": [
+    "Uber Technologies, Inc."
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/11fB2ophX0g7XanXUB6oxWA1e5weCaGBY.pdf",
+   "quote": "LaVita Gardner Public Policy Manager​ Uber Technologies, Inc."
+  },
+  {
+   "bill": "md-2026-sb-889",
+   "witness": "Vetter, Drew",
+   "date": "2026-03-12",
+   "box": "",
+   "organizations": [
+    "Maryland Tech Council"
+   ],
+   "url": "https://mgaleg.maryland.gov/cmte_testimony/2026/fin/1yDd30e2IjUC5ThugKVvG1cePfaEpbMcK.pdf",
+   "quote": "The Maryland Tech Council (MTC), with over 800 members,"
+  }
+ ]
+}

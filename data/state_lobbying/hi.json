@@ -1,95 +1,88 @@
 {
  "state": "HI",
- "source": "Hawaii State Legislature, committee hearing testimony (online testimony form) and committee reports",
+ "source": "Hawaii State Legislature, committee hearing testimony and committee reports",
  "source_url": "https://data.capitol.hawaii.gov/session/measure_indiv.aspx",
- "retrieved_at": "2026-12-21T18:54:52Z",
+ "retrieved_at": "2026-12-22T01:12:56Z",
  "kinds": [
   "positions"
  ],
- "note": "Positions come from the Testifier Position on the Legislature's online testimony form and from committee reports' lists of who testified in support, in opposition or with comments (comments are shown as neutral).",
+ "note": "Positions come from testimony at committee hearings: the position marked on the Legislature's testimony form, committee reports' lists of who testified in support, in opposition or with comments, and organizations' letters where a hearing led to no report. Dates are hearing dates. Comments are shown as neutral.",
  "by_bill": {
   "hi-2025-hb-1231": [
    {
     "organization": "Department of Budget and Finance",
     "position": "neutral",
-    "date": "2025-03-21",
+    "date": "2025-03-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB1231_SD1_SSCR1347_.htm"
    },
    {
     "organization": "Department of Transportation",
     "position": "support",
-    "date": "2025-04-04",
+    "date": "2025-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB1231_SD1_SSCR1801_.htm"
    },
    {
     "organization": "Hawaii Appleseed Center for Law and Economic Justice",
     "position": "support",
-    "date": "2025-04-04",
+    "date": "2025-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB1231_SD1_SSCR1801_.htm"
    },
    {
     "organization": "Hawaii Public Health Institute",
     "position": "support",
-    "date": "2025-04-04",
+    "date": "2025-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB1231_SD1_SSCR1801_.htm"
    },
    {
     "organization": "Hawaiʻi Bicycling League",
     "position": "support",
-    "date": "2025-03-21",
+    "date": "2025-03-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB1231_SD1_SSCR1347_.htm"
    },
    {
     "organization": "Judiciary",
     "position": "neutral",
-    "date": "2025-04-04",
+    "date": "2025-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB1231_SD1_SSCR1801_.htm"
    },
    {
     "organization": "Keiki Injury Prevention Coalition",
     "position": "support",
-    "date": "2025-03-21",
+    "date": "2025-03-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB1231_SD1_SSCR1347_.htm"
    },
    {
     "organization": "Oahu Metropolitan Planning Organization",
     "position": "support",
-    "date": "2025-04-04",
+    "date": "2025-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB1231_SD1_SSCR1801_.htm"
    },
    {
-    "organization": "PATH- People for Active Transportation Hawaii",
-    "position": "support",
-    "date": "2025-04-01",
-    "lobbyist": "Kelly Hudik",
-    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2025/Testimony/HB1231_SD1_TESTIMONY_WAM-JDC_04-01-25_.PDF#page=11"
-   },
-   {
     "organization": "Pearl City Neighborhood Board No. 21",
     "position": "support",
-    "date": "2025-04-04",
+    "date": "2025-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB1231_SD1_SSCR1801_.htm"
    },
    {
     "organization": "People for Active Transportation Hawaii",
     "position": "support",
-    "date": "2025-04-04",
+    "date": "2025-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB1231_SD1_SSCR1801_.htm"
    },
    {
     "organization": "Ulupono Initiative",
     "position": "support",
-    "date": "2025-04-04",
+    "date": "2025-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB1231_SD1_SSCR1801_.htm"
    }
@@ -98,568 +91,628 @@
    {
     "organization": "Department of Health",
     "position": "support",
-    "date": "2025-03-21",
+    "date": "2025-03-19",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1446_.htm"
    },
    {
     "organization": "Department of Human Services",
     "position": "support",
-    "date": "2025-04-03",
+    "date": "2025-03-28",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1901_.htm"
    },
    {
     "organization": "Department of Labor and Industrial Relations",
     "position": "support",
-    "date": "2025-04-03",
+    "date": "2025-03-28",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1901_.htm"
    },
    {
     "organization": "Executive Office on Early Learning",
     "position": "support",
-    "date": "2025-04-03",
+    "date": "2025-03-28",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1901_.htm"
    },
    {
     "organization": "Hawaii P-20 Partnerships for Education",
     "position": "neutral",
-    "date": "2025-02-27",
+    "date": "2025-02-19",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_SD2_SSCR762_.htm"
    },
    {
     "organization": "Hawaii State Commission on the Status of Women",
     "position": "support",
-    "date": "2025-04-03",
+    "date": "2025-03-28",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1901_.htm"
    },
    {
     "organization": "HawaiiKidsCAN",
     "position": "support",
-    "date": "2025-04-03",
+    "date": "2025-03-28",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1901_.htm"
    },
    {
     "organization": "Hawaiʻi Data Collaborative",
     "position": "support",
-    "date": "2025-03-21",
+    "date": "2025-03-19",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1446_.htm"
    },
    {
     "organization": "Hawaiʻi Primary Care Association",
     "position": "support",
-    "date": "2025-02-06",
+    "date": "2025-01-29",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_SD1_SSCR52_.htm"
    },
    {
     "organization": "Hawaiʻi Workforce Funders Collaborative",
     "position": "support",
-    "date": "2025-04-03",
+    "date": "2025-03-28",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1901_.htm"
    },
    {
     "organization": "Office of Enterprise Technology Services",
-    "position": "neutral",
-    "date": "2025-04-03",
+    "position": "support",
+    "date": "2025-03-28",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1901_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2025/Testimony/SB742_HD1_TESTIMONY_FIN_03-28-25_.PDF#page=4"
    },
    {
     "organization": "Office of Hawaiian Affairs",
     "position": "support",
-    "date": "2025-04-03",
+    "date": "2025-03-28",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1901_.htm"
    },
    {
     "organization": "Office of the Governor",
     "position": "support",
-    "date": "2025-04-03",
+    "date": "2025-03-28",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1901_.htm"
    },
    {
     "organization": "Office of Wellness and Resilience",
     "position": "support",
-    "date": "2025-04-03",
+    "date": "2025-03-28",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1901_.htm"
    },
    {
-    "organization": "Senior Advisor for Mental Health and the Justice System to the Governor",
-    "position": "support",
-    "date": "2025-03-21",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1446_.htm"
-   },
-   {
     "organization": "Transform Hawaii Government",
     "position": "support",
-    "date": "2025-02-27",
+    "date": "2025-02-19",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_SD2_SSCR762_.htm"
    },
    {
     "organization": "University of Hawaiʻi System",
     "position": "neutral",
-    "date": "2025-04-03",
+    "date": "2025-03-28",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1901_.htm"
    },
    {
     "organization": "Workforce Development Council",
     "position": "support",
-    "date": "2025-04-03",
+    "date": "2025-03-28",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB742_HD1_HSCR1901_.htm"
    }
   ],
+  "hi-2026-hb-1384": [
+   {
+    "organization": "Office of Enterprise Technology Services",
+    "position": "support",
+    "date": "2025-01-31",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB1384_HD1_HSCR299_.htm"
+   },
+   {
+    "organization": "Ohana Unity Party & Kingdom of The Hawaiian Islands",
+    "position": "neutral",
+    "date": "2025-01-31",
+    "lobbyist": "Master Shelby \"PikachU\" Billionaire",
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2025/Testimony/HB1384_TESTIMONY_ECD_01-31-25_.PDF#page=5"
+   }
+  ],
   "hi-2026-hb-1676": [
+   {
+    "organization": "Democratic Party of Hawaiʻi Education Caucus",
+    "position": "support",
+    "date": "2026-03-23",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1676_HD1_TESTIMONY_EDU-LBT_03-23-26_.PDF#page=10"
+   },
    {
     "organization": "Department of Education",
     "position": "support",
-    "date": "2026-03-05",
+    "date": "2026-03-23",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1676_HD1_HSCR813-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1676_HD1_TESTIMONY_EDU-LBT_03-23-26_.PDF#page=1"
    },
    {
     "organization": "Hawaii Government Employees Association, AFSCME Local 152, AFL-CIO",
     "position": "support",
-    "date": "2026-03-05",
+    "date": "2026-03-23",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1676_HD1_HSCR813-26_.htm"
-   },
-   {
-    "organization": "Hawaiʻi Government Employee Association, AFSCME Local 152, AFL-CIO",
-    "position": "neutral",
-    "date": "2026-02-18",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1676_HD1_HSCR401-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1676_HD1_TESTIMONY_EDU-LBT_03-23-26_.PDF#page=7"
    },
    {
     "organization": "Hawaiʻi State Youth Commission",
     "position": "support",
-    "date": "2026-03-05",
+    "date": "2026-03-23",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1676_HD1_HSCR813-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1676_HD1_TESTIMONY_EDU-LBT_03-23-26_.PDF#page=8"
    },
    {
     "organization": "Office of Enterprise Technology Services",
     "position": "support",
-    "date": "2026-03-05",
+    "date": "2026-03-23",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1676_HD1_HSCR813-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1676_HD1_TESTIMONY_EDU-LBT_03-23-26_.PDF#page=5"
    },
    {
     "organization": "State Public Charter School Commission",
     "position": "support",
-    "date": "2026-03-05",
+    "date": "2026-03-23",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1676_HD1_HSCR813-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1676_HD1_TESTIMONY_EDU-LBT_03-23-26_.PDF#page=4"
    },
    {
     "organization": "University of Hawaii Professional Assembly",
     "position": "support",
-    "date": "2026-03-05",
+    "date": "2026-03-23",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1676_HD1_HSCR813-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1676_HD1_TESTIMONY_EDU-LBT_03-23-26_.PDF#page=6"
    },
    {
     "organization": "University of Hawaiʻi System",
     "position": "support",
-    "date": "2026-03-05",
+    "date": "2026-03-23",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1676_HD1_HSCR813-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1676_HD1_TESTIMONY_EDU-LBT_03-23-26_.PDF#page=3"
+   }
+  ],
+  "hi-2026-hb-1681": [
+   {
+    "organization": "AAUW of Hawaiʻi",
+    "position": "support",
+    "date": "2026-02-10",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1681_TESTIMONY_JHA_02-10-26_.PDF#page=6"
+   },
+   {
+    "organization": "Crime Victim Compensation Commission",
+    "position": "support",
+    "date": "2026-02-10",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1681_TESTIMONY_JHA_02-10-26_.PDF#page=3"
+   },
+   {
+    "organization": "Department of the Attorney General",
+    "position": "neutral",
+    "date": "2026-02-10",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1681_TESTIMONY_JHA_02-10-26_.PDF#page=1"
+   },
+   {
+    "organization": "Imua Alliance",
+    "position": "support",
+    "date": "2026-02-10",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1681_TESTIMONY_JHA_02-10-26_.PDF#page=9"
+   },
+   {
+    "organization": "Motion Picture Association",
+    "position": "amend",
+    "date": "2026-02-10",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1681_TESTIMONY_JHA_02-10-26_.PDF#page=7"
+   },
+   {
+    "organization": "Office of the Public Defender",
+    "position": "neutral",
+    "date": "2026-02-10",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1681_TESTIMONY_JHA_02-10-26_.PDF#page=4"
    }
   ],
   "hi-2026-hb-1782": [
    {
     "organization": "Age Verification Providers Association",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD1_SSCR3356_.htm"
    },
    {
     "organization": "Aloha Independent Living Hawaii",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD1_SSCR3356_.htm"
    },
    {
     "organization": "Catholic Charities Hawaiʻi",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "Charter Communications",
     "position": "neutral",
-    "date": "2026-03-30",
+    "date": "2026-03-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD1_SSCR3356_.htm"
    },
    {
-    "organization": "Children and Screens",
-    "position": "support",
-    "date": "2026-03-06",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_HD3_HSCR1118-26_.htm"
-   },
-   {
     "organization": "Children and Screens: Institute of Digital Media and Child Development",
     "position": "neutral",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm",
+    "earlier": {
+     "position": "support",
+     "until": "2026-03-05"
+    }
    },
    {
     "organization": "CivicNexus",
     "position": "neutral",
-    "date": "2026-02-11",
+    "date": "2026-01-30",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_HD1_HSCR147-26_.htm"
    },
    {
     "organization": "Common Sense Media",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "Computer and Communications Industry Association",
     "position": "oppose",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "CTIA",
-    "position": "oppose",
-    "date": "2026-03-30",
+    "position": "amend",
+    "date": "2026-03-25",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD1_SSCR3356_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1782_HD3_TESTIMONY_HHS-LBT_03-25-26_.PDF#page=28"
    },
    {
     "organization": "Department of Commerce and Consumer Affairs",
-    "position": "support",
-    "date": "2026-03-06",
+    "position": "neutral",
+    "date": "2026-04-02",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_HD3_HSCR1118-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm",
+    "earlier": {
+     "position": "support",
+     "until": "2026-03-05"
+    }
    },
    {
     "organization": "Department of Education",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "Department of the Attorney General",
     "position": "neutral",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "Friends of Kamalani & Lydgate Park",
     "position": "support",
-    "date": "2026-02-11",
+    "date": "2026-01-30",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_HD1_HSCR147-26_.htm"
    },
    {
-    "organization": "Hawaii School for Girls at La Pietra",
-    "position": "support",
-    "date": "2026-01-30",
-    "lobbyist": "Justin Lai",
-    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1782_TESTIMONY_ECD_01-30-26_.PDF#page=73"
-   },
-   {
     "organization": "HawaiiKidsCAN",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "Hawaiʻi Children's Action Network Speaks!",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD1_SSCR3356_.htm"
    },
    {
     "organization": "Hawaiʻi Psychological Association",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD1_SSCR3356_.htm"
    },
    {
     "organization": "Hawaiʻi State Teachers Association",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "Imua Alliance",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "Institute for Family Studies",
     "position": "support",
-    "date": "2026-03-06",
+    "date": "2026-03-05",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_HD3_HSCR1118-26_.htm"
    },
    {
     "organization": "Lou's Quality Home Health Care Services, LLC",
     "position": "support",
-    "date": "2026-02-20",
+    "date": "2026-02-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_HD2_HSCR758-26_.htm"
    },
    {
     "organization": "NetChoice",
     "position": "oppose",
-    "date": "2026-04-10",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
-   },
-   {
-    "organization": "Office of Consumer Protection of the Department of Commerce and Consumer Affairs",
-    "position": "neutral",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "Office of Wellness and Resilience",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "Prince Kūhiō Hawaiian Civic Club",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD1_SSCR3356_.htm"
    },
    {
     "organization": "Public Citizen",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "Retail Merchants of Hawaii",
     "position": "neutral",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "State Health Planning and Development Agency",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "TechNet",
     "position": "neutral",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm",
+    "earlier": {
+     "position": "oppose",
+     "until": "2026-01-30"
+    }
    },
    {
     "organization": "Transparency Coalition",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
    },
    {
     "organization": "Young People's Alliance",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1782_SD2_SSCR3785_.htm"
+   }
+  ],
+  "hi-2026-hb-1887": [
+   {
+    "organization": "Board of Education",
+    "position": "neutral",
+    "date": "2026-02-03",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1887_TESTIMONY_EDN_02-03-26_.PDF#page=7"
+   },
+   {
+    "organization": "Democratic Party of Hawaiʻi Education Caucus",
+    "position": "support",
+    "date": "2026-02-03",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1887_TESTIMONY_EDN_02-03-26_.PDF#page=8"
+   },
+   {
+    "organization": "Department of Education",
+    "position": "neutral",
+    "date": "2026-02-03",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1887_TESTIMONY_EDN_02-03-26_.PDF#page=3"
+   },
+   {
+    "organization": "Department of the Attorney General",
+    "position": "neutral",
+    "date": "2026-02-03",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1887_TESTIMONY_EDN_02-03-26_.PDF#page=1"
+   },
+   {
+    "organization": "Foundation for Individual Rights and Expression",
+    "position": "support",
+    "date": "2026-02-03",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1887_TESTIMONY_EDN_02-03-26_.PDF#page=5"
    }
   ],
   "hi-2026-hb-1963": [
    {
     "organization": "AAUW of Hawaiʻi",
     "position": "support",
-    "date": "2026-02-18",
+    "date": "2026-02-10",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD1_HSCR372-26_.htm"
    },
    {
     "organization": "Children's Justice Center, Hawaiʻi State Chapter",
     "position": "support",
-    "date": "2026-02-18",
+    "date": "2026-02-10",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD1_HSCR372-26_.htm"
    },
    {
     "organization": "Crime Victim Compensation Commission",
     "position": "support",
-    "date": "2026-03-06",
+    "date": "2026-02-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD2_HSCR1125-26_.htm"
-   },
-   {
-    "organization": "Department of the Prosecuting Attorney for the City and County of Honolulu",
-    "position": "support",
-    "date": "2026-02-18",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD1_HSCR372-26_.htm"
    },
    {
     "organization": "Department of the Prosecuting Attorney of the City and County of Honolulu",
     "position": "support",
-    "date": "2026-03-06",
+    "date": "2026-02-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD2_HSCR1125-26_.htm"
    },
    {
-    "organization": "Hawaii State Chapter of Childrens Justice Centers",
-    "position": "support",
-    "date": "2026-02-10",
-    "lobbyist": "Terri Lum",
-    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1963_TESTIMONY_HSH_02-10-26_.PDF#page=15"
-   },
-   {
     "organization": "Hawaiʻi State Coalition Against Domestic Violence",
     "position": "support",
-    "date": "2026-03-06",
+    "date": "2026-02-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD2_HSCR1125-26_.htm"
    },
    {
     "organization": "Hawaiʻi State Commission on the Status of Women",
     "position": "support",
-    "date": "2026-02-18",
+    "date": "2026-02-10",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD1_HSCR372-26_.htm"
    },
    {
     "organization": "Hawaiʻi Women's Coalition",
     "position": "support",
-    "date": "2026-02-18",
+    "date": "2026-02-10",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD1_HSCR372-26_.htm"
    },
    {
     "organization": "Honolulu Police Department",
     "position": "support",
-    "date": "2026-03-06",
+    "date": "2026-02-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD2_HSCR1125-26_.htm"
    },
    {
     "organization": "Imua Alliance",
     "position": "support",
-    "date": "2026-03-06",
+    "date": "2026-02-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD2_HSCR1125-26_.htm"
    },
    {
-    "organization": "Kingdom of The Hawaiian Islands & Ohana Unity party",
+    "organization": "Office of the Public Defender",
+    "position": "neutral",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD2_HSCR1125-26_.htm"
+   },
+   {
+    "organization": "Ohana Unity Party & Kingdom of The Hawaiian Islands",
     "position": "support",
     "date": "2026-02-25",
     "lobbyist": "Shelby \"Pikachu\" Billionaire",
     "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1963_HD1_TESTIMONY_JHA_02-25-26_.PDF#page=13"
    },
    {
-    "organization": "Office of the Public Defender",
-    "position": "neutral",
-    "date": "2026-03-06",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD2_HSCR1125-26_.htm"
-   },
-   {
     "organization": "The Sex Abuse Treatment Center",
     "position": "support",
-    "date": "2026-03-06",
+    "date": "2026-02-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1963_HD2_HSCR1125-26_.htm"
    }
   ],
   "hi-2026-hb-1968": [
    {
-    "organization": "Cares",
+    "organization": "CARES Community Advocacy Research Education Services",
     "position": "support",
-    "date": "2026-02-11",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1968_HD1_HSCR145-26_.htm"
    },
    {
-    "organization": "CARES | Community Advocacy Research Education Services",
-    "position": "support",
-    "date": "2026-02-04",
-    "lobbyist": "Angela Young",
-    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB1968_TESTIMONY_ECD-TOU_02-04-26_.PDF#page=11"
-   },
-   {
     "organization": "Chamber of Commerce Hawaii",
     "position": "support",
-    "date": "2026-02-11",
+    "date": "2026-02-04",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1968_HD1_HSCR145-26_.htm"
+   },
+   {
+    "organization": "County of Hawaiʻi",
+    "position": "support",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1968_HD1_HSCR145-26_.htm"
    },
    {
     "organization": "Hawaii Food Industry Association",
     "position": "support",
-    "date": "2026-02-11",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1968_HD1_HSCR145-26_.htm"
    },
    {
     "organization": "Holomua Collaborative",
     "position": "support",
-    "date": "2026-02-11",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1968_HD1_HSCR145-26_.htm"
    },
    {
     "organization": "Maui Chamber of Commerce",
     "position": "support",
-    "date": "2026-02-11",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1968_HD1_HSCR145-26_.htm"
-   },
-   {
-    "organization": "Mayor of the County of Hawaiʻi",
-    "position": "support",
-    "date": "2026-02-11",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1968_HD1_HSCR145-26_.htm"
    },
    {
     "organization": "Office of Planning and Sustainable Development",
     "position": "neutral",
-    "date": "2026-02-11",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB1968_HD1_HSCR145-26_.htm"
    }
@@ -668,77 +721,74 @@
    {
     "organization": "Advocates for Highway and Auto Safety",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-24",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2033_SD1_SSCR3344_.htm"
    },
    {
     "organization": "American Car Rental Association",
-    "position": "neutral",
-    "date": "2026-04-10",
+    "position": "amend",
+    "date": "2026-04-09",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2033_SD2_SSCR3786_.htm"
-   },
-   {
-    "organization": "City and County of Honolulu Department of Customer Services",
-    "position": "neutral",
-    "date": "2026-04-10",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2033_SD2_SSCR3786_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2033_SD1_TESTIMONY_WAM-JDC_04-09-26_.PDF#page=13"
    },
    {
     "organization": "Department of Customer Services of the City and County of Honolulu",
-    "position": "support",
-    "date": "2026-03-30",
+    "position": "neutral",
+    "date": "2026-04-09",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2033_SD1_SSCR3344_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2033_SD2_SSCR3786_.htm",
+    "earlier": {
+     "position": "support",
+     "until": "2026-03-24"
+    }
    },
    {
     "organization": "Department of Education",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-09",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2033_SD2_SSCR3786_.htm"
    },
    {
     "organization": "Department of the Attorney General",
     "position": "neutral",
-    "date": "2026-04-10",
+    "date": "2026-04-09",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2033_SD2_SSCR3786_.htm"
    },
    {
     "organization": "Department of Transportation",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-09",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2033_SD2_SSCR3786_.htm"
    },
    {
     "organization": "Hawaii Police Department",
     "position": "neutral",
-    "date": "2026-04-10",
+    "date": "2026-04-09",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2033_SD2_SSCR3786_.htm"
    },
    {
     "organization": "Judiciary",
     "position": "neutral",
-    "date": "2026-04-10",
+    "date": "2026-04-09",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2033_SD2_SSCR3786_.htm"
    },
    {
     "organization": "Oahu Metropolitan Planning Organization",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-09",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2033_SD2_SSCR3786_.htm"
    },
    {
     "organization": "Verra Mobility",
     "position": "neutral",
-    "date": "2026-04-10",
+    "date": "2026-04-09",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2033_SD2_SSCR3786_.htm"
    }
@@ -747,98 +797,98 @@
    {
     "organization": "Chamber of Progress",
     "position": "oppose",
-    "date": "2026-02-20",
+    "date": "2026-02-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_HD2_HSCR689-26_.htm"
    },
    {
     "organization": "Computer and Communications Industry Association",
     "position": "neutral",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_SD2_SSCR3740_.htm"
    },
    {
     "organization": "Department of the Attorney General",
     "position": "neutral",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_SD2_SSCR3740_.htm"
    },
    {
     "organization": "Hawaii State Commission on the Status of Women",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_SD2_SSCR3740_.htm"
    },
    {
     "organization": "Hawaiian Island Republican Women",
     "position": "oppose",
-    "date": "2026-03-06",
+    "date": "2026-03-03",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_HD3_HSCR1119-26_.htm"
    },
    {
     "organization": "Imua Alliance",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_SD2_SSCR3740_.htm"
    },
    {
     "organization": "Motion Picture Association",
-    "position": "oppose",
-    "date": "2026-04-10",
+    "position": "amend",
+    "date": "2026-04-02",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_SD2_SSCR3740_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2137_SD1_TESTIMONY_CPN-JDC_04-02-26_.PDF#page=7"
    },
    {
     "organization": "Pride at Work - Hawaiʻi",
     "position": "support",
-    "date": "2026-02-11",
+    "date": "2026-02-06",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_HD1_HSCR152-26_.htm"
    },
    {
+    "organization": "Recording Industry Association of America",
+    "position": "amend",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2137_HD2_TESTIMONY_JHA_03-03-26_.PDF#page=4"
+   },
+   {
     "organization": "SAG-AFTRA",
-    "position": "support",
-    "date": "2026-02-06",
-    "lobbyist": "Malik Haynes",
-    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2137_TESTIMONY_ECD_02-06-26_.PDF#page=27"
+    "position": "amend",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2137_HD2_TESTIMONY_JHA_03-03-26_.PDF#page=4"
    },
    {
     "organization": "SAG-AFTRA Hawaiʻi Local",
     "position": "support",
-    "date": "2026-02-11",
+    "date": "2026-02-06",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_HD1_HSCR152-26_.htm"
    },
    {
-    "organization": "State Commission on the Status of Women",
-    "position": "support",
-    "date": "2026-03-30",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_SD1_SSCR3355_.htm"
-   },
-   {
     "organization": "TechNet",
-    "position": "oppose",
-    "date": "2026-03-30",
+    "position": "amend",
+    "date": "2026-03-23",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_SD1_SSCR3355_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2137_HD3_TESTIMONY_LBT_03-23-26_.PDF#page=2"
    },
    {
     "organization": "University of Hawaii Professional Assembly",
     "position": "support",
-    "date": "2026-04-10",
+    "date": "2026-04-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_SD2_SSCR3740_.htm"
    },
    {
     "organization": "ʻOhina Labs",
     "position": "support",
-    "date": "2026-02-11",
+    "date": "2026-02-06",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2137_HD1_HSCR152-26_.htm"
    }
@@ -847,207 +897,330 @@
    {
     "organization": "Chamber of Progress",
     "position": "oppose",
-    "date": "2026-02-11",
+    "date": "2026-02-06",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2357_HD1_HSCR148-26_.htm"
    },
    {
     "organization": "Department of Business, Economic Development, and Tourism",
     "position": "neutral",
-    "date": "2026-02-11",
+    "date": "2026-02-18",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2357_HD1_HSCR148-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2357_HD1_TESTIMONY_JHA_02-18-26_.PDF#page=3"
    },
    {
     "organization": "Department of the Attorney General",
-    "position": "neutral",
-    "date": "2026-02-11",
+    "position": "oppose",
+    "date": "2026-02-18",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2357_HD1_HSCR148-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2357_HD1_TESTIMONY_JHA_02-18-26_.PDF#page=1"
+   },
+   {
+    "organization": "Digital Media Association",
+    "position": "oppose",
+    "date": "2026-02-18",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2357_HD1_TESTIMONY_JHA_02-18-26_.PDF#page=5"
+   },
+   {
+    "organization": "Internet Coalition",
+    "position": "oppose",
+    "date": "2026-02-18",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2357_HD1_TESTIMONY_JHA_02-18-26_.PDF#page=7"
    }
   ],
   "hi-2026-hb-2458": [
    {
     "organization": "Albertsons Companies",
     "position": "oppose",
-    "date": "2026-03-30",
+    "date": "2026-03-23",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
    },
    {
     "organization": "Chamber of Progress",
     "position": "oppose",
-    "date": "2026-03-06",
+    "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_HD3_HSCR1128-26_.htm"
    },
    {
     "organization": "Consumer Reports",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-23",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
    },
    {
     "organization": "Department of Commerce and Consumer Affairs",
     "position": "neutral",
-    "date": "2026-03-06",
+    "date": "2026-03-23",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_HD3_HSCR1128-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
    },
    {
     "organization": "Department of Human Services",
     "position": "neutral",
-    "date": "2026-02-20",
+    "date": "2026-02-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_HD2_HSCR759-26_.htm"
    },
    {
     "organization": "Green Party of Hawaiʻi",
     "position": "support",
-    "date": "2026-03-06",
+    "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_HD3_HSCR1128-26_.htm"
    },
    {
     "organization": "Hawaiʻi Alliance for Progressive Action",
     "position": "support",
-    "date": "2026-03-06",
+    "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_HD3_HSCR1128-26_.htm"
    },
    {
     "organization": "Hawaiʻi Appleseed Center for Law and Economic Justice",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-23",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
    },
    {
     "organization": "Hawaiʻi Children's Action Network Speaks!",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-23",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
    },
    {
     "organization": "Hawaiʻi Food+ Policy",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-23",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
    },
    {
     "organization": "Hawaiʻi Good Food Alliance",
     "position": "support",
-    "date": "2026-03-06",
+    "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_HD3_HSCR1128-26_.htm"
    },
    {
     "organization": "Hawaiʻi Hunger Action Network",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-23",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
    },
    {
     "organization": "Hawaiʻi Public Health Institute",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-23",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
    },
    {
-    "organization": "Health Eating + Active Living Statewide Coalition",
+    "organization": "Healthy Eating + Active Living Coalition",
     "position": "support",
-    "date": "2026-02-20",
+    "date": "2026-02-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_HD2_HSCR759-26_.htm"
    },
    {
-    "organization": "Office of Consumer Protection of the Department of Commerce and Consumer Affairs",
-    "position": "neutral",
-    "date": "2026-03-30",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
-   },
-   {
     "organization": "Retail Merchants of Hawaiʻi",
     "position": "oppose",
-    "date": "2026-03-30",
+    "date": "2026-03-23",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
    },
    {
     "organization": "TechEquity Action",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-23",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
    },
    {
     "organization": "TechNet",
-    "position": "oppose",
-    "date": "2026-03-30",
+    "position": "amend",
+    "date": "2026-03-23",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2458_HD3_TESTIMONY_LBT_03-23-26_.PDF#page=10"
    },
    {
     "organization": "Towards Justice",
     "position": "neutral",
-    "date": "2026-03-30",
+    "date": "2026-03-23",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
    },
    {
     "organization": "Uber Technologies",
-    "position": "neutral",
-    "date": "2026-03-30",
+    "position": "amend",
+    "date": "2026-03-23",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_SD1_SSCR3354_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2458_HD3_TESTIMONY_LBT_03-23-26_.PDF#page=21"
    },
    {
     "organization": "Wainiha Country Market",
     "position": "support",
-    "date": "2026-03-06",
+    "date": "2026-03-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2458_HD3_HSCR1128-26_.htm"
+   }
+  ],
+  "hi-2026-hb-2499": [
+   {
+    "organization": "Department of Labor and Industrial Relations",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2499_TESTIMONY_ECD_02-06-26_.PDF#page=1"
+   },
+   {
+    "organization": "Hawaiʻi Data Collaborative",
+    "position": "support",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2499_TESTIMONY_ECD_02-06-26_.PDF#page=7"
+   },
+   {
+    "organization": "Navian Hawaii",
+    "position": "support",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2499_TESTIMONY_ECD_02-06-26_.PDF#page=9"
+   },
+   {
+    "organization": "Office of Enterprise Technology Services",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2499_TESTIMONY_ECD_02-06-26_.PDF#page=3"
+   },
+   {
+    "organization": "Office of Information Practices",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2499_TESTIMONY_ECD_02-06-26_.PDF#page=4"
+   }
+  ],
+  "hi-2026-hb-2500": [
+   {
+    "organization": "Computer & Communications Industry Association",
+    "position": "oppose",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2500_TESTIMONY_ECD_02-06-26_.PDF#page=26"
+   },
+   {
+    "organization": "Department of Commerce and Consumer Affairs",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2500_TESTIMONY_ECD_02-06-26_.PDF#page=1"
+   },
+   {
+    "organization": "Department of the Attorney General",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2500_TESTIMONY_ECD_02-06-26_.PDF#page=4"
+   },
+   {
+    "organization": "Hawaii Insurers Council",
+    "position": "amend",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2500_TESTIMONY_ECD_02-06-26_.PDF#page=13"
+   },
+   {
+    "organization": "Hawaiʻi Broadband Office",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2500_TESTIMONY_ECD_02-06-26_.PDF#page=16"
+   },
+   {
+    "organization": "Hawaiʻi Pacific Health",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2500_TESTIMONY_ECD_02-06-26_.PDF#page=11"
+   },
+   {
+    "organization": "Healthcare Association of Hawaii",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2500_TESTIMONY_ECD_02-06-26_.PDF#page=15"
+   },
+   {
+    "organization": "State Privacy & Security Coalition",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2500_TESTIMONY_ECD_02-06-26_.PDF#page=23"
+   },
+   {
+    "organization": "TechNet",
+    "position": "oppose",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2500_TESTIMONY_ECD_02-06-26_.PDF#page=20"
+   },
+   {
+    "organization": "University of Hawaiʻi System",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2500_TESTIMONY_ECD_02-06-26_.PDF#page=6"
+   },
+   {
+    "organization": "Waianae Coast Comprehensive Health Center",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2500_TESTIMONY_ECD_02-06-26_.PDF#page=18"
    }
   ],
   "hi-2026-hb-2502": [
    {
     "organization": "Chamber of Progress",
     "position": "oppose",
-    "date": "2026-02-11",
+    "date": "2026-02-06",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2502_HD1_HSCR146-26_.htm"
    },
    {
     "organization": "Department of Education",
     "position": "support",
-    "date": "2026-02-11",
+    "date": "2026-02-06",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2502_HD1_HSCR146-26_.htm"
    },
    {
     "organization": "Department of the Attorney General",
     "position": "neutral",
-    "date": "2026-02-11",
+    "date": "2026-02-06",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2502_HD1_HSCR146-26_.htm"
    },
    {
     "organization": "Google",
     "position": "support",
-    "date": "2026-02-11",
+    "date": "2026-02-06",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2502_HD1_HSCR146-26_.htm"
    },
    {
     "organization": "Hawaii Teamsters Local 996",
     "position": "support",
-    "date": "2026-02-11",
+    "date": "2026-02-06",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2502_HD1_HSCR146-26_.htm"
    }
@@ -1056,76 +1229,192 @@
    {
     "organization": "Department of Business, Economic Development, and Tourism",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2597_SD1_SSCR3358_.htm"
    },
    {
     "organization": "Department of Transportation",
     "position": "support",
-    "date": "2026-03-05",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2597_HD1_HSCR772-26_.htm"
-   },
-   {
-    "organization": "Enterprise Technology Services",
-    "position": "support",
-    "date": "2026-03-05",
+    "date": "2026-03-02",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2597_HD1_HSCR772-26_.htm"
    },
    {
     "organization": "Hawaiʻi Green Growth",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2597_SD1_SSCR3358_.htm"
    },
    {
     "organization": "Office of Enterprise Technology Services",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2597_SD1_SSCR3358_.htm"
    },
    {
     "organization": "Office of Information Practices",
     "position": "neutral",
-    "date": "2026-03-30",
+    "date": "2026-03-25",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HB2597_SD1_SSCR3358_.htm"
    }
   ],
   "hi-2026-hb-2607": [
    {
+    "organization": "Chamber of Progress",
+    "position": "amend",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2607_TESTIMONY_ECD_02-06-26_.PDF#page=6"
+   },
+   {
+    "organization": "Hawaii State Commission on the Status of Women",
+    "position": "support",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2607_TESTIMONY_ECD_02-06-26_.PDF#page=1"
+   },
+   {
+    "organization": "Hawaiʻi Civil Rights Commission",
+    "position": "neutral",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2607_TESTIMONY_ECD_02-06-26_.PDF#page=2"
+   },
+   {
     "organization": "Pride at Work – Hawai‘i",
     "position": "support",
     "date": "2026-02-06",
     "lobbyist": "Pride at Work – Hawai‘i",
     "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2607_TESTIMONY_ECD_02-06-26_.PDF#page=4"
+   },
+   {
+    "organization": "University of Hawaii Professional Assembly",
+    "position": "support",
+    "date": "2026-02-06",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2607_TESTIMONY_ECD_02-06-26_.PDF#page=5"
    }
   ],
   "hi-2026-hb-2611": [
    {
-    "organization": "50501 Hawaii and General Strike Hawaii",
+    "organization": "50501 Hawaii",
     "position": "support",
     "date": "2026-02-11",
     "lobbyist": "Tasman Kekai Mattox",
     "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2611_TESTIMONY_HSG_02-11-26_.PDF#page=9"
+   },
+   {
+    "organization": "Department of the Attorney General",
+    "position": "oppose",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2611_TESTIMONY_HSG_02-11-26_.PDF#page=1"
+   },
+   {
+    "organization": "General Strike Hawaii",
+    "position": "support",
+    "date": "2026-02-11",
+    "lobbyist": "Tasman Kekai Mattox",
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2611_TESTIMONY_HSG_02-11-26_.PDF#page=9"
+   },
+   {
+    "organization": "Hawaiʻi Association of REALTORS",
+    "position": "neutral",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2611_TESTIMONY_HSG_02-11-26_.PDF#page=7"
+   },
+   {
+    "organization": "Hawaiʻi Civil Rights Commission",
+    "position": "support",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2611_TESTIMONY_HSG_02-11-26_.PDF#page=5"
+   },
+   {
+    "organization": "Hoaloha Project",
+    "position": "support",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HB2611_TESTIMONY_HSG_02-11-26_.PDF#page=10"
+   }
+  ],
+  "hi-2026-hb-546": [
+   {
+    "organization": "Hawaiʻi Technology Development Corporation",
+    "position": "support",
+    "date": "2025-02-07",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB546_HD1_HSCR336_.htm"
+   },
+   {
+    "organization": "Ohana Unity Party & Kingdom of The Hawaiian Islands",
+    "position": "support",
+    "date": "2025-03-18",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB546_SD1_SSCR1207_.htm"
+   },
+   {
+    "organization": "University of Hawaii Professional Assembly",
+    "position": "support",
+    "date": "2025-03-18",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB546_SD1_SSCR1207_.htm"
+   },
+   {
+    "organization": "University of Hawaiʻi System",
+    "position": "support",
+    "date": "2025-03-18",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB546_SD1_SSCR1207_.htm"
+   }
+  ],
+  "hi-2026-hb-639": [
+   {
+    "organization": "Chamber of Commerce Hawaii",
+    "position": "oppose",
+    "date": "2025-01-31",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB639_HD1_HSCR167_.htm"
+   },
+   {
+    "organization": "Department of Commerce and Consumer Affairs",
+    "position": "amend",
+    "date": "2025-01-31",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2025/Testimony/HB639_TESTIMONY_ECD_01-31-25_.PDF#page=3"
+   },
+   {
+    "organization": "Public Citizen",
+    "position": "support",
+    "date": "2025-01-31",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB639_HD1_HSCR167_.htm"
+   },
+   {
+    "organization": "TechNet",
+    "position": "oppose",
+    "date": "2025-01-31",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/HB639_HD1_HSCR167_.htm"
    }
   ],
   "hi-2026-hcr-192": [
    {
     "organization": "Aloha Independent Living Hawaii",
     "position": "support",
-    "date": "2026-04-09",
+    "date": "2026-04-07",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HCR192_HSCR1890-26_.htm"
    },
    {
     "organization": "Hawaii Civil Rights Commission",
     "position": "neutral",
-    "date": "2026-04-09",
+    "date": "2026-04-07",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HCR192_HSCR1890-26_.htm"
    }
@@ -1134,21 +1423,21 @@
    {
     "organization": "Democratic Party of Hawaiʻi Education Caucus",
     "position": "support",
-    "date": "2026-04-02",
+    "date": "2026-03-31",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HCR44_HSCR1791-26_.htm"
    },
    {
     "organization": "Department of Education",
     "position": "neutral",
-    "date": "2026-04-02",
+    "date": "2026-03-31",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HCR44_HSCR1791-26_.htm"
    },
    {
     "organization": "Kūlia Academy",
     "position": "support",
-    "date": "2026-04-02",
+    "date": "2026-03-31",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HCR44_HSCR1791-26_.htm"
    }
@@ -1157,23 +1446,143 @@
    {
     "organization": "Department of Transportation",
     "position": "support",
-    "date": "2026-04-02",
+    "date": "2026-04-08",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/HCR55_HD1_HSCR1692-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/HCR55_HD1_TESTIMONY_ECD_04-08-26_.PDF#page=1"
+   }
+  ],
+  "hi-2026-sb-1156": [
+   {
+    "organization": "Department of the Attorney General",
+    "position": "neutral",
+    "date": "2025-02-07",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2025/Testimony/SB1156_TESTIMONY_LBT_02-07-25_.PDF#page=1"
+   },
+   {
+    "organization": "Hawaii State Commission on the Status of Women",
+    "position": "neutral",
+    "date": "2025-02-07",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2025/Testimony/SB1156_TESTIMONY_LBT_02-07-25_.PDF#page=3"
+   }
+  ],
+  "hi-2026-sb-1563": [
+   {
+    "organization": "AARP Hawaiʻi",
+    "position": "support",
+    "date": "2025-02-10",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB1563_SD1_SSCR494_.htm"
+   },
+   {
+    "organization": "Department of Commerce and Consumer Affairs",
+    "position": "neutral",
+    "date": "2025-02-10",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB1563_SD1_SSCR494_.htm"
+   },
+   {
+    "organization": "Hawaii Insurers Council",
+    "position": "oppose",
+    "date": "2025-02-10",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB1563_SD1_SSCR494_.htm"
+   },
+   {
+    "organization": "National Association of Mutual Insurance Companies",
+    "position": "oppose",
+    "date": "2025-02-10",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB1563_SD1_SSCR494_.htm"
+   }
+  ],
+  "hi-2026-sb-1622": [
+   {
+    "organization": "The Chamber of Commerce Hawaii",
+    "position": "support",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB1622_SD1_SSCR867_.htm"
+   },
+   {
+    "organization": "University of Hawaii Professional Assembly",
+    "position": "support",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB1622_SD1_SSCR867_.htm"
+   },
+   {
+    "organization": "University of Hawaii System",
+    "position": "support",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/session2025/CommReports/SB1622_SD1_SSCR867_.htm"
+   }
+  ],
+  "hi-2026-sb-2036": [
+   {
+    "organization": "Chamber of Progress",
+    "position": "oppose",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2036_TESTIMONY_LBT_02-11-26_.PDF#page=8"
+   },
+   {
+    "organization": "Department of Commerce and Consumer Affairs",
+    "position": "neutral",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2036_TESTIMONY_LBT_02-11-26_.PDF#page=3"
+   },
+   {
+    "organization": "Expedia Group",
+    "position": "neutral",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2036_TESTIMONY_LBT_02-11-26_.PDF#page=20"
+   },
+   {
+    "organization": "Hawaii Credit Union League",
+    "position": "neutral",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2036_TESTIMONY_LBT_02-11-26_.PDF#page=19"
+   },
+   {
+    "organization": "Office of Hawaiian Affairs",
+    "position": "support",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2036_TESTIMONY_LBT_02-11-26_.PDF#page=1"
+   },
+   {
+    "organization": "Retail Merchants of Hawaiʻi",
+    "position": "oppose",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2036_TESTIMONY_LBT_02-11-26_.PDF#page=6"
+   },
+   {
+    "organization": "TechNet",
+    "position": "oppose",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2036_TESTIMONY_LBT_02-11-26_.PDF#page=12"
    }
   ],
   "hi-2026-sb-2076": [
    {
     "organization": "Recording Industry Association of America",
     "position": "neutral",
-    "date": "2026-02-06",
+    "date": "2026-01-30",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2076_SD1_SSCR2113_.htm"
    },
    {
     "organization": "SAG-AFTRA Hawaii Local",
     "position": "support",
-    "date": "2026-02-06",
+    "date": "2026-01-30",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2076_SD1_SSCR2113_.htm"
    }
@@ -1182,63 +1591,63 @@
    {
     "organization": "Crime Victim Compensation Commission",
     "position": "support",
-    "date": "2026-04-09",
+    "date": "2026-03-19",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2135_HD1_HSCR1975-26_.htm"
    },
    {
     "organization": "Department of the Attorney General",
     "position": "neutral",
-    "date": "2026-04-09",
+    "date": "2026-03-19",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2135_HD1_HSCR1975-26_.htm"
    },
    {
     "organization": "Department of the Prosecuting Attorney of the City and County of Honolulu",
     "position": "support",
-    "date": "2026-04-09",
+    "date": "2026-03-19",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2135_HD1_HSCR1975-26_.htm"
    },
    {
     "organization": "Department of the Prosecuting Attorney of the County of Maui",
     "position": "support",
-    "date": "2026-04-09",
+    "date": "2026-03-19",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2135_HD1_HSCR1975-26_.htm"
    },
    {
     "organization": "Hawaii State Commission on the Status of Women",
     "position": "support",
-    "date": "2026-04-09",
+    "date": "2026-03-19",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2135_HD1_HSCR1975-26_.htm"
    },
    {
     "organization": "Imua Alliance",
-    "position": "neutral",
-    "date": "2026-04-09",
+    "position": "support",
+    "date": "2026-03-19",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2135_HD1_HSCR1975-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2135_SD2_TESTIMONY_JHA_03-19-26_.PDF#page=11"
    },
    {
     "organization": "Libertarian Party of Hawaii",
     "position": "oppose",
-    "date": "2026-02-12",
+    "date": "2026-01-28",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2135_SD1_SSCR2218_.htm"
    },
    {
     "organization": "Motion Picture Association",
-    "position": "neutral",
-    "date": "2026-02-12",
+    "position": "amend",
+    "date": "2026-01-28",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2135_SD1_SSCR2218_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2135_TESTIMONY_LBT_01-28-26_.PDF#page=8"
    },
    {
     "organization": "TechNet",
     "position": "neutral",
-    "date": "2026-04-09",
+    "date": "2026-03-19",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2135_HD1_HSCR1975-26_.htm"
    }
@@ -1247,54 +1656,91 @@
    {
     "organization": "ATA Action",
     "position": "neutral",
-    "date": "2026-02-18",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2281_SD1_SSCR2357_.htm"
    },
    {
     "organization": "Department of Health",
     "position": "neutral",
-    "date": "2026-02-18",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2281_SD1_SSCR2357_.htm"
    },
    {
     "organization": "Hawaii Medical Association",
     "position": "neutral",
-    "date": "2026-02-18",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2281_SD1_SSCR2357_.htm"
    },
    {
     "organization": "Hawaiʻi Pacific Health",
     "position": "neutral",
-    "date": "2026-02-18",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2281_SD1_SSCR2357_.htm"
    },
    {
     "organization": "Healthcare Association of Hawaii",
     "position": "neutral",
-    "date": "2026-02-18",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2281_SD1_SSCR2357_.htm"
    },
    {
     "organization": "State Health Planning and Development Agency",
     "position": "support",
-    "date": "2026-02-18",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2281_SD1_SSCR2357_.htm"
    },
    {
     "organization": "TechNet",
     "position": "neutral",
-    "date": "2026-02-18",
+    "date": "2026-02-04",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2281_SD1_SSCR2357_.htm"
    }
   ],
+  "hi-2026-sb-2304": [
+   {
+    "organization": "Department of the Attorney General",
+    "position": "neutral",
+    "date": "2026-01-30",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2304_TESTIMONY_LBT_01-30-26_.PDF#page=1"
+   },
+   {
+    "organization": "Department of the Prosecuting Attorney of the City and County of Honolulu",
+    "position": "oppose",
+    "date": "2026-01-30",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2304_TESTIMONY_LBT_01-30-26_.PDF#page=3"
+   },
+   {
+    "organization": "Department of the Prosecuting Attorney of the County of Maui",
+    "position": "support",
+    "date": "2026-01-30",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2304_TESTIMONY_LBT_01-30-26_.PDF#page=2"
+   },
+   {
+    "organization": "Honolulu Police Department",
+    "position": "support",
+    "date": "2026-01-30",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2304_TESTIMONY_LBT_01-30-26_.PDF#page=5"
+   }
+  ],
   "hi-2026-sb-2690": [
+   {
+    "organization": "AARP Hawaiʻi",
+    "position": "support",
+    "date": "2026-02-17",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2690_TESTIMONY_HHS-CPN_02-17-26_.PDF#page=7"
+   },
    {
     "organization": "American Academy of Pediatrics, Hawaii Chapter",
     "position": "support",
@@ -1303,67 +1749,130 @@
     "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2690_TESTIMONY_HHS-CPN_02-17-26_.PDF#page=12"
    },
    {
+    "organization": "Department of Commerce and Consumer Affairs",
+    "position": "neutral",
+    "date": "2026-02-17",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2690_TESTIMONY_HHS-CPN_02-17-26_.PDF#page=3"
+   },
+   {
+    "organization": "Department of Human Services",
+    "position": "neutral",
+    "date": "2026-02-17",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2690_TESTIMONY_HHS-CPN_02-17-26_.PDF#page=36"
+   },
+   {
+    "organization": "Hawaii Association of Health Plans",
+    "position": "neutral",
+    "date": "2026-02-17",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2690_TESTIMONY_HHS-CPN_02-17-26_.PDF#page=35"
+   },
+   {
     "organization": "Hawaii Healthcare Task Force",
     "position": "support",
     "date": "2026-02-17",
     "lobbyist": "Esther Smith",
     "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2690_TESTIMONY_HHS-CPN_02-17-26_.PDF#page=14"
+   },
+   {
+    "organization": "Hawaii Medical Association",
+    "position": "support",
+    "date": "2026-02-17",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2690_TESTIMONY_HHS-CPN_02-17-26_.PDF#page=18"
+   },
+   {
+    "organization": "Hawaii Medical Service Association",
+    "position": "neutral",
+    "date": "2026-02-17",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2690_TESTIMONY_HHS-CPN_02-17-26_.PDF#page=21"
+   },
+   {
+    "organization": "Hawaiʻi Primary Care Association",
+    "position": "neutral",
+    "date": "2026-02-17",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2690_TESTIMONY_HHS-CPN_02-17-26_.PDF#page=16"
+   },
+   {
+    "organization": "Kuakini Health System",
+    "position": "neutral",
+    "date": "2026-02-17",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2690_TESTIMONY_HHS-CPN_02-17-26_.PDF#page=38"
+   },
+   {
+    "organization": "State Health Planning and Development Agency",
+    "position": "support",
+    "date": "2026-02-17",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2690_TESTIMONY_HHS-CPN_02-17-26_.PDF#page=1"
+   },
+   {
+    "organization": "ʻAhahui o nā Kauka",
+    "position": "support",
+    "date": "2026-02-17",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2690_TESTIMONY_HHS-CPN_02-17-26_.PDF#page=10"
    }
   ],
   "hi-2026-sb-2908": [
    {
     "organization": "American Institute of Architects, Hawaiʻi State Council",
-    "position": "oppose",
-    "date": "2026-03-20",
+    "position": "amend",
+    "date": "2026-03-18",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2908_HD1_HSCR1275-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2908_SD1_TESTIMONY_ECD_03-18-26_.PDF#page=5"
    },
    {
     "organization": "Chamber of Commerce Hawaii",
     "position": "support",
-    "date": "2026-03-20",
+    "date": "2026-03-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2908_HD1_HSCR1275-26_.htm"
    },
    {
     "organization": "Hawaii Food Industry Association",
     "position": "support",
-    "date": "2026-03-20",
+    "date": "2026-03-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2908_HD1_HSCR1275-26_.htm"
    },
    {
     "organization": "Holomua Collaborative",
     "position": "support",
-    "date": "2026-03-20",
+    "date": "2026-03-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2908_HD1_HSCR1275-26_.htm"
    },
    {
     "organization": "Maui Chamber of Commerce",
     "position": "support",
-    "date": "2026-03-20",
+    "date": "2026-03-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2908_HD1_HSCR1275-26_.htm"
    },
    {
     "organization": "Office of Hawaiian Affairs",
     "position": "support",
-    "date": "2026-03-20",
+    "date": "2026-03-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2908_HD1_HSCR1275-26_.htm"
    },
    {
     "organization": "Office of Planning and Sustainable Development",
     "position": "neutral",
-    "date": "2026-03-20",
+    "date": "2026-03-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2908_HD1_HSCR1275-26_.htm"
    },
    {
     "organization": "Retail Merchants of Hawaiʻi",
     "position": "support",
-    "date": "2026-03-20",
+    "date": "2026-03-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2908_HD1_HSCR1275-26_.htm"
    }
@@ -1371,234 +1880,294 @@
   "hi-2026-sb-2948": [
    {
     "organization": "Alliance for Responsible Consumer Legal Funding",
-    "position": "neutral",
-    "date": "2026-03-30",
+    "position": "amend",
+    "date": "2026-03-24",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2948_HD2_HSCR1545-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2948_HD1_TESTIMONY_JHA_03-24-26_.PDF#page=7"
    },
    {
     "organization": "American Property Casualty Insurance Association",
     "position": "support",
-    "date": "2026-02-19",
+    "date": "2026-02-11",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2948_SD1_SSCR2395_.htm"
    },
    {
     "organization": "Department of Commerce and Consumer Affairs",
     "position": "neutral",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2948_HD1_HSCR1240-26_.htm"
-   },
-   {
-    "organization": "Department of Commerce and Consumer Affairs' Insurance Division",
-    "position": "neutral",
-    "date": "2026-03-30",
+    "date": "2026-03-24",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2948_HD2_HSCR1545-26_.htm"
    },
    {
     "organization": "Department of the Attorney General",
     "position": "neutral",
-    "date": "2026-03-19",
+    "date": "2026-03-17",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2948_HD1_HSCR1240-26_.htm"
    },
    {
     "organization": "Hawaii Association for Justice",
-    "position": "oppose",
-    "date": "2026-03-30",
+    "position": "amend",
+    "date": "2026-03-24",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2948_HD2_HSCR1545-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2948_HD1_TESTIMONY_JHA_03-24-26_.PDF#page=10"
    },
    {
     "organization": "Hawaii Insurers Council",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-24",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2948_HD2_HSCR1545-26_.htm"
    },
    {
-    "organization": "Insurance Division of the Department of Commerce and Consumer Affairs",
-    "position": "neutral",
-    "date": "2026-03-06",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2948_SD2_SSCR2956_.htm"
-   },
-   {
     "organization": "National Association of Mutual Insurance Companies",
-    "position": "neutral",
-    "date": "2026-03-19",
+    "position": "amend",
+    "date": "2026-03-17",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2948_HD1_HSCR1240-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2948_SD2_TESTIMONY_CPC_03-17-26_.PDF#page=7"
    },
    {
     "organization": "National Insurance Crime Bureau",
     "position": "support",
-    "date": "2026-03-30",
+    "date": "2026-03-24",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB2948_HD2_HSCR1545-26_.htm"
+   }
+  ],
+  "hi-2026-sb-2967": [
+   {
+    "organization": "AdvaMed",
+    "position": "neutral",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2967_TESTIMONY_LBT_02-11-26_.PDF#page=12"
+   },
+   {
+    "organization": "Consumer Data Industry Association",
+    "position": "amend",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2967_TESTIMONY_LBT_02-11-26_.PDF#page=6"
+   },
+   {
+    "organization": "Department of Commerce and Consumer Affairs",
+    "position": "neutral",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2967_TESTIMONY_LBT_02-11-26_.PDF#page=1"
+   },
+   {
+    "organization": "Hawaii Credit Union League",
+    "position": "oppose",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2967_TESTIMONY_LBT_02-11-26_.PDF#page=18"
+   },
+   {
+    "organization": "Hawaii Financial Services Association",
+    "position": "oppose",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2967_TESTIMONY_LBT_02-11-26_.PDF#page=17"
+   },
+   {
+    "organization": "Hawaii Insurers Council",
+    "position": "amend",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2967_TESTIMONY_LBT_02-11-26_.PDF#page=15"
+   },
+   {
+    "organization": "Mortgage Bankers Association of Hawaii",
+    "position": "oppose",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2967_TESTIMONY_LBT_02-11-26_.PDF#page=8"
+   },
+   {
+    "organization": "Receivables Management Association International",
+    "position": "oppose",
+    "date": "2026-02-11",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB2967_TESTIMONY_LBT_02-11-26_.PDF#page=4"
    }
   ],
   "hi-2026-sb-3001": [
    {
     "organization": "Aidgentic LLC",
     "position": "oppose",
-    "date": "2026-02-19",
+    "date": "2026-02-10",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_SD1_SSCR2388_.htm"
    },
    {
     "organization": "Aloha Independent Living Hawaii",
     "position": "support",
-    "date": "2026-04-08",
+    "date": "2026-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
    },
    {
     "organization": "Charter Communications",
     "position": "neutral",
-    "date": "2026-04-08",
+    "date": "2026-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
    },
    {
     "organization": "Computer & Communications Industry Association",
     "position": "oppose",
-    "date": "2026-04-08",
+    "date": "2026-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
    },
    {
     "organization": "CTIA",
-    "position": "neutral",
-    "date": "2026-04-08",
+    "position": "amend",
+    "date": "2026-04-01",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB3001_HD2_TESTIMONY_JHA_04-01-26_.PDF#page=24"
    },
    {
     "organization": "Department of Commerce and Consumer Affairs",
     "position": "neutral",
-    "date": "2026-04-08",
+    "date": "2026-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
    },
    {
     "organization": "Department of Education",
     "position": "support",
-    "date": "2026-04-08",
+    "date": "2026-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
    },
    {
-    "organization": "Department of Health",
-    "position": "support",
-    "date": "2026-02-19",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_SD1_SSCR2388_.htm"
-   },
-   {
     "organization": "Department of the Attorney General",
     "position": "neutral",
-    "date": "2026-04-08",
+    "date": "2026-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
    },
    {
     "organization": "Entertainment Software Association",
-    "position": "oppose",
-    "date": "2026-04-08",
+    "position": "amend",
+    "date": "2026-04-01",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB3001_HD2_TESTIMONY_JHA_04-01-26_.PDF#page=38"
    },
    {
     "organization": "Google",
     "position": "support",
-    "date": "2026-04-08",
+    "date": "2026-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
    },
    {
     "organization": "Imua Alliance",
     "position": "support",
-    "date": "2026-04-08",
+    "date": "2026-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
    },
    {
     "organization": "NetChoice",
     "position": "oppose",
-    "date": "2026-03-20",
+    "date": "2026-03-18",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD1_HSCR1269-26_.htm"
    },
    {
-    "organization": "Office of Consumer Protection of the Department of Commerce and Consumer Affairs",
-    "position": "neutral",
-    "date": "2026-03-06",
-    "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_SD2_SSCR3078_.htm"
-   },
-   {
     "organization": "Office of Wellness and Resilience",
     "position": "support",
-    "date": "2026-04-08",
+    "date": "2026-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
    },
    {
     "organization": "State Council on Mental Health",
     "position": "support",
-    "date": "2026-04-08",
+    "date": "2026-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
    },
    {
     "organization": "State Health Planning and Development Agency",
     "position": "support",
-    "date": "2026-04-08",
+    "date": "2026-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
    },
    {
     "organization": "TechNet",
     "position": "neutral",
-    "date": "2026-03-30",
+    "date": "2026-03-24",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD2_HSCR1484-26_.htm"
    },
    {
     "organization": "Transparency Coalition",
     "position": "support",
-    "date": "2026-04-08",
+    "date": "2026-04-01",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
    },
    {
     "organization": "Young People's Alliance",
-    "position": "neutral",
-    "date": "2026-04-08",
+    "position": "support",
+    "date": "2026-04-01",
     "lobbyist": null,
-    "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SB3001_HD3_HSCR1829-26_.htm"
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2026/Testimony/SB3001_HD2_TESTIMONY_JHA_04-01-26_.PDF#page=13"
+   }
+  ],
+  "hi-2026-sb-640": [
+   {
+    "organization": "CARES Community Advocacy Research Education Services",
+    "position": "neutral",
+    "date": "2025-02-07",
+    "lobbyist": "Angela Young",
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2025/Testimony/SB640_TESTIMONY_CPN-LBT_02-07-25_.PDF#page=6"
+   },
+   {
+    "organization": "Chamber of Commerce Hawaii",
+    "position": "oppose",
+    "date": "2025-02-07",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2025/Testimony/SB640_TESTIMONY_CPN-LBT_02-07-25_.PDF#page=5"
+   },
+   {
+    "organization": "Department of Commerce and Consumer Affairs",
+    "position": "neutral",
+    "date": "2025-02-07",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2025/Testimony/SB640_TESTIMONY_CPN-LBT_02-07-25_.PDF#page=1"
+   },
+   {
+    "organization": "TechNet",
+    "position": "oppose",
+    "date": "2025-02-07",
+    "lobbyist": null,
+    "source_url": "https://data.capitol.hawaii.gov/sessions/Session2025/Testimony/SB640_TESTIMONY_CPN-LBT_02-07-25_.PDF#page=3"
    }
   ],
   "hi-2026-scr-184": [
    {
     "organization": "Aloha Independent Living Hawaii",
     "position": "support",
-    "date": "2026-04-24",
+    "date": "2026-04-22",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SCR184_HSCR2253-26_.htm"
    },
    {
     "organization": "Hawaiʻi Civil Rights Commission",
     "position": "neutral",
-    "date": "2026-04-24",
+    "date": "2026-04-22",
     "lobbyist": null,
     "source_url": "https://data.capitol.hawaii.gov/sessions/session2026/CommReports/SCR184_HSCR2253-26_.htm"
    },
    {
-    "organization": "Kingdom of The Hawaiian Islands & Ohana Unity Party",
+    "organization": "Ohana Unity Party & Kingdom of The Hawaiian Islands",
     "position": "support",
     "date": "2026-04-02",
     "lobbyist": "Shelby Pikachu Billionaire",

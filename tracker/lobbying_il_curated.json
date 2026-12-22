@@ -1,0 +1,388 @@
+{
+ "about": "What tracker/lobbying_il.py cannot tell from an Illinois witness slip by rule. Entries were read from the slips on ilga.gov (December 22, 2026); one resting on another page has its url. A null organization means the slip speaks for no organization.",
+ "became_ai_bills": {
+  "il-2025-sb-1920": {
+   "ai_added": "2025-05-08",
+   "why": "The bill heard on March 18, April 23 and April 30, 2025 asked schools to teach American Sign Language. House Floor Amendment 1, filed on May 8, replaced it with statewide guidance on artificial intelligence in schools, so slips from before then are left out.",
+   "quote": "by replacing everything after the enacting clause with the following ... Artificial intelligence. (a) The State Board of Education",
+   "url": "https://ftp.ilga.gov/legislation/104/SB/10400SB1920ham001.htm"
+  }
+ },
+ "dropped_amendments": [
+  {
+   "bill": "il-2025-hb-2949",
+   "legdocid": 211419,
+   "why": "Senate Floor Amendment 2 was tabled on May 31, 2026, the day of the hearing; the budget act that passed is Senate Floor Amendment 3.",
+   "quote": "Senate Floor Amendment No. 2 Tabled Pursuant to Rule 5-4(a)",
+   "url": "https://ftp.ilga.gov/legislation/104/BillStatus/XML/10400HB2949.xml"
+  }
+ ],
+ "employers": {
+  "Caterpillar": "Filed on a student suicide bill with Representing blank.",
+  "Sprout Social": "Filed on a school biometrics bill with Representing blank.",
+  "Soundwater Technologies": "Filed on a student suicide bill with Representing blank.",
+  "Ddcc": "Filed on a student suicide bill with Representing blank."
+ },
+ "entries": [
+  {
+   "bill": "il-2025-hb-0031",
+   "firm": "City of Warrenville",
+   "representing": "",
+   "organization": "City of Warrenville",
+   "why": "Filed by the city's mayor, in office until the spring of 2025, with Representing blank.",
+   "quote": "five-term Warrenville mayor (April 2025)",
+   "url": "https://www.shawlocal.com/my-suburban-life/news/2025/04/07/a-time-for-change-meet-the-class-of-new-mayors-in-dupage-county"
+  },
+  {
+   "bill": "il-2025-hb-0031",
+   "firm": "Village of Addison",
+   "representing": "Residents of Addison",
+   "organization": "Village of Addison",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-0031",
+   "firm": "Village of Burr Ridge",
+   "representing": "",
+   "organization": "Village of Burr Ridge",
+   "why": "Filed by the village's mayor, with Representing blank.",
+   "quote": "mayor of the Village of Burr Ridge (February 13, 2025)",
+   "url": "https://cmap.illinois.gov/news-updates/cmap-board-spotlight-gary-grasso-mayor-of-burr-ridge-represents-dupage-county/"
+  },
+  {
+   "bill": "il-2025-hb-0031",
+   "firm": "Village of Willowbrook",
+   "representing": "Residents of Willowbrook",
+   "organization": "Village of Willowbrook",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-0035",
+   "firm": "Nekritz Amdor Andersson Group",
+   "representing": "Shriv",
+   "organization": "Shriver Center on Poverty Law",
+   "why": "Cut off while typing; the same firm filed for the Shriver Center on the bill a week earlier."
+  },
+  {
+   "bill": "il-2025-hb-0035",
+   "firm": "Silver Cross Hospital and Health System",
+   "representing": "",
+   "organization": "Silver Cross Hospital and Health System",
+   "why": "Filed by the hospital's chief financial officer, with Representing blank.",
+   "quote": "Executive Vice President and Chief Financial Officer",
+   "url": "https://www.silvercross.org/about/executive-team/vince-pryor-cpa-fhfma/"
+  },
+  {
+   "bill": "il-2025-hb-1427",
+   "firm": "Appel Rental Properties",
+   "representing": "Self, Metro East REIA, Illinois Rental Property Owners Associations, National REIA",
+   "organization": "Illinois Rental Property Owners Association",
+   "why": "The filer listed other groups or added words after the organization's name."
+  },
+  {
+   "bill": "il-2025-hb-1427",
+   "firm": "CCIA",
+   "representing": "ccia, Illinois Rental Property Owners Association, self",
+   "organization": "Illinois Rental Property Owners Association",
+   "why": "The filer listed other groups or added words after the organization's name."
+  },
+  {
+   "bill": "il-2025-hb-1427",
+   "firm": "Homesellers Solutions Inc",
+   "representing": "IRPOA (Illinois Rental Property Owners Assoc)",
+   "organization": "Illinois Rental Property Owners Association",
+   "why": "The filer listed other groups or added words after the organization's name."
+  },
+  {
+   "bill": "il-2025-hb-1427",
+   "firm": "Vats II LLC",
+   "representing": "Myself, and the members owners of Vats II LLC Rockford Apartment Association",
+   "organization": "Rockford Apartment Association",
+   "why": "A landlord filing for himself and the Rockford Apartment Association."
+  },
+  {
+   "bill": "il-2025-hb-1427",
+   "firm": "Village of Monee",
+   "representing": "",
+   "organization": "Village of Monee",
+   "why": "Filed by the village's mayor, with Representing blank.",
+   "quote": "Dr. Therese M. Bogs, elected mayor in 2021",
+   "url": "https://villageofmonee.org/240/Mayor"
+  },
+  {
+   "bill": "il-2025-hb-1806",
+   "firm": "Community Behavioral Healthcare Association",
+   "representing": "Community Mental Health and Substance Use Providers",
+   "organization": "Community Behavioral Healthcare Association (CBHA)",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-1806",
+   "firm": "Connections Health",
+   "representing": "Steve Rosen, Connections Health",
+   "organization": "Connections Health",
+   "why": "The filer's name is typed in front of the organization's."
+  },
+  {
+   "bill": "il-2025-hb-1806",
+   "firm": "Disability Resource Center",
+   "representing": "People with disabilities in Will and Grundy Counties",
+   "organization": "Disability Resource Center",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-1806",
+   "firm": "Full Circle Counseling and Wellness",
+   "representing": "Kristine Cain,LCPC; Full Circle Counseling and Wellness",
+   "organization": "Full Circle Counseling and Wellness",
+   "why": "The filer's name is typed in front of the organization's."
+  },
+  {
+   "bill": "il-2025-hb-1806",
+   "firm": "Growing Further",
+   "representing": "Growing Further- Mindy Sherack",
+   "organization": "Growing Further",
+   "why": "The filer's name is typed in front of the organization's."
+  },
+  {
+   "bill": "il-2025-hb-1806",
+   "firm": "IARF",
+   "representing": "Community Mental Health Providers",
+   "organization": "Illinois Association of Rehabilitation Facilities",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-1806",
+   "firm": "NAMI Illlinois",
+   "representing": "people whose lives are affected by mental illnesses",
+   "organization": "NAMI Illinois",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-1859",
+   "firm": "Cook County College Teachers Union, IFT Local 1600",
+   "representing": "members of the Cook County College Teachers Union",
+   "organization": "Cook County College Teachers Union",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-1860",
+   "firm": "League of Women Voters of Illinois",
+   "representing": "Filing on behalf of 4500 members of the League of Women Voters of Illinois",
+   "organization": "League of Women Voters of Illinois",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-2949",
+   "firm": "IARF",
+   "representing": "Community I/DD and BH Providers",
+   "organization": "Illinois Association of Rehabilitation Facilities",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-3028",
+   "firm": "Resistance",
+   "representing": "Women and children",
+   "organization": null,
+   "why": "A description, with no organization behind it."
+  },
+  {
+   "bill": "il-2025-hb-3689",
+   "firm": "Resistance",
+   "representing": "Women and children",
+   "organization": null,
+   "why": "A description, with no organization behind it."
+  },
+  {
+   "bill": "il-2025-hb-4248",
+   "firm": "Illinois Bankers Association",
+   "representing": "Illinois Bankers",
+   "organization": "Illinois Bankers Association",
+   "why": "A short form of the firm's name."
+  },
+  {
+   "bill": "il-2025-hb-4312",
+   "firm": "Family Shelter Service or Metropolitan Family Services",
+   "representing": "NA",
+   "organization": "Metropolitan Family Services",
+   "why": "Both names are typed; Metropolitan Family Services filed for the bill under its own name too."
+  },
+  {
+   "bill": "il-2025-hb-4312",
+   "firm": "ICADV",
+   "representing": "NA",
+   "organization": "Illinois Coalition Against Domestic Violence",
+   "why": "The coalition's initials."
+  },
+  {
+   "bill": "il-2025-hb-4312",
+   "firm": "Neurodivergent Galaxy",
+   "representing": "Neurodivergent galaxy - People with co-occurring disabilities and mental heath conditions",
+   "organization": "Neurodivergent Galaxy",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-4312",
+   "firm": "Quanada.",
+   "representing": "Domestic Violence Victims",
+   "organization": "Quanada",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-4312",
+   "firm": "Safe Journeys",
+   "representing": "Safe Journeys & survivors of domestic violence",
+   "organization": "Safe Journeys",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-4312",
+   "firm": "Safe Passage Inc, DV Counseling",
+   "representing": "",
+   "organization": "Safe Passage",
+   "why": "A program of Safe Passage."
+  },
+  {
+   "bill": "il-2025-hb-4312",
+   "firm": "Sarah's Inn",
+   "representing": "Domestic Violence",
+   "organization": "Sarah's Inn",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-4312",
+   "firm": "Sarah's Inn Domestic Violence Program",
+   "representing": "",
+   "organization": "Sarah's Inn",
+   "why": "A program of Sarah's Inn."
+  },
+  {
+   "bill": "il-2025-hb-4735",
+   "firm": "Brady and Peck LLC",
+   "representing": "",
+   "organization": null,
+   "why": "A lobbying firm that named no client on this slip; its other slip on the bill is for BlueCross BlueShield of Illinois."
+  },
+  {
+   "bill": "il-2025-hb-4980",
+   "firm": "Cook County College Teachers Union - Local 1600",
+   "representing": "5000 faculty and staff in the community colleges of Cook County.",
+   "organization": "Cook County College Teachers Union",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-4980",
+   "firm": "Illinois Municipal League",
+   "representing": "Michael Lane",
+   "organization": "Illinois Municipal League",
+   "why": "The filer typed his own name, but he is the League's lobbyist: he filed for it on SB 3374 and HB 4843 with Representing blank."
+  },
+  {
+   "bill": "il-2025-hb-4990",
+   "firm": "Federation of Independent Colleges",
+   "representing": "Private Colleges in Illinois",
+   "organization": "Federation of Independent Illinois Colleges and Universities",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-4990",
+   "firm": "Federation of Independent Illinois Colleges and Universities",
+   "representing": "Illinois Private Colleges",
+   "organization": "Federation of Independent Illinois Colleges and Universities",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-hb-4990",
+   "firm": "Sarah's Inn",
+   "representing": "Domestic Violence",
+   "organization": "Sarah's Inn",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-sb-1677",
+   "firm": "Addison District 4",
+   "representing": "Member of the Illinois Education Association",
+   "organization": null,
+   "why": "A union member filing for herself; the union filed separately."
+  },
+  {
+   "bill": "il-2025-sb-1920",
+   "firm": "IMPACT CIL",
+   "representing": "Representing Deaf Community",
+   "organization": "IMPACT CIL",
+   "why": "Representing describes the people the firm speaks for; the firm is the organization."
+  },
+  {
+   "bill": "il-2025-sb-2255",
+   "firm": "City of Sesser",
+   "representing": "",
+   "organization": "City of Sesser",
+   "why": "Filed by the city's mayor, with Representing blank.",
+   "quote": "Mayor of the City of Sesser, a role held since 2013",
+   "url": "https://gov.illinois.gov/transparency/cwea/members/commission-members/jason-ashmore.html"
+  },
+  {
+   "bill": "il-2025-sb-3114",
+   "firm": "Illinois College of Emergency Physicians",
+   "representing": "",
+   "organization": "Illinois College of Emergency Physicians",
+   "why": "One of two spellings."
+  },
+  {
+   "bill": "il-2025-sb-3114",
+   "firm": "Lori Reimers Consulting",
+   "representing": "Americas Health Insurance Plans",
+   "organization": "AHIP",
+   "why": "The full name of AHIP, which also filed under its initials."
+  },
+  {
+   "bill": "il-2025-sb-3114",
+   "firm": "Mercury Public Affairs",
+   "representing": "Illinois College of Emergency Physician",
+   "organization": "Illinois College of Emergency Physicians",
+   "why": "One of two spellings."
+  },
+  {
+   "bill": "il-2025-sb-3114",
+   "firm": "Meridian Health Plan of IL",
+   "representing": "",
+   "organization": "Meridian Health Plan of Illinois",
+   "why": "One of three spellings of the health plan's name."
+  },
+  {
+   "bill": "il-2025-sb-3114",
+   "firm": "Meridian Health Plans of Illinois",
+   "representing": "Meridian Health Plans of Illinois",
+   "organization": "Meridian Health Plan of Illinois",
+   "why": "One of three spellings of the health plan's name."
+  },
+  {
+   "bill": "il-2025-sb-3114",
+   "firm": "NA",
+   "representing": "Aunt of a nephew with LGS",
+   "organization": null,
+   "why": "A relative of a patient."
+  },
+  {
+   "bill": "il-2025-sb-3114",
+   "firm": "Vojas Taylor",
+   "representing": "Meridian Health of Illinois",
+   "organization": "Meridian Health Plan of Illinois",
+   "why": "One of three spellings of the health plan's name."
+  },
+  {
+   "bill": "il-2025-sb-3149",
+   "firm": "Chicago Transit Authority",
+   "representing": "Chicago Transit Authority - Support Senate Amendment 001; Opposed Senate Amendment 002",
+   "organization": "Chicago Transit Authority",
+   "why": "The filer listed other groups or added words after the organization's name."
+  },
+  {
+   "bill": "il-2025-sb-3149",
+   "firm": "Pace Bus",
+   "representing": "Pace Bus (supporting Senate Amendment 1, opposed to Senate Amendment 2)",
+   "organization": "Pace Bus",
+   "why": "The filer listed other groups or added words after the organization's name."
+  }
+ ]
+}
