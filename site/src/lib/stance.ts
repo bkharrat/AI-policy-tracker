@@ -1,26 +1,36 @@
-// Build-time data for the "Who stands where" maps: who registered for or against which state bills,
+// Build-time data for the "Who stands where" maps: who is on record for or against which state bills,
 // which lobbying firms worked for whom, and which AI bills organizations named in federal reports.
 // Everything comes from data/orgs.json and the bill files, the same records the rest of the site shows.
-import { orgs, bills, url, orgName, billRef, plainName, statusWords, apDate, STATES, TOPICS, type Org, type Bill } from "./data";
+import { orgs, bills, url, orgName, billRef, plainName, statusWords, apDate, positionNote, STATES, TOPICS, type Org, type Bill } from "./data";
 import type { Payload, Pos } from "./stance-core";
 
 let _byId: Map<string, Bill> | null = null;
 export const billIndex = () => (_byId ??= new Map(bills().map((b) => [b.id, b] as const)));
 
-/** One organization's registered positions on state AI bills: support or oppose only.
+/** Every support or oppose position an organization has on a tracked state bill.
  *  "Sought changes", "neutral", "monitored" and "lobbied on" are not sides and are left out. */
-const _pos = new Map<Org, Map<string, { pos: Pos; date: string | null }>>();
-export function orgSides(o: Org) {
+type Side = { pos: Pos; date: string | null };
+const _pos = new Map<Org, { main: Map<string, Side>; broad: Map<string, Side> }>();
+function sidesOf(o: Org) {
   let m = _pos.get(o);
   if (!m) {
-    m = new Map();
+    m = { main: new Map(), broad: new Map() };
     for (const s of Object.values(o.states)) for (const b of s.bills) {
-      if ((b.position === "support" || b.position === "oppose") && billIndex().has(b.id)) m.set(b.id, { pos: b.position === "support" ? "s" : "o", date: b.date ?? null });
+      const bill = billIndex().get(b.id);
+      if (!bill || b.for_client || (b.position !== "support" && b.position !== "oppose")) continue;
+      const added = positionNote(b.id)?.ai_added;  // a position taken before the bill had any AI language is not compared
+      (bill.tier === 1 && !(added && b.date && b.date < added) ? m.main : m.broad).set(b.id, { pos: b.position === "support" ? "s" : "o", date: b.date ?? null });
     }
     _pos.set(o, m);
   }
   return m;
 }
+/** Its sides on state bills whose main subject is AI (tier 1). These are the only sides the maps compare: a side on a
+ *  broader bill with an AI section (a budget, a traffic-camera program) usually says nothing about AI. */
+export const orgSides = (o: Org) => sidesOf(o).main;
+/** Its sides on broader state bills that have an AI section (tier 2), and sides taken before a bill had any AI language:
+ *  shown on those bills' pages, never compared. */
+export const broadSides = (o: Org) => sidesOf(o).broad;
 export const sideCounts = (o: Org) => {
   let sup = 0, opp = 0;
   for (const v of orgSides(o).values()) v.pos === "s" ? sup++ : opp++;
@@ -30,12 +40,12 @@ export const sideCounts = (o: Org) => {
 let _bySlug: Map<string, Org> | null = null;
 export const orgBySlug = (slug: string) => (_bySlug ??= new Map(orgs().map((o) => [o.slug, o] as const))).get(slug) ?? null;
 
-/** For each state bill: the organizations registered for it and against it. */
+/** For each state bill, AI-focused or broader: the organizations on record for it and against it. */
 let _sides: Map<string, { pro: Org[]; con: Org[] }> | null = null;
 export function billSides(id: string) {
   if (!_sides) {
     _sides = new Map();
-    for (const o of orgs()) for (const [bid, v] of orgSides(o)) {
+    for (const o of orgs()) for (const [bid, v] of [...orgSides(o), ...broadSides(o)]) {
       const s = _sides.get(bid) ?? { pro: [], con: [] };
       (v.pos === "s" ? s.pro : s.con).push(o);
       _sides.set(bid, s);
@@ -109,7 +119,7 @@ export const firmByRaw = (raw: string) => { if (!_firmByRaw) buildFirms(); retur
 export const firmHref = (f: Firm) => url(`/lobbying/firms/${f.slug}/`);
 export const firmsOf = (o: Org) => outsideFirms(o).map(firmByRaw).filter((f): f is Firm => !!f);
 
-/** State bills on which one client of the firm registered for and another against. */
+/** AI-focused state bills with one client of the firm on record for and another against. */
 export function firmSplits(f: Firm) {
   const out: { bill: Bill; pro: Org[]; con: Org[] }[] = [];
   const ids = new Set(f.clients.flatMap((o) => [...orgSides(o).keys()]));
@@ -120,7 +130,7 @@ export function firmSplits(f: Firm) {
   return out.sort((a, b) => (b.pro.length + b.con.length) - (a.pro.length + a.con.length) || a.bill.id.localeCompare(b.bill.id));
 }
 
-/** Other state bills on which many of the same organizations registered: at least 5 shared, most overlap first. */
+/** Other AI-focused state bills on which many of the same organizations took a side: at least 5 shared, most overlap first. */
 let _orgBills: Map<Org, string[]> | null = null;
 export function sameFight(id: string, limit = 6) {
   const me = billSides(id), on = new Set([...me.pro, ...me.con]);
@@ -161,7 +171,7 @@ class Builder {
 }
 const base = () => url("").replace(/\/$/, "");
 const placesOf = (o: Org) => {
-  // Where it registered for or against a state AI bill, as the lede counts them; with no sides, every state where it
+  // Where it took a side on a state AI bill, as the lede counts them; with no sides, every state where it
   // is on record about an AI bill, as the page's kicker counts them.
   const sideSt = [...new Set([...orgSides(o).keys()].map((id) => billIndex().get(id)!.jurisdiction.code))];
   const st = sideSt.length ? sideSt : Object.entries(o.states).filter(([, v]) => v.bills.some((b) => billIndex().has(b.id))).map(([code]) => code);
@@ -178,7 +188,7 @@ export function orgPayload(o: Org): Payload {
   for (const [id, v] of orgSides(o)) mine[B.bill(billIndex().get(id)!, true)] = v.pos;
   const fed = coNamed(o).slice(0, 20).map(({ org, bills: bs }) => [B.org(org), bs.map((b) => B.bill(b, false))] as [number, number[]]);
   const c = sideCounts(o), n = c.sup + c.opp;
-  // The federal amount is left to the page's lede, where it can be described in full (all issues, AI quarters).
+  // The federal amount is left to the page's lede, where it can be described in full (reports that mention AI, every issue on them).
   return {
     kind: "org", base: base(),
     center: { name: orgName(o.name), href: url(`/lobbying/${o.slug}/`), kicker: placesOf(o) || "Organization", sub: n ? `For or against ${n} state AI ${n === 1 ? "bill" : "bills"}` : "No side on a state AI bill", self },
@@ -198,14 +208,17 @@ export function firmPayload(f: Firm): Payload {
   };
 }
 
-/** A state bill's map, or null when no organization registered for or against it. */
+/** A state bill's map, or null when no organization is on record for or against it. */
 export function billPayload(b: Bill): Payload | null {
   const s = billSides(b.id);
   if (b.jurisdiction.level === "federal" || !(s.pro.length + s.con.length)) return null;
+  // No map when every side was taken before the bill had any AI language: the list below the map still shows them.
+  const added = positionNote(b.id)?.ai_added;
+  if (added && [...s.pro, ...s.con].every((o) => { const d = (orgSides(o).get(b.id) ?? broadSides(o).get(b.id))?.date; return !!d && d < added; })) return null;
   const B = new Builder();
   B.bill(b, true);
   const dates: Record<number, string> = {};
-  for (const o of [...s.pro, ...s.con]) { const d = orgSides(o).get(b.id)?.date; if (d) dates[B.org(o)] = apDate(d); }
+  for (const o of [...s.pro, ...s.con]) { const d = (orgSides(o).get(b.id) ?? broadSides(o).get(b.id))?.date; if (d) dates[B.org(o)] = apDate(d); }
   return {
     kind: "bill", base: base(),
     center: { name: billRef(b), href: url(`/bills/${b.id}/`), kicker: `${STATES[b.jurisdiction.code] ?? b.jurisdiction.code} bill · ${statusWords(b)}`, sub: plainName(b).length > 60 ? plainName(b).slice(0, 58).replace(/\s+\S*$/, "") + " …" : plainName(b) },

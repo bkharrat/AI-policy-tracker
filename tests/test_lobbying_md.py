@@ -100,13 +100,13 @@ def test_positions_from_the_fixture():
     assert (stats["positions read"], stats["no position"], stats["individuals"]) == (15, 1, 7)
 
 
-def test_latest_hearing_wins_and_ties_go_to_the_later_signup():
+def test_latest_hearing_wins_and_a_side_beats_information():
     out = {x["organization"].casefold(): x for x in md.positions(md.parse_page(page(), "HB956"), URL, md.new_stats())}
     # Guild: FWA at the House hearing, then UNF in the Senate (spelled in capitals there).
     assert (out["chesapeake widget guild"]["position"], out["chesapeake widget guild"]["date"]) == ("oppose", "2025-03-20")
     # Severn Tenants Union: UNF in the House, FAV in the Senate.
     assert out["severn tenants union"]["position"] == "support"
-    # Patuxent Data Coalition: INFO and FAV at the same hearing; the one listed later wins.
+    # Patuxent Data Coalition: INFO and FAV at the same hearing; the side wins.
     assert (out["patuxent data coalition"]["position"], out["patuxent data coalition"]["lobbyist"]) == ("support", "Abernathy, Rue")
 
 
@@ -148,7 +148,7 @@ def test_one_hearing_dates_every_committee_on_the_page():
     assert {r["date"] for r in rows} == {"2025-02-18"}
     out = md.positions(rows, URL, md.new_stats())
     assert [(x["organization"], x["position"], x["date"]) for x in out][:2] == [
-        ("Bayside Robotics Council", "amend", "2025-02-18"), ("CHESAPEAKE WIDGET GUILD", "oppose", "2025-02-18")]
+        ("Bayside Robotics Council", "amend", "2025-02-18"), ("Chesapeake Widget Guild", "amend", "2025-02-18")]
 
 
 def test_unknown_committee_on_a_bill_with_two_hearings_is_dropped():
@@ -286,3 +286,78 @@ def test_main_keeps_previous_output_on_failure(tmp_path, monkeypatch, capsys, fa
     assert md.main(["--bills", str(bills_dir(tmp_path)), "--out", str(out)]) == 1
     assert out.read_text() == '{"previous": true}'
     assert "left as it was" in capsys.readouterr().err
+
+
+def row(name, org, code, date="2026-03-04", committee="FIN"):
+    return {"name": name, "organization": org, "code": code, "committee": committee, "date": date}
+
+
+@pytest.mark.parametrize("codes, want", [
+    (["FWA", "FAV"], "amend"),  # SB 797 (2026): the State Dental Association's two witnesses; its letter asks for amendments
+    (["UNF", "FWA"], "amend"),  # HB 1250 (2026): the Maryland Bankers Association's two lobbyists
+    (["FAV", "FAV", "UNF"], "support"), (["FAV", "UNF"], "neutral"), (["INFO", "UNF"], "oppose"), (["INFO"], "neutral")])
+def test_one_hearing_with_two_positions(codes, want):
+    rows = [row(f"Witness {i}", "Maryland State Dental Association", c) for i, c in enumerate(codes)]
+    assert [r["position"] for r in md.positions(rows, "u", md.new_stats())] == [want]
+
+
+def test_an_earlier_side_is_kept_when_the_latest_position_is_not_one():
+    # SB 387 (2026): opposed in the Senate, then asked for amendments in the House.
+    got = md.positions([row("locklair, cailey", "Maryland Retailers Association", "UNF", "2026-02-17"),
+                        row("locklair, cailey", "Maryland Retailers Association", "FWA", "2026-03-31", "ECM")], "u", md.new_stats())
+    assert got == [{"organization": "Maryland Retailers Association", "position": "amend", "date": "2026-03-31", "lobbyist": "locklair, cailey",
+                    "source_url": "u", "earlier": {"position": "oppose", "until": "2026-02-17"}}]
+    # HB 1563 (2026): opposed in the House, for it in the Senate: the latest side stands alone.
+    got = md.positions([row("Taylor, Allison", "Kaiser Permanente", "UNF", "2026-03-04"),
+                        row("Taylor, Allison", "Kaiser Permanente", "FAV", "2026-03-25")], "u", md.new_stats())
+    assert got[0]["position"] == "support" and "earlier" not in got[0]
+
+
+def test_two_spellings_of_one_organization_are_one():
+    got = md.positions([row("Kinnally, Kevin", "Maryland Association of Counties (MACo)", "UNF", "2026-02-05"),
+                        row("White, Virginia", "Maryland Association of Counties", "INFO", "2026-04-07")], "u", md.new_stats())
+    assert [(r["position"], r["earlier"]) for r in got] == [("neutral", {"position": "oppose", "until": "2026-02-05"})]
+
+
+@pytest.mark.parametrize("org", ["CASA intern", "CCAN Volunteer", "Student at Calvert High School", "MGA", "HCAS", "Montgomery County Councilmember"])
+def test_people_and_job_titles_are_not_organizations(org):
+    assert md.positions([row("bobrowski, anya", org, "FAV")], "u", md.new_stats()) == []
+
+
+def test_testimony_says_whom_a_witness_spoke_for():
+    t, stats = md.load_testimony(), md.new_stats()
+    rows = [row("durkin, margaret", "", "UNF", "2026-03-03", "ECM"),  # TechNet's letterhead
+            row("Garagiola, Rob", "Compass Advocacy", "UNF", "2026-02-10", "ECM"),  # a lobbying firm: the letter is Uber's
+            row("Guzzone, Pam", "MGA", "FAV", "2026-03-05", "HLT")]  # a delegate
+    got = [md.name_speakers([r], rid, "2026RS", t, stats) for r, rid in zip(rows, ("md-2026-hb-1250", "md-2026-hb-148", "md-2026-hb-1153"))]
+    assert [[r["organization"] for r in g] for g in got] == [["TechNet"], ["Uber Technologies, Inc."], []]
+    assert not stats["to read"] and len(stats["testimony used"]) == 3
+    # A joint letter gives each organization it names.
+    joint = md.name_speakers([row("Kauffman, Danna", "", "FAV", "2026-03-04")], "md-2026-sb-797", "2026RS", t, stats)
+    assert len(joint) == 4 and joint[0]["organization"] == "MedChi"
+
+
+def test_a_blank_signup_is_not_guessed():
+    t, stats = md.load_testimony(), md.new_stats()
+    # Filed no letter, but she always speaks for TechNet.
+    assert md.name_speakers([row("durkin, margaret", "", "UNF", "2026-03-26")], "md-2026-hb-952", "2026RS", t, stats)[0]["organization"] == "TechNet"
+    # A lobbyist with several clients on a bill the file does not cover: left blank and reported.
+    assert md.name_speakers([row("Kauffman, Danna", "", "FAV", "2026-03-04")], "md-2026-sb-1", "2026RS", t, stats)[0]["organization"] == ""
+    # TechNet's lobbyist in a later session: people change jobs.
+    assert md.name_speakers([row("durkin, margaret", "", "UNF", "2027-02-01")], "md-2027-hb-1", "2027RS", t, stats)[0]["organization"] == ""
+    assert stats["to read"] == ["md-2026-sb-1 2026-03-04 Kauffman, Danna", "md-2027-hb-1 2027-02-01 durkin, margaret"]
+
+
+def test_every_testimony_entry_has_its_evidence():
+    doc = json.loads(md.TESTIMONY.read_text(encoding="utf-8"))
+    for e in doc["signups"]:
+        assert re.fullmatch(r"md-\d{4}-[a-z]+-\d+", e["bill"]) and re.fullmatch(r"\d{4}-\d\d-\d\d", e["date"]), e
+        assert e.get("why") if not e["organizations"] or "quote" not in e else e["url"].startswith("https://mgaleg.maryland.gov/cmte_testimony/"), e
+
+
+def test_a_broken_testimony_file_is_an_error(tmp_path):
+    bad = tmp_path / "t.json"
+    for text in ("{", '{"signups": [{"bill": "md-2025-hb-1"}], "regulars": []}'):
+        bad.write_text(text)
+        with pytest.raises(md.SourceError):
+            md.load_testimony(bad)

@@ -55,14 +55,42 @@ UNTAGGED = rewritten(FORMS, lambda d: re.sub(rb"/(P|Figure|Artifact)( <<[^>]*>>)
 
 def test_house_forms_reads_ticked_boxes_and_skips_individuals():
     rows, unread = mo.house_forms(FORMS)
-    assert rows == [("OZARK DATA GUILD", "support", None, "2026-03-30"),
-                    ("SHOW-ME WIDGET ASSOCIATION", "oppose", "ODETTE MARSH", "2026-03-30"),
-                    ("GATEWAY ROBOTICS COUNCIL", "neutral", None, "2026-03-30")]
+    assert [r[:4] for r in rows] == [("OZARK DATA GUILD", "support", None, "2026-03-30"),
+                                     ("SHOW-ME WIDGET ASSOCIATION", "oppose", "ODETTE MARSH", "2026-03-30"),
+                                     ("GATEWAY ROBOTICS COUNCIL", "neutral", None, "2026-03-30")]
+    assert rows[1][4]  # a registered lobbyist speaks for the organization
     assert unread == 1  # MERAMEC TENANTS UNION ticked nothing; INDIVIDUAL and "SELF" forms are dropped silently
     assert mo.house_forms(FORMS, "HB 1747")[0] == rows and mo.house_forms(FORMS, "HB 174") == ([], 0)
     assert mo.house_forms(SB_FORMS, "SB 1324")[0] == rows and mo.house_forms(SB_FORMS, "HB 1747") == ([], 0)
     assert b"BDC" not in PdfReader(io.BytesIO(UNTAGGED)).pages[0].get_contents().get_data()
     assert mo.house_forms(UNTAGGED) == (rows, 1)
+
+
+def test_a_person_who_represents_only_themselves_is_not_an_organization():
+    """HB 2388 (2026): REGISTERED LOBBYIST, WITNESS NAME: KENDRA HEISS, REPRESENTING: KENDRA HEISS."""
+    own = rewritten(FORMS, lambda d: d.replace(b"SHOW-ME WIDGET ASSOCIATION", b"ODETTE MARSH"))
+    assert [r[0] for r in mo.house_forms(own)[0]] == ["OZARK DATA GUILD", "GATEWAY ROBOTICS COUNCIL"]
+    text = "HEARING DATE: 3/4/2026\nWITNESSES FOR:\nPat Roe - Pat Roe\nPat Roe - Roe Guild\nCHAIRMAN"
+    assert mo.senate_report(text) == ("2026-03-04", [("Roe Guild", "support")])
+
+
+def test_same_organization():
+    assert mo.same("MO Chamber of Commerce") == mo.same("MISSOURI CHAMBER OF COMMERCE")
+    assert mo.same("MO. GAMING ASSOCIATION") == mo.same("Missouri Gaming Assoc.") != mo.same("Missouri Gaming Commission")
+    for filed in ("MO Phychological Assocition", "MISSOURI PSYCHOLOGICAL ASSOC.", "MO Psychological Association"):
+        assert mo.NAMES[mo.same(filed)] == "Missouri Psychological Association"
+
+
+def test_merge_keeps_the_latest_position_and_the_earlier_side():
+    """Campaign Life Missouri spoke for SB 999 in the Senate, then marked FOR INFORMATIONAL PURPOSES in the House."""
+    def row(org, pos, day, head=True, url="u"):
+        return {"organization": org, "position": pos, "date": day, "lobbyist": None, "source_url": url, "head": head}
+    got = mo.merge([row("CAMPAIGN LIFE MISSOURI", "neutral", "2026-05-11", url="house"),
+                    row("Campaign Life Missouri", "support", "2026-01-28", url="senate"),
+                    row("Guild", "oppose", "2026-05-11"), row("Guild", "support", "2026-05-11", head=False)])
+    assert got == [{"organization": "CAMPAIGN LIFE MISSOURI", "position": "neutral", "date": "2026-05-11", "lobbyist": None,
+                    "source_url": "house", "earlier": {"position": "support", "until": "2026-01-28"}},
+                   {"organization": "Guild", "position": "oppose", "date": "2026-05-11", "lobbyist": None, "source_url": "u"}]
 
 
 def test_organizations_splits_clients_and_drops_the_state_public_advocate():
@@ -136,6 +164,52 @@ def test_build(tmp_path, capsys):
     assert sb["Bluff City Coders"] == {"organization": "Bluff City Coders", "position": "oppose", "date": "2026-03-04",
                                        "lobbyist": None, "source_url": REPORT_URL}
     assert len(f.urls) == len(set(f.urls))
+
+
+def test_a_tracked_bill_missing_from_a_list_stops_the_run(tmp_path):
+    """On December 10, 2026 the Senate's bill list came back short and 22 positions left the data without an error."""
+    f = FakeFetcher()
+    f.pages[f"{mo.SENATE}/BillTracking/Bills/BillList?year=2026&session=R"] = BILL_LIST.replace("SB 1324", "SB 9").encode()
+    with pytest.raises(mo.SourceError, match="Senate's 2026 bill list .* SB 1324"):
+        mo.build(records(tmp_path), f)
+    f = FakeFetcher()
+    (tmp_path / "mo-2026-hb-99.json").write_text(json.dumps({"id": "mo-2026-hb-99", "identifier": "HB99", "session": "2026 Regular Session"}))
+    with pytest.raises(mo.SourceError, match="export: HB99"):
+        mo.build(tmp_path, f)
+    (tmp_path / "mo-2026-hb-99.json").unlink()
+    f = FakeFetcher()
+    f.pages[REPORT_URL] = ERROR_PAGE
+    with pytest.raises(mo.SourceError, match="no witness report for SB 1324"):
+        mo.build(tmp_path, f)
+
+
+def test_cache_keeps_a_cut_off_run(tmp_path, monkeypatch):
+    path, bills = tmp_path / "raw" / "mo.json", tmp_path / "bills"
+    bills.mkdir()
+    records(bills)
+    f = FakeFetcher()
+    del f.pages[REPORT_URL]  # the run stops at the Senate, after the House PDFs
+    with pytest.raises(mo.SourceError):
+        mo.build(bills, f, mo.Cache(str(path)))
+    assert FORM_URL in json.loads(path.read_text())["pdfs"]
+    f = FakeFetcher()
+    again = mo.build(bills, f, mo.Cache(str(path)))
+    assert not any("/witnesses/" in u for u in f.urls) and again == mo.build(bills, FakeFetcher())
+    # A saved PDF is read again while forms may still be added to it, and when the reader has changed.
+    c = mo.Cache(str(path))
+    c.pdfs[FORM_URL]["read"] = "2026-04-05"
+    assert c.get(FORM_URL, "2026-03-30") is None and c.get(FORM_URL, "2026-02-01") and c.get(FORM_URL, None) is None
+    monkeypatch.setattr(mo, "CACHE_FORMAT", mo.CACHE_FORMAT + 1)
+    assert mo.Cache(str(path)).pdfs == {}
+
+
+def test_main_refuses_to_lose_a_bill(tmp_path, monkeypatch, capsys):
+    out = tmp_path / "mo.json"
+    out.write_text(json.dumps({"by_bill": {"mo-2026-sb-1324": [{}], "mo-2020-hb-1": [{}]}}))
+    monkeypatch.setattr(mo, "build", lambda *a: {"mo-2026-hb-1747": []})
+    before = out.read_text()
+    assert mo.main(["--bills", str(records(tmp_path)), "--out", str(out)]) == 1 and out.read_text() == before
+    assert "mo-2026-sb-1324, which" in capsys.readouterr().err  # mo-2020-hb-1 is no longer tracked
 
 
 def test_fetcher_obeys_robots_and_crawl_delay(monkeypatch):

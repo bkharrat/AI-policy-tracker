@@ -105,3 +105,46 @@ def test_main_keeps_previous_output_on_failure(tmp_path, monkeypatch):
     assert ia.main(["--bills", str(bills), "--out", str(out)]) == 0
     data = json.loads(out.read_text())
     assert data["state"] == "IA" and data["kinds"] == ["positions"] and len(data["by_bill"]["ia-2025-hf-2999"]) == 3
+
+
+def rows(*items):
+    """Declarations as the page lists them: (lobbyist, declaration, client, date), newest first."""
+    tr = "".join(f'<tr class="decRow"><td>HF 2635</td><td>5772HV</td><td>{who}</td><td>{what}</td><td>{client}</td><td>{when}</td><td></td></tr>'
+                 for who, what, client, when in items)
+    return ia.latest(ia.parse(tr))
+
+
+def test_person_on_their_own_behalf_is_left_out():
+    # SF 2166, https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SF2166&ga=91
+    got = rows(("Katherine Bogaards", "For", "Katherine Bogaards", "02/03/2026 09:01 AM"),
+               ("Amy Campbell", "Undecided", "League of Women Voters of Iowa", "01/30/2026 08:53 AM"))
+    assert [r["organization"] for r in got] == ["League of Women Voters of Iowa"]
+
+
+def test_earlier_side_is_kept_when_now_undecided():
+    # HF 2635 (Molina) and the same bill's Easterseals, which went the other way.
+    got = {r["organization"]: r for r in rows(
+        ("Matt McKinney", "Undecided", "Molina Healthcare, Inc.", "03/09/2026 02:21 PM"),
+        ("Threase Harms", "For", "Easterseals Iowa", "02/27/2026 04:13 PM"),
+        ("Matt McKinney", "Against", "Molina Healthcare, Inc.", "02/20/2026 12:15 PM"),
+        ("Threase Harms", "Undecided", "Easterseals Iowa", "02/20/2026 08:15 AM"))}
+    assert got["Molina Healthcare, Inc."] == {"organization": "Molina Healthcare, Inc.", "position": "neutral", "date": "2026-03-09",
+                                              "lobbyist": "Matt McKinney", "earlier": {"position": "oppose", "until": "2026-03-09"}}
+    assert got["Easterseals Iowa"]["position"] == "support" and "earlier" not in got["Easterseals Iowa"]
+
+
+def test_date_is_when_the_client_took_the_position():
+    # SSB 3014: one lobbyist withdrew and filed again "For" two days after his colleague had filed "For".
+    got = rows(("Larry Murphy", "For", "Iowa Catholic Conference", "02/02/2026 10:25 AM"),
+               ("Larry Murphy", "Withdrawn", "Iowa Catholic Conference", "02/02/2026 10:22 AM"),
+               ("Tom Chapman", "For", "Iowa Catholic Conference", "01/31/2026 11:34 AM"),
+               ("Larry Murphy", "Undecided", "Iowa Catholic Conference", "01/23/2026 11:30 AM"),
+               ("Tom Chapman", "Undecided", "Iowa Catholic Conference", "01/23/2026 10:52 AM"))
+    assert [(r["position"], r["date"], r["lobbyist"]) for r in got] == [("support", "2026-01-31", "Larry Murphy")]
+
+
+def test_a_standing_side_counts_over_a_colleagues_undecided():
+    got = rows(("Dan Example", "Undecided", "Prairie Example Coalition", "02/10/2026 09:00 AM"),
+               ("Ann Example", "Against", "Prairie Example Coalition", "02/03/2026 09:00 AM"))
+    assert [(r["position"], r["date"], r["lobbyist"]) for r in got] == [("oppose", "2026-02-03", "Ann Example")]
+    assert "earlier" not in got[0]

@@ -11,12 +11,21 @@ has two <h5> lines, and COMMITTEES below ties each code to its heading. A joint 
 and Means) has one heading and two codes. A bill with no hearing has no <h5> and an empty table. Position also
 takes "N/A", used for merged "Testimony, All" entries; those rows are skipped.
 
-Organization is free text, blank on about 40% of sign-ups. Rows with a blank organization, a placeholder ("self",
-"none", "retired") or the witness's own name are private individuals and are skipped. Everything else is kept as
-the witness typed it, including legislators who sign up under "Maryland Senate" and the like.
+Organization is free text, blank on about 40% of sign-ups. Most blank ones are private individuals, but some
+lobbyists never fill it in (TechNet's left it blank on all 41 of hers), some type their lobbying firm's name, and
+some a job title. lobbying_md_testimony.json says whom those witnesses spoke for, each entry read from the testimony
+file linked on the page (2025 and 2026 sessions, checked December 22, 2026). It is keyed by bill, witness, hearing date
+and what the box held; "regulars" are witnesses who always speak for one organization, for the sign-ups they filed
+no letter with. We do not carry an organization over from a witness's other sign-ups by rule: the same person can
+sign up for one group and send a letter for another. A blank sign-up by someone in the file that the file does not
+cover is reported, so a new session's can be read and added.
+Other rows with a blank organization, a placeholder ("self", "none", "retired"), the witness's own name, a job title
+or a legislator's office are not organizations and are skipped.
 
-Output: data/state_lobbying/md.json, by_bill keyed by record id (md-2025-hb-956), one entry per organization
-with its latest position and the date of that hearing. lobbyist holds the witness who signed up for it.
+Output: data/state_lobbying/md.json, by_bill keyed by record id (md-2025-hb-956), one entry per organization with its
+position at its latest hearing, the date of that hearing and, when it asked for amendments or took no side after
+supporting or opposing the bill at an earlier one, `earlier`: {"position": "oppose", "until": "2025-02-18"}, the date
+of the last hearing it took that side at. lobbyist holds the witness who signed up for it.
 Usage: python -m tracker.lobbying_md [--bills DIR] [--out FILE]
 """
 from __future__ import annotations
@@ -32,18 +41,23 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
+from .orgs import is_org, state_key
+
 ROOT = Path(__file__).resolve().parent.parent
 BILLS = ROOT / "data" / "bills"
 OUT = ROOT / "data" / "state_lobbying" / "md.json"
+TESTIMONY = Path(__file__).with_name("lobbying_md_testimony.json")
 SITE = "https://mgaleg.maryland.gov/mgawebsite/"
 PAGE = SITE + "Legislation/WitnessSignup/{bill}?ys={session}"
 SOURCE = ("Maryland General Assembly, committee witness sign-up lists, one page per bill "
           "(https://mgaleg.maryland.gov/mgawebsite/Legislation/WitnessSignup/<bill>?ys=<session>)")
-NOTE = ("Positions are what witnesses chose when signing up for a committee hearing (FAV, UNF, FWA, INFO); "
-        "lobbyist is the witness who signed up for the organization, and individuals who gave no organization "
-        "are left out.")
+NOTE = ("Positions are what witnesses chose when they signed up for a committee hearing: for, against, for with "
+        "amendments, or information only. An organization that signed up at more than one hearing is shown with its "
+        "position at the latest one. Where the sign-up named a lobbying firm or nobody, the organization is the one "
+        "its written testimony names. Individuals are left out.")
 INTERVAL = 1.0  # seconds between requests; the site states no rate
 POSITIONS = {"FAV": "support", "UNF": "oppose", "FWA": "amend", "INFO": "neutral"}
+SIDES = ("support", "oppose")
 SKIPPED_POSITIONS = {"N/A"}
 COLUMNS = ("Name", "Organization", "Position", "Committee")  # the ones read
 # Witness-list committee codes and the names the hearing headings use, each seen on a single-hearing page
@@ -184,10 +198,54 @@ def is_legislator(organization: str) -> bool:
     return bool(LEGISLATOR_RE.match(" ".join(organization.split())))
 
 
+def load_testimony(path: Path = TESTIMONY) -> dict:
+    """The file that says whom witnesses spoke for: {"signups": {(bill, witness, date, box): [organization, ...]},
+    "regulars": {(witness, session code): organization}, "witnesses": everyone in it}. Witness and box in lower case."""
+    try:
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        signups = {(e["bill"], e["witness"].casefold(), e["date"], e["box"].casefold()): e["organizations"] for e in doc["signups"]}
+        regulars = {(e["witness"].casefold(), e["session"]): e["organization"] for e in doc["regulars"]}
+    except (OSError, ValueError, KeyError, TypeError) as err:
+        raise SourceError(f"{path} could not be read: {err!r}") from err
+    if len(signups) != len(doc["signups"]):
+        raise SourceError(f"{path} has two entries for one sign-up")
+    return {"signups": signups, "regulars": regulars, "witnesses": {k[1] for k in signups if signups[k]}}
+
+
+def name_speakers(rows: list[dict], rid: str, session: str | None, testimony: dict, stats: dict) -> list[dict]:
+    """The sign-ups with the organization the witness spoke for, one row for each organization a joint letter names."""
+    out = []
+    for r in rows:
+        witness, box = r["name"].casefold(), r["organization"].casefold()
+        key = (rid, witness, r["date"], box)
+        if key in testimony["signups"]:
+            stats["testimony used"].add(key)
+            out += [{**r, "organization": o} for o in testimony["signups"][key]]
+        elif not box and (witness, session) in testimony["regulars"]:
+            out.append({**r, "organization": testimony["regulars"][(witness, session)]})
+        else:
+            if not box and witness in testimony["witnesses"] and r["code"] in POSITIONS:
+                stats["to read"].append(f"{rid} {r['date']} {r['name']}")
+            out.append(r)
+    return out
+
+
+def settle(signups: list[dict]) -> str:
+    """One organization's position at one hearing. When its people signed up differently, asking for amendments is the
+    fuller answer and wins, then the side with more sign-ups; for and against in equal numbers is no side."""
+    said = [POSITIONS[r["code"]] for r in signups]
+    if "amend" in said:
+        return "amend"
+    n = {side: said.count(side) for side in SIDES}
+    if n["support"] == n["oppose"]:
+        return "neutral"
+    return max(SIDES, key=n.get)
+
+
 def positions(rows: list[dict], source_url: str, stats: dict) -> list[dict]:
-    """One entry per organization: its latest position, a tie going to the sign-up listed later."""
-    best = {}
-    for i, r in enumerate(rows):
+    """One entry per organization, however its name was spelled: its position at the latest hearing it signed up for."""
+    orgs: dict[str, list[dict]] = {}
+    for r in rows:
         if r["code"] not in POSITIONS:
             stats["no position" if r["code"] in SKIPPED_POSITIONS else "unknown position"] += 1
             continue
@@ -195,28 +253,38 @@ def positions(rows: list[dict], source_url: str, stats: dict) -> list[dict]:
         if is_individual(r["name"], r["organization"]):
             stats["individuals"] += 1
             continue
-        if is_legislator(r["organization"]):
+        if is_legislator(r["organization"]) or not is_org(r["organization"], "MD"):
+            stats["not organizations"] += 1
             continue
         if r["date"] is None:
             stats["hearing not identified"] += 1
             stats["unknown committees"].add(r["committee"])
             continue
-        key = r["organization"].casefold()
-        if key not in best or (r["date"], i) >= (best[key][0]["date"], best[key][1]):
-            best[key] = (r, i)
-    return [{"organization": r["organization"], "position": POSITIONS[r["code"]], "date": r["date"],
-             "lobbyist": r["name"] or None, "source_url": source_url}
-            for _, (r, _) in sorted(best.items())]
+        orgs.setdefault(state_key(r["organization"], "MD"), []).append(r)
+    out = []
+    for signups in orgs.values():
+        held = {d: settle([r for r in signups if r["date"] == d]) for d in {r["date"] for r in signups}}
+        date = max(held)
+        at = [r for r in signups if r["date"] == date]
+        r = ([x for x in at if POSITIONS[x["code"]] == held[date]] or at)[-1]  # the later sign-up speaks for the rest
+        entry = {"organization": r["organization"], "position": held[date], "date": date, "lobbyist": r["name"] or None,
+                 "source_url": source_url}
+        before = [d for d in held if d < date and held[d] in SIDES]
+        if held[date] not in SIDES and before:
+            entry["earlier"] = {"position": held[max(before)], "until": max(before)}
+        out.append(entry)
+    return sorted(out, key=lambda e: e["organization"].casefold())
 
 
 def new_stats() -> dict:
     return {"pages": 0, "sign-ups": 0, "positions read": 0, "no position": 0, "unknown position": 0,
-            "individuals": 0, "hearing not identified": 0, "unknown committees": set(), "unsupported records": []}
+            "individuals": 0, "not organizations": 0, "hearing not identified": 0, "unknown committees": set(),
+            "unsupported records": [], "testimony used": set(), "to read": []}
 
 
-def collect(records: dict[str, tuple[str, str]], get) -> tuple[dict[str, list[dict]], dict]:
+def collect(records: dict[str, tuple[str, str]], get, testimony: dict | None = None) -> tuple[dict[str, list[dict]], dict]:
     """by_bill for the records, reading each page with get(url). Raises SourceError on any failure."""
-    by_bill, stats = {}, new_stats()
+    by_bill, stats, testimony = {}, new_stats(), testimony or load_testimony()
     for rid, (identifier, session) in sorted(records.items()):
         url = page_url(identifier, session)
         if url is None:
@@ -225,11 +293,12 @@ def collect(records: dict[str, tuple[str, str]], get) -> tuple[dict[str, list[di
         rows = parse_page(get(url), identifier)
         stats["pages"] += 1
         stats["sign-ups"] += len(rows)
-        entries = positions(rows, url, stats)
+        entries = positions(name_speakers(rows, rid, session_code(session), testimony, stats), url, stats)
         if entries:
             by_bill[rid] = entries
     if stats["sign-ups"] and not stats["positions read"]:
         raise SourceError("no position code could be read; the Position column may have changed")
+    stats["testimony unused"] = sorted(k for k in testimony["signups"] if k[0] in records and k not in stats["testimony used"])
     return by_bill, stats
 
 
@@ -280,13 +349,20 @@ def main(argv: list[str] | None = None) -> int:
     write(args.out, by_bill)
     print(f"Maryland lobbying: {sum(map(len, by_bill.values()))} organizations' positions on {len(by_bill)} of "
           f"{len(records)} tracked bills, from {stats['pages']} pages and {stats['sign-ups']} sign-ups "
-          f"({stats['individuals']} by individuals and {stats['no position']} without a position skipped)")
+          f"({stats['individuals']} by individuals, {stats['not organizations']} by legislators and others who are not "
+          f"organizations, and {stats['no position']} without a position skipped)")
     if stats["unknown position"]:
         print(f"  {stats['unknown position']} sign-ups had a position code not in {sorted(POSITIONS)}", file=sys.stderr)
     if stats["hearing not identified"]:
         print(f"  {stats['hearing not identified']} sign-ups dropped: committee code(s) "
               f"{sorted(stats['unknown committees'])} not in COMMITTEES on a bill with several hearings",
               file=sys.stderr)
+    if stats["testimony unused"]:
+        print(f"  {len(stats['testimony unused'])} entries in {TESTIMONY.name} match no sign-up now: "
+              f"{', '.join(' '.join(k[:3]) for k in stats['testimony unused'])}", file=sys.stderr)
+    if stats["to read"]:
+        print(f"  {len(stats['to read'])} sign-ups with no organization by people known to speak for one; read their "
+              f"testimony and add them to {TESTIMONY.name}: {'; '.join(stats['to read'])}", file=sys.stderr)
     if stats["unsupported records"]:
         print(f"  no page address for {', '.join(stats['unsupported records'])} (session not understood)",
               file=sys.stderr)

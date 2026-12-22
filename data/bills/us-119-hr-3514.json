@@ -1558,10 +1558,16 @@
  "signals": {
   "days_since_action": 18,
   "bipartisan_share": 0.382,
-  "lobbying_filings": 195,
+  "lobbying_filings": 332,
   "momentum": 0.57
  },
  "lobbying": [
+  {
+   "client": "ADVION (FORMERLY NATIONAL ASSOCIATION FOR THE SUPPORT OF LONG TERM CARE)",
+   "registrant": "SIMS STRATEGIES, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/535502c5-50b6-4bca-92b2-c61ca6e5f47b/print/"
+  },
   {
    "client": "ALZHEIMER'S ASSOCIATION",
    "registrant": "ALZHEIMER'S ASSOCIATION",
@@ -1573,6 +1579,12 @@
    "registrant": "AMERICAN ACADEMY OF NEUROLOGY",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/1b073512-f7b3-4f60-8194-db6a114ba0b2/print/"
+  },
+  {
+   "client": "AMERICAN ACADEMY OF NEUROLOGY",
+   "registrant": "FAEGRE DRINKER BIDDLE & REATH LLP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d8062b88-1859-47dc-9188-9e3f9ede8b9e/print/"
   },
   {
    "client": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
@@ -1587,6 +1599,12 @@
    "url": "https://lda.gov/filings/public/filing/7fd28621-3ef4-425f-aac6-163f0ed0c19a/print/"
   },
   {
+   "client": "AMERICAN ASSOCIATION OF NEUROLOGICAL SURGEONS",
+   "registrant": "AMERICAN ASSOCIATION OF NEUROLOGICAL SURGEONS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/01d949fe-30c4-4239-97e4-866e1fcf7e79/print/"
+  },
+  {
    "client": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
    "registrant": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
    "period": "2026 Q3",
@@ -1597,6 +1615,18 @@
    "registrant": "AMERICAN CLINICAL LABORATORY ASSN",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/d44a4015-18ed-4e33-9024-8bf7a33714d8/print/"
+  },
+  {
+   "client": "AMERICAN CLINICAL NEUROPHYSIOLOGY SOCIETY",
+   "registrant": "CAVAROCCHI RUSCIO DENNIS ASSOCIATES, L.L.C.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0d90832e-d189-46a9-9879-812da86e004a/print/"
+  },
+  {
+   "client": "AMERICAN COLLEGE OF CARDIOLOGY",
+   "registrant": "AMERICAN COLLEGE OF CARDIOLOGY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/13b083b5-68e9-443f-9c50-76b4f16fdb5a/print/"
   },
   {
    "client": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
@@ -1641,6 +1671,12 @@
    "url": "https://lda.gov/filings/public/filing/ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242/print/"
   },
   {
+   "client": "AMERICAN NURSES ASSOCIATION",
+   "registrant": "AMERICAN NURSES ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/3d177c3c-e662-45ac-aa45-034758ff384f/print/"
+  },
+  {
    "client": "AMERICAN PSYCHIATRIC ASSOCIATION",
    "registrant": "AMERICAN PSYCHIATRIC ASSOCIATION",
    "period": "2026 Q3",
@@ -1659,6 +1695,18 @@
    "url": "https://lda.gov/filings/public/filing/f9416531-a92b-4443-9478-a54d2f33679c/print/"
   },
   {
+   "client": "AMERICAN SOCIETY OF CATARACT & REFRACTIVE SURGERY",
+   "registrant": "AMERICAN SOCIETY OF CATARACT & REFRACTIVE SURGERY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/2bce2fdc-91ea-4bcd-af8d-52d0a046b599/print/"
+  },
+  {
+   "client": "AMERICAN SOCIETY OF HAND THERAPISTS",
+   "registrant": "WHEAT SHROYER GOVERNMENT RELATIONS LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/ef4646c2-c2d8-47b9-87ad-71639cb09c15/print/"
+  },
+  {
    "client": "AMERICAN SOCIETY OF HEALTH-SYSTEM PHARMACISTS",
    "registrant": "AMERICAN SOCIETY OF HEALTH-SYSTEM PHARMACISTS",
    "period": "2026 Q3",
@@ -1669,6 +1717,24 @@
    "registrant": "AMERICAN SOCIETY OF HEMATOLOGY",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/13254f4e-e5e0-47fb-ac2e-57b8bb64ca42/print/"
+  },
+  {
+   "client": "AMERICAN SPEECH-LANGUAGE-HEARING ASSOCIATION",
+   "registrant": "AMERICAN SPEECH-LANGUAGE-HEARING ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/30ca0071-ed3e-43d1-a0e9-34b9c5155ad1/print/"
+  },
+  {
+   "client": "APTA PRIVATE PRACTICE",
+   "registrant": "HOOPER, LUNDY & BOOKMAN, P.C.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/997829d3-ffb8-4bcd-b26e-7dabda9fb94a/print/"
+  },
+  {
+   "client": "ASSOCIATION FOR CLINICAL ONCOLOGY",
+   "registrant": "ASSOCIATION FOR CLINICAL ONCOLOGY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/66d2e5bd-b129-4fc9-b902-dee80f3e3f92/print/"
   },
   {
    "client": "ASSOCIATION OF AMERICAN MEDICAL COLLEGES",
@@ -1731,6 +1797,12 @@
    "url": "https://lda.gov/filings/public/filing/ba5f1486-5cea-4409-8ad4-729a92dbd5a8/print/"
   },
   {
+   "client": "CALIFORNIA HOSPITAL ASSOCIATION",
+   "registrant": "CALIFORNIA HOSPITAL ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/0e469676-9a02-40ae-9670-236989cc9ca8/print/"
+  },
+  {
    "client": "CALIFORNIA MEDICAL ASSOCIATION INC",
    "registrant": "CALIFORNIA MEDICAL ASSOCIATION INC.",
    "period": "2026 Q3",
@@ -1755,6 +1827,12 @@
    "url": "https://lda.gov/filings/public/filing/2a706610-6e55-44f1-b32b-a99c7de9aeeb/print/"
   },
   {
+   "client": "CONGRESS OF NEUROLOGICAL SURGEONS",
+   "registrant": "CONGRESS OF NEUROLOGICAL SURGEONS",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1b7f8911-ddde-4bef-a35a-979b8d5c2d98/print/"
+  },
+  {
    "client": "DIRECT SUPPLY, INC.",
    "registrant": "DIRECT SUPPLY, INC.",
    "period": "2026 Q3",
@@ -1767,10 +1845,22 @@
    "url": "https://lda.gov/filings/public/filing/7bca3c87-fb97-4c16-ae37-383006e4c0cf/print/"
   },
   {
+   "client": "ESSENTIA HEALTH",
+   "registrant": "PRIMACY STRATEGY GROUP",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/7c077298-27a3-49a4-8cf3-7e8277d9be1f/print/"
+  },
+  {
    "client": "GLAUKOS CORPORATION",
    "registrant": "GLAUKOS CORPORATION",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/8a531d31-ba62-4f54-ac75-c64c9611c40c/print/"
+  },
+  {
+   "client": "GREATER NEW YORK HOSPITAL ASSOCIATION",
+   "registrant": "GREATER NEW YORK HOSPITAL ASSOCIATION",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/b3f5f9e2-1d68-4e52-9708-45c0bc1d5598/print/"
   },
   {
    "client": "GUIDEWELL MUTUAL HOLDING CORPORATION",
@@ -1783,6 +1873,12 @@
    "registrant": "HEALTH CARE SERVICE CORPORATION, A MUTUAL LEGAL RESERVE COMPANY (HCSC)",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/feb77e8e-c469-409c-aae9-f2d42dae610c/print/"
+  },
+  {
+   "client": "HEALTHCARE LEADERSHIP COUNCIL",
+   "registrant": "HEALTHCARE LEADERSHIP COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/4afc00f2-4ce2-4c75-ae31-c19a5d7cf7d9/print/"
   },
   {
    "client": "HEMATOLOGY ONCOLOGY PHARMACY ASSOCIATION",
@@ -1827,6 +1923,12 @@
    "url": "https://lda.gov/filings/public/filing/e9b091ef-93a6-4072-8c95-48f7a8f96567/print/"
   },
   {
+   "client": "MASSACHUSETTS MEDICAL SOCIETY",
+   "registrant": "MASSACHUSETTS MEDICAL SOCIETY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/62aaaf38-fd30-4326-b7f6-d42ccd57ba06/print/"
+  },
+  {
    "client": "MCKESSON CORPORATION & AFFILIATES U.S. ONCOLOGY AND RX SAVINGS SOLUTIONS (FORMER",
    "registrant": "NORTH SOUTH GOVERNMENT STRATEGIES, FKA JDM PUBLIC STRATEGIES, LLC",
    "period": "2026 Q3",
@@ -1851,6 +1953,18 @@
    "url": "https://lda.gov/filings/public/filing/c70bdacd-22f2-4b52-a008-662b5485e0ba/print/"
   },
   {
+   "client": "NATIONAL ASSOCIATION OF PEDIATRIC NURSE PRACTITIONERS",
+   "registrant": "MASON CONSULTING, LLC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/351cec0d-b090-485a-85a2-80145230904d/print/"
+  },
+  {
+   "client": "NATIONAL HEALTH COUNCIL",
+   "registrant": "NATIONAL HEALTH COUNCIL",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/d8c28885-5b0d-4eb7-976b-a11911d61266/print/"
+  },
+  {
    "client": "NATIONAL MULTIPLE SCLEROSIS SOCIETY",
    "registrant": "NATIONAL MULTIPLE SCLEROSIS SOCIETY",
    "period": "2026 Q3",
@@ -1869,10 +1983,28 @@
    "url": "https://lda.gov/filings/public/filing/b05e5cf2-8ab3-459a-a614-dc8817f432a9/print/"
   },
   {
+   "client": "RIDGECREST REGIONAL HOSPITAL",
+   "registrant": "HOOPER, LUNDY & BOOKMAN, P.C.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/9c402100-64ad-40d9-b45a-e4df49c49b1a/print/"
+  },
+  {
+   "client": "SOCIETY FOR VASCULAR SURGERY",
+   "registrant": "SOCIETY FOR VASCULAR SURGERY",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/f625092d-082d-4a85-902e-a15ddf5a48ba/print/"
+  },
+  {
    "client": "SOCIETY OF GYNECOLOGIC ONCOLOGY",
    "registrant": "CAVAROCCHI RUSCIO DENNIS ASSOCIATES, L.L.C.",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/ac825f1e-9ad1-4ae1-be70-3557f688b0a9/print/"
+  },
+  {
+   "client": "SOCIETY OF HOSPITAL MEDICINE",
+   "registrant": "CHAMBER HILL STRATEGIES",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/22b0054b-2b86-4644-8be6-b7e60ec1a116/print/"
   },
   {
    "client": "SOUTHEAST GEORGIA HOSPITAL SYSTEM",
@@ -1899,10 +2031,22 @@
    "url": "https://lda.gov/filings/public/filing/2e310fec-c1a1-4cba-aa71-943bc62b7fff/print/"
   },
   {
+   "client": "VIZIENT INC",
+   "registrant": "VIZIENT, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/71416534-9412-4175-ab4b-c8f082773fba/print/"
+  },
+  {
    "client": "WISCONSIN HOSPITAL ASSOCIATION",
    "registrant": "WISCONSIN HOSPITAL ASSOCIATION",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/54f60651-a882-4339-824c-d535d3a8df6b/print/"
+  },
+  {
+   "client": "ADVION (FORMERLY NATIONAL ASSOCIATION FOR THE SUPPORT OF LONG TERM CARE)",
+   "registrant": "SIMS STRATEGIES, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/57332193-7ea0-4d9e-a62b-5907feda0326/print/"
   },
   {
    "client": "ALZHEIMER'S ASSOCIATION",
@@ -1929,6 +2073,18 @@
    "url": "https://lda.gov/filings/public/filing/3d659d00-90df-46c5-a8eb-70cd477dd122/print/"
   },
   {
+   "client": "AMERICAN ACADEMY OF PHYSICAL MEDICINE AND REHABILITATION",
+   "registrant": "AMERICAN ACADEMY OF PHYSICAL MEDICINE AND REHABILITATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/917f9850-166b-4c18-bf16-e7b75b96ccb7/print/"
+  },
+  {
+   "client": "AMERICAN ASSOCIATION OF NEUROLOGICAL SURGEONS",
+   "registrant": "AMERICAN ASSOCIATION OF NEUROLOGICAL SURGEONS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/7ed9608f-aec9-41d4-abe9-a9c0b742e7c7/print/"
+  },
+  {
    "client": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
    "registrant": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
    "period": "2026 Q2",
@@ -1939,6 +2095,18 @@
    "registrant": "AMERICAN CLINICAL LABORATORY ASSN",
    "period": "2026 Q2",
    "url": "https://lda.gov/filings/public/filing/dee2f7a9-47ca-4dcf-ae12-4e397ab5d099/print/"
+  },
+  {
+   "client": "AMERICAN CLINICAL NEUROPHYSIOLOGY SOCIETY",
+   "registrant": "CAVAROCCHI RUSCIO DENNIS ASSOCIATES, L.L.C.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f6abedcc-1145-4527-a391-23a4799b7ee6/print/"
+  },
+  {
+   "client": "AMERICAN COLLEGE OF CARDIOLOGY",
+   "registrant": "AMERICAN COLLEGE OF CARDIOLOGY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b5e8f247-4858-4b04-9913-e5e670dcf9a3/print/"
   },
   {
    "client": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
@@ -1965,6 +2133,12 @@
    "url": "https://lda.gov/filings/public/filing/cca9f234-482c-4127-b45b-0fc05626bff6/print/"
   },
   {
+   "client": "AMERICAN COLLEGE OF RHEUMATOLOGY",
+   "registrant": "AMERICAN COLLEGE OF RHEUMATOLOGY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/39671ecf-de87-4c41-bdb3-bdd0e38eb90f/print/"
+  },
+  {
    "client": "AMERICAN HEALTH INFORMATION MANAGEMENT ASSN",
    "registrant": "AMERICAN HEALTH INFORMATION MANAGEMENT ASSN",
    "period": "2026 Q2",
@@ -1983,6 +2157,18 @@
    "url": "https://lda.gov/filings/public/filing/4d6fdd91-60c5-4f87-9306-5835acfe09bf/print/"
   },
   {
+   "client": "AMERICAN NURSES ASSOCIATION",
+   "registrant": "AMERICAN NURSES ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/dbdde1bb-13e3-44a8-a13a-54754336ce9e/print/"
+  },
+  {
+   "client": "AMERICAN PSYCHIATRIC ASSOCIATION",
+   "registrant": "AMERICAN PSYCHIATRIC ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9167f1d4-5db1-473f-905f-43c00690167b/print/"
+  },
+  {
    "client": "AMERICAN SOCIETY FOR GASTROINTESTINAL ENDOSCOPY",
    "registrant": "SUMMIT HEALTH CARE CONSULTING",
    "period": "2026 Q2",
@@ -1995,6 +2181,18 @@
    "url": "https://lda.gov/filings/public/filing/2b8a9f8f-9683-4ccc-a23b-1e60845c426d/print/"
   },
   {
+   "client": "AMERICAN SOCIETY OF CATARACT & REFRACTIVE SURGERY",
+   "registrant": "AMERICAN SOCIETY OF CATARACT & REFRACTIVE SURGERY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/a02a0c58-9f13-40fa-bd00-1592b4008f7a/print/"
+  },
+  {
+   "client": "AMERICAN SOCIETY OF HAND THERAPISTS",
+   "registrant": "WHEAT SHROYER GOVERNMENT RELATIONS LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/526279ab-7eb4-4f10-96a0-bd213968c910/print/"
+  },
+  {
    "client": "AMERICAN SOCIETY OF HEALTH-SYSTEM PHARMACISTS",
    "registrant": "AMERICAN SOCIETY OF HEALTH-SYSTEM PHARMACISTS",
    "period": "2026 Q2",
@@ -2005,6 +2203,30 @@
    "registrant": "AMERICAN SOCIETY OF HEMATOLOGY",
    "period": "2026 Q2",
    "url": "https://lda.gov/filings/public/filing/ccd2e0a4-b359-49f3-ad91-90d3e04ee133/print/"
+  },
+  {
+   "client": "AMERICAN SPEECH-LANGUAGE-HEARING ASSOCIATION",
+   "registrant": "AMERICAN SPEECH-LANGUAGE-HEARING ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b6f8d275-90d4-4acc-864d-7a0c0ce88249/print/"
+  },
+  {
+   "client": "APTA PRIVATE PRACTICE",
+   "registrant": "HOOPER, LUNDY & BOOKMAN, P.C.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/8867c6a7-b74f-4cc3-b927-3dcc9593cdd8/print/"
+  },
+  {
+   "client": "ASSOCIATION FOR CLINICAL ONCOLOGY",
+   "registrant": "TIBER CREEK GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/935c01f7-132e-48cd-ac80-a2aa10266347/print/"
+  },
+  {
+   "client": "ASSOCIATION FOR CLINICAL ONCOLOGY",
+   "registrant": "ASSOCIATION FOR CLINICAL ONCOLOGY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/d48a3371-625d-45d4-a725-d1e8ea0d7d00/print/"
   },
   {
    "client": "ASSOCIATION OF AMERICAN MEDICAL COLLEGES",
@@ -2055,6 +2277,12 @@
    "url": "https://lda.gov/filings/public/filing/fe761c58-0637-4199-9062-747a124fa71a/print/"
   },
   {
+   "client": "CALIFORNIA HOSPITAL ASSOCIATION",
+   "registrant": "CALIFORNIA HOSPITAL ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/c3eb74c0-473e-48cd-8a8a-f2dfc6848897/print/"
+  },
+  {
    "client": "CALIFORNIA MEDICAL ASSOCIATION INC",
    "registrant": "CALIFORNIA MEDICAL ASSOCIATION INC.",
    "period": "2026 Q2",
@@ -2079,6 +2307,12 @@
    "url": "https://lda.gov/filings/public/filing/f4dfdec3-d802-4136-a2c9-2ea8d016205f/print/"
   },
   {
+   "client": "CONGRESS OF NEUROLOGICAL SURGEONS",
+   "registrant": "CONGRESS OF NEUROLOGICAL SURGEONS",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/b5923220-4cf6-4059-9e86-db037a912b8b/print/"
+  },
+  {
    "client": "DIRECT SUPPLY, INC.",
    "registrant": "DIRECT SUPPLY, INC.",
    "period": "2026 Q2",
@@ -2091,10 +2325,22 @@
    "url": "https://lda.gov/filings/public/filing/99cd2e13-767b-4300-9d9d-c1ae719642ae/print/"
   },
   {
+   "client": "ESSENTIA HEALTH",
+   "registrant": "PRIMACY STRATEGY GROUP",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/a712cfc6-12ed-4075-8d38-20f7d8ee9007/print/"
+  },
+  {
    "client": "GLAUKOS CORPORATION",
    "registrant": "GLAUKOS CORPORATION",
    "period": "2026 Q2",
    "url": "https://lda.gov/filings/public/filing/552cce7b-1ef5-450a-a6a8-c5b10db8dc7b/print/"
+  },
+  {
+   "client": "GREATER NEW YORK HOSPITAL ASSOCIATION",
+   "registrant": "GREATER NEW YORK HOSPITAL ASSOCIATION",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/e102f9e4-8eea-4417-b6f6-15dd5179f1cd/print/"
   },
   {
    "client": "GUIDEWELL MUTUAL HOLDING CORPORATION",
@@ -2139,6 +2385,12 @@
    "url": "https://lda.gov/filings/public/filing/7c80590e-8829-41cf-a635-db969186403f/print/"
   },
   {
+   "client": "MASSACHUSETTS MEDICAL SOCIETY",
+   "registrant": "MASSACHUSETTS MEDICAL SOCIETY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/9713bb16-0fcf-481c-a66b-e466db29f671/print/"
+  },
+  {
    "client": "MCKESSON CORPORATION & AFFILIATES U.S. ONCOLOGY AND RX SAVINGS SOLUTIONS (FORMER",
    "registrant": "NORTH SOUTH GOVERNMENT STRATEGIES, FKA JDM PUBLIC STRATEGIES, LLC",
    "period": "2026 Q2",
@@ -2161,6 +2413,18 @@
    "registrant": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
    "period": "2026 Q2",
    "url": "https://lda.gov/filings/public/filing/b6bf93d2-122a-48cc-b764-5a08244af46a/print/"
+  },
+  {
+   "client": "NATIONAL ASSOCIATION OF PEDIATRIC NURSE PRACTITIONERS",
+   "registrant": "MASON CONSULTING, LLC",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/f36bbd9d-70f7-405b-aeed-2c90099d3e38/print/"
+  },
+  {
+   "client": "NATIONAL HEALTH COUNCIL",
+   "registrant": "NATIONAL HEALTH COUNCIL",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/52c4e67b-2b8b-4f73-890d-b291509dce22/print/"
   },
   {
    "client": "NATIONAL MULTIPLE SCLEROSIS SOCIETY",
@@ -2187,280 +2451,16 @@
    "url": "https://lda.gov/filings/public/filing/d6d8ae0f-403c-4233-944d-0dc4af0cf8ca/print/"
   },
   {
+   "client": "SOCIETY FOR VASCULAR SURGERY",
+   "registrant": "SOCIETY FOR VASCULAR SURGERY",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/c6efc401-1c67-4825-a4ff-68275f299150/print/"
+  },
+  {
    "client": "SOCIETY OF GYNECOLOGIC ONCOLOGY",
    "registrant": "CAVAROCCHI RUSCIO DENNIS ASSOCIATES, L.L.C.",
    "period": "2026 Q2",
    "url": "https://lda.gov/filings/public/filing/121190f0-acd3-4dfe-bd45-8e46767bfc7c/print/"
-  },
-  {
-   "client": "SOUTHEAST GEORGIA HOSPITAL SYSTEM",
-   "registrant": "CAROL G HOLLADAY & ASSOCIATES",
-   "period": "2026 Q2",
-   "url": "https://lda.gov/filings/public/filing/60d5b2cb-2dd5-41a0-959c-75d0c97c5a65/print/"
-  },
-  {
-   "client": "SUTTER HEALTH",
-   "registrant": "VENABLE LLP",
-   "period": "2026 Q2",
-   "url": "https://lda.gov/filings/public/filing/7af1cc57-f7b3-4ca4-baea-4f1180674014/print/"
-  },
-  {
-   "client": "THE ALS ASSOCIATION",
-   "registrant": "THE ALS ASSOCIATION",
-   "period": "2026 Q2",
-   "url": "https://lda.gov/filings/public/filing/2ed91239-542d-45b7-89a4-04a82a6eabdb/print/"
-  },
-  {
-   "client": "WISCONSIN HOSPITAL ASSOCIATION",
-   "registrant": "WISCONSIN HOSPITAL ASSOCIATION",
-   "period": "2026 Q2",
-   "url": "https://lda.gov/filings/public/filing/0d3d4f26-c035-4775-8698-1db2c411c16e/print/"
-  },
-  {
-   "client": "ALZHEIMER'S ASSOCIATION",
-   "registrant": "ALZHEIMER'S ASSOCIATION",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/673d4471-decf-4b13-aecd-f56014c37377/print/"
-  },
-  {
-   "client": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
-   "registrant": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/17d28b77-5081-4d37-b243-3ac41a4218d6/print/"
-  },
-  {
-   "client": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
-   "registrant": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/4de032a8-37ac-4509-9191-4320dcd36f5c/print/"
-  },
-  {
-   "client": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
-   "registrant": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/f3926bca-eda6-46f9-8d61-8fa420996692/print/"
-  },
-  {
-   "client": "AMERICAN HOSPITAL ASSOCIATION",
-   "registrant": "AMERICAN HOSPITAL ASSOCIATION",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/a8e657fa-5ed0-4032-a521-3c1f39102e74/print/"
-  },
-  {
-   "client": "AMERICAN MEDICAL ASSOCIATION",
-   "registrant": "AMERICAN MEDICAL ASSOCIATION",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/53c734ff-782a-4961-8d43-df5c97090b99/print/"
-  },
-  {
-   "client": "AMERICAN SOCIETY FOR GASTROINTESTINAL ENDOSCOPY",
-   "registrant": "SUMMIT HEALTH CARE CONSULTING",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/bc94c1f0-cc11-409d-8fa2-98cbbadde008/print/"
-  },
-  {
-   "client": "AMERICAN SOCIETY FOR RADIATION ONCOLOGY",
-   "registrant": "AMERICAN SOCIETY FOR RADIATION ONCOLOGY",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/1a55be9f-1f01-4697-8a9c-8822cd150a66/print/"
-  },
-  {
-   "client": "AMERICAN SOCIETY OF HEMATOLOGY",
-   "registrant": "AMERICAN SOCIETY OF HEMATOLOGY",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/e3d8b103-fad0-4fe2-acc4-cbd9bfe8749c/print/"
-  },
-  {
-   "client": "ASSOCIATION OF CANCER CARE CENTERS (FKA ASSOCIATION OF COMMUNITY CANCER CENTERS)",
-   "registrant": "ASSOCIATION OF CANCER CARE CENTERS (FKA ASSOCIATION OF COMMUNITY CANCER CENTERS)",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/d0e388d9-ef9b-4656-96b2-763e38b6a702/print/"
-  },
-  {
-   "client": "BETTER MEDICARE ALLIANCE, INC.",
-   "registrant": "BETTER MEDICARE ALLIANCE, INC.",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/0cfe0ccd-d367-486f-b441-8aa1e459df45/print/"
-  },
-  {
-   "client": "CALIFORNIA MEDICAL ASSOCIATION INC",
-   "registrant": "CALIFORNIA MEDICAL ASSOCIATION INC.",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/844f235c-c5bf-49e0-b561-af565a8add81/print/"
-  },
-  {
-   "client": "CHRONIC CARE POLICY ALLIANCE",
-   "registrant": "CHRONIC CARE POLICY ALLIANCE",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/1fc092a6-bc1c-4897-8123-597fa99d0f0a/print/"
-  },
-  {
-   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
-   "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/a0fcd8f8-93af-46d5-ba01-f882cea34f78/print/"
-  },
-  {
-   "client": "DIRECT SUPPLY, INC.",
-   "registrant": "DIRECT SUPPLY, INC.",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/41260bb9-bb92-4d80-b2d0-5a09e78b4a54/print/"
-  },
-  {
-   "client": "EPILEPSY FOUNDATION",
-   "registrant": "EPILEPSY FOUNDATION",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/66175b7e-e50c-417e-9b59-fe983232a2aa/print/"
-  },
-  {
-   "client": "GLAUKOS CORPORATION",
-   "registrant": "GLAUKOS CORPORATION",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/55ab303c-980b-4d65-9a4e-b8e5c3c205a2/print/"
-  },
-  {
-   "client": "JOHNSON & JOHNSON SERVICES INC",
-   "registrant": "JOHNSON & JOHNSON SERVICES, INC.",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/e3beff28-2272-4f88-b28c-e7fa63e13ebd/print/"
-  },
-  {
-   "client": "MCKESSON CORPORATION & AFFILIATES U.S. ONCOLOGY AND RX SAVINGS SOLUTIONS (FORMER",
-   "registrant": "NORTH SOUTH GOVERNMENT STRATEGIES, FKA JDM PUBLIC STRATEGIES, LLC",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/e3e6e777-1c9e-437b-b1e1-2863dec54d68/print/"
-  },
-  {
-   "client": "MCKESSON CORPORATION & ITS AFFILIATE U.S. ONCOLOGY",
-   "registrant": "MCKESSON CORPORATION & ITS AFFILIATE U.S. ONCOLOGY",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/f0278881-e5bd-4643-98c6-138243768f63/print/"
-  },
-  {
-   "client": "MEDICAL GROUP MANAGEMENT ASSN",
-   "registrant": "MEDICAL GROUP MANAGEMENT ASSN",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/6e0db8e3-8a0b-4880-a31f-fe6046b8965b/print/"
-  },
-  {
-   "client": "MISSOURI HOSPITAL ASSOCIATION",
-   "registrant": "MISSOURI HOSPITAL ASSOCIATION",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/c8653501-a99c-445b-b064-aa97aac29cb9/print/"
-  },
-  {
-   "client": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
-   "registrant": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/b93234c1-19a5-4ded-9bb6-d9bd3db04a01/print/"
-  },
-  {
-   "client": "NATIONAL MULTIPLE SCLEROSIS SOCIETY",
-   "registrant": "NATIONAL MULTIPLE SCLEROSIS SOCIETY",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/64ce912c-b79f-4be2-836b-b67b6d27cef4/print/"
-  },
-  {
-   "client": "PREMIER, INC.",
-   "registrant": "PREMIER, INC.",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/4eba38f8-3b0b-424f-ac02-ff00daac78c8/print/"
-  },
-  {
-   "client": "THE ALS ASSOCIATION",
-   "registrant": "THE ALS ASSOCIATION",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/8c44af1c-43c9-46cf-80d6-8cd16de7900b/print/"
-  },
-  {
-   "client": "WISCONSIN HOSPITAL ASSOCIATION",
-   "registrant": "WISCONSIN HOSPITAL ASSOCIATION",
-   "period": "2026 Q1",
-   "url": "https://lda.gov/filings/public/filing/72946ac9-8fef-4d08-99bc-e2cdc5f021fa/print/"
-  },
-  {
-   "client": "ALZHEIMER'S ASSOCIATION",
-   "registrant": "ALZHEIMER'S ASSOCIATION",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/ab45c3c3-8ddc-40ed-ba46-ea8515421cfe/print/"
-  },
-  {
-   "client": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
-   "registrant": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/30a1c255-ac6a-4e19-9c57-7fbdf6bf253b/print/"
-  },
-  {
-   "client": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
-   "registrant": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/5df50a6a-bc5c-4e4c-9ffd-3494502bface/print/"
-  },
-  {
-   "client": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
-   "registrant": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/e3d6a2ea-96ef-490d-93b1-488efa6b8246/print/"
-  },
-  {
-   "client": "AMERICAN HEALTH INFORMATION MANAGEMENT ASSN",
-   "registrant": "AMERICAN HEALTH INFORMATION MANAGEMENT ASSN",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/638d4c19-7acb-45f3-abb0-44f004cef077/print/"
-  },
-  {
-   "client": "AMERICAN HOSPITAL ASSOCIATION",
-   "registrant": "AMERICAN HOSPITAL ASSOCIATION",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/30300dfc-e44f-4a5b-aea0-2ab56070acfb/print/"
-  },
-  {
-   "client": "AMERICAN MEDICAL ASSOCIATION",
-   "registrant": "AMERICAN MEDICAL ASSOCIATION",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/fa43da19-c39f-46bb-93a5-859c4345151d/print/"
-  },
-  {
-   "client": "AMERICAN PSYCHIATRIC ASSOCIATION",
-   "registrant": "AMERICAN PSYCHIATRIC ASSOCIATION",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/31c29f44-2536-46f9-9935-830ad3fd74d1/print/"
-  },
-  {
-   "client": "AMERICAN SOCIETY FOR RADIATION ONCOLOGY",
-   "registrant": "AMERICAN SOCIETY FOR RADIATION ONCOLOGY",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/c6ac62dc-46fa-48fc-bbd0-bea8958b14a1/print/"
-  },
-  {
-   "client": "AMERICAN SOCIETY OF HEMATOLOGY",
-   "registrant": "AMERICAN SOCIETY OF HEMATOLOGY",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/acf2e93b-a909-451a-b8ca-65a1059e7ac5/print/"
-  },
-  {
-   "client": "BETTER MEDICARE ALLIANCE, INC.",
-   "registrant": "BETTER MEDICARE ALLIANCE, INC.",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/50cdf82a-22bb-4733-8cc0-5e956f5bfcf7/print/"
-  },
-  {
-   "client": "CHRONIC CARE POLICY ALLIANCE",
-   "registrant": "CHRONIC CARE POLICY ALLIANCE",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/74dc4c7d-473c-4f88-a05e-ba12c589a41b/print/"
-  },
-  {
-   "client": "COLLEGE OF AMERICAN PATHOLOGISTS",
-   "registrant": "COLLEGE OF AMERICAN PATHOLOGISTS",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/e6531fc9-dfca-4aef-8cb8-0d813eb53736/print/"
-  },
-  {
-   "client": "EPILEPSY FOUNDATION",
-   "registrant": "EPILEPSY FOUNDATION",
-   "period": "2025 Q4",
-   "url": "https://lda.gov/filings/public/filing/ac225cc2-5a37-4204-9b90-2fa2c139e889/print/"
   }
  ],
  "similar_bills": [],

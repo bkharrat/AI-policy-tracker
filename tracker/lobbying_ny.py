@@ -416,7 +416,8 @@ def updated(meta: dict) -> str | None:
     return datetime.fromtimestamp(int(ts), timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if ts else None
 
 
-def fetch_reports(api: Api, first: int = FIRST_FORM_ID, window: int = WINDOW, log=print, after: int | None = None) -> list[dict]:
+def fetch_reports(api: Api, first: int = FIRST_FORM_ID, window: int = WINDOW, log=print, after: int | None = None,
+                  save=lambda rows: None) -> list[dict]:
     """Grouped bi-monthly rows for YEARS, one form-id range at a time. With after, only forms filed since
     (form ids are assigned in filing order, and an amendment is a new form)."""
     years = ", ".join(map(str, YEARS))
@@ -454,6 +455,7 @@ def fetch_reports(api: Api, first: int = FIRST_FORM_ID, window: int = WINDOW, lo
             size = min(size * 2, window)
         a = b
         log(f"  form ids up to {b - 1}: {len(out)} grouped rows ({100 * (b - first) // (last + 1 - first)}%)")
+        save(out)
     return out
 
 
@@ -559,11 +561,18 @@ def main(argv: list[str] | None = None, api: Api | None = None) -> int:
             # only forms filed since are fetched, instead of the hour-long full read.
             cache_path = Path(os.environ["NY_LOBBY_CACHE"]) if os.environ.get("NY_LOBBY_CACHE") else None
             cached = json.loads(cache_path.read_text()).get("reports", []) if cache_path and cache_path.exists() else []
+
+            def save(rows: list[dict]) -> None:
+                """Keep every finished range, so a read that is cut off goes on from there the next night."""
+                if cache_path:
+                    cache_path.parent.mkdir(parents=True, exist_ok=True)
+                    tmp = cache_path.with_name(cache_path.name + ".tmp")
+                    tmp.write_text(json.dumps({"reports": cached + rows}))
+                    tmp.replace(cache_path)
             after = max((int(r["form_submission_id"]) for r in cached), default=None) if cached else None
-            reports = cached + fetch_reports(api, after=after)
-            if cache_path:
-                cache_path.parent.mkdir(parents=True, exist_ok=True)
-                cache_path.write_text(json.dumps({"reports": reports}))
+            new = fetch_reports(api, after=after, save=save)
+            save(new)
+            reports = cached + new
             freshness["latest_period"] = latest_period(reports)
             by_bill = parse_reports(reports, index)
             orgs = sorted({x["organization"] for rows in by_bill.values() for x in rows}, key=str.casefold)

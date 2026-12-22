@@ -11,13 +11,19 @@ picked up the same way. Bills added to data/bills later are caught up with the A
 Docs: https://lda.gov/api/redoc/v1/ (OpenAPI file: https://lda.gov/api/openapi/v1/). Free key from
 https://lda.gov/api/register/ in LDA_API_KEY; 120 requests a minute, shared by all of an account's keys.
 
+A bill number in a report is not proof of the bill: filers copy numbers from earlier Congresses and mistype
+them ("H.R. 3434 - The National Defense Authorization Act"). named_bills() therefore reads the words on both
+sides of each number and compares them with the bill's title. Mistakes in reports read before that rule existed,
+and wording no rule can judge, are listed in tracker/lobbying_corrections.json, each with a quote from the filing.
+
 Output: data/lobbying.json, plus the lobbying array and signals.lobbying_filings of each
 data/bills/us-119-*.json record.
-Usage: LDA_API_KEY=... python -m tracker.lobbying [--max-pages N] [--full] [--attach-only]
+Usage: LDA_API_KEY=... python -m tracker.lobbying [--max-pages N] [--full] [--attach-only] [--rebuild] [--no-attach]
 """
 from __future__ import annotations
 
 import argparse
+import difflib
 import json
 import os
 import re
@@ -37,6 +43,7 @@ DATA = ROOT / "data"
 BILLS = DATA / "bills"
 OUT = DATA / "lobbying.json"
 STATE_FILE = DATA / "state" / "lobbying.json"
+CORRECTIONS_FILE = Path(__file__).resolve().parent / "lobbying_corrections.json"
 TOTALS_FILE = DATA / "state" / "lobbying_totals.json"  # every quarterly report's amount, for total spending
 API = "https://lda.gov/api/v1/"
 DOC_URL = "https://lda.gov/filings/public/filing/{}/print/"  # the filing as filed; not rate limited
@@ -48,7 +55,7 @@ MAX_WAIT = 600  # a 429 asking for a longer wait ends the run; the cursor is kep
 SAVE_EVERY = 100  # pages
 SNIPPET = 200
 QUARTERS = {"first_quarter": "Q1", "second_quarter": "Q2", "third_quarter": "Q3", "fourth_quarter": "Q4"}
-AMOUNT_NOTE = "reported for the whole filing, across all issues"
+AMOUNT_NOTE = "the one amount the report gives, for every issue on it, not only AI"
 PER_BILL = 150
 # Wording the API's terms of service require (https://lda.gov/api/tos/), with the retrieval date.
 DISCLAIMER = ("Senate Office of Public Records cannot vouch for the data or analyses derived from these data "
@@ -70,6 +77,14 @@ BILL_RE = re.compile(
 # Wording right after a bill number that places it in an earlier Congress. Reports for 2025 and 2026 still
 # name bills of the 118th Congress, and the same number belongs to a different bill in the 119th.
 EARLIER_CONGRESS = re.compile(r"11[0-8]th|(previous|prior|last) congress|\bAct,? (of )?20(1\d|2[0-4])\b", re.I)
+# The same, before the number: "118th Congress: S. 1213: ..." (a heading that covers the bills listed after it),
+# "118th Congress S. 1213", and "Recycling Infrastructure and Accessibility Act of 2023 (S. 1189, H.R. 6159)".
+# "Draft legislation from 118th Congress - all provisions" is about one item, not a heading.
+CONGRESS_HEADING = re.compile(r"(?<!from )(?<!from the )(?<!in the )\b(1[01]\d)th Congress\s*(?::|-(?=\s))", re.I)
+EARLIER_BEFORE = re.compile(r"(?:\b11[0-8]th Congress(?:'s|,)?|\bAct,? (?:of )?20(?:1\d|2[0-4])) ?\($|\b11[0-8]th Congress(?:'s|,)? $", re.I)
+# The public law a bill became: "(S. 3775/H.R. 7218 - P.L. 118-142)". Only right after the number, because a
+# law cited further on is usually the one the bill would amend.
+EARLIER_LAW = re.compile(r"^[\s,:()-]{0,4}(?:P\.? ?L\.?|Pub(?:lic|\.)? L(?:aw|\.)?)(?: No\.?)? ?11[0-8]-\d", re.I)
 NOT_AI = re.compile(r"\bAI/ANs?\b")  # American Indian/Alaska Native, common in health filings
 
 
@@ -123,16 +138,175 @@ def is_amendment(ftype: str) -> bool:
     return ftype[:1] in ("1", "2", "3", "4") and ftype[1:2] in ("A", "@")
 
 
-def bill_refs(text: str | None, year: int | None) -> list[str]:
-    """Record ids (us-119-hr-1234) of the bills a filing's issue text names, in order, without repeats."""
+SIDE = 160  # characters read on each side of a bill number for its title
+_SMALL_WORDS = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "the", "to", "with", "not"}
+_NOT_TITLE_WORDS = _SMALL_WORDS | {"act", "bill", "fiscal", "year", "issues", "provisions", "related", "regarding", "entire", "all"}
+COMPANION_GAP = re.compile(r"\s*(?:/|,|&)?\s*(?:and|or)?\s*")
+OFFICIAL_TITLE = re.compile(r"^(?:A (?:joint )?(?:bill|resolution) |An act )?to [a-z]", re.I)
+ABOUT_AI = re.compile(r"\bA\.?I\b|artificial intelligence|machine learning|algorithm|automated|chatbot|deep-? ?fake|digital replica", re.I)
+
+
+class BillTitle:
+    """What a report may call one of our bills: its title's main words, its initials, and other names in use."""
+
+    def __init__(self, title: str, tier: int | None = None, other_names=(), wrong_names=()):
+        self.title, self.tier = title, tier
+        self.words = _title_words(title)
+        self.initials = "".join(re.findall(r"\b[A-Z]{2,}\b", re.sub(r"\bA\.?I\b", "", title)))
+        self.official = bool(OFFICIAL_TITLE.match(title))  # "To require the Secretary ...": no short title to compare with
+        self.other_names = [n.lower() for n in other_names]
+        self.wrong_names = [n.lower() for n in wrong_names]
+        # Reports call these many things (OBBBA, reconciliation, NDAA, the SPEED Act), so their numbers are taken as they are.
+        self.broad = bool(re.search(r"pursuant to title II of H\. ?Con\. ?Res|National Defense Authorization", title))
+
+    def beside(self, text: str) -> bool:
+        """Is this bill's title, or one of its other names, in the words beside its number?"""
+        low = text.lower()
+        if any(n in low for n in self.other_names):
+            return True
+        if len(self.initials) >= 3 and _spells(self.initials, text):
+            return True
+        if len(self.words) == 1:  # "KIDS Act": the word alone could be anything, so it must lead to "Act"
+            return bool(re.search(rf"\b{re.escape(next(iter(self.words)))}\b[^;]{{0,60}}\bact\b", low))
+        if any(_spells(short, self.title) for short in re.findall(r"\b[A-Z]{3,}\b", text) if short not in ("ACT", "THE")):
+            return True  # "FSGG Appropriations Act", "GUARD Financial Data Act" for a title we have spelled out
+        return _shared(self.words, _title_words(text)) >= len(self.words) / 2 > 0
+
+    def is_other(self, title: str) -> bool:
+        """Is this, clearly, a different bill's title? "CLARITY Act" is not: every word of it is in ours."""
+        if self.beside(title) or ABOUT_AI.search(title) or (self.official and self.tier != 1):
+            return False
+        return _shared(self.words, _title_words(title)) < min(len(self.words), len(_title_words(title))) / 2
+
+
+def _title_words(text: str) -> set[str]:
+    text = re.sub(r"\bunited states\b|\bu\.s\.", "us", text.lower().replace("’", "").replace("'", ""))
+    return {w for w in re.findall(r"[a-z]+", text) if len(w) > 1 and w not in _NOT_TITLE_WORDS}
+
+
+def _shared(words: set[str], others: set[str]) -> int:
+    return sum(any(_same_word(w, o) for o in others) for w in words)
+
+
+def _same_word(a: str, b: str) -> bool:
+    """Allow for plurals, endings and slips of the pen: chip/chips, agriculture/agricultural, FRONTEIR/FRONTIER."""
+    return a == b or (len(a) > 3 < len(b) and (a.rstrip("s") == b.rstrip("s") or (len(a) > 6 and a[:7] == b[:7])
+                                               or (a[0] == b[0] and difflib.SequenceMatcher(None, a, b).ratio() >= 0.85)))
+
+
+def _spells(initials: str, text: str) -> bool:
+    """Do the text's words spell the initials ("Nurture Originals, Foster Art, and Keep Entertainment Safe" for
+    NO FAKES), or does the text use the initials themselves?"""
+    if re.search(rf"\b{r'[ -]?'.join(initials)}\b", text, re.I if len(initials) > 4 else 0):
+        return True
+
+    def rest(words: list[str], i: int, k: int) -> bool:
+        if k == len(initials):
+            return True
+        if i == len(words):
+            return False
+        w, want = words[i], initials[k].lower()
+        return ((w[0] == want or (want == "x" and w.startswith("ex"))) and rest(words, i + 1, k + 1)) or (w in _SMALL_WORDS and rest(words, i + 1, k))
+    for pattern in (r"[a-z]+", r"[a-z]+(?:-[a-z]+)*"):  # "Large-scale" may give one initial or two
+        words = re.findall(pattern, text.lower())
+        if any(rest(words, i, 0) for i in range(len(words))):
+            return True
+    return False
+
+
+def load_corrections() -> dict:
+    """tracker/lobbying_corrections.json, checked: every correction needs a reason and a quote from the filing."""
+    d = json.loads(CORRECTIONS_FILE.read_text())
+    for uuid, c in d["filings"].items():
+        for rid, why in c.get("drop_bills", {}).items():
+            if not (rid.startswith("us-") and why.get("reason") and why.get("quote")):
+                raise ValueError(f"{CORRECTIONS_FILE.name}: {uuid} {rid} needs a reason and a quote")
+        for why in c.get("not_ai", []):
+            if not (why.get("reason") and why.get("quote")):
+                raise ValueError(f"{CORRECTIONS_FILE.name}: {uuid} not_ai needs a reason and a quote")
+    for key, why in d["self"].items():
+        if "|" not in key or not isinstance(why.get("self"), bool) or not (why.get("reason") and why.get("quote")):
+            raise ValueError(f"{CORRECTIONS_FILE.name}: self {key} needs true or false, a reason and a quote")
+    return d
+
+
+def apply_corrections(filings: dict, corrections: dict) -> dict:
+    """The filings without the bill links and AI snippets that reading the report itself showed to be wrong.
+    A snippet is matched by a quote it contains, so a later re-read that cuts it differently is still caught."""
+    out = dict(filings)
+    for uuid, c in corrections["filings"].items():
+        r = filings.get(uuid)
+        if r:
+            quotes = [why["quote"] for why in c.get("not_ai", [])]
+            out[uuid] = {**r, "bills": [b for b in r["bills"] if b not in c.get("drop_bills", {})],
+                         "ai": [s for s in r["ai"] if not any(q in s for q in quotes)]}
+    own = corrections["self"]  # "registrant id|client id": in-house or not
+    for uuid, r in out.items():
+        fix = own.get(f"{r.get('registrant_id')}|{r.get('client_id')}")
+        if fix and bool(r.get("self")) != fix["self"]:
+            out[uuid] = {**r, "self": fix["self"]}
+    return out
+
+
+def correct_totals(rows: dict, corrections: dict) -> dict:
+    """The same in-house corrections for the totals file, whose keys are registrant id|client id|period."""
+    own = {k: int(why["self"]) for k, why in corrections["self"].items()}
+    return {k: v[:3] + [own[pair]] + v[4:] if (pair := k.rsplit("|", 1)[0]) in own else v for k, v in rows.items()}
+
+
+class Titles(dict):
+    """Bill id -> BillTitle. data_centers matches the titles of tracked bills that contain "AI data center"."""
+    data_centers: re.Pattern | None = None
+
+
+def load_titles(bills: Path) -> Titles:
+    names = load_corrections()
+    out = Titles()
+    for p in bills.glob("us-119-*.json"):
+        r = json.loads(p.read_text())
+        out[p.stem] = BillTitle(r.get("title") or "", r.get("tier"), names["other_names"].get(p.stem, ()), names["wrong_names"].get(p.stem, ()))
+    named = {t.title for t in out.values() if t.tier in (1, 2) and re.search(r"(?i)\b(intelligence|AI)[ -]data cent", t.title)}
+    if named:
+        out.data_centers = re.compile("|".join(map(re.escape, sorted(named))), re.I)
+    return out
+
+
+def _title_after(text: str) -> str | None:
+    """The title that starts the text, up to "Act": "- Medicaid Third Party Liability Act - Rep. Burgess"."""
+    m = re.match(r"[\s,.:(\"“–—-]{0,6}(?P<t>(?:[^;:.()]|\([^()]{2,15}\)){3,140}?\b(?:Act|ACT)\b)", text)
+    return _as_title(m["t"].split()) if m else None
+
+
+def _title_before(text: str) -> str | None:
+    """The title that ends the text, when the bill number stands in parentheses after it: "REUNITING FAMILIES ACT ("."""
+    m = re.search(r"(?P<t>(?:[^;:.()]|\([^()]{2,15}\)){3,140}\b(?:Act|ACT))(?:,? (?:of )?20\d\d)?[\s,\"”-]{0,3}\($", text)
+    if not m:
+        return None
+    words = m["t"].split()
+    start = len(words) - 1
+    while start and (words[start - 1][0].isupper() or words[start - 1].lower() in _SMALL_WORDS or words[start - 1] == "&") and not re.search(r"(?i)^act\W*$|-$", words[start - 1]):
+        start -= 1
+    return _as_title(words[start:])
+
+
+def _as_title(words: list[str]) -> str | None:
+    """A title, not a sentence that happens to end in "Act": its main words are all capitalized, and there are two or more."""
+    while words and words[0].lower() in _SMALL_WORDS:
+        words = words[1:]
+    phrase = " ".join(words)
+    lower = [w for w in words if w[0].islower() and w.strip(",").lower() not in _SMALL_WORDS]
+    return phrase if not lower and len(_title_words(phrase)) >= 2 else None
+
+
+def named_bills(text: str | None, year: int | None, titles: dict[str, BillTitle] | None = None) -> tuple[list[str], list[str], list[list[str]]]:
+    """The 119th Congress bills one lobbying activity names, in order: (record ids, those of them whose own title
+    or other name stands beside the number, and [id, wording] for numbers dropped because another bill's title does)."""
     congress = CONGRESS_BY_YEAR.get(year)
     if not congress or not text:
-        return []
+        return [], [], []
     text = " ".join(text.split())
-    out = []
+    found = []  # (start, end, chamber, id)
     for m in BILL_RE.finditer(text):
-        if EARLIER_CONGRESS.search(text[m.end():m.end() + 90].split(";")[0]):  # "H.R. 4366 (118th Congress)", "S.2714, CREATE AI Act of 2023"
-            continue
         if m["res"]:
             if m["hr"]:
                 continue
@@ -143,17 +317,70 @@ def bill_refs(text: str | None, year: int | None) -> list[str]:
             kind = "s"
         else:
             continue  # a lone "H 12" is not a bill
-        rid = f"us-{congress}-{kind}-{int(m['num'])}"
+        found.append((m.start(), m.end(), kind[0], f"us-{congress}-{kind}-{int(m['num'])}"))
+    out, titled, dropped = [], [], {}
+    for i, (start, end, chamber, rid) in enumerate(found):
+        # A House bill and its Senate companion ("H.R. 5077/S. 2714, CREATE AI Act") share one title.
+        first, last = i, i
+        if i + 1 < len(found) and found[i + 1][2] != chamber and COMPANION_GAP.fullmatch(text[end:found[i + 1][0]]):
+            last = i + 1
+        elif i and found[i - 1][2] != chamber and COMPANION_GAP.fullmatch(text[found[i - 1][1]:start]):
+            first = i - 1
+        left, right = found[first][0], found[last][1]
+        before = text[max(found[first - 1][1] if first else 0, left - SIDE):left]
+        after = text[right:min(found[last + 1][0] if last + 1 < len(found) else len(text), right + SIDE)]
+        if EARLIER_CONGRESS.search(text[end:end + 90].split(";")[0]):  # "H.R. 4366 (118th Congress)", "S.2714, CREATE AI Act of 2023"
+            continue
+        t = (titles or {}).get(rid)
+        heading = [h[1] for h in CONGRESS_HEADING.finditer(text, 0, start)][-1:]
+        # "... from 118th Congress. H.R. 3514 - Improving Seniors' Timely Access to Care Act of 2025": its own title and year win.
+        ours = t and t.beside(after) and re.search(r"\b202[56]\b", after)
+        if not ours and ((heading and int(heading[0]) < congress) or EARLIER_BEFORE.search(before) or EARLIER_LAW.match(after)):
+            continue
+        if t and not t.broad:
+            if t.beside(before) or t.beside(after):
+                if rid not in titled:
+                    titled.append(rid)
+            else:
+                # In "H.R. 5885, S. 3374 SAFE Chips Act" the title is the second bill's; in "H.R. 6621/S. 3339 - Workforce
+                # of the Future Act" it is meant for both.
+                if before.rstrip().endswith("("):
+                    other = _title_before(before)
+                else:
+                    other = _title_after(after) if last == i or "/" in text[end:found[last][0]] else None
+                # "Potential legislation similar to S. 2714": the number is an example, not the bill lobbied on.
+                if (before.endswith("similar to ") or any(n in (before + " " + after).lower() for n in t.wrong_names)
+                        or (other and t.is_other(other))):
+                    dropped.setdefault(rid, _around(text, start, end))
+                    continue
         if rid not in out:
             out.append(rid)
-    return out
+    return out, titled, [[rid, quote] for rid, quote in dropped.items() if rid not in out]
 
 
-def ai_snippet(text: str | None, terms) -> str | None:
+def _around(text: str, start: int, end: int) -> str:
+    return text[max(0, start - 60):end + 90].strip()
+
+
+def bill_refs(text: str | None, year: int | None, titles: dict[str, BillTitle] | None = None) -> list[str]:
+    """Record ids (us-119-hr-1234) of the bills a filing's issue text names, in order, without repeats."""
+    return named_bills(text, year, titles)[0]
+
+
+def _separate_data_centers(text: str, ours: re.Pattern | None = None) -> str:
+    """terms.yaml leaves out "AI data center", which names a building. In a report the same words can be two issues
+    in a list ("-Artificial Intelligence -Data Centers", or one per line) or the title of a bill the tracker does
+    follow (S. 4214, Artificial Intelligence Data Center Moratorium Act). Those are kept, by putting ";" in between."""
+    text = re.sub(r"(?i)\b(intelligence|AI)[ \t]*(?:\n\s*(?:[-–—•*·]\s*|(?=(?-i:D)))|\s[-–—•*·]\s*)(?=data cent)", r"\1;", text)
+    text = " ".join(text.split())
+    return ours.sub(lambda m: re.sub(r"(?i)\b(intelligence|AI)[ -](?=data cent)", r"\1;", m.group()), text) if ours else text
+
+
+def ai_snippet(text: str | None, terms, ours: re.Pattern | None = None) -> str | None:
     """Up to 200 characters around the first AI term, or None if the text has none (terms.yaml rules)."""
     flat = " ".join((text or "").split())
     masked = NOT_AI.sub(lambda m: " " * len(m.group()), flat)
-    body = clean(masked, terms)
+    body = clean(NOT_AI.sub(" ", _separate_data_centers(text or "", ours)), terms)
     if not (terms.core.search(body) or terms.standalone_ai.search(body)):
         return None
     m = terms.core.search(masked) or terms.standalone_ai.search(masked)
@@ -164,15 +391,25 @@ def ai_snippet(text: str | None, terms) -> str | None:
 
 
 def is_self(f: dict) -> bool:
-    """An organization reporting its own in-house lobbying (expenses), not a firm reporting a client's fees."""
-    cli = f.get("client") or {}
-    if cli.get("client_self_select") is not None:
-        return bool(cli["client_self_select"])
-    return f.get("expenses") is not None and f.get("income") is None
+    """An organization reporting its own in-house lobbying (expenses), not a firm reporting a client's fees (income).
+    The amount given decides. client_self_select is wrong on some reports, so it is used only when neither amount,
+    or both, are there (under $5,000, neither is; then an expense method also shows an in-house report)."""
+    income, expenses = f.get("income") is not None, f.get("expenses") is not None
+    if income != expenses:
+        return expenses
+    return bool(f.get("expenses_method") or (f.get("client") or {}).get("client_self_select"))
+
+
+def method(f: dict) -> str | None:
+    """How an in-house report counted its expenses: "A" is the Lobbying Disclosure Act's definition, federal lobbying
+    only; "B" and "C" are the tax code's, and "C" also takes in state and grassroots lobbying."""
+    m = (f.get("expenses_method") or "").upper()[:1]
+    return m if m in ("A", "B", "C") and is_self(f) else None
 
 
 def total_row(f: dict) -> tuple[str, list] | None:
-    """(key, [is_amendment, posted, amount, self, client name, period]) for any quarterly report."""
+    """(key, [is_amendment, posted, amount, self, client name, period, expense method]) for any quarterly report.
+    Rows saved before the method was kept have no seventh value."""
     ftype = f.get("filing_type") or ""
     if not is_quarterly(ftype):
         return None
@@ -182,7 +419,7 @@ def total_row(f: dict) -> tuple[str, list] | None:
     amount = f.get("income") if f.get("income") is not None else f.get("expenses")
     key = f"{reg.get('id')}|{cli.get('id')}|{period}"
     return key, [int(is_amendment(ftype)), f.get("dt_posted") or "", float(amount) if amount is not None else None,
-                 int(is_self(f)), " ".join((cli.get("name") or "").split()), period]
+                 int(is_self(f)), " ".join((cli.get("name") or "").split()), period, method(f)]
 
 
 def add_total(totals: dict, f: dict) -> None:
@@ -194,30 +431,43 @@ def add_total(totals: dict, f: dict) -> None:
             totals[key] = val
 
 
-def parse_filing(f: dict, tracked: set[str], terms) -> dict | None:
+def parse_filing(f: dict, tracked: set[str], terms, titles: dict[str, BillTitle] | None = None) -> dict | None:
     """The part of one LD-2 filing worth keeping, or None. Kept: bills named next to AI text, tracked bills
-    named anywhere, the AI snippets, and every amendment (so it can replace the report it amends)."""
+    named anywhere, the AI snippets, and every amendment (so it can replace the report it amends).
+    "unsure" lists tracked bills known only by a number, in a report that neither gives their titles nor mentions
+    AI; "dropped" lists numbers left out because another bill's title stands beside them, for a person to check."""
     ftype = f.get("filing_type") or ""
     if not is_quarterly(ftype):
         return None
     year = f.get("filing_year")
-    bills, snippets = [], []
+    bills, snippets, sure, dropped = [], [], set(), {}
     for a in f.get("lobbying_activities") or []:
-        refs = bill_refs(a.get("description"), year)
-        snip = ai_snippet(a.get("description"), terms)
+        refs, titled, other = named_bills(a.get("description"), year, titles)
+        sure.update(titled)
+        dropped.update({rid: quote for rid, quote in other if rid in tracked})
+        snip = ai_snippet(a.get("description"), terms, getattr(titles, "data_centers", None))
         if snip and snip not in snippets:
             snippets.append(snip)
         bills += [b for b in refs if (snip or b in tracked) and b not in bills]
-    if not bills and not snippets and not is_amendment(ftype):
+    dropped = {rid: quote for rid, quote in sorted(dropped.items()) if rid not in bills}
+    if not bills and not snippets and not dropped and not is_amendment(ftype):
         return None
     reg, cli = f.get("registrant") or {}, f.get("client") or {}
     amount = f.get("income") if f.get("income") is not None else f.get("expenses")
     quarter = QUARTERS.get(f.get("filing_period")) or "Q" + ftype.lstrip("Q")[:1]
-    return {"type": ftype, "self": is_self(f), "period": f"{year} {quarter}", "posted": f.get("dt_posted") or "",
+    rec = {"type": ftype, "self": is_self(f), "period": f"{year} {quarter}", "posted": f.get("dt_posted") or "",
             "registrant": " ".join((reg.get("name") or "").split()), "registrant_id": reg.get("id"),
             "client": " ".join((cli.get("name") or "").split()), "client_id": cli.get("id"),
             "url": f.get("filing_document_url") or DOC_URL.format(f["filing_uuid"]),
             "amount": float(amount) if amount is not None else None, "bills": sorted(bills), "ai": snippets}
+    unsure = [] if snippets else sorted(b for b in bills if b in (titles or {}) and b not in sure and not titles[b].broad)
+    if method(f):
+        rec["method"] = method(f)
+    if unsure:
+        rec["unsure"] = unsure
+    if dropped:
+        rec["dropped"] = dropped
+    return rec
 
 
 def pages(c: Client, params: dict):
@@ -233,7 +483,7 @@ def _time(posted: str) -> datetime:
     return datetime.fromisoformat(posted or "1970-01-01T00:00:00+00:00")
 
 
-def scan(c: Client, state: dict, year: int, tracked: set[str], terms) -> int:
+def scan(c: Client, state: dict, year: int, tracked: set[str], terms, titles: dict[str, BillTitle]) -> int:
     """Read the year's filings posted since the cursor; return how many were read."""
     cursor = state["cursor"].get(str(year))
     params = {"filing_year": year, "ordering": "dt_posted", "page_size": PAGE_SIZE}
@@ -243,7 +493,7 @@ def scan(c: Client, state: dict, year: int, tracked: set[str], terms) -> int:
     for i, page in enumerate(pages(c, params), 1):
         for f in page.get("results") or []:
             add_total(state["totals"], f)
-            rec = parse_filing(f, tracked, terms)
+            rec = parse_filing(f, tracked, terms, titles)
             if rec:
                 state["filings"][f["filing_uuid"]] = rec
             else:
@@ -265,19 +515,30 @@ SEARCH_FORMS = {"hr": ["H.R.", "HR", "H. R."], "s": ["S.", "S"], "hres": ["H.Res
                 "hconres": ["H.Con.Res.", "H. Con. Res."], "sconres": ["S.Con.Res.", "S. Con. Res."]}
 
 
-def catch_up(c: Client, state: dict, new: set[str], tracked: set[str], terms) -> None:
+def companions(rid: str, titles: dict[str, BillTitle]) -> list[str]:
+    """Tracked bills of the other chamber with the same title."""
+    t = titles.get(rid)
+    return sorted(o for o, x in titles.items() if t and t.words and x.words == t.words and o.split("-")[2][0] != rid.split("-")[2][0])
+
+
+def catch_up(c: Client, state: dict, new: set[str], tracked: set[str], terms, titles: dict[str, BillTitle]) -> None:
     """Filings already read that name a bill added to data/bills since. The text search matches "S. 146"
-    and "S.146" separately, so each spelling is searched; bill_refs() then checks every hit."""
+    and "S.146" separately, so each spelling is searched; named_bills() then checks every hit. The search takes
+    "633/S.146" for one word, so a number joined to its companion bill's by a slash is searched as a pair."""
     for rid in sorted(new):
         _, _, kind, num = rid.split("-")
-        forms = SEARCH_FORMS.get(kind, [])
-        query = " OR ".join(f'"{p}{sep}{num}"' for p in forms for sep in (" ", ""))
+        forms = [f"{p}{sep}{num}" for p in SEARCH_FORMS.get(kind, []) for sep in (" ", "")]
+        for other in companions(rid, titles):
+            _, _, okind, onum = other.split("-")
+            forms += [f"{onum}/{f}" for f in forms if "/" not in f]
+            forms += [f"{num}/{p}{sep}{onum}" for p in SEARCH_FORMS.get(okind, []) for sep in (" ", "")]
+        query = " OR ".join(f'"{f}"' for f in forms)
         for year in YEARS:
             if not query:
                 break
             for page in pages(c, {"filing_year": year, "filing_specific_lobbying_issues": query, "page_size": PAGE_SIZE}):
                 for f in page.get("results") or []:
-                    rec = parse_filing(f, tracked, terms)
+                    rec = parse_filing(f, tracked, terms, titles)
                     if rec:
                         state["filings"][f["filing_uuid"]] = rec
         state["tracked"].append(rid)  # done; a run that stops early searches the rest next time
@@ -294,9 +555,12 @@ def latest(filings: dict) -> dict:
     return {uuid: filings[uuid] for _, uuid in best.values()}
 
 
-SPEND_NOTE = ("Quarterly reports give one amount for all issues. An organization that lobbies in-house reports its "
-              "own expenses, which include what it paid outside firms, so firms' fees from that organization are not "
-              "added again. Amounts under $5,000 are reported as a range and counted as zero.")
+SPEND_NOTE = ("Each quarterly report gives one amount for all its issues, so spending on AI alone is not known. The "
+              "AI figure adds up the amounts on the organization's reports that mention AI or name a bill mainly "
+              "about AI, whatever else those reports cover. It is not everything the organization spent in those "
+              "quarters: its other reports are left out. When an organization's own report is counted, its outside "
+              "firms' fees for that quarter are not added, because its own amount is supposed to include them. Amounts "
+              "under $5,000 are reported as a range and counted as zero.")
 
 
 def _spend(rows: list[tuple[bool, float | None]]) -> float:
@@ -308,13 +572,8 @@ def _spend(rows: list[tuple[bool, float | None]]) -> float:
 
 def org_summaries(current: list[tuple[str, dict]], state: dict) -> dict:
     """Per organization: reports on AI, spending in those reports and in all reports, bills, firms, activities."""
-    tier1, fed_bills = set(), set()
-    for p in BILLS.glob("us-119-*.json"):
-        r = json.loads(p.read_text())
-        if r.get("tier") in (1, 2):
-            fed_bills.add(p.stem)
-            if r["tier"] == 1:
-                tier1.add(p.stem)
+    tiers = {p.stem: json.loads(p.read_text()).get("tier") for p in BILLS.glob("us-119-*.json")}
+    tier1, fed_bills = {b for b, t in tiers.items() if t == 1}, {b for b, t in tiers.items() if t in (1, 2)}
     orgs: dict[str, dict] = {}
     for uuid, r in current:
         if not r["bills"] and not r["ai"]:
@@ -323,10 +582,14 @@ def org_summaries(current: list[tuple[str, dict]], state: dict) -> dict:
                                                     "activities": [], "periods": set(), "reports": 0})
         o["names"].add(r["client"])
         is_self = r.get("self", org_key(r["registrant"]) == org_key(r["client"]))
-        if not is_self:
-            o["firms"].add(r["registrant"])
+        # A report that never mentions AI counts only for a bill mainly about AI whose title it gives: a number alone
+        # may be a typing mistake. build_output() has already removed bills known only by an unexplained number.
         on_ai = bool(r["ai"]) or any(b in tier1 for b in r["bills"])
         if on_ai:
+            # A firm that only named H.R. 1 or a defense bill did not lobby on AI. A few organizations type their own
+            # expenses into the income box; they are not their own outside firm.
+            if not is_self and org_key(r["registrant"]) != org_key(r["client"]):
+                o["firms"].add(r["registrant"])
             o["reports"] += 1
             o["periods"].add(r["period"])
             o["ai_rows"].setdefault(r["period"], []).append((is_self, r["amount"]))
@@ -339,10 +602,16 @@ def org_summaries(current: list[tuple[str, dict]], state: dict) -> dict:
                 o["bills"][b] = o["bills"].get(b, 0) + 1
     # Total spending on all issues, from every quarterly report read (the totals file).
     totals: dict[str, dict[str, list]] = {}
-    for _, (_, _, amount, self_, client, period) in state.get("totals", {}).items():
+    methods: dict[str, dict[str, str]] = {}  # organization -> period -> how its own report counted expenses
+    for _, (_, _, amount, self_, client, period, *how) in state.get("totals", {}).items():
         k = org_key(client)
         if k in orgs:
             totals.setdefault(k, {}).setdefault(period, []).append((bool(self_), amount))
+            if self_ and how and how[0]:
+                methods.setdefault(k, {})[period] = how[0]
+    for _, r in current:
+        if r.get("method") and r.get("self"):
+            methods.setdefault(org_key(r["client"]), {})[r["period"]] = r["method"]
     out = {}
     for k, o in orgs.items():
         if not o["reports"] and not o["bills"]:
@@ -353,12 +622,13 @@ def org_summaries(current: list[tuple[str, dict]], state: dict) -> dict:
             tot[p[:4]] = tot.get(p[:4], 0) + _spend(rows)
         o["activities"].sort(key=lambda a: a["period"], reverse=True)
         out[k] = {
-            "name": min(o["names"], key=len), "names": sorted(o["names"])[:6],
+            "name": min(sorted(o["names"]), key=len), "names": sorted(o["names"])[:6],
             "ai_reports": o["reports"], "ai_spend": round(sum(by_period.values())), "ai_spend_by_period": by_period,
             "total_by_year": {y: round(v) for y, v in sorted(tot.items())} if tot else None,
             "bills": [{"id": b, "reports": n} for b, n in sorted(o["bills"].items(), key=lambda kv: -kv[1])],
             "firms": sorted(o["firms"]), "activities": o["activities"][:12],
             "latest": max(o["periods"]) if o["periods"] else None,
+            "method": methods[k][max(methods[k])] if methods.get(k) else None,  # on its newest report that says
         }
     return out
 
@@ -376,9 +646,16 @@ def drop_later_bills(filings: dict, introduced: dict[str, str]) -> dict:
     return out
 
 
-def build_output(state: dict) -> dict:
-    introduced = {p.stem: (json.loads(p.read_text()).get("dates") or {}).get("introduced") or "" for p in BILLS.glob("us-119-*.json")}
-    current = sorted(drop_later_bills(latest(state["filings"]), introduced).items(), key=lambda kv: kv[1]["client"])
+def build_output(state: dict, retrieved_at: str | None = None) -> dict:
+    records = {p.stem: json.loads(p.read_text()) for p in BILLS.glob("us-119-*.json")}
+    introduced = {rid: (r.get("dates") or {}).get("introduced") or "" for rid, r in records.items()}
+    tier1 = {rid for rid, r in records.items() if r.get("tier") == 1}
+    corrections = load_corrections()
+    filings = apply_corrections(state["filings"], corrections)
+    state = {**state, "totals": correct_totals(state.get("totals", {}), corrections)}
+    filings = {u: {**r, "bills": [b for b in r["bills"] if not (b in tier1 and b in r["unsure"])]} if r.get("unsure") else r
+               for u, r in filings.items()}
+    current = sorted(drop_later_bills(latest(filings), introduced).items(), key=lambda kv: kv[1]["client"])
     current.sort(key=lambda kv: kv[1]["period"], reverse=True)  # newest quarter first, then client
     by_bill, ai_general, clients = {}, [], {}
     for uuid, r in current:
@@ -401,7 +678,7 @@ def build_output(state: dict) -> dict:
         "orgs": org_summaries(current, state),
         "totals_complete": all(state.get("totals_backfilled", {}).get(str(y)) for y in YEARS),
         "spend_note": SPEND_NOTE,
-        "retrieved_at": NOW,
+        "retrieved_at": retrieved_at or NOW,
         "source": "Lobbying Disclosure Act LD-2 reports, https://lda.gov/api/v1/filings/",
         "disclaimer": DISCLAIMER,
         "amount_note": AMOUNT_NOTE,
@@ -472,8 +749,10 @@ def main() -> None:
         print(f"Lobbying: {attach(BILLS)} bill records updated from {OUT.name}")
         return
     if args.rebuild:
-        write_atomic(OUT, json.dumps(build_output(load_state()), indent=1, ensure_ascii=False))
-        print(f"Lobbying: {OUT.name} rebuilt from saved filings; {attach(BILLS)} bill records updated")
+        # Nothing is retrieved, so the date the reports were retrieved stays as it was.
+        before = json.loads(OUT.read_text()).get("retrieved_at") if OUT.exists() else None
+        write_atomic(OUT, json.dumps(build_output(load_state(), before), indent=1, ensure_ascii=False))
+        print(f"Lobbying: {OUT.name} rebuilt from saved filings; {0 if args.no_attach else attach(BILLS)} bill records updated")
         return
     key = os.environ.get("LDA_API_KEY")
     if not key:
@@ -482,15 +761,16 @@ def main() -> None:
     state = new_state() if args.full else load_state()
     if args.reread:  # read every report again with today's rules; saved reports stay published until each is re-read
         state["cursor"], state["cursor_at_start"] = {}, {}
-    tracked = {p.stem for p in BILLS.glob("us-119-*.json")}
+    titles = load_titles(BILLS)
+    tracked = set(titles)
     if not state["cursor"]:
         state["tracked"] = sorted(tracked)  # a fresh backfill checks every filing against today's bills
     new = tracked - set(state["tracked"])
     read, stopped, before = 0, "", len(state["tracked"])
     try:
-        catch_up(c, state, new, tracked, terms)
+        catch_up(c, state, new, tracked, terms, titles)
         for year in YEARS:
-            read += scan(c, state, year, tracked, terms)
+            read += scan(c, state, year, tracked, terms, titles)
     except Budget as e:
         stopped = f"; stopped early ({str(e) or f'{args.max_pages} requests'}), the next run continues"
     finally:
@@ -500,6 +780,7 @@ def main() -> None:
     changed = 0 if args.no_attach else attach(BILLS)
     print(f"Lobbying: {read} filings read, {len(state['tracked']) - before} new bills searched, {c.calls} API calls; "
           f"{len(out['by_bill'])} bills named, {len(out['ai_general'])} AI activities, {len(out['by_client'])} clients; "
+          f"{sum(len(r.get('dropped', ())) for r in state['filings'].values())} numbers dropped for another bill's title; "
           f"{changed} bill records updated{'' if out['complete'] else '; backfill not finished'}{stopped}")
 
 

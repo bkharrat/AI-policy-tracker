@@ -7,14 +7,14 @@ const cut = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1).replace(
 
 export function GET() {
   const all = orgs();
-  // Organizations: [name, slug, state bills with a registered side, federal AI-quarter spend], most active first.
+  // Organizations: [name, slug, AI-focused state bills it took a side on, federal AI-quarter spend, 1 if it has any state record], most active first.
   const o = all
     .map((x) => { const c = sideCounts(x); return { x, n: c.sup + c.opp }; })
     .sort((a, b) => b.n - a.n || b.x.rank_spend - a.x.rank_spend || a.x.name.localeCompare(b.x.name))
-    .map(({ x, n }) => [orgName(x.name), x.slug, n, Math.round(x.federal?.ai_spend ?? 0)]);
+    .map(({ x, n }) => [orgName(x.name), x.slug, n, Math.round(x.federal?.ai_spend ?? 0), x.state_count ? 1 : 0]);
   // Lobbying firms: [name, slug, AI clients]
   const f = firms().map((x) => [x.name, x.slug, x.clients.length]);
-  // Bills: state bills with registered sides as [id, reference, name, for, against];
+  // Bills: state bills with sides as [id, reference, name, for, against];
   // federal AI bills (main subject AI) that organizations named in reports as [id, reference, name, organizations naming it, -1].
   const naming = new Map<string, number>();
   for (const x of all) for (const b of x.federal?.bills ?? []) naming.set(b.id, (naming.get(b.id) ?? 0) + 1);

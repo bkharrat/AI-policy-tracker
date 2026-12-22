@@ -2,7 +2,7 @@
 import Layout from "../components/Layout.astro";
 import MapSection from "../components/MapSection.astro";
 import { STATES, stateBills, federalBills, actions, recentChanges, bucket, url, fmtNum, plural, TOPICS, TOPIC_GROUPS, BUCKETS, orgs, fmtMoney, isLaw,
-  billRef, plainName, statusWords, updatedOn, apDate, orgName, furthestStep, newsItems, safeUrl } from "../lib/data";
+  bills, billRef, plainName, statusWords, updatedOn, apDate, orgName, furthestStep, newsItems, safeUrl } from "../lib/data";
 import NewsEntry from "../components/NewsEntry.astro";
 
 const sb = stateBills();
@@ -51,7 +51,9 @@ const eoCount = eos.filter((a) => a.subtype === "Executive Order").length;
 const memoCount = eos.length - eoCount;
 const lobbyTop = orgs().filter((o) => o.rank_spend > 0).slice(0, 5);
 const lobbyMax = Math.max(...lobbyTop.map((o) => o.rank_spend), 1);
-const lobbyCount = orgs().filter((o) => (o.federal?.ai_reports ?? 0) > 0 || o.state_count > 0).length;
+// A federal report on AI, or any state record on a bill mainly about AI. Broader bills with an AI section do not count.
+const aiBill = new Set(bills().filter((b) => b.tier === 1).map((b) => b.id));
+const lobbyCount = orgs().filter((o) => (o.federal?.ai_reports ?? 0) > 0 || Object.values(o.states).some((s) => s.bills.some((b) => aiBill.has(b.id)))).length;
 const updated = updatedOn();
 // Name the states with no AI law yet when there are few of them; otherwise count the ones that have one.
 const noLaw = Object.keys(STATES).filter((c) => !sb.some((b) => b.jurisdiction.code === c && bucket(b) === "enacted")).map((c) => STATES[c]).sort();
@@ -189,8 +191,8 @@ const withoutLaw = noLaw.length === 0 ? "Every state has passed at least one."
   {lobbyTop.length > 0 && (
     <section class="wash" id="lobbying" aria-labelledby="lob-title">
       <div class="wrap band" style="padding-bottom:48px">
-        <h2 id="lob-title">{fmtNum(lobbyCount)} organizations have lobbied on AI.</h2>
-        <p class="section-note" style="margin-top:8px">The biggest federal spenders, by what each reported for all issues in 2025–26 quarters when it listed AI work. No report breaks spending out by bill.</p>
+        <h2 id="lob-title">{fmtNum(lobbyCount)} organizations have lobbied or testified on AI.</h2>
+        <p class="section-note" style="margin-top:8px">The biggest federal filers, by the totals on their 2025–26 reports that mention AI. Each total covers every issue on the report. No report breaks spending out by issue or bill.</p>
         <table class="table" style="max-width:760px">
           <thead><tr><th scope="col" style="width:38%">Organization</th><th scope="col" style="width:44%">Reported spending</th><th scope="col" class="num" style="width:18%">AI bills</th></tr></thead>
           <tbody>{lobbyTop.map((o) => (

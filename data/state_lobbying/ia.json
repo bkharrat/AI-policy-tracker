@@ -2,11 +2,11 @@
  "state": "IA",
  "source": "Iowa Legislature, lobbyist declarations on bills",
  "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations",
- "retrieved_at": "2026-12-21T18:55:50Z",
+ "retrieved_at": "2026-12-22T01:25:49Z",
  "kinds": [
   "positions"
  ],
- "note": "Registered lobbyists declare For, Against or Undecided on a bill for each client; this lists each client's latest declaration (Undecided is shown as neutral).",
+ "note": "Registered lobbyists declare For, Against or Undecided on a bill for each client; this lists each client's latest declaration and the day it took that position. Undecided is shown as neutral.",
  "by_bill": {
   "ia-2025-hf-2082": [
    {
@@ -86,7 +86,7 @@
    {
     "organization": "Rural School Advocates of Iowa",
     "position": "neutral",
-    "date": "2026-03-15",
+    "date": "2026-03-14",
     "lobbyist": "Dave Daughton",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF2153&ga=91"
    },
@@ -133,7 +133,7 @@
     "organization": "Apple Inc.",
     "position": "neutral",
     "date": "2026-03-05",
-    "lobbyist": "Jeffrey Boeyink; Courtney Craig; BRITTANY LUMLEY; Elliott Meyer",
+    "lobbyist": "Jeffrey Boeyink; Courtney Craig; Brittany Lumley; Elliott Meyer",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF2507&ga=91"
    },
    {
@@ -195,7 +195,7 @@
    {
     "organization": "Iowa Medical Society",
     "position": "neutral",
-    "date": "2026-02-19",
+    "date": "2026-02-17",
     "lobbyist": "Seth Brown; Matt Eide; Clair Lewis; Kate Walton",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF2507&ga=91"
    },
@@ -274,7 +274,7 @@
    {
     "organization": "CodeAI",
     "position": "support",
-    "date": "2025-02-07",
+    "date": "2025-02-06",
     "lobbyist": "Julia Wynn",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF252&ga=91"
    },
@@ -323,7 +323,7 @@
    {
     "organization": "Rural School Advocates of Iowa",
     "position": "neutral",
-    "date": "2025-02-19",
+    "date": "2025-02-17",
     "lobbyist": "Dave Daughton",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF252&ga=91"
    },
@@ -416,7 +416,7 @@
    {
     "organization": "Rural School Advocates of Iowa",
     "position": "neutral",
-    "date": "2026-03-15",
+    "date": "2026-03-14",
     "lobbyist": "Dave Daughton",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF2528&ga=91"
    },
@@ -502,7 +502,7 @@
    {
     "organization": "Rural School Advocates of Iowa",
     "position": "neutral",
-    "date": "2026-02-26",
+    "date": "2026-02-23",
     "lobbyist": "Dave Daughton",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF2540&ga=91"
    },
@@ -704,6 +704,10 @@
     "position": "neutral",
     "date": "2026-03-10",
     "lobbyist": "Jim Carney; Jennifer Dorman; Doug Struyk",
+    "earlier": {
+     "position": "oppose",
+     "until": "2026-03-10"
+    },
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF2635&ga=91"
    },
    {
@@ -744,7 +748,7 @@
    {
     "organization": "Iowa Catholic Conference",
     "position": "neutral",
-    "date": "2026-03-26",
+    "date": "2026-03-09",
     "lobbyist": "Tom Chapman",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF2635&ga=91"
    },
@@ -793,7 +797,7 @@
    {
     "organization": "Iowa Medical Society",
     "position": "support",
-    "date": "2026-03-02",
+    "date": "2026-02-20",
     "lobbyist": "Seth Brown",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF2635&ga=91"
    },
@@ -878,7 +882,7 @@
     "organization": "MercyOne",
     "position": "support",
     "date": "2026-02-20",
-    "lobbyist": "Jeffrey Boeyink; Courtney Craig; BRITTANY LUMLEY; Elliott Meyer",
+    "lobbyist": "Jeffrey Boeyink; Courtney Craig; Brittany Lumley; Elliott Meyer",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF2635&ga=91"
    },
    {
@@ -886,6 +890,10 @@
     "position": "neutral",
     "date": "2026-03-09",
     "lobbyist": "Matt McKinney",
+    "earlier": {
+     "position": "oppose",
+     "until": "2026-03-09"
+    },
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF2635&ga=91"
    },
    {
@@ -898,7 +906,7 @@
    {
     "organization": "Pharmaceutical Care Management Association",
     "position": "neutral",
-    "date": "2026-03-02",
+    "date": "2026-02-27",
     "lobbyist": "Jim Carney; Jennifer Dorman; Doug Struyk",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF2635&ga=91"
    },
@@ -1071,7 +1079,7 @@
     "organization": "Apple Inc.",
     "position": "neutral",
     "date": "2026-03-05",
-    "lobbyist": "Jeffrey Boeyink; Courtney Craig; BRITTANY LUMLEY; Elliott Meyer",
+    "lobbyist": "Jeffrey Boeyink; Courtney Craig; Brittany Lumley; Elliott Meyer",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HF2715&ga=91"
    },
    {
@@ -1215,7 +1223,7 @@
     "organization": "Apple Inc.",
     "position": "neutral",
     "date": "2025-03-06",
-    "lobbyist": "Jeffrey Boeyink; Courtney Craig; BRITTANY LUMLEY; Elliott Meyer",
+    "lobbyist": "Jeffrey Boeyink; Courtney Craig; Brittany Lumley; Elliott Meyer",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HSB294&ga=91"
    },
    {
@@ -1249,7 +1257,7 @@
    {
     "organization": "Elevance Health, and its Affiliates dba Anthem, Inc.",
     "position": "neutral",
-    "date": "2025-03-08",
+    "date": "2025-03-05",
     "lobbyist": "Jim Carney; Jennifer Dorman; Doug Struyk; Clara Wulfsen",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HSB294&ga=91"
    },
@@ -1313,7 +1321,7 @@
     "organization": "Iowa Insurance Institute",
     "position": "neutral",
     "date": "2025-03-05",
-    "lobbyist": "Jeffrey Boeyink; Courtney Craig; BRITTANY LUMLEY; Elliott Meyer",
+    "lobbyist": "Jeffrey Boeyink; Courtney Craig; Brittany Lumley; Elliott Meyer",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HSB294&ga=91"
    },
    {
@@ -1412,7 +1420,7 @@
    {
     "organization": "Cedar Rapids Metro Economic Alliance",
     "position": "neutral",
-    "date": "2026-02-12",
+    "date": "2026-01-24",
     "lobbyist": "Gary Grant",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HSB609&ga=91"
    },
@@ -1482,7 +1490,7 @@
    {
     "organization": "Rural School Advocates of Iowa",
     "position": "neutral",
-    "date": "2026-03-17",
+    "date": "2026-03-16",
     "lobbyist": "Dave Daughton",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HSB609&ga=91"
    },
@@ -1731,7 +1739,7 @@
    {
     "organization": "Iowa Communications Alliance",
     "position": "neutral",
-    "date": "2026-02-08",
+    "date": "2026-01-29",
     "lobbyist": "Mike St. Clair",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HSB635&ga=91"
    },
@@ -1852,7 +1860,7 @@
    {
     "organization": "Planned Parenthood Advocates of Iowa",
     "position": "neutral",
-    "date": "2026-02-17",
+    "date": "2026-01-30",
     "lobbyist": "Kyrstin Delagardelle",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HSB643&ga=91"
    },
@@ -1882,7 +1890,7 @@
    {
     "organization": "Google LLC and its Affiliates",
     "position": "neutral",
-    "date": "2026-03-03",
+    "date": "2026-02-03",
     "lobbyist": "Joe Dooley",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=HSB647&ga=91"
    },
@@ -2259,13 +2267,6 @@
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SF2166&ga=91"
    },
    {
-    "organization": "Katherine Bogaards",
-    "position": "support",
-    "date": "2026-02-03",
-    "lobbyist": "Katherine Bogaards",
-    "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SF2166&ga=91"
-   },
-   {
     "organization": "League of Women Voters of Iowa",
     "position": "neutral",
     "date": "2026-01-30",
@@ -2354,14 +2355,14 @@
    {
     "organization": "Iowa Catholic Conference",
     "position": "neutral",
-    "date": "2026-02-06",
+    "date": "2026-02-05",
     "lobbyist": "Tom Chapman",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SF2199&ga=91"
    },
    {
     "organization": "Iowa Communications Alliance",
     "position": "neutral",
-    "date": "2026-02-08",
+    "date": "2026-02-05",
     "lobbyist": "Mike St. Clair",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SF2199&ga=91"
    },
@@ -2586,14 +2587,14 @@
    {
     "organization": "AARP Iowa",
     "position": "support",
-    "date": "2026-02-23",
+    "date": "2026-02-20",
     "lobbyist": "Paige Yontz",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SF2417&ga=91"
    },
    {
     "organization": "Apple Inc.",
     "position": "neutral",
-    "date": "2026-05-06",
+    "date": "2026-02-23",
     "lobbyist": "Steven Kester",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SF2417&ga=91"
    },
@@ -2642,7 +2643,7 @@
    {
     "organization": "Iowa Catholic Conference",
     "position": "support",
-    "date": "2026-02-23",
+    "date": "2026-02-21",
     "lobbyist": "Larry Murphy",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SF2417&ga=91"
    },
@@ -2980,7 +2981,7 @@
    {
     "organization": "Iowa Total Care, A Subsidiary of Centene Corporation",
     "position": "oppose",
-    "date": "2026-03-02",
+    "date": "2026-03-01",
     "lobbyist": "Marc Beltrame; David Peck",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SF2421&ga=91"
    },
@@ -3002,7 +3003,7 @@
     "organization": "MercyOne",
     "position": "support",
     "date": "2026-02-24",
-    "lobbyist": "Jeffrey Boeyink; Courtney Craig; BRITTANY LUMLEY; Elliott Meyer",
+    "lobbyist": "Jeffrey Boeyink; Courtney Craig; Brittany Lumley; Elliott Meyer",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SF2421&ga=91"
    },
    {
@@ -3015,14 +3016,14 @@
    {
     "organization": "Pharmaceutical Care Management Association",
     "position": "neutral",
-    "date": "2026-03-02",
+    "date": "2026-02-27",
     "lobbyist": "Jim Carney; Jennifer Dorman; Doug Struyk",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SF2421&ga=91"
    },
    {
     "organization": "United Healthcare Services, Inc.",
     "position": "oppose",
-    "date": "2026-02-27",
+    "date": "2026-02-23",
     "lobbyist": "Scott Newhard",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SF2421&ga=91"
    },
@@ -3222,7 +3223,7 @@
    {
     "organization": "Alliance For Automotive Innovation",
     "position": "neutral",
-    "date": "2026-01-20",
+    "date": "2026-01-13",
     "lobbyist": "Michael Triplett",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SSB3013&ga=91"
    },
@@ -3292,7 +3293,7 @@
    {
     "organization": "Iowa Communications Alliance",
     "position": "neutral",
-    "date": "2026-02-08",
+    "date": "2026-02-02",
     "lobbyist": "Mike St. Clair",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SSB3013&ga=91"
    },
@@ -3313,7 +3314,7 @@
    {
     "organization": "Iowa Medical Society",
     "position": "neutral",
-    "date": "2026-01-19",
+    "date": "2026-01-14",
     "lobbyist": "Seth Brown",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SSB3013&ga=91"
    },
@@ -3469,7 +3470,7 @@
    {
     "organization": "Iowa Catholic Conference",
     "position": "support",
-    "date": "2026-02-02",
+    "date": "2026-01-31",
     "lobbyist": "Larry Murphy",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SSB3014&ga=91"
    },
@@ -3634,6 +3635,10 @@
     "position": "neutral",
     "date": "2026-01-20",
     "lobbyist": "Brad Epperly; Dustin Miller; Casey Nickel",
+    "earlier": {
+     "position": "oppose",
+     "until": "2026-01-20"
+    },
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SSB3039&ga=91"
    },
    {
@@ -3943,7 +3948,7 @@
     "organization": "MercyOne",
     "position": "support",
     "date": "2026-02-05",
-    "lobbyist": "Jeffrey Boeyink; Courtney Craig; BRITTANY LUMLEY; Elliott Meyer",
+    "lobbyist": "Jeffrey Boeyink; Courtney Craig; Brittany Lumley; Elliott Meyer",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SSB3118&ga=91"
    },
    {
@@ -3956,7 +3961,7 @@
    {
     "organization": "Pharmaceutical Care Management Association",
     "position": "neutral",
-    "date": "2026-02-20",
+    "date": "2026-02-19",
     "lobbyist": "Jim Carney; Jennifer Dorman; Doug Struyk",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SSB3118&ga=91"
    },
@@ -3970,7 +3975,7 @@
    {
     "organization": "United Healthcare Services, Inc.",
     "position": "oppose",
-    "date": "2026-02-25",
+    "date": "2026-02-20",
     "lobbyist": "Karla Ashenhurst",
     "source_url": "https://www.legis.iowa.gov/lobbyist/reports/declarations?ba=SSB3118&ga=91"
    },

@@ -9,9 +9,12 @@ MM/DD/YYYY hh:mm AM), Comments. A change of position is filed as a new row, so o
 rows on a bill. Declarations are For, Against, Undecided or Withdrawn. robots.txt (checked 2026-12-09)
 disallows only /chambers/; the site's disclaimer restricts reuse of photographs only.
 
-Each client keeps its latest declaration on the bill. A lobbyist's withdrawn declaration is dropped, so a
-client whose lobbyists all withdrew is left out. Lobbyists who filed that latest declaration together are
-joined with "; ".
+Each client keeps its latest declaration on the bill, dated from the day it first took that position. A lobbyist's
+withdrawn declaration is dropped, so a client whose lobbyists all withdrew is left out. A For or Against that still
+stands counts over a colleague's Undecided. The lobbyists who last filed the position shown are joined with "; ".
+A client now Undecided that had been For or Against also gets `earlier`: {"position": "oppose", "until": "2026-03-10"},
+the day that declaration was replaced. A person who registered on their own behalf (client and lobbyist are the same
+name, as "Katherine Bogaards" on SF 2166) is not an organization and is left out.
 
 Output: data/state_lobbying/ia.json (contract: docs/state-lobbying-module-spec.md).
 Usage: python -m tracker.lobbying_ia [--bills data/bills] [--out data/state_lobbying/ia.json]
@@ -37,6 +40,7 @@ URL = "https://www.legis.iowa.gov/lobbyist/reports/declarations"
 HEADERS = {"User-Agent": "ai-policy-tracker (+https://github.com/bkharrat/AI-policy-tracker)"}
 COLUMNS = ["Bill", "LSB Number", "Lobbyist", "Declaration", "Client", "Date", "Comments"]
 POSITIONS = {"For": "support", "Against": "oppose", "Undecided": "neutral", "Withdrawn": None}
+SIDES = {"support", "oppose"}
 EMPTY = "No declarations in the system"
 
 
@@ -85,24 +89,50 @@ def parse(html: str) -> list[dict]:
     return rows
 
 
+def same_name(name: str) -> str:
+    """A name with case and punctuation dropped, to tell when a client is the lobbyist."""
+    return " ".join(re.sub(r"[^\w ]", " ", name.lower()).split())
+
+
 def latest(rows: list[dict]) -> list[dict]:
-    """One entry per client: its latest declaration, with the lobbyists who filed it."""
-    current: dict[tuple[str, str], dict] = {}  # (client, lobbyist) -> that lobbyist's latest row
+    """One entry per client: the position it now holds, with the lobbyists who last filed it."""
+    clients: dict[str, dict[str, list[dict]]] = {}  # client -> lobbyist -> its declarations
     for r in rows:
-        k = (" ".join(r["client"].lower().split()), r["lobbyist"])
-        if k not in current or r["when"] > current[k]["when"]:
-            current[k] = r
-    by_client: dict[str, list[dict]] = {}
-    for (client, _), r in current.items():
-        if POSITIONS[r["declaration"]]:
-            by_client.setdefault(client, []).append(r)
+        if same_name(r["client"]) != same_name(r["lobbyist"]):
+            clients.setdefault(" ".join(r["client"].lower().split()), {}).setdefault(r["lobbyist"], []).append(r)
     out = []
-    for group in by_client.values():
-        top = max(group, key=lambda r: r["when"])
-        filers = [r["lobbyist"] for r in group if r["when"] == top["when"] and r["declaration"] == top["declaration"]]
-        out.append({"organization": top["client"], "position": POSITIONS[top["declaration"]],
-                    "date": top["when"].strftime("%Y-%m-%d"), "lobbyist": "; ".join(filers) or None})
+    for by_lobbyist in clients.values():
+        for filed in by_lobbyist.values():  # oldest first; the page lists the newest first, also within a minute
+            filed.reverse()
+            filed.sort(key=lambda r: r["when"])
+        standing = [filed[-1] for filed in by_lobbyist.values() if POSITIONS[filed[-1]["declaration"]]]
+        if not standing:
+            continue
+        top = max([r for r in standing if POSITIONS[r["declaration"]] in SIDES] or standing, key=lambda r: r["when"])
+        position = POSITIONS[top["declaration"]]
+        filers = [r["lobbyist"] for r in standing if r["when"] == top["when"] and r["declaration"] == top["declaration"]]
+        # Sides that were replaced or withdrawn: (the day that happened, the side).
+        ended = [(after["when"], POSITIONS[r["declaration"]]) for filed in by_lobbyist.values()
+                 for r, after in zip(filed, filed[1:]) if POSITIONS[r["declaration"]] in SIDES and after["declaration"] != r["declaration"]]
+        # The position dates from its first filing by any lobbyist after the client's last different side ended.
+        since = max((when for when, side in ended if side != position), default=datetime.min)
+        date = min([r["when"] for filed in by_lobbyist.values() for r in unbroken(filed, position) if r["when"] >= since], default=top["when"])
+        entry = {"organization": top["client"], "position": position, "date": date.strftime("%Y-%m-%d"), "lobbyist": "; ".join(filers) or None}
+        if position not in SIDES and ended:
+            when, side = max(ended)
+            entry["earlier"] = {"position": side, "until": when.strftime("%Y-%m-%d")}
+        out.append(entry)
     return sorted(out, key=lambda r: r["organization"].lower())
+
+
+def unbroken(filed: list[dict], position: str) -> list[dict]:
+    """A lobbyist's last declarations in a row for a position; none if it has since declared another."""
+    out = []
+    for r in reversed(filed):
+        if POSITIONS[r["declaration"]] != position:
+            break
+        out.append(r)
+    return out
 
 
 def page_url(ident: str, ga: int) -> str:
@@ -161,7 +191,8 @@ def main(argv: list[str] | None = None) -> int:
            "source_url": URL, "retrieved_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "kinds": ["positions"],
            "note": "Registered lobbyists declare For, Against or Undecided on a bill for each client; "
-                   "this lists each client's latest declaration (Undecided is shown as neutral).",
+                   "this lists each client's latest declaration and the day it took that position. Undecided is "
+                   "shown as neutral.",
            "by_bill": by_bill}
     args.out.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=args.out.parent, suffix=".tmp")

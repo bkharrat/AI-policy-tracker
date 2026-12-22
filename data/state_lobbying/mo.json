@@ -2,24 +2,126 @@
  "state": "MO",
  "source": "Missouri House witness appearance forms and Senate committee witness reports",
  "source_url": "https://documents.house.mo.gov/",
- "retrieved_at": "2026-12-10T05:02:31Z",
+ "retrieved_at": "2026-12-22T01:38:31Z",
  "kinds": [
   "positions"
  ],
- "note": "Positions are what witnesses marked at committee hearings: for, against or for information (neutral); people testifying for themselves are left out.",
+ "note": "Positions are what witnesses marked at committee hearings: for, against or for information (neutral); people testifying for themselves are left out. An organization heard more than once shows its latest position.",
  "by_bill": {
   "mo-2025-hb-362": [
    {
-    "organization": "MO COALITION AGAINST DOMESTIC-SEXUAL VIOLENCE",
+    "organization": "Missouri Coalition Against Domestic & Sexual Violence",
     "position": "support",
     "date": "2025-02-19",
     "lobbyist": "TRICIA WORKMAN",
     "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB362Testimony2-19.pdf"
    }
   ],
+  "mo-2025-hb-950": [
+   {
+    "organization": "Missouri Department of Revenue",
+    "position": "neutral",
+    "date": "2025-02-11",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB950Testimony.pdf"
+   }
+  ],
+  "mo-2025-hb-970": [
+   {
+    "organization": "ACCEL ENTERTAINMENT",
+    "position": "support",
+    "date": "2025-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   },
+   {
+    "organization": "J & J GAMING",
+    "position": "support",
+    "date": "2025-01-27",
+    "lobbyist": "TROY STREMMING",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   },
+   {
+    "organization": "Missouri Association of Veterans Organizations",
+    "position": "neutral",
+    "date": "2025-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   },
+   {
+    "organization": "Missouri Gaming Association",
+    "position": "oppose",
+    "date": "2025-01-27",
+    "lobbyist": "MIKE WINTER",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   },
+   {
+    "organization": "MISSOURI HOME DOCK CITIES ASSOCIATION",
+    "position": "oppose",
+    "date": "2025-01-27",
+    "lobbyist": "MATT THOMPSON",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   },
+   {
+    "organization": "Missouri Petroleum & Convenience Association (MPCA)",
+    "position": "support",
+    "date": "2025-01-27",
+    "lobbyist": "RON LEONE",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   },
+   {
+    "organization": "MO COALITION FOR VIDEO LOTTERY",
+    "position": "support",
+    "date": "2025-01-27",
+    "lobbyist": "CHARLES ANDY ARNOLD",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   },
+   {
+    "organization": "MotoMart",
+    "position": "support",
+    "date": "2025-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   },
+   {
+    "organization": "PIT STOP MISSOURI, LLC",
+    "position": "support",
+    "date": "2025-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   },
+   {
+    "organization": "TORCH ELECTRONICS",
+    "position": "support",
+    "date": "2025-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   },
+   {
+    "organization": "WARE BRANDS",
+    "position": "support",
+    "date": "2025-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   },
+   {
+    "organization": "Warrenton Oil Company",
+    "position": "support",
+    "date": "2025-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   },
+   {
+    "organization": "WINTON POLICY GROUP",
+    "position": "oppose",
+    "date": "2025-01-27",
+    "lobbyist": "MATT THOMPSON",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills251/witnesses/HB970Testimony.pdf"
+   }
+  ],
   "mo-2025-sb-411": [
    {
-    "organization": "MO Coalition Against Domestic & Sexual Violence",
+    "organization": "Missouri Coalition Against Domestic & Sexual Violence",
     "position": "support",
     "date": "2025-03-26",
     "lobbyist": null,
@@ -28,16 +130,25 @@
   ],
   "mo-2025-sb-604": [
    {
-    "organization": "MO Coalition Against Domestic & Sexual Violence",
+    "organization": "Missouri Coalition Against Domestic & Sexual Violence",
     "position": "support",
     "date": "2025-03-26",
     "lobbyist": null,
     "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2025&minuteId=394"
    }
   ],
+  "mo-2025-sb-85": [
+   {
+    "organization": "US Capitol Development St. Louis",
+    "position": "support",
+    "date": "2025-02-26",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2025&minuteId=245"
+   }
+  ],
   "mo-2026-hb-1746": [
    {
-    "organization": "FREEDOM PRINCIPLE",
+    "organization": "Freedom Principle",
     "position": "support",
     "date": "2026-02-02",
     "lobbyist": null,
@@ -69,7 +180,7 @@
   ],
   "mo-2026-hb-1769": [
    {
-    "organization": "FREEDOM PRINCIPLE",
+    "organization": "Freedom Principle",
     "position": "support",
     "date": "2026-02-02",
     "lobbyist": null,
@@ -85,7 +196,7 @@
   ],
   "mo-2026-hb-1887": [
    {
-    "organization": "FREEDOM PRINCIPLE",
+    "organization": "Freedom Principle",
     "position": "support",
     "date": "2026-02-16",
     "lobbyist": null,
@@ -94,7 +205,7 @@
   ],
   "mo-2026-hb-1913": [
    {
-    "organization": "FREEDOM PRINCIPLE",
+    "organization": "Freedom Principle",
     "position": "support",
     "date": "2026-02-16",
     "lobbyist": null,
@@ -110,7 +221,7 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2011Testimony2-17.pdf"
    },
    {
-    "organization": "MISSOURI COALITION AGAINST DOMESTIC & SEXUAL VIOLENCE",
+    "organization": "Missouri Coalition Against Domestic & Sexual Violence",
     "position": "oppose",
     "date": "2026-02-17",
     "lobbyist": null,
@@ -145,7 +256,7 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2011Testimony2-17.pdf"
    },
    {
-    "organization": "SYNERGY SERVICES",
+    "organization": "Synergy Services",
     "position": "oppose",
     "date": "2026-02-17",
     "lobbyist": null,
@@ -168,7 +279,7 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2032Testimony3-23.pdf"
    },
    {
-    "organization": "MISSOURI CHAPTER OF THE AMERICAN ACADEMY OF PEDIATRICS",
+    "organization": "Missouri Chapter of the American Academy of Pediatrics",
     "position": "support",
     "date": "2026-03-23",
     "lobbyist": "GARRETT WEBB",
@@ -182,7 +293,7 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2032Testimony3-23.pdf"
    },
    {
-    "organization": "MISSOURI PSYCHOLOGICAL ASSOC.",
+    "organization": "Missouri Psychological Association",
     "position": "support",
     "date": "2026-03-23",
     "lobbyist": "GARRETT WEBB",
@@ -198,7 +309,7 @@
   ],
   "mo-2026-hb-2035": [
    {
-    "organization": "FREEDOM PRINCIPLE",
+    "organization": "Freedom Principle",
     "position": "support",
     "date": "2026-02-16",
     "lobbyist": null,
@@ -214,13 +325,6 @@
   ],
   "mo-2026-hb-2273": [
    {
-    "organization": "ATTORNEY GENERAL's OFFICE",
-    "position": "support",
-    "date": "2026-01-13",
-    "lobbyist": null,
-    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2273Testimony1-13.pdf"
-   },
-   {
     "organization": "CENTRAL MO STOP HUMAN TRAFFICKING COALITION",
     "position": "support",
     "date": "2026-01-13",
@@ -235,7 +339,14 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2273Testimony1-13.pdf"
    },
    {
-    "organization": "MISSOURI COALITION AGAINST DOMESTIC & SEXUAL VIOLENCE",
+    "organization": "Missouri Attorney General's Office",
+    "position": "support",
+    "date": "2026-01-13",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2273Testimony1-13.pdf"
+   },
+   {
+    "organization": "Missouri Coalition Against Domestic & Sexual Violence",
     "position": "support",
     "date": "2026-01-13",
     "lobbyist": null,
@@ -286,14 +397,14 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2318Testimony3-12.pdf"
    },
    {
-    "organization": "MISSOURI CHAPTER OF THE AMERICAN ACADEMY OF PEDIATRICS",
+    "organization": "Missouri Chapter of the American Academy of Pediatrics",
     "position": "support",
     "date": "2026-03-12",
     "lobbyist": "GARRETT WEBB",
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2318Testimony3-12.pdf"
    },
    {
-    "organization": "MISSOURI PSYCHOLOGICAL ASSOCIATION",
+    "organization": "Missouri Psychological Association",
     "position": "support",
     "date": "2026-03-12",
     "lobbyist": "GARRETT WEBB",
@@ -302,7 +413,7 @@
   ],
   "mo-2026-hb-2321": [
    {
-    "organization": "FREEDOM PRINCIPLE",
+    "organization": "Freedom Principle",
     "position": "support",
     "date": "2026-02-16",
     "lobbyist": null,
@@ -311,7 +422,7 @@
   ],
   "mo-2026-hb-2350": [
    {
-    "organization": "FREEDOM PRINCIPLE",
+    "organization": "Freedom Principle",
     "position": "support",
     "date": "2026-02-16",
     "lobbyist": null,
@@ -327,7 +438,7 @@
   ],
   "mo-2026-hb-2361": [
    {
-    "organization": "FREEDOM PRINCIPLE",
+    "organization": "Freedom Principle",
     "position": "support",
     "date": "2026-02-16",
     "lobbyist": null,
@@ -343,14 +454,14 @@
   ],
   "mo-2026-hb-2368": [
    {
-    "organization": "MISSOURI CHAPTER OF THE AMERICAN ACADEMY OF PEDIATRICS",
+    "organization": "Missouri Chapter of the American Academy of Pediatrics",
     "position": "support",
     "date": "2026-03-05",
     "lobbyist": "GARRETT WEBB",
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2368Testimony3-5.pdf"
    },
    {
-    "organization": "MISSOURI PSYCHOLOGICAL ASSOCIATION",
+    "organization": "Missouri Psychological Association",
     "position": "support",
     "date": "2026-03-05",
     "lobbyist": "GARRETT WEBB",
@@ -371,7 +482,7 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2368Testimony3-5.pdf"
    },
    {
-    "organization": "NATIONAL ALLIANCE ON MENTAL ILLNESS - MISSOURI",
+    "organization": "National Alliance on Mental Illness - Missouri",
     "position": "support",
     "date": "2026-03-05",
     "lobbyist": "TYLER TRAVERS",
@@ -394,17 +505,10 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2388Testimony3-30.pdf"
    },
    {
-    "organization": "FREEDOM PRINCIPLE MO",
+    "organization": "Freedom Principle",
     "position": "support",
     "date": "2026-03-30",
     "lobbyist": null,
-    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2388Testimony3-30.pdf"
-   },
-   {
-    "organization": "KENDRA HEISS",
-    "position": "support",
-    "date": "2026-03-30",
-    "lobbyist": "KENDRA HEISS",
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2388Testimony3-30.pdf"
    },
    {
@@ -466,6 +570,13 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2637Testimony1-28.pdf"
    },
    {
+    "organization": "Missouri Department of Corrections",
+    "position": "support",
+    "date": "2026-01-28",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2637Testimony1-28.pdf"
+   },
+   {
     "organization": "MISSOURI JUSTICE COALITION",
     "position": "oppose",
     "date": "2026-01-28",
@@ -480,18 +591,174 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2637Testimony1-28.pdf"
    },
    {
-    "organization": "MO DEPT OF CORRECTIONS",
-    "position": "support",
-    "date": "2026-01-28",
-    "lobbyist": null,
-    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2637Testimony1-28.pdf"
-   },
-   {
     "organization": "MO JUSTICE",
     "position": "oppose",
     "date": "2026-01-28",
     "lobbyist": null,
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2637Testimony1-28.pdf"
+   }
+  ],
+  "mo-2026-hb-2989": [
+   {
+    "organization": "ADASTRA STRATEGIES",
+    "position": "support",
+    "date": "2026-01-27",
+    "lobbyist": "TROY STREMMING",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "ASSOCIATED INDUSTRIES OF MISSOURI",
+    "position": "oppose",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "CITY OF KANSAS CITY",
+    "position": "oppose",
+    "date": "2026-01-27",
+    "lobbyist": "SHANNON COOPER",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "CITY OF SPRINGFIELD",
+    "position": "oppose",
+    "date": "2026-01-27",
+    "lobbyist": "WILLIAM MARRS",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "DEPARTMENT OF MISSOURI VETERANS OF FOREIGN WARS",
+    "position": "neutral",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "MID AMERICAN CARPENTERS REGIONAL COUNCIL",
+    "position": "oppose",
+    "date": "2026-01-27",
+    "lobbyist": "MARK DALTON",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "MISSOURI ASSOCIATION OF PROSECUTING ATTORNEYS (MAPA)",
+    "position": "support",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "Missouri Association of Veterans Organizations",
+    "position": "neutral",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "MISSOURI CHAMBER OF COMMERCE",
+    "position": "oppose",
+    "date": "2026-01-27",
+    "lobbyist": "JARED HANKINSON",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "Missouri Gaming Association",
+    "position": "oppose",
+    "date": "2026-01-27",
+    "lobbyist": "MIKE WINTER",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "MISSOURI KANSAS LABORERS DISTRICT COUNCIL",
+    "position": "support",
+    "date": "2026-01-27",
+    "lobbyist": "ZACK DUNN",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "Missouri Petroleum & Convenience Association (MPCA)",
+    "position": "support",
+    "date": "2026-01-27",
+    "lobbyist": "RON LEONE",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "MO COALITION FOR VIDEO LOTTERY",
+    "position": "support",
+    "date": "2026-01-27",
+    "lobbyist": "CHARLES ANDY ARNOLD",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "MO COUNCIL OF SCHOOL ADMINISTRATORS",
+    "position": "neutral",
+    "date": "2026-01-27",
+    "lobbyist": "MIKE LODEWEGEN",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "MotoMart",
+    "position": "support",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "MUNICIPAL LEAGUE OF METRO ST. LOUIS",
+    "position": "neutral",
+    "date": "2026-01-27",
+    "lobbyist": "PAT KELLY",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "PARSONS OIL CO",
+    "position": "support",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "PROMOTIONAL SERVICES LLC",
+    "position": "oppose",
+    "date": "2026-01-27",
+    "lobbyist": "KATHI HARNESS",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "SPENCER FANE LLP",
+    "position": "oppose",
+    "date": "2026-01-27",
+    "lobbyist": "JOE BEDNAR",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "UNITED GAMING",
+    "position": "support",
+    "date": "2026-01-27",
+    "lobbyist": "JON HENSLEY",
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "WALLIS COMPANIES",
+    "position": "support",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "WARE BRANDS",
+    "position": "support",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
+   },
+   {
+    "organization": "Warrenton Oil Company",
+    "position": "support",
+    "date": "2026-01-27",
+    "lobbyist": null,
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB2989Testimony1-27.pdf"
    }
   ],
   "mo-2026-hb-3068": [
@@ -512,7 +779,7 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB3393Testimony3-23.pdf"
    },
    {
-    "organization": "MISSOURI CHAPTER OF THE AMERICAN ACADEMY OF PEDIATRICS",
+    "organization": "Missouri Chapter of the American Academy of Pediatrics",
     "position": "support",
     "date": "2026-03-23",
     "lobbyist": "GARRETT WEBB",
@@ -526,7 +793,7 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/HB3393Testimony3-23.pdf"
    },
    {
-    "organization": "MISSOURI PSYCHOLOGICAL ASSOC.",
+    "organization": "Missouri Psychological Association",
     "position": "support",
     "date": "2026-03-23",
     "lobbyist": "GARRETT WEBB",
@@ -563,6 +830,133 @@
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/SB1012Testimony5-12.pdf"
    }
   ],
+  "mo-2026-sb-1324": [
+   {
+    "organization": "Entertainment Software Association",
+    "position": "oppose",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=322"
+   },
+   {
+    "organization": "MO Chamber of Commerce",
+    "position": "oppose",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=322"
+   }
+  ],
+  "mo-2026-sb-1444": [
+   {
+    "organization": "Missouri Chapter of the American Academy of Pediatrics",
+    "position": "support",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=325"
+   },
+   {
+    "organization": "Missouri Psychological Association",
+    "position": "support",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=325"
+   },
+   {
+    "organization": "MO Mental Health Counselors",
+    "position": "support",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=325"
+   },
+   {
+    "organization": "MO Rural Health Association",
+    "position": "support",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=325"
+   },
+   {
+    "organization": "MO State Medical Association",
+    "position": "support",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=325"
+   },
+   {
+    "organization": "National Alliance on Mental Illness - Missouri",
+    "position": "support",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=325"
+   },
+   {
+    "organization": "National Association of Social Workers",
+    "position": "support",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=325"
+   },
+   {
+    "organization": "St Louis Behavioral Medicine Institute",
+    "position": "support",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=325"
+   }
+  ],
+  "mo-2026-sb-859": [
+   {
+    "organization": "Freedom Principle",
+    "position": "support",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=319"
+   },
+   {
+    "organization": "Missouri Chamber of Commerce",
+    "position": "oppose",
+    "date": "2026-03-04",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=319"
+   }
+  ],
+  "mo-2026-sb-928": [
+   {
+    "organization": "Jackson County Prosecuting Attorneys Office",
+    "position": "support",
+    "date": "2026-02-18",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=204"
+   },
+   {
+    "organization": "Kansas City Police Dept",
+    "position": "support",
+    "date": "2026-02-18",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=204"
+   },
+   {
+    "organization": "Mattie Rhodes Center",
+    "position": "support",
+    "date": "2026-02-18",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=204"
+   },
+   {
+    "organization": "Missouri Coalition Against Domestic & Sexual Violence",
+    "position": "support",
+    "date": "2026-02-18",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=204"
+   },
+   {
+    "organization": "Synergy Services",
+    "position": "support",
+    "date": "2026-02-18",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=204"
+   }
+  ],
   "mo-2026-sb-999": [
    {
     "organization": "ABORTION ACTION MISSOURI",
@@ -576,7 +970,11 @@
     "position": "neutral",
     "date": "2026-05-11",
     "lobbyist": "SAMUEL H. LEE",
-    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/SB999Testimony5-11.pdf"
+    "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/SB999Testimony5-11.pdf",
+    "earlier": {
+     "position": "support",
+     "until": "2026-01-28"
+    }
    },
    {
     "organization": "LEAGUE OF WOMEN VOTERS OF MISSOURI",
@@ -584,6 +982,20 @@
     "date": "2026-05-11",
     "lobbyist": null,
     "source_url": "https://documents.house.mo.gov/billtracking/bills261/witnesses/SB999Testimony5-11.pdf"
+   },
+   {
+    "organization": "Liberty Link Missouri",
+    "position": "support",
+    "date": "2026-01-28",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=63"
+   },
+   {
+    "organization": "Missouri Catholic Conference",
+    "position": "support",
+    "date": "2026-01-28",
+    "lobbyist": null,
+    "source_url": "https://www.senate.mo.gov/BillTracking/Reports/Reports?handler=WitnessTestimonyReport&year=2026&minuteId=63"
    },
    {
     "organization": "MISSOURI EQUITY EDUCATION PARTNERSHIP",

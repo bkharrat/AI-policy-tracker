@@ -324,7 +324,7 @@
  "signals": {
   "days_since_action": 270,
   "bipartisan_share": 0.435,
-  "lobbying_filings": 151,
+  "lobbying_filings": 163,
   "momentum": 0.1
  },
  "lobbying": [
@@ -405,6 +405,12 @@
    "registrant": "GREENBERG TRAURIG, LLP",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/ff93026a-4aad-4918-beb7-00af700e99e8/print/"
+  },
+  {
+   "client": "DEMAND PROGRESS ACTION, INC",
+   "registrant": "DEMAND PROGRESS ACTION, INC",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/10b81524-adfa-4399-8a98-7c514879d8dd/print/"
   },
   {
    "client": "FDD ACTION",
@@ -489,6 +495,12 @@
    "registrant": "SK AMERICAS, INC.",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/086e617f-ac32-41be-83d4-aa9aac4ca228/print/"
+  },
+  {
+   "client": "SYNOPSYS, INC.",
+   "registrant": "SYNOPSYS, INC.",
+   "period": "2026 Q3",
+   "url": "https://lda.gov/filings/public/filing/1ccce27c-70b6-44df-8d14-4aa744513e87/print/"
   },
   {
    "client": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
@@ -677,6 +689,12 @@
    "url": "https://lda.gov/filings/public/filing/604dd2bd-b28c-4f46-a1a1-306b6c97ea79/print/"
   },
   {
+   "client": "SYNOPSYS, INC.",
+   "registrant": "SYNOPSYS, INC.",
+   "period": "2026 Q2",
+   "url": "https://lda.gov/filings/public/filing/c5eac179-c73b-44bb-aac7-d808fea0ced8/print/"
+  },
+  {
    "client": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
    "registrant": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
    "period": "2026 Q2",
@@ -767,6 +785,12 @@
    "url": "https://lda.gov/filings/public/filing/37aa6a3d-da5c-43a4-879b-69f83294ac4d/print/"
   },
   {
+   "client": "DEMAND PROGRESS ACTION, INC",
+   "registrant": "DEMAND PROGRESS ACTION, INC",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/2d3eaa94-6dd8-48aa-a304-abc71e2f7bd6/print/"
+  },
+  {
    "client": "FDD ACTION",
    "registrant": "FDD ACTION",
    "period": "2026 Q1",
@@ -831,6 +855,12 @@
    "registrant": "SIIA",
    "period": "2026 Q1",
    "url": "https://lda.gov/filings/public/filing/683fddf2-cac3-4a8c-85e0-b440fa893bf5/print/"
+  },
+  {
+   "client": "SYNOPSYS, INC.",
+   "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+   "period": "2026 Q1",
+   "url": "https://lda.gov/filings/public/filing/c765e4c1-e5a5-4c1d-b83a-7f688a65c19e/print/"
   },
   {
    "client": "SYNOPSYS, INC.",
@@ -990,6 +1020,12 @@
   },
   {
    "client": "SYNOPSYS, INC.",
+   "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+   "period": "2025 Q4",
+   "url": "https://lda.gov/filings/public/filing/10548b57-601c-419c-9f6d-79cdd5a655ff/print/"
+  },
+  {
+   "client": "SYNOPSYS, INC.",
    "registrant": "SYNOPSYS, INC.",
    "period": "2025 Q4",
    "url": "https://lda.gov/filings/public/filing/20dc5199-9d11-4307-8c5d-5ce5043cec00/print/"
@@ -1127,6 +1163,12 @@
    "url": "https://lda.gov/filings/public/filing/6eedafca-5330-4599-bf95-05e628984f6a/print/"
   },
   {
+   "client": "LENOVO (UNITED STATES) INC.",
+   "registrant": "LENOVO (UNITED STATES) INC.",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/fde66ea5-4e8b-4cac-a920-56e5cf762cb8/print/"
+  },
+  {
    "client": "NVIDIA CORPORATION",
    "registrant": "NVIDIA CORPORATION",
    "period": "2025 Q3",
@@ -1151,6 +1193,18 @@
    "url": "https://lda.gov/filings/public/filing/0bbebf80-797e-4be7-b2ff-811f480d05fc/print/"
   },
   {
+   "client": "SYNOPSYS, INC.",
+   "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/02095161-ace4-4ee8-bbb0-33994fa5965b/print/"
+  },
+  {
+   "client": "SYNOPSYS, INC.",
+   "registrant": "SYNOPSYS, INC.",
+   "period": "2025 Q3",
+   "url": "https://lda.gov/filings/public/filing/6a29470a-750c-4325-be0b-6518f57184de/print/"
+  },
+  {
    "client": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
    "registrant": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
    "period": "2025 Q3",
@@ -1173,60 +1227,6 @@
    "registrant": "ALLEGIANCE STRATEGIES, LLC",
    "period": "2025 Q2",
    "url": "https://lda.gov/filings/public/filing/3806e311-8f28-4f35-8747-551c33e41115/print/"
-  },
-  {
-   "client": "AMPERE COMPUTING EMPLOYER LLC",
-   "registrant": "AMPERE COMPUTING EMPLOYER LLC",
-   "period": "2025 Q2",
-   "url": "https://lda.gov/filings/public/filing/1a8e6afb-66a1-4f9e-97b9-02e605e01fc2/print/"
-  },
-  {
-   "client": "CENTER FOR AI SAFETY ACTION FUND, INC.",
-   "registrant": "CENTER FOR AI SAFETY ACTION FUND, INC.",
-   "period": "2025 Q2",
-   "url": "https://lda.gov/filings/public/filing/ab9ea806-85cc-4b21-88ba-dc0a52f1c811/print/"
-  },
-  {
-   "client": "DELL TECHNOLOGIES INC",
-   "registrant": "DELL TECHNOLOGIES INC.",
-   "period": "2025 Q2",
-   "url": "https://lda.gov/filings/public/filing/7cd9828c-4b03-4b7f-8d03-f37f7ea418d4/print/"
-  },
-  {
-   "client": "DPWN HOLDINGS (USA) INC. (FORMERLY KNOWN AS DEUTSCHE POST WORLD NET-USA, INC.)",
-   "registrant": "DPWN HOLDINGS (USA) INC. (FORMERLY KNOWN AS DEUTSCHE POST WORLD NET USA, INC.)",
-   "period": "2025 Q2",
-   "url": "https://lda.gov/filings/public/filing/2e744fe3-4c9a-47b9-9014-644fc29a2b46/print/"
-  },
-  {
-   "client": "GOOGLE CLIENT SERVICES LLC",
-   "registrant": "GOOGLE CLIENT SERVICES LLC",
-   "period": "2025 Q2",
-   "url": "https://lda.gov/filings/public/filing/6e9426dd-f07f-4504-9c0c-369f90ab9f52/print/"
-  },
-  {
-   "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
-   "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
-   "period": "2025 Q2",
-   "url": "https://lda.gov/filings/public/filing/1b73d46a-525d-42e0-8b6e-79a99d8c2a26/print/"
-  },
-  {
-   "client": "INTEL CORPORATION",
-   "registrant": "INTEL CORPORATION",
-   "period": "2025 Q2",
-   "url": "https://lda.gov/filings/public/filing/787b8ebc-8a6d-47e0-96d7-cf25aab6d180/print/"
-  },
-  {
-   "client": "NVIDIA CORPORATION",
-   "registrant": "NVIDIA CORPORATION",
-   "period": "2025 Q2",
-   "url": "https://lda.gov/filings/public/filing/65879724-313e-4683-a5e5-95c3dbc310e0/print/"
-  },
-  {
-   "client": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
-   "registrant": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
-   "period": "2025 Q2",
-   "url": "https://lda.gov/filings/public/filing/01785552-8401-4728-9973-64a935407c0c/print/"
   }
  ],
  "similar_bills": [],

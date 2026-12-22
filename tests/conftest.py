@@ -1,3 +1,5 @@
+import os
+
 import pytest
 
 from tracker import quota
@@ -5,8 +7,10 @@ from tracker import quota
 
 @pytest.fixture(autouse=True)
 def _no_run_caches(monkeypatch):
-    """The nightly job sets cache paths for the slow state sources; tests must never read or write them."""
-    for var in ("IL_SLIPS_CACHE", "NY_LOBBY_CACHE", "CA_ANALYSIS_CACHE"):
+    """The data jobs set cache paths for the slow state sources (NY_LOBBY_CACHE and the like); tests must never read
+    or write them. On December 9, 2026 a test run wrote its invented New York filings into the real cache, and six
+    of them were published as if they were real until December 22."""
+    for var in [v for v in os.environ if v.endswith("_CACHE")]:
         monkeypatch.delenv(var, raising=False)
 
 

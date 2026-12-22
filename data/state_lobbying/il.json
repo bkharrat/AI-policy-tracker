@@ -2,20 +2,127 @@
  "state": "IL",
  "source": "Illinois General Assembly, committee witness slips",
  "source_url": "https://www.ilga.gov/Legislation/",
- "retrieved_at": "2026-12-09T21:48:38Z",
+ "retrieved_at": "2026-12-22T02:24:00Z",
  "kinds": [
   "positions"
  ],
- "note": "Positions come from witness slips filed for committee hearings on the bill or its amendments (proponent = support, opponent = oppose, no position = neutral), keeping each organization's latest slip; people who filed only for themselves are counted under \"individuals\".",
+ "note": "Positions come from witness slips filed for committee hearings on the bill or its amendments (proponent = support, opponent = oppose, no position = neutral). Each organization is shown with its position at the latest hearing it filed for. People who filed only for themselves are left out.",
  "by_bill": {
-  "il-2025-hb-0035": [
+  "il-2025-hb-0031": [
    {
-    "organization": "ACLI",
+    "organization": "ACLU of IL",
     "position": "oppose",
-    "date": "2025-04-08",
+    "date": "2025-03-12",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=204095&tabname=opp"
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=opp"
    },
+   {
+    "organization": "City of Elmhurst",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "City of Warrenville",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "DuPage Mayors and Managers Conference",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "Illinois State Association of Counties (ISACo)",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "Metro West Council of Government",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "Village of Addison",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "Village of Bartlett",
+    "position": "support",
+    "date": "2025-03-12",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "Village of Burlington",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "Village of Burr Ridge",
+    "position": "support",
+    "date": "2025-03-12",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "Village of Elburn",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "Village of Oak Brook",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "Village of Willowbrook",
+    "position": "support",
+    "date": "2025-03-05",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "Village of Winfield",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "Village of Woodridge",
+    "position": "support",
+    "date": "2025-03-19",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   },
+   {
+    "organization": "Westmont",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": "Village of Westmont",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=31&DocTypeID=HB&LegId=155689&SessionID=114&legdocid=195455&tabname=prop"
+   }
+  ],
+  "il-2025-hb-0035": [
    {
     "organization": "ACLU of IL",
     "position": "support",
@@ -38,13 +145,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=204095&tabname=prop"
    },
    {
-    "organization": "AHIP",
-    "position": "oppose",
-    "date": "2025-04-08",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=204095&tabname=opp"
-   },
-   {
     "organization": "AIDS Foundation Chicago",
     "position": "support",
     "date": "2025-04-08",
@@ -52,11 +152,25 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=204095&tabname=prop"
    },
    {
+    "organization": "AHIP",
+    "position": "oppose",
+    "date": "2025-04-08",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=204095&tabname=opp"
+   },
+   {
     "organization": "American College of Obstetricians and Gynecologists",
     "position": "support",
     "date": "2025-02-18",
     "lobbyist": "Law Offices of Phil Milsk",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
+   },
+   {
+    "organization": "ACLI",
+    "position": "oppose",
+    "date": "2025-04-08",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=204095&tabname=opp"
    },
    {
     "organization": "American Property Casualty Insurance Association",
@@ -87,11 +201,11 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
    },
    {
-    "organization": "IL Dept. of Insurance",
-    "position": "neutral",
-    "date": "2025-04-08",
-    "lobbyist": "IL Dept. of Insuranve",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=204095&tabname=nopos"
+    "organization": "On behalf of IFCC dba IFA",
+    "position": "support",
+    "date": "2025-02-18",
+    "lobbyist": "Illinois Freedom Civic Coalition dba Illinois Freedom Alliance",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
    },
    {
     "organization": "Illinois Chamber of Commerce",
@@ -99,6 +213,13 @@
     "date": "2025-04-08",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=204095&tabname=opp"
+   },
+   {
+    "organization": "IL Dept. of Insurance",
+    "position": "neutral",
+    "date": "2025-04-08",
+    "lobbyist": "IL Dept. of Insuranve",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=204095&tabname=nopos"
    },
    {
     "organization": "Illinois Health and Hospital Association",
@@ -150,13 +271,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
    },
    {
-    "organization": "LifePoint at Riverside Medical Center",
-    "position": "support",
-    "date": "2025-02-18",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
-   },
-   {
     "organization": "Loyola Medicine",
     "position": "support",
     "date": "2025-02-18",
@@ -192,35 +306,7 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
    },
    {
-    "organization": "On behalf of IFCC dba IFA",
-    "position": "support",
-    "date": "2025-02-18",
-    "lobbyist": "Illinois Freedom Civic Coalition dba Illinois Freedom Alliance",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
-   },
-   {
     "organization": "OSF HealthCare",
-    "position": "support",
-    "date": "2025-02-18",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
-   },
-   {
-    "organization": "R.M.C. Home Health Care",
-    "position": "support",
-    "date": "2025-02-18",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
-   },
-   {
-    "organization": "RIVERSIDE",
-    "position": "support",
-    "date": "2025-02-18",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
-   },
-   {
-    "organization": "Riverside Healthcare",
     "position": "support",
     "date": "2025-02-18",
     "lobbyist": null,
@@ -234,24 +320,10 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
    },
    {
-    "organization": "Riverside Miller Healthcare",
-    "position": "support",
-    "date": "2025-02-18",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
-   },
-   {
     "organization": "Rush University System for Health",
     "position": "support",
     "date": "2025-02-18",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
-   },
-   {
-    "organization": "Shriv",
-    "position": "support",
-    "date": "2025-03-11",
-    "lobbyist": "Nekritz Amdor Andersson Group",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
    },
    {
@@ -274,43 +346,6 @@
     "date": "2025-02-18",
     "lobbyist": "gyure & associates",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=35&DocTypeID=HB&LegId=155693&SessionID=114&legdocid=195459&tabname=prop"
-   }
-  ],
-  "il-2025-hb-0862": [
-   {
-    "organization": "Illinois Guardianship and Advocacy Commission",
-    "position": "support",
-    "date": "2026-05-29",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=862&DocTypeID=HB&LegId=156540&SessionID=114&legdocid=211347&tabname=prop"
-   },
-   {
-    "organization": "Mental health professionals",
-    "position": "oppose",
-    "date": "2026-04-15",
-    "lobbyist": "Counseling",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=862&DocTypeID=HB&LegId=156540&SessionID=114&legdocid=210261&tabname=opp"
-   },
-   {
-    "organization": "Mental Health Summit and MHAI",
-    "position": "oppose",
-    "date": "2026-05-29",
-    "lobbyist": "Mental Health America of Illinois",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=862&DocTypeID=HB&LegId=156540&SessionID=114&legdocid=196306&tabname=opp"
-   },
-   {
-    "organization": "MTL Society",
-    "position": "oppose",
-    "date": "2026-04-15",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=862&DocTypeID=HB&LegId=156540&SessionID=114&legdocid=210261&tabname=opp"
-   },
-   {
-    "organization": "Office of the Governor",
-    "position": "support",
-    "date": "2026-05-29",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=862&DocTypeID=HB&LegId=156540&SessionID=114&legdocid=211347&tabname=prop"
    }
   ],
   "il-2025-hb-1427": [
@@ -336,45 +371,10 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
    },
    {
-    "organization": "Armstrong Rentals, Coles County Landlord Association. IRPOA",
-    "position": "oppose",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
     "organization": "Boundless Homes",
     "position": "oppose",
     "date": "2025-03-12",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
-    "organization": "CCIA",
-    "position": "oppose",
-    "date": "2025-03-12",
-    "lobbyist": "Potter Properties",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
-    "organization": "ccia, Illinois Rental Property Owners Association, self",
-    "position": "oppose",
-    "date": "2025-03-12",
-    "lobbyist": "CCIA",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
-    "organization": "CCIA, IRPOA",
-    "position": "oppose",
-    "date": "2025-03-12",
-    "lobbyist": "HomeSaleNow",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
-    "organization": "CCIA, WCRT, IRPOA, CAREIA",
-    "position": "oppose",
-    "date": "2025-03-12",
-    "lobbyist": "CRS Management Inc",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
    },
    {
@@ -385,10 +385,10 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=prop"
    },
    {
-    "organization": "Chicago Creative Investor's Association",
+    "organization": "CCIA",
     "position": "oppose",
     "date": "2025-03-12",
-    "lobbyist": "Rental Building - 2600 Elim Ave., Zion, IL 60099",
+    "lobbyist": "Potter Properties; Rental Building - 2600 Elim Ave., Zion, IL 60099",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
    },
    {
@@ -441,13 +441,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=prop"
    },
    {
-    "organization": "Forest view resident association",
-    "position": "support",
-    "date": "2025-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=prop"
-   },
-   {
     "organization": "Forest View Residents Association",
     "position": "support",
     "date": "2025-03-19",
@@ -476,13 +469,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=prop"
    },
    {
-    "organization": "I.R.P.O.A.",
-    "position": "oppose",
-    "date": "2025-03-12",
-    "lobbyist": "MINROH ENTERPRISES LLC",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
     "organization": "Illinois Realtors",
     "position": "oppose",
     "date": "2026-03-19",
@@ -494,27 +480,6 @@
     "position": "oppose",
     "date": "2025-03-19",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
-    "organization": "IRPOA",
-    "position": "oppose",
-    "date": "2025-03-12",
-    "lobbyist": "Homesellers Solutions Inc",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
-    "organization": "IRPOA, CCIA, NREA",
-    "position": "oppose",
-    "date": "2025-03-12",
-    "lobbyist": "RSG group Inc",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
-    "organization": "IRPOA, DARA, HD Properties, Stanford Property Management, Inc",
-    "position": "oppose",
-    "date": "2025-03-12",
-    "lobbyist": "Stanford Property Management, Inc.",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
    },
    {
@@ -557,13 +522,6 @@
     "position": "oppose",
     "date": "2025-03-12",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
-    "organization": "Myself, and the members owners of Vats II LLC Rockford Apartment Association",
-    "position": "oppose",
-    "date": "2025-03-12",
-    "lobbyist": "Vats II LLC",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
    },
    {
@@ -612,7 +570,7 @@
     "organization": "Rockford Apartment Association",
     "position": "oppose",
     "date": "2025-03-12",
-    "lobbyist": "Buscemi Gutierrez Apartment INC",
+    "lobbyist": "Buscemi Gutierrez Apartment INC; Vats II LLC",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
    },
    {
@@ -623,39 +581,11 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
    },
    {
-    "organization": "Self, CCIA, IRPOA",
-    "position": "oppose",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
-    "organization": "Self, Coles County Landlord Assoc., IRPOA",
-    "position": "oppose",
-    "date": "2025-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
-    "organization": "Self, Metro East REIA, Illinois Rental Property Owners Associations, National REIA",
-    "position": "oppose",
-    "date": "2025-03-12",
-    "lobbyist": "Appel Rental Properties",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
     "organization": "Solid Solutions Real Estate and Investments Inc",
     "position": "oppose",
     "date": "2025-03-12",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=opp"
-   },
-   {
-    "organization": "Steve Patrick",
-    "position": "support",
-    "date": "2025-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1427&DocTypeID=HB&LegId=157426&SessionID=114&legdocid=197216&tabname=prop"
    },
    {
     "organization": "Supportive Housing Providers Association",
@@ -709,31 +639,10 @@
   ],
   "il-2025-hb-1806": [
    {
-    "organization": "ACLU",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
     "organization": "ACLU of IL",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=203014&tabname=prop"
-   },
-   {
-    "organization": "ACLU of Illinois",
     "position": "support",
     "date": "2025-05-14",
     "lobbyist": "American Civil Liberties Union of Illinois",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "Alan M Levin JD MA LCSW",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
@@ -755,6 +664,13 @@
     "position": "support",
     "date": "2025-05-14",
     "lobbyist": "Amy Chandler Therapy, PLLC",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
+   },
+   {
+    "organization": "Authentic Insight, Center for Emotional Health",
+    "position": "support",
+    "date": "2025-05-14",
+    "lobbyist": "Authentic Insight, Center for Emotional Healt, PLLC",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
@@ -802,29 +718,15 @@
    {
     "organization": "Community Behavioral Healthcare Association (CBHA)",
     "position": "support",
-    "date": "2025-03-12",
+    "date": "2025-05-14",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
-    "organization": "Community Mental Health Providers",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": "IARF",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "Community Mental Health and Substance Use Providers",
+    "organization": "Connections Health",
     "position": "support",
     "date": "2025-05-14",
-    "lobbyist": "Community Behavioral Healthcare Association",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "D47",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "District 47",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
@@ -850,20 +752,6 @@
    },
    {
     "organization": "E-Town Wellness",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "Elizabeth Ledlow, LCSW Willow Tree Counseling",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "Willow Tree Counseling, PLLC",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "Ella Zhu, LCSW",
     "position": "support",
     "date": "2025-05-14",
     "lobbyist": null,
@@ -898,6 +786,13 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
+    "organization": "Full Circle Counseling and Wellness",
+    "position": "support",
+    "date": "2025-05-14",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
+   },
+   {
     "organization": "GK Behavioral Health PLLC",
     "position": "support",
     "date": "2025-05-14",
@@ -912,10 +807,10 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
-    "organization": "Growing Further- Mindy Sherack",
+    "organization": "Growing Further",
     "position": "support",
     "date": "2025-05-14",
-    "lobbyist": "Growing Further",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
@@ -940,20 +835,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
-    "organization": "I am a staff at a provider agency and support they deserve more.",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "UCP Seguin",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "IASSW",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "University of Illinois",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
     "organization": "ICNA Relief",
     "position": "support",
     "date": "2025-05-14",
@@ -961,24 +842,10 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
-    "organization": "IL Association for Behavioral Health",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "ILAIMH",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "Chicago Psychoanalytic Institute",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
     "organization": "ilaimh.org",
     "position": "support",
     "date": "2025-05-14",
-    "lobbyist": "Early Intervention, Infant Early Childhood Mental Health",
+    "lobbyist": "Chicago Psychoanalytic Institute; Early Intervention, Infant Early Childhood Mental Health",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
@@ -986,6 +853,13 @@
     "position": "support",
     "date": "2025-05-14",
     "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
+   },
+   {
+    "organization": "Illinois Association of Rehabilitation Facilities",
+    "position": "support",
+    "date": "2025-03-12",
+    "lobbyist": "IARF",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
@@ -1045,20 +919,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
-    "organization": "Kay Holler, LCSW",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "Kristine Cain,LCPC; Full Circle Counseling and Wellness",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "Full Circle Counseling and Wellness",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
     "organization": "Lawrence Hall",
     "position": "support",
     "date": "2025-05-14",
@@ -1066,17 +926,10 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
-    "organization": "Licensed Profession Counselor",
-    "position": "oppose",
-    "date": "2025-05-14",
-    "lobbyist": "TouchstoneTherapy Center",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=opp"
-   },
-   {
-    "organization": "Love is Key Counseling PLLC; Self",
+    "organization": "Love is Key Counseling PLLC",
     "position": "support",
     "date": "2025-05-14",
-    "lobbyist": "Love is Key Counseling PLLC",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
@@ -1101,13 +954,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
-    "organization": "Mary Korbel Chiappetta MSW",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "Mary Korbel Chiappetta MSW LCSW ACSW",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
     "organization": "McGowan Family Counseling",
     "position": "support",
     "date": "2025-05-14",
@@ -1123,20 +969,6 @@
    },
    {
     "organization": "Mental Health America of Illinois",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "My own practice",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "J&C Psychotherapy",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "NAMI",
     "position": "support",
     "date": "2025-05-14",
     "lobbyist": null,
@@ -1160,7 +992,7 @@
     "organization": "NAMI Illinois",
     "position": "support",
     "date": "2025-05-14",
-    "lobbyist": "NAMI Sauk Area",
+    "lobbyist": "NAMI Illlinois; NAMI Sauk Area",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
@@ -1206,35 +1038,15 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
-    "organization": "NAMIMCH",
-    "position": "support",
+    "organization": "NAMI Will-Grundy",
+    "position": "neutral",
     "date": "2025-05-14",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=opp",
+    "comment": "Filed for and against, or with no position, in equal numbers."
    },
    {
     "organization": "NASW",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "Aurora University; Clear Perspective Therapy, Inc; Heidi Naumowicz LCSW PLLC; Liam Brown LCSW PLLC; Mercyhealth Hospice; SIU Medicine",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "NASW IL",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "Mythos Psychotherapy, PLLC; solo practitioner",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "National Association of Social Workers (NASW)",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "National Association of Social Workers - Illinois Chapter",
     "position": "support",
     "date": "2025-05-29",
     "lobbyist": null,
@@ -1252,20 +1064,6 @@
     "position": "support",
     "date": "2025-05-14",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "people whose lives are affected by mental illnesses",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "NAMI Illlinois",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "People with disabilities in Will and Grundy Counties",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "Disability Resource Center",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
@@ -1290,20 +1088,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
-    "organization": "representing my own professional opinion",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "VHA",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "RUSH University Medical Center",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
     "organization": "Ruth lipschutz Attunement Center",
     "position": "support",
     "date": "2025-05-14",
@@ -1311,38 +1095,10 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
-    "organization": "Self, Authentic Insight, Center for Emotional Health",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "Authentic Insight, Center for Emotional Healt, PLLC",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "Self and own private practice and for my employees",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "Lemon Tree Counseling Services, PLLC",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "self, students and teachers",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "South Berwyn School District 100",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
     "organization": "Spectrum Psychological Services",
     "position": "support",
     "date": "2025-05-14",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
-    "organization": "Steve Rosen, Connections Health",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "Connections Health",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
@@ -1381,13 +1137,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
    },
    {
-    "organization": "Village of Downers Grove",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1806&DocTypeID=HB&LegId=159219&SessionID=114&legdocid=199008&tabname=prop"
-   },
-   {
     "organization": "Well Grounded Therapy PLLC",
     "position": "support",
     "date": "2025-05-14",
@@ -1404,25 +1153,18 @@
   ],
   "il-2025-hb-1859": [
    {
-    "organization": "Illinois Community College Board",
-    "position": "neutral",
-    "date": "2025-03-05",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1859&DocTypeID=HB&LegId=159421&SessionID=114&legdocid=199210&tabname=nopos"
-   },
-   {
-    "organization": "members of the Cook County College Teachers Union",
+    "organization": "Cook County College Teachers Union",
     "position": "support",
     "date": "2025-05-14",
     "lobbyist": "Cook County College Teachers Union, IFT Local 1600",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1859&DocTypeID=HB&LegId=159421&SessionID=114&legdocid=199210&tabname=prop"
    },
    {
-    "organization": "Wgu",
-    "position": "support",
+    "organization": "Illinois Community College Board",
+    "position": "neutral",
     "date": "2025-03-05",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1859&DocTypeID=HB&LegId=159421&SessionID=114&legdocid=199210&tabname=prop"
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1859&DocTypeID=HB&LegId=159421&SessionID=114&legdocid=199210&tabname=nopos"
    }
   ],
   "il-2025-hb-1860": [
@@ -1434,17 +1176,17 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1860&DocTypeID=HB&LegId=159425&SessionID=114&legdocid=199214&tabname=opp"
    },
    {
-    "organization": "Filing on behalf of 4500 members of the League of Women Voters of Illinois",
-    "position": "support",
-    "date": "2026-03-24",
-    "lobbyist": "League of Women Voters of Illinois",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1860&DocTypeID=HB&LegId=159425&SessionID=114&legdocid=199214&tabname=prop"
+    "organization": "On behalf of IFCC dba IFA",
+    "position": "neutral",
+    "date": "2025-03-11",
+    "lobbyist": "Illinois Freedom Civic Coalition dba Illinois Freedom Alliance",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1860&DocTypeID=HB&LegId=159425&SessionID=114&legdocid=199214&tabname=nopos"
    },
    {
     "organization": "Illinois Broadcaster Association",
     "position": "oppose",
     "date": "2025-03-04",
-    "lobbyist": "Illinois Broadcasters Association",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1860&DocTypeID=HB&LegId=159425&SessionID=114&legdocid=199214&tabname=opp"
    },
    {
@@ -1455,25 +1197,11 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1860&DocTypeID=HB&LegId=159425&SessionID=114&legdocid=199214&tabname=prop"
    },
    {
-    "organization": "Laura Davis Party",
+    "organization": "League of Women Voters of Illinois",
     "position": "support",
-    "date": "2026-03-18",
+    "date": "2026-03-24",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1860&DocTypeID=HB&LegId=159425&SessionID=114&legdocid=199214&tabname=prop"
-   },
-   {
-    "organization": "Nina Corwin, MA, LCSW",
-    "position": "support",
-    "date": "2026-03-18",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1860&DocTypeID=HB&LegId=159425&SessionID=114&legdocid=199214&tabname=prop"
-   },
-   {
-    "organization": "On behalf of IFCC dba IFA",
-    "position": "neutral",
-    "date": "2025-03-11",
-    "lobbyist": "Illinois Freedom Civic Coalition dba Illinois Freedom Alliance",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1860&DocTypeID=HB&LegId=159425&SessionID=114&legdocid=199214&tabname=nopos"
    },
    {
     "organization": "SAFER FOUNDATION",
@@ -1499,14 +1227,7 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
    },
    {
-    "organization": "Brooks Middle School",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "Carbondale high school",
+    "organization": "Carmenta Education",
     "position": "support",
     "date": "2025-03-12",
     "lobbyist": null,
@@ -1514,48 +1235,6 @@
    },
    {
     "organization": "Community Consolidated School District 93",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "District 97",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "DuPage County",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "East Leyden High School",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "Educator, NEA",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": "Adlai E Stevenson High School",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "Effingham Unit 40",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "Gage Park High School",
     "position": "support",
     "date": "2025-03-12",
     "lobbyist": null,
@@ -1590,70 +1269,7 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
    },
    {
-    "organization": "Jose Jay Fulgencio, Ph.D.",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": "Learngenix",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
     "organization": "Kids First Chicago",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "Longfellow Elementary School D97",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "National Louis University",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "Oak Lawn Community High School",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "Oak Park District 97",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "Peoria Heights High School",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "Rochester CUSD 3A",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "Self, Carmenta Education",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": "Carmenta Education",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
-    "organization": "Springfield Dist. 186",
     "position": "support",
     "date": "2025-03-12",
     "lobbyist": null,
@@ -1667,27 +1283,11 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
    },
    {
-    "organization": "Teach Plus Illinois",
-    "position": "support",
-    "date": "2025-03-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   },
-   {
     "organization": "Weekdays at Mundays",
     "position": "support",
     "date": "2025-03-12",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2503&DocTypeID=HB&LegId=160306&SessionID=114&legdocid=200093&tabname=prop"
-   }
-  ],
-  "il-2025-hb-2949": [
-   {
-    "organization": "Community I/DD and BH Providers",
-    "position": "support",
-    "date": "2026-05-31",
-    "lobbyist": "IARF",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2949&DocTypeID=HB&LegId=161156&SessionID=114&legdocid=211419&tabname=prop"
    }
   ],
   "il-2025-hb-3021": [
@@ -1704,6 +1304,14 @@
     "date": "2025-04-08",
     "lobbyist": "Kasper & Nottage, P.C.",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3021&DocTypeID=HB&LegId=161298&SessionID=114&legdocid=204164&tabname=opp"
+   },
+   {
+    "organization": "Illinois Broadband & Cable Association",
+    "position": "neutral",
+    "date": "2025-04-08",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3021&DocTypeID=HB&LegId=161298&SessionID=114&legdocid=204164&tabname=nopos",
+    "comment": "Filed for and against, or with no position, in equal numbers."
    },
    {
     "organization": "Illinois Chamber of Commerce",
@@ -1762,6 +1370,43 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3021&DocTypeID=HB&LegId=161298&SessionID=114&legdocid=204164&tabname=opp"
    }
   ],
+  "il-2025-hb-3028": [
+   {
+    "organization": "ACLU of Illinois",
+    "position": "oppose",
+    "date": "2025-03-11",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3028&DocTypeID=HB&LegId=161305&SessionID=114&legdocid=201093&tabname=opp"
+   },
+   {
+    "organization": "Illinois Coalition Against Sexual Assault",
+    "position": "support",
+    "date": "2025-03-18",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3028&DocTypeID=HB&LegId=161305&SessionID=114&legdocid=201093&tabname=prop"
+   },
+   {
+    "organization": "Indivisible Chicago",
+    "position": "support",
+    "date": "2025-03-11",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3028&DocTypeID=HB&LegId=161305&SessionID=114&legdocid=201093&tabname=prop"
+   },
+   {
+    "organization": "She Votes Illinois",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3028&DocTypeID=HB&LegId=161305&SessionID=114&legdocid=201093&tabname=prop"
+   },
+   {
+    "organization": "TechNet",
+    "position": "neutral",
+    "date": "2025-03-18",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3028&DocTypeID=HB&LegId=161305&SessionID=114&legdocid=201093&tabname=nopos"
+   }
+  ],
   "il-2025-hb-3178": [
    {
     "organization": "Motion Picture Association, Inc.",
@@ -1796,6 +1441,13 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3506&DocTypeID=HB&LegId=162191&SessionID=114&legdocid=201979&tabname=prop"
    },
    {
+    "organization": "Apart Research",
+    "position": "support",
+    "date": "2025-03-20",
+    "lobbyist": "Ashgro Inc.",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3506&DocTypeID=HB&LegId=162191&SessionID=114&legdocid=201979&tabname=prop"
+   },
+   {
     "organization": "Berkeley Existential Risk Initiative",
     "position": "support",
     "date": "2025-03-20",
@@ -1827,7 +1479,7 @@
     "organization": "Encode",
     "position": "support",
     "date": "2025-03-20",
-    "lobbyist": "Encode AI Corporation",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3506&DocTypeID=HB&LegId=162191&SessionID=114&legdocid=201979&tabname=prop"
    },
    {
@@ -1896,13 +1548,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3529&DocTypeID=HB&LegId=162219&SessionID=114&legdocid=202007&tabname=opp"
    },
    {
-    "organization": "Quentin Reul, Ph.D.",
-    "position": "support",
-    "date": "2025-03-20",
-    "lobbyist": "expert.ai",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3529&DocTypeID=HB&LegId=162219&SessionID=114&legdocid=202007&tabname=prop"
-   },
-   {
     "organization": "TechNet",
     "position": "oppose",
     "date": "2025-03-20",
@@ -1945,7 +1590,7 @@
     "organization": "ACLU of Illinois",
     "position": "support",
     "date": "2025-03-20",
-    "lobbyist": "ACLU IL",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3646&DocTypeID=HB&LegId=162396&SessionID=114&legdocid=202184&tabname=prop"
    },
    {
@@ -1977,14 +1622,67 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3646&DocTypeID=HB&LegId=162396&SessionID=114&legdocid=202184&tabname=prop"
    }
   ],
-  "il-2025-hb-3851": [
+  "il-2025-hb-3689": [
    {
-    "organization": "ACLU-IL",
+    "organization": "Chicago Alliance Against Sexual Exploitation (CAASE)",
     "position": "support",
-    "date": "2025-04-08",
+    "date": "2025-03-19",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3851&DocTypeID=HB&LegId=162743&SessionID=114&legdocid=204034&tabname=prop"
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3689&DocTypeID=HB&LegId=162497&SessionID=114&legdocid=202282&tabname=prop"
    },
+   {
+    "organization": "Chicago Children's Advocacy Center",
+    "position": "support",
+    "date": "2025-04-09",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3689&DocTypeID=HB&LegId=162497&SessionID=114&legdocid=204253&tabname=prop"
+   },
+   {
+    "organization": "Illinois Coalition Against Sexual Assault",
+    "position": "support",
+    "date": "2025-04-09",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3689&DocTypeID=HB&LegId=162497&SessionID=114&legdocid=204253&tabname=prop"
+   },
+   {
+    "organization": "Illinois NOW",
+    "position": "support",
+    "date": "2025-04-09",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3689&DocTypeID=HB&LegId=162497&SessionID=114&legdocid=204253&tabname=prop"
+   },
+   {
+    "organization": "The Network Advocating Against Domestic Violence",
+    "position": "support",
+    "date": "2025-03-19",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3689&DocTypeID=HB&LegId=162497&SessionID=114&legdocid=202282&tabname=prop"
+   },
+   {
+    "organization": "RAINN",
+    "position": "support",
+    "date": "2025-03-19",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3689&DocTypeID=HB&LegId=162497&SessionID=114&legdocid=202282&tabname=prop"
+   },
+   {
+    "organization": "She Votes Illinois",
+    "position": "support",
+    "date": "2025-04-09",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3689&DocTypeID=HB&LegId=162497&SessionID=114&legdocid=204253&tabname=prop"
+   }
+  ],
+  "il-2025-hb-3838": [
+   {
+    "organization": "Chamber of Progress",
+    "position": "oppose",
+    "date": "2025-03-18",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3838&DocTypeID=HB&LegId=162729&SessionID=114&legdocid=202513&tabname=opp"
+   }
+  ],
+  "il-2025-hb-3851": [
    {
     "organization": "ACLU of Illinois",
     "position": "support",
@@ -2017,7 +1715,7 @@
     "organization": "Illinois NOW",
     "position": "support",
     "date": "2025-05-14",
-    "lobbyist": "Illinois National Organization for Women",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3851&DocTypeID=HB&LegId=162743&SessionID=114&legdocid=202527&tabname=prop"
    },
    {
@@ -2033,20 +1731,6 @@
     "date": "2025-04-08",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3851&DocTypeID=HB&LegId=162743&SessionID=114&legdocid=204034&tabname=prop"
-   },
-   {
-    "organization": "School Code - Cyberbullying Students and Teachers",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "Oakton College",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3851&DocTypeID=HB&LegId=162743&SessionID=114&legdocid=202527&tabname=prop"
-   },
-   {
-    "organization": "She Votes IL",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3851&DocTypeID=HB&LegId=162743&SessionID=114&legdocid=202527&tabname=prop"
    },
    {
     "organization": "She Votes Illinois",
@@ -2072,16 +1756,23 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211211&tabname=opp"
    },
    {
-    "organization": "Chicagoland Chamber of Commerce",
+    "organization": "Computer and Communications Industry Association",
     "position": "oppose",
-    "date": "2026-03-24",
+    "date": "2026-03-18",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=206068&tabname=opp"
    },
    {
-    "organization": "Computer and Communications Industry Association",
+    "organization": "Chamber of Progress",
     "position": "oppose",
     "date": "2026-03-18",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=206068&tabname=opp"
+   },
+   {
+    "organization": "Chicagoland Chamber of Commerce",
+    "position": "oppose",
+    "date": "2026-03-24",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=206068&tabname=opp"
    },
@@ -2093,20 +1784,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211211&tabname=opp"
    },
    {
-    "organization": "IL Dept. of Insurance",
-    "position": "oppose",
-    "date": "2026-05-22",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211211&tabname=opp"
-   },
-   {
-    "organization": "IL Life and Health Insurance Council",
-    "position": "neutral",
-    "date": "2026-05-22",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211211&tabname=nopos"
-   },
-   {
     "organization": "Illinois afl-cio",
     "position": "oppose",
     "date": "2026-05-22",
@@ -2114,11 +1791,11 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211211&tabname=opp"
    },
    {
-    "organization": "Illinois Bankers",
-    "position": "oppose",
-    "date": "2026-03-24",
-    "lobbyist": "Illinois Bankers Association",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=206068&tabname=opp"
+    "organization": "Office of the Illinois Attorney General",
+    "position": "support",
+    "date": "2026-05-21",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211152&tabname=prop"
    },
    {
     "organization": "Illinois Bankers Association",
@@ -2135,11 +1812,22 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=206068&tabname=opp"
    },
    {
+    "organization": "IL Dept. of Insurance",
+    "position": "oppose",
+    "date": "2026-05-22",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211211&tabname=opp"
+   },
+   {
     "organization": "Illinois Fuel & Retail Association",
     "position": "neutral",
     "date": "2026-05-22",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211211&tabname=nopos"
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211211&tabname=nopos",
+    "earlier": {
+     "position": "oppose",
+     "until": "2026-02-24"
+    }
    },
    {
     "organization": "Illinois Hotel & Lodging Association",
@@ -2150,10 +1838,14 @@
    },
    {
     "organization": "ILLINOIS LIFE & HEALTH INSURANCE COUNCIL",
-    "position": "oppose",
-    "date": "2026-05-21",
+    "position": "neutral",
+    "date": "2026-05-22",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211152&tabname=opp"
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211211&tabname=nopos",
+    "earlier": {
+     "position": "oppose",
+     "until": "2026-05-21"
+    }
    },
    {
     "organization": "Illinois Manufacturers' Association",
@@ -2174,7 +1866,11 @@
     "position": "neutral",
     "date": "2026-05-21",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211152&tabname=nopos"
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211152&tabname=nopos",
+    "earlier": {
+     "position": "oppose",
+     "until": "2026-03-24"
+    }
    },
    {
     "organization": "Local 881 UFCW",
@@ -2189,13 +1885,6 @@
     "date": "2026-02-24",
     "lobbyist": "J Alexander Hunt",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=206068&tabname=opp"
-   },
-   {
-    "organization": "Office of the Illinois Attorney General",
-    "position": "support",
-    "date": "2026-05-21",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=211152&tabname=prop"
    },
    {
     "organization": "RealPage, Inc",
@@ -2224,6 +1913,365 @@
     "date": "2026-02-24",
     "lobbyist": "J Alexander Hunt",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4248&DocTypeID=HB&LegId=164720&SessionID=114&legdocid=206068&tabname=opp"
+   }
+  ],
+  "il-2025-hb-4312": [
+   {
+    "organization": "A Safe Place",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Anew: Building Beyond Violence and Abuse",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Arab American Family Services",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Ascend Justice",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Center 4 Correctional Concerns",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "The Center for Prevention of Abuse",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Chicago Alliance Against Sexual Exploitation",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Chicago Bar Association",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": "Law Offices of Thomas M. Suffredin, Ltd.",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Chicago John Dineen Lodge7",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": "Chicago John Dineen Lodge #7",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Community Crisis Center",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Cook County State's Attorney's Office",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=209889&tabname=prop"
+   },
+   {
+    "organization": "Crisis Center for South Suburbia",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Crisis Center Foundation",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Dove, Inc",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=209889&tabname=prop"
+   },
+   {
+    "organization": "Echos Family Therapy",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Family Rescue",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Family Resources",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Freedom House",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "HOPE of East Central Illinois",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "HOPE of Ogle County",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Illinois Association of Chiefs of Police",
+    "position": "support",
+    "date": "2026-03-19",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Illinois Coalition Against Domestic Violence",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": "ICADV",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Illinois Coalition Against Sexual Assault",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=209889&tabname=prop"
+   },
+   {
+    "organization": "Illinois Coalition to Address IPV-Induced Brain Injury",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Illinois NOW",
+    "position": "support",
+    "date": "2026-03-19",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Illinois Sheriffs' Association",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Illinois State Bar Association",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=209889&tabname=prop"
+   },
+   {
+    "organization": "Jewish United Fund",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "KAN-WIN",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=209889&tabname=prop"
+   },
+   {
+    "organization": "Knit Nirvana",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Life Span",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Metropolitan Family Services",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": "Family Shelter Service or Metropolitan Family Services",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Mid Central community action",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "The Network Advocating Against Domestic Violence",
+    "position": "support",
+    "date": "2026-03-19",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Neurodivergent Galaxy",
+    "position": "support",
+    "date": "2026-03-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "The Protecting Lambs Co.",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Quanada",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": "Quincy Area Network Against Domestic Abuse",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Quanada in Pike County",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Quincy Area Network Against Domestic Abuse",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Regenesis",
+    "position": "support",
+    "date": "2026-03-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Remedies Renewing Lives",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Safe Harbor Family Crisis Center",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Safe Journeys",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Safe Passage",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": "Safe Passage Inc, DV Counseling",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Sarah's Inn",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": "Sarah's Inn Domestic Violence Program",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "She Votes Illinois",
+    "position": "support",
+    "date": "2026-03-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Step Solution of IL",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Turning Point Inc",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Violence Prevention Center of Southwestern IL",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "Western Illinois Regional Council",
+    "position": "support",
+    "date": "2026-03-25",
+    "lobbyist": "WIRC",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
+   },
+   {
+    "organization": "YWCA Evanston Northshore",
+    "position": "support",
+    "date": "2026-02-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4312&DocTypeID=HB&LegId=164824&SessionID=114&legdocid=206172&tabname=prop"
    }
   ],
   "il-2025-hb-4557": [
@@ -2279,94 +2327,10 @@
   ],
   "il-2025-hb-4674": [
    {
-    "organization": "Caterpillar",
-    "position": "neutral",
-    "date": "2026-02-25",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=nopos"
-   },
-   {
-    "organization": "Ddcc",
-    "position": "support",
-    "date": "2026-02-25",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "Family Friend of Kaitlyn Eller",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "Family and friends of Kaitlynn Eller",
-    "position": "support",
-    "date": "2026-02-25",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
     "organization": "Family and Friends of Kaitlynn Nichole Eller",
     "position": "support",
     "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "Family of Kaitlynn Eller",
-    "position": "support",
-    "date": "2026-02-25",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "Friend of Kaitlynn Nichole Eller",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "Friends of the Eller family",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "Friends and Family of Kaitlyn Eller",
-    "position": "support",
-    "date": "2026-02-25",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "Friends and family of Kaitlynn Eller",
-    "position": "support",
-    "date": "2026-03-19",
     "lobbyist": "Family and friends of Kaitlyn Eller",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "Friends and Family of Kaitlynn Nichole Eller",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "Friends and Family of Kaitlynn Nicole Eller",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "Friends and family of Katelyn Eller",
-    "position": "support",
-    "date": "2026-02-25",
-    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
    },
    {
@@ -2374,41 +2338,6 @@
     "position": "support",
     "date": "2026-03-25",
     "lobbyist": "Chicago Public Schools",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "kaitlynn ellers family.",
-    "position": "support",
-    "date": "2026-02-25",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "MOTHER of Kaitlynn Nichole Eller",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "Sangamon Valley Parent",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "Soundwater Technologies",
-    "position": "support",
-    "date": "2026-02-25",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
-   },
-   {
-    "organization": "University of Illinois",
-    "position": "support",
-    "date": "2026-02-25",
-    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4674&DocTypeID=HB&LegId=165641&SessionID=114&legdocid=206988&tabname=prop"
    },
    {
@@ -2449,6 +2378,13 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4705&DocTypeID=HB&LegId=165724&SessionID=114&legdocid=207071&tabname=prop"
    },
    {
+    "organization": "Computer and Communications Industry Association",
+    "position": "oppose",
+    "date": "2026-05-04",
+    "lobbyist": "Computer and Communiciations Industry Association",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4705&DocTypeID=HB&LegId=165724&SessionID=114&legdocid=207071&tabname=opp"
+   },
+   {
     "organization": "Center for Humane Technology",
     "position": "support",
     "date": "2026-05-04",
@@ -2468,13 +2404,6 @@
     "date": "2026-03-19",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4705&DocTypeID=HB&LegId=165724&SessionID=114&legdocid=207071&tabname=prop"
-   },
-   {
-    "organization": "Computer and Communications Industry Association",
-    "position": "oppose",
-    "date": "2026-05-04",
-    "lobbyist": "Computer and Communiciations Industry Association",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4705&DocTypeID=HB&LegId=165724&SessionID=114&legdocid=207071&tabname=opp"
    },
    {
     "organization": "DemystifyAI",
@@ -2584,6 +2513,57 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4711&DocTypeID=HB&LegId=165741&SessionID=114&legdocid=207088&tabname=opp"
    }
   ],
+  "il-2025-hb-4735": [
+   {
+    "organization": "AHIP",
+    "position": "oppose",
+    "date": "2026-03-24",
+    "lobbyist": "Lori Reimers Consulting",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4735&DocTypeID=HB&LegId=165852&SessionID=114&legdocid=207198&tabname=opp"
+   },
+   {
+    "organization": "BlueCross BlueShield of Illinois",
+    "position": "oppose",
+    "date": "2026-03-18",
+    "lobbyist": "Brady and Peck, LLC",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4735&DocTypeID=HB&LegId=165852&SessionID=114&legdocid=207198&tabname=opp"
+   },
+   {
+    "organization": "IAMHP",
+    "position": "oppose",
+    "date": "2026-03-24",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4735&DocTypeID=HB&LegId=165852&SessionID=114&legdocid=207198&tabname=opp"
+   },
+   {
+    "organization": "Illinois Chamber of Commerce",
+    "position": "oppose",
+    "date": "2026-03-24",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4735&DocTypeID=HB&LegId=165852&SessionID=114&legdocid=207198&tabname=opp"
+   },
+   {
+    "organization": "Illinois Manufacturers' Association",
+    "position": "oppose",
+    "date": "2026-03-18",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4735&DocTypeID=HB&LegId=165852&SessionID=114&legdocid=207198&tabname=opp"
+   },
+   {
+    "organization": "Illinois Rural Health Association",
+    "position": "support",
+    "date": "2026-03-18",
+    "lobbyist": "Margaret Vaughn Consulting",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4735&DocTypeID=HB&LegId=165852&SessionID=114&legdocid=207198&tabname=prop"
+   },
+   {
+    "organization": "INSEPARABLE",
+    "position": "support",
+    "date": "2026-03-24",
+    "lobbyist": "Government Solutions Group",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4735&DocTypeID=HB&LegId=165852&SessionID=114&legdocid=207198&tabname=prop"
+   }
+  ],
   "il-2025-hb-4804": [
    {
     "organization": "Disability Housing Justice",
@@ -2607,16 +2587,39 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4804&DocTypeID=HB&LegId=165988&SessionID=114&legdocid=207334&tabname=opp"
    }
   ],
+  "il-2025-hb-4843": [
+   {
+    "organization": "Illinois Municipal League",
+    "position": "oppose",
+    "date": "2026-04-15",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4843&DocTypeID=HB&LegId=166107&SessionID=114&legdocid=210252&tabname=opp"
+   },
+   {
+    "organization": "Illinois Road and Transportation Builders Association",
+    "position": "oppose",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4843&DocTypeID=HB&LegId=166107&SessionID=114&legdocid=207453&tabname=opp"
+   },
+   {
+    "organization": "Office of the Secretary of State",
+    "position": "support",
+    "date": "2026-04-15",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4843&DocTypeID=HB&LegId=166107&SessionID=114&legdocid=210252&tabname=prop"
+   }
+  ],
   "il-2025-hb-4945": [
    {
-    "organization": "IEA",
+    "organization": "Illinois Chamber of Commerce",
     "position": "support",
     "date": "2026-03-25",
-    "lobbyist": "Illinois Education Association",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4945&DocTypeID=HB&LegId=166296&SessionID=114&legdocid=207642&tabname=prop"
    },
    {
-    "organization": "Illinois Chamber of Commerce",
+    "organization": "IEA",
     "position": "support",
     "date": "2026-03-25",
     "lobbyist": null,
@@ -2632,21 +2635,7 @@
   ],
   "il-2025-hb-4980": [
    {
-    "organization": "5000 faculty and staff in the community colleges of Cook County.",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": "Cook County College Teachers Union - Local 1600",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
-   },
-   {
     "organization": "ACLU of Illinois",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
-   },
-   {
-    "organization": "AFSCME",
     "position": "support",
     "date": "2026-03-19",
     "lobbyist": null,
@@ -2657,13 +2646,6 @@
     "position": "support",
     "date": "2026-03-19",
     "lobbyist": "Illinois department of human services; Illinois State Museum",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
-   },
-   {
-    "organization": "AFSCME Council 31",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
    },
    {
@@ -2695,20 +2677,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
    },
    {
-    "organization": "Afsme",
-    "position": "oppose",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=opp"
-   },
-   {
-    "organization": "Asfcme",
-    "position": "neutral",
-    "date": "2026-03-19",
-    "lobbyist": "DHS Family community resource center",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=nopos"
-   },
-   {
     "organization": "Brotherhood of Locomotive Engineers and Trainmen",
     "position": "support",
     "date": "2026-03-19",
@@ -2716,7 +2684,7 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
    },
    {
-    "organization": "Central Management Services",
+    "organization": "CMS",
     "position": "oppose",
     "date": "2026-03-19",
     "lobbyist": null,
@@ -2730,45 +2698,10 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=opp"
    },
    {
-    "organization": "CMS",
-    "position": "oppose",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=209693&tabname=opp"
-   },
-   {
     "organization": "Cook County College Teachers Union",
     "position": "support",
     "date": "2026-03-19",
-    "lobbyist": "Cook County College Teachers Union, IFT Local 1600",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
-   },
-   {
-    "organization": "Council 31 Ascfme 488",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": "Afscme",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
-   },
-   {
-    "organization": "DCFS",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
-   },
-   {
-    "organization": "DHS",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
-   },
-   {
-    "organization": "DHS, Bureau of Collections",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
+    "lobbyist": "Cook County College Teachers Union - Local 1600; Cook County College Teachers Union, IFT Local 1600",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
    },
    {
@@ -2779,42 +2712,7 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
    },
    {
-    "organization": "Elgin community college",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
-   },
-   {
-    "organization": "Harold Washington College",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
-   },
-   {
-    "organization": "Health and Family Servives",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
-   },
-   {
     "organization": "Heartland Faculty Association - IFT 6038",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
-   },
-   {
-    "organization": "IDVA",
-    "position": "support",
-    "date": "2026-03-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
-   },
-   {
-    "organization": "IL Dept. Human Services",
     "position": "support",
     "date": "2026-03-19",
     "lobbyist": null,
@@ -2852,7 +2750,7 @@
     "organization": "Illinois Education Association",
     "position": "support",
     "date": "2026-03-19",
-    "lobbyist": "IEA",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
    },
    {
@@ -2870,10 +2768,17 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
    },
    {
+    "organization": "Illinois Municipal League",
+    "position": "oppose",
+    "date": "2026-03-19",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=opp"
+   },
+   {
     "organization": "Illinois NOW",
     "position": "support",
     "date": "2026-03-19",
-    "lobbyist": "Illinois National Organization for Women",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
    },
    {
@@ -2919,18 +2824,18 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=prop"
    },
    {
+    "organization": "NFIB",
+    "position": "oppose",
+    "date": "2026-03-19",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=opp"
+   },
+   {
     "organization": "National Nurses Organizing Committee-Illinois/National Nurses United",
     "position": "neutral",
     "date": "2026-03-19",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=nopos"
-   },
-   {
-    "organization": "NFIB",
-    "position": "oppose",
-    "date": "2026-03-19",
-    "lobbyist": "National Federation of Independent Business",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4980&DocTypeID=HB&LegId=166376&SessionID=114&legdocid=207722&tabname=opp"
    },
    {
     "organization": "Northwest Municipal Conference",
@@ -3021,35 +2926,14 @@
     "date": "2026-03-24",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4988&DocTypeID=HB&LegId=166401&SessionID=114&legdocid=207747&tabname=prop"
-   },
-   {
-    "organization": "Dongola Public Library District",
-    "position": "support",
-    "date": "2026-03-24",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4988&DocTypeID=HB&LegId=166401&SessionID=114&legdocid=207747&tabname=prop"
    }
   ],
   "il-2025-hb-4990": [
    {
-    "organization": "AAFS",
-    "position": "support",
-    "date": "2026-12-01",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=211226&tabname=prop"
-   },
-   {
-    "organization": "American Association of Univeristy Women",
-    "position": "support",
-    "date": "2026-05-06",
-    "lobbyist": "J&J Legislative",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=207750&tabname=prop"
-   },
-   {
     "organization": "American Association of University Women",
     "position": "support",
     "date": "2026-05-06",
-    "lobbyist": "J & J Legislative, LLC",
+    "lobbyist": "J & J Legislative, LLC; J&J Legislative",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=207750&tabname=prop"
    },
    {
@@ -3116,13 +3000,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=210793&tabname=prop"
    },
    {
-    "organization": "Domestic Violence",
-    "position": "support",
-    "date": "2026-03-25",
-    "lobbyist": "Sarah's Inn",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=207750&tabname=prop"
-   },
-   {
     "organization": "Family Rescue",
     "position": "support",
     "date": "2026-03-25",
@@ -3133,7 +3010,7 @@
     "organization": "Federation of Independent Illinois Colleges and Universities",
     "position": "oppose",
     "date": "2026-05-27",
-    "lobbyist": null,
+    "lobbyist": "Federation of Independent Colleges",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=211226&tabname=opp"
    },
    {
@@ -3158,14 +3035,7 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=211226&tabname=prop"
    },
    {
-    "organization": "IL Coalition Against Domestic Violence",
-    "position": "support",
-    "date": "2026-12-01",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=210793&tabname=prop"
-   },
-   {
-    "organization": "Illinois Attorney General",
+    "organization": "Office of the Illinois Attorney General",
     "position": "support",
     "date": "2026-12-01",
     "lobbyist": null,
@@ -3176,7 +3046,7 @@
     "position": "support",
     "date": "2026-12-01",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=211226&tabname=prop"
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=210793&tabname=prop"
    },
    {
     "organization": "Illinois Coalition Against Sexual Assault",
@@ -3196,15 +3066,8 @@
     "organization": "Illinois NOW",
     "position": "support",
     "date": "2026-12-01",
-    "lobbyist": "Illinois National Organization for Women",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=211226&tabname=prop"
-   },
-   {
-    "organization": "Illinois Private Colleges",
-    "position": "oppose",
-    "date": "2026-05-06",
-    "lobbyist": "Federation of Independent Illinois Colleges and Universities",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=207750&tabname=opp"
    },
    {
     "organization": "Illinois State Bar Association",
@@ -3249,20 +3112,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=211226&tabname=opp"
    },
    {
-    "organization": "Office of the Illinois Attorney General",
-    "position": "support",
-    "date": "2026-05-27",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=211226&tabname=prop"
-   },
-   {
-    "organization": "Private Colleges in Illinois",
-    "position": "oppose",
-    "date": "2026-05-27",
-    "lobbyist": "Federation of Independent Colleges",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=211226&tabname=opp"
-   },
-   {
     "organization": "Quanada",
     "position": "support",
     "date": "2026-12-01",
@@ -3284,18 +3133,11 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=210793&tabname=prop"
    },
    {
-    "organization": "SIU System",
+    "organization": "Southern Illinois University",
     "position": "oppose",
     "date": "2026-05-27",
     "lobbyist": "Southern Illinois University System",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=211226&tabname=opp"
-   },
-   {
-    "organization": "Southern Illinois University",
-    "position": "oppose",
-    "date": "2026-05-06",
-    "lobbyist": "Southern Illinois University System",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=207750&tabname=opp"
    },
    {
     "organization": "Survivor Resource Center",
@@ -3317,13 +3159,6 @@
     "date": "2026-05-27",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=211226&tabname=opp"
-   },
-   {
-    "organization": "Village of Peotone",
-    "position": "neutral",
-    "date": "2026-05-27",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4990&DocTypeID=HB&LegId=166404&SessionID=114&legdocid=211226&tabname=nopos"
    },
    {
     "organization": "Women Employed",
@@ -3375,7 +3210,7 @@
     "organization": "ACLU of Illinois",
     "position": "oppose",
     "date": "2026-05-04",
-    "lobbyist": "ACLU IL; ACLU of IL",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5044&DocTypeID=HB&LegId=166528&SessionID=114&legdocid=207874&tabname=opp"
    },
    {
@@ -3393,17 +3228,17 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5044&DocTypeID=HB&LegId=166528&SessionID=114&legdocid=207874&tabname=opp"
    },
    {
-    "organization": "Chamber of Progress",
-    "position": "oppose",
-    "date": "2026-05-04",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5044&DocTypeID=HB&LegId=166528&SessionID=114&legdocid=207874&tabname=opp"
-   },
-   {
     "organization": "Computer and Communications Industry Association",
     "position": "oppose",
     "date": "2026-05-04",
     "lobbyist": "Computer and Communiciations Industry Association",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5044&DocTypeID=HB&LegId=166528&SessionID=114&legdocid=207874&tabname=opp"
+   },
+   {
+    "organization": "Chamber of Progress",
+    "position": "oppose",
+    "date": "2026-05-04",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5044&DocTypeID=HB&LegId=166528&SessionID=114&legdocid=207874&tabname=opp"
    },
    {
@@ -3470,13 +3305,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5044&DocTypeID=HB&LegId=166528&SessionID=114&legdocid=207874&tabname=opp"
    },
    {
-    "organization": "Software & Information Industry Association",
-    "position": "oppose",
-    "date": "2026-03-25",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5044&DocTypeID=HB&LegId=166528&SessionID=114&legdocid=207874&tabname=opp"
-   },
-   {
     "organization": "TechNet",
     "position": "oppose",
     "date": "2026-05-04",
@@ -3491,107 +3319,21 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5044&DocTypeID=HB&LegId=166528&SessionID=114&legdocid=207874&tabname=prop"
    }
   ],
-  "il-2025-hb-5284": [
-   {
-    "organization": "071001533",
-    "position": "support",
-    "date": "2026-05-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=208352&tabname=prop"
-   },
-   {
-    "organization": "10 Minutes A Day",
-    "position": "support",
-    "date": "2026-05-19",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=208352&tabname=prop"
-   },
-   {
-    "organization": "3418",
-    "position": "support",
-    "date": "2026-05-05",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=208352&tabname=prop"
-   },
-   {
-    "organization": "60618-7232",
-    "position": "support",
-    "date": "2026-05-27",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=211151&tabname=prop"
-   },
-   {
-    "organization": "Absolute Care",
-    "position": "support",
-    "date": "2026-05-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=208352&tabname=prop"
-   },
-   {
-    "organization": "American Association of Univeristy Women",
-    "position": "support",
-    "date": "2026-05-05",
-    "lobbyist": "J&J Legislative",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=208352&tabname=prop"
-   },
-   {
-    "organization": "American Association of University Women",
-    "position": "support",
-    "date": "2026-05-05",
-    "lobbyist": "J & J Legislative, LLC",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=208352&tabname=prop"
-   },
-   {
-    "organization": "American College of Obstetricians and Gynecologists",
-    "position": "support",
-    "date": "2026-05-27",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=211151&tabname=prop"
-   },
-   {
-    "organization": "Illinois Academy of Family Physicians",
-    "position": "support",
-    "date": "2026-05-27",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=211151&tabname=prop"
-   },
-   {
-    "organization": "Illinois NOW",
-    "position": "support",
-    "date": "2026-05-27",
-    "lobbyist": "Illinois National Organization for Women",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=211151&tabname=prop"
-   },
-   {
-    "organization": "Illinois State Medical Society",
-    "position": "support",
-    "date": "2026-05-12",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=208352&tabname=prop"
-   },
-   {
-    "organization": "NFIB",
-    "position": "oppose",
-    "date": "2026-05-05",
-    "lobbyist": "National Federation of Independent Business",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=208352&tabname=opp"
-   },
-   {
-    "organization": "The People's Lobby",
-    "position": "support",
-    "date": "2026-05-12",
-    "lobbyist": "60647; Disability Housing Justice",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=208352&tabname=prop"
-   },
-   {
-    "organization": "She Votes Illinois",
-    "position": "support",
-    "date": "2026-05-27",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5284&DocTypeID=HB&LegId=167006&SessionID=114&legdocid=211151&tabname=prop"
-   }
-  ],
   "il-2025-hb-5323": [
+   {
+    "organization": "Computer and Communications Industry Association",
+    "position": "oppose",
+    "date": "2026-03-18",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5323&DocTypeID=HB&LegId=167085&SessionID=114&legdocid=208431&tabname=opp"
+   },
+   {
+    "organization": "Chamber of Progress",
+    "position": "oppose",
+    "date": "2026-03-18",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5323&DocTypeID=HB&LegId=167085&SessionID=114&legdocid=208431&tabname=opp"
+   },
    {
     "organization": "Chicagoland Apartment Association",
     "position": "oppose",
@@ -3601,13 +3343,6 @@
    },
    {
     "organization": "Chicagoland Chamber of Commerce",
-    "position": "oppose",
-    "date": "2026-03-18",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5323&DocTypeID=HB&LegId=167085&SessionID=114&legdocid=208431&tabname=opp"
-   },
-   {
-    "organization": "Computer and Communications Industry Association",
     "position": "oppose",
     "date": "2026-03-18",
     "lobbyist": null,
@@ -3672,27 +3407,6 @@
   ],
   "il-2025-hb-5521": [
    {
-    "organization": "60614",
-    "position": "oppose",
-    "date": "2026-03-26",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5521&DocTypeID=HB&LegId=167496&SessionID=114&legdocid=208842&tabname=opp"
-   },
-   {
-    "organization": "60618-1604",
-    "position": "oppose",
-    "date": "2026-03-25",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5521&DocTypeID=HB&LegId=167496&SessionID=114&legdocid=208842&tabname=opp"
-   },
-   {
-    "organization": "60643-2517",
-    "position": "oppose",
-    "date": "2026-03-25",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5521&DocTypeID=HB&LegId=167496&SessionID=114&legdocid=208842&tabname=opp"
-   },
-   {
     "organization": "Illinois Association of Chiefs of Police",
     "position": "oppose",
     "date": "2026-03-25",
@@ -3714,6 +3428,13 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5521&DocTypeID=HB&LegId=167496&SessionID=114&legdocid=208842&tabname=opp"
    },
    {
+    "organization": "IML",
+    "position": "oppose",
+    "date": "2026-03-25",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5521&DocTypeID=HB&LegId=167496&SessionID=114&legdocid=208842&tabname=opp"
+   },
+   {
     "organization": "Illinois Sheriffs' Association",
     "position": "oppose",
     "date": "2026-03-25",
@@ -3721,31 +3442,10 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5521&DocTypeID=HB&LegId=167496&SessionID=114&legdocid=208842&tabname=opp"
    },
    {
-    "organization": "IML",
-    "position": "oppose",
-    "date": "2026-03-25",
-    "lobbyist": "Illinois Municipal League",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5521&DocTypeID=HB&LegId=167496&SessionID=114&legdocid=208842&tabname=opp"
-   },
-   {
     "organization": "ISACo",
     "position": "oppose",
     "date": "2026-03-26",
     "lobbyist": "IL State Association of Counties",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5521&DocTypeID=HB&LegId=167496&SessionID=114&legdocid=208842&tabname=opp"
-   },
-   {
-    "organization": "Mr",
-    "position": "oppose",
-    "date": "2026-03-25",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5521&DocTypeID=HB&LegId=167496&SessionID=114&legdocid=208842&tabname=opp"
-   },
-   {
-    "organization": "Mr & Mrs Chris Wells",
-    "position": "oppose",
-    "date": "2026-03-25",
-    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5521&DocTypeID=HB&LegId=167496&SessionID=114&legdocid=208842&tabname=opp"
    },
    {
@@ -3786,17 +3486,10 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5756&DocTypeID=HB&LegId=168356&SessionID=114&legdocid=210679&tabname=opp"
    },
    {
-    "organization": "Economic Security IL Action",
-    "position": "oppose",
-    "date": "2026-05-04",
-    "lobbyist": "Economic Security Action",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5756&DocTypeID=HB&LegId=168356&SessionID=114&legdocid=210679&tabname=opp"
-   },
-   {
     "organization": "Economic Security Illinois Action",
     "position": "oppose",
     "date": "2026-05-04",
-    "lobbyist": "Economic Security Project Action",
+    "lobbyist": "Economic Security Action; Economic Security Project Action",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=5756&DocTypeID=HB&LegId=168356&SessionID=114&legdocid=210679&tabname=opp"
    },
    {
@@ -3858,23 +3551,9 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=50&DocTypeID=HJR&LegId=165093&SessionID=114&legdocid=206441&tabname=prop"
    },
    {
-    "organization": "Teach Plus",
-    "position": "support",
-    "date": "2026-03-18",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=50&DocTypeID=HJR&LegId=165093&SessionID=114&legdocid=206441&tabname=prop"
-   },
-   {
     "organization": "Teach Plus Illinois",
     "position": "support",
     "date": "2026-04-07",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=50&DocTypeID=HJR&LegId=165093&SessionID=114&legdocid=206441&tabname=prop"
-   },
-   {
-    "organization": "TeachPlus",
-    "position": "support",
-    "date": "2026-02-24",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=50&DocTypeID=HJR&LegId=165093&SessionID=114&legdocid=206441&tabname=prop"
    }
@@ -3884,8 +3563,15 @@
     "organization": "ACLU of Illinois",
     "position": "oppose",
     "date": "2025-03-26",
-    "lobbyist": "ACLU of IL",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=150&DocTypeID=SB&LegId=157367&SessionID=114&legdocid=197157&tabname=opp"
+   },
+   {
+    "organization": "Public Citizen",
+    "position": "support",
+    "date": "2025-03-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=150&DocTypeID=SB&LegId=157367&SessionID=114&legdocid=197157&tabname=prop"
    },
    {
     "organization": "TechNet",
@@ -3911,6 +3597,13 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=315&DocTypeID=SB&LegId=157797&SessionID=114&legdocid=197587&tabname=prop"
    },
    {
+    "organization": "Computer and Communications Industry Association",
+    "position": "oppose",
+    "date": "2026-05-27",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=315&DocTypeID=SB&LegId=157797&SessionID=114&legdocid=197587&tabname=opp"
+   },
+   {
     "organization": "Center for Humane Technology",
     "position": "support",
     "date": "2026-05-26",
@@ -3930,13 +3623,6 @@
     "date": "2026-05-13",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=315&DocTypeID=SB&LegId=157797&SessionID=114&legdocid=210927&tabname=opp"
-   },
-   {
-    "organization": "Computer and Communications Industry Association",
-    "position": "oppose",
-    "date": "2026-05-27",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=315&DocTypeID=SB&LegId=157797&SessionID=114&legdocid=197587&tabname=opp"
    },
    {
     "organization": "Consumer Technology Association",
@@ -3972,6 +3658,13 @@
     "date": "2026-05-26",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=315&DocTypeID=SB&LegId=157797&SessionID=114&legdocid=197587&tabname=prop"
+   },
+   {
+    "organization": "Office of the Illinois Attorney General",
+    "position": "support",
+    "date": "2026-05-13",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=315&DocTypeID=SB&LegId=157797&SessionID=114&legdocid=210927&tabname=prop"
    },
    {
     "organization": "Illinois Chamber of Commerce",
@@ -4030,13 +3723,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=315&DocTypeID=SB&LegId=157797&SessionID=114&legdocid=197587&tabname=prop"
    },
    {
-    "organization": "Office of the Illinois Attorney General",
-    "position": "support",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=315&DocTypeID=SB&LegId=157797&SessionID=114&legdocid=210927&tabname=prop"
-   },
-   {
     "organization": "OpenAI",
     "position": "support",
     "date": "2026-05-13",
@@ -4088,18 +3774,18 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=316&DocTypeID=SB&LegId=157798&SessionID=114&legdocid=210933&tabname=opp"
    },
    {
-    "organization": "Chicagoland Chamber of Commerce",
-    "position": "oppose",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=316&DocTypeID=SB&LegId=157798&SessionID=114&legdocid=210933&tabname=opp"
-   },
-   {
     "organization": "Computer and Communications Industry Association",
     "position": "oppose",
     "date": "2026-05-27",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=316&DocTypeID=SB&LegId=157798&SessionID=114&legdocid=197588&tabname=opp"
+   },
+   {
+    "organization": "Chicagoland Chamber of Commerce",
+    "position": "oppose",
+    "date": "2026-05-13",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=316&DocTypeID=SB&LegId=157798&SessionID=114&legdocid=210933&tabname=opp"
    },
    {
     "organization": "Illinois Chamber of Commerce",
@@ -4153,13 +3839,6 @@
   ],
   "il-2025-sb-0317": [
    {
-    "organization": "Chicagoland Chamber of Commerce",
-    "position": "oppose",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=317&DocTypeID=SB&LegId=157799&SessionID=114&legdocid=210930&tabname=opp"
-   },
-   {
     "organization": "Computer and Communications Industry Association",
     "position": "oppose",
     "date": "2026-05-27",
@@ -4167,17 +3846,17 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=317&DocTypeID=SB&LegId=157799&SessionID=114&legdocid=197589&tabname=opp"
    },
    {
-    "organization": "IBCA",
+    "organization": "Chicagoland Chamber of Commerce",
     "position": "oppose",
     "date": "2026-05-13",
-    "lobbyist": "Sorling Northrup Attorneys",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=317&DocTypeID=SB&LegId=157799&SessionID=114&legdocid=210930&tabname=opp"
    },
    {
     "organization": "Illinois Broadband & Cable Association",
     "position": "oppose",
     "date": "2026-05-13",
-    "lobbyist": "Sorling Northrup",
+    "lobbyist": "Sorling Northrup; Sorling Northrup Attorneys",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=317&DocTypeID=SB&LegId=157799&SessionID=114&legdocid=210930&tabname=opp"
    },
    {
@@ -4223,6 +3902,13 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=317&DocTypeID=SB&LegId=157799&SessionID=114&legdocid=197589&tabname=opp"
    },
    {
+    "organization": "TechNet",
+    "position": "oppose",
+    "date": "2026-05-27",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=317&DocTypeID=SB&LegId=157799&SessionID=114&legdocid=197589&tabname=opp"
+   },
+   {
     "organization": "Transparency Coalition",
     "position": "support",
     "date": "2026-05-26",
@@ -4232,70 +3918,14 @@
   ],
   "il-2025-sb-0415": [
    {
-    "organization": "60618",
-    "position": "oppose",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=opp"
-   },
-   {
-    "organization": "61821-4513",
-    "position": "oppose",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=opp"
-   },
-   {
     "organization": "ACLU of Illinois",
     "position": "oppose",
     "date": "2026-05-20",
-    "lobbyist": "ACLU IL",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=211136&tabname=opp"
    },
    {
-    "organization": "Barrington USD 220",
-    "position": "oppose",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=opp"
-   },
-   {
-    "organization": "Belleville West High School",
-    "position": "oppose",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=opp"
-   },
-   {
-    "organization": "Chicago Public School Parent",
-    "position": "oppose",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=opp"
-   },
-   {
     "organization": "Cofi power pac",
-    "position": "oppose",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=opp"
-   },
-   {
-    "organization": "CPS, Hancock College Prep",
-    "position": "oppose",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=opp"
-   },
-   {
-    "organization": "D 200 Woodstock School District",
-    "position": "support",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=prop"
-   },
-   {
-    "organization": "D97",
     "position": "oppose",
     "date": "2026-05-13",
     "lobbyist": null,
@@ -4333,13 +3963,6 @@
     "organization": "Illinois NOW",
     "position": "oppose",
     "date": "2026-05-13",
-    "lobbyist": "Illinois National Organization for Women",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=opp"
-   },
-   {
-    "organization": "Individual CLT supporter",
-    "position": "oppose",
-    "date": "2026-05-13",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=opp"
    },
@@ -4372,13 +3995,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=opp"
    },
    {
-    "organization": "Please sponsor SB 3735 instead. Biometric data is the most unique kind of data because it is in Once breached it is irreplaceable and who knows what kind of things will ensue with AI.",
-    "position": "oppose",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=opp"
-   },
-   {
     "organization": "Screen Sense Evanston",
     "position": "oppose",
     "date": "2026-05-13",
@@ -4398,13 +4014,6 @@
     "date": "2026-05-26",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=197850&tabname=opp"
-   },
-   {
-    "organization": "Sprout Social",
-    "position": "oppose",
-    "date": "2026-05-13",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=415&DocTypeID=SB&LegId=158060&SessionID=114&legdocid=210929&tabname=opp"
    }
   ],
   "il-2025-sb-0416": [
@@ -4449,7 +4058,7 @@
     "organization": "ACLU of Illinois",
     "position": "support",
     "date": "2025-03-26",
-    "lobbyist": "ACLU of IL",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1239&DocTypeID=SB&LegId=159057&SessionID=114&legdocid=198847&tabname=prop"
    },
    {
@@ -4472,7 +4081,7 @@
     "organization": "ACLU of Illinois",
     "position": "oppose",
     "date": "2025-03-26",
-    "lobbyist": "ACLU IL",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1425&DocTypeID=SB&LegId=159546&SessionID=114&legdocid=199334&tabname=opp"
    },
    {
@@ -4520,16 +4129,9 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1507&DocTypeID=SB&LegId=160135&SessionID=114&legdocid=199923&tabname=prop"
    },
    {
-    "organization": "Metropolitan Panning Council",
-    "position": "support",
-    "date": "2025-04-23",
-    "lobbyist": "Nekritz Amdor Andersson Group",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1507&DocTypeID=SB&LegId=160135&SessionID=114&legdocid=199923&tabname=prop"
-   },
-   {
     "organization": "Metropolitan Planning Council",
     "position": "support",
-    "date": "2025-04-03",
+    "date": "2025-04-23",
     "lobbyist": "Nekritz Amdor Andersson Group",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1507&DocTypeID=SB&LegId=160135&SessionID=114&legdocid=199923&tabname=prop"
    },
@@ -4541,75 +4143,28 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1507&DocTypeID=SB&LegId=160135&SessionID=114&legdocid=199923&tabname=prop"
    }
   ],
-  "il-2025-sb-1920": [
+  "il-2025-sb-1677": [
    {
-    "organization": "Angela Botz of IMPACT Center for Independent Living in Alton, IL - representing people with disabilities in our 6 counties we serve",
+    "organization": "IEA",
+    "position": "support",
+    "date": "2025-03-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1677&DocTypeID=SB&LegId=160585&SessionID=114&legdocid=200372&tabname=prop"
+   },
+   {
+    "organization": "Illinois Principals Association",
     "position": "oppose",
-    "date": "2025-04-30",
-    "lobbyist": "IMPACT CIL",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=opp"
-   },
-   {
-    "organization": "Beach Park District 3",
-    "position": "support",
-    "date": "2025-05-21",
+    "date": "2025-03-26",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=prop"
-   },
-   {
-    "organization": "Bite-Sized Beginnings PLLC",
-    "position": "support",
-    "date": "2025-03-18",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=prop"
-   },
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1677&DocTypeID=SB&LegId=160585&SessionID=114&legdocid=200372&tabname=opp"
+   }
+  ],
+  "il-2025-sb-1920": [
    {
     "organization": "Carmenta Education",
     "position": "support",
     "date": "2025-05-21",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=prop"
-   },
-   {
-    "organization": "The Chicago High School for the Arts",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=prop"
-   },
-   {
-    "organization": "Deaf and Hard of Hearing Students-Children",
-    "position": "oppose",
-    "date": "2025-04-30",
-    "lobbyist": "Illinois-Iowa Center for Independent Living",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=opp"
-   },
-   {
-    "organization": "Deaf and spouse of deaf",
-    "position": "oppose",
-    "date": "2025-04-30",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=opp"
-   },
-   {
-    "organization": "Deaf tax payer",
-    "position": "oppose",
-    "date": "2025-04-30",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=opp"
-   },
-   {
-    "organization": "Educator, Professional Development Organization",
-    "position": "support",
-    "date": "2025-05-21",
-    "lobbyist": "LEAP Innovations",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=prop"
-   },
-   {
-    "organization": "Educator and Teacher",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": "The Chicago High School for the Arts",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=prop"
    },
    {
@@ -4620,13 +4175,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=prop"
    },
    {
-    "organization": "IEA",
-    "position": "support",
-    "date": "2025-04-23",
-    "lobbyist": "Illinois Education Association",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=prop"
-   },
-   {
     "organization": "ILASCD",
     "position": "support",
     "date": "2025-05-21",
@@ -4634,32 +4182,11 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204837&tabname=prop"
    },
    {
-    "organization": "Illinois Assistive Technology Program (IATP)",
-    "position": "support",
-    "date": "2025-04-30",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=prop"
-   },
-   {
     "organization": "Illinois Association of School Social Workers",
     "position": "support",
     "date": "2025-05-21",
     "lobbyist": "Law Offices of Phil Milsk",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=prop"
-   },
-   {
-    "organization": "Illinois Education Association",
-    "position": "support",
-    "date": "2025-03-18",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=prop"
-   },
-   {
-    "organization": "Illinois Network of Centers for Independent Living",
-    "position": "oppose",
-    "date": "2025-04-30",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=opp"
    },
    {
     "organization": "Illinois State Board of Education",
@@ -4671,16 +4198,9 @@
    {
     "organization": "IMPACT CIL",
     "position": "oppose",
-    "date": "2025-04-30",
+    "date": "2025-05-21",
     "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=opp"
-   },
-   {
-    "organization": "individuals with disabilities",
-    "position": "oppose",
-    "date": "2025-04-30",
-    "lobbyist": "IMPACT CIL; Progress Center for Independent Living",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=opp"
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=opp"
    },
    {
     "organization": "LEAP Innovations",
@@ -4690,51 +4210,9 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=prop"
    },
    {
-    "organization": "National Association of Social Workers - Illinois Chapter",
-    "position": "support",
-    "date": "2025-04-23",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=prop"
-   },
-   {
-    "organization": "National Louis University",
-    "position": "support",
-    "date": "2025-05-14",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=prop"
-   },
-   {
     "organization": "OpenAI",
     "position": "support",
     "date": "2025-05-14",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=prop"
-   },
-   {
-    "organization": "Progress Center",
-    "position": "oppose",
-    "date": "2025-04-30",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=opp"
-   },
-   {
-    "organization": "Representing all Deaf Educators and Instructors",
-    "position": "oppose",
-    "date": "2025-04-30",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=201010&tabname=opp"
-   },
-   {
-    "organization": "Representing Deaf Community",
-    "position": "oppose",
-    "date": "2025-05-21",
-    "lobbyist": "IMPACT CIL",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=opp"
-   },
-   {
-    "organization": "sefl",
-    "position": "support",
-    "date": "2025-05-21",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=1920&DocTypeID=SB&LegId=161222&SessionID=114&legdocid=204728&tabname=prop"
    },
@@ -4793,13 +4271,6 @@
    }
   ],
   "il-2025-sb-2255": [
-   {
-    "organization": "19147",
-    "position": "support",
-    "date": "2026-04-09",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2255&DocTypeID=SB&LegId=162026&SessionID=114&legdocid=201814&tabname=prop"
-   },
    {
     "organization": "American Economic Liberties Project",
     "position": "support",
@@ -4871,20 +4342,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2255&DocTypeID=SB&LegId=162026&SessionID=114&legdocid=201814&tabname=opp"
    },
    {
-    "organization": "J Christopher",
-    "position": "support",
-    "date": "2026-04-09",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2255&DocTypeID=SB&LegId=162026&SessionID=114&legdocid=201814&tabname=prop"
-   },
-   {
-    "organization": "Law Office",
-    "position": "support",
-    "date": "2026-04-09",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2255&DocTypeID=SB&LegId=162026&SessionID=114&legdocid=201814&tabname=prop"
-   },
-   {
     "organization": "Local 881 UFCW",
     "position": "support",
     "date": "2026-04-09",
@@ -4925,7 +4382,7 @@
     "organization": "ACLU of Illinois",
     "position": "oppose",
     "date": "2025-03-26",
-    "lobbyist": "ACLU IL",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2259&DocTypeID=SB&LegId=162033&SessionID=114&legdocid=201821&tabname=opp"
    }
   ],
@@ -4943,27 +4400,13 @@
     "organization": "IEA",
     "position": "support",
     "date": "2026-05-06",
-    "lobbyist": "Illinois Education Association",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2909&DocTypeID=SB&LegId=165259&SessionID=114&legdocid=206606&tabname=prop"
    },
    {
     "organization": "IFT",
     "position": "support",
     "date": "2026-05-06",
-    "lobbyist": "Illinois Federation of Teachers",
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2909&DocTypeID=SB&LegId=165259&SessionID=114&legdocid=206606&tabname=prop"
-   },
-   {
-    "organization": "Illinois",
-    "position": "support",
-    "date": "2026-03-03",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2909&DocTypeID=SB&LegId=165259&SessionID=114&legdocid=209124&tabname=prop"
-   },
-   {
-    "organization": "Illinois Federation of teachers",
-    "position": "support",
-    "date": "2026-02-17",
     "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2909&DocTypeID=SB&LegId=165259&SessionID=114&legdocid=206606&tabname=prop"
    },
@@ -4975,15 +4418,6 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2909&DocTypeID=SB&LegId=165259&SessionID=114&legdocid=209124&tabname=prop"
    }
   ],
-  "il-2025-sb-2993": [
-   {
-    "organization": "Brown University",
-    "position": "neutral",
-    "date": "2026-04-10",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2993&DocTypeID=SB&LegId=165490&SessionID=114&legdocid=206837&tabname=nopos"
-   }
-  ],
   "il-2025-sb-2995": [
    {
     "organization": "ILLINOIS LIFE & HEALTH INSURANCE COUNCIL",
@@ -4991,6 +4425,336 @@
     "date": "2026-04-09",
     "lobbyist": "ILHIC",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=2995&DocTypeID=SB&LegId=165492&SessionID=114&legdocid=206839&tabname=opp"
+   }
+  ],
+  "il-2025-sb-3114": [
+   {
+    "organization": "Advanced Allergy",
+    "position": "support",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Advanced Allergy and Asthma Associates",
+    "position": "support",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "AIDS Foundation Chicago",
+    "position": "support",
+    "date": "2026-03-10",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "AHIP",
+    "position": "oppose",
+    "date": "2026-03-10",
+    "lobbyist": "Lori Reimers Consulting",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=opp"
+   },
+   {
+    "organization": "American College of Obstetricians and Gynecologists",
+    "position": "support",
+    "date": "2026-05-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Big I IL",
+    "position": "oppose",
+    "date": "2026-02-17",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=opp"
+   },
+   {
+    "organization": "BlueCross BlueShield of Illinois",
+    "position": "oppose",
+    "date": "2026-03-03",
+    "lobbyist": "Brady and Peck, LLC",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=opp"
+   },
+   {
+    "organization": "Carle Health",
+    "position": "support",
+    "date": "2026-03-10",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Central Management Services",
+    "position": "oppose",
+    "date": "2026-05-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=opp"
+   },
+   {
+    "organization": "Cigna",
+    "position": "oppose",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=opp"
+   },
+   {
+    "organization": "Dupage Pediatrics",
+    "position": "oppose",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=opp"
+   },
+   {
+    "organization": "The healing touch medical care SC",
+    "position": "support",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "IAMHP",
+    "position": "oppose",
+    "date": "2026-05-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=opp"
+   },
+   {
+    "organization": "Illinois Academy of Family Physicians",
+    "position": "support",
+    "date": "2026-05-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Il allergy and asthma specialists",
+    "position": "support",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Illinois Chamber of Commerce",
+    "position": "oppose",
+    "date": "2026-03-10",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=opp"
+   },
+   {
+    "organization": "Illinois Chapter, American Academy of Pediatrics",
+    "position": "support",
+    "date": "2026-05-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Illinois College of Emergency Physicians",
+    "position": "support",
+    "date": "2026-04-14",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=210082&tabname=prop"
+   },
+   {
+    "organization": "IL Dept. of Healthcare and Family Services",
+    "position": "oppose",
+    "date": "2026-04-14",
+    "lobbyist": "Dept. of Healthcare & Family Services",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=210082&tabname=opp"
+   },
+   {
+    "organization": "IL Dept. of Insurance",
+    "position": "neutral",
+    "date": "2026-05-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=nopos",
+    "earlier": {
+     "position": "oppose",
+     "until": "2026-04-14"
+    }
+   },
+   {
+    "organization": "Illinois Health and Hospital Association",
+    "position": "support",
+    "date": "2026-05-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "ILLINOIS LIFE & HEALTH INSURANCE COUNCIL",
+    "position": "oppose",
+    "date": "2026-03-10",
+    "lobbyist": "ILHIC",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=opp"
+   },
+   {
+    "organization": "Illinois Manufacturers' Association",
+    "position": "oppose",
+    "date": "2026-03-10",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=opp"
+   },
+   {
+    "organization": "Illinois Nurses Association",
+    "position": "support",
+    "date": "2026-03-10",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Illinois Psychiatric Society",
+    "position": "support",
+    "date": "2026-05-26",
+    "lobbyist": "MBM Advantage, LLC",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Illinois Retail Merchants Association",
+    "position": "oppose",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=opp"
+   },
+   {
+    "organization": "Illinois Rural Health Association",
+    "position": "support",
+    "date": "2026-03-10",
+    "lobbyist": "Margaret Vaughn Consulting",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Illinois Society of Anesthesiologists",
+    "position": "support",
+    "date": "2026-05-26",
+    "lobbyist": "Fulcrum Government Strategies",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Illinois Society of Eye Physicians & Surgeons",
+    "position": "support",
+    "date": "2026-05-26",
+    "lobbyist": "N R Governmental Affairs, LLC",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Illinois Society for Advanced Practice Nursing",
+    "position": "support",
+    "date": "2026-05-26",
+    "lobbyist": "Capitol Edge Consulting, LLC",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Illinois State Medical Society",
+    "position": "support",
+    "date": "2026-05-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Inseparable",
+    "position": "support",
+    "date": "2026-05-12",
+    "lobbyist": "Government Solutions Group",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=210876&tabname=prop"
+   },
+   {
+    "organization": "Loyola Medicine",
+    "position": "support",
+    "date": "2026-05-05",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Meridian Health Plan of Illinois",
+    "position": "oppose",
+    "date": "2026-05-26",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=opp"
+   },
+   {
+    "organization": "MOWW",
+    "position": "support",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Salud Pediatrics",
+    "position": "support",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Southern Illinois University Schoolof Medicine",
+    "position": "support",
+    "date": "2026-03-10",
+    "lobbyist": "Southern Illinois University System",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Springfield Clinic",
+    "position": "support",
+    "date": "2026-05-05",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   },
+   {
+    "organization": "Winters Family Practice",
+    "position": "support",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3114&DocTypeID=SB&LegId=165735&SessionID=114&legdocid=207082&tabname=prop"
+   }
+  ],
+  "il-2025-sb-3149": [
+   {
+    "organization": "ABATE of Illinois",
+    "position": "support",
+    "date": "2026-05-06",
+    "lobbyist": "XLN Services",
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3149&DocTypeID=SB&LegId=165790&SessionID=114&legdocid=207138&tabname=prop"
+   },
+   {
+    "organization": "ACLU of Illinois",
+    "position": "oppose",
+    "date": "2026-03-03",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3149&DocTypeID=SB&LegId=165790&SessionID=114&legdocid=207138&tabname=opp"
+   },
+   {
+    "organization": "Chicago Transit Authority",
+    "position": "neutral",
+    "date": "2026-03-10",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3149&DocTypeID=SB&LegId=165790&SessionID=114&legdocid=207138&tabname=nopos"
+   },
+   {
+    "organization": "Connect Transit",
+    "position": "support",
+    "date": "2026-03-10",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3149&DocTypeID=SB&LegId=165790&SessionID=114&legdocid=207138&tabname=prop"
+   },
+   {
+    "organization": "Illinois Environmental Council",
+    "position": "support",
+    "date": "2026-03-10",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3149&DocTypeID=SB&LegId=165790&SessionID=114&legdocid=207138&tabname=prop"
+   },
+   {
+    "organization": "Metro East Green Alliance",
+    "position": "support",
+    "date": "2026-03-10",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3149&DocTypeID=SB&LegId=165790&SessionID=114&legdocid=207138&tabname=prop"
+   },
+   {
+    "organization": "Pace Bus",
+    "position": "neutral",
+    "date": "2026-03-10",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3149&DocTypeID=SB&LegId=165790&SessionID=114&legdocid=207138&tabname=nopos"
    }
   ],
   "il-2025-sb-3180": [
@@ -5151,41 +4915,6 @@
   ],
   "il-2025-sb-3735": [
    {
-    "organization": "60423",
-    "position": "support",
-    "date": "2026-04-09",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3735&DocTypeID=SB&LegId=167016&SessionID=114&legdocid=208362&tabname=prop"
-   },
-   {
-    "organization": "62704-3224",
-    "position": "support",
-    "date": "2026-04-10",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3735&DocTypeID=SB&LegId=167016&SessionID=114&legdocid=208362&tabname=prop"
-   },
-   {
-    "organization": "Adlai E. Stevenson High School",
-    "position": "support",
-    "date": "2026-04-10",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3735&DocTypeID=SB&LegId=167016&SessionID=114&legdocid=208362&tabname=prop"
-   },
-   {
-    "organization": "Dawes Elementary",
-    "position": "support",
-    "date": "2026-04-10",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3735&DocTypeID=SB&LegId=167016&SessionID=114&legdocid=208362&tabname=prop"
-   },
-   {
-    "organization": "Dawes Elementary School",
-    "position": "support",
-    "date": "2026-04-09",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3735&DocTypeID=SB&LegId=167016&SessionID=114&legdocid=208362&tabname=prop"
-   },
-   {
     "organization": "Distraction-Free Schools Policy Project",
     "position": "support",
     "date": "2026-04-10",
@@ -5193,35 +4922,14 @@
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3735&DocTypeID=SB&LegId=167016&SessionID=114&legdocid=208362&tabname=prop"
    },
    {
-    "organization": "Evanston High school, Middle School and Elementary School parent",
-    "position": "support",
-    "date": "2026-04-09",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3735&DocTypeID=SB&LegId=167016&SessionID=114&legdocid=208362&tabname=prop"
-   },
-   {
-    "organization": "home",
-    "position": "support",
-    "date": "2026-04-09",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3735&DocTypeID=SB&LegId=167016&SessionID=114&legdocid=208362&tabname=prop"
-   },
-   {
     "organization": "IASB",
     "position": "oppose",
     "date": "2026-04-10",
-    "lobbyist": "Illinois Association of School Boards",
+    "lobbyist": null,
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3735&DocTypeID=SB&LegId=167016&SessionID=114&legdocid=208362&tabname=opp"
    },
    {
     "organization": "Illinois Families for Public Schools",
-    "position": "support",
-    "date": "2026-04-10",
-    "lobbyist": null,
-    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3735&DocTypeID=SB&LegId=167016&SessionID=114&legdocid=208362&tabname=prop"
-   },
-   {
-    "organization": "Law Firm",
     "position": "support",
     "date": "2026-04-10",
     "lobbyist": null,
@@ -5248,52 +4956,61 @@
     "lobbyist": "62704",
     "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=3735&DocTypeID=SB&LegId=167016&SessionID=114&legdocid=208362&tabname=prop"
    }
+  ],
+  "il-2025-sb-4103": [
+   {
+    "organization": "Illinois Department of Innovation & Technology",
+    "position": "support",
+    "date": "2026-04-29",
+    "lobbyist": null,
+    "source_url": "https://www.ilga.gov/Legislation/BillStatus/WitnessSlips?GAID=18&DocNum=4103&DocTypeID=SB&LegId=167909&SessionID=114&legdocid=209344&tabname=prop"
+   }
   ]
  },
  "individuals": {
+  "il-2025-hb-0031": {
+   "support": 2,
+   "oppose": 1,
+   "neutral": 0
+  },
   "il-2025-hb-0035": {
-   "support": 3,
+   "support": 5,
    "oppose": 0,
    "neutral": 0
   },
-  "il-2025-hb-0862": {
-   "support": 2,
-   "oppose": 3,
-   "neutral": 0
-  },
   "il-2025-hb-1427": {
-   "support": 16,
+   "support": 17,
    "oppose": 38,
    "neutral": 0
   },
   "il-2025-hb-1806": {
-   "support": 221,
-   "oppose": 5,
+   "support": 233,
+   "oppose": 6,
    "neutral": 0
   },
   "il-2025-hb-1859": {
-   "support": 7,
+   "support": 8,
    "oppose": 0,
    "neutral": 0
   },
   "il-2025-hb-1860": {
-   "support": 25,
+   "support": 27,
    "oppose": 1,
    "neutral": 0
   },
   "il-2025-hb-2503": {
-   "support": 68,
+   "support": 84,
    "oppose": 0,
    "neutral": 1
-  },
-  "il-2025-hb-2949": {
-   "support": 2,
-   "oppose": 0,
-   "neutral": 0
   },
   "il-2025-hb-3021": {
    "support": 4,
    "oppose": 0,
+   "neutral": 0
+  },
+  "il-2025-hb-3028": {
+   "support": 82,
+   "oppose": 1,
    "neutral": 0
   },
   "il-2025-hb-3178": {
@@ -5307,12 +5024,12 @@
    "neutral": 0
   },
   "il-2025-hb-3506": {
-   "support": 5,
+   "support": 4,
    "oppose": 0,
    "neutral": 0
   },
   "il-2025-hb-3529": {
-   "support": 2,
+   "support": 3,
    "oppose": 0,
    "neutral": 0
   },
@@ -5326,19 +5043,34 @@
    "oppose": 0,
    "neutral": 0
   },
+  "il-2025-hb-3689": {
+   "support": 28,
+   "oppose": 0,
+   "neutral": 0
+  },
   "il-2025-hb-3720": {
    "support": 3,
    "oppose": 0,
    "neutral": 0
   },
+  "il-2025-hb-3838": {
+   "support": 8,
+   "oppose": 0,
+   "neutral": 0
+  },
   "il-2025-hb-3851": {
-   "support": 112,
+   "support": 113,
    "oppose": 0,
    "neutral": 1
   },
   "il-2025-hb-4248": {
    "support": 4,
-   "oppose": 3,
+   "oppose": 2,
+   "neutral": 0
+  },
+  "il-2025-hb-4312": {
+   "support": 272,
+   "oppose": 0,
    "neutral": 0
   },
   "il-2025-hb-4557": {
@@ -5347,9 +5079,9 @@
    "neutral": 0
   },
   "il-2025-hb-4674": {
-   "support": 26,
+   "support": 30,
    "oppose": 0,
-   "neutral": 5
+   "neutral": 6
   },
   "il-2025-hb-4705": {
    "support": 4,
@@ -5361,8 +5093,18 @@
    "oppose": 0,
    "neutral": 0
   },
+  "il-2025-hb-4735": {
+   "support": 1,
+   "oppose": 2,
+   "neutral": 0
+  },
   "il-2025-hb-4804": {
    "support": 1,
+   "oppose": 0,
+   "neutral": 0
+  },
+  "il-2025-hb-4843": {
+   "support": 0,
    "oppose": 0,
    "neutral": 0
   },
@@ -5372,8 +5114,8 @@
    "neutral": 0
   },
   "il-2025-hb-4980": {
-   "support": 145,
-   "oppose": 2,
+   "support": 153,
+   "oppose": 1,
    "neutral": 0
   },
   "il-2025-hb-4985": {
@@ -5387,14 +5129,14 @@
    "neutral": 0
   },
   "il-2025-hb-4988": {
-   "support": 0,
+   "support": 1,
    "oppose": 0,
    "neutral": 0
   },
   "il-2025-hb-4990": {
    "support": 56,
    "oppose": 2,
-   "neutral": 0
+   "neutral": 1
   },
   "il-2025-hb-5003": {
    "support": 0,
@@ -5406,19 +5148,14 @@
    "oppose": 0,
    "neutral": 0
   },
-  "il-2025-hb-5284": {
-   "support": 137,
-   "oppose": 3,
-   "neutral": 0
-  },
   "il-2025-hb-5323": {
    "support": 3,
-   "oppose": 1,
+   "oppose": 0,
    "neutral": 0
   },
   "il-2025-hb-5521": {
    "support": 1,
-   "oppose": 206,
+   "oppose": 211,
    "neutral": 0
   },
   "il-2025-hb-5756": {
@@ -5432,7 +5169,7 @@
    "neutral": 0
   },
   "il-2025-sb-0150": {
-   "support": 1,
+   "support": 0,
    "oppose": 0,
    "neutral": 0
   },
@@ -5452,8 +5189,8 @@
    "neutral": 0
   },
   "il-2025-sb-0415": {
-   "support": 0,
-   "oppose": 93,
+   "support": 1,
+   "oppose": 103,
    "neutral": 0
   },
   "il-2025-sb-0416": {
@@ -5476,9 +5213,14 @@
    "oppose": 0,
    "neutral": 0
   },
+  "il-2025-sb-1677": {
+   "support": 1,
+   "oppose": 0,
+   "neutral": 0
+  },
   "il-2025-sb-1920": {
-   "support": 32,
-   "oppose": 2,
+   "support": 34,
+   "oppose": 0,
    "neutral": 0
   },
   "il-2025-sb-1929": {
@@ -5492,7 +5234,7 @@
    "neutral": 0
   },
   "il-2025-sb-2255": {
-   "support": 414,
+   "support": 417,
    "oppose": 5,
    "neutral": 0
   },
@@ -5507,7 +5249,7 @@
    "neutral": 0
   },
   "il-2025-sb-2909": {
-   "support": 9,
+   "support": 10,
    "oppose": 0,
    "neutral": 0
   },
@@ -5519,7 +5261,7 @@
   "il-2025-sb-2993": {
    "support": 3,
    "oppose": 1,
-   "neutral": 0
+   "neutral": 1
   },
   "il-2025-sb-2995": {
    "support": 1,
@@ -5528,6 +5270,16 @@
   },
   "il-2025-sb-3027": {
    "support": 1,
+   "oppose": 1,
+   "neutral": 0
+  },
+  "il-2025-sb-3114": {
+   "support": 47,
+   "oppose": 1,
+   "neutral": 0
+  },
+  "il-2025-sb-3149": {
+   "support": 13,
    "oppose": 1,
    "neutral": 0
   },
@@ -5602,8 +5354,18 @@
    "neutral": 0
   },
   "il-2025-sb-3735": {
-   "support": 67,
+   "support": 75,
    "oppose": 1,
+   "neutral": 0
+  },
+  "il-2025-sb-3901": {
+   "support": 16,
+   "oppose": 1,
+   "neutral": 0
+  },
+  "il-2025-sb-4103": {
+   "support": 0,
+   "oppose": 0,
    "neutral": 0
   }
  }

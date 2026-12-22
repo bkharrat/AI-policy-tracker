@@ -4,7 +4,9 @@ Organization names differ from source to source ("GOOGLE CLIENT SERVICES LLC" in
 "Google LLC" in Colorado, "Google, Inc." in California analyses). org_key() reduces a name to a
 comparison key (case, punctuation and corporate suffixes dropped), and ALIASES joins the few large
 organizations that file under unrelated names. Nothing is merged on a guess: names that reduce to
-different keys stay separate organizations.
+different keys stay separate organizations. A national body and its state chapters are different
+organizations: where a chapter filed under the national name, STATE_ALIASES gives it its own key and the
+site shows it with its state ("National Alliance on Mental Illness (Colorado)").
 
 Inputs:  data/lobbying.json (federal, from tracker.lobbying), data/state_lobbying/<st>.json (one per state
          module), data/bills/*.json (titles, tiers, stages).
@@ -13,8 +15,10 @@ Usage:   python -m tracker.orgs
 """
 from __future__ import annotations
 
+import html
 import json
 import re
+import unicodedata
 import zlib
 from datetime import datetime, timezone
 from pathlib import Path
@@ -25,6 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 BILLS = DATA / "bills"
 OUT = DATA / "orgs.json"
+REDIRECTS = DATA / "org_redirects.json"  # old organization page addresses, for the site's redirects
 NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 _SUFFIX = re.compile(
@@ -111,14 +116,13 @@ ALIASES = {
     "DAWES ELEMENTARY": "DAWES ELEMENTARY SCHOOL",
     "METROPOLITAN PANNING COUNCIL": "METROPOLITAN PLANNING COUNCIL",
     "STATE COMMISSION ON THE STATUS OF WOMEN": "HAWAII STATE COMMISSION ON THE STATUS OF WOMEN",
-    "HAWAI I STATE COMMISSION ON THE STATUS OF WOMEN": "HAWAII STATE COMMISSION ON THE STATUS OF WOMEN",
     "CT STATE BOARD OF ACCOUNTANCY": "STATE BOARD OF ACCOUNTANCY",
     "SOFTWARE AND INDUSTRY INFORMATION ASSOCIATION": "SIIA",
     "CALIFORNIA STATE LEGISLATIVE BOARD OF THE SHEET METAL AIR RAIL AND TRANSPORTATION WORKERS TRANSPORTATION DIVISION": "CALIFORNIA STATE LEGISLATIVE BOARD OF THE SMART TRANSPORTATION DIVISION",
     "STAMFORD HOSP STAMFORD HEALTH": "STAMFORD HEALTH",
     "CALIFORNIA HISPANIC CHAMBER OF COMMERCE": "CALIFORNIA HISPANIC CHAMBERS OF COMMERCE",
     "DISTRICT 97": "OAK PARK DISTRICT 97",
-    "HAWAI I GOVERNMENT EMPLOYEE ASSOCIATION AFSCME LOCAL 152": "HAWAII GOVERNMENT EMPLOYEES ASSOCIATION AFSCME LOCAL 152",
+    "HAWAII GOVERNMENT EMPLOYEE ASSOCIATION AFSCME LOCAL 152": "HAWAII GOVERNMENT EMPLOYEES ASSOCIATION AFSCME LOCAL 152",
     "CALIFORNIA FEDERATION LABOR UNIONS": "CALIFORNIA FEDERATION OF LABOR UNIONS",
     "CFT A UNION OF EDUCATORS AND CLASSIFIED PROFESSIONS": "CFT A UNION OF EDUCATORS AND CLASSIFIED PROFESSIONALS AFT",
     "CENTRAL LABOR COUNCIL FRESNO MADERA TULARE KINGS COUNTIES": "FRESNO MADERA TULARE KINGS CENTRAL LABOR COUNCIL",
@@ -130,6 +134,45 @@ ALIASES = {
     "CALIFORNIA FEDERATION OF TEACHERS": "CFT A UNION OF EDUCATORS AND CLASSIFIED PROFESSIONALS AFT",
     "CFT A UNION OF EDUCATORS AND CLASSIFIED PROFESSIONALS": "CFT A UNION OF EDUCATORS AND CLASSIFIED PROFESSIONALS AFT",
     "CALIFORNIA FOOD PRODUCERS": "CALIFORNIA LEAGUE OF FOOD PRODUCERS",
+    # National organizations and companies that file under initials, an operating company, a trade name or an old name.
+    "AHIP": "AMERICA S HEALTH INSURANCE PLANS", "AHIP WASHINGTON DC": "AMERICA S HEALTH INSURANCE PLANS",
+    "ADVAMED": "ADVANCED MEDICAL TECHNOLOGY ASSOCIATION", "ADVANCED MEDICAL TECHNOLOGY ASSN": "ADVANCED MEDICAL TECHNOLOGY ASSOCIATION",
+    "ACLI": "AMERICAN COUNCIL OF LIFE INSURERS", "NAMIC": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
+    "APCIA": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+    "AMERICAN PROPERTY AND CASUALTY INSURANCE ASSOCIATION": "AMERICAN PROPERTY CASUALTY INSURANCE ASSOCIATION",
+    "NFIB": "NATIONAL FEDERATION OF INDEPENDENT BUSINESS", "PCMA": "PHARMACEUTICAL CARE MANAGEMENT ASSOCIATION",
+    "SHRM": "SOCIETY FOR HUMAN RESOURCE MANAGEMENT", "NRDC": "NATURAL RESOURCES DEFENSE COUNCIL",
+    "VERIZON": "VERIZON COMMUNICATIONS", "VERIZON CORPORATION AND AFFILIATED COMPANIES": "VERIZON COMMUNICATIONS",
+    "VERIZON CORPORATE RESOURCES GROUP": "VERIZON COMMUNICATIONS",
+    "CHARTER COMMUNICATIONS OPERATING": "CHARTER COMMUNICATIONS", "T MOBILE": "T MOBILE USA", "AT AND T": "AT AND T SERVICES",
+    "CTIA THE WIRELESS ASSN": "CTIA", "CTIA THE WIRELESS ASSOCIATION": "CTIA",
+    "MPAA": "MOTION PICTURE ASSOCIATION", "MOTION PICTURE ASSOCIATION OF AMERICA": "MOTION PICTURE ASSOCIATION",
+    "MOTION PICTURE ASSN OF AMERICA": "MOTION PICTURE ASSOCIATION", "MOTION PICURE ASSOCIATION OF AMERICA": "MOTION PICTURE ASSOCIATION",
+    "MOTION PICTURE ASSCIATION OF AMERICA": "MOTION PICTURE ASSOCIATION", "MOTION PICTURE ASSOCIATON OF AMERICA": "MOTION PICTURE ASSOCIATION",
+    "MOTION PICTURE ASSCIATION": "MOTION PICTURE ASSOCIATION", "MOTION PICTURE ASSOCIATON": "MOTION PICTURE ASSOCIATION",
+    "MOTION PICURE ASSOCIATION": "MOTION PICTURE ASSOCIATION",
+    "TARGET STORES": "TARGET", "LILLY USA": "ELI LILLY AND", "STATE FARM INSURANCE": "STATE FARM MUTUAL AUTOMOBILE INSURANCE",
+    "HIMS": "HIMS AND HERS HEALTH", "BIOCOM": "BIOCOM CALIFORNIA", "SEIU 32BJ": "32BJ SEIU",
+    "SERVICE EMPLOYEES INTERNATIONAL UNION CTW CLC": "SERVICE EMPLOYEES INTERNATIONAL UNION",
+    "LIBERTY MUTUAL GROUP": "LIBERTY MUTUAL", "MERCK SHARPE AND DOHME": "MERCK SHARP AND DOHME", "ADVENT HEALTH": "ADVENTHEALTH",
+    "NOTORIZE": "NOTARIZE", "TIK TOK": "TIKTOK", "TIKTOK U S DATA SECURITY JOINT VENTURE": "TIKTOK USDS JOINT VENTURE",
+    "NATIONAL ASSOCIATION OF THEATRE OWNERS NATO": "NATIONAL ASSOCIATION OF THEATRE OWNERS",
+    # Federal reports: one company or association, two spellings of its name or an old and a new one.
+    "RECORDING INDUSTRY ASSOC OF AMERICA": "RECORDING INDUSTRY ASSOCIATION OF AMERICA", "TOYOTA": "TOYOTA MOTOR NORTH AMERICA",
+    "DELTA AIRLINES": "DELTA AIR LINES", "MASTERCARD WORLDWIDE": "MASTERCARD", "DISNEY WORLDWIDE SERVICES": "WALT DISNEY",
+    "AICPA ASSOCIATION OF INTERNATIONAL CERTIFIED PROFESSIONAL ACCOUNTANTS": "ASSOCIATION OF INTERNATIONAL CERTIFIED PROFESSIONAL ACCOUNTANTS",
+    "AIR TRANSPORT ASSOCIATION OF AMERICA": "AIRLINES FOR AMERICA", "COMPTEL": "INCOMPAS", "ADOBE SYSTEMS": "ADOBE",
+    "UNITED STATES TELECOM ASSN": "USTELECOM THE BROADBAND ASSOCIATION", "UNITED STATES TELECOM ASSOCIATION": "USTELECOM THE BROADBAND ASSOCIATION",
+    "USTELECOM": "USTELECOM THE BROADBAND ASSOCIATION",
+    "BLUE CROSS BLUE SHIELD ASSOCIATION": "BLUE CROSS AND BLUE SHIELD ASSOCIATION", "US TRAVEL ASSOCIATION": "U S TRAVEL ASSOCIATION",
+    "TD BANK NA": "TD BANK N A", "LG ELECTRONICS USA": "LG ELECTRONICS U S A", "DUCK DUCK GO": "DUCKDUCKGO",
+    "HARTFORD FINANCIAL SERVICES GROUP": "HARTFORD INSURANCE GROUP", "SUSAN G KOMEN BREAST CANCER FOUNDATION": "SUSAN G KOMEN",
+    "ASSOC FOR DIAGNOSTICS AND LAB MEDICINE": "ASSOCIATION FOR DIAGNOSTICS AND LABORATORY MEDICINE",
+    "CAIS AF": "CENTER FOR AI SAFETY ACTION FUND", "STONY BROOK UNIVERSITY SUNY STONY BROOK": "SUNY STONY BROOK UNIVERSITY",
+    "GE HEALTHCARE TECHNOLOGIES": "GE HEALTHCARE", "TEMPUS LABS": "TEMPUS AI", "SPACE EXPLORATION TECHNOLOGIES": "SPACEX",
+    "ANDREESSEN HOROWITZ": "A16Z CAPITAL MANAGEMENT", "NASDAQ OMX GROUP": "NASDAQ", "DANTI AI": "GEODEX", "ZILLOW": "ZILLOW GROUP",
+    "MCGRAW HILL EDUCATION": "MCGRAW HILL", "INTERNET WORKS ASSOCIATION": "INTERNET WORKS",
+    "MCKESSON CORPORATION AND ITS AFFILIATE U S ONCOLOGY": "MCKESSON",
     **{k: "FRIENDS AND FAMILY OF KAITLYNN NICHOLE ELLER" for k in ("FRIENDS OF THE ELLER FAMILY",)},
     **{k: "FRIENDS AND FAMILY OF KAITLYNN NICHOLE ELLER" for k in (
         "FAMILY FRIEND OF KAITLYN ELLER", "FAMILY AND FRIENDS OF KAITLYNN NICHOLE ELLER", "FAMILY AND FRIENDS OF KAITLYNN ELLER",
@@ -140,8 +183,11 @@ ALIASES = {
 
 
 # Initials and short names that mean one organization only inside one state's records ("IEA" in Illinois is the
-# Illinois Education Association). Keys are (state, key after ALIASES).
+# Illinois Education Association), and state chapters that filed under the national body's name. Keys are (state, name
+# as _reduce() leaves it), read before ALIASES: ALIASES turns the Computer & Communications Industry Association's full
+# name into "CCIA", which must not then be taken for the Chicago Creative Investors Association.
 STATE_ALIASES = {
+    ("IL", "RAINN"): "RAPE ABUSE AND INCEST NATIONAL NETWORK", ("MD", "MDOD"): "MARYLAND DEPARTMENT OF DISABILITIES",
     ("IL", "IEA"): "ILLINOIS EDUCATION ASSOCIATION", ("IL", "IFT"): "ILLINOIS FEDERATION OF TEACHERS",
     ("IL", "CMS"): "CENTRAL MANAGEMENT SERVICES",
     **{("IL", k): "NATIONAL ASSOCIATION OF SOCIAL WORKERS ILLINOIS CHAPTER" for k in ("NASW", "NASW IL", "NATIONAL ASSOCIATION OF SOCIAL WORKERS")},
@@ -154,10 +200,272 @@ STATE_ALIASES = {
     ("IL", "IASSW"): "ILLINOIS ASSOCIATION OF SCHOOL SOCIAL WORKERS", ("IL", "ILAIMH ORG"): "ILAIMH",
     ("IL", "ACLU"): "ACLU OF ILLINOIS", ("IL", "IBCA"): "ILLINOIS BROADBAND AND CABLE ASSOCIATION",
     ("IL", "DHS"): "IL DEPT HUMAN SERVICES", ("IL", "SIU SYSTEM"): "SOUTHERN ILLINOIS UNIVERSITY",
-    ("IL", "TEACH PLUS"): "TEACH PLUS ILLINOIS", ("CO", "NEW ERA"): "NEW ERA COLORADO",
+    ("IL", "TEACH PLUS"): "TEACH PLUS ILLINOIS", ("IL", "TEACHPLUS"): "TEACH PLUS ILLINOIS", ("CO", "NEW ERA"): "NEW ERA COLORADO",
     ("MD", "COMMON CAUSE"): "COMMON CAUSE MARYLAND",
     ("CT", "CSMS"): "CT STATE MEDICAL SOCIETY", ("CT", "FCMA"): "FAIRFIELD COUNTY MED ASSN",
     ("CT", "PAWC"): "PEDIATRIC ASSOC WESTREN CT", ("CT", "EPIC"): "ELECTRONIC PRIVACY INFORMATION CENTER",
+    # Not the Computer & Communications Industry Association: landlords' slips on HB 1427, one with the name in full.
+    ("IL", "CCIA"): "CHICAGO CREATIVE INVESTOR S ASSOCIATION",
+    # Colorado's lobbyist register gives each client's address: Epic Systems' in Verona, Wisconsin; AFSCME's
+    # headquarters in Washington, D.C.; the Communications Workers' District 7 office; and Colorado offices for the rest.
+    ("CO", "EPIC"): "EPIC SYSTEMS",
+    ("CO", "AFSCME"): "AMERICAN FEDERATION OF STATE COUNTY AND MUNICIPAL EMPLOYEES",
+    ("CO", "COMMUNICATIONS WORKERS OF AMERICA"): "COMMUNICATIONS WORKERS OF AMERICA DISTRICT 7",
+    ("CO", "NATIONAL ALLIANCE ON MENTAL ILLNESS"): "NAMI COLORADO",
+    ("CO", "AMERICAN ACADEMY OF PEDIATRICS"): "AMERICAN ACADEMY OF PEDIATRICS COLORADO CHAPTER",
+    ("CO", "SERVICE EMPLOYEES INTERNATIONAL UNION"): "SERVICE EMPLOYEES INTERNATIONAL UNION COLORADO",
+    # The testimony is "on behalf of the Connecticut Chapter".
+    ("CT", "AMERICAN COLLEGE OF PHYSICIANS"): "AMERICAN COLLEGE OF PHYSICIANS CONNECTICUT CHAPTER",
+    ("CA", "ASSOCIATED GENERAL CONTRACTORS"): "ASSOCIATED GENERAL CONTRACTORS OF CALIFORNIA",
+    ("WA", "ASSOCIATED GENERAL CONTRACTORS"): "ASSOCIATED GENERAL CONTRACTORS OF WASHINGTON",
+    ("IL", "AFSCME"): "AFSCME COUNCIL 31", ("MD", "AARP"): "AARP MARYLAND",
+}
+# Chapters in the table above that no source names as chapters; the site adds the state to the name they filed.
+CHAPTERS: dict[str, set[str]] = {
+    "CO": {"NAMI COLORADO", "AMERICAN ACADEMY OF PEDIATRICS COLORADO CHAPTER", "SERVICE EMPLOYEES INTERNATIONAL UNION COLORADO"},
+    "CT": {"AMERICAN COLLEGE OF PHYSICIANS CONNECTICUT CHAPTER"},
+    "WA": {"ASSOCIATED GENERAL CONTRACTORS OF WASHINGTON"},
+}
+# A name that means different organizations on different bills in one state: (bill, name as _reduce() leaves it).
+# "Epic" on AB 1979 is the health records company, one of a coalition of hospitals and health plans.
+BILL_ALIASES = {("ca-2025-ab-1979", "EPIC"): "EPIC SYSTEMS"}
+
+
+# One organization under several names in one state's records: (state, the key kept, the other names as _reduce()
+# leaves them). Left apart on purpose: a union's locals; a charity and its political arm (COLOR and COLOR Action Fund,
+# Initiate Justice and Initiate Justice Action); and names we could not show to be one body (California Teamsters
+# Public Affairs Council and Teamsters California; COMBINE and COMBINE Behavioral Health; Missouri Justice and Missouri
+# Justice Coalition). District 1199 New England is SEIU and CHCA District 1199 is AFSCME: two unions.
+SAME_BODY: list[tuple[str, str, tuple[str, ...]]] = [
+    ("CA", "AAA NORTHERN CALIFORNIA NEVADA AND UTAH", ("AMERICAN AUTOMOBILE ASSOCIATION OF NORTHERN CALIFORNIA NEVADA AND UTAH",)),
+    ("CA", "AFSCME CALIFORNIA", (
+        "AMERICAN FEDERATION OF STATE COUNTY AND MUNICIPAL EMPLOYEES CALIFORNIA",
+        "AMERICAN FEDERATION OF STATE COUNTY AND MUNICIPAL EMPLOYEES AFL CIO CALIFORNIA")),
+    ("CA", "ALLIANCE OF CALIFORNIANS FOR COMMUNITY EMPOWERMENT ACTION", ("ACCE ACTION",)),
+    ("CA", "AMERICA S PHYSICIAN GROUPS", ("AMERICA S PHYSICIANS GROUP",)),
+    ("CA", "AMERICAN PETROLEUM AND CONVENIENCE STORE ASSOCIATION", ("AMERICAN PETROLEUM AND CONVENIENCE STORE ASSOCIATION APCA",)),
+    ("CA", "ART DIRECTORS GUILD", ("IATSE LOCAL 800",)),
+    ("CA", "ASSOCIATED GENERAL CONTRACTORS OF CALIFORNIA", ("ASSOCIATED GENERAL CONTRACTORS CALIFORNIA",)),
+    ("CA", "ASSOCIATED GENERAL CONTRACTORS SAN DIEGO", ("ASSOCIATED GENERAL CONTRACTORS SAN DIEGO CHAPTER",)),
+    ("CA", "ASSOCIATION OF COMMUNITY HUMAN SERVICE AGENCIES", ("ASSOCIATION OF COMMUNITY HUMAN SERVICES AGENCY",)),
+    ("CA", "ATA ACTION", ("AMERICAN TELEMEDICINE ASSOCIATION ACTION", "AMERICAN TELEMEDICINE ASSOCIATION ATA ACTION")),
+    ("CA", "BSA THE SOFTWARE ALLIANCE", ("BUSINESS SOFTWARE ASSOCIATION",)),
+    ("CA", "CALBROADBAND", ("CALIFORNIA BROADBAND AND VIDEO ASSOCIATION",)),
+    ("CA", "CALIFORNIA APARTMENT ASSOCIATION", ("CALIFORNIA APARTMENT ASSOCATION",)),
+    ("CA", "CALIFORNIA ASSOCIATION OF SHEET METAL AND AIR CONDITIONING CONTRACTORS NATIONAL ASSOCIATION", (
+        "CALIFORNIA ASSOCIATION OF SHEET METAL AND AIR CONDITIONING CONTRACTORS NATIONAL",)),
+    ("CA", "CALIFORNIA BIG CITY MAYORS COALITION", ("BIG CITY MAYORS",)),
+    ("CA", "CALIFORNIA CHILDREN S HOSPITAL ASSOCIATION", ("CALIFORNIA CHILDREN S HOSPITAL",)),
+    ("CA", "CALIFORNIA CREDIT UNION LEAGUE", ("CALIFORNIA S CREDIT UNIONS",)),  # renamed in August 2025
+    ("CA", "CALIFORNIA FEDERATION OF LABOR UNIONS", ("CALIFORNIA LABOR FEDERATION",)),  # the federation's old name
+    ("CA", "CALIFORNIA FUELS AND CONVENIENCE ALLIANCE", ("CALIFORNIA FUELS CONVENIENCE ALLIANCE",)),
+    ("CA", "CALIFORNIA INITIATIVE FOR TECHNOLOGY AND DEMOCRACY", (
+        "CALIFORNIA INITIATIVE FOR TECHNOLOGY AND DEMOCRACY A PROJECT OF CALIFORNIA COMMON CAUSE",
+        "CALIFORNIA INITIATIVE ON TECHNOLOGY AND DEMOCRACY", "CALIFORNIA INSTITUTE FOR TECHNOLOGY AND DEMOCRACY")),
+    ("CA", "CALIFORNIA NATIONAL ORGANIZATION FOR WOMEN", ("CA NOW",)),
+    ("CA", "CALIFORNIA NURSES ASSOCIATION", ("CALIFORNIA NURSES ASSOCIATION NATIONAL NURSES UNITED",)),
+    ("CA", "CALIFORNIA ORTHOPAEDIC ASSOCIATION", ("CALIFORNIA ORTHOPEDIC ASSOCIATION",)),
+    ("CA", "CALIFORNIA PRIMARY CARE ASSOCIATION ADVOCATES", ("CPCA ADVOCATES SUBSIDIARY OF THE CALIFORNIA PRIMARY CARE ASSOCIATION",)),
+    ("CA", "CALIFORNIA SCHOOL EMPLOYEES ASSOCIATION", ("CALIFORNIA SCHOOL EMPLOYEE ASSOCIATION",)),
+    ("CA", "CALIFORNIA STATE UNIVERSITY EMPLOYEES UNION", ("CALIFORNIA STATE UNIVERSITY EMPLOYEES UNION SEIU LOCAL 2579",)),
+    ("CA", "CENTRAL VALLEY BUSINESS FEDERATION", ("BIZFED CENTRAL VALLEY",)),
+    ("CA", "CHILDREN S ADVOCACY INSTITUTE", (
+        "CHILDRENS ADVOCACY INSTITUTE", "CHILDREN S ADVOCACY INSTITUTE UNIVERSITY OF SAN DIEGO SCHOOL OF LAW",
+        "CHILDREN S ADVOCACY INSTITUTE AT THE UNIVERSITY OF SAN DIEGO SCHOOL OF LAW",
+        "CENTER FOR PUBLIC INTEREST LAW CHILDREN S ADVOCACY INSTITUTE UNIVERSITY OF SAN DIEGO")),
+    ("CA", "CITY OF WEST HOLLYWOOD", ("WEST HOLLYWOOD", "WEST HOLLYWOOD CITY OF")),
+    ("CA", "COALITION OF BLACK TRADE UNIONISTS SAN DIEGO COUNTY CHAPTER", ("COALITION OF BLACK TRADES UNIONISTS SAN DIEGO CHAPTER",)),
+    ("CA", "COUNTY BEHAVIORAL HEALTH DIRECTORS ASSOCIATION", ("COUNTY OF BEHAVIORAL HEALTH DIRECTORS ASSOCIATION",)),
+    ("CA", "COUNTY OF FRESNO", ("FRESNO COUNTY BOARD OF SUPERVISORS",)),
+    ("CA", "ENGINEERS AND SCIENTISTS OF CALIFORNIA IFPTE LOCAL 20", ("ENGINEERS AND SCIENTISTS OF CALIFORNIA LOCAL 20 IFPTE",)),
+    ("CA", "GREATER RIVERSIDE CHAMBERS OF COMMERCE", ("GREATER RIVERSIDE CHAMBER OF COMMERCE",)),
+    ("CA", "INDIVISIBLE CALIFORNIA STATESTRONG", ("INDIVISIBLE CA STATESTRONG", "INDIVISIBLE CA STATE STRONG")),
+    ("CA", "LA CANADA FLINTRIDGE CHAMBER OF COMMERCE", ("LA CANADA FLINTRIDGE CHAMBER OF COMMERCE AND COMMUNITY ASSOCIATION",)),
+    ("CA", "LEADINGAGE CALIFORNIA", ("LEADING AGE CALIFORNIA",)),
+    ("CA", "LINCOLN AREA CHAMBER OF COMMERCE", ("LINCOLN CHAMBER OF COMMERCE",)),
+    ("CA", "LONG BEACH AREA CHAMBER OF COMMERCE", ("LONG BEACH CHAMBER OF COMMERCE",)),
+    ("CA", "LOS ANGELES ALLIANCE FOR A NEW ECONOMY", ("LAANE",)),
+    ("CA", "LOS ANGELES COUNTY", ("COUNTY OF LOS ANGELES BOARD OF SUPERVISORS",)),
+    ("CA", "LOS ANGELES COUNTY BUSINESS FEDERATION", ("BIZFED LOS ANGELES COUNTY", "LOS ANGELES BUSINESS FEDERATION")),
+    ("CA", "NATIONAL UNION OF HEALTHCARE WORKERS", ("NATIONAL UNITED HEALTHCARE WORKERS",)),
+    ("CA", "NORTHERN CALIFORNIA DISTRICT COUNCIL OF THE INTERNATIONAL LONGSHORE AND WAREHOUSE UNION", (
+        "NORTHERN CA DISTRICT COUNCIL OF THE INT LONGSHORE AND WAREHOUSE UNION",
+        "NORTHERN CA DISTRICT COUNCIL OF THE INTL LONGSHORE AND WAREHOUSE UNION")),
+    ("CA", "PALM DESERT AREA CHAMBER OF COMMERCE", ("PALM DESERT CHAMBER",)),
+    ("CA", "POWER CALIFORNIA ACTION", ("POWERCA ACTION",)),
+    ("CA", "RANCHO CORDOVA AREA CHAMBER OF COMMERCE", ("RANCHO CORDOVA CHAMBER OF COMMERCE",)),
+    ("CA", "RIVERSIDE COUNTY SHERIFF S OFFICE", ("RIVERSIDE COUNTY SHERIFFS OFFICE",)),
+    ("CA", "SAN DIEGO BLACK WORKER CENTER", ("SAN DIEGO BLACK WORKERS CENTER",)),
+    ("CA", "SAN FRANCISCO COMMUNITY HEALTH CENTER", ("ASIAN AND PACIFIC ISLANDER WELLNESS CENTER",)),  # "dba", in the source
+    ("CA", "SEIU CALIFORNIA", (
+        "SEIU CALIFORNIA STATE COUNCIL", "CALIFORNIA STATE COUNCIL OF SERVICE EMPLOYEES INTERNATIONAL UNION",
+        "CALIFORNIA STATE COUNCIL OF SERVICE EMPLOYEES INTERNATIONAL UNION CALIFORNIA",
+        "SERVICE EMPLOYEES INTERNATIONAL UNION CALIFORNIA", "SERVICE EMPLOYEES INTERNATIONAL UNION CALIFORNIA STATE COUNCIL")),
+    ("CA", "SHRM CALIFORNIA", ("CALIFORNIA STATE COUNCIL OF SHRM",)),
+    ("CA", "SIIA", ("SOFTWARE INFORMATION INDUSTRY ASSOCIATION",)),
+    ("CA", "SILICON VALLEY LEADERSHIP GROUP", ("SILLICON VALLEY LEADERSHIP GROUP",)),
+    ("CA", "TECH OVERSIGHT PROJECT", ("TECH OVERSIGHT CALIFORNIA",)),  # "dba", in the source
+    ("CA", "TECHCA", ("TECHNOLOGY INDUSTRY ASSOCIATION OF CALIFORNIA",)),
+    ("CA", "UDW AFSCME LOCAL 3930", ("UDAW AFSCME LOCAL 3930", "UNITED DOMESTIC WORKERS AFSCME LOCAL 3930")),
+    ("CA", "UFCW WESTERN STATES COUNCIL", ("UNITED FOOD AND COMMERCIAL WORKERS WESTERN STATES COUNCIL",)),
+    ("CA", "UNITE HERE INTERNATIONAL UNION", ("UNITE HERE",)),
+    ("CA", "UNITED CHAMBER ADVOCACY NETWORK", ("UNITED CHAMBER ADVOCACY NETWORK UCAN",)),
+    ("CA", "VILLAGE FAMILY SERVICES", ("VILLAGE FAMILY SERVICE",)),
+    # Colorado: the register gives both names one address, or one is plainly the other mistyped.
+    ("CO", "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS COLORADO CHAPTER", ("COLORADO CHAPTER COLLEGE OF EMERGENCY PHYSICANS",)),
+    ("CO", "ARCHWAY COMMUNITIES", ("ARCHWAYS COMMUNITIES",)),
+    ("CO", "AUTO CLUB GROUP AAA COLORADO", ("AAA", "AAA COLORADO AUTO CLUB GROUP")),
+    ("CO", "CIGNA CORPORATE SERVICES", ("CIGNA GROUP",)),
+    ("CO", "COLORADO CHAMBER OF COMMERCE", ("COLORADO CHAMBER",)),
+    ("CO", "COLORADO MEDICAL SOCIETY", ("COLO MEDICAL SOCIETY",)),
+    ("CO", "COLORADO ORTHOPAEDIC SOCIETY", ("COLORADO ORTHOPEDICS SOCIETY",)),
+    ("CO", "COLORADO PLAINTIFF EMPLOYMENT LAWYERS ASSOCIATION", ("PLAINTIFF EMPLOYMENT LAWYERS ASSOCIATION COLORADO",)),
+    ("CO", "COLORADO SCHOOL FOR THE DEAF AND THE BLIND", ("COLORADO SCHOOL FOR THE DEAF AND BLIND",)),
+    ("CO", "COLORADO SOCIETY OF ANESTHESIOLOGISTS", ("COLORADO SOCIETY OF ANESTHESIOLOGY",)),
+    ("CO", "COLORADO SPRINGS CHAMBER OF COMMERCE AND EDC", ("COLORADO SPRINGS CHAMBER AND EDC",)),
+    ("CO", "COMMONSPIRIT", ("COMMON SPIRIT",)),
+    ("CO", "COMMUNITY ECONOMIC DEFENSE PROJECT", ("COMMUNITY FIRM",)),
+    ("CO", "GOWEST CREDIT UNION ASSOCIATION", ("GO WEST",)),
+    ("CO", "GREELEY EVANS WELD COUNTY SCHOOL DISTRICT 6", ("GREELEY EVANS WELD SCHOOL DISTRICT 6",)),
+    ("CO", "LOCKHEED MARTIN", ("LOCKHEED MARTIN SPACE SYSTEMS",)),
+    ("CO", "MOTION PICTURE ASSOCIATION", ("MPA",)),
+    ("CO", "NAIFA COLORADO", ("NATIONAL ASSOCIATION OF INSURANCE AND FINANCIAL ADVISERS",)),
+    ("CO", "NATIONAL ASSOCIATION OF THEATRE OWNERS", ("NATO",)),
+    ("CO", "PIKES PEAK AREA SCHOOL DISTRICT ALLIANCE", (
+        "PIKES PEAK SCHOOL DISTRICT ALLIANCE", "JLH CONSULTING AND PUBLIC AFFAIRS LLC PIKES PEAK SCHOOL DISTRICT ALLIANCE")),
+    ("CO", "POUDRE SCHOOL DISTRICT", ("POUDRE SCHOOL DISTRICT R 1",)),
+    ("CO", "ROCKY MOUNTAIN INSURANCE INFORMATION ASSOCIATION", ("ROCKY MOUNTAIN INSURANCE INFORMATION",)),
+    ("CO", "SOUL 2 SOUL SISTERS", ("SOUL2SOUL SISTERS",)),
+    ("CO", "URBAN LAND CONSERVANCY", ("URBAN LAN CONSERVANCY",)),
+    # Connecticut's testimony pages cut long names to initials.
+    ("CT", "ALLIANCE FOR AUTOMOTIVE INNOVATION", ("AUTO INNOVATORS",)),
+    ("CT", "AMERICAN ECONOMIC LIBERTIES PROJECT", ("AELP",)),
+    ("CT", "AMERICAN STAFFING ASSOCIATION", ("AMERICAN STAFFING ASSOC",)),
+    ("CT", "ASSOCIATION OF NATIONAL ADVERTISERS", ("ANA",)),
+    ("CT", "CT CONF OF IND COLLEGES", ("CCIC",)),
+    ("CT", "CT RIVER VALLEY CHAMBER", ("CT RIVER VALLEY CHAMBER OF COMM", "CRVCC")),
+    ("CT", "CT TRIAL LAWYERS ASSOCIATION", ("CT TRIAL LAWYERS ASSOC",)),
+    ("CT", "DEPT OF CONSUMER PROTECTION", ("DCP",)),
+    ("CT", "EASIE", ("SOEASIE COM",)),
+    ("CT", "FAIRFIELD COUNTY MEDICAL ASSOCIATION", ("FAIRFIELD COUNTY MED ASSN",)),
+    ("CT", "LEADINGAGE CONNECTICUT", ("LEADINGAGE CT RI",)),
+    ("CT", "NAACP CT STATE CONFERENCE", ("NAACP OF CT STATE CONFERENCE",)),
+    ("CT", "NATIONAL MULTIPLE SCLEROSIS SOCIETY", ("NATIONAL MS SOCIETY",)),
+    ("CT", "PEDIATRIC ASSOCIATES OF WESTERN CT", ("PEDIATRIC ASSOC WESTREN CT",)),
+    ("CT", "PRIVATE EQUITY STAKEHOLDER PROJECT", ("PESP",)),
+    ("CT", "RECEIVABLES MANAGEMENT ASSOCIATION INTERNATIONAL", ("RMAI",)),
+    ("CT", "STATE PRIVACY AND SECURITY COALITION", ("SPSC",)),
+    ("HI", "HAWAII STATE CHAPTER OF CHILDRENS JUSTICE CENTERS", ("CHILDREN S JUSTICE CENTER HAWAII STATE CHAPTER",)),
+    ("IL", "AFSCME COUNCIL 31", ("AFSME", "ASFCME", "COUNCIL 31 ASCFME 488")),
+    ("IL", "ARAB AMERICAN FAMILY SERVICES", ("AAFS",)),
+    ("IL", "COMMUNITY BEHAVIORAL HEALTHCARE ASSOCIATION", ("COMMUNITY MENTAL HEALTH AND SUBSTANCE USE PROVIDERS",)),
+    ("IL", "CONNECTIONS HEALTH", ("STEVE ROSEN CONNECTIONS HEALTH",)),
+    ("IL", "COOK COUNTY COLLEGE TEACHERS UNION", (
+        "5000 FACULTY AND STAFF IN THE COMMUNITY COLLEGES OF COOK COUNTY", "MEMBERS OF THE COOK COUNTY COLLEGE TEACHERS UNION")),
+    ("IL", "DISTRICT 47", ("D47",)),
+    ("IL", "EKO", ("EKO ORG",)),
+    ("IL", "FEDERATION OF INDEPENDENT ILLINOIS COLLEGES AND UNIVERSITIES", ("ILLINOIS PRIVATE COLLEGES", "PRIVATE COLLEGES IN ILLINOIS")),
+    ("IL", "ILASCD", ("IL ASCD",)),
+    ("IL", "ILLINOIS ASSOCIATION OF REHABILITATION FACILITIES", ("COMMUNITY MENTAL HEALTH PROVIDERS", "COMMUNITY I DD AND BH PROVIDERS")),
+    ("IL", "ILLINOIS ASSOCIATION OF SCHOOL BOARDS", ("IASB",)),
+    ("IL", "ILLINOIS ATTORNEY GENERAL", ("ILLINOIS ATTORNEY GENERAL S OFFICE",)),
+    ("IL", "ILLINOIS BANKERS ASSOCIATION", ("ILLINOIS BANKERS",)),
+    ("IL", "ILLINOIS BROADCASTERS ASSOCIATION", ("ILLINOIS BROADCASTER ASSOCIATION",)),
+    ("IL", "ILLINOIS MUNICIPAL LEAGUE", ("IML",)),
+    ("IL", "ILLINOIS NATIONAL ORGANIZATION FOR WOMEN", ("ILLINOIS NOW",)),
+    ("IL", "IMPACT CIL", (
+        "ANGELA BOTZ OF IMPACT CENTER FOR INDEPENDENT LIVING IN ALTON IL REPRESENTING PEOPLE WITH DISABILITIES IN OUR 6 COUNTIES WE SERVE",)),
+    ("IL", "LEAGUE OF WOMEN VOTERS OF ILLINOIS", ("4500 MEMBERS OF THE LEAGUE OF WOMEN VOTERS OF ILLINOIS",)),
+    ("IL", "NAMI MCHENRY COUNTY", ("NAMIMCH",)),
+    ("IL", "OAK PARK DISTRICT 97", ("D97",)),
+    ("IL", "RIVERSIDE HEALTHCARE", ("RIVERSIDE", "RIVERSIDE MEDICAL CENTER", "RIVERSIDE MILLER HEALTHCARE")),
+    ("IL", "SHRIVER CENTER ON POVERTY LAW", ("SHRIV",)),
+    ("MD", "ACLU OF MARYLAND", ("AMERICAN CIVIL LIBERTIES UNION OF MARYLAND",)),
+    ("MD", "AFSCME COUNCIL 3", ("AFSCME MARYLAND",)),  # its testimony is on Council 3's letterhead
+    ("MD", "ANNE ARUNDEL COUNTY PUBLIC SCHOOLS", ("AACPS", "SUPERINTENDENT ANNE ARUNDEL COUNTY PUBLIC SCHOOLS")),
+    ("MD", "BALTIMORE CITY PUBLIC SCHOOLS", ("BALTIMORE CITY PUBLIC SCHOOLS CEO",)),
+    ("MD", "CAREFIRST", ("CAREFIRST BLUECROSS BLUESHEILD",)),
+    ("MD", "CASA", ("WE ARE CASA",)),
+    ("MD", "CENTRO SOL", ("CENTROSOL",)),
+    ("MD", "CHAMBER OF PROGRESS", ("DIRECTOR STATE AND LOCAL GOVERNMENT RELATIONS NORTHEAST REGION",)),  # signed the letter
+    ("MD", "CITY OF ROCKVILLE", ("MAYOR OF ROCKVILLE",)),  # "Testimony of the Mayor and Council of Rockville"
+    ("MD", "COMPTROLLER OF MARYLAND", ("OFFICE OF THE COMPTROLLER",)),
+    ("MD", "CONSUMER DATA INDUSTRY ASSOCIATION", ("CDIA",)),
+    ("MD", "DELAWARE MARYLAND SYNOD ELCA", ("DELAWARE MARYLAND SYNOD OF THE ELCA",)),
+    ("MD", "HARRIS JONES AND MALONE", ("HJM",)),
+    ("MD", "HEALTH SERVICES COST REVIEW COMMISSION", ("MARYLAND HSCRC",)),
+    ("MD", "HOWARD COUNTY OFFICE OF COUNTY EXECUTIVE", ("HOWARD COUNTY EXECUTIVE",)),
+    ("MD", "LAMANCHA AI", ("LAMANCHA AI AND PARENT ADVOCATE",)),
+    ("MD", "LEAGUE OF WOMEN VOTERS OF MARYLAND", ("LWVMD", "LEAGUE OF WOMEN VOTERS MARYLAND")),
+    ("MD", "MARYLAND ALLIANCE FOR RACIAL EQUITY IN EDUCATION", ("MAREE",)),
+    ("MD", "MARYLAND DC DELAWARE BROADCASTERS ASSOCIATION", ("BROOKS PIERCE LLP MARYLAND DC DELAWARE BROADCASTERS ASSOCIATION",)),
+    ("MD", "MARYLAND INDEPENDENT COLLEGE AND UNIVERSITY ASSOCIATION", ("MICUA",)),
+    ("MD", "MARYLAND INFORMATION NETWORK", ("MARYLAND INFO NETWORK",)),
+    ("MD", "MARYLAND RETAILERS ASSOCIATION", ("MARYLAND RETAILERS ALLIANCE", "MD RETAILER S ALLIANCE")),
+    ("MD", "MARYLAND STATE DENTAL ASSOCIATION", ("MSDA",)),
+    ("MD", "MONTGOMERY COUNTY", ("MONTGOMERY COUNTY MD",)),
+    ("MD", "NAACP LEGAL DEFENSE AND EDUCATIONAL FUND", ("NAACP LEGAL DEFENSE FUND",)),
+    ("MD", "OFFICE OF THE ATTORNEY GENERAL", ("OAG",)),
+    ("MD", "OFFICE OF THE GOVERNOR", ("OFFICE OF GOVERNOR WES MOORE",)),
+    ("MD", "RAPE ABUSE AND INCEST NATIONAL NETWORK", ("RAINN",)),
+    ("MD", "REALPAGE", ("VP REALPAGE",)),
+    ("MD", "RIFKIN WEINER LIVINGSTON", ("RWL",)),
+    ("MO", "NATIONAL ASSOCIATION OF SOCIAL WORKERS MO CHAPTER", ("NATIONAL ASSOCIATION OF SOCIAL WORKERS",)),
+    ("WA", "ASSOCIATION OF WA HEALTHCARE PLANS", ("ASSOCIATION OF WASHINGTON HEALTH CARE PLANS",)),
+]
+STATE_ALIASES.update({(st, name): key for st, key, names in SAME_BODY for name in names})
+
+
+def _final(key: str, st: str | None = None) -> str:
+    """Where a chain of aliases ends: an alias may point at a name that is itself an alias."""
+    seen = set()
+    while key not in seen:
+        seen.add(key)
+        key = STATE_ALIASES.get((st, key)) or ALIASES.get(key, key)
+    return key
+
+
+ALIASES = {k: _final(v) for k, v in ALIASES.items()}
+STATE_ALIASES = {(st, k): _final(v, st) for (st, k), v in STATE_ALIASES.items()}
+
+# One filing in the name of several organizations: each is on record. Keys as in STATE_ALIASES.
+JOINT: dict[tuple[str, str], tuple[str, ...]] = {
+    ("CA", "CALIFORNIA CHAMBER OF COMMERCE LOCAL HEALTH PLANS OF CALIFORNIA"): ("California Chamber of Commerce", "Local Health Plans of California"),
+    ("MD", "BALTIMORE COUNTY STATES ATTORNEYS OFFICE MARYLAND STATES ATTORNEYS ASSOCIATION"): (
+        "Baltimore County State's Attorney's Office", "Maryland State's Attorneys' Association"),
+    ("MD", "MARYLAND STATE DENTAL ASSOCIATION MARYLAND SOCIETY OF ORAL AND MAXILLOFACIAL SURGEONS"): (
+        "Maryland State Dental Association", "Maryland Society of Oral & Maxillofacial Surgeons"),
+    ("MD", "MARYLAND YOUTH ADVISORY COUNCIL ASSOCIATED STUDENT CONGRESS OF BALTIMORE CITY"): (
+        "Maryland Youth Advisory Council", "Associated Student Congress of Baltimore City"),
+    ("MD", "MD POLICE CHIEFS ASSOC AND MD SHERIFFS ASSOC"): ("Maryland Police Chiefs Association", "Maryland Sheriffs Association"),
+    ("MD", "MSDE AND STATE BOARD OF EDUCATION"): ("Maryland State Department of Education", "Maryland State Board of Education"),
+}
+
+# Law and lobbying firms that signed up in their own name without naming the client they spoke for. Their entries
+# stay, marked "for_client": the position is a client's, so the site does not compare it as the firm's own. Each is a
+# law firm or a registered lobbying firm. A consultant who testified for himself, and a lawyer whose record does not
+# say, are not here. By state, with the organization's key.
+FOR_CLIENT: set[tuple[str, str]] = {
+    *(("CO", k) for k in ("AUGUST POLICY STRATEGIES", "CAPITOL FOCUS", "CLEAR STRATEGIES", "COLORADO ADVOCATES", "FULCRUM GROUP", "TRAVERSANT GROUP")),
+    ("CT", "MAYER BROWN"),
+    *(("MD", k) for k in (
+        "CARRINGTON AND ASSOCIATES", "COMPASS ADVOCACY", "COMPASS GOVERNMENT RELATIONS", "FUNK AND BOLTON P A", "HARRIS JONES AND MALONE",
+        "HUNTON ANDREWS KURTH", "LAW OFFICES OF BOSTON AND PLAUT", "MANIS CANNING AND ASSOCIATES", "MILES AND STOCKBRIDGE",
+        "PINNACLE ADVISER", "PROVIDENCE STRATEGIES", "PUBLIC POLICY PARTNERS", "RASMUSSEN GROUP", "RIFKIN WEINER LIVINGSTON", "VENABLE", "Z AND C")),
+    *(("MO", k) for k in ("ADASTRA STRATEGIES", "SPENCER FANE", "WINTON POLICY GROUP")),
+}
+# Names shown where no source spells the organization's own name well.
+DISPLAY = {
+    "RIFKIN WEINER LIVINGSTON": "Rifkin Weiner Livingston",
+    "BALTIMORE CITY PUBLIC SCHOOLS": "Baltimore City Public Schools", "CITY OF WEST HOLLYWOOD": "City of West Hollywood",
+    "COMMUNICATIONS WORKERS OF AMERICA DISTRICT 7": "Communications Workers of America, District 7",
+    "CONNECTIONS HEALTH": "Connections Health", "LEAGUE OF WOMEN VOTERS OF ILLINOIS": "League of Women Voters of Illinois",
+    "ILLINOIS ASSOCIATION OF REHABILITATION FACILITIES": "Illinois Association of Rehabilitation Facilities",
+    "MARYLAND DC DELAWARE BROADCASTERS ASSOCIATION": "Maryland-DC-Delaware Broadcasters Association",
+    "CCIA": "Computer & Communications Industry Association", "SIIA": "Software & Information Industry Association", "CTIA": "CTIA",
+    "SERVICE EMPLOYEES INTERNATIONAL UNION": "Service Employees International Union (SEIU)", "EPIC SYSTEMS": "Epic Systems",
+    "WALT DISNEY": "The Walt Disney Company", "X": "X Corp.",
+    "USTELECOM THE BROADBAND ASSOCIATION": "USTelecom - The Broadband Association",
 }
 # Names that can mean a different body in each state ("Office of the Governor", "El Paso County"). When one of these
 # appears in more than one state and never in a federal report, each state's is kept apart and named with its state.
@@ -181,12 +489,16 @@ STATE_PATTERNS = [("IL", re.compile(r"\bIRPOA\b|^I R P O A$"), "ILLINOIS RENTAL 
 
 def state_key(name: str, st: str) -> str:
     """The key for a name in one state's records, before any split of generic names."""
-    k = org_key(name)
-    k = STATE_ALIASES.get((st, k), k)
+    r = _reduce(name)
+    k = STATE_ALIASES.get((st, r)) or ALIASES.get(r, r)
     for s_, pat, to in STATE_PATTERNS:
         if s_ == st and pat.search(k):
             k = to
-    # The state's own initials mean the state: "AARP CT" in Connecticut's records is AARP Connecticut.
+    return _expand(k, st)
+
+
+def _expand(k: str, st: str | None) -> str:
+    """The state's own initials mean the state: "AARP CT" in Connecticut's records is AARP Connecticut."""
     return re.sub(rf"\b{st}\b", STATE_NAMES[st].upper(), k) if st in STATE_NAMES else k
 
 
@@ -202,16 +514,37 @@ NOT_ORGS = re.compile(
     r"^(mr|mrs|ms|dr)\.?(\s*(&|and)\s*(mr|mrs|ms)\.?\b.*)?$|^(home|sefl|law firm|law office)$|\bmy (own|employees)\b|"
     r"^myself\b|^individuals? with\b|^individual \w+ supporter$|^student at\b|^i am\b|^representing\b|\bvolunteer$|"
     r"\blcsw\b|\bschool parent$|^not applicable$|"
-    r"^sdo$",  # Connecticut: filed by a legislator's office
+    r"^sdo$|"  # Connecticut: filed by a legislator's office
+    # Job titles, candidates, and "City of" cut off from the city's name.
+    r"\bintern$|^council(m[ae]n|wom[ae]n|member)\b|\bcouncil(m[ae]n|wom[ae]n|member)$|\bfor (congress|governor|senate|delegate)$|"
+    r"^(city|county|town|village) of$",
     re.I,
 )
+# A person with a degree after the name ("Quentin Reul, Ph.D."). A practice, clinic or law office named for one is kept.
+_DEGREE = re.compile(r"^[^,]+,?\s+(ph\.?\s?d|msw|lcpc|psy\.?d|ed\.?d)\.?$", re.I)
+_PRACTICE = re.compile(r"\b(law|offices?|group|associates|center|clinic|practice|counseling|therapy|pllc|llc|inc)\b", re.I)
+# Entries no general rule can tell from an organization's name: people, job titles, descriptions, form entries, and
+# letters whose writer speaks for no one else. By state, in lower case.
+NOT_ORGS_IN: dict[str, set[str]] = {
+    "IL": {"j christopher", "steve patrick", "sangamon valley parent", "deaf and spouse of deaf", "deaf tax payer", "self, students and teachers",
+           "licensed profession counselor", "educator and teacher", "educator, nea", "educator, professional development organization",
+           "mental health professionals", "deaf and hard of hearing students-children", "domestic violence", "illinois", "laura davis party",
+           "people whose lives are affected by mental illnesses", "people with disabilities in will and grundy counties",
+           "school code - cyberbullying students and teachers"},
+    "MD": {"mga", "hcas"},  # a delegate; a parent's own letter
+}
 
 
 _SIDE = {"support": 2, "oppose": 2, "amend": 1}
+_CARRIED = ("earlier", "condition", "comment")  # optional fields of a state row, passed through to the site unchanged
 
 
-def is_org(name: str) -> bool:
-    return bool((name or "").strip()) and not NOT_ORGS.search(name.strip())
+def is_org(name: str, st: str | None = None) -> bool:
+    """Whether an entry names an organization; `st` also applies the entries known to be otherwise in that state."""
+    n = " ".join((name or "").split())
+    if not n or NOT_ORGS.search(n) or (_DEGREE.search(n) and not _PRACTICE.search(n)):
+        return False
+    return n.lower() not in NOT_ORGS_IN.get(st or "", ())
 
 
 def org_key(name: str) -> str:
@@ -220,13 +553,37 @@ def org_key(name: str) -> str:
     return ALIASES.get(s, s)
 
 
+_SKIPPED_INITIALS = {"OF", "THE", "AND", "FOR", "A", "AN", "IN", "ON", "TO"}
+
+
+def _spelled_out(initials: str, words: str) -> bool:
+    """Whether `words` is what `initials` stand for: CCIA, "CONSUMER CREDIT INDUSTRY ASSOCIATION"."""
+    w = re.findall(r"[A-Z0-9]+", words)
+    letters = re.sub(r"[^A-Z0-9]", "", initials)
+    return len(w) > 1 and letters in {"".join(x[0] for x in w), "".join(x[0] for x in w if x not in _SKIPPED_INITIALS)}
+
+
 def _reduce(name: str) -> str:
     """The comparison key before ALIASES: case, punctuation and corporate suffixes dropped."""
-    s = (name or "").upper().replace("&", " AND ")
-    s = re.sub(r"\(.*?\)", " ", s)  # "(FORMERLY ...)", "(AMD)"
-    s = re.sub(r"\bD/?B/?A\b.*$", " ", s)  # "X dba Y": keep X
+    s = unicodedata.normalize("NFKD", html.unescape(name or ""))  # "Wiley &AMP; Sons"; "La Cañada" and "La Canada"
+    s = "".join(c for c in s if not unicodedata.combining(c)).upper().replace("&", " AND ")
+    s = re.sub(r"\bO\.\s?B\.\s?O\b\.?", "OBO", s)
+    s = re.sub(r"\b([FAD])\s?[/.]\s?([KB])\s?[/.]\s?A\b\.?", r"\1\2A", s)  # "F/K/A", "D.B.A."
+    # The client in brackets after the firm that files: "CJ Lake, LLC (on behalf of California State Senate)".
+    client = re.search(r"\(\s*(?:ON BEHALF OF|OBO)\b[\s:]*(.*?)\s*\)?\s*$", s)
+    if client and client.group(1):
+        s = client.group(1)
+    # Initials followed by what they stand for go by the full name: "CCIA (Consumer Credit Industry Association)" is
+    # not the Computer & Communications Industry Association.
+    full = re.match(r"^\s*([A-Z0-9.]{3,8})\s*\(\s*([^()]+?)\s*\)\s*$", s)
+    if full and _spelled_out(full.group(1), full.group(2)):
+        s = full.group(2)
+    s = re.sub(r"\([^()]*\)", " ", s)  # "(FORMERLY ...)", "(AMD)"
+    s = re.sub(r"\((?:FORMERLY|FKA|DBA|AKA)\b[^()]*$", " ", s)  # a bracket the source left open
+    s = re.sub(r"\bDBA\b.*$", " ", s)  # "X dba Y": keep X
     s = re.sub(r"[^A-Z0-9 ]", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\bHAWAI I\b", "HAWAII", s)  # "Hawaiʻi", whichever mark stands for the okina
     # "Firm on behalf of Client" and "Client c/o Firm" name the client; "X aka Y" and "Y fka X" the current name.
     s = re.sub(r"^.*\b(ON BEHALF OF|OBO)\s+", "", s)
     s = re.sub(r"\s+(C O|CARE OF)\s+.*$", "", s)
@@ -244,20 +601,31 @@ def slug(key: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", key.lower()).strip("-")[:80] or "org"
 
 
-_SMALL = {"AND", "THE", "FOR", "OF", "IN", "ON", "TO", "AT", "BY"}
+_SMALL = {"AND", "THE", "FOR", "OF", "IN", "ON", "TO", "AT", "BY", "AS", "ITS"}
 _WORDS = {"INC", "CO", "ACT", "NEW", "ONE", "OUR", "ALL", "AIR", "ART", "CAR", "LAW", "OIL", "GAS", "TAX", "SEA", "SKY",
           "SUN", "BIG", "BAY", "RED", "WAY", "CAN", "HOME", "NET", "WEB", "BOX", "KEY", "USE", "ELI", "DOW", "JOE", "ANN",
-          "BAR", "FAN", "FUN", "INN", "LAB", "MAP", "PET", "TOP", "TEA", "ICE", "ST", "EL"}
+          "BAR", "FAN", "FUN", "INN", "LAB", "MAP", "PET", "TOP", "TEA", "ICE", "ST", "EL",
+          "AID", "ARM", "EGG", "FED", "GAP", "GEN", "HAT", "MED", "MID", "MT", "OLD", "PIT", "SAN", "SIX", "TOY", "TWO", "WIN", "WIZ", "YUM", "ZOO"}
 _KNOWN = {"AARP": "AARP", "CTIA": "CTIA", "FEDEX": "FedEx", "PHRMA": "PhRMA", "NCTA": "NCTA", "SIIA": "SIIA", "CCIA": "CCIA",
           "AHIP": "AHIP", "USTELECOM": "USTelecom", "TECHNET": "TechNet", "OPENAI": "OpenAI", "NVIDIA": "NVIDIA",
           "PAYPAL": "PayPal", "LINKEDIN": "LinkedIn", "YOUTUBE": "YouTube", "TIKTOK": "TikTok", "SPACEX": "SpaceX",
-          "BYTEDANCE": "ByteDance", "MASTERCARD": "Mastercard", "JPMORGAN": "JPMorgan", "SALESFORCE": "Salesforce"}
+          "BYTEDANCE": "ByteDance", "MASTERCARD": "Mastercard", "JPMORGAN": "JPMorgan", "SALESFORCE": "Salesforce",
+          "INCOMPAS": "INCOMPAS", "GMBH": "GmbH", "PWC": "PwC", "LTD": "Ltd", "MGMT": "Mgmt"}
 
 
-def display_name(names: list[str], key: str | None = None) -> str:
+def _own_name(name: str) -> str:
+    """The organization's name without the firm that filed for it: "Tiber Creek Group obo Siemens Healthineers"."""
+    m = re.search(r"\b(?:on behalf of|obo|o\.\s?b\.\s?o\.?)[\s:]+(?:the\s+)?(.+?)\s*$", html.unescape(name), re.I)
+    return re.sub(r"\)$", "", m.group(1)) if m and "(" not in m.group(1) else html.unescape(name)
+
+
+def display_name(names: list[str], key: str | None = None, initials: set[str] | frozenset[str] = frozenset()) -> str:
     """The best spelling among those seen: a spelling of the key itself beats a misspelling joined to it by ALIASES;
     mixed case beats ALL CAPS; initials kept in capitals beat initials in title case ("NRDC" over "Nrdc"), and a word
-    in title case beats the same word shouting ("Common Cause" over "Common CAUSE"); then the tidiest, the shortest."""
+    in title case beats the same word shouting ("Common Cause" over "Common CAUSE"); then the tidiest, the shortest.
+    "National Association of Theatre Owners (NATO)" beats "NATO (National Association of Theatre Owners)".
+    `initials` are names known to be initials ("COST", "DEEP"), which are not softened to a word."""
+    names = [_own_name(n) for n in names]
     caps = {w for n in names for w in re.findall(r"[A-Za-z0-9]+", n) if w == w.upper() and re.search("[A-Z]", w) and len(w) <= 4}
     titled = {w.upper() for n in names for w in re.findall(r"[A-Za-z]+", n) if w != w.upper()}
 
@@ -265,28 +633,27 @@ def display_name(names: list[str], key: str | None = None) -> str:
         ws = re.findall(r"[A-Za-z0-9]+", n)
         return sum(1 for w in ws if w != w.upper() and w.upper() in caps and w.upper() not in _WORDS | _SMALL) + sum(
             1 for w in ws if n != n.upper() and w == w.upper() and (len(w) >= 4 or w == "ST") and w in titled)
-    mixed = [n for n in names if n != n.upper()]
-    pool = mixed or names
-    if key:
-        own = [n for n in pool if _reduce(n) == key]
-        pool = own or pool
-    best = min(pool, key=lambda n: (odd_case(n), bool(re.search(r"\.\s+(Inc|LLC)\b|,\s*$", n)), len(n), n))
-    if best == best.upper():  # every source shouts: soften it, keeping acronyms (AARP, CTIA, IBM) and brand spellings
+    pool = [n for n in names if key and _reduce(n) == key] or names
+    pool = [n for n in pool if n != n.upper()] or pool
+    best = min(pool, key=lambda n: (odd_case(n), bool(re.match(r"[A-Z]{3,8}\s*\(", n)), bool(re.search(r"\.\s+(Inc|LLC)\b|,\s*$", n)), len(n), n))
+    if best == best.upper() and best not in initials:  # every source shouts: soften it, keeping acronyms (AARP, CTIA, IBM) and brand spellings
         def fmt(part: str, lower_small: bool) -> str:
             core = re.sub(r"[^A-Z]", "", part)
+            if re.fullmatch(r"[A-Z]&[A-Z]", part):
+                return part  # M&T, not Mt.
             if core in _KNOWN:
                 return part.replace(core, _KNOWN[core])
             if part in _SMALL:
                 return part.lower() if lower_small else part.capitalize()
-            if core and len(core) <= 3 and core not in _WORDS:
-                return part
+            if core and core not in _WORDS and "'" not in part and (len(core) <= 3 or not re.search("[AEIOUY]", core)):
+                return part  # initials, or letters no word is made of (KPMG, UPMC)
             return part.capitalize()
         best = " ".join("-".join(fmt(p, i > 0 and j == 0) for j, p in enumerate(w.split("-")))
                         for i, w in enumerate(best.split()))
     # Title-cased acronyms in some sources ("Anthropic Pbc", "Ai Futures Project", "Seiu California").
     return re.sub(r"\b(Pbc|Llc|Llp|Ai|Usa|Ibm|Aarp|Ctia|Seiu|Aclu|Afl-Cio|Afscme|Naacp|Ccia|Siia|Bsa|Iti|Cta|Nfib|Hr|Nrdc|Tasb|Cbia|"
-                  r"Surj|Acli|Rainn|Nascar|Shrm|Irpoa|Nasw|Csms|Bcrw|Adp|32bj)\b",
-                  lambda m: m.group(0).upper(), best)
+                  r"Surj|Acli|Rainn|Nascar|Shrm|Irpoa|Nasw|Csms|Bcrw|Adp|32bj|Ufcw|Iatse|Ifpte|Naiop|Ustelecom|Pllc)\b",
+                  lambda m: _KNOWN.get(m.group(0).upper(), m.group(0).upper()), best)
 
 
 def _bills_index() -> dict[str, dict]:
@@ -296,6 +663,25 @@ def _bills_index() -> dict[str, dict]:
         if r.get("tier") in (1, 2):
             out[r["id"]] = {"tier": r["tier"], "stage": r["stage"], "title": r["title"], "identifier": r["identifier"],
                             "state": r["jurisdiction"]["code"]}
+    return out
+
+
+def _in_house(fed: dict) -> dict[str, set[str]]:
+    """Client name -> the quarters in which it filed its own report on AI."""
+    out: dict[str, set[str]] = {}
+    for e in [e for v in (fed.get("by_bill") or {}).values() for e in v] + (fed.get("ai_general") or []):
+        if e.get("registrant") and org_key(e["registrant"]) == org_key(e["client"]):
+            out.setdefault(e["client"], set()).add(e["period"])
+    return out
+
+
+def _add_amounts(a: dict, a_own: set[str], b: dict, b_own: set[str]) -> dict:
+    """Two federal records of one organization, added by quarter (or by year). An organization's own report already
+    includes what it paid outside firms, so where only one of the two has such a report, its amount stands alone."""
+    out = {}
+    for p in sorted(set(a) | set(b)):
+        only = [r for r, own in ((a, a_own), (b, b_own)) if p in own and p in r]
+        out[p] = only[0][p] if len(only) == 1 else a.get(p, 0) + b.get(p, 0)
     return out
 
 
@@ -312,35 +698,53 @@ def build() -> dict:
         st = s.get("state") or p.stem.upper()
         for rows in (s.get("by_bill") or {}).values():
             for row in rows:
-                if is_org(row["organization"]):
-                    seen_in.setdefault(state_key(row["organization"], st), set()).add(st)
+                if is_org(row["organization"], st):
+                    for n in JOINT.get((st, _reduce(row["organization"])), (row["organization"],)):
+                        seen_in.setdefault(state_key(n, st), set()).add(st)
+    # Names given in capitals by a source that does not write in capitals: initials, not words ("COST", "DEEP").
+    initials: set[str] = set()
+    for p, s in state_files:
+        filed_names = {" ".join(r["organization"].split()) for rows in (s.get("by_bill") or {}).values() for r in rows}
+        if sum(n == n.upper() for n in filed_names) * 2 < len(filed_names):
+            initials |= {n for n in filed_names if re.fullmatch(r"[A-Z0-9.&-]{2,7}(, [A-Z0-9.&-]{2,7})*", n)}
     split = {k for k, sts in seen_in.items() if len(sts) > 1 and k not in fed_keys and GENERIC.search(k)}
     qualified: dict[str, str] = {}  # key -> the state it was split off for
     in_state: dict[tuple[str, str], str] = {}  # (state, name as filed) -> key, for the site's state-scoped links
+    on_bill: dict[tuple[str, str], str] = {}  # (bill, name as filed) -> key, for the names in BILL_ALIASES
 
-    def org(name: str, st: str | None = None) -> dict:
+    def org(name: str, st: str | None = None, rid: str = "") -> dict:
         k = org_key(name)
-        if st:
+        if st and (rid, _reduce(name)) in BILL_ALIASES:
+            k = on_bill[(rid, " ".join(name.split()))] = BILL_ALIASES[(rid, _reduce(name))]
+        elif st:
             k = state_key(name, st)
             if k in split:
                 k = f"{k} {st}"
                 qualified[k] = st
             in_state[(st, " ".join(name.split()))] = k
-        o = orgs.setdefault(k, {"key": k, "names": set(), "federal": None, "states": {}})
+        o = orgs.setdefault(k, {"key": k, "names": set(), "spelled": {}, "federal": None, "in_house": set(), "states": {}})
         o["names"].add(" ".join(name.split()))
+        # The organization's own name, not one an alias led here: 0 as it stands, 1 with the state's initials in it.
+        plain = k[: -len(st) - 1] if k in qualified else k
+        if plain in (_reduce(name), _expand(_reduce(name), st)):
+            o["spelled"][" ".join(name.split())] = int(plain != _reduce(name))
         return o
 
+    in_house = _in_house(fed)
     for name, f in (fed.get("orgs") or {}).items():
         o = org(f["name"])
         o["names"].update(f.get("names", []))
+        o["spelled"].update({n: 0 for n in f.get("names", []) if _reduce(n) == o["key"]})
         prev = o["federal"]
+        own = set().union(*(in_house.get(n, ()) for n in {f["name"], *f.get("names", [])}))
         if prev:  # two federal spellings that reduce to one key: add them up
-            for k in ("ai_spend", "ai_reports"):
-                prev[k] = (prev.get(k) or 0) + (f.get(k) or 0)
-            for y, v in (f.get("total_by_year") or {}).items():
-                prev.setdefault("total_by_year", {})[y] = prev["total_by_year"].get(y, 0) + v
-            for p, v in (f.get("ai_spend_by_period") or {}).items():
-                prev["ai_spend_by_period"][p] = prev["ai_spend_by_period"].get(p, 0) + v
+            had = o["in_house"]
+            prev["ai_spend_by_period"] = _add_amounts(prev.get("ai_spend_by_period") or {}, had, f.get("ai_spend_by_period") or {}, own)
+            prev["ai_spend"] = round(sum(prev["ai_spend_by_period"].values()))
+            prev["ai_reports"] = (prev.get("ai_reports") or 0) + (f.get("ai_reports") or 0)
+            prev["total_by_year"] = _add_amounts(prev.get("total_by_year") or {}, {p[:4] for p in had},
+                                                 f.get("total_by_year") or {}, {p[:4] for p in own}) or None
+            o["in_house"] = had | own
             merged = {b["id"]: dict(b) for b in prev["bills"]}
             for b in f["bills"]:
                 if b["id"] in merged:
@@ -351,10 +755,10 @@ def build() -> dict:
             prev["firms"] = sorted(set(prev["firms"]) | set(f["firms"]))
             prev["activities"] = (prev["activities"] + f["activities"])[:12]
             prev["latest"] = max(prev["latest"] or "", f["latest"] or "") or None
-            prev["ai_reports"] = prev.get("ai_reports") or 0
         else:
-            o["federal"] = {k: v for k, v in f.items() if k not in ("name", "names")}
+            o["federal"], o["in_house"] = {k: v for k, v in f.items() if k not in ("name", "names")}, own
 
+    joint: dict[tuple[str, str], list[str]] = {}  # (state, name as filed) -> the keys of the organizations it names together
     sources = {}
     aliases = json.loads((DATA / "aliases.json").read_text()) if (DATA / "aliases.json").exists() else {}
     for p, s in state_files:
@@ -366,32 +770,52 @@ def build() -> dict:
             if rid not in bills:
                 continue
             for row in rows:
-                if not is_org(row["organization"]):
+                filed = " ".join(row["organization"].split())
+                if not is_org(filed, st):
                     continue
-                o = org(row["organization"], st)
-                stt = o["states"].setdefault(st, {"bills": {}, "spend": None})
-                cur = stt["bills"].get(rid)
-                new = {"position": row.get("position", "lobbied"), "date": row.get("date")}
-                # The newest record wins. Two records from the same day (two lobbyists for one organization, one
-                # filing "support" and the other "monitor") keep the one that takes a side.
-                if not cur or (new["date"] or "") > (cur["date"] or "") or (
-                        (new["date"] or "") == (cur["date"] or "") and _SIDE.get(new["position"], 0) >= _SIDE.get(cur["position"], 0)):
-                    stt["bills"][rid] = new
+                for i, name in enumerate(JOINT.get((st, _reduce(filed)), (filed,))):
+                    o = org(name, st, rid)
+                    if (st, _reduce(filed)) in JOINT:
+                        joint.setdefault((st, filed), []).append(o["key"])
+                    if i == 0:
+                        in_state.setdefault((st, filed), o["key"])  # a joint name leads to the first organization in it
+                    stt = o["states"].setdefault(st, {"bills": {}, "spend": None})
+                    cur = stt["bills"].get(rid)
+                    new = {"position": row.get("position", "lobbied"), "date": row.get("date"), **{f: row[f] for f in _CARRIED if row.get(f)}}
+                    if (st, o["key"]) in FOR_CLIENT:
+                        new["for_client"] = True
+                    # The newest record wins. Two records from the same day (two lobbyists for one organization, one
+                    # filing "support" and the other "monitor") keep the one that takes a side.
+                    wins = not cur or (new["date"] or "") > (cur["date"] or "") or (
+                        (new["date"] or "") == (cur["date"] or "") and _SIDE.get(new["position"], 0) >= _SIDE.get(cur["position"], 0))
+                    keep, other = (new, cur) if wins else (cur, new)
+                    if other and other["position"] == keep["position"]:  # one position under two spellings: keep what either one adds
+                        keep = {**{f: other[f] for f in _CARRIED if other.get(f)}, **keep}
+                    stt["bills"][rid] = keep
+        # The table lists one filer under every spelling of its name found on bills, each time with the same total, so
+        # an amount is counted once for an organization. Two different totals are two filers and are added.
+        amounts: dict[str, dict[float, dict]] = {}
         for name, sp in spending.items():
-            k = in_state.get((st, " ".join(name.split()))) or org_key(name)
+            k = in_state.get((st, " ".join(name.split()))) or state_key(name, st)
             if k in orgs and st in orgs[k]["states"]:
-                cur = orgs[k]["states"][st]["spend"]
-                orgs[k]["states"][st]["spend"] = {**sp, "amount": (cur or {}).get("amount", 0) + (sp.get("amount") or 0)}
+                amounts.setdefault(k, {})[sp.get("amount") or 0] = sp
+        for k, by_amount in amounts.items():
+            orgs[k]["states"][st]["spend"] = {**next(iter(by_amount.values())), "amount": round(sum(by_amount), 2)}
 
     out = []
     for k, o in orgs.items():
         fedb = [b for b in (o["federal"] or {}).get("bills", []) if b["id"] in bills]
         state_bills = {rid: v for st in o["states"].values() for rid, v in st["bills"].items()}
-        positions = [v["position"] for v in state_bills.values()]
+        positions = [v["position"] for v in state_bills.values() if not v.get("for_client")]
+        filed = sorted(o["names"])
+        best = min(o["spelled"].values(), default=None)
+        shown = DISPLAY.get(k) or display_name([n for n in filed if o["spelled"].get(n) == best], None, initials)
+        # Named with its state: a chapter that filed under the national body's name, or a name each state has its own body for.
+        place = qualified.get(k) or next((st for st in o["states"] if k in CHAPTERS.get(st, ())), None)
+        if place and STATE_NAMES.get(place, place).lower() not in shown.lower():
+            shown = re.sub(r"\s*\([A-Z]+\)$", "", shown) + f" ({STATE_NAMES.get(place, place)})"
         rec = {
-            "key": k, "slug": slug(k), "aka": sorted(o["names"])[:8],
-            "name": display_name(sorted(o["names"]), k[: -len(qualified[k]) - 1] if k in qualified else k)
-            + (f" ({STATE_NAMES.get(qualified[k], qualified[k])})" if k in qualified else ""),
+            "key": k, "slug": slug(k), "aka": filed[:8], "name": shown,
             "federal": ({**o["federal"], "bills": fedb} if o["federal"] else None),
             "states": {st: {"bills": [{"id": rid, **v} for rid, v in sorted(d["bills"].items())], "spend": d["spend"]}
                        for st, d in sorted(o["states"].items())},
@@ -417,9 +841,11 @@ def build() -> dict:
             r["slug"] = f"{r['slug']}-{zlib.crc32(r['key'].encode()) % 10000}"
         seen.add(r["slug"])
     out.sort(key=lambda r: (-r["rank_spend"], -r["bill_count"], r["name"]))
-    names = {n: r["slug"] for r in out for n in r["aka"]}
-    for r in out:
-        for n in orgs[r["key"]]["names"]:
+    # A name two organizations share leads to the one in federal reports, else to the first in the list; the state's
+    # own links below are exact.
+    names: dict[str, str] = {}
+    for r in sorted(out, key=lambda r: r["federal"] is None):
+        for n in sorted(orgs[r["key"]]["names"]):
             names.setdefault(n, r["slug"])
     # A name filed in one state that leads somewhere else than the same name does overall ("IEA" in Illinois,
     # "Office of the Governor" in Hawaii).
@@ -428,13 +854,62 @@ def build() -> dict:
     for (st, n), k in in_state.items():
         if k in slug_of and names.get(n) != slug_of[k]:
             state_slugs.setdefault(st, {})[n] = slug_of[k]
-    return {"generated": NOW, "slugs": names, "state_slugs": state_slugs, "federal": {k: fed.get(k) for k in ("retrieved_at", "complete", "totals_complete", "disclaimer", "spend_note")},
+    bill_slugs: dict[str, dict[str, str]] = {}  # the same, for a name that means another organization on one bill
+    for (rid, n), k in on_bill.items():
+        if k in slug_of:
+            bill_slugs.setdefault(rid, {})[n] = slug_of[k]
+    return {"generated": NOW, "slugs": names, "state_slugs": state_slugs, "bill_slugs": bill_slugs,
+            "joint_slugs": _joint_slugs(joint, slug_of), "federal": {k: fed.get(k) for k in ("retrieved_at", "complete", "totals_complete", "disclaimer", "spend_note")},
             "states": sources, "orgs": out}
+
+
+def _joint_slugs(joint: dict, slug_of: dict) -> dict[str, dict[str, list[str]]]:
+    """{state: {name as filed: [slugs]}} for one filing made by several organizations, so a bill page can list each."""
+    out: dict[str, dict[str, list[str]]] = {}
+    for (st, n), keys in joint.items():
+        out.setdefault(st, {})[n] = [slug_of[k] for k in dict.fromkeys(keys) if k in slug_of]
+    return out
+
+
+def redirects(old: dict, new: dict, known: dict[str, str]) -> dict[str, str]:
+    """Old page address -> current one, for organizations whose slug changed (a merge, a split, a corrected name).
+    A page that is gone points to the page most of its filed names now lead to. Kept from run to run in
+    data/org_redirects.json, so links to an old address keep working."""
+    have = {o["slug"] for o in new["orgs"]}
+    by_key = {o["key"]: o["slug"] for o in new["orgs"] if o.get("key")}
+    moves = dict(known)
+    for o in old.get("orgs", []):
+        if o["slug"] in have:
+            continue
+        votes: dict[str, int] = {}
+        for st in list(o["states"]) or [None]:
+            for n in [o["name"], *o["aka"]]:
+                to = (new["state_slugs"].get(st) or {}).get(n) or new["slugs"].get(n) or (
+                    by_key.get(state_key(n, st)) if st else by_key.get(org_key(n)))
+                if to:
+                    votes[to] = votes.get(to, 0) + 1
+        if votes:
+            moves[o["slug"]] = max(sorted(votes), key=votes.get)
+    out = {}
+    for a in sorted(moves):
+        to, seen = moves[a], {a}
+        while to not in have and to in moves and to not in seen:
+            seen.add(to)
+            to = moves[to]
+        if a not in have and to in have:
+            out[a] = to
+    return out
 
 
 def main() -> None:
     data = build()
+    old = json.loads(OUT.read_text()) if OUT.exists() else {}
+    known = json.loads(REDIRECTS.read_text()) if REDIRECTS.exists() else {}
+    moved = redirects(old, data, known)
+    if {**old, "generated": None} == {**json.loads(json.dumps(data)), "generated": None}:
+        data["generated"] = old["generated"]  # nothing changed: no new commit, and no new build of the site
     write_atomic(OUT, json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+    write_atomic(REDIRECTS, json.dumps(moved, ensure_ascii=False, indent=0))
     print(f"Organizations: {len(data['orgs'])} lobbying on AI; states with records: {', '.join(data['states']) or 'none'}")
 
 
