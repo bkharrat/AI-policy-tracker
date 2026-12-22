@@ -1,0 +1,80 @@
+{
+ "id": "us-119-hr-11607",
+ "jurisdiction": {
+  "code": "US",
+  "name": "Congress",
+  "level": "federal"
+ },
+ "session": "119th Congress",
+ "identifier": "H.R. 11607",
+ "title": "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes.",
+ "summary": {
+  "text": null,
+  "source": "title_only",
+  "url": null
+ },
+ "tier": 1,
+ "inclusion_reason": "AI term in title; no text available yet",
+ "topics": [
+  "government-use"
+ ],
+ "topics_overridden": false,
+ "stage": "in_committee",
+ "cleared_committee": false,
+ "stage_history": [
+  {
+   "stage": "in_committee",
+   "date": "2026-12-21"
+  },
+  {
+   "stage": "introduced",
+   "date": "2026-12-21"
+  }
+ ],
+ "dates": {
+  "introduced": "2026-12-21",
+  "last_action": "2026-12-21",
+  "enacted": null,
+  "effective": null,
+  "session_ends": "2027-01-03"
+ },
+ "last_action": {
+  "text": "Referred to the House Committee on Oversight and Government Reform.",
+  "chamber": null
+ },
+ "sponsors": [
+  {
+   "name": "Rep. Panetta, Jimmy [D-CA-19]",
+   "party": "D",
+   "role": "primary",
+   "district": "19"
+  },
+  {
+   "name": "Rep. Min, Dave [D-CA-47]",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "47"
+  }
+ ],
+ "votes": [],
+ "signals": {
+  "days_since_action": 1,
+  "bipartisan_share": 0.0,
+  "lobbying_filings": 0,
+  "momentum": 0.199
+ },
+ "lobbying": [],
+ "similar_bills": [],
+ "headlines": [],
+ "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/11607/text",
+ "has_text": false,
+ "flags": [],
+ "sources": [
+  {
+   "name": "Congress.gov",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11607",
+   "retrieved_at": "2026-12-22T16:02:12Z"
+  }
+ ],
+ "updated_at": "2026-12-22T16:02:12Z"
+}
