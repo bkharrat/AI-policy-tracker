@@ -71,12 +71,17 @@ BILL_RE = re.compile(
     r"(?:(?P<hr>H\.? ?R)|(?P<ch>[HS]))\.? ?"                # H.R. or HR, else H or S
     r"(?:(?P<kind>J|Con|CON)?\.? ?(?P<res>Res|RES)\.? ?)?"  # J.Res. / Con.Res. / Res.
     r"(?P<num>[1-9]\d{0,4})"
-    r"(?!\d|[.,]\d| ?- ?\d)"                                # not 123456, 3.5, 1,000 or 119-21
+    r"(?!\d|[.,]\d| ?- ?(?!11\dth)\d)"                      # not 123456, 3.5, 1,000 or 119-21; "H.R. 6875 - 119th" is
     r"(?:(?!\w)|(?=[A-Z][a-z]))"                            # not "5G"; allows "H.R. 2866No Visas Act"
 )
 # Wording right after a bill number that places it in an earlier Congress. Reports for 2025 and 2026 still
 # name bills of the 118th Congress, and the same number belongs to a different bill in the 119th.
-EARLIER_CONGRESS = re.compile(r"11[0-8]th|(previous|prior|last) congress|\bAct,? (of )?20(1\d|2[0-4])\b", re.I)
+EARLIER_CONGRESS = re.compile(r"11[0-8]th|(previous|prior|last) congress", re.I)
+EARLIER_YEAR = re.compile(r"\bAct,? (of )?20(1\d|2[0-4])\b", re.I)
+NEXT_ITEM = re.compile(r";|(?<![\w.])(?:H\. ?R\.|HR|S\.) ?(?:X{2,}|_{2,}|\d)")  # where the text about one bill ends
+IN_PAREN = re.compile(r"[\s/,&]*(?:(?:and|or)[\s/,&]*)*", re.I)  # what stands between bill numbers in one parenthesis
+# Two items run together: "S.1792H.R.3460", "S. 2750SANDBOX Act".
+GLUED = re.compile(r"(?<![\w.'’])((?:H\. ?R\.|HR|S\.) ?\d{1,5})(?=H\.? ?R\.? ?\d|S\. ?\d|[A-Z]{3,})")
 # The same, before the number: "118th Congress: S. 1213: ..." (a heading that covers the bills listed after it),
 # "118th Congress S. 1213", and "Recycling Infrastructure and Accessibility Act of 2023 (S. 1189, H.R. 6159)".
 # "Draft legislation from 118th Congress - all provisions" is about one item, not a heading.
@@ -304,7 +309,7 @@ def named_bills(text: str | None, year: int | None, titles: dict[str, BillTitle]
     congress = CONGRESS_BY_YEAR.get(year)
     if not congress or not text:
         return [], [], []
-    text = " ".join(text.split())
+    text = GLUED.sub(r"\1 ", " ".join(text.split()))
     found = []  # (start, end, chamber, id)
     for m in BILL_RE.finditer(text):
         if m["res"]:
@@ -329,13 +334,25 @@ def named_bills(text: str | None, year: int | None, titles: dict[str, BillTitle]
         left, right = found[first][0], found[last][1]
         before = text[max(found[first - 1][1] if first else 0, left - SIDE):left]
         after = text[right:min(found[last + 1][0] if last + 1 < len(found) else len(text), right + SIDE)]
-        if EARLIER_CONGRESS.search(text[end:end + 90].split(";")[0]):  # "H.R. 4366 (118th Congress)", "S.2714, CREATE AI Act of 2023"
+        # "Affordable Connectivity Program Extension Act of 2024 (H.R. 6929/H.Res. 1119/S. 3565)": in a list of
+        # numbers in parentheses, the title in front of them is every number's.
+        paren = text.rfind("(", 0, start)
+        listed = paren >= 0 and IN_PAREN.fullmatch(BILL_RE.sub("", text[paren + 1:start]))
+        if listed:
+            before = text[max([e for _, e, *_ in found if e <= paren] + [0, paren - SIDE]):paren + 1]
+        # "H.R. 4366 (118th Congress)", "S.2714, CREATE AI Act of 2023", but not the year of the next item: in "S. 1367 -
+        # NO FAKES Act S. XXXX - ... Act of 2024", or after the parenthesis that holds the number.
+        beside = NEXT_ITEM.split(text[right:right + 90])[0]
+        if EARLIER_CONGRESS.search(beside) or EARLIER_YEAR.search(beside.split(")")[0] if listed else beside):
             continue
         t = (titles or {}).get(rid)
         heading = [h[1] for h in CONGRESS_HEADING.finditer(text, 0, start)][-1:]
         # "... from 118th Congress. H.R. 3514 - Improving Seniors' Timely Access to Care Act of 2025": its own title and year win.
         ours = t and t.beside(after) and re.search(r"\b202[56]\b", after)
         if not ours and ((heading and int(heading[0]) < congress) or EARLIER_BEFORE.search(before) or EARLIER_LAW.match(after)):
+            continue
+        if t and any(n in (before + " " + after).lower() for n in t.wrong_names) and not (t.beside(before) or t.beside(after)):
+            dropped.setdefault(rid, _around(text, start, end))
             continue
         if t and not t.broad:
             if t.beside(before) or t.beside(after):
@@ -349,8 +366,7 @@ def named_bills(text: str | None, year: int | None, titles: dict[str, BillTitle]
                 else:
                     other = _title_after(after) if last == i or "/" in text[end:found[last][0]] else None
                 # "Potential legislation similar to S. 2714": the number is an example, not the bill lobbied on.
-                if (before.endswith("similar to ") or any(n in (before + " " + after).lower() for n in t.wrong_names)
-                        or (other and t.is_other(other))):
+                if before.endswith("similar to ") or (other and t.is_other(other)):
                     dropped.setdefault(rid, _around(text, start, end))
                     continue
         if rid not in out:

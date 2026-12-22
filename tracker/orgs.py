@@ -456,7 +456,7 @@ FOR_CLIENT: set[tuple[str, str]] = {
 }
 # Names shown where no source spells the organization's own name well.
 DISPLAY = {
-    "RIFKIN WEINER LIVINGSTON": "Rifkin Weiner Livingston",
+    "RIFKIN WEINER LIVINGSTON": "Rifkin Weiner Livingston", "RITCHIE PHARMACY BROOKLYN PARK MARYLAND": "Ritchie Pharmacy",
     "BALTIMORE CITY PUBLIC SCHOOLS": "Baltimore City Public Schools", "CITY OF WEST HOLLYWOOD": "City of West Hollywood",
     "COMMUNICATIONS WORKERS OF AMERICA DISTRICT 7": "Communications Workers of America, District 7",
     "CONNECTIONS HEALTH": "Connections Health", "LEAGUE OF WOMEN VOTERS OF ILLINOIS": "League of Women Voters of Illinois",

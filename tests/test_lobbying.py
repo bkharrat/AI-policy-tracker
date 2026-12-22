@@ -349,7 +349,7 @@ def test_a_bills_title_is_recognized_in_the_ways_reports_write_it(text, title):
 def test_other_names_and_broad_bills_keep_their_numbers():
     names = _titles(hr_2347=("Bipartisan American Affordability and Jobs Act of 2026", 2), hr_1=("An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.", 2),
                     hr_3838=("Streamlining Procurement for Effective Execution and Delivery and National Defense Authorization Act for Fiscal Year 2026", 2))
-    text = "H.R. 2347 - Survivor Justice Tax Prevention Act\nH.R. 1 - Lower Energy Costs Act\nH.R. 3838 - Speed Things Up Act"
+    text = "H.R. 2347 - Survivor Justice Tax Prevention Act\nH.R. 1 - Working Families Tax Cut\nH.R. 3838 - Speed Things Up Act"
     assert lb.bill_refs(text, 2026, names) == ["us-119-hr-2347", "us-119-hr-1", "us-119-hr-3838"]
 
 
@@ -428,6 +428,27 @@ def test_other_names_of_a_bill_stand_beside_its_number():
     text = "Cryptocurrency Regulatory Structures Clarity Act -- HR 3633 Securing Innovation in Financial Regulations Act -- HR 3690"
     assert "us-119-hr-3633" in lb.bill_refs(text, 2025, titles)
     assert lb.bill_refs("H.R. 2347, Survivor Justice Tax Act", 2025, titles) == ["us-119-hr-2347"]
+
+
+@pytest.mark.parametrize("text, want", [
+    # the year belongs to the next item, not to our bill
+    ("H.R. 2794 / S. 1367 - NO FAKES Act S. XXXX - Generative AI Copyright Disclosure Act of 2024", ["hr-2794", "s-1367"]),
+    ("the Protecting AI and Cloud Competition in Defense Act of 2025 (H.R. 3434 / S. 1775), the Multi-Cloud Innovation and "
+     "Advancement Act of 2023 (S. 2871)", ["hr-3434", "s-1775"]),
+    ("(\"AI OVERWATCH Act\") (H.R. 6875 - 119th Congress) App Store Freedom Act (H.R. 3209 - 118th Congress)", ["hr-6875"]),
+    ("AI Whistleblower Protection Act(S.1792H.R.3460), TEST AI Act(S. 1633)", ["s-1792", "hr-3460", "s-1633"]),
+    ("S. 2750SANDBOX Act - AI regulation", ["s-2750"]),
+    # and here it is the title of every number in the parentheses
+    ("Affordable Connectivity Program Extension Act of 2024 (H.R.6929/H.Res. 1119/S. 3565)", []),
+    ("Links to Expand Tailored and Effective (COMPLETE) Care Act (S. 1378/ H.R. 5819)", ["hr-5819"]),
+    ('"HR 1 Lower Energy Costs Act (Scalise)', []),
+])
+def test_which_title_and_year_go_with_a_number(text, want):
+    titles = _titles(hr_1=("To provide for reconciliation pursuant to title II of H. Con. Res. 14.", 2), s_3565=("SUCCESS for BEAD Act", 2),
+                     s_1378=("TAME Extreme Weather and Wildfires Act", 2), hr_2794="NO FAKES Act of 2025", s_1367="NO FAKES Act of 2025",
+                     hr_3434="Protecting AI and Cloud Competition in Defense Act of 2025", s_1775="Protecting AI and Cloud Competition in Defense Act of 2025",
+                     hr_6875="AI OVERWATCH Act", s_1792="AI Whistleblower Protection Act", hr_3460="AI Whistleblower Protection Act", s_2750="SANDBOX Act")
+    assert lb.bill_refs(text, 2026, titles) == [f"us-119-{w}" for w in want]
 
 
 def test_ai_and_data_centers_as_two_issues_or_a_tracked_bills_title(tmp_path):

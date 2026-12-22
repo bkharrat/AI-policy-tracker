@@ -135,6 +135,11 @@ PERSONAL = {
     ("HB1782_TESTIMONY_ECD_01-30-26_.PDF", "Hawaii School for Girls at La Pietra"):
         'an employee writing for himself: "I work as the Educational Technologist at ..."',
 }
+# Names a committee report gives an organization whose letter carries another: (report file name, report's name) -> its name.
+REPORT_NAMES = {
+    # The only health letter in the hearing's file (page 7): "SHPDA supports SB3001 with comments". SHPDA is part of the department.
+    ("SB3001_SD1_SSCR2388_.htm", "Department of Health"): "State Health Planning and Development Agency",
+}
 SIDES = ("support", "oppose")
 
 logging.getLogger("pypdf").setLevel(logging.ERROR)  # malformed but readable PDFs log many warnings
@@ -384,7 +389,7 @@ def report_rows(reports: list[str], dates: dict, hearings: set, bills: dict, fet
         elif any(names for _, names in sentences):
             raise SourceError(f"no hearing found for {url}, so its testimony cannot be dated")
         for position, names in sentences:
-            rows += [(rid, {"organization": n, "position": position, "date": h[2], "lobbyist": None,
+            rows += [(rid, {"organization": REPORT_NAMES.get((url.rsplit("/", 1)[-1], n), n), "position": position, "date": h[2], "lobbyist": None,
                             "source_url": url}) for n in names]
     if read and not seen:
         raise SourceError("no testimony lists found in any committee report; the wording may have changed")

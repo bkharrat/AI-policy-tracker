@@ -2836,7 +2836,23 @@
      "reports": 5
     },
     {
+     "id": "us-119-hr-3447",
+     "reports": 4
+    },
+    {
+     "id": "us-119-hr-3460",
+     "reports": 4
+    },
+    {
      "id": "us-119-s-1633",
+     "reports": 4
+    },
+    {
+     "id": "us-119-s-1705",
+     "reports": 4
+    },
+    {
+     "id": "us-119-s-1792",
      "reports": 4
     },
     {
@@ -2849,6 +2865,10 @@
     },
     {
      "id": "us-119-s-3108",
+     "reports": 3
+    },
+    {
+     "id": "us-119-s-3519",
      "reports": 3
     },
     {
@@ -2873,10 +2893,6 @@
     },
     {
      "id": "us-119-hr-9477",
-     "reports": 2
-    },
-    {
-     "id": "us-119-s-3519",
      "reports": 2
     },
     {
@@ -2908,10 +2924,6 @@
      "reports": 1
     },
     {
-     "id": "us-119-hr-3447",
-     "reports": 1
-    },
-    {
      "id": "us-119-hr-5885",
      "reports": 1
     },
@@ -2920,19 +2932,7 @@
      "reports": 1
     },
     {
-     "id": "us-119-s-1705",
-     "reports": 1
-    },
-    {
      "id": "us-119-s-3374",
-     "reports": 1
-    },
-    {
-     "id": "us-119-hr-3460",
-     "reports": 1
-    },
-    {
-     "id": "us-119-s-1792",
      "reports": 1
     }
    ],
@@ -4423,20 +4423,20 @@
      "reports": 7
     },
     {
+     "id": "us-119-hr-3434",
+     "reports": 6
+    },
+    {
+     "id": "us-119-hr-4123",
+     "reports": 6
+    },
+    {
      "id": "us-119-s-1367",
      "reports": 6
     },
     {
-     "id": "us-119-hr-3434",
-     "reports": 5
-    },
-    {
-     "id": "us-119-hr-4123",
-     "reports": 5
-    },
-    {
      "id": "us-119-s-1775",
-     "reports": 5
+     "reports": 6
     },
     {
      "id": "us-119-hr-8800",
@@ -22362,6 +22362,14 @@
      "reports": 14
     },
     {
+     "id": "us-119-hr-2794",
+     "reports": 12
+    },
+    {
+     "id": "us-119-s-1367",
+     "reports": 12
+    },
+    {
      "id": "us-119-s-1705",
      "reports": 12
     },
@@ -22390,15 +22398,7 @@
      "reports": 6
     },
     {
-     "id": "us-119-hr-2794",
-     "reports": 5
-    },
-    {
      "id": "us-119-hr-7757",
-     "reports": 5
-    },
-    {
-     "id": "us-119-s-1367",
      "reports": 5
     },
     {
@@ -26819,7 +26819,7 @@
    "bills": [
     {
      "id": "us-119-hr-6489",
-     "reports": 3
+     "reports": 4
     },
     {
      "id": "us-119-hr-7757",
@@ -47726,6 +47726,10 @@
      "reports": 1
     },
     {
+     "id": "us-119-s-2750",
+     "reports": 1
+    },
+    {
      "id": "us-119-hr-67",
      "reports": 1
     }
@@ -53556,12 +53560,12 @@
    },
    "bills": [
     {
-     "id": "us-119-hr-4503",
+     "id": "us-119-hr-1",
      "reports": 3
     },
     {
-     "id": "us-119-hr-1",
-     "reports": 2
+     "id": "us-119-hr-4503",
+     "reports": 3
     },
     {
      "id": "us-119-s-1071",
@@ -74551,6 +74555,22 @@
    },
    "bills": [
     {
+     "id": "us-119-hr-3562",
+     "reports": 2
+    },
+    {
+     "id": "us-119-hr-6875",
+     "reports": 2
+    },
+    {
+     "id": "us-119-hr-7757",
+     "reports": 2
+    },
+    {
+     "id": "us-119-s-4407",
+     "reports": 1
+    },
+    {
      "id": "us-119-s-146",
      "reports": 1
     }
@@ -85179,7 +85199,7 @@
  "amount_note": "the one amount the report gives, for every issue on it, not only AI",
  "complete": true,
  "by_bill_counts": {
-  "us-119-hr-1": 9532,
+  "us-119-hr-1": 9526,
   "us-119-hr-10024": 1,
   "us-119-hr-10025": 2,
   "us-119-hr-10044": 4,
@@ -85207,7 +85227,7 @@
   "us-119-hr-1734": 18,
   "us-119-hr-1736": 11,
   "us-119-hr-1768": 5,
-  "us-119-hr-1770": 7,
+  "us-119-hr-1770": 6,
   "us-119-hr-1923": 33,
   "us-119-hr-1941": 13,
   "us-119-hr-2087": 18,
@@ -85217,18 +85237,18 @@
   "us-119-hr-238": 11,
   "us-119-hr-2385": 117,
   "us-119-hr-2770": 6,
-  "us-119-hr-2794": 209,
+  "us-119-hr-2794": 216,
   "us-119-hr-3086": 2,
   "us-119-hr-3210": 2,
   "us-119-hr-334": 1,
-  "us-119-hr-3434": 12,
-  "us-119-hr-3447": 163,
-  "us-119-hr-3460": 12,
+  "us-119-hr-3434": 13,
+  "us-119-hr-3447": 166,
+  "us-119-hr-3460": 15,
   "us-119-hr-3466": 6,
   "us-119-hr-3483": 1,
   "us-119-hr-3514": 332,
   "us-119-hr-3539": 18,
-  "us-119-hr-3562": 19,
+  "us-119-hr-3562": 21,
   "us-119-hr-3633": 818,
   "us-119-hr-3647": 11,
   "us-119-hr-3679": 7,
@@ -85240,7 +85260,7 @@
   "us-119-hr-3919": 11,
   "us-119-hr-3961": 11,
   "us-119-hr-4107": 6,
-  "us-119-hr-4123": 9,
+  "us-119-hr-4123": 10,
   "us-119-hr-4141": 6,
   "us-119-hr-4142": 19,
   "us-119-hr-4503": 120,
@@ -85251,7 +85271,7 @@
   "us-119-hr-5045": 6,
   "us-119-hr-5078": 55,
   "us-119-hr-5079": 242,
-  "us-119-hr-5089": 58,
+  "us-119-hr-5089": 57,
   "us-119-hr-5166": 222,
   "us-119-hr-5167": 59,
   "us-119-hr-5227": 5,
@@ -85278,13 +85298,13 @@
   "us-119-hr-6361": 16,
   "us-119-hr-6371": 11,
   "us-119-hr-6461": 5,
-  "us-119-hr-6489": 42,
+  "us-119-hr-6489": 43,
   "us-119-hr-6529": 21,
   "us-119-hr-6571": 3,
   "us-119-hr-6621": 14,
   "us-119-hr-6646": 12,
   "us-119-hr-67": 5,
-  "us-119-hr-6875": 99,
+  "us-119-hr-6875": 101,
   "us-119-hr-6879": 6,
   "us-119-hr-6909": 1,
   "us-119-hr-6920": 31,
@@ -85298,7 +85318,7 @@
   "us-119-hr-7294": 12,
   "us-119-hr-7539": 18,
   "us-119-hr-7576": 6,
-  "us-119-hr-7757": 185,
+  "us-119-hr-7757": 187,
   "us-119-hr-7783": 2,
   "us-119-hr-7786": 7,
   "us-119-hr-7826": 3,
@@ -85380,8 +85400,8 @@
   "us-119-s-1213": 7,
   "us-119-s-1269": 20,
   "us-119-s-1290": 9,
-  "us-119-s-1367": 270,
-  "us-119-s-1378": 8,
+  "us-119-s-1367": 277,
+  "us-119-s-1378": 6,
   "us-119-s-1396": 34,
   "us-119-s-1399": 88,
   "us-119-s-146": 162,
@@ -85389,9 +85409,9 @@
   "us-119-s-1633": 10,
   "us-119-s-1638": 6,
   "us-119-s-1699": 11,
-  "us-119-s-1705": 156,
-  "us-119-s-1775": 11,
-  "us-119-s-1792": 25,
+  "us-119-s-1705": 159,
+  "us-119-s-1775": 12,
+  "us-119-s-1792": 28,
   "us-119-s-1816": 339,
   "us-119-s-1829": 112,
   "us-119-s-1833": 12,
@@ -85404,7 +85424,7 @@
   "us-119-s-2142": 1,
   "us-119-s-2164": 10,
   "us-119-s-2177": 14,
-  "us-119-s-2296": 1910,
+  "us-119-s-2296": 1911,
   "us-119-s-232": 8,
   "us-119-s-2342": 90,
   "us-119-s-2367": 27,
@@ -85416,7 +85436,7 @@
   "us-119-s-2615": 14,
   "us-119-s-2714": 15,
   "us-119-s-2740": 8,
-  "us-119-s-2750": 124,
+  "us-119-s-2750": 125,
   "us-119-s-2937": 23,
   "us-119-s-2938": 7,
   "us-119-s-2997": 4,
@@ -85437,9 +85457,9 @@
   "us-119-s-3387": 8,
   "us-119-s-3468": 2,
   "us-119-s-3495": 11,
-  "us-119-s-3519": 36,
+  "us-119-s-3519": 37,
   "us-119-s-3557": 4,
-  "us-119-s-3565": 39,
+  "us-119-s-3565": 35,
   "us-119-s-3586": 2,
   "us-119-s-3800": 15,
   "us-119-s-3813": 24,
@@ -85458,7 +85478,7 @@
   "us-119-s-4216": 8,
   "us-119-s-4251": 3,
   "us-119-s-4378": 7,
-  "us-119-s-4407": 47,
+  "us-119-s-4407": 48,
   "us-119-s-4414": 5,
   "us-119-s-4441": 5,
   "us-119-s-4456": 19,
@@ -88080,14 +88100,6 @@
     "amount": 3130000.0
    },
    {
-    "client": "AMERICAN CANCER SOCIETY CANCER ACTION NETWORK INC",
-    "registrant": "AMERICAN CANCER SOCIETY CANCER ACTION NETWORK, INC.",
-    "period": "2025 Q1",
-    "filing_uuid": "ec1aac2f-e65c-4304-b70a-30d984a22fc8",
-    "url": "https://lda.gov/filings/public/filing/ec1aac2f-e65c-4304-b70a-30d984a22fc8/print/",
-    "amount": 1980000.0
-   },
-   {
     "client": "AMERICAN PHARMACISTS ASSOCIATION",
     "registrant": "AMERICAN PHARMACISTS ASSOCIATION",
     "period": "2025 Q1",
@@ -90484,6 +90496,14 @@
     "amount": 45000.0
    },
    {
+    "client": "GOOGLE CLIENT SERVICES LLC",
+    "registrant": "GOOGLE CLIENT SERVICES LLC",
+    "period": "2026 Q3",
+    "filing_uuid": "08837d92-519d-4607-b01a-9186702f755c",
+    "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/",
+    "amount": 3230000.0
+   },
+   {
     "client": "INTERNATIONAL TRADEMARK ASSOCIATION",
     "registrant": "INTERNATIONAL TRADEMARK ASSOCIATION",
     "period": "2026 Q3",
@@ -90746,6 +90766,14 @@
     "filing_uuid": "4e6f2d55-b300-450f-bba8-e7474fdb39b0",
     "url": "https://lda.gov/filings/public/filing/4e6f2d55-b300-450f-bba8-e7474fdb39b0/print/",
     "amount": 45000.0
+   },
+   {
+    "client": "GOOGLE CLIENT SERVICES LLC",
+    "registrant": "GOOGLE CLIENT SERVICES LLC",
+    "period": "2026 Q2",
+    "filing_uuid": "0676fd59-1d30-4323-aad2-83e03d2ff407",
+    "url": "https://lda.gov/filings/public/filing/0676fd59-1d30-4323-aad2-83e03d2ff407/print/",
+    "amount": 3570000.0
    },
    {
     "client": "INDEPENDENT FILM & TELEVISION ALLIANCE",
@@ -91034,6 +91062,14 @@
     "filing_uuid": "563799c6-d002-4fce-991a-2a29c823535d",
     "url": "https://lda.gov/filings/public/filing/563799c6-d002-4fce-991a-2a29c823535d/print/",
     "amount": 45000.0
+   },
+   {
+    "client": "GOOGLE CLIENT SERVICES LLC",
+    "registrant": "GOOGLE CLIENT SERVICES LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "534610dc-d423-47a6-819e-26409b01ea6c",
+    "url": "https://lda.gov/filings/public/filing/534610dc-d423-47a6-819e-26409b01ea6c/print/",
+    "amount": 2860000.0
    },
    {
     "client": "INDEPENDENT FILM & TELEVISION ALLIANCE",
@@ -91332,6 +91368,14 @@
     "amount": 45000.0
    },
    {
+    "client": "GOOGLE CLIENT SERVICES LLC",
+    "registrant": "GOOGLE CLIENT SERVICES LLC",
+    "period": "2025 Q4",
+    "filing_uuid": "25432e67-591b-4e9f-85ae-4437532f7e7e",
+    "url": "https://lda.gov/filings/public/filing/25432e67-591b-4e9f-85ae-4437532f7e7e/print/",
+    "amount": 3350000.0
+   },
+   {
     "client": "INDEPENDENT FILM & TELEVISION ALLIANCE",
     "registrant": "COGENT STRATEGIES LLC",
     "period": "2025 Q4",
@@ -91498,38 +91542,6 @@
     "filing_uuid": "37d3c0dc-b70f-4f21-abf9-bf47983584a3",
     "url": "https://lda.gov/filings/public/filing/37d3c0dc-b70f-4f21-abf9-bf47983584a3/print/",
     "amount": 20000.0
-   },
-   {
-    "client": "AMERICAN BAR ASSOCIATION",
-    "registrant": "CHRIS KATOPIS",
-    "period": "2025 Q3",
-    "filing_uuid": "3a995d31-d5e5-49bf-8e5e-8767a39be7fe",
-    "url": "https://lda.gov/filings/public/filing/3a995d31-d5e5-49bf-8e5e-8767a39be7fe/print/",
-    "amount": 33750.0
-   },
-   {
-    "client": "BRIA ARTIFICIAL INTELLIGENCE INC.",
-    "registrant": "RADIUS ADVOCACY, LLC",
-    "period": "2025 Q3",
-    "filing_uuid": "a8f338a6-0a61-451a-b80e-a25b40c7f8a7",
-    "url": "https://lda.gov/filings/public/filing/a8f338a6-0a61-451a-b80e-a25b40c7f8a7/print/",
-    "amount": 40000.0
-   },
-   {
-    "client": "BROADCAST MUSIC, INC.",
-    "registrant": "BROADCAST MUSIC, INC.",
-    "period": "2025 Q3",
-    "filing_uuid": "81074214-90b6-4c84-9f10-ff28ebed3c12",
-    "url": "https://lda.gov/filings/public/filing/81074214-90b6-4c84-9f10-ff28ebed3c12/print/",
-    "amount": 70000.0
-   },
-   {
-    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "period": "2025 Q3",
-    "filing_uuid": "4c04ee95-5e4b-43e5-9a78-41a2504de0f6",
-    "url": "https://lda.gov/filings/public/filing/4c04ee95-5e4b-43e5-9a78-41a2504de0f6/print/",
-    "amount": 13650000.0
    }
   ],
   "us-119-hr-3086": [
@@ -91666,6 +91678,14 @@
     "filing_uuid": "e682f8a8-2a49-4d2f-b223-d103be253d80",
     "url": "https://lda.gov/filings/public/filing/e682f8a8-2a49-4d2f-b223-d103be253d80/print/",
     "amount": 442147.0
+   },
+   {
+    "client": "AMAZON.COM SERVICES LLC",
+    "registrant": "AMAZON.COM SERVICES LLC",
+    "period": "2025 Q2",
+    "filing_uuid": "78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f",
+    "url": "https://lda.gov/filings/public/filing/78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f/print/",
+    "amount": 4460000.0
    },
    {
     "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
@@ -91926,6 +91946,14 @@
     "amount": 360000.0
    },
    {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q3",
+    "filing_uuid": "1aaac5db-7283-4c33-9685-2b4bda32ef08",
+    "url": "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/",
+    "amount": 543600.0
+   },
+   {
     "client": "THE ALLIANCE FOR SECURE AI ACTION",
     "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
     "period": "2026 Q3",
@@ -92182,6 +92210,14 @@
     "amount": 300000.0
    },
    {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q2",
+    "filing_uuid": "706c7878-74ba-415d-8e05-9b2dcf2668e7",
+    "url": "https://lda.gov/filings/public/filing/706c7878-74ba-415d-8e05-9b2dcf2668e7/print/",
+    "amount": 188894.0
+   },
+   {
     "client": "THE ALLIANCE FOR SECURE AI ACTION",
     "registrant": "SKYLINE CAPITOL LLC",
     "period": "2026 Q2",
@@ -92412,6 +92448,14 @@
     "filing_uuid": "085448c8-3d49-4ca7-a928-44fa117a0e74",
     "url": "https://lda.gov/filings/public/filing/085448c8-3d49-4ca7-a928-44fa117a0e74/print/",
     "amount": 600000.0
+   },
+   {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q1",
+    "filing_uuid": "e4a3ee49-e8ca-48cc-b58f-90872aea4959",
+    "url": "https://lda.gov/filings/public/filing/e4a3ee49-e8ca-48cc-b58f-90872aea4959/print/",
+    "amount": 110000.0
    },
    {
     "client": "THE ALLIANCE FOR SECURE AI ACTION",
@@ -92852,30 +92896,6 @@
     "filing_uuid": "0b1c2e57-9c7d-4e79-8a76-64ec539efd93",
     "url": "https://lda.gov/filings/public/filing/0b1c2e57-9c7d-4e79-8a76-64ec539efd93/print/",
     "amount": 570000.0
-   },
-   {
-    "client": "TSMC ARIZONA",
-    "registrant": "SIGHTLINE ADVOCACY, LLC",
-    "period": "2025 Q3",
-    "filing_uuid": "79ad99e2-3344-4e4a-a4bb-99411cceece0",
-    "url": "https://lda.gov/filings/public/filing/79ad99e2-3344-4e4a-a4bb-99411cceece0/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "ADVANCED MICRO DEVICES, INC.",
-    "registrant": "ADVANCED MICRO DEVICES, INC.",
-    "period": "2025 Q2",
-    "filing_uuid": "434071e0-5dae-4e40-8e7f-cb2cf022f185",
-    "url": "https://lda.gov/filings/public/filing/434071e0-5dae-4e40-8e7f-cb2cf022f185/print/",
-    "amount": 1120000.0
-   },
-   {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "ALLEGIANCE STRATEGIES, LLC",
-    "period": "2025 Q2",
-    "filing_uuid": "3806e311-8f28-4f35-8747-551c33e41115",
-    "url": "https://lda.gov/filings/public/filing/3806e311-8f28-4f35-8747-551c33e41115/print/",
-    "amount": 30000.0
    }
   ],
   "us-119-hr-3460": [
@@ -92904,6 +92924,14 @@
     "amount": 100000.0
    },
    {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q3",
+    "filing_uuid": "1aaac5db-7283-4c33-9685-2b4bda32ef08",
+    "url": "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/",
+    "amount": 543600.0
+   },
+   {
     "client": "AFL-CIO",
     "registrant": "AFL-CIO",
     "period": "2026 Q2",
@@ -92920,6 +92948,14 @@
     "amount": 540000.0
    },
    {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q2",
+    "filing_uuid": "706c7878-74ba-415d-8e05-9b2dcf2668e7",
+    "url": "https://lda.gov/filings/public/filing/706c7878-74ba-415d-8e05-9b2dcf2668e7/print/",
+    "amount": 188894.0
+   },
+   {
     "client": "AFL-CIO",
     "registrant": "AFL-CIO",
     "period": "2026 Q1",
@@ -92934,6 +92970,14 @@
     "filing_uuid": "8bd79731-b675-454d-bcef-8738b546af35",
     "url": "https://lda.gov/filings/public/filing/8bd79731-b675-454d-bcef-8738b546af35/print/",
     "amount": 506440.0
+   },
+   {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q1",
+    "filing_uuid": "e4a3ee49-e8ca-48cc-b58f-90872aea4959",
+    "url": "https://lda.gov/filings/public/filing/e4a3ee49-e8ca-48cc-b58f-90872aea4959/print/",
+    "amount": 110000.0
    },
    {
     "client": "NATIONAL ASSOCIATION OF MUTUAL INSURANCE COMPANIES",
@@ -94450,6 +94494,14 @@
     "amount": 3050000.0
    },
    {
+    "client": "X CORP. (FORMERLY TWITTER, INC.)",
+    "registrant": "X CORP. (FORMERLY TWITTER, INC.)",
+    "period": "2026 Q2",
+    "filing_uuid": "24814934-da65-4573-8eec-b69f91ea43f7",
+    "url": "https://lda.gov/filings/public/filing/24814934-da65-4573-8eec-b69f91ea43f7/print/",
+    "amount": 190000.0
+   },
+   {
     "client": "BUMBLE TRADING LLC",
     "registrant": "AVOQ, LLC",
     "period": "2026 Q1",
@@ -94480,6 +94532,14 @@
     "filing_uuid": "662ba7df-7c5a-4a6d-88eb-b17a328a1c35",
     "url": "https://lda.gov/filings/public/filing/662ba7df-7c5a-4a6d-88eb-b17a328a1c35/print/",
     "amount": 3400000.0
+   },
+   {
+    "client": "X CORP. (FORMERLY TWITTER, INC.)",
+    "registrant": "X CORP. (FORMERLY TWITTER, INC.)",
+    "period": "2026 Q1",
+    "filing_uuid": "fc4d272e-285a-41bb-8796-0fdc6444a6de",
+    "url": "https://lda.gov/filings/public/filing/fc4d272e-285a-41bb-8796-0fdc6444a6de/print/",
+    "amount": 190000.0
    },
    {
     "client": "SOFTWARE & INFORMATION INDUSTRY ASSOCIATION",
@@ -97888,6 +97948,14 @@
     "filing_uuid": "959b0fd4-3638-44f5-a405-d848296ad720",
     "url": "https://lda.gov/filings/public/filing/959b0fd4-3638-44f5-a405-d848296ad720/print/",
     "amount": 70000.0
+   },
+   {
+    "client": "AMAZON.COM SERVICES LLC",
+    "registrant": "AMAZON.COM SERVICES LLC",
+    "period": "2025 Q2",
+    "filing_uuid": "78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f",
+    "url": "https://lda.gov/filings/public/filing/78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f/print/",
+    "amount": 4460000.0
    },
    {
     "client": "RED HAT INC",
@@ -101622,14 +101690,6 @@
     "filing_uuid": "27950648-2eda-42f9-a97f-c4e2b2f15fdb",
     "url": "https://lda.gov/filings/public/filing/27950648-2eda-42f9-a97f-c4e2b2f15fdb/print/",
     "amount": 60000.0
-   },
-   {
-    "client": "AGRICULTURAL RETAILERS ASSOCIATION",
-    "registrant": "AGRICULTURAL RETAILERS ASSOCIATION",
-    "period": "2025 Q3",
-    "filing_uuid": "3b40a8cc-f459-4c1c-becd-143fd030267e",
-    "url": "https://lda.gov/filings/public/filing/3b40a8cc-f459-4c1c-becd-143fd030267e/print/",
-    "amount": 190000.0
    },
    {
     "client": "AMERICAN GEOPHYSICAL UNION",
@@ -108030,6 +108090,14 @@
     "amount": 570000.0
    },
    {
+    "client": "EBAY INC.",
+    "registrant": "EBAY INC.",
+    "period": "2025 Q4",
+    "filing_uuid": "b0b923f4-2c77-45ae-8e7d-f18c14c9f363",
+    "url": "https://lda.gov/filings/public/filing/b0b923f4-2c77-45ae-8e7d-f18c14c9f363/print/",
+    "amount": 480000.0
+   },
+   {
     "client": "GOOGLE CLIENT SERVICES LLC",
     "registrant": "GOOGLE CLIENT SERVICES LLC",
     "period": "2025 Q4",
@@ -109018,6 +109086,14 @@
     "amount": 10000.0
    },
    {
+    "client": "X CORP. (FORMERLY TWITTER, INC.)",
+    "registrant": "X CORP. (FORMERLY TWITTER, INC.)",
+    "period": "2026 Q2",
+    "filing_uuid": "24814934-da65-4573-8eec-b69f91ea43f7",
+    "url": "https://lda.gov/filings/public/filing/24814934-da65-4573-8eec-b69f91ea43f7/print/",
+    "amount": 190000.0
+   },
+   {
     "client": "ADVANCED MICRO DEVICES, INC.",
     "registrant": "MEHLMAN CONSULTING, INC.",
     "period": "2026 Q1",
@@ -109240,6 +109316,14 @@
     "filing_uuid": "59145146-9408-4b0f-95de-b83ec495f856",
     "url": "https://lda.gov/filings/public/filing/59145146-9408-4b0f-95de-b83ec495f856/print/",
     "amount": 10000.0
+   },
+   {
+    "client": "X CORP. (FORMERLY TWITTER, INC.)",
+    "registrant": "X CORP. (FORMERLY TWITTER, INC.)",
+    "period": "2026 Q1",
+    "filing_uuid": "fc4d272e-285a-41bb-8796-0fdc6444a6de",
+    "url": "https://lda.gov/filings/public/filing/fc4d272e-285a-41bb-8796-0fdc6444a6de/print/",
+    "amount": 190000.0
    },
    {
     "client": "ARM INC",
@@ -123786,6 +123870,14 @@
     "amount": 45000.0
    },
    {
+    "client": "GOOGLE CLIENT SERVICES LLC",
+    "registrant": "GOOGLE CLIENT SERVICES LLC",
+    "period": "2026 Q3",
+    "filing_uuid": "08837d92-519d-4607-b01a-9186702f755c",
+    "url": "https://lda.gov/filings/public/filing/08837d92-519d-4607-b01a-9186702f755c/print/",
+    "amount": 3230000.0
+   },
+   {
     "client": "INTERNATIONAL TRADEMARK ASSOCIATION",
     "registrant": "INTERNATIONAL TRADEMARK ASSOCIATION",
     "period": "2026 Q3",
@@ -124160,6 +124252,14 @@
     "filing_uuid": "4e6f2d55-b300-450f-bba8-e7474fdb39b0",
     "url": "https://lda.gov/filings/public/filing/4e6f2d55-b300-450f-bba8-e7474fdb39b0/print/",
     "amount": 45000.0
+   },
+   {
+    "client": "GOOGLE CLIENT SERVICES LLC",
+    "registrant": "GOOGLE CLIENT SERVICES LLC",
+    "period": "2026 Q2",
+    "filing_uuid": "0676fd59-1d30-4323-aad2-83e03d2ff407",
+    "url": "https://lda.gov/filings/public/filing/0676fd59-1d30-4323-aad2-83e03d2ff407/print/",
+    "amount": 3570000.0
    },
    {
     "client": "INDEPENDENT FILM & TELEVISION ALLIANCE",
@@ -124546,6 +124646,14 @@
     "amount": 45000.0
    },
    {
+    "client": "GOOGLE CLIENT SERVICES LLC",
+    "registrant": "GOOGLE CLIENT SERVICES LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "534610dc-d423-47a6-819e-26409b01ea6c",
+    "url": "https://lda.gov/filings/public/filing/534610dc-d423-47a6-819e-26409b01ea6c/print/",
+    "amount": 2860000.0
+   },
+   {
     "client": "INDEPENDENT FILM & TELEVISION ALLIANCE",
     "registrant": "COGENT STRATEGIES LLC",
     "period": "2026 Q1",
@@ -124776,30 +124884,6 @@
     "filing_uuid": "30d5029e-9413-413a-93f8-4db5252cf69d",
     "url": "https://lda.gov/filings/public/filing/30d5029e-9413-413a-93f8-4db5252cf69d/print/",
     "amount": 1770000.0
-   },
-   {
-    "client": "AMERICAN ASSOCIATION OF INDEPENDENT MUSIC",
-    "registrant": "NVG, LLC",
-    "period": "2025 Q4",
-    "filing_uuid": "0540cefc-abee-4c41-ac2a-6ed73a3a191c",
-    "url": "https://lda.gov/filings/public/filing/0540cefc-abee-4c41-ac2a-6ed73a3a191c/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "AMERICAN BAR ASSOCIATION",
-    "registrant": "CHRIS KATOPIS",
-    "period": "2025 Q4",
-    "filing_uuid": "316a6519-1409-4738-813f-e26f259b2ffa",
-    "url": "https://lda.gov/filings/public/filing/316a6519-1409-4738-813f-e26f259b2ffa/print/",
-    "amount": 34875.0
-   },
-   {
-    "client": "AMERICAN INTELLECTUAL PROPERTY LAW ASSOCIATION (AIPLA)",
-    "registrant": "AMERICAN INTELLECTUAL PROPERTY LAW ASSOCIATION (AIPLA)",
-    "period": "2025 Q4",
-    "filing_uuid": "e552b3de-a434-4115-a3e4-e581fab8902c",
-    "url": "https://lda.gov/filings/public/filing/e552b3de-a434-4115-a3e4-e581fab8902c/print/",
-    "amount": 10000.0
    }
   ],
   "us-119-s-1378": [
@@ -124850,22 +124934,6 @@
     "filing_uuid": "7e010a24-3485-4d36-878d-1070705030b8",
     "url": "https://lda.gov/filings/public/filing/7e010a24-3485-4d36-878d-1070705030b8/print/",
     "amount": 435663.0
-   },
-   {
-    "client": "TRUST FOR AMERICA'S HEALTH",
-    "registrant": "TRUST FOR AMERICA'S HEALTH",
-    "period": "2025 Q2",
-    "filing_uuid": "387890f3-6053-4ab0-9e7a-e8f9ca3f3541",
-    "url": "https://lda.gov/filings/public/filing/387890f3-6053-4ab0-9e7a-e8f9ca3f3541/print/",
-    "amount": 41874.0
-   },
-   {
-    "client": "TRUST FOR AMERICA'S HEALTH",
-    "registrant": "TRUST FOR AMERICA'S HEALTH",
-    "period": "2025 Q1",
-    "filing_uuid": "3706c9c3-ab65-465c-971e-8db98491a99e",
-    "url": "https://lda.gov/filings/public/filing/3706c9c3-ab65-465c-971e-8db98491a99e/print/",
-    "amount": 39015.0
    }
   ],
   "us-119-s-1396": [
@@ -127540,6 +127608,14 @@
     "amount": 360000.0
    },
    {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q3",
+    "filing_uuid": "1aaac5db-7283-4c33-9685-2b4bda32ef08",
+    "url": "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/",
+    "amount": 543600.0
+   },
+   {
     "client": "THE ALLIANCE FOR SECURE AI ACTION",
     "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
     "period": "2026 Q3",
@@ -127788,6 +127864,14 @@
     "amount": 300000.0
    },
    {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q2",
+    "filing_uuid": "706c7878-74ba-415d-8e05-9b2dcf2668e7",
+    "url": "https://lda.gov/filings/public/filing/706c7878-74ba-415d-8e05-9b2dcf2668e7/print/",
+    "amount": 188894.0
+   },
+   {
     "client": "THE ALLIANCE FOR SECURE AI ACTION",
     "registrant": "THE ALLIANCE FOR SECURE AI ACTION",
     "period": "2026 Q2",
@@ -128002,6 +128086,14 @@
     "filing_uuid": "085448c8-3d49-4ca7-a928-44fa117a0e74",
     "url": "https://lda.gov/filings/public/filing/085448c8-3d49-4ca7-a928-44fa117a0e74/print/",
     "amount": 600000.0
+   },
+   {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q1",
+    "filing_uuid": "e4a3ee49-e8ca-48cc-b58f-90872aea4959",
+    "url": "https://lda.gov/filings/public/filing/e4a3ee49-e8ca-48cc-b58f-90872aea4959/print/",
+    "amount": 110000.0
    },
    {
     "client": "TSMC ARIZONA",
@@ -128466,30 +128558,6 @@
     "filing_uuid": "7cd9828c-4b03-4b7f-8d03-f37f7ea418d4",
     "url": "https://lda.gov/filings/public/filing/7cd9828c-4b03-4b7f-8d03-f37f7ea418d4/print/",
     "amount": 1370000.0
-   },
-   {
-    "client": "GOOGLE CLIENT SERVICES LLC",
-    "registrant": "MARSHALL & POPP, LLC",
-    "period": "2025 Q2",
-    "filing_uuid": "5f5bff4f-0eee-4e29-847a-fbf97637cd00",
-    "url": "https://lda.gov/filings/public/filing/5f5bff4f-0eee-4e29-847a-fbf97637cd00/print/",
-    "amount": 60000.0
-   },
-   {
-    "client": "GOOGLE CLIENT SERVICES LLC",
-    "registrant": "GOOGLE CLIENT SERVICES LLC",
-    "period": "2025 Q2",
-    "filing_uuid": "6e9426dd-f07f-4504-9c0c-369f90ab9f52",
-    "url": "https://lda.gov/filings/public/filing/6e9426dd-f07f-4504-9c0c-369f90ab9f52/print/",
-    "amount": 3170000.0
-   },
-   {
-    "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
-    "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
-    "period": "2025 Q2",
-    "filing_uuid": "1b73d46a-525d-42e0-8b6e-79a99d8c2a26",
-    "url": "https://lda.gov/filings/public/filing/1b73d46a-525d-42e0-8b6e-79a99d8c2a26/print/",
-    "amount": 720000.0
    }
   ],
   "us-119-s-1775": [
@@ -128558,6 +128626,14 @@
     "amount": 70000.0
    },
    {
+    "client": "AMAZON.COM SERVICES LLC",
+    "registrant": "AMAZON.COM SERVICES LLC",
+    "period": "2025 Q2",
+    "filing_uuid": "78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f",
+    "url": "https://lda.gov/filings/public/filing/78a08b9a-d7a0-4cfc-9638-0a9338bf0c4f/print/",
+    "amount": 4460000.0
+   },
+   {
     "client": "ECONOMIC SECURITY PROJECT ACTION, INC. AND ITS AFFILIATES",
     "registrant": "ECONOMIC SECURITY PROJECT ACTION, INC. AND ITS AFFILIATES",
     "period": "2025 Q2",
@@ -128616,6 +128692,14 @@
     "amount": 100000.0
    },
    {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q3",
+    "filing_uuid": "1aaac5db-7283-4c33-9685-2b4bda32ef08",
+    "url": "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/",
+    "amount": 543600.0
+   },
+   {
     "client": "BUSINESS SOFTWARE ALLIANCE",
     "registrant": "BUSINESS SOFTWARE ALLIANCE",
     "period": "2026 Q2",
@@ -128638,6 +128722,14 @@
     "filing_uuid": "ca90d94a-2bb1-46ae-9d89-13a2278cc80e",
     "url": "https://lda.gov/filings/public/filing/ca90d94a-2bb1-46ae-9d89-13a2278cc80e/print/",
     "amount": 5990000.0
+   },
+   {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q2",
+    "filing_uuid": "706c7878-74ba-415d-8e05-9b2dcf2668e7",
+    "url": "https://lda.gov/filings/public/filing/706c7878-74ba-415d-8e05-9b2dcf2668e7/print/",
+    "amount": 188894.0
    },
    {
     "client": "BSA THE SOFTWARE ALLIANCE (FORMERLY BSA BUSINESS SOFTWARE ALLIANCE INC)",
@@ -128670,6 +128762,14 @@
     "filing_uuid": "2796fa63-8416-4e28-ab64-a242a084b2a3",
     "url": "https://lda.gov/filings/public/filing/2796fa63-8416-4e28-ab64-a242a084b2a3/print/",
     "amount": 7080000.0
+   },
+   {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q1",
+    "filing_uuid": "e4a3ee49-e8ca-48cc-b58f-90872aea4959",
+    "url": "https://lda.gov/filings/public/filing/e4a3ee49-e8ca-48cc-b58f-90872aea4959/print/",
+    "amount": 110000.0
    },
    {
     "client": "BSA THE SOFTWARE ALLIANCE (FORMERLY BSA BUSINESS SOFTWARE ALLIANCE INC)",
@@ -136842,6 +136942,14 @@
     "amount": 442147.0
    },
    {
+    "client": "NATIONAL TAXPAYERS UNION",
+    "registrant": "NATIONAL TAXPAYERS UNION",
+    "period": "2025 Q3",
+    "filing_uuid": "bfb1f19d-2dc2-45d1-9a64-f50cacce00a7",
+    "url": "https://lda.gov/filings/public/filing/bfb1f19d-2dc2-45d1-9a64-f50cacce00a7/print/",
+    "amount": 30000.0
+   },
+   {
     "client": "PACIFIC LIFE INSURANCE COMPANY",
     "registrant": "PACIFIC LIFE INSURANCE COMPANY",
     "period": "2025 Q3",
@@ -139900,6 +140008,14 @@
     "amount": 1590000.0
    },
    {
+    "client": "THE AI POLICY NETWORK INC.",
+    "registrant": "THE AI POLICY NETWORK INC.",
+    "period": "2026 Q1",
+    "filing_uuid": "e4a3ee49-e8ca-48cc-b58f-90872aea4959",
+    "url": "https://lda.gov/filings/public/filing/e4a3ee49-e8ca-48cc-b58f-90872aea4959/print/",
+    "amount": 110000.0
+   },
+   {
     "client": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
     "registrant": "INFORMATION TECHNOLOGY INDUSTRY COUNCIL",
     "period": "2025 Q4",
@@ -139976,14 +140092,6 @@
     "amount": 60000.0
    },
    {
-    "client": "NATAT (NATIONAL ASSN OF TOWNS AND TOWNSHIPS",
-    "registrant": "THE FERGUSON GROUP, LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "f50e3da0-76f7-4e03-9b47-bb207603372e",
-    "url": "https://lda.gov/filings/public/filing/f50e3da0-76f7-4e03-9b47-bb207603372e/print/",
-    "amount": 50000.0
-   },
-   {
     "client": "PLP, INC.",
     "registrant": "GOVERNMENT AFFAIRS SOLUTIONS, LLC",
     "period": "2026 Q3",
@@ -140054,14 +140162,6 @@
     "filing_uuid": "145e83ba-7c7e-4974-aac2-d4e8bcb76baf",
     "url": "https://lda.gov/filings/public/filing/145e83ba-7c7e-4974-aac2-d4e8bcb76baf/print/",
     "amount": 60000.0
-   },
-   {
-    "client": "NATAT (NATIONAL ASSN OF TOWNS AND TOWNSHIPS",
-    "registrant": "THE FERGUSON GROUP, LLC",
-    "period": "2026 Q2",
-    "filing_uuid": "2d437c32-9705-4448-93b9-726a8da5be7d",
-    "url": "https://lda.gov/filings/public/filing/2d437c32-9705-4448-93b9-726a8da5be7d/print/",
-    "amount": 80000.0
    },
    {
     "client": "PLP, INC.",
@@ -140136,14 +140236,6 @@
     "amount": 60000.0
    },
    {
-    "client": "NATAT (NATIONAL ASSN OF TOWNS AND TOWNSHIPS",
-    "registrant": "THE FERGUSON GROUP, LLC",
-    "period": "2026 Q1",
-    "filing_uuid": "484d8b91-1c94-4bdc-a7a6-975a872088b2",
-    "url": "https://lda.gov/filings/public/filing/484d8b91-1c94-4bdc-a7a6-975a872088b2/print/",
-    "amount": 50000.0
-   },
-   {
     "client": "PLP, INC.",
     "registrant": "GOVERNMENT AFFAIRS SOLUTIONS, LLC",
     "period": "2026 Q1",
@@ -140206,14 +140298,6 @@
     "filing_uuid": "dfbfc206-0b5b-4e5b-9a84-6352c9b81baa",
     "url": "https://lda.gov/filings/public/filing/dfbfc206-0b5b-4e5b-9a84-6352c9b81baa/print/",
     "amount": 570000.0
-   },
-   {
-    "client": "NATAT (NATIONAL ASSN OF TOWNS AND TOWNSHIPS",
-    "registrant": "THE FERGUSON GROUP, LLC",
-    "period": "2025 Q4",
-    "filing_uuid": "da39c9f4-d15e-4d4d-bd64-9352d80db159",
-    "url": "https://lda.gov/filings/public/filing/da39c9f4-d15e-4d4d-bd64-9352d80db159/print/",
-    "amount": 50000.0
    },
    {
     "client": "NATIONAL TELECOMMUNICATIONS COOPERATIVE ASSOCIATION",
@@ -142340,6 +142424,14 @@
     "filing_uuid": "5892e365-0bf8-43f8-ab50-e215ddbdadc7",
     "url": "https://lda.gov/filings/public/filing/5892e365-0bf8-43f8-ab50-e215ddbdadc7/print/",
     "amount": 3050000.0
+   },
+   {
+    "client": "X CORP. (FORMERLY TWITTER, INC.)",
+    "registrant": "X CORP. (FORMERLY TWITTER, INC.)",
+    "period": "2026 Q2",
+    "filing_uuid": "24814934-da65-4573-8eec-b69f91ea43f7",
+    "url": "https://lda.gov/filings/public/filing/24814934-da65-4573-8eec-b69f91ea43f7/print/",
+    "amount": 190000.0
    }
   ],
   "us-119-s-4414": [
@@ -245436,8 +245528,7 @@
     "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1",
-    "us-119-hr-5089"
+    "us-119-hr-1"
    ]
   },
   "AGRILOGIC CONSULTING, LLC": {
@@ -247131,6 +247222,7 @@
     "us-119-s-3519",
     "us-119-s-4281",
     "us-119-s-4456",
+    "us-119-s-4496",
     "us-119-s-4615",
     "us-119-s-4668",
     "us-119-s-4784",
@@ -248474,16 +248566,14 @@
    ]
   },
   "AMERICAN CANCER SOCIETY CANCER ACTION NETWORK INC": {
-   "filings": 4,
+   "filings": 3,
    "periods": [
     "2026 Q3",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-1770",
     "us-119-hr-9877",
     "us-119-s-5066"
    ]
@@ -249813,6 +249903,7 @@
     "us-119-hr-28",
     "us-119-hr-3063",
     "us-119-hr-3069",
+    "us-119-hr-3140",
     "us-119-hr-3262",
     "us-119-hr-3267",
     "us-119-hr-3633",
@@ -249929,6 +250020,7 @@
     "us-119-s-1538",
     "us-119-s-1558",
     "us-119-s-1562",
+    "us-119-s-1576",
     "us-119-s-163",
     "us-119-s-1748",
     "us-119-s-2024",
@@ -252399,6 +252491,7 @@
     "us-119-hr-941",
     "us-119-hr-9490",
     "us-119-hr-9511",
+    "us-119-hr-9639",
     "us-119-hr-9875",
     "us-119-hr-9910",
     "us-119-s-1582",
@@ -269440,6 +269533,7 @@
     "us-119-hr-1",
     "us-119-hr-3149",
     "us-119-hr-6266",
+    "us-119-hr-6484",
     "us-119-hr-6489",
     "us-119-hr-7757",
     "us-119-hr-7890",
@@ -269448,6 +269542,7 @@
     "us-119-hr-9057",
     "us-119-s-1409",
     "us-119-s-1586",
+    "us-119-s-1748",
     "us-119-s-294",
     "us-119-s-4591",
     "us-119-s-836"
@@ -272293,6 +272388,7 @@
     "us-119-hr-5304",
     "us-119-hr-5342",
     "us-119-hr-730",
+    "us-119-hr-9211",
     "us-119-s-1602",
     "us-119-s-2296",
     "us-119-s-2354",
@@ -274497,20 +274593,6 @@
     "us-119-hr-9260"
    ]
   },
-  "GEOSYNTHETIC MATERIALS ASSOCIATION - ATA (FORMERLY KNOWN AS GMA - IFAI)": {
-   "filings": 6,
-   "periods": [
-    "2026 Q3",
-    "2026 Q2",
-    "2026 Q1",
-    "2025 Q4",
-    "2025 Q3",
-    "2025 Q2"
-   ],
-   "bills": [
-    "us-119-hr-1"
-   ]
-  },
   "GEOTHERMAL EXCHANGE ORGANIZATION": {
    "filings": 1,
    "periods": [
@@ -275062,6 +275144,7 @@
     "us-119-hr-2583",
     "us-119-hr-2657",
     "us-119-hr-2683",
+    "us-119-hr-2794",
     "us-119-hr-3149",
     "us-119-hr-3209",
     "us-119-hr-3210",
@@ -275125,6 +275208,7 @@
     "us-119-s-1235",
     "us-119-s-1269",
     "us-119-s-1290",
+    "us-119-s-1367",
     "us-119-s-146",
     "us-119-s-1462",
     "us-119-s-1586",
@@ -287092,18 +287176,6 @@
     "us-119-hr-1"
    ]
   },
-  "NATAT (NATIONAL ASSN OF TOWNS AND TOWNSHIPS": {
-   "filings": 4,
-   "periods": [
-    "2026 Q3",
-    "2026 Q2",
-    "2026 Q1",
-    "2025 Q4"
-   ],
-   "bills": [
-    "us-119-s-3565"
-   ]
-  },
   "NATHAN TROTTER & CO": {
    "filings": 2,
    "periods": [
@@ -290013,7 +290085,9 @@
     "us-119-hr-225",
     "us-119-hr-2347",
     "us-119-hr-2678",
+    "us-119-hr-277",
     "us-119-hr-2978",
+    "us-119-hr-345",
     "us-119-hr-3507",
     "us-119-hr-3534",
     "us-119-hr-3642",
@@ -290038,9 +290112,11 @@
     "us-119-s-1688",
     "us-119-s-1725",
     "us-119-s-1748",
+    "us-119-s-1912",
     "us-119-s-219",
     "us-119-s-2296",
     "us-119-s-2685",
+    "us-119-s-2750",
     "us-119-s-4199",
     "us-119-s-4378",
     "us-119-s-537",
@@ -304883,15 +304959,6 @@
     "us-119-hr-1"
    ]
   },
-  "STRATA PRODUCTION COMPANY": {
-   "filings": 1,
-   "periods": [
-    "2025 Q2"
-   ],
-   "bills": [
-    "us-119-hr-1"
-   ]
-  },
   "STRATEGIC ALLIANCE CONSULTING INC.": {
    "filings": 5,
    "periods": [
@@ -306936,6 +307003,7 @@
     "us-119-hr-4505",
     "us-119-hr-4920",
     "us-119-hr-5885",
+    "us-119-hr-6322",
     "us-119-hr-6875",
     "us-119-hr-7003",
     "us-119-hr-8170",
@@ -310019,16 +310087,14 @@
    ]
   },
   "TRUST FOR AMERICA'S HEALTH": {
-   "filings": 4,
+   "filings": 3,
    "periods": [
     "2025 Q4",
     "2025 Q3",
-    "2025 Q2",
-    "2025 Q1"
+    "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1",
-    "us-119-s-1378"
+    "us-119-hr-1"
    ]
   },
   "TRUSTAGE": {
@@ -315263,7 +315329,12 @@
     "2025 Q1"
    ],
    "bills": [
-    "us-119-s-146"
+    "us-119-hr-3209",
+    "us-119-hr-3562",
+    "us-119-hr-6875",
+    "us-119-hr-7757",
+    "us-119-s-146",
+    "us-119-s-4407"
    ]
   },
   "X ENERGY, LLC": {
