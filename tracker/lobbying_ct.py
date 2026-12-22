@@ -46,6 +46,8 @@ import certifi
 import requests
 from requests.utils import requote_uri
 
+from .files import lost_bills
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "state_lobbying" / "ct.json"
 CERT = Path(__file__).resolve().parent / "certs" / "ct" / "godaddy-secure-certificate-authority-g2.pem"
@@ -264,6 +266,8 @@ def main(argv: list[str] | None = None) -> int:
     verify = ca_file()
     try:
         by_bill = build(args.bills, requests.Session(), verify)
+        if lost := lost_bills(args.out, by_bill, args.bills):
+            raise SourceError(f"no testimony now on {', '.join(lost)}, which had some; if that is right, take them out of {args.out}")
     except SourceError as e:
         print(f"Connecticut testimony unavailable ({e}); previous output kept", file=sys.stderr)
         return 1

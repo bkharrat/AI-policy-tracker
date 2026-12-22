@@ -1,6 +1,7 @@
 """The published data must never hold the invented organizations that the tests use."""
 import html
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -26,3 +27,11 @@ def test_no_sample_organization_is_published():
     orgs = json.loads((ROOT / "data" / "orgs.json").read_text())
     found = {n for o in orgs["orgs"] for n in [o["name"], *o["aka"]] if n.casefold() in sample}
     assert not found, found
+
+
+def test_no_sample_federal_report_is_saved():
+    uuid = re.compile(r"\b[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}\b")
+    sample = {u for p in (ROOT / "tests" / "fixtures").glob("lda*") for u in uuid.findall(p.read_text())}
+    assert sample
+    saved = json.loads((ROOT / "data" / "state" / "lobbying.json").read_text())["filings"]
+    assert not sample & set(saved)

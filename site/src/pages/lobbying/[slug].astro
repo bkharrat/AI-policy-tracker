@@ -114,7 +114,7 @@ if (nSides) {
 const noMapText = [
   nSides ? `No other organization took a side on the same ${nSides === 1 ? "bill" : "bills"}.`
     : stCodes.length === 1 && stCodes[0] === "NY" ? "New York's reports name the bills lobbied on and do not ask for a position, so there are no sides to show."
-    : `We have no record of ${name} taking a side on a state bill mainly about AI.`,
+    : nEarly ? "" : `We have no record of ${name} taking a side on a state bill mainly about AI.`,
   fedActive ? "Its federal AI reports name no outside lobbying firm, and no other organization's reports named two or more of the same AI bills." : "It filed no federal AI lobbying reports.",
   "There is no one to place beside it on a map.",
   nBroad ? `It took a side on ${pl(nBroad, "broader bill")} with a section on AI.` : "",

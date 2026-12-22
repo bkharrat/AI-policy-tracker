@@ -38,6 +38,8 @@ from urllib.parse import quote, unquote
 import requests
 from bs4 import BeautifulSoup
 
+from .files import lost_bills
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "state_lobbying" / "wa.json"
 BASE = "https://lawfilesext.leg.wa.gov"
@@ -208,7 +210,7 @@ def report_text(html: str) -> str:
 def listing(session: requests.Session, bienn: str, chamber: str) -> list[str]:
     url = f"{BASE}/biennium/{bienn}/Htm/Bill%20Reports/{chamber}/"
     r = session.get(url, headers=HEADERS, timeout=60)
-    if r.status_code == 404:  # a biennium with no reports yet (bills pre-filed for the next session)
+    if r.status_code == 404 and int(bienn[:4]) >= datetime.now(timezone.utc).year:  # no reports yet (bills pre-filed for the next session)
         return []
     r.raise_for_status()
     return [unquote(h) for h in re.findall(r'HREF="([^"]+\.htm)"', r.text, re.I)]
@@ -284,6 +286,8 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
     try:
         by_bill = build(args.bills, requests.Session())
+        if lost := lost_bills(args.out, by_bill, args.bills):
+            raise SourceError(f"no testimony now on {', '.join(lost)}, which had some; if that is right, take them out of {args.out}")
     except (requests.RequestException, SourceError) as e:
         print(f"Washington bill reports unavailable ({e}); previous output kept", file=sys.stderr)
         return 1

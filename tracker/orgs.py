@@ -876,6 +876,7 @@ def redirects(old: dict, new: dict, known: dict[str, str]) -> dict[str, str]:
     A page that is gone points to the page most of its filed names now lead to. Kept from run to run in
     data/org_redirects.json, so links to an old address keep working."""
     have = {o["slug"] for o in new["orgs"]}
+    where = {o["slug"]: set(o.get("states") or ()) | ({"US"} if o.get("federal") else set()) for o in new["orgs"]}
     by_key = {o["key"]: o["slug"] for o in new["orgs"] if o.get("key")}
     moves = dict(known)
     for o in old.get("orgs", []):
@@ -884,9 +885,10 @@ def redirects(old: dict, new: dict, known: dict[str, str]) -> dict[str, str]:
         votes: dict[str, int] = {}
         for st in list(o["states"]) or [None]:
             for n in [o["name"], *o["aka"]]:
-                to = (new["state_slugs"].get(st) or {}).get(n) or new["slugs"].get(n) or (
-                    by_key.get(state_key(n, st)) if st else by_key.get(org_key(n)))
-                if to:
+                to = (new["state_slugs"].get(st) or {}).get(n) or (by_key.get(state_key(n, st)) if st else None) or (
+                    new["slugs"].get(n) or by_key.get(org_key(n)))
+                # The page must hold this organization's own records: the same name in another state is someone else.
+                if to and (st or "US") in where.get(to, ()):
                     votes[to] = votes.get(to, 0) + 1
         if votes:
             moves[o["slug"]] = max(sorted(votes), key=votes.get)
@@ -896,7 +898,7 @@ def redirects(old: dict, new: dict, known: dict[str, str]) -> dict[str, str]:
         while to not in have and to in moves and to not in seen:
             seen.add(to)
             to = moves[to]
-        if a not in have and to in have:
+        if a not in have:  # kept while its page is away for a night; the site writes only rules whose page exists
             out[a] = to
     return out
 

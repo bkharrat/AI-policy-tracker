@@ -81,7 +81,9 @@ EARLIER_YEAR = re.compile(r"\bAct,? (of )?20(1\d|2[0-4])\b", re.I)
 NEXT_ITEM = re.compile(r";|(?<![\w.])(?:H\. ?R\.|HR|S\.) ?(?:X{2,}|_{2,}|\d)")  # where the text about one bill ends
 IN_PAREN = re.compile(r"[\s/,&]*(?:(?:and|or)[\s/,&]*)*", re.I)  # what stands between bill numbers in one parenthesis
 # Two items run together: "S.1792H.R.3460", "S. 2750SANDBOX Act".
-GLUED = re.compile(r"(?<![\w.'’])((?:H\. ?R\.|HR|S\.) ?\d{1,5})(?=H\.? ?R\.? ?\d|S\. ?\d|[A-Z]{3,})")
+GLUED = re.compile(r"(?<![\w.'’])((?:H\.? ?R\.?|S\.?) ?\d{1,5})(?=H\.? ?R\.? ?\d|S\. ?\d|(?!(?:TH|ST|ND|RD|[KMG]W|[KMG]HZ)\b)[A-Z]{2,})")
+OWN_TITLE = re.compile(r".*?\bAct\b(?:,? (?:of )?20\d\d)?", re.I)  # up to the first title's end: a later title's year is not ours
+WHOLE_LIST = re.compile(r"\s*[-–—,]?\s*[(\[]?\s*(?:the )?(?:11[0-8]th|previous|prior|last) Congress", re.I)  # "H.R. 6371, H.R. 2474 (118th Congress)"
 # The same, before the number: "118th Congress: S. 1213: ..." (a heading that covers the bills listed after it),
 # "118th Congress S. 1213", and "Recycling Infrastructure and Accessibility Act of 2023 (S. 1189, H.R. 6159)".
 # "Draft legislation from 118th Congress - all provisions" is about one item, not a heading.
@@ -212,6 +214,7 @@ def _spells(initials: str, text: str) -> bool:
             return False
         w, want = words[i], initials[k].lower()
         return ((w[0] == want or (want == "x" and w.startswith("ex"))) and rest(words, i + 1, k + 1)) or (w in _SMALL_WORDS and rest(words, i + 1, k))
+    text = re.sub(r"['’]", "", text)  # "Children's Health" is two words, not three
     for pattern in (r"[a-z]+", r"[a-z]+(?:-[a-z]+)*"):  # "Large-scale" may give one initial or two
         words = re.findall(pattern, text.lower())
         if any(rest(words, i, 0) for i in range(len(words))):
@@ -278,6 +281,8 @@ def load_titles(bills: Path) -> Titles:
 
 def _title_after(text: str) -> str | None:
     """The title that starts the text, up to "Act": "- Medicaid Third Party Liability Act - Rep. Burgess"."""
+    if re.match(r"[\s,]*(?:and|or|as well as|along with|plus)\b", text):  # "S. 2938 and the Kids Online Safety Act": two bills
+        return None
     m = re.match(r"[\s,.:(\"“–—-]{0,6}(?P<t>(?:[^;:.()]|\([^()]{2,15}\)){3,140}?\b(?:Act|ACT)\b)", text)
     return _as_title(m["t"].split()) if m else None
 
@@ -343,7 +348,15 @@ def named_bills(text: str | None, year: int | None, titles: dict[str, BillTitle]
         # "H.R. 4366 (118th Congress)", "S.2714, CREATE AI Act of 2023", but not the year of the next item: in "S. 1367 -
         # NO FAKES Act S. XXXX - ... Act of 2024", or after the parenthesis that holds the number.
         beside = NEXT_ITEM.split(text[right:right + 90])[0]
-        if EARLIER_CONGRESS.search(beside) or EARLIER_YEAR.search(beside.split(")")[0] if listed else beside):
+        near = beside.split(")")[0] if listed else beside
+        own = OWN_TITLE.match(near)
+        if EARLIER_CONGRESS.search(beside) or EARLIER_YEAR.search(own.group() if own else near):
+            continue
+        # The Congress after the last number of a bare list is every number's.
+        run = i
+        while run + 1 < len(found) and re.fullmatch(r"\s*(?:,|/|&|;)?\s*(?:and|or)?\s*", text[found[run][1]:found[run + 1][0]]):
+            run += 1
+        if run > i and WHOLE_LIST.match(text[found[run][1]:found[run][1] + 40]):
             continue
         t = (titles or {}).get(rid)
         heading = [h[1] for h in CONGRESS_HEADING.finditer(text, 0, start)][-1:]
@@ -548,6 +561,9 @@ def catch_up(c: Client, state: dict, new: set[str], tracked: set[str], terms, ti
             _, _, okind, onum = other.split("-")
             forms += [f"{onum}/{f}" for f in forms if "/" not in f]
             forms += [f"{num}/{p}{sep}{onum}" for p in SEARCH_FORMS.get(okind, []) for sep in (" ", "")]
+            # and "H.R.3447/S.1705", with no space at all, is one word in either order
+            forms += [f"{a}{x}/{b}{y}" for (ka, x), (kb, y) in (((kind, num), (okind, onum)), ((okind, onum), (kind, num)))
+                      for a in SEARCH_FORMS.get(ka, [])[:2] for b in SEARCH_FORMS.get(kb, [])[:2]]
         query = " OR ".join(f'"{f}"' for f in forms)
         for year in YEARS:
             if not query:
@@ -746,9 +762,10 @@ def load_state() -> dict:
 def save_state(state: dict) -> None:
     STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
     body = {k: v for k, v in state.items() if k not in ("totals", "cursor_at_start", "totals_backfilled")}
-    write_atomic(STATE_FILE, json.dumps(body, indent=0, sort_keys=True, ensure_ascii=False))
+    # The cursor goes last: a run killed between the two writes reads some reports again and misses none.
     write_atomic(TOTALS_FILE, json.dumps({"backfilled": state.get("totals_backfilled", {}), "rows": state.get("totals", {})},
                                       separators=(",", ":"), sort_keys=True, ensure_ascii=False))
+    write_atomic(STATE_FILE, json.dumps(body, indent=0, sort_keys=True, ensure_ascii=False))
 
 
 def main() -> None:

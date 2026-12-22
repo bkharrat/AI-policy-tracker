@@ -617,10 +617,13 @@ def collect(fetcher: Fetcher, bills: dict[str, tuple[int, str, int]], warn=lambd
             legid = legids.get((ga, doc_type, number))
             if legid is None:
                 warn(f"{rid}: {doc_type} {number} is not on the bill list of General Assembly {ga}")
-                continue
-            slips, unreadable = bill_slips(fetcher, doc_type, number, legid, *ids[ga], warn=warn)
-            cache[rid] = {"at": now.isoformat(), "slips": slips}
-            save(cache)  # a read that is cut off keeps the bills it got through
+                if rid not in cache:
+                    continue
+                slips, unreadable = cache[rid]["slips"], 0  # the list left it out tonight; its slips are still the record
+            else:
+                slips, unreadable = bill_slips(fetcher, doc_type, number, legid, *ids[ga], warn=warn)
+                cache[rid] = {"at": now.isoformat(), "slips": slips}
+                save(cache)  # a read that is cut off keeps the bills it got through
         total, bad = total + len(slips), bad + unreadable
         read[rid] = [s for s in slips if s["when"][:10] >= curated["since"].get(rid, "") and legdocid(s) not in curated["skip"]]
         progress(f"{i}/{len(bills)} {rid}: {len(slips)} slips")

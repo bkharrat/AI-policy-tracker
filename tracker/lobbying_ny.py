@@ -557,17 +557,21 @@ def main(argv: list[str] | None = None, api: Api | None = None) -> int:
             csa_meta = check_columns(api, CSA_ID, CSA_COLUMNS)
             freshness = {"reports_updated": updated(meta), "csa_updated": updated(csa_meta)}
             print(f"New York lobbying: reading {REPORTS_ID} (last loaded {freshness['reports_updated']})")
-            # Incremental: a cache of rows already read (NY_LOBBY_CACHE, kept in raw/ by the nightly run) means
-            # only forms filed since are fetched, instead of the hour-long full read.
+            # A cache of rows already read (NY_LOBBY_CACHE, kept in raw-slow/ by the slow-states run) spares the full
+            # read, which takes more than an hour, on nights when the state has loaded nothing new.
             cache_path = Path(os.environ["NY_LOBBY_CACHE"]) if os.environ.get("NY_LOBBY_CACHE") else None
-            cached = json.loads(cache_path.read_text()).get("reports", []) if cache_path and cache_path.exists() else []
+            saved = json.loads(cache_path.read_text()) if cache_path and cache_path.exists() else {}
+            # The state loads old and new forms together, in no order, so a cache goes on only while the dataset and
+            # YEARS are as they were when it was begun. Otherwise everything is read again.
+            stamp = {"loaded": freshness["reports_updated"], "years": list(YEARS)}
+            cached = saved.get("reports", []) if {k: saved.get(k) for k in stamp} == stamp else []
 
             def save(rows: list[dict]) -> None:
                 """Keep every finished range, so a read that is cut off goes on from there the next night."""
                 if cache_path:
                     cache_path.parent.mkdir(parents=True, exist_ok=True)
                     tmp = cache_path.with_name(cache_path.name + ".tmp")
-                    tmp.write_text(json.dumps({"reports": cached + rows}))
+                    tmp.write_text(json.dumps({**stamp, "reports": cached + rows}))
                     tmp.replace(cache_path)
             after = max((int(r["form_submission_id"]) for r in cached), default=None) if cached else None
             new = fetch_reports(api, after=after, save=save)

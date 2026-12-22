@@ -5299,7 +5299,7 @@
     }
    ],
    "latest": "2026 Q3",
-   "method": null
+   "method": "C"
   },
   "AMERICAN ASSOCIATION OF COLLEGES OF NURSING": {
    "name": "AMERICAN ASSOCIATION OF COLLEGES OF NURSING",
@@ -10451,10 +10451,11 @@
   "ARM": {
    "name": "ARM INC",
    "names": [
+    "ARM HOLDINGS PLC",
     "ARM INC",
     "ARM LIMITED"
    ],
-   "ai_reports": 10,
+   "ai_reports": 15,
    "ai_spend": 1020000,
    "ai_spend_by_period": {
     "2025 Q1": 80000.0,
@@ -10472,11 +10473,11 @@
    "bills": [
     {
      "id": "us-119-hr-3447",
-     "reports": 5
+     "reports": 10
     },
     {
      "id": "us-119-s-1705",
-     "reports": 5
+     "reports": 10
     },
     {
      "id": "us-119-hr-6875",
@@ -10508,7 +10509,8 @@
     }
    ],
    "firms": [
-    "FGS GLOBAL (US) LLC (FKA FGH HOLDINGS LLC)"
+    "FGS GLOBAL (US) LLC (FKA FGH HOLDINGS LLC)",
+    "INVARIANT LLC"
    ],
    "activities": [
     {
@@ -12917,7 +12919,7 @@
     }
    ],
    "latest": "2026 Q3",
-   "method": null
+   "method": "A"
   },
   "BJ S WHOLESALE CLUB": {
    "name": "BJ'S WHOLESALE CLUB",
@@ -14725,7 +14727,7 @@
     }
    ],
    "latest": "2026 Q3",
-   "method": null
+   "method": "A"
   },
   "BRENNAN CENTER FOR JUSTICE AT NEW YORK UNIVERSITY SCHOOL OF LAW": {
    "name": "BRENNAN CENTER FOR JUSTICE AT NEW YORK UNIVERSITY SCHOOL OF LAW",
@@ -24669,18 +24671,19 @@
   "DH DIAGNOSTICS": {
    "name": "DH DIAGNOSTICS LLC",
    "names": [
-    "DH DIAGNOSTICS LLC"
+    "DH DIAGNOSTICS LLC",
+    "DH DIAGNOSTICS, LLC"
    ],
-   "ai_reports": 8,
-   "ai_spend": 500000,
+   "ai_reports": 11,
+   "ai_spend": 1020000,
    "ai_spend_by_period": {
     "2025 Q1": 60000.0,
     "2025 Q2": 60000.0,
     "2025 Q3": 60000.0,
     "2025 Q4": 60000.0,
-    "2026 Q1": 120000.0,
-    "2026 Q2": 70000.0,
-    "2026 Q3": 70000.0
+    "2026 Q1": 250000.0,
+    "2026 Q2": 220000.0,
+    "2026 Q3": 310000.0
    },
    "total_by_year": {
     "2025": 736000,
@@ -24689,11 +24692,11 @@
    "bills": [
     {
      "id": "us-119-hr-6197",
-     "reports": 3
+     "reports": 6
     },
     {
      "id": "us-119-s-1399",
-     "reports": 3
+     "reports": 6
     }
    ],
    "firms": [
@@ -24733,7 +24736,7 @@
     }
    ],
    "latest": "2026 Q3",
-   "method": null
+   "method": "A"
   },
   "DIGITAL CONTENT NEXT": {
    "name": "DIGITAL CONTENT NEXT",
@@ -29008,7 +29011,7 @@
     }
    ],
    "latest": "2026 Q3",
-   "method": null
+   "method": "A"
   },
   "ERICSSON": {
    "name": "ERICSSON INC.",
@@ -38437,7 +38440,7 @@
     }
    ],
    "latest": "2026 Q3",
-   "method": null
+   "method": "C"
   },
   "INVESTMENT COMPANY INSTITUTE": {
    "name": "INVESTMENT COMPANY INSTITUTE",
@@ -47714,7 +47717,15 @@
      "reports": 1
     },
     {
+     "id": "us-119-hr-9501",
+     "reports": 1
+    },
+    {
      "id": "us-119-s-4199",
+     "reports": 1
+    },
+    {
+     "id": "us-119-s-4407",
      "reports": 1
     },
     {
@@ -55152,7 +55163,7 @@
     }
    ],
    "latest": "2026 Q3",
-   "method": null
+   "method": "A"
   },
   "PROVIDENCE ST JOSEPH HEALTH": {
    "name": "PROVIDENCE ST. JOSEPH HEALTH",
@@ -55171,7 +55182,16 @@
     "2025": 560000,
     "2026": 510000
    },
-   "bills": [],
+   "bills": [
+    {
+     "id": "us-119-hr-3514",
+     "reports": 1
+    },
+    {
+     "id": "us-119-s-1816",
+     "reports": 1
+    }
+   ],
    "firms": [],
    "activities": [
     {
@@ -55200,7 +55220,7 @@
     }
    ],
    "latest": "2026 Q3",
-   "method": null
+   "method": "A"
   },
   "PRUDENTIAL FINANCIAL": {
    "name": "PRUDENTIAL FINANCIAL INC",
@@ -57998,7 +58018,7 @@
     }
    ],
    "latest": "2026 Q3",
-   "method": null
+   "method": "A"
   },
   "RIOT PLATFORMS": {
    "name": "RIOT PLATFORMS, INC.",
@@ -59648,7 +59668,7 @@
     }
    ],
    "latest": "2026 Q3",
-   "method": null
+   "method": "A"
   },
   "SCIENCE APPLICATIONS INTERNATIONAL": {
    "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
@@ -60029,7 +60049,7 @@
     }
    ],
    "latest": "2026 Q3",
-   "method": null
+   "method": "A"
   },
   "SEMI": {
    "name": "SEMI",
@@ -60050,7 +60070,11 @@
    "bills": [
     {
      "id": "us-119-hr-3447",
-     "reports": 2
+     "reports": 3
+    },
+    {
+     "id": "us-119-s-1705",
+     "reports": 3
     },
     {
      "id": "us-119-hr-8495",
@@ -60058,10 +60082,6 @@
     },
     {
      "id": "us-119-hr-8800",
-     "reports": 2
-    },
-    {
-     "id": "us-119-s-1705",
      "reports": 2
     },
     {
@@ -72320,6 +72340,14 @@
     {
      "id": "us-119-hr-1",
      "reports": 3
+    },
+    {
+     "id": "us-119-hr-3514",
+     "reports": 3
+    },
+    {
+     "id": "us-119-s-1816",
+     "reports": 3
     }
    ],
    "firms": [],
@@ -78784,7 +78812,7 @@
     }
    ],
    "latest": "2026 Q1",
-   "method": null
+   "method": "C"
   },
   "AXELLIO": {
    "name": "AXELLIO, INC.",
@@ -79853,6 +79881,14 @@
    "bills": [
     {
      "id": "us-119-hr-1",
+     "reports": 1
+    },
+    {
+     "id": "us-119-hr-3514",
+     "reports": 1
+    },
+    {
+     "id": "us-119-s-1816",
      "reports": 1
     }
    ],
@@ -82586,7 +82622,7 @@
     }
    ],
    "latest": "2025 Q4",
-   "method": null
+   "method": "A"
   },
   "WALGREEN": {
    "name": "WALGREEN CO.",
@@ -83981,7 +84017,7 @@
     }
    ],
    "latest": "2025 Q2",
-   "method": null
+   "method": "A"
   },
   "FLORIDA INSTITUTE OF TECHNOLOGY": {
    "name": "FLORIDA INSTITUTE OF TECHNOLOGY",
@@ -85230,7 +85266,7 @@
   "us-119-hr-1770": 6,
   "us-119-hr-1923": 33,
   "us-119-hr-1941": 13,
-  "us-119-hr-2087": 18,
+  "us-119-hr-2087": 26,
   "us-119-hr-2152": 18,
   "us-119-hr-2246": 46,
   "us-119-hr-2347": 14,
@@ -85242,14 +85278,14 @@
   "us-119-hr-3210": 2,
   "us-119-hr-334": 1,
   "us-119-hr-3434": 13,
-  "us-119-hr-3447": 166,
+  "us-119-hr-3447": 172,
   "us-119-hr-3460": 15,
   "us-119-hr-3466": 6,
   "us-119-hr-3483": 1,
-  "us-119-hr-3514": 332,
+  "us-119-hr-3514": 373,
   "us-119-hr-3539": 18,
   "us-119-hr-3562": 21,
-  "us-119-hr-3633": 818,
+  "us-119-hr-3633": 820,
   "us-119-hr-3647": 11,
   "us-119-hr-3679": 7,
   "us-119-hr-3775": 6,
@@ -85289,7 +85325,7 @@
   "us-119-hr-5784": 27,
   "us-119-hr-5885": 48,
   "us-119-hr-6077": 1,
-  "us-119-hr-6197": 48,
+  "us-119-hr-6197": 51,
   "us-119-hr-6275": 3,
   "us-119-hr-6304": 5,
   "us-119-hr-633": 142,
@@ -85373,7 +85409,7 @@
   "us-119-hr-9402": 5,
   "us-119-hr-9442": 8,
   "us-119-hr-9477": 4,
-  "us-119-hr-9501": 2,
+  "us-119-hr-9501": 3,
   "us-119-hr-9566": 2,
   "us-119-hr-9578": 1,
   "us-119-hr-9619": 6,
@@ -85394,7 +85430,7 @@
   "us-119-hr-9953": 2,
   "us-119-hr-9965": 1,
   "us-119-hr-9985": 1,
-  "us-119-s-1033": 14,
+  "us-119-s-1033": 22,
   "us-119-s-1053": 45,
   "us-119-s-1071": 285,
   "us-119-s-1213": 7,
@@ -85403,17 +85439,17 @@
   "us-119-s-1367": 277,
   "us-119-s-1378": 6,
   "us-119-s-1396": 34,
-  "us-119-s-1399": 88,
+  "us-119-s-1399": 91,
   "us-119-s-146": 162,
   "us-119-s-1621": 2,
   "us-119-s-1633": 10,
   "us-119-s-1638": 6,
   "us-119-s-1699": 11,
-  "us-119-s-1705": 159,
+  "us-119-s-1705": 165,
   "us-119-s-1775": 12,
   "us-119-s-1792": 28,
-  "us-119-s-1816": 339,
-  "us-119-s-1829": 112,
+  "us-119-s-1816": 380,
+  "us-119-s-1829": 113,
   "us-119-s-1833": 12,
   "us-119-s-1837": 24,
   "us-119-s-1871": 6,
@@ -85478,7 +85514,7 @@
   "us-119-s-4216": 8,
   "us-119-s-4251": 3,
   "us-119-s-4378": 7,
-  "us-119-s-4407": 48,
+  "us-119-s-4407": 49,
   "us-119-s-4414": 5,
   "us-119-s-4441": 5,
   "us-119-s-4456": 19,
@@ -85496,7 +85532,7 @@
   "us-119-s-4728": 11,
   "us-119-s-4742": 1,
   "us-119-s-4743": 4,
-  "us-119-s-4744": 37,
+  "us-119-s-4744": 39,
   "us-119-s-4749": 12,
   "us-119-s-4770": 1,
   "us-119-s-4774": 2,
@@ -88498,6 +88534,22 @@
     "amount": 670000.0
    },
    {
+    "client": "CAESARS ENTERPRISE SERVICES LLC",
+    "registrant": "BGR GOVERNMENT AFFAIRS",
+    "period": "2026 Q3",
+    "filing_uuid": "eeef5013-86a5-46e5-a239-c472270147ad",
+    "url": "https://lda.gov/filings/public/filing/eeef5013-86a5-46e5-a239-c472270147ad/print/",
+    "amount": 90000.0
+   },
+   {
+    "client": "NATIONAL THOROUGHBRED RACING ASSOCIATION",
+    "registrant": "INVARIANT LLC",
+    "period": "2026 Q3",
+    "filing_uuid": "a086f896-be37-4797-9696-b9ffc3e49914",
+    "url": "https://lda.gov/filings/public/filing/a086f896-be37-4797-9696-b9ffc3e49914/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "NATIONAL THOROUGHBRED RACING ASSOCIATION (NTRA)",
     "registrant": "SQUIRE PATTON BOGGS",
     "period": "2026 Q3",
@@ -88520,6 +88572,14 @@
     "filing_uuid": "559d9e41-fd84-443f-b4b9-7dbd5a608a63",
     "url": "https://lda.gov/filings/public/filing/559d9e41-fd84-443f-b4b9-7dbd5a608a63/print/",
     "amount": 660000.0
+   },
+   {
+    "client": "CAESARS ENTERPRISE SERVICES LLC",
+    "registrant": "BGR GOVERNMENT AFFAIRS",
+    "period": "2026 Q2",
+    "filing_uuid": "aa70c996-b3dd-4cc8-9e90-42cfc6f72398",
+    "url": "https://lda.gov/filings/public/filing/aa70c996-b3dd-4cc8-9e90-42cfc6f72398/print/",
+    "amount": 90000.0
    },
    {
     "client": "NATIONAL THOROUGHBRED RACING ASSOCIATION",
@@ -88554,6 +88614,14 @@
     "amount": 730000.0
    },
    {
+    "client": "CAESARS ENTERPRISE SERVICES LLC",
+    "registrant": "BGR GOVERNMENT AFFAIRS",
+    "period": "2026 Q1",
+    "filing_uuid": "74fc734e-fa9a-4699-8377-d04524d723fe",
+    "url": "https://lda.gov/filings/public/filing/74fc734e-fa9a-4699-8377-d04524d723fe/print/",
+    "amount": 90000.0
+   },
+   {
     "client": "NATIONAL THOROUGHBRED RACING ASSOCIATION",
     "registrant": "INVARIANT LLC",
     "period": "2026 Q1",
@@ -88578,6 +88646,14 @@
     "amount": 610000.0
    },
    {
+    "client": "CAESARS ENTERPRISE SERVICES LLC",
+    "registrant": "BGR GOVERNMENT AFFAIRS",
+    "period": "2025 Q4",
+    "filing_uuid": "f8a777bd-a91b-47e0-9465-e3f3a091f3e5",
+    "url": "https://lda.gov/filings/public/filing/f8a777bd-a91b-47e0-9465-e3f3a091f3e5/print/",
+    "amount": 90000.0
+   },
+   {
     "client": "UNDERDOG SPORTS HOLDINGS, INC.",
     "registrant": "I STREET ADVOCATES",
     "period": "2025 Q4",
@@ -88594,6 +88670,22 @@
     "amount": 520000.0
    },
    {
+    "client": "CAESARS ENTERPRISE SERVICES LLC",
+    "registrant": "BGR GOVERNMENT AFFAIRS",
+    "period": "2025 Q3",
+    "filing_uuid": "1615c355-bd7d-4bbd-89b3-49ff947f51c2",
+    "url": "https://lda.gov/filings/public/filing/1615c355-bd7d-4bbd-89b3-49ff947f51c2/print/",
+    "amount": 90000.0
+   },
+   {
+    "client": "PPE CASINO RESORTS MARYLAND, LLC",
+    "registrant": "COMPASS GOVERNMENT RELATIONS PARTNERS, LLC",
+    "period": "2025 Q3",
+    "filing_uuid": "18cfbeb6-5624-44c4-bf65-61b1ea27c327",
+    "url": "https://lda.gov/filings/public/filing/18cfbeb6-5624-44c4-bf65-61b1ea27c327/print/",
+    "amount": 8000.0
+   },
+   {
     "client": "UNDERDOG SPORTS HOLDINGS, INC.",
     "registrant": "I STREET ADVOCATES",
     "period": "2025 Q3",
@@ -88608,6 +88700,14 @@
     "filing_uuid": "b4de967f-533b-4e3d-8bc7-e39551ff0c38",
     "url": "https://lda.gov/filings/public/filing/b4de967f-533b-4e3d-8bc7-e39551ff0c38/print/",
     "amount": 530000.0
+   },
+   {
+    "client": "PPE CASINO RESORTS MARYLAND, LLC",
+    "registrant": "COMPASS GOVERNMENT RELATIONS PARTNERS, LLC",
+    "period": "2025 Q2",
+    "filing_uuid": "2dd5e0fb-891b-4056-9233-dab2ff189993",
+    "url": "https://lda.gov/filings/public/filing/2dd5e0fb-891b-4056-9233-dab2ff189993/print/",
+    "amount": 12000.0
    },
    {
     "client": "UNDERDOG SPORTS HOLDINGS, INC.",
@@ -91746,6 +91846,14 @@
     "amount": 60000.0
    },
    {
+    "client": "ARM HOLDINGS PLC",
+    "registrant": "INVARIANT LLC",
+    "period": "2026 Q3",
+    "filing_uuid": "340d05e4-eb18-422e-90e9-f3a723ce5cc8",
+    "url": "https://lda.gov/filings/public/filing/340d05e4-eb18-422e-90e9-f3a723ce5cc8/print/",
+    "amount": 130000.0
+   },
+   {
     "client": "ARM INC",
     "registrant": "ARM INC.",
     "period": "2026 Q3",
@@ -92010,6 +92118,14 @@
     "amount": 80000.0
    },
    {
+    "client": "ARM HOLDINGS PLC",
+    "registrant": "INVARIANT LLC",
+    "period": "2026 Q2",
+    "filing_uuid": "90eef0a9-c00c-4e16-a9df-be622d7ddb2e",
+    "url": "https://lda.gov/filings/public/filing/90eef0a9-c00c-4e16-a9df-be622d7ddb2e/print/",
+    "amount": 120000.0
+   },
+   {
     "client": "ARM INC",
     "registrant": "ARM INC.",
     "period": "2026 Q2",
@@ -92266,6 +92382,14 @@
     "amount": 30000.0
    },
    {
+    "client": "ARM HOLDINGS PLC",
+    "registrant": "INVARIANT LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "61014860-7262-4e4a-ad43-84a6b5c32f7f",
+    "url": "https://lda.gov/filings/public/filing/61014860-7262-4e4a-ad43-84a6b5c32f7f/print/",
+    "amount": 120000.0
+   },
+   {
     "client": "ARM INC",
     "registrant": "ARM INC.",
     "period": "2026 Q1",
@@ -92394,6 +92518,14 @@
     "amount": 1290000.0
    },
    {
+    "client": "SEMI",
+    "registrant": "SEMI",
+    "period": "2026 Q1",
+    "filing_uuid": "f2f9b364-cb9d-41fb-acef-0a85e09d9445",
+    "url": "https://lda.gov/filings/public/filing/f2f9b364-cb9d-41fb-acef-0a85e09d9445/print/",
+    "amount": 450000.0
+   },
+   {
     "client": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
     "registrant": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
     "period": "2026 Q1",
@@ -92504,6 +92636,14 @@
     "filing_uuid": "c03b4b0f-a5bd-4133-8549-e828e811a3d9",
     "url": "https://lda.gov/filings/public/filing/c03b4b0f-a5bd-4133-8549-e828e811a3d9/print/",
     "amount": 30000.0
+   },
+   {
+    "client": "ARM HOLDINGS PLC",
+    "registrant": "INVARIANT LLC",
+    "period": "2025 Q4",
+    "filing_uuid": "82f2dfc2-eedb-4ffe-aecb-bbc857181802",
+    "url": "https://lda.gov/filings/public/filing/82f2dfc2-eedb-4ffe-aecb-bbc857181802/print/",
+    "amount": 120000.0
    },
    {
     "client": "CENTER FOR AI SAFETY ACTION FUND, INC.",
@@ -92714,6 +92854,14 @@
     "amount": 30000.0
    },
    {
+    "client": "ARM HOLDINGS PLC",
+    "registrant": "INVARIANT LLC",
+    "period": "2025 Q3",
+    "filing_uuid": "238af8c1-39c1-4c19-844b-0481fabff615",
+    "url": "https://lda.gov/filings/public/filing/238af8c1-39c1-4c19-844b-0481fabff615/print/",
+    "amount": 120000.0
+   },
+   {
     "client": "ARM INC",
     "registrant": "ARM INC.",
     "period": "2025 Q3",
@@ -92848,54 +92996,6 @@
     "filing_uuid": "adf866b5-9207-4479-a012-8697cf851bd5",
     "url": "https://lda.gov/filings/public/filing/adf866b5-9207-4479-a012-8697cf851bd5/print/",
     "amount": 1950000.0
-   },
-   {
-    "client": "NVIDIA CORPORATION",
-    "registrant": "THE NICKLES GROUP, LLC",
-    "period": "2025 Q3",
-    "filing_uuid": "cfd97d85-ffe5-43b0-8139-d77584f45166",
-    "url": "https://lda.gov/filings/public/filing/cfd97d85-ffe5-43b0-8139-d77584f45166/print/",
-    "amount": 80000.0
-   },
-   {
-    "client": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
-    "registrant": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
-    "period": "2025 Q3",
-    "filing_uuid": "a8cc042a-b688-41a6-9ac3-132618b11353",
-    "url": "https://lda.gov/filings/public/filing/a8cc042a-b688-41a6-9ac3-132618b11353/print/",
-    "amount": 420000.0
-   },
-   {
-    "client": "SK AMERICAS, INC.",
-    "registrant": "SK AMERICAS, INC.",
-    "period": "2025 Q3",
-    "filing_uuid": "0bbebf80-797e-4be7-b2ff-811f480d05fc",
-    "url": "https://lda.gov/filings/public/filing/0bbebf80-797e-4be7-b2ff-811f480d05fc/print/",
-    "amount": 1330000.0
-   },
-   {
-    "client": "SYNOPSYS, INC.",
-    "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
-    "period": "2025 Q3",
-    "filing_uuid": "02095161-ace4-4ee8-bbb0-33994fa5965b",
-    "url": "https://lda.gov/filings/public/filing/02095161-ace4-4ee8-bbb0-33994fa5965b/print/",
-    "amount": 60000.0
-   },
-   {
-    "client": "SYNOPSYS, INC.",
-    "registrant": "SYNOPSYS, INC.",
-    "period": "2025 Q3",
-    "filing_uuid": "6a29470a-750c-4325-be0b-6518f57184de",
-    "url": "https://lda.gov/filings/public/filing/6a29470a-750c-4325-be0b-6518f57184de/print/",
-    "amount": 300000.0
-   },
-   {
-    "client": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
-    "registrant": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY (TSMC)",
-    "period": "2025 Q3",
-    "filing_uuid": "0b1c2e57-9c7d-4e79-8a76-64ec539efd93",
-    "url": "https://lda.gov/filings/public/filing/0b1c2e57-9c7d-4e79-8a76-64ec539efd93/print/",
-    "amount": 570000.0
    }
   ],
   "us-119-hr-3460": [
@@ -93178,6 +93278,14 @@
     "amount": 393240.0
    },
    {
+    "client": "AMERICAN COLLEGE OF GASTROENTEROLOGY",
+    "registrant": "ALSTON & BIRD LLP",
+    "period": "2026 Q3",
+    "filing_uuid": "b748f3ff-7874-41ec-bdde-a88430c6ce63",
+    "url": "https://lda.gov/filings/public/filing/b748f3ff-7874-41ec-bdde-a88430c6ce63/print/",
+    "amount": 50000.0
+   },
+   {
     "client": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC.",
     "registrant": "AMERICAN COLLEGE OF PHYSICIAN SERVICES, INC.",
     "period": "2026 Q3",
@@ -93202,6 +93310,22 @@
     "amount": 50000.0
    },
    {
+    "client": "AMERICAN COLLEGE OF SURGEONS",
+    "registrant": "AMERICAN COLLEGE OF SURGEONS",
+    "period": "2026 Q3",
+    "filing_uuid": "08073f9e-fefa-4e91-abb3-579453235dd3",
+    "url": "https://lda.gov/filings/public/filing/08073f9e-fefa-4e91-abb3-579453235dd3/print/",
+    "amount": 230000.0
+   },
+   {
+    "client": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+    "registrant": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+    "period": "2026 Q3",
+    "filing_uuid": "cc86644f-7a1d-40f9-95ab-e32f7b7b1322",
+    "url": "https://lda.gov/filings/public/filing/cc86644f-7a1d-40f9-95ab-e32f7b7b1322/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "AMERICAN HEALTH INFORMATION MANAGEMENT ASSN",
     "registrant": "AMERICAN HEALTH INFORMATION MANAGEMENT ASSN",
     "period": "2026 Q3",
@@ -93224,6 +93348,14 @@
     "filing_uuid": "ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242",
     "url": "https://lda.gov/filings/public/filing/ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242/print/",
     "amount": 4540000.0
+   },
+   {
+    "client": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION",
+    "registrant": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION",
+    "period": "2026 Q3",
+    "filing_uuid": "764052bf-0a6a-4d57-befc-b4a9720d23ee",
+    "url": "https://lda.gov/filings/public/filing/764052bf-0a6a-4d57-befc-b4a9720d23ee/print/",
+    "amount": 200000.0
    },
    {
     "client": "AMERICAN NURSES ASSOCIATION",
@@ -93498,6 +93630,14 @@
     "amount": 820000.0
    },
    {
+    "client": "HEALTHCARE BUSINESS & MANAGEMENT ASSOC (FKA HEALTHCARE BILLING & MGMT)",
+    "registrant": "CAPITOL ASSOCIATES, INC.",
+    "period": "2026 Q3",
+    "filing_uuid": "bc2ee97e-8aa5-4fa1-93d9-22c166d0bca3",
+    "url": "https://lda.gov/filings/public/filing/bc2ee97e-8aa5-4fa1-93d9-22c166d0bca3/print/",
+    "amount": 20000.0
+   },
+   {
     "client": "HEALTHCARE LEADERSHIP COUNCIL",
     "registrant": "HEALTHCARE LEADERSHIP COUNCIL",
     "period": "2026 Q3",
@@ -93544,6 +93684,14 @@
     "filing_uuid": "4612a5cf-75e2-4b51-8827-540cc0bafdb5",
     "url": "https://lda.gov/filings/public/filing/4612a5cf-75e2-4b51-8827-540cc0bafdb5/print/",
     "amount": 2220000.0
+   },
+   {
+    "client": "JOINT COUNCIL OF ALLERGY ASTHMA & IMMUNOLOGY D/B/A ADVOCACY COUNCIL OF ACAAI",
+    "registrant": "CAPITOL ASSOCIATES, INC.",
+    "period": "2026 Q3",
+    "filing_uuid": "d0bbd97d-c616-46b2-a4c9-537bca236de8",
+    "url": "https://lda.gov/filings/public/filing/d0bbd97d-c616-46b2-a4c9-537bca236de8/print/",
+    "amount": 40000.0
    },
    {
     "client": "KAISER FOUNDATION HEALTH PLAN INC",
@@ -93634,6 +93782,14 @@
     "amount": 260000.0
    },
    {
+    "client": "PROVIDENCE ST. JOSEPH HEALTH",
+    "registrant": "PROVIDENCE ST. JOSEPH HEALTH",
+    "period": "2026 Q3",
+    "filing_uuid": "58f34ce5-78f3-4b7b-a318-7fea05ff7cd2",
+    "url": "https://lda.gov/filings/public/filing/58f34ce5-78f3-4b7b-a318-7fea05ff7cd2/print/",
+    "amount": 180000.0
+   },
+   {
     "client": "QUEST DIAGNOSTICS INCORPORATED",
     "registrant": "QUEST DIAGNOSTICS INCORPORATED",
     "period": "2026 Q3",
@@ -93704,6 +93860,14 @@
     "filing_uuid": "2e310fec-c1a1-4cba-aa71-943bc62b7fff",
     "url": "https://lda.gov/filings/public/filing/2e310fec-c1a1-4cba-aa71-943bc62b7fff/print/",
     "amount": 60000.0
+   },
+   {
+    "client": "VANDERBILT UNIVERSITY MEDICAL CENTER",
+    "registrant": "VANDERBILT UNIVERSITY MEDICAL CENTER",
+    "period": "2026 Q3",
+    "filing_uuid": "d04b38d8-ba6b-437a-8ca8-55da67dd7b11",
+    "url": "https://lda.gov/filings/public/filing/d04b38d8-ba6b-437a-8ca8-55da67dd7b11/print/",
+    "amount": 50000.0
    },
    {
     "client": "VIZIENT INC",
@@ -93818,6 +93982,14 @@
     "amount": 498299.0
    },
    {
+    "client": "AMERICAN COLLEGE OF GASTROENTEROLOGY",
+    "registrant": "ALSTON & BIRD LLP",
+    "period": "2026 Q2",
+    "filing_uuid": "e15610e0-655e-4a33-95e7-3ed0c01f0587",
+    "url": "https://lda.gov/filings/public/filing/e15610e0-655e-4a33-95e7-3ed0c01f0587/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "AMERICAN COLLEGE OF OSTEOPATHIC INTERNISTS",
     "registrant": "SUMMIT HEALTH CARE CONSULTING",
     "period": "2026 Q2",
@@ -93850,6 +94022,22 @@
     "amount": 180000.0
    },
    {
+    "client": "AMERICAN COLLEGE OF SURGEONS",
+    "registrant": "AMERICAN COLLEGE OF SURGEONS",
+    "period": "2026 Q2",
+    "filing_uuid": "7aa7f5e1-1fd1-4cde-958e-be2195c5f5b8",
+    "url": "https://lda.gov/filings/public/filing/7aa7f5e1-1fd1-4cde-958e-be2195c5f5b8/print/",
+    "amount": 240000.0
+   },
+   {
+    "client": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+    "registrant": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+    "period": "2026 Q2",
+    "filing_uuid": "78051605-5336-4294-8d5f-0429627a6b0a",
+    "url": "https://lda.gov/filings/public/filing/78051605-5336-4294-8d5f-0429627a6b0a/print/",
+    "amount": 30000.0
+   },
+   {
     "client": "AMERICAN HEALTH INFORMATION MANAGEMENT ASSN",
     "registrant": "AMERICAN HEALTH INFORMATION MANAGEMENT ASSN",
     "period": "2026 Q2",
@@ -93872,6 +94060,14 @@
     "filing_uuid": "4d6fdd91-60c5-4f87-9306-5835acfe09bf",
     "url": "https://lda.gov/filings/public/filing/4d6fdd91-60c5-4f87-9306-5835acfe09bf/print/",
     "amount": 5130000.0
+   },
+   {
+    "client": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION",
+    "registrant": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION",
+    "period": "2026 Q2",
+    "filing_uuid": "ca2b9a23-ed4d-47c4-b636-642ced66b02b",
+    "url": "https://lda.gov/filings/public/filing/ca2b9a23-ed4d-47c4-b636-642ced66b02b/print/",
+    "amount": 200000.0
    },
    {
     "client": "AMERICAN NURSES ASSOCIATION",
@@ -94130,6 +94326,14 @@
     "amount": 20000.0
    },
    {
+    "client": "HEALTHCARE BUSINESS & MANAGEMENT ASSOC (FKA HEALTHCARE BILLING & MGMT)",
+    "registrant": "CAPITOL ASSOCIATES, INC.",
+    "period": "2026 Q2",
+    "filing_uuid": "ac39d4cf-4bf6-489d-adeb-31a0b29bc0a7",
+    "url": "https://lda.gov/filings/public/filing/ac39d4cf-4bf6-489d-adeb-31a0b29bc0a7/print/",
+    "amount": 20000.0
+   },
+   {
     "client": "HIGHMARK INC",
     "registrant": "HIGHMARK, INC.",
     "period": "2026 Q2",
@@ -94162,124 +94366,20 @@
     "amount": 1440000.0
    },
    {
+    "client": "JOINT COUNCIL OF ALLERGY ASTHMA & IMMUNOLOGY D/B/A ADVOCACY COUNCIL OF ACAAI",
+    "registrant": "CAPITOL ASSOCIATES, INC.",
+    "period": "2026 Q2",
+    "filing_uuid": "5ffcfe2b-d9f8-4c48-81bb-f4072497860b",
+    "url": "https://lda.gov/filings/public/filing/5ffcfe2b-d9f8-4c48-81bb-f4072497860b/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "KAISER FOUNDATION HEALTH PLAN INC",
     "registrant": "KAISER FOUNDATION HEALTH PLAN INC.",
     "period": "2026 Q2",
     "filing_uuid": "879779c0-d984-4859-9250-df348be818ab",
     "url": "https://lda.gov/filings/public/filing/879779c0-d984-4859-9250-df348be818ab/print/",
     "amount": 530000.0
-   },
-   {
-    "client": "LUNDBECK LLC",
-    "registrant": "LUNDBECK LLC",
-    "period": "2026 Q2",
-    "filing_uuid": "7c80590e-8829-41cf-a635-db969186403f",
-    "url": "https://lda.gov/filings/public/filing/7c80590e-8829-41cf-a635-db969186403f/print/",
-    "amount": 180000.0
-   },
-   {
-    "client": "MASSACHUSETTS MEDICAL SOCIETY",
-    "registrant": "MASSACHUSETTS MEDICAL SOCIETY",
-    "period": "2026 Q2",
-    "filing_uuid": "9713bb16-0fcf-481c-a66b-e466db29f671",
-    "url": "https://lda.gov/filings/public/filing/9713bb16-0fcf-481c-a66b-e466db29f671/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "MCKESSON CORPORATION & AFFILIATES U.S. ONCOLOGY AND RX SAVINGS SOLUTIONS (FORMER",
-    "registrant": "NORTH SOUTH GOVERNMENT STRATEGIES, FKA JDM PUBLIC STRATEGIES, LLC",
-    "period": "2026 Q2",
-    "filing_uuid": "250a8f15-4b58-4412-b97f-a83302b24d02",
-    "url": "https://lda.gov/filings/public/filing/250a8f15-4b58-4412-b97f-a83302b24d02/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "MCKESSON CORPORATION & ITS AFFILIATE U.S. ONCOLOGY",
-    "registrant": "MCKESSON CORPORATION & ITS AFFILIATE U.S. ONCOLOGY",
-    "period": "2026 Q2",
-    "filing_uuid": "d97532a4-158d-4e42-b6f6-76d21bbdd36f",
-    "url": "https://lda.gov/filings/public/filing/d97532a4-158d-4e42-b6f6-76d21bbdd36f/print/",
-    "amount": 530000.0
-   },
-   {
-    "client": "MEDICAL GROUP MANAGEMENT ASSN",
-    "registrant": "MEDICAL GROUP MANAGEMENT ASSN",
-    "period": "2026 Q2",
-    "filing_uuid": "e56d7731-5171-42fe-b1ca-96574b0dba74",
-    "url": "https://lda.gov/filings/public/filing/e56d7731-5171-42fe-b1ca-96574b0dba74/print/",
-    "amount": 300000.0
-   },
-   {
-    "client": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
-    "registrant": "NATIONAL ALLIANCE ON MENTAL ILLNESS",
-    "period": "2026 Q2",
-    "filing_uuid": "b6bf93d2-122a-48cc-b764-5a08244af46a",
-    "url": "https://lda.gov/filings/public/filing/b6bf93d2-122a-48cc-b764-5a08244af46a/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "NATIONAL ASSOCIATION OF PEDIATRIC NURSE PRACTITIONERS",
-    "registrant": "MASON CONSULTING, LLC",
-    "period": "2026 Q2",
-    "filing_uuid": "f36bbd9d-70f7-405b-aeed-2c90099d3e38",
-    "url": "https://lda.gov/filings/public/filing/f36bbd9d-70f7-405b-aeed-2c90099d3e38/print/",
-    "amount": 24000.0
-   },
-   {
-    "client": "NATIONAL HEALTH COUNCIL",
-    "registrant": "NATIONAL HEALTH COUNCIL",
-    "period": "2026 Q2",
-    "filing_uuid": "52c4e67b-2b8b-4f73-890d-b291509dce22",
-    "url": "https://lda.gov/filings/public/filing/52c4e67b-2b8b-4f73-890d-b291509dce22/print/",
-    "amount": 25779.0
-   },
-   {
-    "client": "NATIONAL MULTIPLE SCLEROSIS SOCIETY",
-    "registrant": "NATIONAL MULTIPLE SCLEROSIS SOCIETY",
-    "period": "2026 Q2",
-    "filing_uuid": "35600181-c5a3-487e-99af-4a0672783687",
-    "url": "https://lda.gov/filings/public/filing/35600181-c5a3-487e-99af-4a0672783687/print/",
-    "amount": 66189.0
-   },
-   {
-    "client": "PERSONALIZED MEDICINE COALITION",
-    "registrant": "PERSONALIZED MEDICINE COALITION",
-    "period": "2026 Q2",
-    "filing_uuid": "a6f6bdab-f822-4b1d-90b1-f3cf9b757869",
-    "url": "https://lda.gov/filings/public/filing/a6f6bdab-f822-4b1d-90b1-f3cf9b757869/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "PREMIER, INC.",
-    "registrant": "PREMIER, INC.",
-    "period": "2026 Q2",
-    "filing_uuid": "08cc300a-2034-40e9-b82e-2d5250545e58",
-    "url": "https://lda.gov/filings/public/filing/08cc300a-2034-40e9-b82e-2d5250545e58/print/",
-    "amount": 140000.0
-   },
-   {
-    "client": "QUEST DIAGNOSTICS INCORPORATED",
-    "registrant": "QUEST DIAGNOSTICS INCORPORATED",
-    "period": "2026 Q2",
-    "filing_uuid": "d6d8ae0f-403c-4233-944d-0dc4af0cf8ca",
-    "url": "https://lda.gov/filings/public/filing/d6d8ae0f-403c-4233-944d-0dc4af0cf8ca/print/",
-    "amount": 470000.0
-   },
-   {
-    "client": "SOCIETY FOR VASCULAR SURGERY",
-    "registrant": "SOCIETY FOR VASCULAR SURGERY",
-    "period": "2026 Q2",
-    "filing_uuid": "c6efc401-1c67-4825-a4ff-68275f299150",
-    "url": "https://lda.gov/filings/public/filing/c6efc401-1c67-4825-a4ff-68275f299150/print/",
-    "amount": 70000.0
-   },
-   {
-    "client": "SOCIETY OF GYNECOLOGIC ONCOLOGY",
-    "registrant": "CAVAROCCHI RUSCIO DENNIS ASSOCIATES, L.L.C.",
-    "period": "2026 Q2",
-    "filing_uuid": "121190f0-acd3-4dfe-bd45-8e46767bfc7c",
-    "url": "https://lda.gov/filings/public/filing/121190f0-acd3-4dfe-bd45-8e46767bfc7c/print/",
-    "amount": 10000.0
    }
   ],
   "us-119-hr-3539": [
@@ -105776,6 +105876,14 @@
     "amount": 70000.0
    },
    {
+    "client": "DH DIAGNOSTICS, LLC",
+    "registrant": "DH DIAGNOSTICS LLC",
+    "period": "2026 Q3",
+    "filing_uuid": "77f26974-8802-4fab-adf4-06f17f18bfd1",
+    "url": "https://lda.gov/filings/public/filing/77f26974-8802-4fab-adf4-06f17f18bfd1/print/",
+    "amount": 310000.0
+   },
+   {
     "client": "DIRECT SUPPLY, INC.",
     "registrant": "DIRECT SUPPLY, INC.",
     "period": "2026 Q3",
@@ -105888,6 +105996,14 @@
     "amount": 70000.0
    },
    {
+    "client": "DH DIAGNOSTICS, LLC",
+    "registrant": "DH DIAGNOSTICS LLC",
+    "period": "2026 Q2",
+    "filing_uuid": "4a44d717-913c-4c51-b3b6-19f4c3852823",
+    "url": "https://lda.gov/filings/public/filing/4a44d717-913c-4c51-b3b6-19f4c3852823/print/",
+    "amount": 220000.0
+   },
+   {
     "client": "DIRECT SUPPLY, INC.",
     "registrant": "DIRECT SUPPLY, INC.",
     "period": "2026 Q2",
@@ -105998,6 +106114,14 @@
     "filing_uuid": "ae6eea4a-7ea0-4d00-8165-7f2a63175c02",
     "url": "https://lda.gov/filings/public/filing/ae6eea4a-7ea0-4d00-8165-7f2a63175c02/print/",
     "amount": 60000.0
+   },
+   {
+    "client": "DH DIAGNOSTICS, LLC",
+    "registrant": "DH DIAGNOSTICS LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "046ea4a2-e796-4e8d-9859-483f69823abb",
+    "url": "https://lda.gov/filings/public/filing/046ea4a2-e796-4e8d-9859-483f69823abb/print/",
+    "amount": 250000.0
    },
    {
     "client": "DIRECT SUPPLY, INC.",
@@ -120736,6 +120860,14 @@
   ],
   "us-119-hr-9501": [
    {
+    "client": "NATIONAL TAXPAYERS UNION",
+    "registrant": "NATIONAL TAXPAYERS UNION",
+    "period": "2026 Q3",
+    "filing_uuid": "532ca6ce-a87c-4ec8-9908-36c33c7669e7",
+    "url": "https://lda.gov/filings/public/filing/532ca6ce-a87c-4ec8-9908-36c33c7669e7/print/",
+    "amount": 30000.0
+   },
+   {
     "client": "SMALL BUSINESS & ENTREPRENEURSHIP COUNCIL (SBE COUNCIL)",
     "registrant": "SMALL BUSINESS & ENTREPRENEURSHIP COUNCIL (SBE COUNCIL)",
     "period": "2026 Q3",
@@ -121722,6 +121854,22 @@
     "amount": 670000.0
    },
    {
+    "client": "CAESARS ENTERPRISE SERVICES LLC",
+    "registrant": "BGR GOVERNMENT AFFAIRS",
+    "period": "2026 Q3",
+    "filing_uuid": "eeef5013-86a5-46e5-a239-c472270147ad",
+    "url": "https://lda.gov/filings/public/filing/eeef5013-86a5-46e5-a239-c472270147ad/print/",
+    "amount": 90000.0
+   },
+   {
+    "client": "NATIONAL THOROUGHBRED RACING ASSOCIATION",
+    "registrant": "INVARIANT LLC",
+    "period": "2026 Q3",
+    "filing_uuid": "a086f896-be37-4797-9696-b9ffc3e49914",
+    "url": "https://lda.gov/filings/public/filing/a086f896-be37-4797-9696-b9ffc3e49914/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "UNDERDOG SPORTS HOLDINGS, INC.",
     "registrant": "I STREET ADVOCATES",
     "period": "2026 Q3",
@@ -121736,6 +121884,14 @@
     "filing_uuid": "559d9e41-fd84-443f-b4b9-7dbd5a608a63",
     "url": "https://lda.gov/filings/public/filing/559d9e41-fd84-443f-b4b9-7dbd5a608a63/print/",
     "amount": 660000.0
+   },
+   {
+    "client": "CAESARS ENTERPRISE SERVICES LLC",
+    "registrant": "BGR GOVERNMENT AFFAIRS",
+    "period": "2026 Q2",
+    "filing_uuid": "aa70c996-b3dd-4cc8-9e90-42cfc6f72398",
+    "url": "https://lda.gov/filings/public/filing/aa70c996-b3dd-4cc8-9e90-42cfc6f72398/print/",
+    "amount": 90000.0
    },
    {
     "client": "UNDERDOG SPORTS HOLDINGS, INC.",
@@ -121754,6 +121910,14 @@
     "amount": 730000.0
    },
    {
+    "client": "CAESARS ENTERPRISE SERVICES LLC",
+    "registrant": "BGR GOVERNMENT AFFAIRS",
+    "period": "2026 Q1",
+    "filing_uuid": "74fc734e-fa9a-4699-8377-d04524d723fe",
+    "url": "https://lda.gov/filings/public/filing/74fc734e-fa9a-4699-8377-d04524d723fe/print/",
+    "amount": 90000.0
+   },
+   {
     "client": "UNDERDOG SPORTS HOLDINGS, INC.",
     "registrant": "I STREET ADVOCATES",
     "period": "2026 Q1",
@@ -121768,6 +121932,14 @@
     "filing_uuid": "6a969531-8833-4548-b0ef-98fa24dd9c68",
     "url": "https://lda.gov/filings/public/filing/6a969531-8833-4548-b0ef-98fa24dd9c68/print/",
     "amount": 610000.0
+   },
+   {
+    "client": "CAESARS ENTERPRISE SERVICES LLC",
+    "registrant": "BGR GOVERNMENT AFFAIRS",
+    "period": "2025 Q4",
+    "filing_uuid": "f8a777bd-a91b-47e0-9465-e3f3a091f3e5",
+    "url": "https://lda.gov/filings/public/filing/f8a777bd-a91b-47e0-9465-e3f3a091f3e5/print/",
+    "amount": 90000.0
    },
    {
     "client": "UNDERDOG SPORTS HOLDINGS, INC.",
@@ -121786,6 +121958,22 @@
     "amount": 520000.0
    },
    {
+    "client": "CAESARS ENTERPRISE SERVICES LLC",
+    "registrant": "BGR GOVERNMENT AFFAIRS",
+    "period": "2025 Q3",
+    "filing_uuid": "1615c355-bd7d-4bbd-89b3-49ff947f51c2",
+    "url": "https://lda.gov/filings/public/filing/1615c355-bd7d-4bbd-89b3-49ff947f51c2/print/",
+    "amount": 90000.0
+   },
+   {
+    "client": "PPE CASINO RESORTS MARYLAND, LLC",
+    "registrant": "COMPASS GOVERNMENT RELATIONS PARTNERS, LLC",
+    "period": "2025 Q3",
+    "filing_uuid": "18cfbeb6-5624-44c4-bf65-61b1ea27c327",
+    "url": "https://lda.gov/filings/public/filing/18cfbeb6-5624-44c4-bf65-61b1ea27c327/print/",
+    "amount": 8000.0
+   },
+   {
     "client": "UNDERDOG SPORTS HOLDINGS, INC.",
     "registrant": "I STREET ADVOCATES",
     "period": "2025 Q3",
@@ -121800,6 +121988,14 @@
     "filing_uuid": "b4de967f-533b-4e3d-8bc7-e39551ff0c38",
     "url": "https://lda.gov/filings/public/filing/b4de967f-533b-4e3d-8bc7-e39551ff0c38/print/",
     "amount": 530000.0
+   },
+   {
+    "client": "PPE CASINO RESORTS MARYLAND, LLC",
+    "registrant": "COMPASS GOVERNMENT RELATIONS PARTNERS, LLC",
+    "period": "2025 Q2",
+    "filing_uuid": "2dd5e0fb-891b-4056-9233-dab2ff189993",
+    "url": "https://lda.gov/filings/public/filing/2dd5e0fb-891b-4056-9233-dab2ff189993/print/",
+    "amount": 12000.0
    },
    {
     "client": "UNDERDOG SPORTS HOLDINGS, INC.",
@@ -125268,6 +125464,14 @@
     "amount": 70000.0
    },
    {
+    "client": "DH DIAGNOSTICS, LLC",
+    "registrant": "DH DIAGNOSTICS LLC",
+    "period": "2026 Q3",
+    "filing_uuid": "77f26974-8802-4fab-adf4-06f17f18bfd1",
+    "url": "https://lda.gov/filings/public/filing/77f26974-8802-4fab-adf4-06f17f18bfd1/print/",
+    "amount": 310000.0
+   },
+   {
     "client": "GE HEALTHCARE TECHNOLOGIES INC.",
     "registrant": "GE HEALTHCARE TECHNOLOGIES INC.",
     "period": "2026 Q3",
@@ -125396,6 +125600,14 @@
     "amount": 70000.0
    },
    {
+    "client": "DH DIAGNOSTICS, LLC",
+    "registrant": "DH DIAGNOSTICS LLC",
+    "period": "2026 Q2",
+    "filing_uuid": "4a44d717-913c-4c51-b3b6-19f4c3852823",
+    "url": "https://lda.gov/filings/public/filing/4a44d717-913c-4c51-b3b6-19f4c3852823/print/",
+    "amount": 220000.0
+   },
+   {
     "client": "GE HEALTHCARE TECHNOLOGIES INC.",
     "registrant": "GE HEALTHCARE TECHNOLOGIES INC.",
     "period": "2026 Q2",
@@ -125522,6 +125734,14 @@
     "filing_uuid": "ae6eea4a-7ea0-4d00-8165-7f2a63175c02",
     "url": "https://lda.gov/filings/public/filing/ae6eea4a-7ea0-4d00-8165-7f2a63175c02/print/",
     "amount": 60000.0
+   },
+   {
+    "client": "DH DIAGNOSTICS, LLC",
+    "registrant": "DH DIAGNOSTICS LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "046ea4a2-e796-4e8d-9859-483f69823abb",
+    "url": "https://lda.gov/filings/public/filing/046ea4a2-e796-4e8d-9859-483f69823abb/print/",
+    "amount": 250000.0
    },
    {
     "client": "GE HEALTHCARE TECHNOLOGIES INC.",
@@ -127416,6 +127636,14 @@
     "amount": 60000.0
    },
    {
+    "client": "ARM HOLDINGS PLC",
+    "registrant": "INVARIANT LLC",
+    "period": "2026 Q3",
+    "filing_uuid": "340d05e4-eb18-422e-90e9-f3a723ce5cc8",
+    "url": "https://lda.gov/filings/public/filing/340d05e4-eb18-422e-90e9-f3a723ce5cc8/print/",
+    "amount": 130000.0
+   },
+   {
     "client": "ARM INC",
     "registrant": "ARM INC.",
     "period": "2026 Q3",
@@ -127672,6 +127900,14 @@
     "amount": 80000.0
    },
    {
+    "client": "ARM HOLDINGS PLC",
+    "registrant": "INVARIANT LLC",
+    "period": "2026 Q2",
+    "filing_uuid": "90eef0a9-c00c-4e16-a9df-be622d7ddb2e",
+    "url": "https://lda.gov/filings/public/filing/90eef0a9-c00c-4e16-a9df-be622d7ddb2e/print/",
+    "amount": 120000.0
+   },
+   {
     "client": "ARM INC",
     "registrant": "ARM INC.",
     "period": "2026 Q2",
@@ -127912,6 +128148,14 @@
     "amount": 30000.0
    },
    {
+    "client": "ARM HOLDINGS PLC",
+    "registrant": "INVARIANT LLC",
+    "period": "2026 Q1",
+    "filing_uuid": "61014860-7262-4e4a-ad43-84a6b5c32f7f",
+    "url": "https://lda.gov/filings/public/filing/61014860-7262-4e4a-ad43-84a6b5c32f7f/print/",
+    "amount": 120000.0
+   },
+   {
     "client": "ARM INC",
     "registrant": "ARM INC.",
     "period": "2026 Q1",
@@ -128040,6 +128284,14 @@
     "amount": 1290000.0
    },
    {
+    "client": "SEMI",
+    "registrant": "SEMI",
+    "period": "2026 Q1",
+    "filing_uuid": "f2f9b364-cb9d-41fb-acef-0a85e09d9445",
+    "url": "https://lda.gov/filings/public/filing/f2f9b364-cb9d-41fb-acef-0a85e09d9445/print/",
+    "amount": 450000.0
+   },
+   {
     "client": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
     "registrant": "SEMICONDUCTOR INDUSTRY ASSOCIATION",
     "period": "2026 Q1",
@@ -128126,6 +128378,14 @@
     "filing_uuid": "c03b4b0f-a5bd-4133-8549-e828e811a3d9",
     "url": "https://lda.gov/filings/public/filing/c03b4b0f-a5bd-4133-8549-e828e811a3d9/print/",
     "amount": 30000.0
+   },
+   {
+    "client": "ARM HOLDINGS PLC",
+    "registrant": "INVARIANT LLC",
+    "period": "2025 Q4",
+    "filing_uuid": "82f2dfc2-eedb-4ffe-aecb-bbc857181802",
+    "url": "https://lda.gov/filings/public/filing/82f2dfc2-eedb-4ffe-aecb-bbc857181802/print/",
+    "amount": 120000.0
    },
    {
     "client": "CENTER FOR AI SAFETY ACTION FUND, INC.",
@@ -128328,6 +128588,14 @@
     "amount": 30000.0
    },
    {
+    "client": "ARM HOLDINGS PLC",
+    "registrant": "INVARIANT LLC",
+    "period": "2025 Q3",
+    "filing_uuid": "238af8c1-39c1-4c19-844b-0481fabff615",
+    "url": "https://lda.gov/filings/public/filing/238af8c1-39c1-4c19-844b-0481fabff615/print/",
+    "amount": 120000.0
+   },
+   {
     "client": "ARM INC",
     "registrant": "ARM INC.",
     "period": "2025 Q3",
@@ -128510,54 +128778,6 @@
     "filing_uuid": "79ad99e2-3344-4e4a-a4bb-99411cceece0",
     "url": "https://lda.gov/filings/public/filing/79ad99e2-3344-4e4a-a4bb-99411cceece0/print/",
     "amount": 50000.0
-   },
-   {
-    "client": "ADVANCED MICRO DEVICES, INC.",
-    "registrant": "ADVANCED MICRO DEVICES, INC.",
-    "period": "2025 Q2",
-    "filing_uuid": "434071e0-5dae-4e40-8e7f-cb2cf022f185",
-    "url": "https://lda.gov/filings/public/filing/434071e0-5dae-4e40-8e7f-cb2cf022f185/print/",
-    "amount": 1120000.0
-   },
-   {
-    "client": "AMERICAN SECURITY FUND",
-    "registrant": "ALLEGIANCE STRATEGIES, LLC",
-    "period": "2025 Q2",
-    "filing_uuid": "3806e311-8f28-4f35-8747-551c33e41115",
-    "url": "https://lda.gov/filings/public/filing/3806e311-8f28-4f35-8747-551c33e41115/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "AMPERE COMPUTING EMPLOYER LLC",
-    "registrant": "AMPERE COMPUTING EMPLOYER LLC",
-    "period": "2025 Q2",
-    "filing_uuid": "1a8e6afb-66a1-4f9e-97b9-02e605e01fc2",
-    "url": "https://lda.gov/filings/public/filing/1a8e6afb-66a1-4f9e-97b9-02e605e01fc2/print/",
-    "amount": 40000.0
-   },
-   {
-    "client": "ARM INC",
-    "registrant": "ARM INC.",
-    "period": "2025 Q2",
-    "filing_uuid": "f3a7c3bd-07b4-490e-b739-90e3d33b0bd7",
-    "url": "https://lda.gov/filings/public/filing/f3a7c3bd-07b4-490e-b739-90e3d33b0bd7/print/",
-    "amount": 70000.0
-   },
-   {
-    "client": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "registrant": "CHAMBER OF COMMERCE OF THE U.S.A.",
-    "period": "2025 Q2",
-    "filing_uuid": "9540c35a-5726-45ad-aa09-89283b86b0c0",
-    "url": "https://lda.gov/filings/public/filing/9540c35a-5726-45ad-aa09-89283b86b0c0/print/",
-    "amount": 19340000.0
-   },
-   {
-    "client": "DELL TECHNOLOGIES INC",
-    "registrant": "DELL TECHNOLOGIES INC.",
-    "period": "2025 Q2",
-    "filing_uuid": "7cd9828c-4b03-4b7f-8d03-f37f7ea418d4",
-    "url": "https://lda.gov/filings/public/filing/7cd9828c-4b03-4b7f-8d03-f37f7ea418d4/print/",
-    "amount": 1370000.0
    }
   ],
   "us-119-s-1775": [
@@ -128990,12 +129210,36 @@
     "amount": 393240.0
    },
    {
+    "client": "AMERICAN COLLEGE OF GASTROENTEROLOGY",
+    "registrant": "ALSTON & BIRD LLP",
+    "period": "2026 Q3",
+    "filing_uuid": "b748f3ff-7874-41ec-bdde-a88430c6ce63",
+    "url": "https://lda.gov/filings/public/filing/b748f3ff-7874-41ec-bdde-a88430c6ce63/print/",
+    "amount": 50000.0
+   },
+   {
     "client": "AMERICAN COLLEGE OF RHEUMATOLOGY",
     "registrant": "AMERICAN COLLEGE OF RHEUMATOLOGY",
     "period": "2026 Q3",
     "filing_uuid": "f5fb0bbe-616c-47fc-b1f7-203ae90fa292",
     "url": "https://lda.gov/filings/public/filing/f5fb0bbe-616c-47fc-b1f7-203ae90fa292/print/",
     "amount": 50000.0
+   },
+   {
+    "client": "AMERICAN COLLEGE OF SURGEONS",
+    "registrant": "AMERICAN COLLEGE OF SURGEONS",
+    "period": "2026 Q3",
+    "filing_uuid": "08073f9e-fefa-4e91-abb3-579453235dd3",
+    "url": "https://lda.gov/filings/public/filing/08073f9e-fefa-4e91-abb3-579453235dd3/print/",
+    "amount": 230000.0
+   },
+   {
+    "client": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+    "registrant": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+    "period": "2026 Q3",
+    "filing_uuid": "cc86644f-7a1d-40f9-95ab-e32f7b7b1322",
+    "url": "https://lda.gov/filings/public/filing/cc86644f-7a1d-40f9-95ab-e32f7b7b1322/print/",
+    "amount": 40000.0
    },
    {
     "client": "AMERICAN HEALTH INFORMATION MANAGEMENT ASSN",
@@ -129020,6 +129264,14 @@
     "filing_uuid": "ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242",
     "url": "https://lda.gov/filings/public/filing/ccff0e9d-4c23-4c7b-a1dc-e73fa1ee1242/print/",
     "amount": 4540000.0
+   },
+   {
+    "client": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION",
+    "registrant": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION",
+    "period": "2026 Q3",
+    "filing_uuid": "764052bf-0a6a-4d57-befc-b4a9720d23ee",
+    "url": "https://lda.gov/filings/public/filing/764052bf-0a6a-4d57-befc-b4a9720d23ee/print/",
+    "amount": 200000.0
    },
    {
     "client": "AMERICAN NURSES ASSOCIATION",
@@ -129214,6 +129466,14 @@
     "amount": 1730000.0
    },
    {
+    "client": "HEALTHCARE BUSINESS & MANAGEMENT ASSOC (FKA HEALTHCARE BILLING & MGMT)",
+    "registrant": "CAPITOL ASSOCIATES, INC.",
+    "period": "2026 Q3",
+    "filing_uuid": "bc2ee97e-8aa5-4fa1-93d9-22c166d0bca3",
+    "url": "https://lda.gov/filings/public/filing/bc2ee97e-8aa5-4fa1-93d9-22c166d0bca3/print/",
+    "amount": 20000.0
+   },
+   {
     "client": "HEALTHCARE LEADERSHIP COUNCIL",
     "registrant": "HEALTHCARE LEADERSHIP COUNCIL",
     "period": "2026 Q3",
@@ -129244,6 +129504,14 @@
     "filing_uuid": "a4a1698f-d62f-477c-b7bc-9859f0e60673",
     "url": "https://lda.gov/filings/public/filing/a4a1698f-d62f-477c-b7bc-9859f0e60673/print/",
     "amount": 1520000.0
+   },
+   {
+    "client": "JOINT COUNCIL OF ALLERGY ASTHMA & IMMUNOLOGY D/B/A ADVOCACY COUNCIL OF ACAAI",
+    "registrant": "CAPITOL ASSOCIATES, INC.",
+    "period": "2026 Q3",
+    "filing_uuid": "d0bbd97d-c616-46b2-a4c9-537bca236de8",
+    "url": "https://lda.gov/filings/public/filing/d0bbd97d-c616-46b2-a4c9-537bca236de8/print/",
+    "amount": 40000.0
    },
    {
     "client": "KAISER FOUNDATION HEALTH PLAN INC",
@@ -129334,6 +129602,14 @@
     "amount": 260000.0
    },
    {
+    "client": "PROVIDENCE ST. JOSEPH HEALTH",
+    "registrant": "PROVIDENCE ST. JOSEPH HEALTH",
+    "period": "2026 Q3",
+    "filing_uuid": "58f34ce5-78f3-4b7b-a318-7fea05ff7cd2",
+    "url": "https://lda.gov/filings/public/filing/58f34ce5-78f3-4b7b-a318-7fea05ff7cd2/print/",
+    "amount": 180000.0
+   },
+   {
     "client": "QUEST DIAGNOSTICS INCORPORATED",
     "registrant": "QUEST DIAGNOSTICS INCORPORATED",
     "period": "2026 Q3",
@@ -129404,6 +129680,14 @@
     "filing_uuid": "8ac304fb-8e75-44a0-ac43-b75d58d65070",
     "url": "https://lda.gov/filings/public/filing/8ac304fb-8e75-44a0-ac43-b75d58d65070/print/",
     "amount": 70000.0
+   },
+   {
+    "client": "VANDERBILT UNIVERSITY MEDICAL CENTER",
+    "registrant": "VANDERBILT UNIVERSITY MEDICAL CENTER",
+    "period": "2026 Q3",
+    "filing_uuid": "d04b38d8-ba6b-437a-8ca8-55da67dd7b11",
+    "url": "https://lda.gov/filings/public/filing/d04b38d8-ba6b-437a-8ca8-55da67dd7b11/print/",
+    "amount": 50000.0
    },
    {
     "client": "VIZIENT INC",
@@ -129526,6 +129810,14 @@
     "amount": 498299.0
    },
    {
+    "client": "AMERICAN COLLEGE OF GASTROENTEROLOGY",
+    "registrant": "ALSTON & BIRD LLP",
+    "period": "2026 Q2",
+    "filing_uuid": "e15610e0-655e-4a33-95e7-3ed0c01f0587",
+    "url": "https://lda.gov/filings/public/filing/e15610e0-655e-4a33-95e7-3ed0c01f0587/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "AMERICAN COLLEGE OF OSTEOPATHIC INTERNISTS",
     "registrant": "SUMMIT HEALTH CARE CONSULTING",
     "period": "2026 Q2",
@@ -129540,6 +129832,22 @@
     "filing_uuid": "39671ecf-de87-4c41-bdb3-bdd0e38eb90f",
     "url": "https://lda.gov/filings/public/filing/39671ecf-de87-4c41-bdb3-bdd0e38eb90f/print/",
     "amount": 180000.0
+   },
+   {
+    "client": "AMERICAN COLLEGE OF SURGEONS",
+    "registrant": "AMERICAN COLLEGE OF SURGEONS",
+    "period": "2026 Q2",
+    "filing_uuid": "7aa7f5e1-1fd1-4cde-958e-be2195c5f5b8",
+    "url": "https://lda.gov/filings/public/filing/7aa7f5e1-1fd1-4cde-958e-be2195c5f5b8/print/",
+    "amount": 240000.0
+   },
+   {
+    "client": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+    "registrant": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+    "period": "2026 Q2",
+    "filing_uuid": "78051605-5336-4294-8d5f-0429627a6b0a",
+    "url": "https://lda.gov/filings/public/filing/78051605-5336-4294-8d5f-0429627a6b0a/print/",
+    "amount": 30000.0
    },
    {
     "client": "AMERICAN HEALTH INFORMATION MANAGEMENT ASSN",
@@ -129564,6 +129872,14 @@
     "filing_uuid": "4d6fdd91-60c5-4f87-9306-5835acfe09bf",
     "url": "https://lda.gov/filings/public/filing/4d6fdd91-60c5-4f87-9306-5835acfe09bf/print/",
     "amount": 5130000.0
+   },
+   {
+    "client": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION",
+    "registrant": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION",
+    "period": "2026 Q2",
+    "filing_uuid": "ca2b9a23-ed4d-47c4-b636-642ced66b02b",
+    "url": "https://lda.gov/filings/public/filing/ca2b9a23-ed4d-47c4-b636-642ced66b02b/print/",
+    "amount": 200000.0
    },
    {
     "client": "AMERICAN NURSES ASSOCIATION",
@@ -129766,6 +130082,14 @@
     "amount": 610000.0
    },
    {
+    "client": "HEALTHCARE BUSINESS & MANAGEMENT ASSOC (FKA HEALTHCARE BILLING & MGMT)",
+    "registrant": "CAPITOL ASSOCIATES, INC.",
+    "period": "2026 Q2",
+    "filing_uuid": "ac39d4cf-4bf6-489d-adeb-31a0b29bc0a7",
+    "url": "https://lda.gov/filings/public/filing/ac39d4cf-4bf6-489d-adeb-31a0b29bc0a7/print/",
+    "amount": 20000.0
+   },
+   {
     "client": "HIGHMARK INC",
     "registrant": "HIGHMARK, INC.",
     "period": "2026 Q2",
@@ -129780,6 +130104,14 @@
     "filing_uuid": "3cbcbd0d-fdb4-4896-b22b-f505f9033e48",
     "url": "https://lda.gov/filings/public/filing/3cbcbd0d-fdb4-4896-b22b-f505f9033e48/print/",
     "amount": 440000.0
+   },
+   {
+    "client": "JOINT COUNCIL OF ALLERGY ASTHMA & IMMUNOLOGY D/B/A ADVOCACY COUNCIL OF ACAAI",
+    "registrant": "CAPITOL ASSOCIATES, INC.",
+    "period": "2026 Q2",
+    "filing_uuid": "5ffcfe2b-d9f8-4c48-81bb-f4072497860b",
+    "url": "https://lda.gov/filings/public/filing/5ffcfe2b-d9f8-4c48-81bb-f4072497860b/print/",
+    "amount": 40000.0
    },
    {
     "client": "KAISER FOUNDATION HEALTH PLAN INC",
@@ -129950,6 +130282,14 @@
     "amount": 240000.0
    },
    {
+    "client": "VANDERBILT UNIVERSITY MEDICAL CENTER",
+    "registrant": "VANDERBILT UNIVERSITY MEDICAL CENTER",
+    "period": "2026 Q2",
+    "filing_uuid": "282861cb-7502-4e5c-a6ac-e045c4f10962",
+    "url": "https://lda.gov/filings/public/filing/282861cb-7502-4e5c-a6ac-e045c4f10962/print/",
+    "amount": 60000.0
+   },
+   {
     "client": "VIZIENT INC",
     "registrant": "VIZIENT, INC.",
     "period": "2026 Q2",
@@ -129964,126 +130304,6 @@
     "filing_uuid": "0d3d4f26-c035-4775-8698-1db2c411c16e",
     "url": "https://lda.gov/filings/public/filing/0d3d4f26-c035-4775-8698-1db2c411c16e/print/",
     "amount": 40000.0
-   },
-   {
-    "client": "ADVION (FORMERLY NATIONAL ASSOCIATION FOR THE SUPPORT OF LONG TERM CARE)",
-    "registrant": "SIMS STRATEGIES, LLC",
-    "period": "2026 Q1",
-    "filing_uuid": "ab8ed7c7-1e8c-4824-af68-336faa36f08f",
-    "url": "https://lda.gov/filings/public/filing/ab8ed7c7-1e8c-4824-af68-336faa36f08f/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "ALZHEIMER'S ASSOCIATION",
-    "registrant": "ALZHEIMER'S ASSOCIATION",
-    "period": "2026 Q1",
-    "filing_uuid": "673d4471-decf-4b13-aecd-f56014c37377",
-    "url": "https://lda.gov/filings/public/filing/673d4471-decf-4b13-aecd-f56014c37377/print/",
-    "amount": 490000.0
-   },
-   {
-    "client": "AMERICA'S HEALTH INSURANCE PLANS INC (AHIP)",
-    "registrant": "AMERICA'S HEALTH INSURANCE PLANS, INC. (AHIP)",
-    "period": "2026 Q1",
-    "filing_uuid": "2c1e2648-d1da-4d3b-8f42-38a6c89632e2",
-    "url": "https://lda.gov/filings/public/filing/2c1e2648-d1da-4d3b-8f42-38a6c89632e2/print/",
-    "amount": 5320000.0
-   },
-   {
-    "client": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
-    "registrant": "AMERICAN ACADEMY OF OPHTHALMOLOGY",
-    "period": "2026 Q1",
-    "filing_uuid": "17d28b77-5081-4d37-b243-3ac41a4218d6",
-    "url": "https://lda.gov/filings/public/filing/17d28b77-5081-4d37-b243-3ac41a4218d6/print/",
-    "amount": 353597.0
-   },
-   {
-    "client": "AMERICAN ACADEMY OF PHYSICAL MEDICINE AND REHABILITATION",
-    "registrant": "AMERICAN ACADEMY OF PHYSICAL MEDICINE AND REHABILITATION",
-    "period": "2026 Q1",
-    "filing_uuid": "70f823e4-2eff-4d37-8819-9a9b43838c69",
-    "url": "https://lda.gov/filings/public/filing/70f823e4-2eff-4d37-8819-9a9b43838c69/print/",
-    "amount": 30000.0
-   },
-   {
-    "client": "AMERICAN ASSOCIATION OF NEUROLOGICAL SURGEONS",
-    "registrant": "AMERICAN ASSOCIATION OF NEUROLOGICAL SURGEONS",
-    "period": "2026 Q1",
-    "filing_uuid": "d5132fb2-9738-476f-91a3-d21ef2024cde",
-    "url": "https://lda.gov/filings/public/filing/d5132fb2-9738-476f-91a3-d21ef2024cde/print/",
-    "amount": 40000.0
-   },
-   {
-    "client": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
-    "registrant": "AMERICAN ASSOCIATION OF ORTHOPAEDIC SURGEONS",
-    "period": "2026 Q1",
-    "filing_uuid": "4de032a8-37ac-4509-9191-4320dcd36f5c",
-    "url": "https://lda.gov/filings/public/filing/4de032a8-37ac-4509-9191-4320dcd36f5c/print/",
-    "amount": 464982.0
-   },
-   {
-    "client": "AMERICAN CLINICAL LABORATORY ASSN",
-    "registrant": "AMERICAN CLINICAL LABORATORY ASSN",
-    "period": "2026 Q1",
-    "filing_uuid": "71e6964b-4900-474b-96c7-a29d64f4eccd",
-    "url": "https://lda.gov/filings/public/filing/71e6964b-4900-474b-96c7-a29d64f4eccd/print/",
-    "amount": 660000.0
-   },
-   {
-    "client": "AMERICAN CLINICAL NEUROPHYSIOLOGY SOCIETY",
-    "registrant": "CAVAROCCHI RUSCIO DENNIS ASSOCIATES, L.L.C.",
-    "period": "2026 Q1",
-    "filing_uuid": "3b3e8c54-12de-4854-ab73-c401fe6a601f",
-    "url": "https://lda.gov/filings/public/filing/3b3e8c54-12de-4854-ab73-c401fe6a601f/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "AMERICAN COLLEGE OF CARDIOLOGY",
-    "registrant": "AMERICAN COLLEGE OF CARDIOLOGY",
-    "period": "2026 Q1",
-    "filing_uuid": "6120b9d2-352b-4762-bdb3-01e62c982226",
-    "url": "https://lda.gov/filings/public/filing/6120b9d2-352b-4762-bdb3-01e62c982226/print/",
-    "amount": 600000.0
-   },
-   {
-    "client": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
-    "registrant": "AMERICAN COLLEGE OF EMERGENCY PHYSICIANS",
-    "period": "2026 Q1",
-    "filing_uuid": "f3926bca-eda6-46f9-8d61-8fa420996692",
-    "url": "https://lda.gov/filings/public/filing/f3926bca-eda6-46f9-8d61-8fa420996692/print/",
-    "amount": 468727.0
-   },
-   {
-    "client": "AMERICAN COLLEGE OF RHEUMATOLOGY",
-    "registrant": "AMERICAN COLLEGE OF RHEUMATOLOGY",
-    "period": "2026 Q1",
-    "filing_uuid": "aa250bd0-c1a0-428f-a5ac-624dc529ccf0",
-    "url": "https://lda.gov/filings/public/filing/aa250bd0-c1a0-428f-a5ac-624dc529ccf0/print/",
-    "amount": 40000.0
-   },
-   {
-    "client": "AMERICAN HOSPITAL ASSOCIATION",
-    "registrant": "AMERICAN HOSPITAL ASSOCIATION",
-    "period": "2026 Q1",
-    "filing_uuid": "a8e657fa-5ed0-4032-a521-3c1f39102e74",
-    "url": "https://lda.gov/filings/public/filing/a8e657fa-5ed0-4032-a521-3c1f39102e74/print/",
-    "amount": 6080000.0
-   },
-   {
-    "client": "AMERICAN MEDICAL ASSOCIATION",
-    "registrant": "AMERICAN MEDICAL ASSOCIATION",
-    "period": "2026 Q1",
-    "filing_uuid": "53c734ff-782a-4961-8d43-df5c97090b99",
-    "url": "https://lda.gov/filings/public/filing/53c734ff-782a-4961-8d43-df5c97090b99/print/",
-    "amount": 7970000.0
-   },
-   {
-    "client": "AMERICAN NURSES ASSOCIATION",
-    "registrant": "AMERICAN NURSES ASSOCIATION",
-    "period": "2026 Q1",
-    "filing_uuid": "8c6a5e1c-3954-4613-882c-60ba0e8a5b86",
-    "url": "https://lda.gov/filings/public/filing/8c6a5e1c-3954-4613-882c-60ba0e8a5b86/print/",
-    "amount": 230000.0
    }
   ],
   "us-119-s-1829": [
@@ -130902,6 +131122,14 @@
     "filing_uuid": "545f8ed5-60c8-48af-a106-003cb1e18f75",
     "url": "https://lda.gov/filings/public/filing/545f8ed5-60c8-48af-a106-003cb1e18f75/print/",
     "amount": 3980000.0
+   },
+   {
+    "client": "CTIA: THE WIRELESS ASSOCIATION",
+    "registrant": "MERCURY STRATEGIES, LLC",
+    "period": "2025 Q2",
+    "filing_uuid": "5e9d117c-69b9-480b-8d33-d12c34e11bd2",
+    "url": "https://lda.gov/filings/public/filing/5e9d117c-69b9-480b-8d33-d12c34e11bd2/print/",
+    "amount": 50000.0
    },
    {
     "client": "ELECTRONIC FRONTIER FOUNDATION",
@@ -142186,6 +142414,14 @@
     "amount": 610000.0
    },
    {
+    "client": "NATIONAL TAXPAYERS UNION",
+    "registrant": "NATIONAL TAXPAYERS UNION",
+    "period": "2026 Q3",
+    "filing_uuid": "532ca6ce-a87c-4ec8-9908-36c33c7669e7",
+    "url": "https://lda.gov/filings/public/filing/532ca6ce-a87c-4ec8-9908-36c33c7669e7/print/",
+    "amount": 30000.0
+   },
+   {
     "client": "NETFLIX, INC.",
     "registrant": "NETFLIX, INC.",
     "period": "2026 Q3",
@@ -144262,6 +144498,14 @@
     "amount": 105716.0
    },
    {
+    "client": "ROCKET LP",
+    "registrant": "MEHLMAN CONSULTING, INC.",
+    "period": "2026 Q3",
+    "filing_uuid": "c4b03767-38e2-4a92-ae92-2d078c186290",
+    "url": "https://lda.gov/filings/public/filing/c4b03767-38e2-4a92-ae92-2d078c186290/print/",
+    "amount": 50000.0
+   },
+   {
     "client": "ROCKET LP (F/K/A RKT HOLDINGS)",
     "registrant": "GHAZAL & ASSOCIATES, LLC",
     "period": "2026 Q3",
@@ -144404,6 +144648,14 @@
     "filing_uuid": "490e6b30-13f3-4884-b6e8-031842e22c9e",
     "url": "https://lda.gov/filings/public/filing/490e6b30-13f3-4884-b6e8-031842e22c9e/print/",
     "amount": 112137.0
+   },
+   {
+    "client": "ROCKET LP",
+    "registrant": "MEHLMAN CONSULTING, INC.",
+    "period": "2026 Q2",
+    "filing_uuid": "c7c44e60-5896-46bb-b692-8c392d369f71",
+    "url": "https://lda.gov/filings/public/filing/c7c44e60-5896-46bb-b692-8c392d369f71/print/",
+    "amount": 50000.0
    },
    {
     "client": "ROCKET LP (F/K/A RKT HOLDINGS)",
@@ -241518,6 +241770,15 @@
    "snippet": "security -Nuclear energy security and resiliency -Hydrogen hubs -AI/data centers -Permitting reform"
   },
   {
+   "client": "SCHNEIDER ELECTRIC",
+   "registrant": "SCHNEIDER ELECTRIC",
+   "period": "2025 Q1",
+   "filing_uuid": "2c5939bf-cd36-48f2-86af-548de3d7e811",
+   "url": "https://lda.gov/filings/public/filing/2c5939bf-cd36-48f2-86af-548de3d7e811/print/",
+   "amount": 230000.0,
+   "snippet": "and resiliency issues - CHIPS Act - Innovative technology - AI - Data centers - Data protection and privacy"
+  },
+  {
    "client": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
    "registrant": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
    "period": "2025 Q1",
@@ -246615,6 +246876,7 @@
     "us-119-hr-6291",
     "us-119-hr-6292",
     "us-119-hr-6333",
+    "us-119-hr-6372",
     "us-119-hr-6484",
     "us-119-hr-6489",
     "us-119-hr-650",
@@ -247705,10 +247967,12 @@
    ]
   },
   "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY": {
-   "filings": 4,
+   "filings": 6,
    "periods": [
     "2026 Q3",
     "2026 Q2",
+    "2026 Q1",
+    "2025 Q4",
     "2025 Q3",
     "2025 Q2"
    ],
@@ -249144,12 +249408,19 @@
    ]
   },
   "AMERICAN COLLEGE OF GASTROENTEROLOGY": {
-   "filings": 1,
+   "filings": 6,
    "periods": [
+    "2026 Q3",
+    "2026 Q2",
+    "2026 Q1",
+    "2025 Q4",
+    "2025 Q3",
     "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1"
+    "us-119-hr-1",
+    "us-119-hr-3514",
+    "us-119-s-1816"
    ]
   },
   "AMERICAN COLLEGE OF OBSTETRICIANS AND GYNECOLOGISTS": {
@@ -249338,6 +249609,34 @@
     "us-119-s-864",
     "us-119-s-882",
     "us-119-s-942"
+   ]
+  },
+  "AMERICAN COLLEGE OF SURGEONS": {
+   "filings": 5,
+   "periods": [
+    "2026 Q3",
+    "2026 Q2",
+    "2026 Q1",
+    "2025 Q4",
+    "2025 Q3"
+   ],
+   "bills": [
+    "us-119-hr-3514",
+    "us-119-s-1816"
+   ]
+  },
+  "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION": {
+   "filings": 5,
+   "periods": [
+    "2026 Q3",
+    "2026 Q2",
+    "2026 Q1",
+    "2025 Q4",
+    "2025 Q3"
+   ],
+   "bills": [
+    "us-119-hr-3514",
+    "us-119-s-1816"
    ]
   },
   "AMERICAN CONSERVATION COALITION ACTION, INC.": {
@@ -251108,6 +251407,17 @@
    ],
    "bills": [
     "us-119-hr-3838"
+   ]
+  },
+  "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION": {
+   "filings": 2,
+   "periods": [
+    "2026 Q3",
+    "2026 Q2"
+   ],
+   "bills": [
+    "us-119-hr-3514",
+    "us-119-s-1816"
    ]
   },
   "AMERICAN NATIONAL RED CROSS": {
@@ -253872,6 +254182,20 @@
     "us-119-s-4784"
    ]
   },
+  "ARM HOLDINGS PLC": {
+   "filings": 5,
+   "periods": [
+    "2026 Q3",
+    "2026 Q2",
+    "2026 Q1",
+    "2025 Q4",
+    "2025 Q3"
+   ],
+   "bills": [
+    "us-119-hr-3447",
+    "us-119-s-1705"
+   ]
+  },
   "ARM INC": {
    "filings": 7,
    "periods": [
@@ -254510,11 +254834,13 @@
    ]
   },
   "ASSOCIATION OF CANCER CARE CENTERS (FKA ASSOCIATION OF COMMUNITY CANCER CENTERS)": {
-   "filings": 3,
+   "filings": 5,
    "periods": [
     "2026 Q3",
     "2026 Q2",
-    "2026 Q1"
+    "2026 Q1",
+    "2025 Q4",
+    "2025 Q3"
    ],
    "bills": [
     "us-119-hr-3514",
@@ -259006,7 +259332,9 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-2087",
     "us-119-hr-3838",
+    "us-119-s-1033",
     "us-119-s-2296"
    ]
   },
@@ -268320,6 +268648,18 @@
     "us-119-s-1399"
    ]
   },
+  "DH DIAGNOSTICS, LLC": {
+   "filings": 3,
+   "periods": [
+    "2026 Q3",
+    "2026 Q2",
+    "2026 Q1"
+   ],
+   "bills": [
+    "us-119-hr-6197",
+    "us-119-s-1399"
+   ]
+  },
   "DIABETES PATIENT ADVOCACY COALITION": {
    "filings": 1,
    "periods": [
@@ -276736,7 +277076,9 @@
     "2025 Q3"
    ],
    "bills": [
-    "us-119-hr-1"
+    "us-119-hr-1",
+    "us-119-hr-3514",
+    "us-119-s-1816"
    ]
   },
   "HEALTHCARE DISTRIBUTION ALLIANCE (FORMERLY - HDMA)": {
@@ -279588,6 +279930,16 @@
     "2025 Q1"
    ],
    "bills": [
+    "us-119-hr-1013",
+    "us-119-hr-1469",
+    "us-119-hr-1996",
+    "us-119-hr-2082",
+    "us-119-hr-2089",
+    "us-119-hr-2441",
+    "us-119-hr-2696",
+    "us-119-hr-2978",
+    "us-119-hr-2988",
+    "us-119-hr-3469",
     "us-119-hr-4718",
     "us-119-s-1481",
     "us-119-s-1526",
@@ -281536,6 +281888,20 @@
    ],
    "bills": [
     "us-119-s-1071"
+   ]
+  },
+  "JOINT COUNCIL OF ALLERGY ASTHMA & IMMUNOLOGY D/B/A ADVOCACY COUNCIL OF ACAAI": {
+   "filings": 5,
+   "periods": [
+    "2026 Q3",
+    "2026 Q2",
+    "2026 Q1",
+    "2025 Q4",
+    "2025 Q3"
+   ],
+   "bills": [
+    "us-119-hr-3514",
+    "us-119-s-1816"
    ]
   },
   "JOINT OPPORTUNITY ENLISTMENT": {
@@ -286959,7 +287325,9 @@
     "2025 Q3"
    ],
    "bills": [
-    "us-119-hr-1"
+    "us-119-hr-1",
+    "us-119-hr-3514",
+    "us-119-s-1816"
    ]
   },
   "MUSCULO, INC.": {
@@ -290105,6 +290473,7 @@
     "us-119-hr-877",
     "us-119-hr-8800",
     "us-119-hr-890",
+    "us-119-hr-9501",
     "us-119-hres-5",
     "us-119-s-1112",
     "us-119-s-1171",
@@ -290119,6 +290488,7 @@
     "us-119-s-2750",
     "us-119-s-4199",
     "us-119-s-4378",
+    "us-119-s-4407",
     "us-119-s-537",
     "us-119-s-666",
     "us-119-s-780",
@@ -290142,7 +290512,7 @@
    ]
   },
   "NATIONAL THOROUGHBRED RACING ASSOCIATION": {
-   "filings": 8,
+   "filings": 9,
    "periods": [
     "2026 Q3",
     "2026 Q2",
@@ -290153,7 +290523,8 @@
    ],
    "bills": [
     "us-119-hr-1",
-    "us-119-hr-2087"
+    "us-119-hr-2087",
+    "us-119-s-1033"
    ]
   },
   "NATIONAL THOROUGHBRED RACING ASSOCIATION (NTRA)": {
@@ -296751,6 +297122,17 @@
     "us-119-s-5066"
    ]
   },
+  "PPE CASINO RESORTS MARYLAND, LLC": {
+   "filings": 2,
+   "periods": [
+    "2025 Q3",
+    "2025 Q2"
+   ],
+   "bills": [
+    "us-119-hr-2087",
+    "us-119-s-1033"
+   ]
+  },
   "PPG INDUSTRIES": {
    "filings": 5,
    "periods": [
@@ -297347,7 +297729,9 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-3514",
     "us-119-hr-9599",
+    "us-119-s-1816",
     "us-119-s-5244"
    ]
   },
@@ -299514,13 +299898,16 @@
    ]
   },
   "ROCKET LP": {
-   "filings": 2,
+   "filings": 4,
    "periods": [
+    "2026 Q3",
+    "2026 Q2",
     "2025 Q3",
     "2025 Q2"
    ],
    "bills": [
-    "us-119-hr-1"
+    "us-119-hr-1",
+    "us-119-s-4744"
    ]
   },
   "ROCKET LP (F/K/A RKT HOLDINGS)": {
@@ -308571,9 +308958,11 @@
    "bills": [
     "us-119-hr-1",
     "us-119-hr-2381",
+    "us-119-hr-3514",
     "us-119-hr-4541",
     "us-119-hr-8358",
     "us-119-hr-8800",
+    "us-119-s-1816",
     "us-119-s-1866",
     "us-119-s-2339",
     "us-119-s-4318",
@@ -312563,7 +312952,9 @@
    "bills": [
     "us-119-hr-1",
     "us-119-hr-3178",
+    "us-119-hr-3514",
     "us-119-hr-5813",
+    "us-119-s-1816",
     "us-119-s-297",
     "us-119-s-752"
    ]

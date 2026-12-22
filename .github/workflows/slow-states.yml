@@ -5,7 +5,7 @@ name: slow-states
 # its own cache, a read that stops early keeps what it got, and a failed state fails the run.
 on:
   schedule:
-    - cron: "17 1 * * *"   # 01:17 UTC daily, done before the nightly bill update at 08:23
+    - cron: "17 1 * * *"   # 01:17 UTC daily (GitHub often starts it hours later; each run ends by rebuilding on the latest main)
   workflow_dispatch:
 permissions:
   contents: write

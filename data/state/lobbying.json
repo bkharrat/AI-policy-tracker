@@ -941,6 +941,24 @@
 "type": "3A",
 "url": "https://lda.gov/filings/public/filing/00798191-59b2-4867-8d08-9c7ed9d81550/print/"
 },
+"007b558c-55e0-4595-9d97-cfb305673920": {
+"ai": [],
+"amount": 319200.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY",
+"client_id": 102613,
+"method": "C",
+"period": "2026 Q1",
+"posted": "2026-04-17T10:15:06-04:00",
+"registrant": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY",
+"registrant_id": 1386,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/007b558c-55e0-4595-9d97-cfb305673920/print/"
+},
 "007cd80c-5fcb-43db-ae71-713a36164c26": {
 "ai": [
 "Corporate, International Clean Energy Tax Provisions; EV fees; and AI and Spectrum Provisions; and Auto Loan Interest",
@@ -7085,6 +7103,7 @@
 "bills": [],
 "client": "INVESTMENT ADVISER ASSOCIATION",
 "client_id": 187840,
+"method": "C",
 "period": "2026 Q1",
 "posted": "2026-04-14T10:04:47-04:00",
 "registrant": "INVESTMENT ADVISER ASSOCIATION",
@@ -7794,6 +7813,24 @@
 "type": "4A",
 "url": "https://lda.gov/filings/public/filing/046da1a2-369d-4497-a608-de689f6443ce/print/"
 },
+"046ea4a2-e796-4e8d-9859-483f69823abb": {
+"ai": [],
+"amount": 250000.0,
+"bills": [
+"us-119-hr-6197",
+"us-119-s-1399"
+],
+"client": "DH DIAGNOSTICS, LLC",
+"client_id": 61399,
+"method": "A",
+"period": "2026 Q1",
+"posted": "2026-04-20T20:06:06-04:00",
+"registrant": "DH DIAGNOSTICS LLC",
+"registrant_id": 401108896,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/046ea4a2-e796-4e8d-9859-483f69823abb/print/"
+},
 "047be80f-1517-40aa-9628-b88f449efee0": {
 "ai": [
 "legislation on power reliability; Draft legislation on transmission; Artificial intelligence issues generally; Load growth, reliability, and resource adequacy generally; Data center issues generally;"
@@ -7880,7 +7917,7 @@
 "posted": "2026-01-19T14:00:28-05:00",
 "registrant": "ROCKET LP FKA RKT HOLDINGS",
 "registrant_id": 401108828,
-"self": false,
+"self": true,
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/047c06a4-c8a9-4580-8e9e-7c1a8b6821f6/print/"
 },
@@ -9951,7 +9988,7 @@
 "posted": "2026-01-16T16:52:53-05:00",
 "registrant": "VIRTUALITICS, INC.",
 "registrant_id": 401110118,
-"self": false,
+"self": true,
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/05739bab-a78c-4fd5-ba4d-1b13c2242e15/print/"
 },
@@ -12186,6 +12223,7 @@
 "bills": [],
 "client": "INVESTMENT ADVISER ASSOCIATION",
 "client_id": 187840,
+"method": "C",
 "period": "2026 Q2",
 "posted": "2026-07-13T15:32:09-04:00",
 "registrant": "INVESTMENT ADVISER ASSOCIATION",
@@ -14731,6 +14769,24 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/08028148-9626-4084-81b4-67e36b6a4bb3/print/"
 },
+"08073f9e-fefa-4e91-abb3-579453235dd3": {
+"ai": [],
+"amount": 230000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF SURGEONS",
+"client_id": 153643,
+"method": "A",
+"period": "2026 Q3",
+"posted": "2026-10-15T11:48:55-04:00",
+"registrant": "AMERICAN COLLEGE OF SURGEONS",
+"registrant_id": 45312,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/08073f9e-fefa-4e91-abb3-579453235dd3/print/"
+},
 "080838a7-704e-49c4-8608-ba200fdd3ca4": {
 "ai": [
 "related to broadband spectrum policy, 5G deployment, privacy, and artificial intelligence.."
@@ -15715,6 +15771,7 @@
 ],
 "client": "EQUINIX, INC.",
 "client_id": 201583,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-14T11:35:57-04:00",
 "registrant": "EQUINIX, INC.",
@@ -16338,7 +16395,7 @@
 "posted": "2026-10-20T16:43:49-04:00",
 "registrant": "APPLIED INTUITION",
 "registrant_id": 401104863,
-"self": false,
+"self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/08e13078-ab3b-438a-88a7-55f12cd2f5c8/print/"
 },
@@ -26760,6 +26817,7 @@
 "bills": [],
 "client": "JOHNSON & JOHNSON SERVICES INC",
 "client_id": 126906,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-21T10:16:06-04:00",
 "registrant": "JOHNSON & JOHNSON SERVICES, INC.",
@@ -28066,6 +28124,7 @@
 "bills": [],
 "client": "ATHENAHEALTH, INC.",
 "client_id": 195635,
+"method": "C",
 "period": "2025 Q1",
 "posted": "2026-01-20T14:34:51-05:00",
 "registrant": "ATHENAHEALTH, INC.",
@@ -33135,6 +33194,7 @@
 "bills": [],
 "client": "RETAIL INDUSTRY LEADERS ASSOCIATION",
 "client_id": 126459,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-16T13:17:51-04:00",
 "registrant": "RETAIL INDUSTRY LEADERS ASSOCIATION",
@@ -35430,6 +35490,7 @@
 "bills": [],
 "client": "EQUINIX, INC.",
 "client_id": 201583,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-04-17T11:54:35-04:00",
 "registrant": "EQUINIX, INC.",
@@ -39031,6 +39092,7 @@
 ],
 "client": "BLACKVE, INC.",
 "client_id": 74100,
+"method": "A",
 "period": "2026 Q2",
 "posted": "2026-07-16T19:03:46-04:00",
 "registrant": "BLACKVE, INC.",
@@ -40060,7 +40122,9 @@
 "amount": 90000.0,
 "bills": [
 "us-119-hr-1",
+"us-119-hr-2087",
 "us-119-hr-3838",
+"us-119-s-1033",
 "us-119-s-2296"
 ],
 "client": "CAESARS ENTERPRISE SERVICES LLC",
@@ -45024,6 +45088,23 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/18cae0bb-06ea-4ae7-a4df-98836d762119/print/"
 },
+"18cfbeb6-5624-44c4-bf65-61b1ea27c327": {
+"ai": [],
+"amount": 8000.0,
+"bills": [
+"us-119-hr-2087",
+"us-119-s-1033"
+],
+"client": "PPE CASINO RESORTS MARYLAND, LLC",
+"client_id": 65575,
+"period": "2025 Q3",
+"posted": "2025-10-08T13:11:16-04:00",
+"registrant": "COMPASS GOVERNMENT RELATIONS PARTNERS, LLC",
+"registrant_id": 401106533,
+"self": false,
+"type": "3T",
+"url": "https://lda.gov/filings/public/filing/18cfbeb6-5624-44c4-bf65-61b1ea27c327/print/"
+},
 "18d34a8c-bf2e-4ce0-816b-e5061b7146a4": {
 "ai": [],
 "amount": 210000.0,
@@ -47157,6 +47238,24 @@
 "self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/19de3dda-f84b-44c7-a848-3c6c3b1c7a58/print/"
+},
+"19e9ee1c-418a-46c7-810c-712b9ee0671c": {
+"ai": [],
+"amount": 20000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+"client_id": 174581,
+"method": "A",
+"period": "2026 Q1",
+"posted": "2026-04-17T13:19:56-04:00",
+"registrant": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+"registrant_id": 91251,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/19e9ee1c-418a-46c7-810c-712b9ee0671c/print/"
 },
 "19e9ff1f-4849-4228-8918-0a2552c62d17": {
 "ai": [],
@@ -54869,6 +54968,7 @@
 ],
 "client": "EBAY INC.",
 "client_id": 158904,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-21T20:56:10-04:00",
 "registrant": "EBAY INC.",
@@ -56034,7 +56134,7 @@
 "posted": "2026-06-23T20:19:59-04:00",
 "registrant": "SHANDA ASSET MANAGEMENT LLC",
 "registrant_id": 401109217,
-"self": false,
+"self": true,
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/1e946881-b9b9-4f4f-92d6-37449d0692bb/print/"
 },
@@ -56053,6 +56153,24 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/1e967e1f-d602-480f-b794-f7ba3b405b73/print/"
+},
+"1e971687-09e9-4818-b120-0430dd8fe7e2": {
+"ai": [],
+"amount": 10000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "ASSOCIATION OF CANCER CARE CENTERS (FKA ASSOCIATION OF COMMUNITY CANCER CENTERS)",
+"client_id": 165520,
+"method": "A",
+"period": "2025 Q3",
+"posted": "2025-10-17T09:52:05-04:00",
+"registrant": "ASSOCIATION OF CANCER CARE CENTERS (FKA ASSOCIATION OF COMMUNITY CANCER CENTERS)",
+"registrant_id": 71952,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/1e971687-09e9-4818-b120-0430dd8fe7e2/print/"
 },
 "1e978268-1a78-482d-bb3d-6b05b0b0f097": {
 "ai": [
@@ -57485,10 +57603,13 @@
 "ai": [],
 "amount": 216660.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY",
 "client_id": 102613,
+"method": "C",
 "period": "2025 Q2",
 "posted": "2025-07-18T15:28:38-04:00",
 "registrant": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY",
@@ -57728,6 +57849,7 @@
 "bills": [],
 "client": "PROTECTIVE LIFE CORPORATION",
 "client_id": 203574,
+"method": "A",
 "period": "2026 Q2",
 "posted": "2026-07-20T19:25:15-04:00",
 "registrant": "PROTECTIVE LIFE CORPORATION",
@@ -61509,6 +61631,7 @@
 ],
 "client": "ATHENAHEALTH, INC.",
 "client_id": 195635,
+"method": "C",
 "period": "2025 Q1",
 "posted": "2025-04-16T13:47:27-04:00",
 "registrant": "ATHENAHEALTH, INC.",
@@ -62217,7 +62340,7 @@
 "posted": "2026-07-20T08:57:55-04:00",
 "registrant": "SHANDA ASSET MANAGEMENT LLC",
 "registrant_id": 401109217,
-"self": false,
+"self": true,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/224302b3-ef30-4f37-9585-8568655bc270/print/"
 },
@@ -63073,6 +63196,7 @@
 "bills": [],
 "client": "PROTECTIVE LIFE CORPORATION",
 "client_id": 203574,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-21T16:37:14-04:00",
 "registrant": "PROTECTIVE LIFE CORPORATION",
@@ -64042,6 +64166,7 @@
 "bills": [],
 "client": "FINANCIAL TECHNOLOGY ASSOCIATION",
 "client_id": 61499,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-20T04:16:08-04:00",
 "registrant": "FINANCIAL TECHNOLOGY ASSOCIATION",
@@ -64105,6 +64230,23 @@
 "self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/2383bcaa-60cb-49e6-ab54-7804ad877adb/print/"
+},
+"238af8c1-39c1-4c19-844b-0481fabff615": {
+"ai": [],
+"amount": 120000.0,
+"bills": [
+"us-119-hr-3447",
+"us-119-s-1705"
+],
+"client": "ARM HOLDINGS PLC",
+"client_id": 57113,
+"period": "2025 Q3",
+"posted": "2025-10-18T14:10:26-04:00",
+"registrant": "INVARIANT LLC",
+"registrant_id": 314237,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/238af8c1-39c1-4c19-844b-0481fabff615/print/"
 },
 "238b8143-6722-45ac-aed5-ac33060f2418": {
 "ai": [],
@@ -64319,6 +64461,7 @@
 "bills": [],
 "client": "WAKE FOREST BAPTIST MEDICAL CENTER AFFILIATE OF ADVOCATE HEALTH",
 "client_id": 54203,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-21T09:36:11-04:00",
 "registrant": "WAKE FOREST BAPTIST MEDICAL CENTER AFFILIATE OF ADVOCATE HEALTH",
@@ -64511,6 +64654,7 @@
 ],
 "client": "BLOOM ENERGY",
 "client_id": 200895,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-13T13:56:08-04:00",
 "registrant": "BLOOM ENERGY",
@@ -67340,6 +67484,7 @@
 ],
 "client": "ATHENAHEALTH, INC.",
 "client_id": 195635,
+"method": "C",
 "period": "2025 Q3",
 "posted": "2026-01-20T14:43:50-05:00",
 "registrant": "ATHENAHEALTH, INC.",
@@ -67466,6 +67611,7 @@
 ],
 "client": "OCEAN CONSERVANCY",
 "client_id": 112867,
+"method": "B",
 "period": "2025 Q2",
 "posted": "2025-07-21T09:58:34-04:00",
 "registrant": "OCEAN CONSERVANCY",
@@ -70832,6 +70978,7 @@
 "bills": [],
 "client": "BITDEER TECHNOLOGIES GROUP",
 "client_id": 67363,
+"method": "A",
 "period": "2026 Q2",
 "posted": "2026-07-15T20:31:48-04:00",
 "registrant": "BITDEER TECHNOLOGIES GROUP",
@@ -72104,6 +72251,24 @@
 ],
 "url": "https://lda.gov/filings/public/filing/27f7f3ae-d948-458a-af96-75c0f41d5ccb/print/"
 },
+"27fa9c86-3b28-4d4e-b42d-74e06e0c47c0": {
+"ai": [],
+"amount": 260000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY",
+"client_id": 102613,
+"method": "C",
+"period": "2025 Q4",
+"posted": "2026-01-20T19:50:09-05:00",
+"registrant": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY",
+"registrant_id": 1386,
+"self": true,
+"type": "Q4",
+"url": "https://lda.gov/filings/public/filing/27fa9c86-3b28-4d4e-b42d-74e06e0c47c0/print/"
+},
 "27ff02f6-e34c-4855-bc52-e927167db9c0": {
 "ai": [],
 "amount": 200000.0,
@@ -72533,7 +72698,9 @@
 ],
 "amount": 60000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "VANDERBILT UNIVERSITY MEDICAL CENTER",
 "client_id": 200737,
@@ -74165,6 +74332,7 @@
 ],
 "client": "BLUECROSS BLUESHIELD OF TENNESSEE",
 "client_id": 108763,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-17T15:17:15-04:00",
 "registrant": "BLUECROSS BLUESHIELD OF TENNESSEE",
@@ -74384,6 +74552,7 @@
 "bills": [],
 "client": "EQUINIX, INC.",
 "client_id": 201583,
+"method": "A",
 "period": "2025 Q4",
 "posted": "2026-01-13T15:36:11-05:00",
 "registrant": "EQUINIX, INC.",
@@ -75419,7 +75588,8 @@
 "ai": [],
 "amount": 160000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3633"
 ],
 "client": "HUNTINGTON BANCSHARES INCORPORATED",
 "client_id": 169956,
@@ -78265,6 +78435,7 @@
 ],
 "client": "NATIONAL MULTIFAMILY HOUSING COUNCIL INC",
 "client_id": 134501,
+"method": "C",
 "period": "2026 Q1",
 "posted": "2026-04-19T22:20:59-04:00",
 "registrant": "NATIONAL MULTIFAMILY HOUSING COUNCIL, INC.",
@@ -78295,6 +78466,7 @@
 "bills": [],
 "client": "GPA MIDSTREAM ASSOCIATION",
 "client_id": 188630,
+"method": "A",
 "period": "2025 Q4",
 "posted": "2026-01-27T09:55:29-05:00",
 "registrant": "GPA MIDSTREAM ASSOCIATION",
@@ -80472,12 +80644,14 @@
 },
 "2c5939bf-cd36-48f2-86af-548de3d7e811": {
 "ai": [
-"security -Nuclear energy security and resiliency -Hydrogen hubs -AI/data centers -Permitting reform"
+"security -Nuclear energy security and resiliency -Hydrogen hubs -AI/data centers -Permitting reform",
+"and resiliency issues - CHIPS Act - Innovative technology - AI - Data centers - Data protection and privacy"
 ],
 "amount": 230000.0,
 "bills": [],
 "client": "SCHNEIDER ELECTRIC",
 "client_id": 195599,
+"method": "A",
 "period": "2025 Q1",
 "posted": "2025-04-21T19:29:58-04:00",
 "registrant": "SCHNEIDER ELECTRIC",
@@ -82760,6 +82934,7 @@
 "bills": [],
 "client": "AUTODESK INC",
 "client_id": 156933,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-20T15:48:29-04:00",
 "registrant": "AUTODESK, INC",
@@ -83101,7 +83276,10 @@
 "2dd5e0fb-891b-4056-9233-dab2ff189993": {
 "ai": [],
 "amount": 12000.0,
-"bills": [],
+"bills": [
+"us-119-hr-2087",
+"us-119-s-1033"
+],
 "client": "PPE CASINO RESORTS MARYLAND, LLC",
 "client_id": 65575,
 "period": "2025 Q2",
@@ -85956,7 +86134,7 @@
 "posted": "2026-10-14T12:41:35-04:00",
 "registrant": "LOPER CONSULTING LLC",
 "registrant_id": 400545627,
-"self": true,
+"self": false,
 "type": "3A",
 "url": "https://lda.gov/filings/public/filing/2f7346ff-078e-4aba-8d63-8c54ea0bf111/print/"
 },
@@ -92615,6 +92793,27 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/32e3068b-cc04-4d29-81b4-7783b1ed353e/print/"
 },
+"32e76c69-37de-4875-aebf-e3eb53d35511": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "JOINT COUNCIL OF ALLERGY ASTHMA & IMMUNOLOGY D/B/A ADVOCACY COUNCIL OF ACAAI",
+"client_id": 111105,
+"period": "2026 Q1",
+"posted": "2026-04-18T11:14:25-04:00",
+"registrant": "CAPITOL ASSOCIATES, INC.",
+"registrant_id": 8101,
+"self": false,
+"type": "Q1",
+"unsure": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"url": "https://lda.gov/filings/public/filing/32e76c69-37de-4875-aebf-e3eb53d35511/print/"
+},
 "32e7a4a0-c871-4bf9-8212-8c6f2700b457": {
 "ai": [],
 "amount": null,
@@ -94526,6 +94725,23 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/3408f5ae-ef00-4b95-b1f3-0dda9f5fe1b9/print/"
 },
+"340d05e4-eb18-422e-90e9-f3a723ce5cc8": {
+"ai": [],
+"amount": 130000.0,
+"bills": [
+"us-119-hr-3447",
+"us-119-s-1705"
+],
+"client": "ARM HOLDINGS PLC",
+"client_id": 57113,
+"period": "2026 Q3",
+"posted": "2026-10-19T22:19:41-04:00",
+"registrant": "INVARIANT LLC",
+"registrant_id": 314237,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/340d05e4-eb18-422e-90e9-f3a723ce5cc8/print/"
+},
 "34180f1b-e01b-4854-bea6-58b817311968": {
 "ai": [
 "Artificial Intelligence (AI)"
@@ -96227,7 +96443,9 @@
 ],
 "amount": 50000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "MUSCULAR DYSTROPHY ASSOCIATION, INC.",
 "client_id": 189470,
@@ -97196,6 +97414,7 @@
 ],
 "client": "HP INC",
 "client_id": 123489,
+"method": "C",
 "period": "2026 Q2",
 "posted": "2026-07-17T13:41:54-04:00",
 "registrant": "HP INC.",
@@ -98373,6 +98592,7 @@
 ],
 "client": "ATHENAHEALTH, INC.",
 "client_id": 195635,
+"method": "C",
 "period": "2025 Q3",
 "posted": "2025-10-06T12:13:55-04:00",
 "registrant": "ATHENAHEALTH, INC.",
@@ -102195,7 +102415,7 @@
 "posted": "2025-09-10T11:36:11-04:00",
 "registrant": "LOPER CONSULTING LLC",
 "registrant_id": 400545627,
-"self": true,
+"self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/37e9ec85-5bd1-4114-b02d-ced27581fed5/print/"
 },
@@ -103984,6 +104204,7 @@
 ],
 "client": "SIERRA CLUB",
 "client_id": 143854,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-04-17T09:51:17-04:00",
 "registrant": "SIERRA CLUB",
@@ -106214,6 +106435,7 @@
 ],
 "client": "BLUECROSS BLUESHIELD OF TENNESSEE",
 "client_id": 108763,
+"method": "A",
 "period": "2025 Q4",
 "posted": "2026-01-18T21:32:45-05:00",
 "registrant": "BLUECROSS BLUESHIELD OF TENNESSEE",
@@ -107670,7 +107892,8 @@
 "ai": [],
 "amount": 100000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3633"
 ],
 "client": "HUNTINGTON BANCSHARES INCORPORATED",
 "client_id": 169956,
@@ -115777,6 +116000,7 @@
 "bills": [],
 "client": "JOHNSON & JOHNSON SERVICES INC",
 "client_id": 126906,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-20T14:58:59-04:00",
 "registrant": "JOHNSON & JOHNSON SERVICES, INC.",
@@ -116287,7 +116511,7 @@
 "posted": "2026-06-23T20:21:53-04:00",
 "registrant": "SHANDA ASSET MANAGEMENT LLC",
 "registrant_id": 401109217,
-"self": false,
+"self": true,
 "type": "4A",
 "url": "https://lda.gov/filings/public/filing/3f68dae8-871e-4ce3-8464-098e759ab928/print/"
 },
@@ -117724,7 +117948,9 @@
 "ai": [],
 "amount": 20000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "HEALTHCARE BUSINESS & MANAGEMENT ASSOC (FKA HEALTHCARE BILLING & MGMT)",
 "client_id": 111176,
@@ -117734,6 +117960,10 @@
 "registrant_id": 8101,
 "self": false,
 "type": "Q4",
+"unsure": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
 "url": "https://lda.gov/filings/public/filing/400d7ec6-76d9-4909-8349-c52e29bbe796/print/"
 },
 "40113ba8-4b57-4342-b050-3d8dac315c07": {
@@ -119354,6 +119584,7 @@
 "us-119-s-1080",
 "us-119-s-1409",
 "us-119-s-1418",
+"us-119-s-1648",
 "us-119-s-2226",
 "us-119-s-2238",
 "us-119-s-4049",
@@ -119978,6 +120209,7 @@
 ],
 "client": "ATHENAHEALTH, INC.",
 "client_id": 195635,
+"method": "C",
 "period": "2025 Q3",
 "posted": "2026-01-20T14:20:08-05:00",
 "registrant": "ATHENAHEALTH, INC.",
@@ -122139,6 +122371,7 @@
 ],
 "client": "HEALTHCARE LEADERSHIP COUNCIL",
 "client_id": 123360,
+"method": "B",
 "period": "2026 Q1",
 "posted": "2026-04-02T15:12:56-04:00",
 "registrant": "HEALTHCARE LEADERSHIP COUNCIL",
@@ -123988,6 +124221,7 @@
 ],
 "client": "CASA, INC.",
 "client_id": 61219,
+"method": "A",
 "period": "2026 Q2",
 "posted": "2026-07-16T18:14:10-04:00",
 "registrant": "CASA, INC.",
@@ -129136,6 +129370,7 @@
 "bills": [],
 "client": "SECURITY INDUSTRY ASSOCIATION",
 "client_id": 170236,
+"method": "A",
 "period": "2026 Q2",
 "posted": "2026-07-20T18:50:38-04:00",
 "registrant": "SECURITY INDUSTRY ASSOCIATION",
@@ -130036,6 +130271,7 @@
 ],
 "client": "ATHENAHEALTH, INC.",
 "client_id": 195635,
+"method": "C",
 "period": "2026 Q1",
 "posted": "2026-04-07T15:58:58-04:00",
 "registrant": "ATHENAHEALTH, INC.",
@@ -131456,6 +131692,7 @@
 ],
 "client": "SIERRA CLUB",
 "client_id": 143854,
+"method": "A",
 "period": "2025 Q1",
 "posted": "2025-04-17T12:45:34-04:00",
 "registrant": "SIERRA CLUB",
@@ -131708,6 +131945,7 @@
 "bills": [],
 "client": "BITDEER TECHNOLOGIES GROUP",
 "client_id": 67363,
+"method": "A",
 "period": "2025 Q4",
 "posted": "2026-01-19T12:48:34-05:00",
 "registrant": "BITDEER TECHNOLOGIES GROUP",
@@ -135023,6 +135261,7 @@
 ],
 "client": "BLUECROSS BLUESHIELD OF TENNESSEE",
 "client_id": 108763,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-17T18:11:50-04:00",
 "registrant": "BLUECROSS BLUESHIELD OF TENNESSEE",
@@ -137614,6 +137853,24 @@
 "self": true,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/4a44c577-b9b7-4c79-98cf-97852ed29abe/print/"
+},
+"4a44d717-913c-4c51-b3b6-19f4c3852823": {
+"ai": [],
+"amount": 220000.0,
+"bills": [
+"us-119-hr-6197",
+"us-119-s-1399"
+],
+"client": "DH DIAGNOSTICS, LLC",
+"client_id": 61399,
+"method": "A",
+"period": "2026 Q2",
+"posted": "2026-07-20T13:19:33-04:00",
+"registrant": "DH DIAGNOSTICS LLC",
+"registrant_id": 401108896,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/4a44d717-913c-4c51-b3b6-19f4c3852823/print/"
 },
 "4a44fb98-fb40-4296-94d6-7b6f89f20ca7": {
 "ai": [],
@@ -140654,6 +140911,7 @@
 ],
 "client": "OCEAN CONSERVANCY",
 "client_id": 112867,
+"method": "B",
 "period": "2025 Q3",
 "posted": "2026-01-14T14:41:50-05:00",
 "registrant": "OCEAN CONSERVANCY",
@@ -148355,6 +148613,24 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/4ff1151f-65c9-48f2-a8e4-bfb0a4bce564/print/"
 },
+"4ff15f61-f86d-4a75-8029-5e345a5b1f0a": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+"client_id": 174581,
+"method": "A",
+"period": "2025 Q3",
+"posted": "2025-10-16T14:45:17-04:00",
+"registrant": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+"registrant_id": 91251,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/4ff15f61-f86d-4a75-8029-5e345a5b1f0a/print/"
+},
 "4ff21c3c-3a45-49a6-8c3a-826ba1fe5726": {
 "ai": [],
 "amount": 270000.0,
@@ -153383,6 +153659,23 @@
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/52b4802d-4f7a-47c2-b97c-b2ef6b90ac87/print/"
 },
+"52b508c7-9662-4b23-8b59-0427525c7dda": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF GASTROENTEROLOGY",
+"client_id": 102234,
+"period": "2025 Q4",
+"posted": "2026-01-20T09:08:54-05:00",
+"registrant": "ALSTON & BIRD LLP",
+"registrant_id": 1182,
+"self": false,
+"type": "Q4",
+"url": "https://lda.gov/filings/public/filing/52b508c7-9662-4b23-8b59-0427525c7dda/print/"
+},
 "52b6ecfe-9203-412b-933c-620cbdbc2b7a": {
 "ai": [
 "Reference Ranges for Laboratory Testing -Laboratory Developed Tests -Artificial Intelligence"
@@ -154204,8 +154497,10 @@
 "bills": [
 "us-119-hr-1",
 "us-119-hr-8800",
+"us-119-hr-9501",
 "us-119-s-1748",
-"us-119-s-4199"
+"us-119-s-4199",
+"us-119-s-4407"
 ],
 "client": "NATIONAL TAXPAYERS UNION",
 "client_id": 134577,
@@ -155739,6 +156034,7 @@
 "bills": [],
 "client": "HP INC",
 "client_id": 123489,
+"method": "C",
 "period": "2026 Q1",
 "posted": "2026-04-17T13:09:36-04:00",
 "registrant": "HP INC.",
@@ -161117,6 +161413,7 @@
 "bills": [],
 "client": "WAKE FOREST BAPTIST MEDICAL CENTER AFFILIATE OF ADVOCATE HEALTH",
 "client_id": 54203,
+"method": "A",
 "period": "2025 Q4",
 "posted": "2026-01-20T13:37:19-05:00",
 "registrant": "WAKE FOREST BAPTIST MEDICAL CENTER AFFILIATE OF ADVOCATE HEALTH",
@@ -164920,11 +165217,14 @@
 ],
 "amount": 180000.0,
 "bills": [
+"us-119-hr-3514",
 "us-119-hr-9599",
+"us-119-s-1816",
 "us-119-s-5244"
 ],
 "client": "PROVIDENCE ST. JOSEPH HEALTH",
 "client_id": 189197,
+"method": "A",
 "period": "2026 Q3",
 "posted": "2026-10-15T11:11:31-04:00",
 "registrant": "PROVIDENCE ST. JOSEPH HEALTH",
@@ -170585,6 +170885,7 @@
 "bills": [],
 "client": "PROTECTIVE LIFE CORPORATION",
 "client_id": 203574,
+"method": "A",
 "period": "2025 Q4",
 "posted": "2026-01-20T16:23:14-05:00",
 "registrant": "PROTECTIVE LIFE CORPORATION",
@@ -174426,7 +174727,8 @@
 "ai": [],
 "amount": 50000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-1829"
 ],
 "client": "CTIA: THE WIRELESS ASSOCIATION",
 "client_id": 164478,
@@ -176680,6 +176982,27 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/5ffc75da-8a24-44c6-a0e4-9b5e03070603/print/"
 },
+"5ffcfe2b-d9f8-4c48-81bb-f4072497860b": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "JOINT COUNCIL OF ALLERGY ASTHMA & IMMUNOLOGY D/B/A ADVOCACY COUNCIL OF ACAAI",
+"client_id": 111105,
+"period": "2026 Q2",
+"posted": "2026-07-20T10:49:19-04:00",
+"registrant": "CAPITOL ASSOCIATES, INC.",
+"registrant_id": 8101,
+"self": false,
+"type": "Q2",
+"unsure": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"url": "https://lda.gov/filings/public/filing/5ffcfe2b-d9f8-4c48-81bb-f4072497860b/print/"
+},
 "5ffda596-c307-4313-8ede-7876b6f13626": {
 "ai": [
 "Issues related to privacy, cross-border data flows, and AI."
@@ -178567,6 +178890,7 @@
 ],
 "client": "DEXCOM, INC.",
 "client_id": 202052,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-21T15:28:11-04:00",
 "registrant": "DEXCOM, INC.",
@@ -178671,6 +178995,23 @@
 "self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/60fe0031-e763-42b2-86d7-1695c15b57cd/print/"
+},
+"61014860-7262-4e4a-ad43-84a6b5c32f7f": {
+"ai": [],
+"amount": 120000.0,
+"bills": [
+"us-119-hr-3447",
+"us-119-s-1705"
+],
+"client": "ARM HOLDINGS PLC",
+"client_id": 57113,
+"period": "2026 Q1",
+"posted": "2026-04-19T15:41:31-04:00",
+"registrant": "INVARIANT LLC",
+"registrant_id": 314237,
+"self": false,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/61014860-7262-4e4a-ad43-84a6b5c32f7f/print/"
 },
 "6103954e-1ddd-475f-8ed0-37774fc11a87": {
 "ai": [],
@@ -179909,7 +180250,7 @@
 "posted": "2025-04-21T09:25:28-04:00",
 "registrant": "ROCKET LP FKA RKT HOLDINGS",
 "registrant_id": 401108828,
-"self": false,
+"self": true,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/61ac4c95-8a9f-42e5-bda5-9fc918fbf9de/print/"
 },
@@ -180592,7 +180933,7 @@
 "posted": "2026-04-16T12:40:29-04:00",
 "registrant": "VIRTUALITICS, INC.",
 "registrant_id": 401110118,
-"self": false,
+"self": true,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/620ae72a-7147-42fa-a748-61758e1c7876/print/"
 },
@@ -180707,6 +181048,7 @@
 ],
 "client": "SIERRA CLUB",
 "client_id": 143854,
+"method": "A",
 "period": "2026 Q2",
 "posted": "2026-07-14T11:41:56-04:00",
 "registrant": "SIERRA CLUB",
@@ -180892,6 +181234,7 @@
 "bills": [],
 "client": "RETAIL INDUSTRY LEADERS ASSOCIATION",
 "client_id": 126459,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-17T12:05:18-04:00",
 "registrant": "RETAIL INDUSTRY LEADERS ASSOCIATION",
@@ -184798,6 +185141,7 @@
 ],
 "client": "ATHENAHEALTH, INC.",
 "client_id": 195635,
+"method": "C",
 "period": "2025 Q2",
 "posted": "2026-01-20T14:29:11-05:00",
 "registrant": "ATHENAHEALTH, INC.",
@@ -184836,7 +185180,7 @@
 "posted": "2026-07-13T14:38:25-04:00",
 "registrant": "VIRTUALITICS, INC.",
 "registrant_id": 401110118,
-"self": false,
+"self": true,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/6410a650-c1d6-4375-ab18-89371efcd41e/print/"
 },
@@ -186889,7 +187233,7 @@
 "posted": "2025-05-03T17:01:46-04:00",
 "registrant": "LOPER CONSULTING LLC",
 "registrant_id": 400545627,
-"self": true,
+"self": false,
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/6552c8d3-7237-418d-9d12-f4affa71a55a/print/"
 },
@@ -189272,6 +189616,7 @@
 "bills": [],
 "client": "SECURITY INDUSTRY ASSOCIATION",
 "client_id": 170236,
+"method": "A",
 "period": "2025 Q4",
 "posted": "2026-01-20T21:14:26-05:00",
 "registrant": "SECURITY INDUSTRY ASSOCIATION",
@@ -192653,7 +192998,7 @@
 "posted": "2026-10-14T14:39:28-04:00",
 "registrant": "VIRTUALITICS, INC.",
 "registrant_id": 401110118,
-"self": false,
+"self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/682eccd1-9919-4b57-be7a-83ac2a34ee16/print/"
 },
@@ -196807,6 +197152,7 @@
 ],
 "client": "THE COOK GROUP INC.",
 "client_id": 173616,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-04-17T13:54:12-04:00",
 "registrant": "THE COOK GROUP INC.",
@@ -198087,6 +198433,7 @@
 ],
 "client": "SIERRA CLUB",
 "client_id": 143854,
+"method": "A",
 "period": "2025 Q4",
 "posted": "2026-01-20T10:01:52-05:00",
 "registrant": "SIERRA CLUB",
@@ -199467,6 +199814,7 @@
 ],
 "client": "BLOOM ENERGY",
 "client_id": 200895,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-04-09T10:46:20-04:00",
 "registrant": "BLOOM ENERGY",
@@ -206329,6 +206677,24 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/6f420b53-3223-47f0-bc67-a6cfd2d3c413/print/"
 },
+"6f438ebd-2edc-4d79-964e-429d860e61ca": {
+"ai": [],
+"amount": 260000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF SURGEONS",
+"client_id": 153643,
+"method": "A",
+"period": "2026 Q1",
+"posted": "2026-04-17T13:16:33-04:00",
+"registrant": "AMERICAN COLLEGE OF SURGEONS",
+"registrant_id": 45312,
+"self": true,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/6f438ebd-2edc-4d79-964e-429d860e61ca/print/"
+},
 "6f440b93-1c7e-4781-a58e-ef088047dcbd": {
 "ai": [],
 "amount": 60000.0,
@@ -209847,6 +210213,7 @@
 "bills": [],
 "client": "EQUINIX, INC.",
 "client_id": 201583,
+"method": "A",
 "period": "2025 Q1",
 "posted": "2025-04-21T10:50:50-04:00",
 "registrant": "EQUINIX, INC.",
@@ -210825,10 +211192,13 @@
 "ai": [],
 "amount": 319233.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY",
 "client_id": 102613,
+"method": "C",
 "period": "2025 Q3",
 "posted": "2025-10-17T10:34:04-04:00",
 "registrant": "AMERICAN ACADEMY OF OTOLARYNGOLOGY-HEAD AND NECK SURGERY",
@@ -216944,7 +217314,9 @@
 "ai": [],
 "amount": 90000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-2087",
+"us-119-s-1033"
 ],
 "client": "CAESARS ENTERPRISE SERVICES LLC",
 "client_id": 106631,
@@ -219208,6 +219580,24 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/763da37c-51b3-4a5c-87a8-d3c7d76baa11/print/"
+},
+"764052bf-0a6a-4d57-befc-b4a9720d23ee": {
+"ai": [],
+"amount": 200000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION",
+"client_id": 153258,
+"method": "A",
+"period": "2026 Q3",
+"posted": "2026-10-19T11:21:06-04:00",
+"registrant": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION",
+"registrant_id": 44561,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/764052bf-0a6a-4d57-befc-b4a9720d23ee/print/"
 },
 "76410661-1f5c-435d-bf22-dc0e4f34f86e": {
 "ai": [],
@@ -222420,6 +222810,24 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/77ef952f-85ed-4761-a30d-d4f039178d9b/print/"
 },
+"77f26974-8802-4fab-adf4-06f17f18bfd1": {
+"ai": [],
+"amount": 310000.0,
+"bills": [
+"us-119-hr-6197",
+"us-119-s-1399"
+],
+"client": "DH DIAGNOSTICS, LLC",
+"client_id": 61399,
+"method": "A",
+"period": "2026 Q3",
+"posted": "2026-10-20T10:48:54-04:00",
+"registrant": "DH DIAGNOSTICS LLC",
+"registrant_id": 401108896,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/77f26974-8802-4fab-adf4-06f17f18bfd1/print/"
+},
 "77f4255e-532c-41ac-979e-d234f0448a47": {
 "ai": [],
 "amount": 12000.0,
@@ -222455,10 +222863,13 @@
 "ai": [],
 "amount": 240000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "THE SUSAN G. KOMEN BREAST CANCER FOUNDATION, INC. DBA SUSAN G. KOMEN",
 "client_id": 199817,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-21T18:17:43-04:00",
 "registrant": "THE SUSAN G. KOMEN BREAST CANCER FOUNDATION, INC. DBA SUSAN G. KOMEN",
@@ -222498,6 +222909,24 @@
 "self": false,
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/78003286-837d-4e52-91bf-ad23381314fc/print/"
+},
+"78051605-5336-4294-8d5f-0429627a6b0a": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+"client_id": 174581,
+"method": "A",
+"period": "2026 Q2",
+"posted": "2026-07-16T11:35:31-04:00",
+"registrant": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+"registrant_id": 91251,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/78051605-5336-4294-8d5f-0429627a6b0a/print/"
 },
 "78090142-7f90-4535-affd-816977d65a9e": {
 "ai": [],
@@ -222923,7 +223352,7 @@
 "posted": "2025-10-20T15:20:39-04:00",
 "registrant": "ROCKET LP FKA RKT HOLDINGS",
 "registrant_id": 401108828,
-"self": false,
+"self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/783a4af1-e1fd-430e-90ce-686088527881/print/"
 },
@@ -226819,6 +227248,7 @@
 "bills": [],
 "client": "SECURITY INDUSTRY ASSOCIATION",
 "client_id": 170236,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-06-04T18:39:16-04:00",
 "registrant": "SECURITY INDUSTRY ASSOCIATION",
@@ -227277,10 +227707,13 @@
 "ai": [],
 "amount": 120000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "VANDERBILT UNIVERSITY MEDICAL CENTER",
 "client_id": 200737,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-04-20T16:26:57-04:00",
 "registrant": "VANDERBILT UNIVERSITY MEDICAL CENTER",
@@ -227453,6 +227886,24 @@
 "self": true,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/7aa52be3-e9f6-4bfc-b266-ba263edd2b24/print/"
+},
+"7aa7f5e1-1fd1-4cde-958e-be2195c5f5b8": {
+"ai": [],
+"amount": 240000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF SURGEONS",
+"client_id": 153643,
+"method": "A",
+"period": "2026 Q2",
+"posted": "2026-07-16T11:29:43-04:00",
+"registrant": "AMERICAN COLLEGE OF SURGEONS",
+"registrant_id": 45312,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/7aa7f5e1-1fd1-4cde-958e-be2195c5f5b8/print/"
 },
 "7aafc5ab-e7d8-43e3-aff4-3abeda2b898c": {
 "ai": [
@@ -230030,7 +230481,7 @@
 "posted": "2026-04-20T16:05:27-04:00",
 "registrant": "ROCKET LP FKA RKT HOLDINGS",
 "registrant_id": 401108828,
-"self": false,
+"self": true,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/7c1a3d0a-7c10-46d0-be40-8715eec10a8f/print/"
 },
@@ -233545,6 +233996,7 @@
 "bills": [],
 "client": "BITDEER TECHNOLOGIES GROUP",
 "client_id": 67363,
+"method": "A",
 "period": "2026 Q3",
 "posted": "2026-10-12T12:24:57-04:00",
 "registrant": "BITDEER TECHNOLOGIES GROUP",
@@ -237503,6 +237955,7 @@
 ],
 "client": "BOYS & GIRLS CLUBS OF AMERICA",
 "client_id": 183301,
+"method": "A",
 "period": "2025 Q4",
 "posted": "2026-01-21T09:39:33-05:00",
 "registrant": "BOYS & GIRLS CLUBS OF AMERICA",
@@ -242181,6 +242634,23 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/82f14e36-bcc1-4b7e-a1d6-d18b99b43fa7/print/"
 },
+"82f2dfc2-eedb-4ffe-aecb-bbc857181802": {
+"ai": [],
+"amount": 120000.0,
+"bills": [
+"us-119-hr-3447",
+"us-119-s-1705"
+],
+"client": "ARM HOLDINGS PLC",
+"client_id": 57113,
+"period": "2025 Q4",
+"posted": "2026-01-17T17:07:35-05:00",
+"registrant": "INVARIANT LLC",
+"registrant_id": 314237,
+"self": false,
+"type": "Q4",
+"url": "https://lda.gov/filings/public/filing/82f2dfc2-eedb-4ffe-aecb-bbc857181802/print/"
+},
 "82f5263e-1546-4ad6-bffc-949aeaac5c67": {
 "ai": [],
 "amount": 30000.0,
@@ -242508,6 +242978,7 @@
 ],
 "client": "BOYS & GIRLS CLUBS OF AMERICA",
 "client_id": 183301,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-04-14T10:54:36-04:00",
 "registrant": "BOYS & GIRLS CLUBS OF AMERICA",
@@ -243137,6 +243608,7 @@
 "bills": [],
 "client": "PROTECTIVE LIFE CORPORATION",
 "client_id": 203574,
+"method": "A",
 "period": "2026 Q3",
 "posted": "2026-10-20T16:53:18-04:00",
 "registrant": "PROTECTIVE LIFE CORPORATION",
@@ -246257,7 +246729,7 @@
 "posted": "2025-07-21T20:18:13-04:00",
 "registrant": "APPLIED INTUITION",
 "registrant_id": 401104863,
-"self": false,
+"self": true,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/852e4e50-949f-4a12-b6ee-55cf92179096/print/"
 },
@@ -250151,6 +250623,7 @@
 ],
 "client": "THE COOK GROUP INC.",
 "client_id": 173616,
+"method": "A",
 "period": "2026 Q2",
 "posted": "2026-07-13T10:11:00-04:00",
 "registrant": "THE COOK GROUP INC.",
@@ -251028,6 +251501,7 @@
 "bills": [],
 "client": "RETAIL INDUSTRY LEADERS ASSOCIATION",
 "client_id": 126459,
+"method": "A",
 "period": "2026 Q3",
 "posted": "2026-10-20T10:52:36-04:00",
 "registrant": "RETAIL INDUSTRY LEADERS ASSOCIATION",
@@ -251612,6 +252086,7 @@
 ],
 "client": "BOYS & GIRLS CLUBS OF AMERICA",
 "client_id": 183301,
+"method": "A",
 "period": "2026 Q2",
 "posted": "2026-07-17T12:06:39-04:00",
 "registrant": "BOYS & GIRLS CLUBS OF AMERICA",
@@ -252431,6 +252906,27 @@
 "self": false,
 "type": "3A",
 "url": "https://lda.gov/filings/public/filing/88c94d90-3184-4913-8d49-e5cb0f63ee32/print/"
+},
+"88c98af0-dc32-4287-aa57-691ab8d105bb": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "JOINT COUNCIL OF ALLERGY ASTHMA & IMMUNOLOGY D/B/A ADVOCACY COUNCIL OF ACAAI",
+"client_id": 111105,
+"period": "2025 Q4",
+"posted": "2026-01-20T14:11:10-05:00",
+"registrant": "CAPITOL ASSOCIATES, INC.",
+"registrant_id": 8101,
+"self": false,
+"type": "Q4",
+"unsure": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"url": "https://lda.gov/filings/public/filing/88c98af0-dc32-4287-aa57-691ab8d105bb/print/"
 },
 "88c9a60f-db86-4046-a5a7-0d75921db8e8": {
 "ai": [],
@@ -253356,6 +253852,7 @@
 "bills": [],
 "client": "AUTODESK INC",
 "client_id": 156933,
+"method": "A",
 "period": "2026 Q3",
 "posted": "2026-10-19T17:12:09-04:00",
 "registrant": "AUTODESK, INC",
@@ -254512,7 +255009,7 @@
 "posted": "2026-06-23T20:26:12-04:00",
 "registrant": "SHANDA ASSET MANAGEMENT LLC",
 "registrant_id": 401109217,
-"self": false,
+"self": true,
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/8a12cb9a-b630-4e00-b30d-fd6f5e888d3b/print/"
 },
@@ -255737,7 +256234,7 @@
 "posted": "2026-04-20T21:01:53-04:00",
 "registrant": "SHANDA ASSET MANAGEMENT LLC",
 "registrant_id": 401109217,
-"self": false,
+"self": true,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/8ad45796-adf9-47ad-8ecb-cab2a0c10b5e/print/"
 },
@@ -256605,6 +257102,24 @@
 "self": false,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/8b5e07e2-8dbc-48a3-a351-c624a3b4fee1/print/"
+},
+"8b651f5e-03bd-4df5-82bd-0879981696d8": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+"client_id": 174581,
+"method": "A",
+"period": "2025 Q4",
+"posted": "2026-01-20T11:50:00-05:00",
+"registrant": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+"registrant_id": 91251,
+"self": true,
+"type": "Q4",
+"url": "https://lda.gov/filings/public/filing/8b651f5e-03bd-4df5-82bd-0879981696d8/print/"
 },
 "8b65b658-7f40-4e4b-a255-1207245c5a4a": {
 "ai": [],
@@ -257796,10 +258311,13 @@
 "ai": [],
 "amount": 30000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "VANDERBILT UNIVERSITY MEDICAL CENTER",
 "client_id": 200737,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-20T17:00:51-04:00",
 "registrant": "VANDERBILT UNIVERSITY MEDICAL CENTER",
@@ -260018,6 +260536,7 @@
 "bills": [],
 "client": "WAKE FOREST BAPTIST MEDICAL CENTER AFFILIATE OF ADVOCATE HEALTH",
 "client_id": 54203,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-15T13:56:28-04:00",
 "registrant": "WAKE FOREST BAPTIST MEDICAL CENTER AFFILIATE OF ADVOCATE HEALTH",
@@ -263385,6 +263904,7 @@
 "bills": [],
 "client": "INVESTMENT ADVISER ASSOCIATION",
 "client_id": 187840,
+"method": "C",
 "period": "2026 Q3",
 "posted": "2026-10-15T17:53:39-04:00",
 "registrant": "INVESTMENT ADVISER ASSOCIATION",
@@ -264041,6 +264561,7 @@
 ],
 "client": "CASA, INC.",
 "client_id": 61219,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-18T11:30:22-04:00",
 "registrant": "CASA, INC.",
@@ -264483,6 +265004,7 @@
 "us-119-hr-6291",
 "us-119-hr-6292",
 "us-119-hr-6333",
+"us-119-hr-6372",
 "us-119-hr-6484",
 "us-119-hr-6489",
 "us-119-hr-650",
@@ -266461,6 +266983,23 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/90ebf0f8-eb26-4ebf-be11-eb98e64527f8/print/"
 },
+"90eef0a9-c00c-4e16-a9df-be622d7ddb2e": {
+"ai": [],
+"amount": 120000.0,
+"bills": [
+"us-119-hr-3447",
+"us-119-s-1705"
+],
+"client": "ARM HOLDINGS PLC",
+"client_id": 57113,
+"period": "2026 Q2",
+"posted": "2026-07-16T12:48:48-04:00",
+"registrant": "INVARIANT LLC",
+"registrant_id": 314237,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/90eef0a9-c00c-4e16-a9df-be622d7ddb2e/print/"
+},
 "90ef6dd8-0289-4542-bfa3-11273c946ada": {
 "ai": [
 "industry; Issues related to autonomous driving; Issues related to AI; Issues related to connected vehicles; Issues related to LiDAR."
@@ -267096,6 +267635,7 @@
 "bills": [],
 "client": "SECURITY INDUSTRY ASSOCIATION",
 "client_id": 170236,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-17T15:34:42-04:00",
 "registrant": "SECURITY INDUSTRY ASSOCIATION",
@@ -271314,7 +271854,7 @@
 "posted": "2026-10-19T20:40:01-04:00",
 "registrant": "SHANDA ASSET MANAGEMENT LLC",
 "registrant_id": 401109217,
-"self": false,
+"self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/93cd4a32-ec81-4691-bf77-8539042024d3/print/"
 },
@@ -274008,6 +274548,7 @@
 "bills": [],
 "client": "EQUINIX, INC.",
 "client_id": 201583,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-04-17T12:09:11-04:00",
 "registrant": "EQUINIX, INC.",
@@ -275951,6 +276492,7 @@
 ],
 "client": "BOYS & GIRLS CLUBS OF AMERICA",
 "client_id": 183301,
+"method": "A",
 "period": "2026 Q3",
 "posted": "2026-10-20T10:49:35-04:00",
 "registrant": "BOYS & GIRLS CLUBS OF AMERICA",
@@ -281316,6 +281858,7 @@
 "bills": [],
 "client": "AUTODESK INC",
 "client_id": 156933,
+"method": "A",
 "period": "2025 Q1",
 "posted": "2025-04-21T16:43:08-04:00",
 "registrant": "AUTODESK, INC",
@@ -281641,6 +282184,23 @@
 "self": true,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/997c2899-ca53-413f-8a4d-74fedb3a845e/print/"
+},
+"997f91f1-18ed-4cc9-a1ce-63b134e5d487": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF GASTROENTEROLOGY",
+"client_id": 102234,
+"period": "2025 Q3",
+"posted": "2025-10-20T08:23:18-04:00",
+"registrant": "ALSTON & BIRD LLP",
+"registrant_id": 1182,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/997f91f1-18ed-4cc9-a1ce-63b134e5d487/print/"
 },
 "9982cbb4-64ec-4002-8939-40a616ac52bd": {
 "ai": [],
@@ -287323,7 +287883,9 @@
 "ai": [],
 "amount": 20000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "HEALTHCARE BUSINESS & MANAGEMENT ASSOC (FKA HEALTHCARE BILLING & MGMT)",
 "client_id": 111176,
@@ -287333,6 +287895,10 @@
 "registrant_id": 8101,
 "self": false,
 "type": "Q3",
+"unsure": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
 "url": "https://lda.gov/filings/public/filing/9c671795-6590-48e1-962e-8efc838f6e60/print/"
 },
 "9c686072-0ca4-42f7-adbb-62f07f587fe0": {
@@ -287481,6 +288047,7 @@
 ],
 "client": "EQUINIX, INC.",
 "client_id": 201583,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-15T14:40:54-04:00",
 "registrant": "EQUINIX, INC.",
@@ -294454,6 +295021,23 @@
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/a085a033-e5cb-4643-917a-dfffc7a4c438/print/"
 },
+"a086f896-be37-4797-9696-b9ffc3e49914": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-2087",
+"us-119-s-1033"
+],
+"client": "NATIONAL THOROUGHBRED RACING ASSOCIATION",
+"client_id": 72411,
+"period": "2026 Q3",
+"posted": "2026-10-20T15:17:55-04:00",
+"registrant": "INVARIANT LLC",
+"registrant_id": 314237,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/a086f896-be37-4797-9696-b9ffc3e49914/print/"
+},
 "a08b064a-7810-47b9-a792-39acefae0de6": {
 "ai": [],
 "amount": 60000.0,
@@ -294509,7 +295093,9 @@
 "ai": [],
 "amount": 20000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "HEALTHCARE BUSINESS & MANAGEMENT ASSOC (FKA HEALTHCARE BILLING & MGMT)",
 "client_id": 111176,
@@ -294519,6 +295105,10 @@
 "registrant_id": 8101,
 "self": false,
 "type": "Q1",
+"unsure": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
 "url": "https://lda.gov/filings/public/filing/a08edadc-f3cc-4fba-92cb-333c7b222a55/print/"
 },
 "a09188f5-433a-428a-bcae-577d920d0ab5": {
@@ -297535,6 +298125,7 @@
 "bills": [],
 "client": "SECURITY INDUSTRY ASSOCIATION",
 "client_id": 170236,
+"method": "A",
 "period": "2026 Q3",
 "posted": "2026-10-20T11:04:27-04:00",
 "registrant": "SECURITY INDUSTRY ASSOCIATION",
@@ -298003,7 +298594,7 @@
 "posted": "2026-06-23T20:27:24-04:00",
 "registrant": "SHANDA ASSET MANAGEMENT LLC",
 "registrant_id": 401109217,
-"self": false,
+"self": true,
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/a25dc459-444b-40ee-9dd9-1ec7598f8318/print/"
 },
@@ -301402,6 +301993,7 @@
 "bills": [],
 "client": "RETAIL INDUSTRY LEADERS ASSOCIATION",
 "client_id": 126459,
+"method": "A",
 "period": "2026 Q2",
 "posted": "2026-07-16T13:21:22-04:00",
 "registrant": "RETAIL INDUSTRY LEADERS ASSOCIATION",
@@ -302931,6 +303523,7 @@
 "bills": [],
 "client": "RIPPLE",
 "client_id": 203217,
+"method": "A",
 "period": "2026 Q2",
 "posted": "2026-08-02T20:16:32-04:00",
 "registrant": "RIPPLE",
@@ -304181,6 +304774,7 @@
 "bills": [],
 "client": "PROTECTIVE LIFE CORPORATION",
 "client_id": 203574,
+"method": "A",
 "period": "2025 Q1",
 "posted": "2025-04-21T15:09:29-04:00",
 "registrant": "PROTECTIVE LIFE CORPORATION",
@@ -304481,6 +305075,7 @@
 "bills": [],
 "client": "HP INC",
 "client_id": 123489,
+"method": "C",
 "period": "2025 Q1",
 "posted": "2025-04-17T15:15:57-04:00",
 "registrant": "HP INC.",
@@ -305259,7 +305854,7 @@
 "posted": "2026-06-23T20:24:11-04:00",
 "registrant": "SHANDA ASSET MANAGEMENT LLC",
 "registrant_id": 401109217,
-"self": false,
+"self": true,
 "type": "3A",
 "url": "https://lda.gov/filings/public/filing/a68cd666-92e0-4e3b-a933-09342b4e65c3/print/"
 },
@@ -305488,6 +306083,7 @@
 "bills": [],
 "client": "RIPPLE",
 "client_id": 203217,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-08-10T12:09:13-04:00",
 "registrant": "RIPPLE",
@@ -306759,6 +307355,7 @@
 ],
 "client": "FRIENDS COMMITTEE ON NATIONAL LEGISLATION",
 "client_id": 121093,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-09-28T10:41:16-04:00",
 "registrant": "FRIENDS COMMITTEE ON NATIONAL LEGISLATION",
@@ -307236,6 +307833,7 @@
 ],
 "client": "HEALTHCARE LEADERSHIP COUNCIL",
 "client_id": 123360,
+"method": "B",
 "period": "2026 Q1",
 "posted": "2026-07-29T09:07:00-04:00",
 "registrant": "HEALTHCARE LEADERSHIP COUNCIL",
@@ -309502,6 +310100,7 @@
 ],
 "client": "THE COOK GROUP INC.",
 "client_id": 173616,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-17T16:31:51-04:00",
 "registrant": "THE COOK GROUP INC.",
@@ -312096,7 +312695,9 @@
 "ai": [],
 "amount": 90000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-2087",
+"us-119-s-1033"
 ],
 "client": "CAESARS ENTERPRISE SERVICES LLC",
 "client_id": 106631,
@@ -314062,6 +314663,7 @@
 ],
 "client": "FRIENDS COMMITTEE ON NATIONAL LEGISLATION",
 "client_id": 121093,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-06-15T17:19:20-04:00",
 "registrant": "FRIENDS COMMITTEE ON NATIONAL LEGISLATION",
@@ -315613,7 +316215,9 @@
 "ai": [],
 "amount": 20000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "HEALTHCARE BUSINESS & MANAGEMENT ASSOC (FKA HEALTHCARE BILLING & MGMT)",
 "client_id": 111176,
@@ -315623,6 +316227,10 @@
 "registrant_id": 8101,
 "self": false,
 "type": "Q2",
+"unsure": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
 "url": "https://lda.gov/filings/public/filing/ac39d4cf-4bf6-489d-adeb-31a0b29bc0a7/print/"
 },
 "ac3a5ff8-7bdf-4885-ba12-46417f950954": {
@@ -316112,6 +316720,7 @@
 ],
 "client": "DEXCOM, INC.",
 "client_id": 202052,
+"method": "A",
 "period": "2026 Q3",
 "posted": "2026-10-20T11:00:53-04:00",
 "registrant": "DEXCOM, INC.",
@@ -317449,6 +318058,7 @@
 ],
 "client": "GPA MIDSTREAM ASSOCIATION",
 "client_id": 188630,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-21T16:19:00-04:00",
 "registrant": "GPA MIDSTREAM ASSOCIATION",
@@ -319711,7 +320321,7 @@
 "posted": "2026-03-31T15:16:30-04:00",
 "registrant": "ROCKET LP FKA RKT HOLDINGS",
 "registrant_id": 401108828,
-"self": false,
+"self": true,
 "type": "3A",
 "url": "https://lda.gov/filings/public/filing/ae4be1ac-7bc9-4399-aaaf-3bbb4a8bf182/print/"
 },
@@ -323345,6 +323955,7 @@
 "bills": [],
 "client": "SECURITY INDUSTRY ASSOCIATION",
 "client_id": 170236,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-20T13:36:56-04:00",
 "registrant": "SECURITY INDUSTRY ASSOCIATION",
@@ -323864,6 +324475,24 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/b07b6143-aa6a-423c-ae58-d925f1add9ac/print/"
+},
+"b07de24b-a3ab-4b09-a1e9-98f74eaefeca": {
+"ai": [],
+"amount": 10000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "ASSOCIATION OF CANCER CARE CENTERS (FKA ASSOCIATION OF COMMUNITY CANCER CENTERS)",
+"client_id": 165520,
+"method": "A",
+"period": "2025 Q4",
+"posted": "2026-01-18T22:14:32-05:00",
+"registrant": "ASSOCIATION OF CANCER CARE CENTERS (FKA ASSOCIATION OF COMMUNITY CANCER CENTERS)",
+"registrant_id": 71952,
+"self": true,
+"type": "Q4",
+"url": "https://lda.gov/filings/public/filing/b07de24b-a3ab-4b09-a1e9-98f74eaefeca/print/"
 },
 "b080e9e4-84ec-4fdf-8c14-4d68a895859a": {
 "ai": [],
@@ -326010,6 +326639,7 @@
 "us-119-hr-6291",
 "us-119-hr-6292",
 "us-119-hr-6333",
+"us-119-hr-6372",
 "us-119-hr-6484",
 "us-119-hr-6489",
 "us-119-hr-650",
@@ -327241,6 +327871,23 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/b26462a4-1763-4ccc-a9cb-13dd0098f981/print/"
 },
+"b2650563-8f83-4235-9fbf-7440064b7313": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF GASTROENTEROLOGY",
+"client_id": 102234,
+"period": "2026 Q1",
+"posted": "2026-04-20T16:12:53-04:00",
+"registrant": "ALSTON & BIRD LLP",
+"registrant_id": 1182,
+"self": false,
+"type": "Q1",
+"url": "https://lda.gov/filings/public/filing/b2650563-8f83-4235-9fbf-7440064b7313/print/"
+},
 "b268f8f6-6dc0-4e84-8741-38e119e329ba": {
 "ai": [],
 "amount": 280000.0,
@@ -327373,6 +328020,7 @@
 "bills": [],
 "client": "AUTODESK INC",
 "client_id": 156933,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-04-20T14:37:11-04:00",
 "registrant": "AUTODESK, INC",
@@ -328241,6 +328889,7 @@
 "bills": [],
 "client": "AUTODESK INC",
 "client_id": 156933,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-21T15:37:12-04:00",
 "registrant": "AUTODESK, INC",
@@ -335755,6 +336404,23 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/b7474548-59af-410f-a828-fd5d8f5c4387/print/"
 },
+"b748f3ff-7874-41ec-bdde-a88430c6ce63": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF GASTROENTEROLOGY",
+"client_id": 102234,
+"period": "2026 Q3",
+"posted": "2026-10-20T07:57:51-04:00",
+"registrant": "ALSTON & BIRD LLP",
+"registrant_id": 1182,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/b748f3ff-7874-41ec-bdde-a88430c6ce63/print/"
+},
 "b749a74c-401b-4ab8-8197-9292f5a17c83": {
 "ai": [],
 "amount": 20000.0,
@@ -337185,6 +337851,7 @@
 "bills": [],
 "client": "EQUINIX, INC.",
 "client_id": 201583,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-13T12:55:54-04:00",
 "registrant": "EQUINIX, INC.",
@@ -337461,6 +338128,7 @@
 "bills": [],
 "client": "SECURITY INDUSTRY ASSOCIATION",
 "client_id": 170236,
+"method": "A",
 "period": "2025 Q1",
 "posted": "2025-04-21T15:59:19-04:00",
 "registrant": "SECURITY INDUSTRY ASSOCIATION",
@@ -338769,6 +339437,24 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/b924d4b0-87b6-4a21-8ecf-8a6ed21b3dff/print/"
+},
+"b9299deb-92fb-4d9b-9fd1-65ef40883889": {
+"ai": [],
+"amount": 180000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF SURGEONS",
+"client_id": 153643,
+"method": "A",
+"period": "2025 Q3",
+"posted": "2025-10-16T14:42:28-04:00",
+"registrant": "AMERICAN COLLEGE OF SURGEONS",
+"registrant_id": 45312,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/b9299deb-92fb-4d9b-9fd1-65ef40883889/print/"
 },
 "b92dffdf-58c5-4b75-b0e2-111aeb836f37": {
 "ai": [
@@ -340427,7 +341113,7 @@
 "posted": "2025-04-18T15:28:30-04:00",
 "registrant": "WORLDPAY",
 "registrant_id": 401108414,
-"self": false,
+"self": true,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/ba56f82e-01ac-4a3a-9c71-b0626062f070/print/"
 },
@@ -343520,7 +344206,9 @@
 "ai": [],
 "amount": 20000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "HEALTHCARE BUSINESS & MANAGEMENT ASSOC (FKA HEALTHCARE BILLING & MGMT)",
 "client_id": 111176,
@@ -343530,6 +344218,10 @@
 "registrant_id": 8101,
 "self": false,
 "type": "Q3",
+"unsure": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
 "url": "https://lda.gov/filings/public/filing/bc2ee97e-8aa5-4fa1-93d9-22c166d0bca3/print/"
 },
 "bc345e2f-9277-4ec8-94f6-439fea96fd83": {
@@ -346531,6 +347223,7 @@
 "bills": [],
 "client": "CASA, INC.",
 "client_id": 61219,
+"method": "A",
 "period": "2025 Q4",
 "posted": "2026-01-20T09:57:05-05:00",
 "registrant": "CASA, INC.",
@@ -346632,6 +347325,27 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/be022026-cad6-430f-ab5c-e41bbd2625da/print/"
+},
+"be02c176-e345-432d-a6de-bd68a72858e5": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "JOINT COUNCIL OF ALLERGY ASTHMA & IMMUNOLOGY D/B/A ADVOCACY COUNCIL OF ACAAI",
+"client_id": 111105,
+"period": "2025 Q3",
+"posted": "2025-10-20T10:29:19-04:00",
+"registrant": "CAPITOL ASSOCIATES, INC.",
+"registrant_id": 8101,
+"self": false,
+"type": "Q3",
+"unsure": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"url": "https://lda.gov/filings/public/filing/be02c176-e345-432d-a6de-bd68a72858e5/print/"
 },
 "be051d17-ddd3-4031-8c97-6dcc4f8007f5": {
 "ai": [],
@@ -352638,6 +353352,7 @@
 "bills": [],
 "client": "AUTODESK INC",
 "client_id": 156933,
+"method": "A",
 "period": "2026 Q2",
 "posted": "2026-07-20T17:38:58-04:00",
 "registrant": "AUTODESK, INC",
@@ -356406,7 +357121,7 @@
 "posted": "2025-10-02T07:14:18-04:00",
 "registrant": "LOPER CONSULTING LLC",
 "registrant_id": 400545627,
-"self": true,
+"self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/c3d266a3-3045-4390-9fd8-d12c172ea1d5/print/"
 },
@@ -357766,6 +358481,22 @@
 "self": false,
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/c4ae77cb-6992-4c88-bf70-4888402d0d17/print/"
+},
+"c4b03767-38e2-4a92-ae92-2d078c186290": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4744"
+],
+"client": "ROCKET LP",
+"client_id": 60872,
+"period": "2026 Q3",
+"posted": "2026-10-20T11:28:41-04:00",
+"registrant": "MEHLMAN CONSULTING, INC.",
+"registrant_id": 284950,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/c4b03767-38e2-4a92-ae92-2d078c186290/print/"
 },
 "c4b7229b-631a-4106-87a9-4855b204cc7b": {
 "ai": [],
@@ -359914,6 +360645,7 @@
 ],
 "client": "HEALTHCARE LEADERSHIP COUNCIL",
 "client_id": 123360,
+"method": "B",
 "period": "2026 Q2",
 "posted": "2026-07-29T09:02:49-04:00",
 "registrant": "HEALTHCARE LEADERSHIP COUNCIL",
@@ -363460,6 +364192,22 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/c7bfbcf6-0691-42ee-b06c-3f532da6f125/print/"
+},
+"c7c44e60-5896-46bb-b692-8c392d369f71": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4744"
+],
+"client": "ROCKET LP",
+"client_id": 60872,
+"period": "2026 Q2",
+"posted": "2026-07-20T15:19:53-04:00",
+"registrant": "MEHLMAN CONSULTING, INC.",
+"registrant_id": 284950,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/c7c44e60-5896-46bb-b692-8c392d369f71/print/"
 },
 "c7c7879d-20fa-4dbd-b39e-c62c23a2474b": {
 "ai": [],
@@ -367689,6 +368437,24 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/ca24423b-7334-4225-bb91-f881bd9afdfc/print/"
 },
+"ca2b9a23-ed4d-47c4-b636-642ced66b02b": {
+"ai": [],
+"amount": 200000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION",
+"client_id": 153258,
+"method": "A",
+"period": "2026 Q2",
+"posted": "2026-07-20T14:23:48-04:00",
+"registrant": "AMERICAN MEDICAL REHABILITATION PROVIDERS ASSOCIATION",
+"registrant_id": 44561,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/ca2b9a23-ed4d-47c4-b636-642ced66b02b/print/"
+},
 "ca32e40a-66e9-498d-89d3-d63d626b83ce": {
 "ai": [],
 "amount": 70000.0,
@@ -367714,6 +368480,7 @@
 "bills": [],
 "client": "EQUINIX, INC.",
 "client_id": 201583,
+"method": "A",
 "period": "2026 Q2",
 "posted": "2026-07-15T22:58:45-04:00",
 "registrant": "EQUINIX, INC.",
@@ -369210,6 +369977,7 @@
 "bills": [],
 "client": "RETAIL INDUSTRY LEADERS ASSOCIATION",
 "client_id": 126459,
+"method": "A",
 "period": "2025 Q1",
 "posted": "2025-04-16T13:28:58-04:00",
 "registrant": "RETAIL INDUSTRY LEADERS ASSOCIATION",
@@ -369284,7 +370052,7 @@
 "posted": "2026-10-20T23:53:30-04:00",
 "registrant": "ZEBRA TECHNOLOGIES CORPORATION",
 "registrant_id": 401110866,
-"self": false,
+"self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/cb0568ac-2e79-4afa-b5f5-dec0673e3f42/print/"
 },
@@ -372141,6 +372909,24 @@
 "self": false,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/cc86437f-f5bc-4428-ac05-f405e059355b/print/"
+},
+"cc86644f-7a1d-40f9-95ab-e32f7b7b1322": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+"client_id": 174581,
+"method": "A",
+"period": "2026 Q3",
+"posted": "2026-10-15T11:53:57-04:00",
+"registrant": "AMERICAN COLLEGE OF SURGEONS PROFESSIONAL ASSOCIATION",
+"registrant_id": 91251,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/cc86644f-7a1d-40f9-95ab-e32f7b7b1322/print/"
 },
 "cc88a5be-b57e-4edf-b481-367d090d792e": {
 "ai": [
@@ -379992,10 +380778,13 @@
 "amount": 50000.0,
 "bills": [
 "us-119-hr-1",
-"us-119-hr-3178"
+"us-119-hr-3178",
+"us-119-hr-3514",
+"us-119-s-1816"
 ],
 "client": "VANDERBILT UNIVERSITY MEDICAL CENTER",
 "client_id": 200737,
+"method": "A",
 "period": "2026 Q3",
 "posted": "2026-10-20T18:00:41-04:00",
 "registrant": "VANDERBILT UNIVERSITY MEDICAL CENTER",
@@ -380948,6 +381737,27 @@
 "self": false,
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/d0bb9470-3670-45ee-a493-0aa9e2d691fb/print/"
+},
+"d0bbd97d-c616-46b2-a4c9-537bca236de8": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "JOINT COUNCIL OF ALLERGY ASTHMA & IMMUNOLOGY D/B/A ADVOCACY COUNCIL OF ACAAI",
+"client_id": 111105,
+"period": "2026 Q3",
+"posted": "2026-10-16T15:58:02-04:00",
+"registrant": "CAPITOL ASSOCIATES, INC.",
+"registrant_id": 8101,
+"self": false,
+"type": "Q3",
+"unsure": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"url": "https://lda.gov/filings/public/filing/d0bbd97d-c616-46b2-a4c9-537bca236de8/print/"
 },
 "d0bc5eb1-7ab0-4e85-9352-b3b84e721022": {
 "ai": [],
@@ -394674,6 +395484,7 @@
 "bills": [],
 "client": "PROTECTIVE LIFE CORPORATION",
 "client_id": 203574,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-04-20T16:24:55-04:00",
 "registrant": "PROTECTIVE LIFE CORPORATION",
@@ -397105,6 +397916,7 @@
 "bills": [],
 "client": "JOHNSON & JOHNSON SERVICES INC",
 "client_id": 126906,
+"method": "A",
 "period": "2025 Q1",
 "posted": "2025-04-21T13:20:20-04:00",
 "registrant": "JOHNSON & JOHNSON SERVICES, INC.",
@@ -397289,9 +398101,22 @@
 ],
 "amount": 170000.0,
 "bills": [
+"us-119-hr-1013",
+"us-119-hr-1469",
+"us-119-hr-1996",
+"us-119-hr-2082",
+"us-119-hr-2089",
+"us-119-hr-2441",
+"us-119-hr-2696",
+"us-119-hr-2978",
+"us-119-hr-2988",
+"us-119-hr-3469",
 "us-119-s-1526",
+"us-119-s-1707",
 "us-119-s-1773",
-"us-119-s-1839"
+"us-119-s-1831",
+"us-119-s-1839",
+"us-119-s-424"
 ],
 "client": "INSURED RETIREMENT INSTITUTE",
 "client_id": 176111,
@@ -398516,6 +399341,7 @@
 ],
 "client": "DEXCOM, INC.",
 "client_id": 202052,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-04-20T18:22:04-04:00",
 "registrant": "DEXCOM, INC.",
@@ -411604,6 +412430,7 @@
 ],
 "client": "ATHENAHEALTH, INC.",
 "client_id": 195635,
+"method": "C",
 "period": "2025 Q4",
 "posted": "2026-01-20T11:16:12-05:00",
 "registrant": "ATHENAHEALTH, INC.",
@@ -413199,6 +414026,23 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/e153885c-da6d-470c-b05c-71661c7b54f6/print/"
+},
+"e15610e0-655e-4a33-95e7-3ed0c01f0587": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF GASTROENTEROLOGY",
+"client_id": 102234,
+"period": "2026 Q2",
+"posted": "2026-07-20T17:16:38-04:00",
+"registrant": "ALSTON & BIRD LLP",
+"registrant_id": 1182,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/e15610e0-655e-4a33-95e7-3ed0c01f0587/print/"
 },
 "e163680d-9a06-46ce-85a6-9667ac88edba": {
 "ai": [],
@@ -419828,6 +420672,7 @@
 ],
 "client": "DEXCOM, INC.",
 "client_id": 202052,
+"method": "A",
 "period": "2025 Q1",
 "posted": "2025-04-21T14:44:08-04:00",
 "registrant": "DEXCOM, INC.",
@@ -427155,7 +428000,7 @@
 "posted": "2025-07-17T11:11:46-04:00",
 "registrant": "WORLDPAY",
 "registrant_id": 401108414,
-"self": false,
+"self": true,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/e8f9e1f4-8803-493c-b0cb-b6ec4dd373a7/print/"
 },
@@ -427788,10 +428633,12 @@
 ],
 "amount": 1830000.0,
 "bills": [
-"us-119-hr-3149"
+"us-119-hr-3149",
+"us-119-s-1586"
 ],
 "client": "EBAY INC.",
 "client_id": 158904,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-20T21:06:27-04:00",
 "registrant": "EBAY INC.",
@@ -430667,6 +431514,7 @@
 ],
 "client": "SIERRA CLUB",
 "client_id": 143854,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-18T08:30:09-04:00",
 "registrant": "SIERRA CLUB",
@@ -432510,7 +433358,7 @@
 "posted": "2026-01-20T23:06:08-05:00",
 "registrant": "APPLIED INTUITION",
 "registrant_id": 401104863,
-"self": false,
+"self": true,
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/eb7e8a19-4827-4483-8fcf-518750680214/print/"
 },
@@ -434284,7 +435132,7 @@
 "posted": "2025-10-22T11:49:30-04:00",
 "registrant": "ROCKET LP FKA RKT HOLDINGS",
 "registrant_id": 401108828,
-"self": false,
+"self": true,
 "type": "3A",
 "url": "https://lda.gov/filings/public/filing/ec7adffb-415f-4f92-bd18-c16c24db14d5/print/"
 },
@@ -436130,7 +436978,7 @@
 "posted": "2025-10-20T18:40:56-04:00",
 "registrant": "APPLIED INTUITION",
 "registrant_id": 401104863,
-"self": false,
+"self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/ed51b00e-d81f-44f7-9c80-249fc4cfd6ab/print/"
 },
@@ -436984,6 +437832,7 @@
 ],
 "client": "AMERICAN ASSOCIATION OF CHILD & ADOLESCENT PSYCHIATRY",
 "client_id": 198378,
+"method": "C",
 "period": "2026 Q3",
 "posted": "2026-10-20T14:57:49-04:00",
 "registrant": "AMERICAN ASSOCIATION OF CHILD & ADOLESCENT PSYCHIATRY",
@@ -437018,6 +437867,7 @@
 "bills": [],
 "client": "EQUINIX, INC.",
 "client_id": 201583,
+"method": "A",
 "period": "2026 Q3",
 "posted": "2026-10-15T14:30:02-04:00",
 "registrant": "EQUINIX, INC.",
@@ -438877,7 +439727,9 @@
 "ai": [],
 "amount": 90000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-hr-2087",
+"us-119-s-1033"
 ],
 "client": "CAESARS ENTERPRISE SERVICES LLC",
 "client_id": 106631,
@@ -441056,6 +441908,7 @@
 "bills": [],
 "client": "RETAIL INDUSTRY LEADERS ASSOCIATION",
 "client_id": 126459,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-04-20T15:06:37-04:00",
 "registrant": "RETAIL INDUSTRY LEADERS ASSOCIATION",
@@ -443390,6 +444243,7 @@
 ],
 "client": "DEXCOM, INC.",
 "client_id": 202052,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-20T15:13:16-04:00",
 "registrant": "DEXCOM, INC.",
@@ -446213,6 +447067,7 @@
 "bills": [],
 "client": "RETAIL INDUSTRY LEADERS ASSOCIATION",
 "client_id": 126459,
+"method": "A",
 "period": "2025 Q4",
 "posted": "2026-01-16T14:41:07-05:00",
 "registrant": "RETAIL INDUSTRY LEADERS ASSOCIATION",
@@ -446256,7 +447111,10 @@
 "semiconductor research priorities; NSTC implementation; American Artificial Intelligence Exports Program; NIST cybersecurity framework for semiconductor manufacturing; Bureau of Industry and Security"
 ],
 "amount": 450000.0,
-"bills": [],
+"bills": [
+"us-119-hr-3447",
+"us-119-s-1705"
+],
 "client": "SEMI",
 "client_id": 143059,
 "method": "A",
@@ -446601,7 +447459,7 @@
 "posted": "2025-07-21T14:05:47-04:00",
 "registrant": "ROCKET LP FKA RKT HOLDINGS",
 "registrant_id": 401108828,
-"self": false,
+"self": true,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/f33005f8-b969-465a-a6f3-9126b753c9c1/print/"
 },
@@ -454478,6 +455336,7 @@
 "bills": [],
 "client": "AMPERE COMPUTING EMPLOYER LLC",
 "client_id": 51887,
+"method": "A",
 "period": "2025 Q1",
 "posted": "2025-04-23T09:59:10-04:00",
 "registrant": "AMPERE COMPUTING EMPLOYER LLC",
@@ -455267,6 +456126,7 @@
 ],
 "client": "BOYS & GIRLS CLUBS OF AMERICA",
 "client_id": 183301,
+"method": "A",
 "period": "2025 Q3",
 "posted": "2025-10-17T11:42:17-04:00",
 "registrant": "BOYS & GIRLS CLUBS OF AMERICA",
@@ -456344,7 +457204,9 @@
 "amount": 90000.0,
 "bills": [
 "us-119-hr-1",
+"us-119-hr-2087",
 "us-119-hr-3838",
+"us-119-s-1033",
 "us-119-s-2296"
 ],
 "client": "CAESARS ENTERPRISE SERVICES LLC",
@@ -457225,6 +458087,7 @@
 "bills": [],
 "client": "BITDEER TECHNOLOGIES GROUP",
 "client_id": 67363,
+"method": "A",
 "period": "2026 Q1",
 "posted": "2026-04-20T13:25:52-04:00",
 "registrant": "BITDEER TECHNOLOGIES GROUP",
@@ -460735,6 +461598,7 @@
 ],
 "client": "BLOOM ENERGY",
 "client_id": 200895,
+"method": "A",
 "period": "2025 Q2",
 "posted": "2025-07-17T14:24:28-04:00",
 "registrant": "BLOOM ENERGY",
@@ -461719,6 +462583,24 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/fba95a25-4d74-4781-993c-aa383a656c0c/print/"
 },
+"fbb05c59-13aa-43de-b342-b1d906f9be2b": {
+"ai": [],
+"amount": 200000.0,
+"bills": [
+"us-119-hr-3514",
+"us-119-s-1816"
+],
+"client": "AMERICAN COLLEGE OF SURGEONS",
+"client_id": 153643,
+"method": "A",
+"period": "2025 Q4",
+"posted": "2026-01-20T11:46:09-05:00",
+"registrant": "AMERICAN COLLEGE OF SURGEONS",
+"registrant_id": 45312,
+"self": true,
+"type": "Q4",
+"url": "https://lda.gov/filings/public/filing/fbb05c59-13aa-43de-b342-b1d906f9be2b/print/"
+},
 "fbb90aa8-bf36-4d16-8a2e-169ad90b5f8b": {
 "ai": [],
 "amount": 20000.0,
@@ -461807,12 +462689,15 @@
 "amount": 50000.0,
 "bills": [
 "us-119-hr-1",
+"us-119-hr-3514",
 "us-119-hr-5813",
+"us-119-s-1816",
 "us-119-s-297",
 "us-119-s-752"
 ],
 "client": "VANDERBILT UNIVERSITY MEDICAL CENTER",
 "client_id": 200737,
+"method": "A",
 "period": "2025 Q4",
 "posted": "2026-01-20T18:24:37-05:00",
 "registrant": "VANDERBILT UNIVERSITY MEDICAL CENTER",
@@ -466078,7 +466963,7 @@
 "posted": "2026-07-17T18:14:10-04:00",
 "registrant": "APPLIED INTUITION",
 "registrant_id": 401104863,
-"self": false,
+"self": true,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/fe23c685-70d5-44b7-aecc-abdad9b031f2/print/"
 },

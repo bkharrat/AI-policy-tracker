@@ -288,7 +288,7 @@ def test_a_report_is_not_attached_to_a_bill_introduced_after_its_quarter():
     assert out["a"]["bills"] == ["us-119-hr-1"] and out["b"]["bills"] == ["us-119-hr-10515"] and out["c"]["bills"] == ["us-119-s-2296"]
 
 
-# --- Titles beside bill numbers. Every text below is copied from a filing on lda.gov.
+# --- Titles beside bill numbers. Every text below is copied from a filing on lda.gov, unless a comment says otherwise.
 
 def _titles(**names):
     """Titles as load_titles() builds them; keys are written hr_3434 or s_1213, values are the title or (title, tier)."""
@@ -442,6 +442,11 @@ def test_other_names_of_a_bill_stand_beside_its_number():
     ("Affordable Connectivity Program Extension Act of 2024 (H.R.6929/H.Res. 1119/S. 3565)", []),
     ("Links to Expand Tailored and Effective (COMPLETE) Care Act (S. 1378/ H.R. 5819)", ["hr-5819"]),
     ('"HR 1 Lower Energy Costs Act (Scalise)', []),
+    # made up for the rule: no filing has these yet
+    ("H.R. 6875, H.R. 2474 (118th Congress)", []),
+    ("S. 2750 and the Kids Online Safety Act", ["s-2750"]),
+    ("S. 2750 SANDBOX Act, amending the Export Control Reform Act of 2018", ["s-2750"]),
+    ("HR 6875AI OVERWATCH Act", ["hr-6875"]),
 ])
 def test_which_title_and_year_go_with_a_number(text, want):
     titles = _titles(hr_1=("To provide for reconciliation pursuant to title II of H. Con. Res. 14.", 2), s_3565=("SUCCESS for BEAD Act", 2),

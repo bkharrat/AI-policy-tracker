@@ -10,12 +10,8 @@ on:
       max_pages:
         description: "API pages this run (about 1.5 s each). The first full backfill needs about 8,000."
         default: "1200"
-      full:
-        description: "Read every 2025-2026 report again (about 4 hours), e.g. to rebuild total spending"
-        type: boolean
-        default: false
       reread:
-        description: "Read every report again with the current rules, keeping published data in place meanwhile"
+        description: "Read every report again with the current rules, keeping published data in place meanwhile. Set max_pages to 8500 (about 4 hours)."
         type: boolean
         default: false
 permissions:
@@ -37,7 +33,7 @@ jobs:
       - name: Tests must pass before any data changes
         run: python -m pytest -q tests/test_lobbying.py
       - name: Lobbying filings (lda.gov)
-        run: python -m tracker.lobbying --no-attach --max-pages "${{ inputs.max_pages || '1200' }}" ${{ inputs.full && '--full' || '' }} ${{ inputs.reread && '--reread' || '' }}
+        run: python -m tracker.lobbying --no-attach --max-pages "${{ inputs.max_pages || '1200' }}" ${{ inputs.reread && '--reread' || '' }}
       - name: Who lobbies on AI (organizations across federal and state records)
         run: python -m tracker.orgs
       - name: Commit lobbying data
