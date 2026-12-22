@@ -134,6 +134,8 @@ export type Org = {
 };
 type OrgFile = {
   generated: string; slugs: Record<string, string>;
+  /** Names that lead to another page in one state's records than they do overall ("Office of the Governor"). */
+  state_slugs?: Record<string, Record<string, string>>;
   federal: { retrieved_at?: string; complete?: boolean; totals_complete?: boolean; disclaimer?: string; spend_note?: string };
   states: Record<string, { source: string; source_url: string; retrieved_at: string; kinds: string[]; note?: string }>;
   orgs: Org[];
@@ -144,8 +146,10 @@ export function orgData(): OrgFile {
   return _orgs;
 }
 export const orgs = () => orgData().orgs;
+/** The organization page's slug for a name as a source spelled it, in that source's state when given. */
+export const orgSlug = (name: string, state?: string) => (state && orgData().state_slugs?.[state]?.[name]) || orgData().slugs[name] || null;
 /** The organization page for a name as a source spelled it, if there is one. */
-export const orgHref = (name: string) => (orgData().slugs[name] ? url(`/lobbying/${orgData().slugs[name]}`) : null);
+export const orgHref = (name: string, state?: string) => (orgSlug(name, state) ? url(`/lobbying/${orgSlug(name, state)}`) : null);
 export const fmtMoney = (n: number | null | undefined) => {
   if (n == null) return "–";
   if (n >= 1e9) return `$${(n / 1e9).toFixed(1)}B`;
@@ -344,13 +348,16 @@ export function apDate(d: string | null | undefined, year = true): string {
 }
 
 /** Organization names as filed are sometimes all capitals: "PHARMACEUTICAL RESEARCH ... (PhRMA)" reads as "Pharmaceutical Research ... (PhRMA)". */
-export function orgName(name: string): string {
+export function orgName(name: string, oneWord = false): string {
   const core = name.replace(/\(.*?\)/g, "");
-  if (core !== core.toUpperCase() || !/[A-Z]{3}/.test(core)) return name;
+  // Mixed case is kept as filed, and so is a single all-capital word, which is nearly always initials (CMS, ACLU-IL);
+  // `oneWord` sets one word in title case too (lobbying firm names such as "PRASAM").
+  if (core !== core.toUpperCase() || !/[A-Z]{3}/.test(core) || (!oneWord && !/\s/.test(core.trim()))) return name;
   const small = new Set(["and", "of", "for", "the", "in", "on", "to", "a", "an"]);
   return name.replace(/\(.*?\)|[^\s()]+/g, (w, i) => {
     if (w.startsWith("(")) return w;
-    if (/^(AI|USA|US|IBM|AARP|AFL-CIO|PAC|LLC|NAACP|SEIU|ACLU|AT&T|PhRMA|II|III|IV)$/i.test(w) && w === w.toUpperCase()) return w;
+    if (/^(AI|USA|US|IBM|AARP|AFL-CIO|PAC|LLC|NAACP|SEIU|ACLU|AT&T|PhRMA|II|III|IV|ADP|NAMI|NAMIC|CT|BC|NPD|RXN)[,.]?$/i.test(w) && w === w.toUpperCase()) return w;
+    if (/\d/.test(w)) return w;  // "32BJ", "3M"
     const l = w.toLowerCase();
     return i > 0 && small.has(l) ? l : l.charAt(0).toUpperCase() + l.slice(1);
   });

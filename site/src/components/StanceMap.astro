@@ -1,0 +1,39 @@
+---
+// "Who stands where": the chosen name in the middle, the same side on the left, the other side on the right.
+// Server-rendered from the same functions the browser uses to redraw it (src/lib/stance-core.ts), so it reads
+// without JavaScript: every name is a plain link. src/scripts/stance-client.ts adds the hover card, the filters,
+// the phone's bottom sheet, and lays the map out again at the width it really gets.
+// Filters are kept in the address (?state=CA&topic=employment); each change also fires a `stance-filter` event on
+// document with detail {state, topic} ("all" when unset), and the section carries data-state and data-topic.
+import { buildModel, renderMap, renderLegend, renderColumns, filterChoices, ties, NO_FILTER, type Payload } from "../lib/stance-core";
+import { FILTER_NAMES } from "../lib/stance";
+import "../styles/stance.css";
+interface Props { payload: Payload; heading?: string }
+const { payload, heading = "Who stands where" } = Astro.props;
+const model = buildModel(payload, NO_FILTER);
+// Filters only where there is something to narrow: an organization that shares state bills with others.
+const all = payload.kind === "org" ? ties(payload, NO_FILTER) : null;
+const choices = all && all.same.length + all.other.length + all.split.length ? filterChoices(payload, NO_FILTER, FILTER_NAMES) : null;
+const json = JSON.stringify(payload).replace(/</g, "\\u003c");
+const hasMap = model.nodes.length > 0;
+---
+<section class="stance" data-stance data-state="all" data-topic="all" aria-label={heading}>
+  <script type="application/json" data-stance-payload set:html={json}></script>
+  {choices && <script type="application/json" data-stance-names set:html={JSON.stringify(FILTER_NAMES).replace(/</g, "\\u003c")}></script>}
+  {choices && (
+    <div class="sm-filters">
+      <label hidden data-needs-js>Where <select data-filter="state" autocomplete="off">{choices.states.map((o) => <option value={o.v}>{`${o.t} (${o.n})`}</option>)}</select></label>
+      <label hidden data-needs-js>Topic <select data-filter="topic" autocomplete="off">{choices.topics.map((o) => <option value={o.v}>{`${o.t} (${o.n})`}</option>)}</select></label>
+      <span class="sm-shown" data-shown>{model.shown}</span>
+    </div>
+  )}
+  {!choices && model.shown && hasMap && <p class="sm-shown solo" data-shown>{model.shown}</p>}
+  <p class="sm-empty" data-empty hidden={!model.empty}>{model.empty}</p>
+  <div class="sm-legend" data-legend hidden={!hasMap} set:html={renderLegend(model)}></div>
+  <div class="sm-map" data-map role="group" aria-label={model.label} hidden={!hasMap} set:html={renderMap(payload, model)}></div>
+  <div class="sm-mobile" data-mobile hidden={!hasMap} set:html={renderColumns(payload, NO_FILTER)}></div>
+  <p class="sm-live" data-live aria-live="polite"></p>
+</section>
+<script>
+  import "../scripts/stance-client";
+</script>

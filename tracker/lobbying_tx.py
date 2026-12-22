@@ -106,7 +106,12 @@ class Ftp:
         buf = io.BytesIO()
         self.f.retrbinary(f"RETR {path}", buf.write)
         time.sleep(0.5)
-        return buf.getvalue().decode("latin-1")
+        raw = buf.getvalue()
+        # Most witness lists are Latin-1, but some are UTF-8 ("Officers’"); read those as UTF-8.
+        try:
+            return raw.decode("utf-8")
+        except UnicodeDecodeError:
+            return raw.decode("latin-1")
 
 
 def build(bills_dir: Path, ftp) -> dict[str, list[dict]]:

@@ -1,6 +1,8 @@
 ---
 import Layout from "../../components/Layout.astro";
-import { newsForBill, bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, type Bill, safeUrl } from "../../lib/data";
+import StanceMap from "../../components/StanceMap.astro";
+import { billPayload, sameFight, billSides, orgBySlug } from "../../lib/stance";
+import { newsForBill, bills, url, fmtNum, TOPICS, lobbying, statePositions, orgHref, orgSlug, isResolution, stageLabel, summaries, plainName, fmtId, apDate, updatedOn, orgName, billRef, statusWords, type Bill, safeUrl } from "../../lib/data";
 export function getStaticPaths() {
   return bills().map((bill) => ({ params: { id: bill.id }, props: { bill } }));
 }
@@ -42,11 +44,30 @@ const lobOrgs = new Set(lob.map((l) => l.client.toUpperCase())).size;
 const lobTotal = bill.signals.lobbying_filings ?? lob.length;
 const lobData = isFed ? lobbying() : null;
 const posData = !isFed ? statePositions(bill.jurisdiction.code) : null;
-const positions = posData?.by_bill[bill.id] ?? [];
+// One row per organization page, named as that page names it, with the position that page shows, so these
+// lists agree with the map above. A state record can list one organization under several spellings ("Internet
+// Works", "Internet.works"); entries that are not organizations (a ZIP code, a comment) have no page and are left out.
+const posRows = posData?.by_bill[bill.id] ?? [];
+const positions = (() => {
+  const out = new Map<string, { slug: string; name: string; position: string }>();
+  for (const r of posRows) {
+    const slug = orgSlug(r.organization, bill.jurisdiction.code), o = slug ? orgBySlug(slug) : null;
+    if (!slug || !o || out.has(slug)) continue;
+    const position = o.states[bill.jurisdiction.code]?.bills.find((b) => b.id === bill.id)?.position;
+    if (position) out.set(slug, { slug, name: orgName(o.name), position });
+  }
+  return [...out.values()].sort((a, b) => a.name.localeCompare(b.name));
+})();
 const POS_ORDER = ["support", "oppose", "amend", "neutral", "lobbied", "monitor"] as const;
 const POS_LABEL: Record<string, string> = { support: "in support", oppose: "opposed", amend: "sought changes", neutral: "neutral or other", lobbied: "lobbied on it", monitor: "monitored it" };
 const byPos = POS_ORDER.map((p) => ({ p, orgs: positions.filter((x) => x.position === p) })).filter((g) => g.orgs.length);
 const nFor = positions.filter((x) => x.position === "support").length, nAgainst = positions.filter((x) => x.position === "oppose").length;
+const mapPayload = !isFed ? billPayload(bill) : null;
+const sidesNow = mapPayload ? billSides(bill.id) : null;
+const mapFor = sidesNow?.pro.length ?? 0, mapAgainst = sidesNow?.con.length ?? 0;
+const orgsN = (n: number) => (n === 1 ? "1 organization" : `${fmtNum(n)} organizations`);
+const mapLine = mapPayload ? (mapFor && mapAgainst ? `${orgsN(mapFor)} registered for it and ${fmtNum(mapAgainst)} against.` : mapFor ? `${orgsN(mapFor)} registered for it and none against.` : `${orgsN(mapAgainst)} registered against it and none for it.`) : "";
+const fights = mapPayload ? sameFight(bill.id) : [];
 const votes = [...bill.votes].sort((a, b) => a.date.localeCompare(b.date));
 const chamber = (c: string) => (c === "upper" ? "Senate" : c === "lower" ? (isFed ? "House" : bill.jurisdiction.code === "CA" || bill.jurisdiction.code === "NY" ? "Assembly" : "House") : c);
 const updated = updatedOn();
@@ -115,6 +136,33 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
         </>
       )}
 
+      {mapPayload && (
+        <>
+          <h2>Who stands where on this bill</h2>
+          <p class="section-note">{mapLine} Registering on the same side is agreement on the record. It does not show that the organizations worked together.</p>
+          <StanceMap payload={mapPayload} heading="Who stands where on this bill" />
+          {fights.length > 0 && (
+            <div class="same-fight">
+              <h3>The same fight on other bills</h3>
+              <p class="section-note">Many of the same organizations registered on these bills as on this one.</p>
+              <div class="table-scroll">
+                <table class="table">
+                  <thead><tr><th scope="col">Bill</th><th scope="col" class="num">Same organizations</th><th scope="col">Registered for and against</th><th scope="col">Outcome</th></tr></thead>
+                  <tbody>{fights.map((f) => (
+                    <tr>
+                      <td><a href={url(`/bills/${f.bill.id}/`)}>{billRef(f.bill)}</a><br /><span class="quiet small">{plainName(f.bill)}</span></td>
+                      <td class="num tabular">{fmtNum(f.shared)}</td>
+                      <td><div class="sf-bar" role="img" aria-label={`${f.pro} for, ${f.con} against`}><span class="sf-n">{fmtNum(f.pro)}</span><span class="sf-track">{f.pro > 0 && <i class="enacted" style={`flex:${f.pro} 1 0`}></i>}{f.con > 0 && <i class="vetoed" style={`flex:${f.con} 1 0`}></i>}</span><span class="sf-n">{fmtNum(f.con)}</span></div></td>
+                      <td>{statusWords(f.bill)}</td>
+                    </tr>
+                  ))}</tbody>
+                </table>
+              </div>
+            </div>
+          )}
+        </>
+      )}
+
       {posData && (
         <>
           <h2>Who weighed in</h2>
@@ -129,10 +177,10 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
               {byPos.map((g) => (
                 <div class="positions">
                   <h3 class={`pos-${g.p}`}>{fmtNum(g.orgs.length)} {POS_LABEL[g.p]}</h3>
-                  <p>{g.orgs.map((x, i) => <>{i > 0 && ", "}{orgHref(x.organization) ? <a href={orgHref(x.organization)!}>{orgName(x.organization)}</a> : orgName(x.organization)}</>)}</p>
+                  <p>{g.orgs.map((x, i) => <>{i > 0 && ", "}<a href={url(`/lobbying/${x.slug}/`)}>{x.name}</a></>)}</p>
                 </div>
               ))}
-              <p class="note">Source: <a href={safeUrl(positions[0].source_url)}>{srcName}</a>, retrieved {apDate(posData.retrieved_at.slice(0, 10))}.</p>
+              <p class="note">Source: <a href={safeUrl(posRows[0].source_url)}>{srcName}</a>, retrieved {apDate(posData.retrieved_at.slice(0, 10))}.</p>
             </>
           ) : (
             <p class="quiet">No organization is on record about this bill in {posData.source ?? `${bill.jurisdiction.name}'s lobbying records`}.</p>
@@ -203,3 +251,13 @@ const srcName = (posData?.source ?? bill.jurisdiction.name + " lobbying records"
     </aside>
   </div>
 </Layout>
+
+<style>
+  .same-fight { margin-top: 28px; }
+  .same-fight h3 { font-size: 1.05rem; margin: 0 0 6px; }
+  .sf-bar { display: flex; align-items: center; gap: 8px; min-width: 150px; }
+  .sf-track { display: flex; flex: 1; height: 10px; gap: 2px; }
+  .sf-track i { display: block; min-width: 2px; }
+  .sf-n { font-size: 0.82rem; min-width: 1.6em; font-variant-numeric: tabular-nums; }
+  .sf-n:first-child { text-align: right; }
+</style>

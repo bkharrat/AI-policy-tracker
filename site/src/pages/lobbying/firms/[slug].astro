@@ -1,0 +1,156 @@
+---
+import Layout from "../../../components/Layout.astro";
+import StanceMap from "../../../components/StanceMap.astro";
+import { url, fmtMoney, plural, orgName, plainName, billRef, statusWords, safeUrl } from "../../../lib/data";
+import { firms, firmPayload, firmSplits, fedAiBills, sideCounts, type Firm } from "../../../lib/stance";
+
+export function getStaticPaths() {
+  return firms().map((firm) => ({ params: { slug: firm.slug }, props: { firm } }));
+}
+const { firm } = Astro.props as { firm: Firm };
+const clients = firm.clients;
+const withSides = clients.filter((o) => { const c = sideCounts(o); return c.sup + c.opp > 0; });
+const splits = firmSplits(firm);
+
+const num = (n: number) => (["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][n] ?? String(n));
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+let lede = `Named as the lobbying firm on federal AI reports for ${plural(clients.length, "client")} in 2025 and 2026.`;
+if (withSides.length) {
+  lede += ` ${cap(num(withSides.length))} of ${clients.length === 1 ? "that client" : "those clients"} also took sides on state AI bills`;
+  lede += splits.length ? `, and on ${splits.length === 1 ? "one bill" : `${num(splits.length)} bills`} they took opposite sides.` : ".";
+}
+
+// Federal AI bills (tier 1) named, counted by how many of this firm's clients named each.
+const fedCount = new Map<string, { bill: ReturnType<typeof fedAiBills>[number]; n: number }>();
+for (const o of clients) for (const b of fedAiBills(o)) {
+  const e = fedCount.get(b.id) ?? { bill: b, n: 0 };
+  e.n++; fedCount.set(b.id, e);
+}
+const fedBills = [...fedCount.values()].sort((a, b) => b.n - a.n || a.bill.id.localeCompare(b.bill.id));
+
+// Report excerpts naming this firm as the registrant.
+const same = (a: string, b: string) => a.toUpperCase() === b.toUpperCase();
+const acts = clients.flatMap((o) => (o.federal?.activities ?? []).filter((a) => same(a.registrant, firm.raw)).map((a) => ({ o, a })))
+  .sort((x, y) => y.a.period.localeCompare(x.a.period) || x.o.name.localeCompare(y.o.name));
+const LIMIT = 30;
+const shownActs = acts.slice(0, LIMIT);
+
+const VISIBLE = 12;
+const sideText = (o: (typeof clients)[number]) => {
+  const c = sideCounts(o);
+  const parts = [c.sup ? `${plural(c.sup, "state bill")} for` : null, c.opp ? `${c.opp} against` : null].filter(Boolean);
+  return c.sup && c.opp ? `${c.sup} state ${c.sup === 1 ? "bill" : "bills"} for, ${c.opp} against` : parts.join("");
+};
+const clientRow = (o: (typeof clients)[number]) => (
+  { o, spend: o.federal?.ai_spend ?? 0, side: sideText(o) }
+);
+const rows = clients.map(clientRow);
+---
+<Layout title={`${firm.name}: lobbying firm`} description={`${firm.name} is named as the lobbying firm on federal AI reports for ${plural(clients.length, "client")}. Who its clients are and which AI bills they named.`}>
+  <header class="page-head">
+    <p class="crumbs"><a href={url("/lobbying")}>‹ Lobbying</a> · <a href={url("/lobbying/firms/")}>All lobbying firms</a></p>
+    <p class="kicker">Federal lobbying firm</p>
+    <h1>{firm.name}</h1>
+    <p class="quiet small aka">Filed as {firm.raw}</p>
+    <p class="lede">{lede}</p>
+  </header>
+
+  <dl class="facts">
+    <div><dt>Clients with federal AI reports</dt><dd><span class="big tabular">{clients.length}</span></dd></div>
+    <div><dt>Clients that also registered sides on state bills</dt><dd><span class="big tabular">{withSides.length}</span></dd></div>
+    <div><dt>State bills its clients split on</dt><dd><span class="big tabular">{splits.length}</span></dd></div>
+  </dl>
+
+  <section class="section">
+    <h2>Its clients</h2>
+    <p class="quiet small">Every client named this firm on a federal AI lobbying report. Hiring the same firm does not mean two clients agree on a bill.</p>
+    <StanceMap payload={firmPayload(firm)} heading="Its clients" />
+  </section>
+
+  <section class="section">
+    <h2>Clients<span class="count">{clients.length}</span></h2>
+    <p class="quiet small">Federal lobbying is each client's total for all issues in the quarters it lobbied on AI. In a quarter when a client filed its own report, the amount is its own spending; when it did not, the amount is what its outside firms reported being paid, which can include this firm. None of it is money spent on AI alone.</p>
+    <ul class="firm-clients">
+      {rows.slice(0, VISIBLE).map(({ o, spend, side }) => (
+        <li><a href={url(`/lobbying/${o.slug}/`)}>{orgName(o.name)}</a>
+          <span class="sub tabular">{spend > 0 ? `${fmtMoney(spend)} federal, quarters it lobbied on AI, all issues` : "No federal amount on record"}{side && ` · ${side}`}</span></li>
+      ))}
+    </ul>
+    {rows.length > VISIBLE && (
+      <details class="firm-more">
+        <summary>Show the other {rows.length - VISIBLE} clients</summary>
+        <ul class="firm-clients">
+          {rows.slice(VISIBLE).map(({ o, spend, side }) => (
+            <li><a href={url(`/lobbying/${o.slug}/`)}>{orgName(o.name)}</a>
+              <span class="sub tabular">{spend > 0 ? `${fmtMoney(spend)} federal, quarters it lobbied on AI, all issues` : "No federal amount on record"}{side && ` · ${side}`}</span></li>
+          ))}
+        </ul>
+      </details>
+    )}
+  </section>
+
+  {fedBills.length > 0 && (
+    <section class="section">
+      <h2>AI bills its clients named in federal reports<span class="count">{fedBills.length}</span></h2>
+      <p class="quiet small">Bills in Congress whose main subject is AI, by how many of this firm's clients named them. A federal report names a bill it lobbied on and gives no position.</p>
+      <ul class="org-bills">
+        {fedBills.map(({ bill, n }) => (
+          <li><a href={url(`/bills/${bill.id}/`)}><span class="id">{billRef(bill)}</span> {plainName(bill)}</a>
+            <span class="sub tabular">Named by {n} of {plural(clients.length, "client")}</span></li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  {splits.length > 0 && (
+    <section class="section">
+      <h2>Where its clients disagreed<span class="count">{splits.length}</span></h2>
+      <p class="quiet small">State bills on which one client registered in support and another registered in opposition.</p>
+      <div class="table-scroll">
+        <table class="table">
+          <thead><tr><th scope="col">Bill</th><th scope="col" class="num">Clients for</th><th scope="col" class="num">Clients against</th><th scope="col">Outcome</th></tr></thead>
+          <tbody>
+            {splits.map(({ bill, pro, con }) => (
+              <tr>
+                <td><a href={url(`/bills/${bill.id}/`)}>{billRef(bill)}</a><br /><span class="small">{plainName(bill)}</span></td>
+                <td class="num">{pro.length}<br /><span class="quiet small">{pro.map((o) => orgName(o.name)).join(", ")}</span></td>
+                <td class="num">{con.length}<br /><span class="quiet small">{con.map((o) => orgName(o.name)).join(", ")}</span></td>
+                <td>{statusWords(bill)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
+
+  {acts.length > 0 && (
+    <section class="section">
+      <h2>What its clients' reports said</h2>
+      <p class="quiet small">Issue descriptions from federal reports that name {firm.name} as the registrant, newest first.</p>
+      <ol class="ledger activities">
+        {shownActs.map(({ o, a }) => (
+          <li><time>{a.period}</time><span>“{a.text}”</span><span class="stage">{orgName(o.name).replace(/\.$/, "")}. {safeUrl(a.url) ? <a href={safeUrl(a.url)}>Report</a> : null}</span></li>
+        ))}
+      </ol>
+      {acts.length > LIMIT && <p class="quiet small">Showing the newest {LIMIT} of {acts.length} excerpts.</p>}
+    </section>
+  )}
+
+  <aside class="why">
+    <h2>About these numbers</h2>
+    <p>Firms are the outside registrants named on organizations' federal AI lobbying reports, filed under the Lobbying Disclosure Act. Each dollar figure on this page is a client's total for all issues in the quarters it lobbied on AI. In a quarter when the client filed its own report, that is its own spending; when it did not, it is what its outside firms reported being paid, which can include this firm.</p>
+    <p>Registering with the same firm does not mean clients agree. Where clients took sides on state bills, the map and the table above show who landed where.</p>
+    <p class="links"><a href={url("/lobbying#how")}>Where we found these numbers</a></p>
+  </aside>
+</Layout>
+
+<style>
+  .firm-clients { list-style: none; margin: 14px 0 0; padding: 0; }
+  .firm-clients li { padding: 9px 0; border-bottom: 1px solid var(--rule); }
+  .firm-clients .sub { display: block; font-size: 0.8rem; color: var(--ink-3); margin-top: 2px; }
+  .firm-more { margin-top: 12px; }
+  .firm-more summary { cursor: pointer; font-size: 0.85rem; color: var(--ink-2); padding: 6px 0; }
+  .table td.num { vertical-align: top; }
+  .table td.num .small { display: block; text-align: right; }
+</style>

@@ -1,37 +1,21 @@
 ---
 import Layout from "../../components/Layout.astro";
 import StageBadge from "../../components/StageBadge.astro";
-import { orgs, orgData, bills, url, fmtMoney, fmtNum, fmtDate, plural, STATE_NAME, statePositions, plainName, billRef, statusWords, isLaw, orgName, updatedOn, type Bill, safeUrl } from "../../lib/data";
+import { orgs, orgData, bills, url, fmtMoney, fmtNum, fmtDate, plural, STATE_NAME, statePositions, plainName, billRef, statusWords, orgName, updatedOn, type Bill, type Org, safeUrl } from "../../lib/data";
+import { sideCounts, billSides, firms, firmHref, orgPayload } from "../../lib/stance";
+import { ties, NO_FILTER, money } from "../../lib/stance-core";
 
 const all = orgs();
 const data = orgData();
 const byId = new Map(bills().map((b) => [b.id, b] as const));
 const fedOrgs = all.filter((o) => o.federal && o.federal.ai_reports > 0);
-const stateOrgs = all.filter((o) => o.state_count > 0);
 const stateCodes = Object.keys(data.states).sort();
-const lobbyCount = all.filter((o) => (o.federal?.ai_reports ?? 0) > 0 || o.state_count > 0).length;
 
 // The ranked list: everyone with money or positions, biggest spenders first.
 const ranked = all.filter((o) => o.rank_spend > 0 || o.state_count > 0).slice(0, 300);
 const max = Math.max(...ranked.map((o) => o.rank_spend), 1);
 
-// Taking sides in the states: most positions for or against.
-const sides = [...stateOrgs]
-  .map((o) => {
-    const rows = Object.values(o.states).flatMap((s) => s.bills);
-    return { o, support: rows.filter((r) => r.position === "support").length, oppose: rows.filter((r) => r.position === "oppose").length, states: Object.keys(o.states).length };
-  })
-  .filter((x) => x.support + x.oppose > 0)
-  .sort((a, b) => (b.support + b.oppose) - (a.support + a.oppose))
-  .slice(0, 10);
-const sideMax = Math.max(1, ...sides.flatMap((x) => [x.support, x.oppose]));
-const top3 = sides.slice(0, 3);
-const mostlyAgainst = top3.length === 3 && top3.every((x) => x.oppose >= 2 * x.support);
-const headline = mostlyAgainst
-  ? "The organizations most active on state AI bills have opposed them far more often than they have supported them."
-  : `${fmtNum(lobbyCount)} organizations have lobbied on AI.`;
-
-// State records: every bill with positions, and the most contested (most organizations on both sides).
+// State records: every state bill with positions, and how many positions each state shows.
 const perState = stateCodes.map((c) => {
   const d = statePositions(c);
   const ids = Object.keys(d?.by_bill ?? {}).filter((id) => byId.has(id));
@@ -39,10 +23,6 @@ const perState = stateCodes.map((c) => {
 }).sort((a, b) => b.rows - a.rows);
 const posTotal = perState.reduce((n, s) => n + s.rows, 0);
 const posBills = perState.reduce((n, s) => n + s.bills, 0);
-const contested = stateCodes.flatMap((c) => Object.entries(statePositions(c)?.by_bill ?? {}).map(([id, rows]) => {
-  const f = rows.filter((r) => r.position === "support").length, a = rows.filter((r) => r.position === "oppose").length;
-  return { bill: byId.get(id), f, a };
-})).filter((x): x is { bill: Bill; f: number; a: number } => !!x.bill).sort((x, y) => Math.min(y.f, y.a) - Math.min(x.f, x.a)).slice(0, 4);
 
 // Most-lobbied AI bills: distinct organizations per bill, federal reports and state records counted alike.
 const perBill = new Map<string, Set<string>>();
@@ -59,59 +39,133 @@ const mostLobbied = (fed: boolean) =>
 const fedTop = mostLobbied(true);
 const stateTop = mostLobbied(false);
 const fedFresh = data.federal.retrieved_at ? fmtDate(data.federal.retrieved_at.slice(0, 10)) : null;
+
+// ---- Start lists. Every figure comes from the registered support/oppose positions on state bills (stance.ts).
+type Row = { href: string; name: string; stat: string; bar: null | { l: number; r: number; lt: string; rt: string }; note?: string };
+const cut = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s);
+const sideBar = (l: number, r: number, lt: string, rt: string) => ({ l, r, lt, rt });
+const orgRow = (o: Org): Row => {
+  const c = sideCounts(o), n = c.sup + c.opp, fed = o.federal?.ai_spend ?? 0;
+  const href = url(`/lobbying/${o.slug}/`), name = orgName(o.name);
+  if (!n) return { href, name, stat: fed ? `${money(fed)} federal, all issues` : "", bar: null, note: "No state sides; Congress only" };
+  const t = ties(orgPayload(o), NO_FILTER);
+  return { href, name, stat: [plural(n, "state bill"), fed ? `${money(fed)} federal, all issues` : ""].filter(Boolean).join(" · "), bar: sideBar(t.same.length, t.other.length, `${t.same.length} same side`, `${t.other.length} other side`) };
+};
+const mostFights = [...all].map((o) => ({ o, n: (({ sup, opp }) => sup + opp)(sideCounts(o)) })).filter((x) => x.n > 0)
+  .sort((a, b) => b.n - a.n || b.o.rank_spend - a.o.rank_spend || a.o.name.localeCompare(b.o.name)).slice(0, 5).map((x) => x.o);
+const COMPANIES = ["openai", "anthropic", "google", "microsoft", "meta", "nvidia", "amazon"];
+const bySlug = new Map(all.map((o) => [o.slug, o] as const));
+const companies = COMPANIES.map((s) => bySlug.get(s)).filter((o): o is Org => !!o);
+const fought = bills().filter((b) => b.jurisdiction.level === "state")
+  .map((b) => { const s = billSides(b.id); return { b, f: s.pro.length, a: s.con.length }; })
+  .filter((x) => x.f + x.a > 0).sort((x, y) => (y.f + y.a) - (x.f + x.a) || x.b.id.localeCompare(y.b.id)).slice(0, 5);
+const billRows: Row[] = fought.map(({ b, f, a }) => ({ href: url(`/bills/${b.id}/`), name: cut(plainName(b), 64), stat: `${billRef(b)} · ${statusWords(b)}`, bar: sideBar(f, a, `${f} for`, `${a} against`) }));
+const allFirms = firms();
+const topFirms = [...allFirms].sort((a, b) => b.clients.length - a.clients.length || a.name.localeCompare(b.name)).slice(0, 5);
+const firmRows: Row[] = topFirms.map((f) => ({ href: firmHref(f), name: f.name, stat: `${plural(f.clients.length, "AI client")}${f.clients.length ? ", including " + f.clients.slice(0, 2).map((c) => orgName(c.name)).join(", ") : ""}`, bar: null }));
+const lists = [
+  { id: "l-fights", title: "The organizations in the most fights", sub: "Organizations that registered a side on the most state AI bills. The bar counts organizations on its side and on the other side of those bills.", rows: mostFights.map(orgRow) },
+  // Named by the organizations themselves, not sorted into a kind: the list is a handful of names people look up.
+  { id: "l-companies", title: `${companies.slice(0, 3).map((o) => orgName(o.name)).join(", ")} and others`, sub: "What each did on state AI bills, and its federal lobbying total for all issues in the quarters it lobbied on AI.", rows: companies.map(orgRow) },
+  { id: "l-bills", title: "Bills people fought over", sub: "State bills with the most organizations registered for or against.", rows: billRows },
+  { id: "l-firms", title: "Lobbying firms", sub: "Outside firms named most often in federal AI lobbying reports.", rows: firmRows },
+].filter((l) => l.rows.length);
+
+// "How to read the map": the first organization on the first list, drawn with its own top names.
+const sample = mostFights[0];
+const sp = sample ? orgPayload(sample) : null;
+const st = sp ? ties(sp, NO_FILTER) : null;
+const nameOf = (t: { o: number }) => sp!.orgs[t.o][0];
+const sameNames = st ? st.same.slice(0, 3).map(nameOf) : [];
+const otherNames = st ? st.other.slice(0, 3).map(nameOf) : [];
+const sampleName = sample ? orgName(sample.name) : "";
+const svgCut = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
+const Ly = [62, 150, 238], Lx = [262, 214, 262];
 const updated = updatedOn();
-const statusTone = (b: Bill) => (isLaw(b) ? "stage-enacted" : b.stage === "vetoed" ? "stage-vetoed" : "quiet");
 ---
-<Layout title="Lobbying" description="Who is lobbying on AI bills in Congress and the states, what they spent, and which side they take.">
+<Layout title="Lobbying" description="Who is lobbying on AI bills in Congress and the states, who took the same side and who took the other.">
   <header class="page-head">
-    <p class="kicker">Lobbying on AI bills, 2025–26</p>
-    <h1>{headline}</h1>
-    <p class="lede">{mostlyAgainst ? `${fmtNum(lobbyCount)} organizations have lobbied on AI. ` : ""}Federal lobbying reports and state testimony, witness and lobbying records show who weighed in on which bills.</p>
+    <p class="kicker">Lobbying on AI, 2025–26</p>
+    <h1>See who stands with whom on AI bills</h1>
+    <p class="lede">Look up an organization, a lobbying firm or a state bill. You will see who registered on the same side of the same state bills, who registered on the other side, and which firms an organization named in its federal AI lobbying reports. Click any name to keep going.</p>
     {updated && <p class="updated">Updated {updated}</p>}
   </header>
+
+  <form class="lsearch" role="search" action={url("/search/")} method="get" data-index={url("/lobbying/search-index.json")}>
+    <label for="lq">Search {fmtNum(all.length)} organizations, {fmtNum(allFirms.length)} lobbying firms and AI bills</label>
+    <div class="lbox">
+      <input id="lq" name="q" type="search" placeholder="Try OpenAI, a firm or SB 53" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="lq-list" aria-autocomplete="list" />
+      <button type="submit">Search</button>
+      <div class="lpop" id="lq-list" role="listbox" aria-label="Search results" hidden></div>
+    </div>
+    <p class="lhelp" id="lq-status" aria-live="polite"></p>
+  </form>
+
+  <div class="starts">
+    {lists.map((l) => (
+      <section class="start" aria-labelledby={l.id}>
+        <h2 id={l.id}>{l.title}</h2>
+        <p class="start-sub">{l.sub}</p>
+        <ul>
+          {l.rows.map((r) => (
+            <li>
+              <a href={r.href}>
+                <span class="s-main"><span class="s-name">{r.name}</span>{r.stat && <span class="s-stat">{r.stat}</span>}</span>
+                {(r.bar || r.note) && <span class="s-bar">
+                  {r.bar ? (
+                    <>
+                      <span class="bar" role="img" aria-label={`${r.bar.lt}, ${r.bar.rt}`}><i class="bl" style={`flex:${r.bar.l} 1 0`}></i><i class="br" style={`flex:${r.bar.r} 1 0`}></i></span>
+                      <span class="bar-t"><span>{r.bar.lt}</span><span>{r.bar.rt}</span></span>
+                    </>
+                  ) : <span class="bar-t"><span>{r.note}</span></span>}
+                </span>}
+              </a>
+            </li>
+          ))}
+        </ul>
+        {l.id === "l-firms" && <p class="start-more"><a href={url("/lobbying/firms/")}>All {fmtNum(allFirms.length)} lobbying firms</a></p>}
+      </section>
+    ))}
+  </div>
+  <p class="note">Sides are registered positions to support or oppose a state bill. "Sought changes," neutral and monitoring positions are not counted. Federal dollars are each filer's total for all issues in the quarters it reported lobbying on AI. They do not show money spent on one bill or on AI alone.</p>
+
+  {sample && st && (st.same.length > 0 || st.other.length > 0) && (
+    <section class="section howmap" aria-labelledby="hm-h">
+      <div class="hm-art">
+        <svg viewBox="0 0 640 300" role="img" aria-label={`Example map for ${sampleName}: the name in the middle, the same side on the left, the other side on the right`} class="hm-svg">
+          <ellipse cx="320" cy="150" rx="296" ry="128" fill="none" stroke="#e4e2dd" />
+          <ellipse cx="320" cy="150" rx="190" ry="80" fill="none" stroke="#e4e2dd" />
+          <line x1="320" y1="14" x2="320" y2="286" stroke="#efede8" />
+          {sameNames.map((n, i) => <line x1="320" y1="150" x2={Lx[i] + 6} y2={Ly[i] - 4} stroke="#1f4fa3" stroke-opacity=".35" />)}
+          {otherNames.map((n, i) => <line x1="320" y1="150" x2={640 - Lx[i] - 6} y2={Ly[i] - 4} stroke="#9b3324" stroke-opacity=".35" />)}
+          <rect x="218" y="130" width="204" height="40" fill="#ffffff" />
+          <text x="320" y="157" text-anchor="middle" font-family="Libre Caslon Display, Georgia, serif" font-size="21" fill="#121212">{svgCut(sampleName, 24)}</text>
+          {sameNames.map((n, i) => <text x={Lx[i]} y={Ly[i]} text-anchor="end" font-size={i === 0 ? 14 : 13} font-weight={i === 0 ? 600 : 400} fill="#1f4fa3" font-family="IBM Plex Sans Variable, IBM Plex Sans, sans-serif">{svgCut(n, 26)}</text>)}
+          {otherNames.map((n, i) => <text x={640 - Lx[i]} y={Ly[i]} text-anchor="start" font-size={i === 0 ? 14 : 13} font-weight={i === 0 ? 600 : 400} fill="#9b3324" font-family="IBM Plex Sans Variable, IBM Plex Sans, sans-serif">{svgCut(n, 26)}</text>)}
+          <text x="10" y="20" font-size="11" font-weight="700" letter-spacing="1" fill="#1f4fa3" font-family="IBM Plex Sans Variable, IBM Plex Sans, sans-serif">← SAME SIDE</text>
+          <text x="630" y="20" text-anchor="end" font-size="11" font-weight="700" letter-spacing="1" fill="#9b3324" font-family="IBM Plex Sans Variable, IBM Plex Sans, sans-serif">OTHER SIDE →</text>
+        </svg>
+        <div class="hm-cols" aria-hidden="true">
+          <p class="hm-center">{sampleName}</p>
+          <div><b class="hm-l">Same side</b>{sameNames.map((n) => <span>{n}</span>)}</div>
+          <div><b class="hm-r">Other side</b>{otherNames.map((n) => <span>{n}</span>)}</div>
+        </div>
+        <p class="small quiet hm-cap">Example: {sampleName}, with the three organizations that most often registered on each side of the same state bills.</p>
+      </div>
+      <div class="hm-text">
+        <h2 id="hm-h">How to read the map</h2>
+        <p>The name you pick sits in the middle. Organizations that registered on the same side of the same state bills sit to the left. Organizations that registered on the other side sit to the right.</p>
+        <p>The closer a name sits to the middle, the more bills the two have in common. Hover a name to see which bills. Click it to move there.</p>
+        <p class="small quiet">Taking the same side shows agreement on the record. It does not show that the groups worked together.</p>
+      </div>
+    </section>
+  )}
+
   <div class="stat-row">
     <div><b>{fmtNum(posTotal)}</b><span>recorded positions and filings on {fmtNum(posBills)} state AI bills</span></div>
     <div><b>{stateCodes.length}</b><span>states publish records that tie lobbying to a bill</span></div>
     <div><b>{fmtNum(fedOrgs.length)}</b><span>organizations reported federal AI lobbying</span></div>
   </div>
-
-  {sides.length > 0 && (
-    <section class="section" id="sides" aria-labelledby="sides-h">
-      <h2 id="sides-h">Who takes sides most often in the states</h2>
-      <p class="section-note" style="margin-top:8px">Organizations with the most registered positions on state AI bills, for and against.</p>
-      <p class="key" style="margin-bottom:8px"><span><i class="sq vetoed"></i>Opposed</span><span><i class="sq enacted"></i>Supported</span></p>
-      <div class="table-scroll">
-        <table class="table diverge" style="max-width:900px">
-          <thead><tr><th scope="col" style="width:36%">Organization</th><th scope="col" class="num" style="width:32%">Against</th><th scope="col" style="width:32%">For</th></tr></thead>
-          <tbody>{sides.map(({ o, support, oppose, states }) => (
-            <tr>
-              <th scope="row"><a href={url(`/lobbying/${o.slug}`)}>{orgName(o.name)}</a> <span class="quiet small">· {plural(states, "state")}</span></th>
-              <td><span class="dv against"><b>{oppose}</b>{oppose > 0 && <i style={`width:${(oppose / sideMax) * 100}%;max-width:200px`}></i>}</span></td>
-              <td><span class="dv for">{support > 0 && <i style={`width:${(support / sideMax) * 100}%;max-width:200px`}></i>}<b>{support}</b></span></td>
-            </tr>
-          ))}</tbody>
-        </table>
-      </div>
-      <p class="note">Bars share one scale. Positions marked "amend" or "monitor" are not counted here.</p>
-    </section>
-  )}
-
-  {contested.length > 0 && (
-    <section class="section" aria-labelledby="fights-h">
-      <h2 id="fights-h">The most contested state bills</h2>
-      <p class="section-note" style="margin-top:8px">Bills where the most organizations lined up on both sides, and how they ended.</p>
-      <div class="fights">
-        {contested.map(({ bill, f, a }) => (
-          <div class="fight">
-            <p class="f-meta">{billRef(bill)} · <b class={statusTone(bill)}>{statusWords(bill)}</b></p>
-            <p class="f-name"><a href={url(`/bills/${bill.id}/`)}>{plainName(bill)}</a></p>
-            <div class="sides-bar" role="img" aria-label={`${f} for, ${a} against`}><i class="enacted" style={`flex:${f} 1 0`}></i><i class="vetoed" style={`flex:${a} 1 0`}></i></div>
-            <p class="f-nums"><b class="c-law">{f} for</b> · <b class="c-veto">{a} against</b></p>
-          </div>
-        ))}
-      </div>
-    </section>
-  )}
 
   <section class="section" id="spending" aria-labelledby="spend-h">
     <div class="lobby-head">
@@ -209,3 +263,147 @@ const statusTone = (b: Bill) => (isLaw(b) ? "stage-enacted" : b.stage === "vetoe
   more?.addEventListener("click", () => { expanded = true; apply(); });
   apply();
 </script>
+
+<script>
+  // Search box: fetches the index on first focus or input, groups matches, and follows the ARIA combobox pattern.
+  type Idx = { u: string; o: [string, string, number, number][]; f: [string, string, number][]; b: [string, string, string, number, number][] };
+  const form = document.querySelector("form.lsearch") as HTMLFormElement | null;
+  const box = document.getElementById("lq") as HTMLInputElement | null;
+  const pop = document.getElementById("lq-list") as HTMLElement | null;
+  const status = document.getElementById("lq-status");
+  if (form && box && pop) {
+    if (status) status.textContent = "Type a name to see matches.";
+    let idx: (Idx & { on: string[]; fn: string[]; bn: string[] }) | null = null;
+    let loading: Promise<void> | null = null;
+    let items: HTMLAnchorElement[] = [];
+    let active = -1;
+    const norm = (t: string) => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
+    const esc = (t: string) => t.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+    const money = (n: number) => (n >= 1e9 ? `$${(n / 1e9).toFixed(1)}B` : n >= 1e6 ? `$${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1)}M` : n >= 1e3 ? `$${Math.round(n / 1e3)}K` : `$${Math.round(n)}`);
+    const pl = (n: number, w: string) => `${n} ${w}${n === 1 ? "" : "s"}`;
+    function load() {
+      return (loading ??= fetch(form!.dataset.index!).then((r) => r.json()).then((d: Idx) => {
+        idx = Object.assign(d, { on: d.o.map((x) => norm(x[0])), fn: d.f.map((x) => norm(x[0])), bn: d.b.map((x) => norm(x[1] + " " + x[2])) });
+      }).catch(() => { loading = null; }));
+    }
+    // Every word typed must begin a word of the name; "sb53" also matches "sb 53".
+    function hits(hay: string[], q: string, limit: number) {
+      const toks = q.split(" "), cq = q.replace(/ /g, "");
+      const out: number[] = [];
+      for (let i = 0; i < hay.length && out.length < limit * 6; i++) {
+        const h = hay[i], words = h.split(" ");
+        if (toks.every((t) => words.some((w) => w.startsWith(t))) || (cq.length > 2 && h.replace(/ /g, "").includes(cq))) out.push(i);
+      }
+      const rank = (i: number) => (hay[i].startsWith(q) ? 0 : 1);
+      return out.map((i, k) => [i, k] as const).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).slice(0, limit).map((x) => x[0]);
+    }
+    function close() { pop!.hidden = true; box!.setAttribute("aria-expanded", "false"); box!.removeAttribute("aria-activedescendant"); active = -1; }
+    function mark(n: number) {
+      items.forEach((a, i) => a.setAttribute("aria-selected", i === n ? "true" : "false"));
+      active = n;
+      if (n >= 0) { box!.setAttribute("aria-activedescendant", items[n].id); items[n].scrollIntoView({ block: "nearest" }); } else box!.removeAttribute("aria-activedescendant");
+    }
+    // Keep the popup inside the visible screen: bring the input to the top when it opens, then size the list to what is left.
+    function fit(scroll: boolean) {
+      const vh = window.visualViewport?.height ?? innerHeight;
+      if (scroll && box!.getBoundingClientRect().bottom > vh * 0.45) {
+        box!.scrollIntoView({ block: "start", behavior: "instant" as ScrollBehavior });
+        scrollBy(0, -12);
+      }
+      const room = vh - box!.getBoundingClientRect().bottom - 12;
+      pop!.style.maxHeight = `${Math.max(140, Math.min(room, vh * 0.7))}px`;
+    }
+    function render() {
+      const q = norm(box!.value);
+      if (!idx || !q) { close(); return; }
+      let n = 0;
+      const opt = (href: string, name: string, stat: string) => `<a role="option" id="lq-o${n++}" href="${esc(href)}" aria-selected="false"><span class="lq-n">${esc(name)}</span><span class="lq-s">${esc(stat)}</span></a>`;
+      const grp = (title: string, rows: string) => (rows ? `<div role="group" aria-label="${title}"><div class="lq-g" aria-hidden="true">${title}</div>${rows}</div>` : "");
+      const base = idx.u;
+      const o = hits(idx.on, q, 5).map((i) => { const [nm, sl, sd, fd] = idx!.o[i]; return opt(`${base}/lobbying/${sl}/`, nm, [sd ? pl(sd, "state bill") : "Congress only", fd ? `${money(fd)} federal, all issues` : ""].filter(Boolean).join(" · ")); }).join("");
+      const f = hits(idx.fn, q, 4).map((i) => { const [nm, sl, c] = idx!.f[i]; return opt(`${base}/lobbying/firms/${sl}/`, nm, pl(c, "AI client")); }).join("");
+      const b = hits(idx.bn, q, 5).map((i) => { const [id, ref, nm, a, c] = idx!.b[i]; return opt(`${base}/bills/${id}/`, `${ref} ${nm}`, c < 0 ? `Named by ${pl(a, "organization")} in federal reports` : `${a} for · ${c} against`); }).join("");
+      const html = grp("Organizations", o) + grp("Lobbying firms", f) + grp("Bills", b);
+      pop!.innerHTML = html ? html + `<p class="lq-foot">Up and down arrows to move, Enter to open. Federal dollars are totals for all issues in quarters the organization lobbied on AI.</p>` : `<p class="lq-foot">No match. Press Enter to search the whole site.</p>`;
+      items = [...pop!.querySelectorAll<HTMLAnchorElement>("a[role=option]")];
+      active = -1;
+      const wasHidden = pop!.hidden;
+      pop!.hidden = false; box!.setAttribute("aria-expanded", "true");
+      fit(wasHidden);
+      if (status) status.textContent = items.length ? `${items.length} results. Use the up and down arrows to move.` : "No results.";
+    }
+    const start = () => { load().then(render); };
+    box.addEventListener("focus", () => { load(); });
+    box.addEventListener("input", start);
+    box.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") { close(); return; }
+      if (pop!.hidden || !items.length) { if (e.key === "ArrowDown" && box!.value) start(); return; }
+      if (e.key === "ArrowDown") { e.preventDefault(); mark((active + 1) % items.length); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); mark(active <= 0 ? items.length - 1 : active - 1); }
+      else if (e.key === "Enter") { e.preventDefault(); location.href = items[active >= 0 ? active : 0].href; }
+    });
+    document.addEventListener("click", (e) => { if (!form.contains(e.target as Node)) close(); });
+    pop.addEventListener("mousedown", (e) => e.preventDefault());
+  }
+</script>
+
+<style is:global>
+  .lsearch { margin-top: 28px; max-width: 760px; }
+  .lsearch label { display: block; font-size: 0.85rem; color: var(--ink-3); margin-bottom: 6px; }
+  .lbox { position: relative; display: flex; }
+  .lbox input { flex: 1; min-width: 0; min-height: 58px; padding: 0 16px; border: 2px solid var(--ink); border-right: 0; border-radius: 0; font: 400 1.15rem var(--text); color: var(--ink); background: #fff; -webkit-appearance: none; appearance: none; }
+  .lbox input:focus, .lbox input:focus-visible { outline: 2px solid var(--enacted); outline-offset: 2px; box-shadow: none; }
+  .lbox button { border: 2px solid var(--ink); border-radius: 0; background: var(--ink); color: #fff; font: 600 0.95rem var(--text); padding: 0 22px; cursor: pointer; }
+  .lbox button:hover { background: #333; }
+  .lpop { position: absolute; z-index: 30; left: 0; right: 0; top: 100%; box-sizing: border-box; max-width: 100%; border: 2px solid var(--ink); border-top: 0; background: #fff; box-shadow: 0 16px 32px rgba(0,0,0,.12); max-height: 70vh; overflow-y: auto; }
+  .lpop[hidden] { display: none; }
+  .lq-g { padding: 10px 16px 3px; font-size: 0.7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+  .lpop a[role=option] { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 9px 16px; text-decoration: none; color: var(--ink); min-height: 44px; }
+  .lpop a[role=option][aria-selected=true], .lpop a[role=option]:hover { background: var(--wash); }
+  .lq-n { font-size: 1rem; min-width: 0; }
+  .lq-s { flex: none; font-size: 0.8rem; color: var(--ink-3); text-align: right; }
+  .lq-foot { margin: 0; padding: 8px 16px; border-top: 1px solid var(--rule); font-size: 0.75rem; color: var(--ink-3); max-width: none; }
+  .lhelp { margin: 6px 0 0; font-size: 0.78rem; color: var(--ink-3); }
+  .starts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 40px; margin-top: 48px; }
+  .start { min-width: 0; }
+  .start h2 { font-family: var(--display); font-size: 1.3rem; padding-bottom: 8px; border-bottom: 1px solid var(--ink); }
+  .start-sub { margin: 8px 0 4px; font-size: 0.85rem; color: var(--ink-3); }
+  .start ul { list-style: none; margin: 0; padding: 0; }
+  .start li { border-bottom: 1px solid var(--rule); }
+  .start li a { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 11px 4px; text-decoration: none; }
+  .start li a:hover { background: var(--strip); }
+  .start li a:hover .s-name { text-decoration: underline; }
+  .s-main { min-width: 0; flex: 1; }
+  .s-name { display: block; font-size: 0.98rem; font-weight: 600; color: var(--ink); }
+  .s-stat { display: block; margin-top: 2px; font-size: 0.8rem; color: var(--ink-3); }
+  .s-bar { flex: none; width: 190px; }
+  .bar { display: flex; height: 8px; background: #efede8; }
+  .bar i { display: block; min-width: 2px; }
+  .bar i[style*="flex:0 "] { min-width: 0; }
+  .bar .bl { background: var(--enacted); }
+  .bar .br { background: var(--vetoed); }
+  .bar-t { white-space: nowrap; display: flex; justify-content: space-between; gap: 8px; margin-top: 3px; font-size: 0.7rem; color: var(--ink-3); }
+  .s-bar:has(.bar-t:only-child) { text-align: right; }
+  .start-more { margin: 10px 0 0; font-size: 0.9rem; font-weight: 600; }
+  .howmap { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 40px; align-items: center; border-top: 1px solid var(--ink); padding-top: 22px; }
+  .hm-svg { width: 100%; height: auto; display: block; }
+  .hm-cols { display: none; }
+  .hm-cap { margin: 8px 0 0; }
+  .hm-text p { margin: 12px 0 0; font-size: 0.95rem; line-height: 1.55; color: var(--ink-2); }
+  .hm-text .quiet { color: var(--ink-3); }
+  @media (max-width: 760px) {
+    .starts { grid-template-columns: 1fr; gap: 32px; }
+    .howmap { grid-template-columns: 1fr; gap: 20px; }
+    .lbox input { font-size: 1rem; min-height: 54px; }
+    .lbox button { padding: 0 14px; }
+    .lq-s { max-width: 45%; }
+    .start li a { flex-wrap: wrap; }
+    .s-bar { width: 100%; }
+    .hm-svg { display: none; }
+    .hm-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; }
+    .hm-center { grid-column: 1 / -1; margin: 0; font-family: var(--wordmark); font-size: 1.4rem; text-align: center; }
+    .hm-cols b { display: block; font-size: 0.7rem; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 4px; }
+    .hm-cols span { display: block; font-size: 0.9rem; margin-bottom: 3px; }
+    .hm-l { color: var(--enacted); } .hm-r { color: var(--vetoed); }
+  }
+</style>
