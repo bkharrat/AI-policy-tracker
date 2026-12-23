@@ -50,10 +50,16 @@
  "signals": {
   "days_since_action": 88,
   "bipartisan_share": null,
-  "lobbying_filings": 181,
+  "lobbying_filings": 182,
   "momentum": 0.151
  },
  "lobbying": [
+  {
+   "client": "BIOLOGICAL PRODUCTS INDUSTRY ALLIANCE (BPIA)",
+   "registrant": "BIOLOGICAL PRODUCTS INDUSTRY ALLIANCE (BPIA)",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/9b6b462f-5f32-4965-aae8-b49a4eaf4c1e/print/"
+  },
   {
    "client": "ACPR",
    "registrant": "ACPR",
@@ -947,12 +953,6 @@
    "registrant": "SERVICE EMPLOYEES INTERNATIONAL UNION CTW-CLC",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/a1ccd7bf-26d5-4509-a3f5-4402299e7f63/print/"
-  },
-  {
-   "client": "SMITHFIELD FOODS, INC.",
-   "registrant": "GREENBERG TRAURIG, LLP",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/4e55ba33-f14f-490b-9376-84a1abb034f4/print/"
   }
  ],
  "similar_bills": [],

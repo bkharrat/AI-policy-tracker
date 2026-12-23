@@ -7,15 +7,17 @@
  },
  "session": "119th Congress",
  "identifier": "H.R. 11497",
- "title": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes.",
+ "title": "Federal AI Regulator Act",
  "summary": {
   "text": null,
   "source": "title_only",
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
- "topics": [],
+ "inclusion_reason": "AI term in title, confirmed by the text",
+ "topics": [
+  "task-forces-studies"
+ ],
  "topics_overridden": false,
  "stage": "in_committee",
  "cleared_committee": false,
@@ -50,23 +52,23 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 5,
+  "days_since_action": 7,
   "bipartisan_share": null,
   "lobbying_filings": 0,
-  "momentum": 0.197
+  "momentum": 0.196
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/11497/text",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11497",
-   "retrieved_at": "2026-12-21T18:04:10Z"
+   "retrieved_at": "2026-12-23T15:55:11Z"
   }
  ],
- "updated_at": "2026-12-21T18:04:10Z"
+ "updated_at": "2026-12-23T15:55:11Z"
 }
