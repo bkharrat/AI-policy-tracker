@@ -5,7 +5,7 @@
 },
 "cursor": {
 "2025": "2026-12-21T16:18:32-05:00",
-"2026": "2026-12-22T18:07:31-05:00"
+"2026": "2026-12-23T19:03:03-05:00"
 },
 "filings": {
 "00022630-493c-4002-b9ac-cd2a81520638": {
@@ -195667,6 +195667,22 @@
 "self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/6adbb86b-d5f2-47e0-9d3b-5b29a8c05302/print/"
+},
+"6adc8e70-b5dc-4864-b893-1d932128898d": {
+"ai": [],
+"amount": 10000.0,
+"bills": [
+"us-119-hr-1"
+],
+"client": "LIFELONG",
+"client_id": 50845,
+"period": "2026 Q4",
+"posted": "2026-12-23T13:09:00-05:00",
+"registrant": "DESIMONE CONSULTING, LLC",
+"registrant_id": 400931695,
+"self": false,
+"type": "Q4",
+"url": "https://lda.gov/filings/public/filing/6adc8e70-b5dc-4864-b893-1d932128898d/print/"
 },
 "6ade7b66-acfb-4ebf-a00c-5ddd90cbc5cb": {
 "ai": [],
@@ -465041,6 +465057,7 @@
 "us-119-hr-11580",
 "us-119-hr-11604",
 "us-119-hr-11607",
-"us-119-s-6088"
+"us-119-s-6088",
+"us-119-hr-11568"
 ]
 }
