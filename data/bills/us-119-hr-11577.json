@@ -7,17 +7,20 @@
  },
  "session": "119th Congress",
  "identifier": "H.R. 11577",
- "title": "To provide wage insurance and transition support to workers displaced by AI-related workforce reductions, primarily funded by royalties on AI model revenue, and for other purposes.",
+ "title": "AI Wage Insurance and Worker Transition Act",
  "summary": {
   "text": null,
   "source": "title_only",
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
+  "frontier-models",
   "employment",
-  "insurance"
+  "government-use",
+  "insurance",
+  "task-forces-studies"
  ],
  "topics_overridden": false,
  "stage": "in_committee",
@@ -59,23 +62,23 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 4,
+  "days_since_action": 8,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.198
+  "momentum": 0.196
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/11577/text",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11577",
-   "retrieved_at": "2026-12-21T18:04:10Z"
+   "retrieved_at": "2026-12-25T15:53:19Z"
   }
  ],
- "updated_at": "2026-12-21T18:04:10Z"
+ "updated_at": "2026-12-25T15:53:19Z"
 }

@@ -7,14 +7,14 @@
  },
  "session": "119th Congress",
  "identifier": "H.R. 11476",
- "title": "To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes.",
+ "title": "TIDE Act",
  "summary": {
   "text": null,
   "source": "title_only",
   "url": null
  },
- "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
  "topics": [],
  "topics_overridden": false,
  "stage": "in_committee",
@@ -56,23 +56,23 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 5,
+  "days_since_action": 9,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.197
+  "momentum": 0.195
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/11476/text",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11476",
-   "retrieved_at": "2026-12-21T18:04:10Z"
+   "retrieved_at": "2026-12-25T15:53:19Z"
   }
  ],
- "updated_at": "2026-12-21T18:04:10Z"
+ "updated_at": "2026-12-25T15:53:19Z"
 }
