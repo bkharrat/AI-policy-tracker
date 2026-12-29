@@ -7,14 +7,14 @@
  },
  "session": "119th Congress",
  "identifier": "H.R. 11487",
- "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
+ "title": "SAFE GRID Act",
  "summary": {
   "text": null,
   "source": "title_only",
   "url": null
  },
- "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
  "topics": [
   "task-forces-studies"
  ],
@@ -52,23 +52,23 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 5,
+  "days_since_action": 13,
   "bipartisan_share": null,
   "lobbying_filings": 0,
-  "momentum": 0.197
+  "momentum": 0.193
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/11487/text",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11487",
-   "retrieved_at": "2026-12-21T18:04:10Z"
+   "retrieved_at": "2026-12-29T16:44:59Z"
   }
  ],
- "updated_at": "2026-12-21T18:04:10Z"
+ "updated_at": "2026-12-29T16:44:59Z"
 }

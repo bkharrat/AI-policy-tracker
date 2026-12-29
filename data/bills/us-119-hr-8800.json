@@ -64,12 +64,18 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 105,
+  "days_since_action": 106,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 1742,
-  "momentum": 0.425
+  "lobbying_filings": 1744,
+  "momentum": 0.423
  },
  "lobbying": [
+  {
+   "client": "AT&T SERVICES, INC.",
+   "registrant": "OGR",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/9d8c92ec-3e47-49e7-9a97-dc29be5de013/print/"
+  },
   {
    "client": "DNV USA, INC.",
    "registrant": "DNV USA INC.",
@@ -105,6 +111,12 @@
    "registrant": "CREIGHTON STRATEGIES GROUP",
    "period": "2026 Q4",
    "url": "https://lda.gov/filings/public/filing/95c16db4-8257-4d41-b280-ed4ab7e97c9c/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND VARIOUS SUBSIDIARIES",
+   "registrant": "OGR",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/3455645b-60ab-4f32-bc30-d38d54f0331e/print/"
   },
   {
    "client": "202 GROUP BLUEVOYANT",
@@ -957,18 +969,6 @@
    "registrant": "J.A. GREEN AND COMPANY",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/3c9e3062-c544-401f-8a3a-968249a2b0e1/print/"
-  },
-  {
-   "client": "AVON PROTECTION SYSTEMS, INC.",
-   "registrant": "CROSS POTOMAC CONSULTING LLC",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/425de5aa-014f-47ad-81e8-d337eee235dd/print/"
-  },
-  {
-   "client": "AXIOM SPACE, INC.",
-   "registrant": "AXIOM SPACE, INC.",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/06bd3d17-cfd5-400a-a4d9-660f75b5b8d4/print/"
   }
  ],
  "similar_bills": [],
@@ -980,8 +980,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8800",
-   "retrieved_at": "2026-12-28T19:18:55Z"
+   "retrieved_at": "2026-12-29T16:44:59Z"
   }
  ],
- "updated_at": "2026-12-28T19:18:55Z"
+ "updated_at": "2026-12-29T16:44:59Z"
 }

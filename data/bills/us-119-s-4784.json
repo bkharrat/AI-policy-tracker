@@ -51,12 +51,18 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 8,
+  "days_since_action": 9,
   "bipartisan_share": null,
-  "lobbying_filings": 1514,
-  "momentum": 0.196
+  "lobbying_filings": 1516,
+  "momentum": 0.195
  },
  "lobbying": [
+  {
+   "client": "AT&T SERVICES, INC.",
+   "registrant": "OGR",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/9d8c92ec-3e47-49e7-9a97-dc29be5de013/print/"
+  },
   {
    "client": "HONEST SOLUTIONS",
    "registrant": "CREIGHTON STRATEGIES GROUP",
@@ -74,6 +80,12 @@
    "registrant": "CREIGHTON STRATEGIES GROUP",
    "period": "2026 Q4",
    "url": "https://lda.gov/filings/public/filing/95c16db4-8257-4d41-b280-ed4ab7e97c9c/print/"
+  },
+  {
+   "client": "VERIZON COMMUNICATIONS INC AND VARIOUS SUBSIDIARIES",
+   "registrant": "OGR",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/3455645b-60ab-4f32-bc30-d38d54f0331e/print/"
   },
   {
    "client": "202 GROUP BLUEVOYANT",
@@ -944,18 +956,6 @@
    "registrant": "COVINGTON & BURLING LLP",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/41ddd059-7476-45e5-8dc0-381e23cbd12c/print/"
-  },
-  {
-   "client": "BOOZ ALLEN HAMILTON INC.",
-   "registrant": "INNOVATIVE FEDERAL STRATEGIES, LLC",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/1b7c3c05-3c24-4e58-acf4-eef80f9e26c4/print/"
-  },
-  {
-   "client": "BOOZ ALLEN HAMILTON INC.",
-   "registrant": "BOOZ ALLEN HAMILTON INC.",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/2745bfd1-79e1-4e27-87c9-a2a7df5a1e38/print/"
   }
  ],
  "similar_bills": [],
@@ -967,8 +967,8 @@
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
-   "retrieved_at": "2026-12-28T19:18:55Z"
+   "retrieved_at": "2026-12-29T16:44:59Z"
   }
  ],
- "updated_at": "2026-12-28T19:18:55Z"
+ "updated_at": "2026-12-29T16:44:59Z"
 }
