@@ -66,10 +66,16 @@
  "signals": {
   "days_since_action": 106,
   "bipartisan_share": 0.5,
-  "lobbying_filings": 1744,
+  "lobbying_filings": 1748,
   "momentum": 0.423
  },
  "lobbying": [
+  {
+   "client": "ASML US, LLC",
+   "registrant": "OGR",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/7bd173ad-9031-4eeb-99d0-6d833022ee8f/print/"
+  },
   {
    "client": "AT&T SERVICES, INC.",
    "registrant": "OGR",
@@ -77,10 +83,22 @@
    "url": "https://lda.gov/filings/public/filing/9d8c92ec-3e47-49e7-9a97-dc29be5de013/print/"
   },
   {
+   "client": "CTIA-THE WIRELESS ASSOCIATION",
+   "registrant": "OGR",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/ff1d6c10-cbfb-470a-b146-f71b9eefc6e0/print/"
+  },
+  {
    "client": "DNV USA, INC.",
    "registrant": "DNV USA INC.",
    "period": "2026 Q4",
    "url": "https://lda.gov/filings/public/filing/49868b8d-2716-4113-8a1a-a9ea8d683d25/print/"
+  },
+  {
+   "client": "FUND FOR A BETTER FUTURE, INC. (FBF) OBO ALLIANCE FOR WILDFIRE RESILIENCE",
+   "registrant": "OGR",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/3cc0fbf7-4a6d-48cb-95e9-ec2fe6f840cc/print/"
   },
   {
    "client": "HONEST SOLUTIONS",
@@ -111,6 +129,12 @@
    "registrant": "CREIGHTON STRATEGIES GROUP",
    "period": "2026 Q4",
    "url": "https://lda.gov/filings/public/filing/95c16db4-8257-4d41-b280-ed4ab7e97c9c/print/"
+  },
+  {
+   "client": "THE SHERWIN-WILLIAMS COMPANY",
+   "registrant": "OGR",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/ee201876-a549-41c6-9fd1-0e5cd78c4cc7/print/"
   },
   {
    "client": "VERIZON COMMUNICATIONS INC AND VARIOUS SUBSIDIARIES",
@@ -945,30 +969,6 @@
    "registrant": "CASSIDY & ASSOCIATES, INC.",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/138cfa60-8d74-4f23-9a5d-a65f7e5f5965/print/"
-  },
-  {
-   "client": "AUTONOMOUS DEFENSE TECHNOLOGIES CORP",
-   "registrant": "AUTONOMOUS DEFENSE TECHNOLOGIES CORP",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/186ef35c-aed4-474a-b404-137e5922c748/print/"
-  },
-  {
-   "client": "AVIENT CORPORATION",
-   "registrant": "AVIENT CORPORATION",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/d4ef3b70-53c2-47de-ae37-62d571edac99/print/"
-  },
-  {
-   "client": "AVIENT PROTECTIVE MATERIALS LLC",
-   "registrant": "CROSSROADS STRATEGIES, LLC",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/3d275464-5539-43c8-92e9-199ecb84b9f3/print/"
-  },
-  {
-   "client": "AVIO USA",
-   "registrant": "J.A. GREEN AND COMPANY",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/3c9e3062-c544-401f-8a3a-968249a2b0e1/print/"
   }
  ],
  "similar_bills": [],

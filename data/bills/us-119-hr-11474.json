@@ -7,15 +7,17 @@
  },
  "session": "119th Congress",
  "identifier": "H.R. 11474",
- "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
+ "title": "REVEAL Act",
  "summary": {
   "text": null,
   "source": "title_only",
   "url": null
  },
- "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
  "topics": [
+  "election-deepfakes",
+  "disclosure-labeling",
   "task-forces-studies"
  ],
  "topics_overridden": false,
@@ -64,23 +66,23 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 5,
+  "days_since_action": 14,
   "bipartisan_share": 0.333,
   "lobbying_filings": 0,
-  "momentum": 0.197
+  "momentum": 0.192
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/11474/text",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11474",
-   "retrieved_at": "2026-12-21T18:04:10Z"
+   "retrieved_at": "2026-12-30T16:23:14Z"
   }
  ],
- "updated_at": "2026-12-21T18:04:10Z"
+ "updated_at": "2026-12-30T16:23:14Z"
 }

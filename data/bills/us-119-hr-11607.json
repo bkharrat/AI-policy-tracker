@@ -7,14 +7,14 @@
  },
  "session": "119th Congress",
  "identifier": "H.R. 11607",
- "title": "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes.",
+ "title": "Transparency in Grant Review Act",
  "summary": {
   "text": null,
   "source": "title_only",
   "url": null
  },
- "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
  "topics": [
   "government-use"
  ],
@@ -58,23 +58,23 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 1,
+  "days_since_action": 9,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.199
+  "momentum": 0.195
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/11607/text",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11607",
-   "retrieved_at": "2026-12-22T16:02:12Z"
+   "retrieved_at": "2026-12-30T16:23:14Z"
   }
  ],
- "updated_at": "2026-12-22T16:02:12Z"
+ "updated_at": "2026-12-30T16:23:14Z"
 }

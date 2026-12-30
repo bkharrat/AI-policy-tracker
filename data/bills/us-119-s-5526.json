@@ -50,10 +50,16 @@
  "signals": {
   "days_since_action": 88,
   "bipartisan_share": null,
-  "lobbying_filings": 183,
+  "lobbying_filings": 184,
   "momentum": 0.151
  },
  "lobbying": [
+  {
+   "client": "AMERICAN PETROLEUM INSTITUTE",
+   "registrant": "OGR",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/cb0b0cf9-82aa-4262-995b-65ce29af5208/print/"
+  },
   {
    "client": "BIOLOGICAL PRODUCTS INDUSTRY ALLIANCE (BPIA)",
    "registrant": "BIOLOGICAL PRODUCTS INDUSTRY ALLIANCE (BPIA)",
@@ -947,12 +953,6 @@
    "registrant": "BRADLEY ARANT BOULT CUMMINGS LLP",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/17ffc742-e510-4a22-b072-67df1f1ef559/print/"
-  },
-  {
-   "client": "SELECT MILK PRODUCERS, INC./CONTINENTAL DAIRY PRODUCTS, INC.",
-   "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/f6b0e6d7-2398-4c00-90a0-01bb36992f77/print/"
   }
  ],
  "similar_bills": [],

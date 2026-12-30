@@ -182,10 +182,16 @@
  "signals": {
   "days_since_action": 97,
   "bipartisan_share": 0.318,
-  "lobbying_filings": 821,
+  "lobbying_filings": 822,
   "momentum": 0.438
  },
  "lobbying": [
+  {
+   "client": "AMERICAN BANKERS ASSOCIATION",
+   "registrant": "OGR",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/f0e6c0f2-708c-4efe-a04e-cbfbd07b7ebb/print/"
+  },
   {
    "client": "CHAINALYSIS INC.",
    "registrant": "TWENTY-FIRST CENTURY GROUP, INC.",
@@ -1079,12 +1085,6 @@
    "registrant": "MICHAEL BEST STRATEGIES LLC",
    "period": "2026 Q3",
    "url": "https://lda.gov/filings/public/filing/58ee2dc7-db65-4509-8340-d99dbdadfac5/print/"
-  },
-  {
-   "client": "PUDGY PENGUINS, INC.",
-   "registrant": "INVARIANT LLC",
-   "period": "2026 Q3",
-   "url": "https://lda.gov/filings/public/filing/c0a9d4d9-4fc6-4115-a2b0-e40c61a8d1a3/print/"
   }
  ],
  "similar_bills": [],
