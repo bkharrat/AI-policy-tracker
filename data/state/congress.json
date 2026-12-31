@@ -425,6 +425,11 @@
 "tier": 0,
 "title": "China Technology Transfer Control Act of 2025"
 },
+"us-119-hr-11244": {
+"reason": "AI term in official summary and a dense AI section",
+"tier": 2,
+"title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027"
+},
 "us-119-hr-11270": {
 "reason": "dense AI section inside a broader bill",
 "tier": 2,
@@ -436,14 +441,14 @@
 "title": "TRACE Act"
 },
 "us-119-hr-11305": {
-"reason": "AI term in title; no text available yet",
-"tier": 1,
-"title": "To require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certa"
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
+"title": "ASSIST Act of 2026"
 },
 "us-119-hr-11312": {
-"reason": "AI term in title; no text available yet",
-"tier": 1,
-"title": "To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes."
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
+"title": "CLAIM Act"
 },
 "us-119-hr-11321": {
 "reason": "scattered AI terms only",
@@ -454,6 +459,11 @@
 "reason": "scattered AI terms only",
 "tier": "review",
 "title": "Department of Defense Civilian Protection Enhancement Act"
+},
+"us-119-hr-11336": {
+"reason": "scattered AI terms only",
+"tier": "review",
+"title": "Pets Over Profits Act"
 },
 "us-119-hr-11337": {
 "reason": "AI term in title, confirmed by the text",
@@ -489,6 +499,11 @@
 "reason": "scattered AI terms only",
 "tier": "review",
 "title": "Sam Graves Water Resources Development Act of 2026"
+},
+"us-119-hr-11452": {
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
+"title": "MEASURES Act"
 },
 "us-119-hr-11453": {
 "reason": "AI term in title, confirmed by the text",
@@ -540,6 +555,16 @@
 "tier": "review",
 "title": "Future Framework Act"
 },
+"us-119-hr-11551": {
+"reason": "scattered AI terms only",
+"tier": "review",
+"title": "Commission on the American Workforce Act"
+},
+"us-119-hr-11554": {
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
+"title": "Artificial Intelligence Data Center Energy and Water Transparency Act of 2026"
+},
 "us-119-hr-11558": {
 "reason": "scattered AI terms only",
 "tier": "review",
@@ -561,9 +586,9 @@
 "title": "AI Wage Insurance and Worker Transition Act"
 },
 "us-119-hr-11580": {
-"reason": "AI term in title; no text available yet",
-"tier": 1,
-"title": "To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for"
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
+"title": "BLADE Act"
 },
 "us-119-hr-11604": {
 "reason": "AI term in title; no text available yet",
@@ -2575,6 +2600,11 @@
 "tier": 0,
 "title": "Expressing the sense of the House of Representatives that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their in"
 },
+"us-119-hres-1697": {
+"reason": "simple or ceremonial resolution",
+"tier": 0,
+"title": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments."
+},
 "us-119-hres-1705": {
 "reason": "simple or ceremonial resolution",
 "tier": 0,
@@ -2919,6 +2949,11 @@
 "reason": "Reviewed individually: Enacted DHS reconciliation act; Sec. 103(b)-(c) bars funding surveillance towers unless tested to deliver AI/ML-based autonomous capabilities, a specific government-AI procurement provision",
 "tier": 2,
 "title": "Secure America Act"
+},
+"us-119-s-2019": {
+"reason": "scattered AI terms only",
+"tier": "review",
+"title": "TRAPS Act"
 },
 "us-119-s-2066": {
 "reason": "Reviewed individually: Establishes a Medicare pilot using a learning predictive risk-scoring algorithm to flag and suspend claims, with testing, notice and human review requirements",
@@ -3635,6 +3670,11 @@
 "tier": 1,
 "title": "Secure and Accountable Military AI Act of 2026"
 },
+"us-119-s-4668": {
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
+"title": "Protect College Sports Act of 2026"
+},
 "us-119-s-4678": {
 "reason": "Reviewed individually: SIMS Act criminalizes chatbots that simulate minors in sexually explicit conversation",
 "tier": 1,
@@ -4161,9 +4201,9 @@
 "title": "Moratorium on AI Data Centers Act"
 },
 "us-119-s-5894": {
-"reason": "AI term in title; no text available yet",
-"tier": 1,
-"title": "A bill to require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information wit"
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
+"title": "Assist Act of 2026"
 },
 "us-119-s-5896": {
 "reason": "AI term in title, confirmed by the text",
@@ -4174,6 +4214,11 @@
 "reason": "scattered AI terms only",
 "tier": "review",
 "title": "Department of Defense Civilian Protection Enhancement Act"
+},
+"us-119-s-5911": {
+"reason": "scattered AI terms only",
+"tier": "review",
+"title": "Health Care Extenders and Improvement Act"
 },
 "us-119-s-5918": {
 "reason": "scattered AI terms only",
@@ -4205,15 +4250,20 @@
 "tier": 1,
 "title": "Frontier Model Visibility Act"
 },
+"us-119-s-5962": {
+"reason": "dense AI section inside a broader bill",
+"tier": 2,
+"title": "Tax AI Data Centers Act"
+},
 "us-119-s-5976": {
 "reason": "scattered AI terms only",
 "tier": "review",
 "title": "Regulatory Tailoring and Capital Access Act"
 },
 "us-119-s-5981": {
-"reason": "AI term in title; no text available yet",
+"reason": "AI term in title, confirmed by the text",
 "tier": 1,
-"title": "A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establi"
+"title": "Artificial Intelligence Cybersecurity Defense Act of 2026"
 },
 "us-119-s-5991": {
 "reason": "dense AI section inside a broader bill",
@@ -4221,29 +4271,34 @@
 "title": "Better Mental Health Care for Americans Act"
 },
 "us-119-s-5995": {
-"reason": "AI term in title; no text available yet",
+"reason": "AI term in title, confirmed by the text",
 "tier": 1,
-"title": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains."
+"title": "Artificial Intelligence Risk Assessment and Safety Act"
 },
 "us-119-s-5996": {
-"reason": "AI term in title; no text available yet",
+"reason": "AI term in title, confirmed by the text",
 "tier": 1,
-"title": "A bill to require evidence-based safety cases for artificial intelligence systems used in high-risk military missions, establish requirements for approval of specific operational uses, ensure disclosu"
+"title": "Defense AI Accountability Act of 2026"
 },
 "us-119-s-6004": {
 "reason": "AI term in title, confirmed by the text",
 "tier": 1,
 "title": "Independent Artificial Intelligence Examiner Act"
 },
+"us-119-s-6031": {
+"reason": "scattered AI terms only",
+"tier": "review",
+"title": "Future Framework Act"
+},
 "us-119-s-6035": {
-"reason": "AI term in title; no text available yet",
-"tier": 1,
-"title": "A bill to amend the Worker Adjustment and Retraining Notification Act to support workers who are subject to an employment loss and increase visibility of the impact of artificial intelligence on emplo"
+"reason": "scattered AI terms only",
+"tier": "review",
+"title": "Fair Warning Act of 2026"
 },
 "us-119-s-6062": {
-"reason": "AI term in title; no text available yet",
+"reason": "AI term in title, confirmed by the text",
 "tier": 1,
-"title": "A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determina"
+"title": "Doctors Not AI Act"
 },
 "us-119-s-6088": {
 "reason": "dense AI section inside a broader bill",
@@ -4454,32 +4509,39 @@
 "us-119-hr-11193": "2026-12-04",
 "us-119-hr-11216": "2026-12-30",
 "us-119-hr-1122": "2025-07-03",
+"us-119-hr-11244": "2026-12-31",
 "us-119-hr-11270": "2026-12-30",
 "us-119-hr-11301": "2026-12-16",
+"us-119-hr-11305": "2026-12-31",
+"us-119-hr-11312": "2026-12-21",
 "us-119-hr-11321": "2026-12-18",
-"us-119-hr-11334": "2026-12-22",
+"us-119-hr-11334": "2026-12-30",
+"us-119-hr-11336": "2026-12-19",
 "us-119-hr-11337": "2026-12-23",
 "us-119-hr-11339": "2026-12-22",
 "us-119-hr-11374": "2026-12-18",
-"us-119-hr-11383": "2026-12-22",
-"us-119-hr-11406": "2026-12-23",
+"us-119-hr-11383": "2026-12-31",
+"us-119-hr-11406": "2026-12-31",
 "us-119-hr-1142": "2025-06-04",
-"us-119-hr-11424": "2026-12-28",
+"us-119-hr-11424": "2026-12-30",
+"us-119-hr-11452": "2026-12-18",
 "us-119-hr-11453": "2026-12-22",
 "us-119-hr-11459": "2026-12-23",
-"us-119-hr-11462": "2026-12-22",
-"us-119-hr-11466": "2026-12-23",
+"us-119-hr-11462": "2026-12-31",
+"us-119-hr-11466": "2026-12-31",
 "us-119-hr-11474": "2026-12-30",
-"us-119-hr-11476": "2026-12-25",
+"us-119-hr-11476": "2026-12-31",
 "us-119-hr-11487": "2026-12-29",
 "us-119-hr-11497": "2026-12-23",
 "us-119-hr-11537": "2026-12-22",
 "us-119-hr-11545": "2026-12-25",
-"us-119-hr-11558": "2026-12-22",
+"us-119-hr-11551": "2026-12-18",
+"us-119-hr-11554": "2026-12-22",
+"us-119-hr-11558": "2026-12-31",
 "us-119-hr-11563": "2026-12-24",
-"us-119-hr-11568": "2026-12-22",
-"us-119-hr-11577": "2026-12-25",
-"us-119-hr-11580": "2026-12-22",
+"us-119-hr-11568": "2026-12-31",
+"us-119-hr-11577": "2026-12-30",
+"us-119-hr-11580": "2026-12-31",
 "us-119-hr-11604": "2026-12-22",
 "us-119-hr-11607": "2026-12-30",
 "us-119-hr-1213": "2026-12-17",
@@ -4493,7 +4555,7 @@
 "us-119-hr-1520": "2026-12-22",
 "us-119-hr-1569": "2026-02-04",
 "us-119-hr-1608": "2026-07-13",
-"us-119-hr-1664": "2026-12-30",
+"us-119-hr-1664": "2026-12-31",
 "us-119-hr-1679": "2026-09-08",
 "us-119-hr-1692": "2026-07-13",
 "us-119-hr-1694": "2026-11-25",
@@ -4509,11 +4571,11 @@
 "us-119-hr-1985": "2026-11-19",
 "us-119-hr-2087": "2026-11-18",
 "us-119-hr-2101": "2025-04-04",
-"us-119-hr-2137": "2026-09-19",
-"us-119-hr-2152": "2026-12-30",
+"us-119-hr-2137": "2026-12-29",
+"us-119-hr-2152": "2026-12-31",
 "us-119-hr-2246": "2026-12-10",
-"us-119-hr-2290": "2026-12-29",
-"us-119-hr-2347": "2026-12-29",
+"us-119-hr-2290": "2026-12-31",
+"us-119-hr-2347": "2026-12-31",
 "us-119-hr-238": "2025-02-20",
 "us-119-hr-2385": "2026-12-23",
 "us-119-hr-2444": "2026-12-03",
@@ -4556,7 +4618,7 @@
 "us-119-hr-3807": "2025-09-15",
 "us-119-hr-3816": "2026-12-17",
 "us-119-hr-3835": "2026-10-10",
-"us-119-hr-3838": "2026-10-14",
+"us-119-hr-3838": "2026-12-31",
 "us-119-hr-3854": "2026-07-13",
 "us-119-hr-3857": "2026-12-30",
 "us-119-hr-3919": "2026-10-23",
@@ -4576,7 +4638,7 @@
 "us-119-hr-4321": "2025-09-19",
 "us-119-hr-4350": "2026-07-18",
 "us-119-hr-4416": "2026-12-17",
-"us-119-hr-4465": "2026-12-28",
+"us-119-hr-4465": "2026-12-30",
 "us-119-hr-4473": "2026-09-19",
 "us-119-hr-4503": "2026-09-08",
 "us-119-hr-4518": "2026-10-20",
@@ -4643,7 +4705,7 @@
 "us-119-hr-6306": "2025-12-11",
 "us-119-hr-6322": "2026-09-19",
 "us-119-hr-6326": "2025-12-09",
-"us-119-hr-633": "2026-12-30",
+"us-119-hr-633": "2026-12-31",
 "us-119-hr-6334": "2026-12-12",
 "us-119-hr-6337": "2026-09-08",
 "us-119-hr-6356": "2026-09-19",
@@ -4685,7 +4747,7 @@
 "us-119-hr-7223": "2026-11-20",
 "us-119-hr-7226": "2026-02-10",
 "us-119-hr-7270": "2026-02-18",
-"us-119-hr-7273": "2026-12-28",
+"us-119-hr-7273": "2026-12-29",
 "us-119-hr-7294": "2026-09-19",
 "us-119-hr-730": "2026-07-13",
 "us-119-hr-7323": "2026-02-10",
@@ -4696,7 +4758,7 @@
 "us-119-hr-7540": "2026-09-19",
 "us-119-hr-7547": "2026-09-12",
 "us-119-hr-7558": "2026-05-07",
-"us-119-hr-7567": "2026-12-30",
+"us-119-hr-7567": "2026-12-31",
 "us-119-hr-7576": "2026-07-21",
 "us-119-hr-7635": "2026-03-11",
 "us-119-hr-7688": "2026-09-19",
@@ -4711,7 +4773,7 @@
 "us-119-hr-7832": "2026-09-19",
 "us-119-hr-7858": "2026-09-19",
 "us-119-hr-7873": "2026-09-19",
-"us-119-hr-7889": "2026-12-30",
+"us-119-hr-7889": "2026-12-31",
 "us-119-hr-7896": "2026-11-18",
 "us-119-hr-7907": "2026-06-25",
 "us-119-hr-7968": "2026-07-01",
@@ -4734,7 +4796,7 @@
 "us-119-hr-8210": "2026-11-28",
 "us-119-hr-8212": "2026-09-19",
 "us-119-hr-8229": "2026-05-01",
-"us-119-hr-8278": "2026-12-30",
+"us-119-hr-8278": "2026-12-31",
 "us-119-hr-8283": "2026-09-19",
 "us-119-hr-8284": "2026-09-19",
 "us-119-hr-8287": "2026-09-19",
@@ -4762,7 +4824,7 @@
 "us-119-hr-8604": "2026-11-11",
 "us-119-hr-8623": "2026-09-19",
 "us-119-hr-8664": "2026-09-19",
-"us-119-hr-8671": "2026-12-30",
+"us-119-hr-8671": "2026-12-31",
 "us-119-hr-8689": "2026-09-19",
 "us-119-hr-8706": "2026-12-09",
 "us-119-hr-8730": "2026-12-23",
@@ -4770,11 +4832,11 @@
 "us-119-hr-8747": "2026-12-23",
 "us-119-hr-8790": "2026-09-19",
 "us-119-hr-8791": "2026-12-22",
-"us-119-hr-8800": "2026-12-29",
+"us-119-hr-8800": "2026-12-31",
 "us-119-hr-8819": "2026-09-19",
 "us-119-hr-8846": "2026-09-19",
 "us-119-hr-8870": "2026-09-30",
-"us-119-hr-8881": "2026-12-30",
+"us-119-hr-8881": "2026-12-31",
 "us-119-hr-8893": "2026-12-15",
 "us-119-hr-8915": "2026-12-22",
 "us-119-hr-8926": "2026-06-29",
@@ -4787,12 +4849,12 @@
 "us-119-hr-9102": "2026-10-02",
 "us-119-hr-9112": "2026-10-30",
 "us-119-hr-9125": "2026-11-12",
-"us-119-hr-915": "2026-12-30",
+"us-119-hr-915": "2026-12-31",
 "us-119-hr-9155": "2026-06-25",
 "us-119-hr-9169": "2026-07-16",
 "us-119-hr-9170": "2026-11-05",
 "us-119-hr-9183": "2026-11-17",
-"us-119-hr-9237": "2026-12-28",
+"us-119-hr-9237": "2026-12-29",
 "us-119-hr-9253": "2026-12-02",
 "us-119-hr-9279": "2026-06-23",
 "us-119-hr-9285": "2026-07-01",
@@ -4881,6 +4943,7 @@
 "us-119-hres-1686": "2026-12-11",
 "us-119-hres-1689": "2026-12-22",
 "us-119-hres-1694": "2026-12-11",
+"us-119-hres-1697": "2026-12-22",
 "us-119-hres-1705": "2026-12-29",
 "us-119-hres-1710": "2026-12-23",
 "us-119-hres-255": "2025-05-13",
@@ -4889,7 +4952,7 @@
 "us-119-hres-290": "2025-04-03",
 "us-119-hres-291": "2025-12-05",
 "us-119-hres-297": "2026-12-17",
-"us-119-hres-306": "2025-04-29",
+"us-119-hres-306": "2026-12-30",
 "us-119-hres-349": "2026-12-17",
 "us-119-hres-357": "2025-08-01",
 "us-119-hres-380": "2026-12-17",
@@ -4908,7 +4971,7 @@
 "us-119-s-1010": "2025-07-30",
 "us-119-s-1033": "2026-08-10",
 "us-119-s-1053": "2026-03-25",
-"us-119-s-1071": "2026-12-21",
+"us-119-s-1071": "2026-12-31",
 "us-119-s-1085": "2025-07-01",
 "us-119-s-1110": "2026-12-03",
 "us-119-s-1213": "2025-12-05",
@@ -4923,7 +4986,7 @@
 "us-119-s-1399": "2025-12-05",
 "us-119-s-140": "2026-11-17",
 "us-119-s-146": "2026-09-08",
-"us-119-s-1462": "2026-12-30",
+"us-119-s-1462": "2026-12-31",
 "us-119-s-1473": "2026-07-18",
 "us-119-s-1475": "2026-09-08",
 "us-119-s-1484": "2026-09-08",
@@ -4931,7 +4994,7 @@
 "us-119-s-1541": "2026-09-08",
 "us-119-s-1553": "2026-08-10",
 "us-119-s-1582": "2026-07-29",
-"us-119-s-1602": "2026-12-30",
+"us-119-s-1602": "2026-12-31",
 "us-119-s-1621": "2026-04-13",
 "us-119-s-1633": "2026-09-08",
 "us-119-s-1638": "2026-09-08",
@@ -4943,13 +5006,14 @@
 "us-119-s-1775": "2025-12-05",
 "us-119-s-1792": "2026-12-17",
 "us-119-s-1816": "2026-10-02",
-"us-119-s-1829": "2026-12-30",
+"us-119-s-1829": "2026-12-31",
 "us-119-s-1833": "2026-08-10",
 "us-119-s-1837": "2026-08-10",
 "us-119-s-1871": "2025-06-13",
 "us-119-s-1978": "2025-10-28",
 "us-119-s-1992": "2026-07-14",
-"us-119-s-2": "2026-12-30",
+"us-119-s-2": "2026-12-31",
+"us-119-s-2019": "2026-12-30",
 "us-119-s-2066": "2025-12-05",
 "us-119-s-2081": "2026-09-08",
 "us-119-s-2117": "2025-12-05",
@@ -4959,7 +5023,7 @@
 "us-119-s-2214": "2025-09-19",
 "us-119-s-2234": "2025-08-01",
 "us-119-s-2262": "2026-11-14",
-"us-119-s-2296": "2026-12-29",
+"us-119-s-2296": "2026-12-31",
 "us-119-s-2316": "2026-10-20",
 "us-119-s-232": "2026-11-18",
 "us-119-s-2342": "2026-04-16",
@@ -4968,12 +5032,12 @@
 "us-119-s-2381": "2026-12-09",
 "us-119-s-2388": "2026-09-08",
 "us-119-s-2389": "2025-09-19",
-"us-119-s-2437": "2026-12-30",
+"us-119-s-2437": "2026-12-31",
 "us-119-s-2455": "2026-08-10",
 "us-119-s-2488": "2026-02-11",
 "us-119-s-2495": "2026-09-08",
 "us-119-s-2528": "2026-08-20",
-"us-119-s-2563": "2026-12-19",
+"us-119-s-2563": "2026-12-30",
 "us-119-s-257": "2026-12-24",
 "us-119-s-258": "2026-11-10",
 "us-119-s-2600": "2025-09-18",
@@ -4986,7 +5050,7 @@
 "us-119-s-2695": "2026-11-20",
 "us-119-s-2697": "2025-09-22",
 "us-119-s-2714": "2026-09-08",
-"us-119-s-2722": "2026-12-30",
+"us-119-s-2722": "2026-12-31",
 "us-119-s-2740": "2025-11-06",
 "us-119-s-2750": "2026-09-08",
 "us-119-s-2766": "2026-09-08",
@@ -5044,7 +5108,7 @@
 "us-119-s-3888": "2026-11-18",
 "us-119-s-3902": "2026-03-13",
 "us-119-s-3912": "2026-09-08",
-"us-119-s-3923": "2026-12-29",
+"us-119-s-3923": "2026-12-31",
 "us-119-s-3952": "2026-09-08",
 "us-119-s-3957": "2026-09-08",
 "us-119-s-3982": "2026-09-08",
@@ -5081,7 +5145,7 @@
 "us-119-s-4527": "2026-05-29",
 "us-119-s-4528": "2026-12-22",
 "us-119-s-4559": "2026-10-05",
-"us-119-s-4570": "2026-12-30",
+"us-119-s-4570": "2026-12-31",
 "us-119-s-4586": "2026-07-29",
 "us-119-s-4591": "2026-08-10",
 "us-119-s-4592": "2026-09-08",
@@ -5093,6 +5157,7 @@
 "us-119-s-4633": "2026-11-21",
 "us-119-s-4635": "2026-06-17",
 "us-119-s-4656": "2026-06-17",
+"us-119-s-4668": "2026-12-31",
 "us-119-s-4678": "2026-08-10",
 "us-119-s-4682": "2026-07-01",
 "us-119-s-4683": "2026-12-30",
@@ -5110,7 +5175,7 @@
 "us-119-s-4770": "2026-11-17",
 "us-119-s-4774": "2026-12-18",
 "us-119-s-4781": "2026-08-21",
-"us-119-s-4784": "2026-12-29",
+"us-119-s-4784": "2026-12-31",
 "us-119-s-4825": "2026-09-01",
 "us-119-s-4831": "2026-07-14",
 "us-119-s-4833": "2026-07-15",
@@ -5133,7 +5198,7 @@
 "us-119-s-5047": "2026-10-16",
 "us-119-s-5050": "2026-09-08",
 "us-119-s-5051": "2026-09-08",
-"us-119-s-5054": "2026-10-02",
+"us-119-s-5054": "2026-12-31",
 "us-119-s-5055": "2026-08-11",
 "us-119-s-5057": "2026-08-11",
 "us-119-s-5061": "2026-09-08",
@@ -5198,23 +5263,26 @@
 "us-119-s-5861": "2026-12-17",
 "us-119-s-5886": "2026-12-21",
 "us-119-s-5889": "2026-12-22",
-"us-119-s-5894": "2026-12-11",
+"us-119-s-5894": "2026-12-31",
 "us-119-s-5896": "2026-12-23",
-"us-119-s-5899": "2026-12-24",
+"us-119-s-5899": "2026-12-30",
+"us-119-s-5911": "2026-12-31",
 "us-119-s-5918": "2026-12-22",
 "us-119-s-5927": "2026-12-22",
 "us-119-s-5928": "2026-12-22",
 "us-119-s-5932": "2026-12-22",
 "us-119-s-5950": "2026-12-15",
 "us-119-s-5953": "2026-12-22",
+"us-119-s-5962": "2026-12-31",
 "us-119-s-5976": "2026-12-29",
-"us-119-s-5981": "2026-12-17",
+"us-119-s-5981": "2026-12-31",
 "us-119-s-5991": "2026-12-30",
-"us-119-s-5995": "2026-12-17",
-"us-119-s-5996": "2026-12-17",
+"us-119-s-5995": "2026-12-31",
+"us-119-s-5996": "2026-12-31",
 "us-119-s-6004": "2026-12-30",
-"us-119-s-6035": "2026-12-18",
-"us-119-s-6062": "2026-12-18",
+"us-119-s-6031": "2026-12-31",
+"us-119-s-6035": "2026-12-31",
+"us-119-s-6062": "2026-12-31",
 "us-119-s-6088": "2026-12-30",
 "us-119-s-644": "2025-09-09",
 "us-119-s-652": "2026-01-08",

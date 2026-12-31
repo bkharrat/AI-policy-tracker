@@ -43,10 +43,16 @@
  "signals": {
   "days_since_action": 241,
   "bipartisan_share": null,
-  "lobbying_filings": 201,
+  "lobbying_filings": 202,
   "momentum": 0.05
  },
  "lobbying": [
+  {
+   "client": "WHITE COAT WASTE PROJECT INC",
+   "registrant": "WHITE COAT WASTE PROJECT INC",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/398266da-1c25-4aee-b43b-6c8ea38015eb/print/"
+  },
   {
    "client": "ALTICOR INC",
    "registrant": "ALTICOR INC.",
@@ -940,12 +946,6 @@
    "registrant": "LIVE OAK BANKING COMPANY (FORMERLY KNOWN AS LIVE OAK BANK)",
    "period": "2026 Q2",
    "url": "https://lda.gov/filings/public/filing/c351fd01-07fd-44b1-826e-845978f4943f/print/"
-  },
-  {
-   "client": "LUCID BOTS",
-   "registrant": "AXADVOCACY GOVERNMENT RELATIONS",
-   "period": "2026 Q2",
-   "url": "https://lda.gov/filings/public/filing/14652c8e-8e64-4529-bb96-1f13b826cc3c/print/"
   }
  ],
  "similar_bills": [],

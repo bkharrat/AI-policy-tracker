@@ -7,15 +7,18 @@
  },
  "session": "119th Congress",
  "identifier": "S. 5894",
- "title": "A bill to require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes.",
+ "title": "Assist Act of 2026",
  "summary": {
   "text": null,
   "source": "title_only",
   "url": null
  },
- "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
- "topics": [],
+ "tier": 2,
+ "inclusion_reason": "dense AI section inside a broader bill",
+ "topics": [
+  "employment",
+  "election-deepfakes"
+ ],
  "topics_overridden": false,
  "stage": "in_committee",
  "cleared_committee": false,
@@ -56,23 +59,23 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 11,
+  "days_since_action": 21,
   "bipartisan_share": 0.5,
   "lobbying_filings": 0,
-  "momentum": 0.194
+  "momentum": 0.188
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5894/text",
- "has_text": false,
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "Congress.gov",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5894",
-   "retrieved_at": "2026-12-21T18:04:10Z"
+   "retrieved_at": "2026-12-31T16:37:14Z"
   }
  ],
- "updated_at": "2026-12-21T18:04:10Z"
+ "updated_at": "2026-12-31T16:37:14Z"
 }
