@@ -3228,7 +3228,7 @@
    "latest": "2026 Q3"
   },
   "ADVANCED MICRO DEVICES": {
-   "name": "ADVANCED MICRO DEVICES, INC.",
+   "name": "ADVANCED MICRO DEVICES (AMD)",
    "names": [
     "ADVANCED MICRO DEVICES (AMD)",
     "ADVANCED MICRO DEVICES, INC."
@@ -16610,7 +16610,7 @@
    "latest": "2026 Q3"
   },
   "BSA THE SOFTWARE ALLIANCE": {
-   "name": "BUSINESS SOFTWARE ALLIANCE",
+   "name": "BSA, THE SOFTWARE ALLIANCE",
    "names": [
     "BSA BUSINESS SOFTWARE ALLIANCE, INC.",
     "BSA THE SOFTWARE ALLIANCE (FORMERLY BSA BUSINESS SOFTWARE ALLIANCE INC)",
@@ -34733,7 +34733,7 @@
    },
    "total_by_year": {
     "2025": 4280000,
-    "2026": 3410000
+    "2026": 3440000
    },
    "bills": [
     {
@@ -76989,7 +76989,7 @@
    },
    "total_by_year": {
     "2025": 80000,
-    "2026": 20000
+    "2026": 40000
    },
    "bills": [],
    "firms": [
@@ -86451,13 +86451,13 @@
  },
  "totals_complete": true,
  "spend_note": "Quarterly reports give one amount for all issues. An organization that lobbies in-house reports its own expenses, which include what it paid outside firms, so firms' fees from that organization are not added again. Amounts under $5,000 are reported as a range and counted as zero.",
- "retrieved_at": "2026-12-30T13:06:27Z",
+ "retrieved_at": "2026-12-31T13:26:25Z",
  "source": "Lobbying Disclosure Act LD-2 reports, https://lda.gov/api/v1/filings/",
  "disclaimer": "Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
  "amount_note": "reported for the whole filing, across all issues",
  "complete": true,
  "by_bill_counts": {
-  "us-119-hr-1": 9556,
+  "us-119-hr-1": 9560,
   "us-119-hr-10024": 1,
   "us-119-hr-10025": 2,
   "us-119-hr-10044": 4,
@@ -86508,7 +86508,7 @@
   "us-119-hr-3514": 195,
   "us-119-hr-3539": 18,
   "us-119-hr-3562": 19,
-  "us-119-hr-3633": 822,
+  "us-119-hr-3633": 823,
   "us-119-hr-3647": 11,
   "us-119-hr-3679": 7,
   "us-119-hr-3775": 12,
@@ -86604,14 +86604,14 @@
   "us-119-hr-8479": 11,
   "us-119-hr-8486": 5,
   "us-119-hr-8488": 3,
-  "us-119-hr-8495": 201,
+  "us-119-hr-8495": 202,
   "us-119-hr-8516": 9,
   "us-119-hr-8623": 11,
   "us-119-hr-8664": 2,
   "us-119-hr-8671": 10,
   "us-119-hr-8747": 2,
   "us-119-hr-8791": 3,
-  "us-119-hr-8800": 1748,
+  "us-119-hr-8800": 1749,
   "us-119-hr-8819": 5,
   "us-119-hr-8881": 1,
   "us-119-hr-8893": 2,
@@ -86769,7 +86769,7 @@
   "us-119-s-4749": 12,
   "us-119-s-4770": 1,
   "us-119-s-4774": 2,
-  "us-119-s-4784": 1523,
+  "us-119-s-4784": 1524,
   "us-119-s-4831": 2,
   "us-119-s-4833": 3,
   "us-119-s-4855": 9,
@@ -86798,7 +86798,7 @@
   "us-119-s-5493": 3,
   "us-119-s-5496": 2,
   "us-119-s-5518": 4,
-  "us-119-s-5526": 184,
+  "us-119-s-5526": 185,
   "us-119-s-5544": 2,
   "us-119-s-5576": 1,
   "us-119-s-5594": 1,
@@ -86832,6 +86832,14 @@
     "filing_uuid": "e0c30394-774b-410c-a85f-5359d298db84",
     "url": "https://lda.gov/filings/public/filing/e0c30394-774b-410c-a85f-5359d298db84/print/",
     "amount": 50000.0
+   },
+   {
+    "client": "BANNER HEALTH",
+    "registrant": "THE D MAJOR GROUP",
+    "period": "2026 Q4",
+    "filing_uuid": "4a0c35ae-6e12-4622-a358-5e49b2164a17",
+    "url": "https://lda.gov/filings/public/filing/4a0c35ae-6e12-4622-a358-5e49b2164a17/print/",
+    "amount": 30000.0
    },
    {
     "client": "BATH & BODY WORKS, INC.",
@@ -86946,6 +86954,14 @@
     "amount": 50000.0
    },
    {
+    "client": "ROCKY MOUNTAIN ELK FOUNDATION",
+    "registrant": "DOUBLE HAUL STRATEGIES LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "63e393fc-0092-4ca2-a121-9c2808b48004",
+    "url": "https://lda.gov/filings/public/filing/63e393fc-0092-4ca2-a121-9c2808b48004/print/",
+    "amount": 9000.0
+   },
+   {
     "client": "SEMPRA ENERGY",
     "registrant": "OGR",
     "period": "2026 Q4",
@@ -86970,6 +86986,14 @@
     "amount": 50000.0
    },
    {
+    "client": "THE DOCTORS HOSPITAL AT RENAISSANCE",
+    "registrant": "THE D MAJOR GROUP",
+    "period": "2026 Q4",
+    "filing_uuid": "2ef704ce-5674-4cef-81c8-797d40bae7a3",
+    "url": "https://lda.gov/filings/public/filing/2ef704ce-5674-4cef-81c8-797d40bae7a3/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "THE SHERWIN-WILLIAMS COMPANY",
     "registrant": "OGR",
     "period": "2026 Q4",
@@ -86983,6 +87007,14 @@
     "period": "2026 Q4",
     "filing_uuid": "c32b4b63-fa69-4abf-84b5-2e18258218c1",
     "url": "https://lda.gov/filings/public/filing/c32b4b63-fa69-4abf-84b5-2e18258218c1/print/",
+    "amount": 60000.0
+   },
+   {
+    "client": "WELLS FARGO & COMPANY",
+    "registrant": "OGR",
+    "period": "2026 Q4",
+    "filing_uuid": "7835fa9c-cd93-45c3-94c9-cf1e9e08f2ed",
+    "url": "https://lda.gov/filings/public/filing/7835fa9c-cd93-45c3-94c9-cf1e9e08f2ed/print/",
     "amount": 60000.0
    },
    {
@@ -87976,38 +88008,6 @@
     "filing_uuid": "b857298d-a6de-4332-bb64-60ddfbb0d67e",
     "url": "https://lda.gov/filings/public/filing/b857298d-a6de-4332-bb64-60ddfbb0d67e/print/",
     "amount": 150000.0
-   },
-   {
-    "client": "ARGENTUM",
-    "registrant": "ARGENTUM",
-    "period": "2026 Q3",
-    "filing_uuid": "a28ec93d-9fa9-4f02-befa-7757c636f469",
-    "url": "https://lda.gov/filings/public/filing/a28ec93d-9fa9-4f02-befa-7757c636f469/print/",
-    "amount": 45000.0
-   },
-   {
-    "client": "ARKEMA INC. AND ITS AFFILIATES (FKA ARKEMA INC.)",
-    "registrant": "ARKEMA INC. AND ITS AFFILIATES (FKA ARKEMA INC.)",
-    "period": "2026 Q3",
-    "filing_uuid": "405dec26-f03f-403b-a0bf-583d33d04a12",
-    "url": "https://lda.gov/filings/public/filing/405dec26-f03f-403b-a0bf-583d33d04a12/print/",
-    "amount": 168000.0
-   },
-   {
-    "client": "ARMADA SYSTEMS, INC.",
-    "registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
-    "period": "2026 Q3",
-    "filing_uuid": "5085bab2-66ee-454e-bfa0-9a2eef10d6a8",
-    "url": "https://lda.gov/filings/public/filing/5085bab2-66ee-454e-bfa0-9a2eef10d6a8/print/",
-    "amount": 80000.0
-   },
-   {
-    "client": "ARRAY TECHNOLOGIES",
-    "registrant": "ARRAY TECHNOLOGIES",
-    "period": "2026 Q3",
-    "filing_uuid": "142c459f-3726-483a-aad0-4dff545b6485",
-    "url": "https://lda.gov/filings/public/filing/142c459f-3726-483a-aad0-4dff545b6485/print/",
-    "amount": 60000.0
    }
   ],
   "us-119-hr-10024": [
@@ -96312,6 +96312,14 @@
     "amount": 40000.0
    },
    {
+    "client": "WELLS FARGO & COMPANY",
+    "registrant": "OGR",
+    "period": "2026 Q4",
+    "filing_uuid": "7835fa9c-cd93-45c3-94c9-cf1e9e08f2ed",
+    "url": "https://lda.gov/filings/public/filing/7835fa9c-cd93-45c3-94c9-cf1e9e08f2ed/print/",
+    "amount": 60000.0
+   },
+   {
     "client": "A16Z CAPITAL MANAGEMENT LLC",
     "registrant": "RAAB GOVERNMENT STRATEGIES, LLC",
     "period": "2026 Q3",
@@ -97470,14 +97478,6 @@
     "filing_uuid": "88d7d5dd-0b57-4bc3-8293-6d7a0d48d950",
     "url": "https://lda.gov/filings/public/filing/88d7d5dd-0b57-4bc3-8293-6d7a0d48d950/print/",
     "amount": 460000.0
-   },
-   {
-    "client": "PAYWARD, INC. DBA KRAKEN",
-    "registrant": "MICHAEL BEST STRATEGIES LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "58ee2dc7-db65-4509-8340-d99dbdadfac5",
-    "url": "https://lda.gov/filings/public/filing/58ee2dc7-db65-4509-8340-d99dbdadfac5/print/",
-    "amount": 150000.0
    }
   ],
   "us-119-hr-3647": [
@@ -117608,6 +117608,14 @@
   ],
   "us-119-hr-8495": [
    {
+    "client": "WHITE COAT WASTE PROJECT INC",
+    "registrant": "WHITE COAT WASTE PROJECT INC",
+    "period": "2026 Q4",
+    "filing_uuid": "398266da-1c25-4aee-b43b-6c8ea38015eb",
+    "url": "https://lda.gov/filings/public/filing/398266da-1c25-4aee-b43b-6c8ea38015eb/print/",
+    "amount": 10000.0
+   },
+   {
     "client": "ALTICOR INC",
     "registrant": "ALTICOR INC.",
     "period": "2026 Q3",
@@ -118798,14 +118806,6 @@
     "filing_uuid": "c351fd01-07fd-44b1-826e-845978f4943f",
     "url": "https://lda.gov/filings/public/filing/c351fd01-07fd-44b1-826e-845978f4943f/print/",
     "amount": 180000.0
-   },
-   {
-    "client": "LUCID BOTS",
-    "registrant": "AXADVOCACY GOVERNMENT RELATIONS",
-    "period": "2026 Q2",
-    "filing_uuid": "14652c8e-8e64-4529-bb96-1f13b826cc3c",
-    "url": "https://lda.gov/filings/public/filing/14652c8e-8e64-4529-bb96-1f13b826cc3c/print/",
-    "amount": 50000.0
    }
   ],
   "us-119-hr-8516": [
@@ -119212,6 +119212,14 @@
     "filing_uuid": "3455645b-60ab-4f32-bc30-d38d54f0331e",
     "url": "https://lda.gov/filings/public/filing/3455645b-60ab-4f32-bc30-d38d54f0331e/print/",
     "amount": 40000.0
+   },
+   {
+    "client": "WHITE COAT WASTE PROJECT INC",
+    "registrant": "WHITE COAT WASTE PROJECT INC",
+    "period": "2026 Q4",
+    "filing_uuid": "398266da-1c25-4aee-b43b-6c8ea38015eb",
+    "url": "https://lda.gov/filings/public/filing/398266da-1c25-4aee-b43b-6c8ea38015eb/print/",
+    "amount": 10000.0
    },
    {
     "client": "202 GROUP BLUEVOYANT",
@@ -120308,14 +120316,6 @@
     "filing_uuid": "f254dedf-bb75-4805-8fbf-635f376c6574",
     "url": "https://lda.gov/filings/public/filing/f254dedf-bb75-4805-8fbf-635f376c6574/print/",
     "amount": 40000.0
-   },
-   {
-    "client": "AURELIUS SYSTEMS, INC.",
-    "registrant": "CASSIDY & ASSOCIATES, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "138cfa60-8d74-4f23-9a5d-a65f7e5f5965",
-    "url": "https://lda.gov/filings/public/filing/138cfa60-8d74-4f23-9a5d-a65f7e5f5965/print/",
-    "amount": 50000.0
    }
   ],
   "us-119-hr-8819": [
@@ -146994,6 +146994,14 @@
     "amount": 40000.0
    },
    {
+    "client": "WHITE COAT WASTE PROJECT INC",
+    "registrant": "WHITE COAT WASTE PROJECT INC",
+    "period": "2026 Q4",
+    "filing_uuid": "398266da-1c25-4aee-b43b-6c8ea38015eb",
+    "url": "https://lda.gov/filings/public/filing/398266da-1c25-4aee-b43b-6c8ea38015eb/print/",
+    "amount": 10000.0
+   },
+   {
     "client": "202 GROUP BLUEVOYANT",
     "registrant": "HOLLY STRATEGIES INCORPORATED",
     "period": "2026 Q3",
@@ -148088,14 +148096,6 @@
     "filing_uuid": "0725ed8e-b3e9-4f32-b10b-fde4a81ef349",
     "url": "https://lda.gov/filings/public/filing/0725ed8e-b3e9-4f32-b10b-fde4a81ef349/print/",
     "amount": 100000.0
-   },
-   {
-    "client": "BLOOM ENERGY",
-    "registrant": "BLOOM ENERGY",
-    "period": "2026 Q3",
-    "filing_uuid": "6e1bedd5-0ed1-42b5-83b2-899887e93ff1",
-    "url": "https://lda.gov/filings/public/filing/6e1bedd5-0ed1-42b5-83b2-899887e93ff1/print/",
-    "amount": 480000.0
    }
   ],
   "us-119-s-4831": [
@@ -149018,6 +149018,14 @@
     "filing_uuid": "e0e78208-b1df-4075-902f-46b1d5532c5d",
     "url": "https://lda.gov/filings/public/filing/e0e78208-b1df-4075-902f-46b1d5532c5d/print/",
     "amount": 60000.0
+   },
+   {
+    "client": "WHITE COAT WASTE PROJECT INC",
+    "registrant": "WHITE COAT WASTE PROJECT INC",
+    "period": "2026 Q4",
+    "filing_uuid": "398266da-1c25-4aee-b43b-6c8ea38015eb",
+    "url": "https://lda.gov/filings/public/filing/398266da-1c25-4aee-b43b-6c8ea38015eb/print/",
+    "amount": 10000.0
    },
    {
     "client": "ACPR",
@@ -150186,14 +150194,6 @@
     "filing_uuid": "62aac7ec-cb20-475b-89ca-38a0a33aceb9",
     "url": "https://lda.gov/filings/public/filing/62aac7ec-cb20-475b-89ca-38a0a33aceb9/print/",
     "amount": 70000.0
-   },
-   {
-    "client": "SAMSON EXTRACTS, LLC",
-    "registrant": "BRADLEY ARANT BOULT CUMMINGS LLP",
-    "period": "2026 Q3",
-    "filing_uuid": "17ffc742-e510-4a22-b072-67df1f1ef559",
-    "url": "https://lda.gov/filings/public/filing/17ffc742-e510-4a22-b072-67df1f1ef559/print/",
-    "amount": 60000.0
    }
   ],
   "us-119-s-5544": [
@@ -258361,8 +258361,9 @@
    ]
   },
   "BANNER HEALTH": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -302106,8 +302107,9 @@
    ]
   },
   "ROCKY MOUNTAIN ELK FOUNDATION": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -310203,8 +310205,9 @@
    "bills": []
   },
   "THE DOCTORS HOSPITAL AT RENAISSANCE": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -316915,8 +316918,9 @@
    ]
   },
   "WELLS FARGO & COMPANY": {
-   "filings": 14,
+   "filings": 15,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -317185,8 +317189,9 @@
    ]
   },
   "WHITE COAT WASTE PROJECT INC": {
-   "filings": 5,
+   "filings": 6,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
