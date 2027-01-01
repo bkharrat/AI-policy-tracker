@@ -30,13 +30,13 @@
  ],
  "dates": {
   "introduced": "2026-11-30",
-  "last_action": "2026-11-30",
+  "last_action": "2026-12-15",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "Filed for introduction",
+  "text": "Sponsor(s) Added.",
   "chamber": "lower"
  },
  "sponsors": [
@@ -45,14 +45,20 @@
    "party": "D",
    "role": "primary",
    "district": "HD-055"
+  },
+  {
+   "name": "Michele Reneau",
+   "party": "R",
+   "role": "cosponsor",
+   "district": "HD-027"
   }
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 31,
-  "bipartisan_share": null,
+  "days_since_action": 17,
+  "bipartisan_share": 0.5,
   "lobbying_filings": 0,
-  "momentum": 0.091
+  "momentum": 0.095
  },
  "lobbying": [],
  "similar_bills": [],
@@ -64,8 +70,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/TN/bill/HB0021/2027",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

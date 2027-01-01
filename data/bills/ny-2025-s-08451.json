@@ -19,7 +19,7 @@
   "employment"
  ],
  "topics_overridden": false,
- "stage": "passed_one_chamber",
+ "stage": "vetoed",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -33,18 +33,26 @@
   {
    "stage": "passed_one_chamber",
    "date": "2026-06-04"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-06-05"
+  },
+  {
+   "stage": "vetoed",
+   "date": "2026-12-19"
   }
  ],
  "dates": {
   "introduced": "2025-07-07",
-  "last_action": "2026-06-05",
+  "last_action": "2026-12-19",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "returned to senate",
-  "chamber": "lower"
+  "text": "VETOED MEMO.142",
+  "chamber": "upper"
  },
  "sponsors": [
   {
@@ -177,10 +185,10 @@
   }
  ],
  "signals": {
-  "days_since_action": 209,
+  "days_since_action": 13,
   "bipartisan_share": 0.056,
   "lobbying_filings": 0,
-  "momentum": 0.3
+  "momentum": 0.482
  },
  "lobbying": [],
  "similar_bills": [],
@@ -192,8 +200,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NY/bill/S08451/2025",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

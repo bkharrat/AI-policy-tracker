@@ -17,8 +17,8 @@
  "inclusion_reason": "Reviewed individually: Bars advertising generative AI as able to practice a regulated profession",
  "topics": [],
  "topics_overridden": false,
- "stage": "in_committee",
- "cleared_committee": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
  "stage_history": [
   {
    "stage": "introduced",
@@ -27,17 +27,21 @@
   {
    "stage": "in_committee",
    "date": "2026-03-10"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-12-17"
   }
  ],
  "dates": {
   "introduced": "2026-03-10",
-  "last_action": "2026-05-28",
+  "last_action": "2026-12-17",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "Reported and Referred to Assembly Appropriations Committee",
+  "text": "Passed by the Assembly (62-1-8)",
   "chamber": "lower"
  },
  "sponsors": [
@@ -76,6 +80,36 @@
    "party": "D",
    "role": "cosponsor",
    "district": "HD-018"
+  },
+  {
+   "name": "Carmen Morales",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Anthony Verrelli",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-015"
+  },
+  {
+   "name": "Sterley Stanley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "William Sampson",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-031"
+  },
+  {
+   "name": "Luanne Peterpaul",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-011"
   }
  ],
  "votes": [
@@ -96,13 +130,31 @@
    "no": 0,
    "result": "pass",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/A4733"
+  },
+  {
+   "date": "2026-12-14",
+   "chamber": "lower",
+   "motion": "Assembly Appropriations Committee: Reported Favorably",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4733"
+  },
+  {
+   "date": "2026-12-17",
+   "chamber": "lower",
+   "motion": "Assembly Floor: Third Reading - Final Passage",
+   "yes": 62,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4733"
   }
  ],
  "signals": {
-  "days_since_action": 217,
+  "days_since_action": 15,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.1
+  "momentum": 0.575
  },
  "lobbying": [],
  "similar_bills": [],
@@ -114,8 +166,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NJ/bill/A4733/2026",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

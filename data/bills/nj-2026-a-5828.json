@@ -7,18 +7,18 @@
  },
  "session": "2026-2027 Regular Session",
  "identifier": "A5828",
- "title": "Revises law on data brokers and disclosure of personal information.",
+ "title": "Modifies laws on data brokers and disclosure of personal information.",
  "summary": {
   "text": null,
   "source": "title_only",
   "url": null
  },
- "tier": 2,
- "inclusion_reason": "defines an AI term inside a broader bill",
+ "tier": 0,
+ "inclusion_reason": "no core AI terms (weak terms only, or none)",
  "topics": [],
  "topics_overridden": false,
- "stage": "in_committee",
- "cleared_committee": false,
+ "stage": "passed_both",
+ "cleared_committee": true,
  "stage_history": [
   {
    "stage": "introduced",
@@ -27,18 +27,26 @@
   {
    "stage": "in_committee",
    "date": "2026-12-03"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-12-17"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-12-17"
   }
  ],
  "dates": {
   "introduced": "2026-12-03",
-  "last_action": "2026-12-03",
+  "last_action": "2026-12-17",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "Introduced, Referred to Assembly State and Local Government Committee",
-  "chamber": "lower"
+  "text": "Passed Senate (Passed Both Houses) (36-3)",
+  "chamber": "upper"
  },
  "sponsors": [
   {
@@ -46,27 +54,87 @@
    "party": "D",
    "role": "primary",
    "district": "HD-005"
+  },
+  {
+   "name": "John McKeon",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-027"
+  },
+  {
+   "name": "Raj Mukherji",
+   "party": "D",
+   "role": "primary",
+   "district": "SD-032"
   }
  ],
- "votes": [],
+ "votes": [
+  {
+   "date": "2026-12-10",
+   "chamber": "lower",
+   "motion": "Assembly State and Local Government Committee: Reported with Amendments",
+   "yes": 5,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5828"
+  },
+  {
+   "date": "2026-12-14",
+   "chamber": "lower",
+   "motion": "Assembly Appropriations Committee: Reported with Substitution",
+   "yes": 10,
+   "no": 4,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5828"
+  },
+  {
+   "date": "2026-12-17",
+   "chamber": "upper",
+   "motion": "Senate Floor: Substitute for S5045 (Voice Vote)",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5828"
+  },
+  {
+   "date": "2026-12-17",
+   "chamber": "lower",
+   "motion": "Assembly Floor: Third Reading - Final Passage",
+   "yes": 46,
+   "no": 22,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5828"
+  },
+  {
+   "date": "2026-12-17",
+   "chamber": "upper",
+   "motion": "Senate Floor: Third Reading - Final Passage",
+   "yes": 36,
+   "no": 3,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5828"
+  }
+ ],
  "signals": {
-  "days_since_action": 28,
-  "bipartisan_share": null,
+  "days_since_action": 15,
+  "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.184
+  "momentum": 0.767
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
- "text_url": "https://pub.njleg.gov/Bills/2026/A6000/5828_I1.HTM",
+ "text_url": "https://pub.njleg.gov/Bills/2026/A6000/5828_U1.HTM",
  "has_text": true,
- "flags": [],
+ "flags": [
+  "AI provisions removed in a later version"
+ ],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NJ/bill/A5828/2026",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

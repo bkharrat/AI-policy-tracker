@@ -17,15 +17,15 @@
   }
  },
  "backfill_done": true,
- "last_sync": "2026-12-31T16:36:00",
+ "last_sync": "2027-01-01T16:52:00",
  "incremental": {
-  "since": "2026-12-30T10:20:57",
-  "started": "2026-12-31T16:36:00",
+  "since": "2026-12-31T10:36:00",
+  "started": "2027-01-01T16:52:00",
   "cursors": {
    "0": {
-    "next_page": 3,
+    "next_page": 2,
     "done": true,
-    "max_page": 2
+    "max_page": 1
    },
    "1": {
     "next_page": 2,
@@ -33,12 +33,12 @@
     "max_page": 1
    },
    "2": {
-    "next_page": 9,
+    "next_page": 5,
     "done": true,
-    "max_page": 8
+    "max_page": 4
    }
   }
  },
- "sessions_synced": "2026-12-31",
+ "sessions_synced": "2027-01-01",
  "backfill_started": "2026-12-09T08:05:25"
 }

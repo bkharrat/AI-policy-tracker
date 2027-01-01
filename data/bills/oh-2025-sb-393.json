@@ -9,7 +9,7 @@
  "identifier": "SB393",
  "title": "Regards sexually oriented offenses involving juveniles, animals",
  "summary": {
-  "text": "To amend sections 959.99, 2907.04, 2907.05, 2907.321, 2907.322, 2907.323, 2929.14, and 2950.01 and to enact section 2941.1427 of the Revised Code to make changes to various sexually oriented offenses involving juvenile victims.",
+  "text": "To amend sections 959.99, 1349.10, 1349.101, 2907.04, 2907.05, 2907.321, 2907.322, 2907.323, 2929.14, and 2950.01 and to enact section 2941.1427 of the Revised Code to make changes to various sexually oriented offenses involving juvenile victims and to designate specified provisions of law as the Innocence Act, clarify the Attorney General's enforcement authority regarding individuals accessing material or a performance that is obscene or harmful to juveniles, and to remove related geofencing requirements.",
   "source": "state_digest",
   "url": null
  },
@@ -19,7 +19,7 @@
   "sexual-deepfakes"
  ],
  "topics_overridden": false,
- "stage": "passed_one_chamber",
+ "stage": "passed_both",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -29,18 +29,22 @@
   {
    "stage": "passed_one_chamber",
    "date": "2026-05-20"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-12-16"
   }
  ],
  "dates": {
   "introduced": "2026-03-23",
-  "last_action": "2026-05-27",
+  "last_action": "2026-12-21",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "Referred to committee: Judiciary",
-  "chamber": "lower"
+  "text": "Sent To The Governor",
+  "chamber": null
  },
  "sponsors": [
   {
@@ -150,6 +154,216 @@
    "party": "R",
    "role": "primary",
    "district": "SD-017"
+  },
+  {
+   "name": "Sean Brennan",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-014"
+  },
+  {
+   "name": "Gary Click",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-088"
+  },
+  {
+   "name": "Jack Daniels",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-032"
+  },
+  {
+   "name": "Steve Demetriou",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-035"
+  },
+  {
+   "name": "Michael Dovilla",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-007"
+  },
+  {
+   "name": "Haraz Ghanbari",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-075"
+  },
+  {
+   "name": "Derrick Hall",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-034"
+  },
+  {
+   "name": "Thomas Hall",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-046"
+  },
+  {
+   "name": "Adam Holmes",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-097"
+  },
+  {
+   "name": "Marilyn John",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-076"
+  },
+  {
+   "name": "Mark Johnson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-092"
+  },
+  {
+   "name": "Adam Mathews",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-056"
+  },
+  {
+   "name": "Ty Mathews",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-083"
+  },
+  {
+   "name": "Kevin Miller",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-069"
+  },
+  {
+   "name": "Melanie Miller",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-067"
+  },
+  {
+   "name": "Johnathan Newman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-080"
+  },
+  {
+   "name": "Mike Odioso",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-030"
+  },
+  {
+   "name": "Scott Oelslager",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-048"
+  },
+  {
+   "name": "Phil Plummer",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-039"
+  },
+  {
+   "name": "Tracy Richardson",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-086"
+  },
+  {
+   "name": "Monica Robb Blasdel",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-079"
+  },
+  {
+   "name": "Allison Russo",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-007"
+  },
+  {
+   "name": "Jodi Salvo",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-051"
+  },
+  {
+   "name": "Nick Santucci",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-064"
+  },
+  {
+   "name": "Jean Schmidt",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-062"
+  },
+  {
+   "name": "Mark Sigrist",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-010"
+  },
+  {
+   "name": "Eric Synenberg",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-021"
+  },
+  {
+   "name": "Cecil Thomas",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-025"
+  },
+  {
+   "name": "David Thomas",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-065"
+  },
+  {
+   "name": "Daniel Troy",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-023"
+  },
+  {
+   "name": "Andrea White",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-036"
+  },
+  {
+   "name": "Josh Williams",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-044"
+  },
+  {
+   "name": "Bernard Willis",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-074"
+  },
+  {
+   "name": "Heidi Workman",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-072"
+  },
+  {
+   "name": "Tom Young",
+   "party": "R",
+   "role": "primary",
+   "district": "HD-037"
   }
  ],
  "votes": [
@@ -170,26 +384,53 @@
    "no": 0,
    "result": "pass",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb393/votes"
+  },
+  {
+   "date": "2026-12-16",
+   "chamber": "upper",
+   "motion": "Senate Passed",
+   "yes": 24,
+   "no": 8,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb393/votes"
+  },
+  {
+   "date": "2026-12-16",
+   "chamber": "lower",
+   "motion": "House Passed",
+   "yes": 95,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb393/votes"
+  },
+  {
+   "date": "2026-12-16",
+   "chamber": "lower",
+   "motion": "House Favorable Passage",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb393/votes"
   }
  ],
  "signals": {
-  "days_since_action": 218,
-  "bipartisan_share": 0.333,
+  "days_since_action": 11,
+  "bipartisan_share": 0.245,
   "lobbying_filings": 0,
-  "momentum": 0.3
+  "momentum": 0.776
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
- "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb393/02_PS/pdf/",
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb393/05_EN/pdf/",
  "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/OH/bill/SB393/2025",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

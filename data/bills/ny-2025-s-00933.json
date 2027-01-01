@@ -23,7 +23,7 @@
   "task-forces-studies"
  ],
  "topics_overridden": false,
- "stage": "passed_one_chamber",
+ "stage": "dead",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -37,6 +37,10 @@
   {
    "stage": "passed_one_chamber",
    "date": "2025-05-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-03-05"
   }
  ],
  "dates": {
@@ -124,10 +128,10 @@
   }
  ],
  "signals": {
-  "days_since_action": 301,
+  "days_since_action": 302,
   "bipartisan_share": 0.25,
   "lobbying_filings": 0,
-  "momentum": 0.3
+  "momentum": 0.0
  },
  "lobbying": [],
  "similar_bills": [],
@@ -139,8 +143,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NY/bill/S00933/2025",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

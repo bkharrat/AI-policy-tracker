@@ -19,7 +19,7 @@
   "election-deepfakes"
  ],
  "topics_overridden": false,
- "stage": "in_committee",
+ "stage": "dead",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -29,17 +29,21 @@
   {
    "stage": "in_committee",
    "date": "2026-11-10"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-12-15"
   }
  ],
  "dates": {
   "introduced": "2025-07-07",
-  "last_action": "2026-11-10",
+  "last_action": "2026-12-15",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "Reported - Re-referred to Technology and Innovation: Rules and Reference",
+  "text": "Reported - Amended: Technology and Innovation",
   "chamber": "lower"
  },
  "sponsors": [
@@ -80,26 +84,35 @@
    "no": 0,
    "result": "pass",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb392/votes"
+  },
+  {
+   "date": "2026-12-15",
+   "chamber": "lower",
+   "motion": "House Favorable Passage",
+   "yes": 7,
+   "no": 5,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb392/votes"
   }
  ],
  "signals": {
-  "days_since_action": 51,
+  "days_since_action": 17,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.172
+  "momentum": 0.0
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
- "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb392/02_RCH/pdf/",
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb392/03_RH/pdf/",
  "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/OH/bill/HB392/2025",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

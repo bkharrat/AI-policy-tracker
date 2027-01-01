@@ -17,7 +17,7 @@
  "inclusion_reason": "defines an AI term inside a broader bill",
  "topics": [],
  "topics_overridden": false,
- "stage": "passed_one_chamber",
+ "stage": "passed_both",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -31,18 +31,22 @@
   {
    "stage": "passed_one_chamber",
    "date": "2026-10-22"
+  },
+  {
+   "stage": "passed_both",
+   "date": "2026-12-17"
   }
  ],
  "dates": {
   "introduced": "2026-05-18",
-  "last_action": "2026-11-16",
+  "last_action": "2026-12-17",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "Reported out of Assembly Comm. with Amendments, 2nd Reading",
-  "chamber": "lower"
+  "text": "Passed Senate (Passed Both Houses) (39-0)",
+  "chamber": "upper"
  },
  "sponsors": [
   {
@@ -56,6 +60,24 @@
    "party": "D",
    "role": "primary",
    "district": "SD-033"
+  },
+  {
+   "name": "Christopher Tully",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-038"
+  },
+  {
+   "name": "Andrea Katz",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-008"
+  },
+  {
+   "name": "Rosy Bagolie",
+   "party": "D",
+   "role": "primary",
+   "district": "HD-027"
   },
   {
    "name": "Angela Mcknight",
@@ -92,6 +114,24 @@
    "party": "D",
    "role": "cosponsor",
    "district": "SD-015"
+  },
+  {
+   "name": "Katie Brennan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Sterley Stanley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
+  },
+  {
+   "name": "Roy Freiman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
   }
  ],
  "votes": [
@@ -121,13 +161,40 @@
    "no": 0,
    "result": "pass",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/S4304"
+  },
+  {
+   "date": "2026-12-17",
+   "chamber": "lower",
+   "motion": "Assembly Floor: Substitute for A2774 (Voice Vote)",
+   "yes": 0,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4304"
+  },
+  {
+   "date": "2026-12-17",
+   "chamber": "lower",
+   "motion": "Assembly Floor: Third Reading - Final Passage",
+   "yes": 74,
+   "no": 2,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4304"
+  },
+  {
+   "date": "2026-12-17",
+   "chamber": "upper",
+   "motion": "Senate Floor: Concur in Assembly Amendments",
+   "yes": 39,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4304"
   }
  ],
  "signals": {
-  "days_since_action": 45,
-  "bipartisan_share": 0.125,
+  "days_since_action": 15,
+  "bipartisan_share": 0.071,
   "lobbying_filings": 0,
-  "momentum": 0.525
+  "momentum": 0.767
  },
  "lobbying": [],
  "similar_bills": [],
@@ -139,8 +206,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NJ/bill/S4304/2026",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

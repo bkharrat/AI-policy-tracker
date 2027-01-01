@@ -9,18 +9,19 @@
  "identifier": "SB163",
  "title": "Regards AI images, simulated child porn, replica identity fraud",
  "summary": {
-  "text": "To amend sections 1345.51, 2907.321, 2907.322, 2907.323, and 2913.49 and to enact sections 1349.13 and 1349.14 of the Revised Code to require AI-generated products to have a watermark, to prohibit simulated child pornography, and to prohibit identity fraud using a replica of a person.",
+  "text": "To amend sections 1345.51, 2907.321, 2907.322, 2907.323, and 2913.49 and to enact sections 1349.13 and 1349.14 of the Revised Code to require AI-generated products to have a watermark, to prohibit simulated child pornography,to prohibit identity fraud using a replica of a person, and to create a Critical Infrastructure Risk Operations Center.",
   "source": "state_digest",
   "url": null
  },
  "tier": 1,
  "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
+  "employment",
   "sexual-deepfakes",
   "disclosure-labeling"
  ],
  "topics_overridden": false,
- "stage": "passed_one_chamber",
+ "stage": "dead",
  "cleared_committee": true,
  "stage_history": [
   {
@@ -30,17 +31,21 @@
   {
    "stage": "passed_one_chamber",
    "date": "2026-05-20"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-12-15"
   }
  ],
  "dates": {
   "introduced": "2025-04-01",
-  "last_action": "2026-05-27",
+  "last_action": "2026-12-15",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "Referred to committee: Technology and Innovation",
+  "text": "Reported - Substitute: Technology and Innovation",
   "chamber": "lower"
  },
  "sponsors": [
@@ -189,26 +194,35 @@
    "no": 0,
    "result": "pass",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb163/votes"
+  },
+  {
+   "date": "2026-12-15",
+   "chamber": "lower",
+   "motion": "House Favorable Passage",
+   "yes": 12,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/sb163/votes"
   }
  ],
  "signals": {
-  "days_since_action": 218,
+  "days_since_action": 17,
   "bipartisan_share": 0.286,
   "lobbying_filings": 0,
-  "momentum": 0.3
+  "momentum": 0.0
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
- "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb163/02_PS/pdf/",
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb163/03_RH/pdf/",
  "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/OH/bill/SB163/2025",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

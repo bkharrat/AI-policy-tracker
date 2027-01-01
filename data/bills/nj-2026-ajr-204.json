@@ -14,22 +14,31 @@
   "url": null
  },
  "tier": 1,
- "inclusion_reason": "AI term in title; no text available yet",
+ "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [],
  "topics_overridden": false,
- "stage": "introduced",
+ "stage": "in_committee",
  "cleared_committee": false,
- "stage_history": [],
+ "stage_history": [
+  {
+   "stage": "introduced",
+   "date": "2026-12-10"
+  },
+  {
+   "stage": "in_committee",
+   "date": "2026-12-10"
+  }
+ ],
  "dates": {
-  "introduced": "2026-12-31",
-  "last_action": "2026-12-31",
+  "introduced": "2026-12-10",
+  "last_action": "2026-12-10",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "",
-  "chamber": null
+  "text": "Introduced, Referred to Assembly Education Committee",
+  "chamber": "lower"
  },
  "sponsors": [
   {
@@ -37,27 +46,33 @@
    "party": "D",
    "role": "primary",
    "district": "HD-008"
+  },
+  {
+   "name": "Michael Venezia",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
   }
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 0,
-  "bipartisan_share": null,
+  "days_since_action": 22,
+  "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.1
+  "momentum": 0.188
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
- "text_url": null,
- "has_text": false,
+ "text_url": "https://pub.njleg.gov/Bills/2026/AJR/204_I1.HTM",
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NJ/bill/AJR204/2026",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

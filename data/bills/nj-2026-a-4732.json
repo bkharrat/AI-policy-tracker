@@ -7,7 +7,7 @@
  },
  "session": "2026-2027 Regular Session",
  "identifier": "A4732",
- "title": "Requires artificial intelligence companion operators to provide notifications that users are not communicating with human.",
+ "title": "Requires artificial intelligence companion operators to provide notifications that users are not communicating with human and prohibits children's toys that include artificial intelligence companions.",
  "summary": {
   "text": null,
   "source": "title_only",
@@ -17,11 +17,12 @@
  "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [
   "chatbots-minors",
-  "disclosure-labeling"
+  "disclosure-labeling",
+  "health-care"
  ],
  "topics_overridden": false,
- "stage": "in_committee",
- "cleared_committee": false,
+ "stage": "passed_one_chamber",
+ "cleared_committee": true,
  "stage_history": [
   {
    "stage": "introduced",
@@ -30,17 +31,21 @@
   {
    "stage": "in_committee",
    "date": "2026-03-10"
+  },
+  {
+   "stage": "passed_one_chamber",
+   "date": "2026-12-17"
   }
  ],
  "dates": {
   "introduced": "2026-03-10",
-  "last_action": "2026-09-17",
+  "last_action": "2026-12-17",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "Reported and Referred to Assembly Appropriations Committee",
+  "text": "Passed by the Assembly (69-1-5)",
   "chamber": "lower"
  },
  "sponsors": [
@@ -109,6 +114,30 @@
    "party": "D",
    "role": "cosponsor",
    "district": "HD-008"
+  },
+  {
+   "name": "Carmen Morales",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-034"
+  },
+  {
+   "name": "Roy Freiman",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-016"
+  },
+  {
+   "name": "Katie Brennan",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-032"
+  },
+  {
+   "name": "Sterley Stanley",
+   "party": "D",
+   "role": "cosponsor",
+   "district": "HD-018"
   }
  ],
  "votes": [
@@ -129,26 +158,44 @@
    "no": 0,
    "result": "pass",
    "url": "https://www.njleg.state.nj.us/bill-search/2026/A4732"
+  },
+  {
+   "date": "2026-12-14",
+   "chamber": "lower",
+   "motion": "Assembly Appropriations Committee: Reported with Amendments",
+   "yes": 10,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4732"
+  },
+  {
+   "date": "2026-12-17",
+   "chamber": "lower",
+   "motion": "Assembly Floor: Third Reading - Final Passage",
+   "yes": 69,
+   "no": 1,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4732"
   }
  ],
  "signals": {
-  "days_since_action": 105,
-  "bipartisan_share": 0.182,
+  "days_since_action": 15,
+  "bipartisan_share": 0.133,
   "lobbying_filings": 0,
-  "momentum": 0.142
+  "momentum": 0.575
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
- "text_url": "https://pub.njleg.gov/Bills/2026/A5000/4732_I1.HTM",
+ "text_url": "https://pub.njleg.gov/Bills/2026/A5000/4732_R1.HTM",
  "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NJ/bill/A4732/2026",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

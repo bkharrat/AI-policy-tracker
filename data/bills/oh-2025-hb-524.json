@@ -9,7 +9,7 @@
  "identifier": "HB524",
  "title": "Impose penalties for AI models suggesting harming self or another",
  "summary": {
-  "text": "To amend section 5119.84 and to enact sections 109.96, 109.961, 109.962, 109.963, 109.964, 109.965, 109.966, 109.967, 109.968, 109.969, 109.9610, 109.9611, 109.9612, 109.9613, 109.9614, 109.9615, and 109.9616 of the Revised Code to impose penalties on entities whose AI models suggest harming one's self or another person.",
+  "text": "To amend sections 1345.51 and 5119.84 and to enact sections 109.96, 109.961, 109.962, 109.963, 109.964, 109.965, 109.966, 109.967, 109.968, 109.969, 109.9610, 109.9611, 109.9612, 109.9613, 109.9614, 109.9615, and 109.9616 of the Revised Code to impose penalties on entities whose AI models suggest harming one's self or another person.",
   "source": "state_digest",
   "url": null
  },
@@ -17,8 +17,8 @@
  "inclusion_reason": "AI term in title, confirmed by the text",
  "topics": [],
  "topics_overridden": false,
- "stage": "in_committee",
- "cleared_committee": false,
+ "stage": "dead",
+ "cleared_committee": true,
  "stage_history": [
   {
    "stage": "introduced",
@@ -27,17 +27,21 @@
   {
    "stage": "in_committee",
    "date": "2025-10-22"
+  },
+  {
+   "stage": "dead",
+   "date": "2026-12-14"
   }
  ],
  "dates": {
   "introduced": "2025-10-15",
-  "last_action": "2025-10-22",
+  "last_action": "2026-12-14",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "Referred to committee: Technology and Innovation",
+  "text": "Reported - Amended: Technology and Innovation",
   "chamber": "lower"
  },
  "sponsors": [
@@ -162,25 +166,35 @@
    "district": "HD-072"
   }
  ],
- "votes": [],
+ "votes": [
+  {
+   "date": "2026-12-14",
+   "chamber": "lower",
+   "motion": "House Favorable Passage",
+   "yes": 9,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb524/votes"
+  }
+ ],
  "signals": {
-  "days_since_action": 435,
+  "days_since_action": 18,
   "bipartisan_share": 0.2,
   "lobbying_filings": 0,
-  "momentum": 0.1
+  "momentum": 0.0
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
- "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb524/00_IN/pdf/",
+ "text_url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb524/01_RH/pdf/",
  "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/OH/bill/HB524/2025",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

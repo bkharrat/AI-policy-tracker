@@ -16,7 +16,8 @@
  "tier": 1,
  "inclusion_reason": "Reviewed individually: Requires very large frontier AI developers to file research and development reports (amends the frontier AI transparency law)",
  "topics": [
-  "frontier-models"
+  "frontier-models",
+  "employment"
  ],
  "topics_overridden": false,
  "stage": "introduced",
@@ -48,23 +49,23 @@
  ],
  "votes": [],
  "signals": {
-  "days_since_action": 23,
+  "days_since_action": 24,
   "bipartisan_share": null,
   "lobbying_filings": 0,
-  "momentum": 0.094
+  "momentum": 0.093
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
- "text_url": null,
- "has_text": false,
+ "text_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27#99INT",
+ "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/CA/bill/SB27/2027",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

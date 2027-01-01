@@ -39,14 +39,14 @@
  ],
  "dates": {
   "introduced": "2025-02-11",
-  "last_action": "2025-10-01",
+  "last_action": "2026-12-16",
   "enacted": "2025-06-30",
   "effective": null,
   "session_ends": null
  },
  "last_action": {
   "text": "Item passed notwithstanding objections of the Governor",
-  "chamber": "upper"
+  "chamber": "lower"
  },
  "sponsors": [
   {
@@ -287,13 +287,58 @@
    "no": 11,
    "result": "pass",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb96/votes"
+  },
+  {
+   "date": "2026-12-16",
+   "chamber": "upper",
+   "motion": "Senate Passed",
+   "yes": 19,
+   "no": 13,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb96/votes"
+  },
+  {
+   "date": "2026-12-16",
+   "chamber": "lower",
+   "motion": "House Passed",
+   "yes": 52,
+   "no": 44,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb96/votes"
+  },
+  {
+   "date": "2026-12-16",
+   "chamber": "lower",
+   "motion": "House Passed",
+   "yes": 48,
+   "no": 47,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb96/votes"
+  },
+  {
+   "date": "2026-12-16",
+   "chamber": "lower",
+   "motion": "House Passed",
+   "yes": 52,
+   "no": 40,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb96/votes"
+  },
+  {
+   "date": "2026-12-16",
+   "chamber": "lower",
+   "motion": "House Passed",
+   "yes": 63,
+   "no": 32,
+   "result": "pass",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hb96/votes"
   }
  ],
  "signals": {
-  "days_since_action": 456,
+  "days_since_action": 16,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.5
+  "momentum": 0.956
  },
  "lobbying": [],
  "similar_bills": [],
@@ -305,8 +350,8 @@
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/OH/bill/HB96/2025",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }

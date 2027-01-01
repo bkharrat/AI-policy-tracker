@@ -60,10 +60,23 @@
  "signals": {
   "days_since_action": 15,
   "bipartisan_share": null,
-  "lobbying_filings": 0,
+  "lobbying_filings": 2,
   "momentum": 0.192
  },
- "lobbying": [],
+ "lobbying": [
+  {
+   "client": "EMD SERONO, INC.",
+   "registrant": "THE D MAJOR GROUP",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/e976ea6d-d0ac-4b1d-bafc-85e6a1d8560d/print/"
+  },
+  {
+   "client": "JEWISH FEDERATIONS OF NORTH AMERICA",
+   "registrant": "THE JEWISH FEDERATIONS OF NORTH AMERICA",
+   "period": "2026 Q4",
+   "url": "https://lda.gov/filings/public/filing/c44a5ae2-cb17-4a2d-8941-5e6e3decb9fb/print/"
+  }
+ ],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://www.congress.gov/bill/119th-congress/house-bill/11244/text",

@@ -7,7 +7,7 @@
  },
  "session": "2026-2027 Regular Session",
  "identifier": "A5090",
- "title": "\"GAI Accountability Act;\" imposes civil penalties on generative artificial intelligence platforms engaging in harmful activity, including exploitation of children.",
+ "title": "\"AI Accountability Act;\" imposes civil penalties on generative artificial intelligence engaging in harmful activity, including facilitation of crimes.",
  "summary": {
   "text": null,
   "source": "title_only",
@@ -15,9 +15,7 @@
  },
  "tier": 1,
  "inclusion_reason": "AI term in title, confirmed by the text",
- "topics": [
-  "sexual-deepfakes"
- ],
+ "topics": [],
  "topics_overridden": false,
  "stage": "in_committee",
  "cleared_committee": false,
@@ -33,13 +31,13 @@
  ],
  "dates": {
   "introduced": "2026-05-14",
-  "last_action": "2026-05-14",
+  "last_action": "2026-12-10",
   "enacted": null,
   "effective": null,
   "session_ends": null
  },
  "last_action": {
-  "text": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+  "text": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Appropriations Committee",
   "chamber": "lower"
  },
  "sponsors": [
@@ -68,25 +66,35 @@
    "district": "HD-034"
   }
  ],
- "votes": [],
+ "votes": [
+  {
+   "date": "2026-12-10",
+   "chamber": "lower",
+   "motion": "Assembly Science, Innovation and Technology Committee: Reported with Amendments",
+   "yes": 5,
+   "no": 0,
+   "result": "pass",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5090"
+  }
+ ],
  "signals": {
-  "days_since_action": 231,
+  "days_since_action": 22,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.1
+  "momentum": 0.188
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
- "text_url": "https://pub.njleg.gov/Bills/2026/A5500/5090_I1.HTM",
+ "text_url": "https://pub.njleg.gov/Bills/2026/A5500/5090_R1.HTM",
  "has_text": true,
  "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NJ/bill/A5090/2026",
-   "retrieved_at": "2026-12-31T16:40:13Z"
+   "retrieved_at": "2027-01-01T16:55:05Z"
   }
  ],
- "updated_at": "2026-12-31T16:40:13Z"
+ "updated_at": "2027-01-01T16:55:05Z"
 }
