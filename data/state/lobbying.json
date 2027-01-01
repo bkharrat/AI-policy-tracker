@@ -5,7 +5,7 @@
 },
 "cursor": {
 "2025": "2026-12-29T16:09:27-05:00",
-"2026": "2026-12-31T08:08:49-05:00"
+"2026": "2027-01-01T06:23:00-05:00"
 },
 "filings": {
 "00022630-493c-4002-b9ac-cd2a81520638": {
@@ -42,7 +42,8 @@
 "ai": [],
 "amount": 105000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "BOARD OF REGENTS OF UNIVERSITY OF WISCONSIN SYSTEM",
 "client_id": 165419,
@@ -249,6 +250,22 @@
 "self": true,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/002b3f00-dbe7-4cd5-bb19-4831a7d83705/print/"
+},
+"002c79b2-d51a-4f31-9b96-7165ca2bf9cb": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "WAKE FOREST UNIVERSITY",
+"client_id": 64892,
+"period": "2026 Q3",
+"posted": "2026-10-20T12:13:56-04:00",
+"registrant": "DLA PIPER LLP (US)",
+"registrant_id": 76855,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/002c79b2-d51a-4f31-9b96-7165ca2bf9cb/print/"
 },
 "002dd934-7a3d-42df-8b8b-ac6227ce1f0c": {
 "ai": [],
@@ -6036,6 +6053,38 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/037a041e-1c16-402e-9d91-7fd81df9fb44/print/"
 },
+"037e2d18-a436-4aa5-bab7-9010d9fed49f": {
+"ai": [],
+"amount": 70000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "UNIVERSITY OF VIRGINIA",
+"client_id": 147165,
+"period": "2026 Q3",
+"posted": "2026-10-28T20:32:35-04:00",
+"registrant": "UNIVERSITY OF VIRGINIA",
+"registrant_id": 39542,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/037e2d18-a436-4aa5-bab7-9010d9fed49f/print/"
+},
+"037f8875-2ee2-4bb5-a757-9fa5df013cef": {
+"ai": [],
+"amount": 25000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "WAKE FOREST UNIVERSITY",
+"client_id": 59726,
+"period": "2026 Q3",
+"posted": "2026-10-05T13:07:24-04:00",
+"registrant": "WAKE FOREST UNIVERSITY",
+"registrant_id": 401108304,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/037f8875-2ee2-4bb5-a757-9fa5df013cef/print/"
+},
 "0381968b-458f-497b-82e1-5f72ea18c8c1": {
 "ai": [
 "Manufacturing Workforce Training Quantum Networking and Computing Artificial Intelligence"
@@ -7658,6 +7707,7 @@
 "ai": [],
 "amount": 55000.0,
 "bills": [
+"us-119-s-4668",
 "us-119-s-5526"
 ],
 "client": "OREGON STATE UNIVERSITY",
@@ -9472,6 +9522,7 @@
 "us-119-s-323",
 "us-119-s-328",
 "us-119-s-4557",
+"us-119-s-4668",
 "us-119-s-4728",
 "us-119-s-4784",
 "us-119-s-503",
@@ -11551,7 +11602,8 @@
 "ai": [],
 "amount": 260000.0,
 "bills": [
-"us-119-s-1071"
+"us-119-s-1071",
+"us-119-s-4668"
 ],
 "client": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION",
 "client_id": 158169,
@@ -12512,6 +12564,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/06ea6567-0738-42bf-82b3-e31f08e06dee/print/"
 },
+"06ebf552-4d70-45f0-96d0-847621337950": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "OHIO UNIVERSITY",
+"client_id": 51359,
+"period": "2026 Q3",
+"posted": "2026-10-19T07:09:26-04:00",
+"registrant": "VAN SCOYOC ASSOCIATES",
+"registrant_id": 39837,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/06ebf552-4d70-45f0-96d0-847621337950/print/"
+},
 "06ee8a4f-40cc-4596-9104-de151632908c": {
 "ai": [
 "Artificial intelligence and cybersecurity issues; Defense Cybersecurity; Cybersecurity tax issues; Small business cybersecurity; AI Insights Act; CDM Modernization Act.",
@@ -12752,6 +12820,7 @@
 "us-119-hr-7757",
 "us-119-hr-8800",
 "us-119-s-4046",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "NATIONAL ASSN OF INDEPENDENT COLLEGES & UNIVERSITIES",
@@ -14418,6 +14487,7 @@
 "us-119-hr-8800",
 "us-119-s-1071",
 "us-119-s-3565",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "CHARTER COMMUNICATIONS INC",
@@ -15030,7 +15100,8 @@
 ],
 "amount": 10000.0,
 "bills": [
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "NATIONAL BASKETBALL PLAYERS ASSOCIATION",
 "client_id": 213721,
@@ -16044,6 +16115,22 @@
 "type": "3A",
 "url": "https://lda.gov/filings/public/filing/08ca7aad-11d2-45ff-8f10-9df788bf02b6/print/"
 },
+"08ca986f-3cb7-40c0-af55-02a2521d9918": {
+"ai": [],
+"amount": 90000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "UNIVERSITY OF NORTH CAROLINA AT CHAPEL HILL",
+"client_id": 169286,
+"period": "2026 Q2",
+"posted": "2026-07-20T09:45:55-04:00",
+"registrant": "DLA PIPER LLP (US)",
+"registrant_id": 76855,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/08ca986f-3cb7-40c0-af55-02a2521d9918/print/"
+},
 "08cc300a-2034-40e9-b82e-2d5250545e58": {
 "ai": [
 "infant health Health care workplace violence and worker safety Artificial intelligence in healthcare Medicaid Disproportionate Hospital Share cuts Cybersecurity and privacy issues for hospitals and he"
@@ -16107,6 +16194,22 @@
 "self": true,
 "type": "4A",
 "url": "https://lda.gov/filings/public/filing/08cffd25-111e-4342-aa74-a74257d60bbb/print/"
+},
+"08d275d5-bcc6-4b6e-80c2-23f870d877ce": {
+"ai": [],
+"amount": null,
+"bills": [
+"us-119-s-4668"
+],
+"client": "CORNERSTONE GOVERNMENT AFFAIRS OBO NATIONAL HOCKEY LEAGUE",
+"client_id": 54317,
+"period": "2026 Q2",
+"posted": "2026-07-15T09:39:31-04:00",
+"registrant": "JGB & ASSOCIATES, LLC",
+"registrant_id": 401017872,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/08d275d5-bcc6-4b6e-80c2-23f870d877ce/print/"
 },
 "08d9e68b-595f-4c29-bfbb-1510d225befb": {
 "ai": [],
@@ -19097,6 +19200,7 @@
 "us-119-hr-1",
 "us-119-hr-8495",
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "UNIVERSITY OF CINCINNATI",
@@ -19170,6 +19274,22 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/0ab0bafb-7fbe-4304-b9c5-36c5e10e1a31/print/"
+},
+"0ab28085-ed07-4ef0-8d79-395c0a4ed510": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "VAN SCOYOC ASSOCIATES, INC. OBO THE UNIVERSITY OF ALABAMA SYSTEM",
+"client_id": 58757,
+"period": "2026 Q3",
+"posted": "2026-10-20T12:24:47-04:00",
+"registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+"registrant_id": 401103475,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/0ab28085-ed07-4ef0-8d79-395c0a4ed510/print/"
 },
 "0abacf5c-a449-47e7-afdb-9897bbe295f1": {
 "ai": [],
@@ -20041,6 +20161,22 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/0b3df645-d4c9-4e96-9a73-94d9d99484b9/print/"
+},
+"0b40e767-3673-411c-a6d4-4ac5c86a3c81": {
+"ai": [],
+"amount": 140000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SYRACUSE UNIVERSITY",
+"client_id": 146407,
+"period": "2026 Q3",
+"posted": "2026-10-20T16:39:50-04:00",
+"registrant": "SYRACUSE UNIVERSITY",
+"registrant_id": 37540,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/0b40e767-3673-411c-a6d4-4ac5c86a3c81/print/"
 },
 "0b40f530-5c0f-44ba-8dd3-5149cd1d1546": {
 "ai": [],
@@ -23053,7 +23189,9 @@
 "0cfcdd28-cfe4-46cf-8419-c2ca699eaadb": {
 "ai": [],
 "amount": 30000.0,
-"bills": [],
+"bills": [
+"us-119-s-4668"
+],
 "client": "AMERICAN ASSOCIATION FOR JUSTICE",
 "client_id": 115785,
 "period": "2026 Q2",
@@ -25790,6 +25928,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/0e767a16-93b1-47c9-8b79-026deb15314e/print/"
 },
+"0e7743dd-30e4-4bb7-ae9f-38da2ce1192c": {
+"ai": [],
+"amount": 200000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SOUTHEASTERN CONFERENCE",
+"client_id": 73547,
+"period": "2026 Q3",
+"posted": "2026-10-20T14:35:33-04:00",
+"registrant": "KLEIN/JOHNSON GROUP",
+"registrant_id": 401104716,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/0e7743dd-30e4-4bb7-ae9f-38da2ce1192c/print/"
+},
 "0e79ac64-23be-487a-8f88-41237c025cff": {
 "ai": [],
 "amount": 60000.0,
@@ -26863,7 +27017,8 @@
 "ai": [],
 "amount": 50000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "UNIVERSITY OF DENVER",
 "client_id": 58368,
@@ -32845,7 +33000,8 @@
 ],
 "amount": 10000.0,
 "bills": [
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "NATIONAL FOOTBALL LEAGUE PLAYERS ASSOCIATION",
 "client_id": 213722,
@@ -38315,6 +38471,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/1588ca77-2cc5-4bc5-8fc9-019873c35845/print/"
 },
+"1589d8f9-562f-43e0-aa36-f079720aa4d3": {
+"ai": [],
+"amount": null,
+"bills": [
+"us-119-s-4668"
+],
+"client": "CAPITOL COUNSEL, LLC ON BEHALF OF AMERICAN FOOTBALL COACHES ASSOCIATION",
+"client_id": 63667,
+"period": "2026 Q2",
+"posted": "2026-07-20T16:44:59-04:00",
+"registrant": "CHET CULVER GROUP",
+"registrant_id": 401109108,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/1589d8f9-562f-43e0-aa36-f079720aa4d3/print/"
+},
 "158db249-bf7b-4639-80c2-13b6aadd9435": {
 "ai": [],
 "amount": 100000.0,
@@ -39367,7 +39539,8 @@
 "ai": [],
 "amount": 80000.0,
 "bills": [
-"us-119-hr-8800"
+"us-119-hr-8800",
+"us-119-s-4668"
 ],
 "client": "DUKE UNIVERSITY",
 "client_id": 64893,
@@ -39684,6 +39857,22 @@
 "self": true,
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/161a021e-d36e-4452-b2be-189aa3f3c88d/print/"
+},
+"161aa96a-261a-482d-8365-d5fbdb85b29a": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "STANFORD UNIVERSITY",
+"client_id": 64811,
+"period": "2026 Q3",
+"posted": "2026-10-20T10:21:26-04:00",
+"registrant": "AKIN GUMP STRAUSS HAUER & FELD",
+"registrant_id": 682,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/161aa96a-261a-482d-8365-d5fbdb85b29a/print/"
 },
 "161d1050-0c2c-4ebc-ae6f-1aa0506a9e64": {
 "ai": [],
@@ -41990,6 +42179,22 @@
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/1787f00b-ae81-4378-a878-04e4b63c500e/print/"
 },
+"178800ce-2967-49ac-9891-34c42c7d9e61": {
+"ai": [],
+"amount": 10000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "CAPITOL COUNSEL, LLC ON BEHALF OF AMERICAN FOOTBALL COACHES ASSOCIATION",
+"client_id": 63667,
+"period": "2026 Q3",
+"posted": "2026-10-19T15:37:53-04:00",
+"registrant": "CHET CULVER GROUP",
+"registrant_id": 401109108,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/178800ce-2967-49ac-9891-34c42c7d9e61/print/"
+},
 "178a888b-dc93-4d01-8398-3e05e0108c35": {
 "ai": [
 "Copyright issues relating to the Internet and technology companies; artificial intelligence"
@@ -42022,6 +42227,22 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/178dc71a-3b31-4686-8b9b-2600835952ec/print/"
+},
+"178dd40d-1878-4346-a7eb-721c27ba4c1a": {
+"ai": [],
+"amount": 90000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "UNIVERSITY OF NORTH CAROLINA AT CHAPEL HILL",
+"client_id": 169286,
+"period": "2026 Q3",
+"posted": "2026-10-20T16:29:47-04:00",
+"registrant": "DLA PIPER LLP (US)",
+"registrant_id": 76855,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/178dd40d-1878-4346-a7eb-721c27ba4c1a/print/"
 },
 "178e9f57-8787-42ed-b809-1144fd9daf4b": {
 "ai": [],
@@ -44025,6 +44246,22 @@
 "self": false,
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/1890bdbf-bf5e-4190-83a1-4e1d6e04a76c/print/"
+},
+"189115a1-e889-4c65-82d7-0cd6fe44b777": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "PAC-12 CONFERENCE",
+"client_id": 204060,
+"period": "2026 Q3",
+"posted": "2026-10-01T11:17:55-04:00",
+"registrant": "CASSIDY & ASSOCIATES, INC.",
+"registrant_id": 8453,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/189115a1-e889-4c65-82d7-0cd6fe44b777/print/"
 },
 "18915a63-cbb5-4b8a-8462-44993853daae": {
 "ai": [],
@@ -47144,7 +47381,8 @@
 "ai": [],
 "amount": 55000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "UNIVERSITY OF OREGON",
 "client_id": 147161,
@@ -47437,6 +47675,7 @@
 "amount": 27000.0,
 "bills": [
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "UNIVERSITY OF MARYLAND",
@@ -51690,6 +51929,7 @@
 "us-119-hr-791",
 "us-119-hr-8915",
 "us-119-s-4591",
+"us-119-s-4668",
 "us-119-s-5529"
 ],
 "client": "DISNEY WORLDWIDE SERVICES INC",
@@ -52360,6 +52600,22 @@
 "self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/1cd80adc-d54f-4fda-b42a-f40ef628689b/print/"
+},
+"1cdaecde-2b13-409c-a292-e5e7b7a0bda4": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "AMERICAN ASSOCIATION FOR JUSTICE",
+"client_id": 115785,
+"period": "2026 Q3",
+"posted": "2026-10-20T09:05:11-04:00",
+"registrant": "CUNEO GILBERT & LADUCA",
+"registrant_id": 11481,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/1cdaecde-2b13-409c-a292-e5e7b7a0bda4/print/"
 },
 "1cdd2aa1-2e8b-4af0-bea4-7bda58d3ff0e": {
 "ai": [],
@@ -54962,6 +55218,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/1e5c67ab-7af0-4435-a829-33604569daf1/print/"
 },
+"1e5fe136-1f3e-47ba-a2ac-a384dcc4b6bd": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "BIG 12 CONFERENCE",
+"client_id": 197106,
+"period": "2026 Q2",
+"posted": "2026-07-17T15:47:01-04:00",
+"registrant": "KIT BOND STRATEGIES",
+"registrant_id": 401025893,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/1e5fe136-1f3e-47ba-a2ac-a384dcc4b6bd/print/"
+},
 "1e603d12-7d8c-4736-930c-2bfdef033184": {
 "ai": [
 "Educate congressional staff on Palladyne AI capabilities and pursue defense authorization and appropriations language"
@@ -56153,6 +56425,22 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/1f073c8f-ded6-4c73-9bc8-af91649878fd/print/"
+},
+"1f07d999-082d-4acb-be26-4edb7325062f": {
+"ai": [],
+"amount": 150000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "THE BIG TEN CONFERENCE, INC",
+"client_id": 65206,
+"period": "2026 Q3",
+"posted": "2026-10-07T10:24:28-04:00",
+"registrant": "CASSIDY & ASSOCIATES, INC.",
+"registrant_id": 8453,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/1f07d999-082d-4acb-be26-4edb7325062f/print/"
 },
 "1f0afe96-5bff-43a1-974f-0fa8fd628e9e": {
 "ai": [
@@ -59062,7 +59350,8 @@
 "bills": [
 "us-119-hr-1",
 "us-119-hr-7273",
-"us-119-s-3923"
+"us-119-s-3923",
+"us-119-s-4668"
 ],
 "client": "UNIVERSITY OF WASHINGTON",
 "client_id": 147167,
@@ -59889,6 +60178,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/2121f15c-3c41-408f-9709-73db747f428b/print/"
 },
+"21246e5d-c57b-4bb1-b4fd-08793386adda": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "AMERICAN FOOTBALL COACHES ASSOCIATION",
+"client_id": 63666,
+"period": "2026 Q3",
+"posted": "2026-10-17T11:02:07-04:00",
+"registrant": "CAPITOL COUNSEL LLC",
+"registrant_id": 313715,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/21246e5d-c57b-4bb1-b4fd-08793386adda/print/"
+},
 "21280c13-40d1-46d4-aa4a-947fabfbd17e": {
 "ai": [
 "General issues related to AI and digital assets market structure"
@@ -60281,6 +60586,22 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/21654a1c-de21-4204-bc42-d22c530951e1/print/"
+},
+"2165b002-3ab1-4e1a-882d-6721086f8d2b": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "ARIZONA STATE UNIVERSITY",
+"client_id": 57992,
+"period": "2026 Q2",
+"posted": "2026-07-17T13:08:31-04:00",
+"registrant": "MEHLMAN CONSULTING, INC.",
+"registrant_id": 284950,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/2165b002-3ab1-4e1a-882d-6721086f8d2b/print/"
 },
 "216860fe-11e5-43c2-a998-b627e6c1410a": {
 "ai": [
@@ -62249,6 +62570,7 @@
 "us-119-hr-3838",
 "us-119-hr-8800",
 "us-119-hr-881",
+"us-119-s-4668",
 "us-119-s-4784",
 "us-119-s-853",
 "us-119-s-854"
@@ -62875,7 +63197,8 @@
 "amount": 1860000.0,
 "bills": [
 "us-119-hr-2794",
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "PARAMOUNT SKYDANCE CORPORATION",
 "client_id": 149483,
@@ -63159,6 +63482,22 @@
 "self": true,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/2352dd22-c705-4c0a-bf6b-e625bd37450e/print/"
+},
+"23533c48-01a3-4828-9247-90955afd9660": {
+"ai": [],
+"amount": 180000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "ATLANTIC COAST CONFERENCE",
+"client_id": 169515,
+"period": "2026 Q3",
+"posted": "2026-10-20T10:17:33-04:00",
+"registrant": "DLA PIPER LLP (US)",
+"registrant_id": 76855,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/23533c48-01a3-4828-9247-90955afd9660/print/"
 },
 "2354994a-866f-49ac-b0cb-3cd418cf0d38": {
 "ai": [
@@ -69459,7 +69798,8 @@
 ],
 "amount": 10000.0,
 "bills": [
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "NATIONAL BASKETBALL PLAYERS ASSOCIATION",
 "client_id": 213721,
@@ -69897,6 +70237,7 @@
 "amount": 20000.0,
 "bills": [
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "NATIONAL ATHLETIC TRAINERS' ASSOCIATION",
@@ -75419,7 +75760,8 @@
 "bills": [
 "us-119-hr-8800",
 "us-119-hr-9504",
-"us-119-s-4189"
+"us-119-s-4189",
+"us-119-s-4668"
 ],
 "client": "JOHNS HOPKINS UNIVERSITY",
 "client_id": 126905,
@@ -77062,7 +77404,8 @@
 ],
 "amount": 10000.0,
 "bills": [
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "NATIONAL BASKETBALL PLAYERS ASSOCIATION",
 "client_id": 213721,
@@ -83662,7 +84005,8 @@
 ],
 "amount": 10000.0,
 "bills": [
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "NATIONAL FOOTBALL LEAGUE PLAYERS ASSOCIATION",
 "client_id": 213722,
@@ -86585,6 +86929,7 @@
 "amount": 30000.0,
 "bills": [
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-5187"
 ],
 "client": "VIRGINIA POLYTECHNIC INSTITUTE AND STATE UNIVERSITY (VIRGINIA TECH)",
@@ -91205,7 +91550,8 @@
 ],
 "amount": 10000.0,
 "bills": [
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "MAJOR LEAGUE SOCCER PLAYERS ASSOCIATION",
 "client_id": 213714,
@@ -93876,7 +94222,8 @@
 "ai": [],
 "amount": 55000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "UNIVERSITY OF OREGON",
 "client_id": 147161,
@@ -94263,6 +94610,22 @@
 "self": false,
 "type": "4T",
 "url": "https://lda.gov/filings/public/filing/3455645b-60ab-4f32-bc30-d38d54f0331e/print/"
+},
+"345570b2-b79f-4a6f-97e0-abcdf7410706": {
+"ai": [],
+"amount": 90000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "RICE UNIVERSITY",
+"client_id": 189336,
+"period": "2026 Q3",
+"posted": "2026-10-20T22:26:38-04:00",
+"registrant": "RICE UNIVERSITY",
+"registrant_id": 400326530,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/345570b2-b79f-4a6f-97e0-abcdf7410706/print/"
 },
 "3455ade1-1b98-4c7c-bb96-4a5388d1cdae": {
 "ai": [],
@@ -97695,6 +98058,7 @@
 "us-119-hr-7567",
 "us-119-hr-7949",
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784",
 "us-119-s-5526"
 ],
@@ -98764,6 +99128,22 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/36ac9462-eab6-4fce-b7fd-ca39e3d48fa4/print/"
+},
+"36ace046-0ce8-4e91-ab16-f78e92c93274": {
+"ai": [],
+"amount": 55000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "OREGON STATE UNIVERSITY",
+"client_id": 183305,
+"period": "2026 Q2",
+"posted": "2026-07-17T19:53:15-04:00",
+"registrant": "OREGON STATE UNIVERSITY",
+"registrant_id": 309390,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/36ace046-0ce8-4e91-ab16-f78e92c93274/print/"
 },
 "36ad5f74-ec31-457d-9ba3-169465211637": {
 "ai": [],
@@ -100892,6 +101272,22 @@
 "self": true,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/37c6fe18-a4ea-4068-9576-cc08fd53627b/print/"
+},
+"37c8a4b8-d67f-434a-a9d6-ff539c3ff8c9": {
+"ai": [],
+"amount": 20000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "STANFORD UNIVERSITY",
+"client_id": 199180,
+"period": "2026 Q3",
+"posted": "2026-10-20T12:20:57-04:00",
+"registrant": "FIERCE GOVERNMENT RELATIONS",
+"registrant_id": 401103500,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/37c8a4b8-d67f-434a-a9d6-ff539c3ff8c9/print/"
 },
 "37ca33dc-b3c1-47b2-b146-aff9760fc011": {
 "ai": [],
@@ -103763,6 +104159,7 @@
 "bills": [
 "us-119-hr-7757",
 "us-119-s-4591",
+"us-119-s-4668",
 "us-119-s-4749"
 ],
 "client": "ALLIANCE DEFENDING FREEDOM",
@@ -104572,6 +104969,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/39b4dc43-82ef-48ab-8be0-332e5346994c/print/"
 },
+"39ba13a1-3cb4-452b-a93c-d0612801cffb": {
+"ai": [],
+"amount": 130000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SOUTHEASTERN CONFERENCE",
+"client_id": 73547,
+"period": "2026 Q2",
+"posted": "2026-07-20T14:34:25-04:00",
+"registrant": "KLEIN/JOHNSON GROUP",
+"registrant_id": 401104716,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/39ba13a1-3cb4-452b-a93c-d0612801cffb/print/"
+},
 "39bf074a-8530-4850-a02e-091ebe0c98b5": {
 "ai": [],
 "amount": 280000.0,
@@ -104840,6 +105253,22 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/39e836ca-b5a0-40e7-a869-33fe4853df88/print/"
+},
+"39ea8e70-93ef-47a9-ae7e-3179575499e4": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "UNIVERSITY OF KANSAS",
+"client_id": 186769,
+"period": "2026 Q2",
+"posted": "2026-06-25T15:23:47-04:00",
+"registrant": "UNIVERSITY OF KANSAS",
+"registrant_id": 321373,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/39ea8e70-93ef-47a9-ae7e-3179575499e4/print/"
 },
 "39eab150-1fb2-4dc4-9454-bfd32e207aea": {
 "ai": [],
@@ -111105,6 +111534,7 @@
 "us-119-s-4199",
 "us-119-s-4349",
 "us-119-s-4407",
+"us-119-s-4668",
 "us-119-s-4855",
 "us-119-s-5238",
 "us-119-s-524",
@@ -118004,6 +118434,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/40b9d6a4-2390-40cd-a897-d1cf89b62ebc/print/"
 },
+"40b9f274-b847-487f-8727-a7c0fc968c63": {
+"ai": [],
+"amount": 25000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "WAKE FOREST UNIVERSITY",
+"client_id": 59726,
+"period": "2026 Q2",
+"posted": "2026-10-05T13:15:22-04:00",
+"registrant": "WAKE FOREST UNIVERSITY",
+"registrant_id": 401108304,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/40b9f274-b847-487f-8727-a7c0fc968c63/print/"
+},
 "40ba90b8-28e0-4ed2-87e4-c81ec921c851": {
 "ai": [],
 "amount": 30000.0,
@@ -119256,6 +119702,7 @@
 "us-119-hr-8800",
 "us-119-s-1071",
 "us-119-s-3565",
+"us-119-s-4668",
 "us-119-s-4784",
 "us-119-s-5653"
 ],
@@ -121089,6 +121536,7 @@
 "bills": [
 "us-119-hr-6500",
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "UNIVERSITY OF MARYLAND",
@@ -122693,6 +123141,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/43783042-a03b-49d3-b83b-7758e4339f97/print/"
 },
+"437ae818-bc22-4177-aef6-021a18310f0d": {
+"ai": [],
+"amount": 10000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "AMERICAN FOOTBALL COACHES ASSOCIATION",
+"client_id": 63666,
+"period": "2026 Q2",
+"posted": "2026-07-20T14:02:43-04:00",
+"registrant": "CAPITOL COUNSEL LLC",
+"registrant_id": 313715,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/437ae818-bc22-4177-aef6-021a18310f0d/print/"
+},
 "437b1496-2504-4743-bb75-baa0aa7fdd06": {
 "ai": [],
 "amount": 40000.0,
@@ -123955,6 +124419,22 @@
 "self": true,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/4422a85f-c492-4ed4-9e27-925cae82a73f/print/"
+},
+"44290669-a088-4383-b524-c0d755f735a3": {
+"ai": [],
+"amount": 80000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "BIG TEN CONFERENCE",
+"client_id": 72512,
+"period": "2026 Q3",
+"posted": "2026-10-20T10:56:51-04:00",
+"registrant": "MICHAEL BEST STRATEGIES LLC",
+"registrant_id": 401103565,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/44290669-a088-4383-b524-c0d755f735a3/print/"
 },
 "442974f3-0c3a-4544-8523-aceeb58965da": {
 "ai": [],
@@ -128335,6 +128815,7 @@
 "ai": [],
 "amount": 800000.0,
 "bills": [
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "KALSHI INC.",
@@ -131133,6 +131614,7 @@
 "amount": 60000.0,
 "bills": [
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "UNIVERSITY OF SOUTH FLORIDA",
@@ -136071,6 +136553,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/4a272b79-3750-48df-9e17-1755fd891975/print/"
 },
+"4a2b64fe-7988-4ba2-8745-42035ea23678": {
+"ai": [],
+"amount": 140000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "PENNSYLVANIA STATE UNIVERSITY",
+"client_id": 138057,
+"period": "2026 Q2",
+"posted": "2026-07-17T15:03:12-04:00",
+"registrant": "THE PENNSYLVANIA STATE UNIVERSITY",
+"registrant_id": 31100,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/4a2b64fe-7988-4ba2-8745-42035ea23678/print/"
+},
 "4a2c89da-4598-4b07-9b55-187ebd7e6e85": {
 "ai": [
 "and communications service providers); S. 2750 - Strengthening Artificial Intelligence Normalization and Diffusion by Oversight and Experimentation Act (Sandbox Act) (provisions impacting Internet and"
@@ -139134,6 +139632,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/4c129318-5900-4a20-b8bd-45f578bbdf04/print/"
 },
+"4c12c9f5-dad5-43af-8d05-ca6f767d5fb4": {
+"ai": [],
+"amount": 90000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "BAYLOR UNIVERSITY",
+"client_id": 181612,
+"period": "2026 Q2",
+"posted": "2026-07-16T16:51:20-04:00",
+"registrant": "BAYLOR UNIVERSITY",
+"registrant_id": 305772,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/4c12c9f5-dad5-43af-8d05-ca6f767d5fb4/print/"
+},
 "4c162eb9-bc66-420a-ab69-5f0c1b51524c": {
 "ai": [
 "Market Structure Treasury Market Structure and Related Proposals AI, Issues Around Financial Technology Policy and the Regulatory Perimeter Digital Assets/Cryptocurrencies/Stable Coins Debit Interchan"
@@ -139248,6 +139762,22 @@
 "self": true,
 "type": "3A",
 "url": "https://lda.gov/filings/public/filing/4c288996-db62-4f4a-ba92-041abf889cce/print/"
+},
+"4c29e0d7-54ac-47d7-92ad-73686145bafc": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "COLLEGE FOOTBALL PLAYOFF",
+"client_id": 124413,
+"period": "2026 Q3",
+"posted": "2026-10-14T14:41:32-04:00",
+"registrant": "HOGAN LOVELLS CADWALADER US LLP (FKA HOGAN LOVELLS US LLP)",
+"registrant_id": 18422,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/4c29e0d7-54ac-47d7-92ad-73686145bafc/print/"
 },
 "4c2a7f09-eb56-4d1b-972d-fee819e9c13b": {
 "ai": [],
@@ -144569,7 +145099,8 @@
 "ai": [],
 "amount": 20000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "MARQUETTE UNIVERSITY",
 "client_id": 131166,
@@ -145091,7 +145622,8 @@
 "ai": [],
 "amount": 20000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "WESTERN MICHIGAN UNIVERSITY",
 "client_id": 213334,
@@ -151934,6 +152466,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/52c1583c-3188-489a-9f81-5473e9c6d6ea/print/"
 },
+"52c482ac-f2ec-4792-9b06-cf7d9711b216": {
+"ai": [],
+"amount": 120000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "THE BIG TEN CONFERENCE, INC",
+"client_id": 65206,
+"period": "2026 Q2",
+"posted": "2026-07-15T12:44:20-04:00",
+"registrant": "CASSIDY & ASSOCIATES, INC.",
+"registrant_id": 8453,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/52c482ac-f2ec-4792-9b06-cf7d9711b216/print/"
+},
 "52c4e67b-2b8b-4f73-890d-b291509dce22": {
 "ai": [],
 "amount": 25779.0,
@@ -158119,6 +158667,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/56012e89-bc06-4d5d-8d59-7d9f6cae5002/print/"
 },
+"56027e32-36e0-47fe-8591-deb1995b5353": {
+"ai": [],
+"amount": 90000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION",
+"client_id": 110119,
+"period": "2026 Q2",
+"posted": "2026-07-16T19:43:13-04:00",
+"registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+"registrant_id": 7257,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/56027e32-36e0-47fe-8591-deb1995b5353/print/"
+},
 "56030e18-12dc-4b38-9c55-4369341a6338": {
 "ai": [
 "CMS coverage of renal denervation devices. Issues related to AI in health care. FY 2027 NDAA as it relates to right to repair legislation."
@@ -158814,6 +159378,22 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/564f7944-6a6c-4ea9-88a2-52028964269e/print/"
+},
+"565531c9-c875-429b-b078-c56ef92fe4a8": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SAVING COLLEGE SPORTS",
+"client_id": 76384,
+"period": "2026 Q4",
+"posted": "2026-12-29T12:26:21-05:00",
+"registrant": "OGR",
+"registrant_id": 48827,
+"self": false,
+"type": "4T",
+"url": "https://lda.gov/filings/public/filing/565531c9-c875-429b-b078-c56ef92fe4a8/print/"
 },
 "5655955d-612e-4633-8cce-e0b12ed7058c": {
 "ai": [],
@@ -165857,6 +166437,22 @@
 "self": false,
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/5a5f2b95-897e-4ffd-93ad-edfbe404c9a1/print/"
+},
+"5a643c63-4ce4-4319-8a66-b63d4a56dcd3": {
+"ai": [],
+"amount": 20000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SAVING COLLEGE SPORTS",
+"client_id": 68526,
+"period": "2026 Q3",
+"posted": "2026-10-20T11:17:40-04:00",
+"registrant": "JUDD LLC",
+"registrant_id": 401109873,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/5a643c63-4ce4-4319-8a66-b63d4a56dcd3/print/"
 },
 "5a65e920-bd7a-4997-b8de-5071e0b5255b": {
 "ai": [],
@@ -175656,7 +176252,8 @@
 "amount": 1970000.0,
 "bills": [
 "us-119-hr-2794",
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "PARAMOUNT SKYDANCE CORPORATION",
 "client_id": 149483,
@@ -180089,6 +180686,7 @@
 "us-119-hr-8495",
 "us-119-hr-8800",
 "us-119-hr-9170",
+"us-119-s-4668",
 "us-119-s-4784",
 "us-119-s-5526"
 ],
@@ -184512,7 +185110,9 @@
 "Innovation, and Partnership, NSF Regional Innovation Engines, National Artificial Intelligence Research Resource Operations Center, Manufacturing Extension Partnership, Science, technology, and engine"
 ],
 "amount": 200000.0,
-"bills": [],
+"bills": [
+"us-119-s-4668"
+],
 "client": "THE UNIVERSITY OF TENNESSEE",
 "client_id": 173762,
 "period": "2026 Q2",
@@ -186476,6 +187076,22 @@
 "self": false,
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/6604861b-af37-4199-b41e-d2dab8a1c077/print/"
+},
+"66059154-3a52-4b2f-bb69-247eb85eb7fd": {
+"ai": [],
+"amount": 10000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "BOARD OF TRUSTEES OF EASTERN ILLINOIS UNIVERSITY",
+"client_id": 59070,
+"period": "2026 Q2",
+"posted": "2026-07-20T15:56:16-04:00",
+"registrant": "VAN SCOYOC ASSOCIATES",
+"registrant_id": 39837,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/66059154-3a52-4b2f-bb69-247eb85eb7fd/print/"
 },
 "660e85e7-6a4b-4eed-8c25-517b36d74f66": {
 "ai": [],
@@ -188526,6 +189142,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/67138194-3e51-4c37-a7ba-f1926e65fb10/print/"
 },
+"6713c8c5-da29-494b-abcc-acf97f696513": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "AMERICAN ARBITRATION ASSOCIATION",
+"client_id": 188534,
+"period": "2026 Q3",
+"posted": "2026-11-03T12:49:30-05:00",
+"registrant": "AMERICAN ARBITRATION ASSOCIATION",
+"registrant_id": 40048367,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/6713c8c5-da29-494b-abcc-acf97f696513/print/"
+},
 "67165f08-fbab-4d11-9c20-6214b63e7405": {
 "ai": [
 "including privacy, antitrust, and online consumer protection; artificial intelligence; The Childrens Online Privacy Protection Rule; FY2027 National Defense Authorization Act; S.278, Kids Off Social M"
@@ -189088,6 +189720,7 @@
 "amount": 90000.0,
 "bills": [
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "MICHIGAN STATE UNIV",
@@ -190921,6 +191554,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/68453749-ac5c-493f-80b3-926ade1f492f/print/"
 },
+"6848c079-475c-4513-9fa9-8d81dfc1d766": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SAVING COLLEGE SPORTS",
+"client_id": 65667,
+"period": "2026 Q2",
+"posted": "2026-07-20T11:43:59-04:00",
+"registrant": "FIERCE GOVERNMENT RELATIONS",
+"registrant_id": 401103500,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/6848c079-475c-4513-9fa9-8d81dfc1d766/print/"
+},
 "684ab4ee-2d45-493a-99fe-2a1c272de5f4": {
 "ai": [],
 "amount": 60000.0,
@@ -191027,7 +191676,8 @@
 "us-119-hr-1",
 "us-119-hr-8495",
 "us-119-hr-9170",
-"us-119-s-3971"
+"us-119-s-3971",
+"us-119-s-4668"
 ],
 "client": "THE OHIO STATE UNIVERSITY",
 "client_id": 135367,
@@ -191371,6 +192021,7 @@
 "us-119-hr-8462",
 "us-119-hr-8800",
 "us-119-s-3597",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "UNIVERSITY OF ILLINOIS",
@@ -192854,7 +193505,8 @@
 "ai": [],
 "amount": 50000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "LIBERTY UNIVERSITY",
 "client_id": 58182,
@@ -195594,6 +196246,7 @@
 "us-119-hr-8901",
 "us-119-s-3597",
 "us-119-s-4525",
+"us-119-s-4668",
 "us-119-s-4784",
 "us-119-s-579",
 "us-119-s-929"
@@ -198304,7 +198957,8 @@
 "amount": 1520000.0,
 "bills": [
 "us-119-hr-2794",
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "PARAMOUNT SKYDANCE CORPORATION",
 "client_id": 149483,
@@ -200943,6 +201597,7 @@
 "us-119-hr-8901",
 "us-119-s-3597",
 "us-119-s-4525",
+"us-119-s-4668",
 "us-119-s-4784",
 "us-119-s-579",
 "us-119-s-929"
@@ -201497,6 +202152,7 @@
 "amount": 70000.0,
 "bills": [
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784",
 "us-119-s-5526"
 ],
@@ -207438,6 +208094,22 @@
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/70d775f2-0b98-4aca-99b5-2d281ad52f06/print/"
 },
+"70d7b65a-1177-426c-a5e1-6976e309d10f": {
+"ai": [],
+"amount": 20000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "UNIVERSITY OF NEVADA, LAS VEGAS",
+"client_id": 54991,
+"period": "2026 Q3",
+"posted": "2026-10-19T07:19:02-04:00",
+"registrant": "VAN SCOYOC ASSOCIATES",
+"registrant_id": 39837,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/70d7b65a-1177-426c-a5e1-6976e309d10f/print/"
+},
 "70d8d0a2-6c6f-40f1-bf9e-18c84a7ea22e": {
 "ai": [],
 "amount": 20000.0,
@@ -208403,6 +209075,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/716ffb11-ec23-4e69-82ab-779643deb86a/print/"
 },
+"7170bf34-3ef4-44ea-b6cd-c47a6d95b0db": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "BIG 12 CONFERENCE",
+"client_id": 197106,
+"period": "2026 Q3",
+"posted": "2026-10-19T10:56:24-04:00",
+"registrant": "KIT BOND STRATEGIES",
+"registrant_id": 401025893,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/7170bf34-3ef4-44ea-b6cd-c47a6d95b0db/print/"
+},
 "7171c7ab-eef8-4655-abec-10ce705f630d": {
 "ai": [],
 "amount": null,
@@ -208957,6 +209645,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/71a929d0-6bf5-4eb5-9557-d84bcde46ac1/print/"
 },
+"71a936a3-8ae6-4f2c-a064-74f6c67b9243": {
+"ai": [],
+"amount": 20000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NATIONAL HOCKEY LEAGUE",
+"client_id": 54316,
+"period": "2026 Q2",
+"posted": "2026-07-14T15:05:06-04:00",
+"registrant": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+"registrant_id": 75557,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/71a936a3-8ae6-4f2c-a064-74f6c67b9243/print/"
+},
 "71ab1820-510c-446e-98dc-850d1ff151d7": {
 "ai": [],
 "amount": 60000.0,
@@ -209283,6 +209987,7 @@
 "bills": [
 "us-119-hr-8495",
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "UNIVERSITY OF CINCINNATI",
@@ -210678,7 +211383,9 @@
 "72837ccc-77f9-45fe-baff-7f61a27d1f24": {
 "ai": [],
 "amount": 30000.0,
-"bills": [],
+"bills": [
+"us-119-s-4668"
+],
 "client": "COMMITTEE TO SUPPORT THE ANTITRUST LAWS",
 "client_id": 115774,
 "period": "2026 Q2",
@@ -211359,6 +212066,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/72e91ade-0f97-409f-875e-34ce8dc62bc8/print/"
 },
+"72f0f339-027e-4fe7-91a8-7b4d9bfadaf4": {
+"ai": [],
+"amount": 91000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NORTHWESTERN UNIV",
+"client_id": 180256,
+"period": "2026 Q2",
+"posted": "2026-07-17T13:03:59-04:00",
+"registrant": "NORTHWESTERN UNIV",
+"registrant_id": 299992,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/72f0f339-027e-4fe7-91a8-7b4d9bfadaf4/print/"
+},
 "72f2ad35-6619-497d-b307-46dc4ca2ddf7": {
 "ai": [],
 "amount": 1560000.0,
@@ -211643,6 +212366,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/731f9dd1-7d63-4d17-a15b-730b56788580/print/"
 },
+"731fbcca-34fd-4fa8-9a3e-2590f4090667": {
+"ai": [],
+"amount": 10000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SAVING COLLEGE SPORTS",
+"client_id": 74182,
+"period": "2026 Q2",
+"posted": "2026-07-20T11:09:29-04:00",
+"registrant": "RESOLUTION PUBLIC AFFAIRS, LLC",
+"registrant_id": 401105068,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/731fbcca-34fd-4fa8-9a3e-2590f4090667/print/"
+},
 "73203786-d4ed-4902-b92a-d125599bfeaf": {
 "ai": [],
 "amount": 20000.0,
@@ -211754,7 +212493,8 @@
 "us-119-hr-9022",
 "us-119-hr-9170",
 "us-119-hr-9171",
-"us-119-hr-9260"
+"us-119-hr-9260",
+"us-119-s-4668"
 ],
 "client": "NEVADA SYSTEM OF HIGHER EDUCATION",
 "client_id": 209813,
@@ -214341,6 +215081,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/74afe73d-820d-4248-9b17-b7c149904c26/print/"
 },
+"74b19db9-6431-4fa5-95cc-bd3be18a764c": {
+"ai": [
+"Financials services compliance, AI"
+],
+"amount": 30000.0,
+"bills": [],
+"client": "MAYER BROWN ON BEHALF OF FREEDOM HOLDING CORP",
+"client_id": 65811,
+"period": "2026 Q4",
+"posted": "2026-12-31T10:53:20-05:00",
+"registrant": "CHARTWELL STRATEGY GROUP LLC",
+"registrant_id": 401104750,
+"self": false,
+"type": "Q4",
+"url": "https://lda.gov/filings/public/filing/74b19db9-6431-4fa5-95cc-bd3be18a764c/print/"
+},
 "74b28dea-aaf8-42e6-9e23-4541c62c26fb": {
 "ai": [],
 "amount": 20000.0,
@@ -215301,6 +216057,22 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/753e8931-b9ae-4157-ab2a-15ae1477c3a5/print/"
+},
+"7547415f-da4a-424c-8036-a331155d0a3c": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "BLACK MOUNTAIN LAND COMPANY LP",
+"client_id": 64938,
+"period": "2026 Q3",
+"posted": "2026-10-20T12:02:19-04:00",
+"registrant": "RIDGELINE ADVOCACY GROUP LLC",
+"registrant_id": 401109307,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/7547415f-da4a-424c-8036-a331155d0a3c/print/"
 },
 "7547aa61-bad7-45e4-a429-decfdb198291": {
 "ai": [],
@@ -218891,7 +219663,8 @@
 ],
 "amount": 70000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "RICE UNIVERSITY",
 "client_id": 189336,
@@ -224321,7 +225094,9 @@
 "Innovation, and Partnership, NSF Regional Innovation Engines, National Artificial Intelligence Research Resource Operations Center, NSF Tech Access - AI Ready America, NSF Center for Smart Manufacturi"
 ],
 "amount": 170000.0,
-"bills": [],
+"bills": [
+"us-119-s-4668"
+],
 "client": "THE UNIVERSITY OF TENNESSEE",
 "client_id": 173762,
 "period": "2026 Q3",
@@ -224505,6 +225280,7 @@
 "us-119-s-318",
 "us-119-s-3923",
 "us-119-s-4650",
+"us-119-s-4668",
 "us-119-s-4784",
 "us-119-s-4842",
 "us-119-s-4949",
@@ -232738,6 +233514,7 @@
 "bills": [
 "us-119-hr-8495",
 "us-119-hr-9170",
+"us-119-s-4668",
 "us-119-s-5526"
 ],
 "client": "THE OHIO STATE UNIVERSITY",
@@ -233351,6 +234128,22 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/7f3effd6-f656-4200-a1fc-aab9f40cbbb8/print/"
+},
+"7f3fd85e-4ccc-450e-858a-b2b6c5ced5b0": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "DEPAUL UNIVERSITY",
+"client_id": 65832,
+"period": "2026 Q3",
+"posted": "2026-10-16T18:46:45-04:00",
+"registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+"registrant_id": 7257,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/7f3fd85e-4ccc-450e-858a-b2b6c5ced5b0/print/"
 },
 "7f402658-85e6-4455-9a00-10e95fb1d596": {
 "ai": [
@@ -234381,6 +235174,22 @@
 "self": true,
 "type": "4A",
 "url": "https://lda.gov/filings/public/filing/7fcbee4a-e675-4188-a1c7-c7834fa202ab/print/"
+},
+"7fccc672-3bfd-4ae2-a1c1-f8f294759bcf": {
+"ai": [],
+"amount": 20000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "STANFORD UNIVERSITY",
+"client_id": 199180,
+"period": "2026 Q2",
+"posted": "2026-07-20T11:50:18-04:00",
+"registrant": "FIERCE GOVERNMENT RELATIONS",
+"registrant_id": 401103500,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/7fccc672-3bfd-4ae2-a1c1-f8f294759bcf/print/"
 },
 "7fcdbbed-43be-4965-be85-a22d3906c285": {
 "ai": [],
@@ -237307,7 +238116,8 @@
 "ai": [],
 "amount": 50000.0,
 "bills": [
-"us-119-s-4591"
+"us-119-s-4591",
+"us-119-s-4668"
 ],
 "client": "ENTERTAINMENT SOFTWARE ASSOCIATION",
 "client_id": 184161,
@@ -237981,6 +238791,7 @@
 "us-119-s-4378",
 "us-119-s-4476",
 "us-119-s-4591",
+"us-119-s-4668",
 "us-119-s-4742",
 "us-119-s-4744",
 "us-119-sjres-197",
@@ -238784,7 +239595,8 @@
 "ai": [],
 "amount": 50000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "UNIVERSITY OF IOWA",
 "client_id": 156117,
@@ -239442,6 +240254,22 @@
 "self": false,
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/82cb5182-f3be-4c03-b963-0b74a605d8da/print/"
+},
+"82cd111a-604d-46a2-b836-a1f90135f1bd": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NATIONAL FOOTBALL LEAGUE",
+"client_id": 63964,
+"period": "2026 Q3",
+"posted": "2026-10-20T21:42:10-04:00",
+"registrant": "PHRONESISDC, LLC",
+"registrant_id": 401108637,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/82cd111a-604d-46a2-b836-a1f90135f1bd/print/"
 },
 "82d06a29-4244-448c-ad5b-cfb33c3f03c9": {
 "ai": [],
@@ -241130,6 +241958,7 @@
 "us-119-s-1705",
 "us-119-s-4281",
 "us-119-s-4456",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "HERITAGE ACTION FOR AMERICA",
@@ -241539,10 +242368,12 @@
 "us-119-hr-8800",
 "us-119-hr-8845",
 "us-119-hr-9022",
+"us-119-hr-9170",
 "us-119-hr-9260",
 "us-119-hr-9495",
 "us-119-s-1296",
-"us-119-s-2296"
+"us-119-s-2296",
+"us-119-s-4668"
 ],
 "client": "VANDERBILT UNIVERSITY",
 "client_id": 148650,
@@ -241752,7 +242583,8 @@
 ],
 "amount": 10000.0,
 "bills": [
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "NATIONAL HOCKEY LEAGUE PLAYERS ASSOCIATION",
 "client_id": 213720,
@@ -242566,6 +243398,22 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/846ab5bd-353e-45c7-a4d3-4af32b0b3d53/print/"
+},
+"846e6dd5-0fe3-4e3b-8f5d-e52c2f67e9d6": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "ARIZONA STATE UNIVERSITY",
+"client_id": 57992,
+"period": "2026 Q3",
+"posted": "2026-10-20T08:50:39-04:00",
+"registrant": "MEHLMAN CONSULTING, INC.",
+"registrant_id": 284950,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/846e6dd5-0fe3-4e3b-8f5d-e52c2f67e9d6/print/"
 },
 "847d865b-fae5-4dcb-9652-102cb983e1e8": {
 "ai": [],
@@ -245245,6 +246093,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/85f5753d-0038-4c3d-be91-d63d518145ac/print/"
 },
+"860574f0-adc1-483d-96d9-af0b2108bd54": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "VAN SCOYOC ASSOCIATES, INC. OBO THE UNIVERSITY OF ALABAMA SYSTEM",
+"client_id": 58757,
+"period": "2026 Q2",
+"posted": "2026-07-19T11:15:31-04:00",
+"registrant": "VENTURE GOVERNMENT STRATEGIES, LLC (FKA HOBART HALLAWAY & QUAYLE VENTURES, LLC)",
+"registrant_id": 401103475,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/860574f0-adc1-483d-96d9-af0b2108bd54/print/"
+},
 "860b2799-2b17-4ec9-baf2-b889c97d8182": {
 "ai": [],
 "amount": 150000.0,
@@ -247492,7 +248356,8 @@
 "ai": [],
 "amount": 90000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "WESTERN MICHIGAN UNIVERSITY",
 "client_id": 213334,
@@ -252641,6 +253506,7 @@
 "us-119-hr-8915",
 "us-119-s-1367",
 "us-119-s-326",
+"us-119-s-4668",
 "us-119-sconres-8"
 ],
 "client": "NATIONAL ASSOCIATION OF BROADCASTERS",
@@ -256400,7 +257266,8 @@
 "amount": 20000.0,
 "bills": [
 "us-119-hr-8495",
-"us-119-hr-9170"
+"us-119-hr-9170",
+"us-119-s-4668"
 ],
 "client": "UNIVERSITY OF NEVADA, RENO",
 "client_id": 55660,
@@ -258633,6 +259500,22 @@
 "self": true,
 "type": "3A",
 "url": "https://lda.gov/filings/public/filing/8dd67d5c-269a-4904-b93d-6fcbd83743de/print/"
+},
+"8dd7c960-a130-42f1-9620-e7052e387ac2": {
+"ai": [],
+"amount": 150000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NATIONAL HOCKEY LEAGUE",
+"client_id": 54539,
+"period": "2026 Q3",
+"posted": "2026-10-20T17:44:23-04:00",
+"registrant": "NATIONAL HOCKEY LEAGUE",
+"registrant_id": 401107319,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/8dd7c960-a130-42f1-9620-e7052e387ac2/print/"
 },
 "8ddd7786-67bf-4e9c-a025-39776c044bf6": {
 "ai": [],
@@ -263516,6 +264399,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/90a40ae9-f28b-48a3-a150-6cf8554ef59c/print/"
 },
+"90a51052-99b1-4f28-8d99-f296e31fec15": {
+"ai": [],
+"amount": 80000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "UNIVERSITY OF SOUTHERN CALIFORNIA",
+"client_id": 73863,
+"period": "2026 Q3",
+"posted": "2026-10-20T19:42:43-04:00",
+"registrant": "MICHAEL BEST STRATEGIES LLC",
+"registrant_id": 401103565,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/90a51052-99b1-4f28-8d99-f296e31fec15/print/"
+},
 "90a70238-d7c9-4675-8ae5-19ba74e06fc2": {
 "ai": [
 "AI employment solutions",
@@ -264354,7 +265253,8 @@
 "us-119-hr-6291",
 "us-119-hr-6484",
 "us-119-hr-7757",
-"us-119-s-4407"
+"us-119-s-4407",
+"us-119-s-4668"
 ],
 "client": "AMERICAN ASSOCIATION FOR JUSTICE",
 "client_id": 169036,
@@ -265085,6 +265985,22 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/91ae7293-033d-41e9-915a-584351317e3d/print/"
+},
+"91aecb52-3714-4534-ab43-742fb130779e": {
+"ai": [],
+"amount": 150000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "PENNSYLVANIA STATE UNIVERSITY",
+"client_id": 138057,
+"period": "2026 Q3",
+"posted": "2026-10-20T12:42:55-04:00",
+"registrant": "THE PENNSYLVANIA STATE UNIVERSITY",
+"registrant_id": 31100,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/91aecb52-3714-4534-ab43-742fb130779e/print/"
 },
 "91af9eb2-ed08-49e9-9410-1cf39980b0e4": {
 "ai": [
@@ -268703,7 +269619,8 @@
 "us-119-hr-2794",
 "us-119-hr-6028",
 "us-119-hr-791",
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "DISNEY WORLDWIDE SERVICES INC",
 "client_id": 117067,
@@ -276922,7 +277839,8 @@
 "ai": [],
 "amount": 20000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "MARQUETTE UNIVERSITY",
 "client_id": 131166,
@@ -278382,6 +279300,22 @@
 "self": false,
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/9929e768-35dd-4da0-8146-b9be8df6e92f/print/"
+},
+"992dc11b-9d93-43e9-af45-6daa74047650": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NATIONAL ATHLETIC TRAINERS ASSOCIATION",
+"client_id": 50760,
+"period": "2026 Q3",
+"posted": "2026-10-14T11:30:23-04:00",
+"registrant": "VENABLE LLP",
+"registrant_id": 39941,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/992dc11b-9d93-43e9-af45-6daa74047650/print/"
 },
 "992eb4c4-0199-4fba-b44b-b30f8f265a27": {
 "ai": [
@@ -282993,7 +283927,8 @@
 "ai": [],
 "amount": 112000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "BOARD OF REGENTS OF UNIVERSITY OF WISCONSIN SYSTEM",
 "client_id": 165419,
@@ -289599,6 +290534,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/9f2ed574-8dab-44d1-a8b9-50c316daf8be/print/"
 },
+"9f3a80ad-2060-4fb8-8506-ee0b0358df9e": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SAVING COLLEGE SPORTS",
+"client_id": 65667,
+"period": "2026 Q3",
+"posted": "2026-10-20T12:05:27-04:00",
+"registrant": "FIERCE GOVERNMENT RELATIONS",
+"registrant_id": 401103500,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/9f3a80ad-2060-4fb8-8506-ee0b0358df9e/print/"
+},
 "9f417ee0-ce2d-48d1-8b19-c33fca31327e": {
 "ai": [],
 "amount": 38253.0,
@@ -291577,6 +292528,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/a084a342-6ff4-4a2d-bcf9-ad66bcc845b8/print/"
 },
+"a0859d95-ed2b-4706-bc0c-607ab4547e8e": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "PAC-12 CONFERENCE",
+"client_id": 204060,
+"period": "2026 Q2",
+"posted": "2026-07-13T13:02:20-04:00",
+"registrant": "CASSIDY & ASSOCIATES, INC.",
+"registrant_id": 8453,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/a0859d95-ed2b-4706-bc0c-607ab4547e8e/print/"
+},
 "a085a033-e5cb-4643-917a-dfffc7a4c438": {
 "ai": [],
 "amount": 10000.0,
@@ -292027,6 +292994,22 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/a0c6be2c-1cd7-4ef7-83bc-b2b555b3c6b1/print/"
+},
+"a0d184ce-0d53-4049-bf50-48c32ac924c9": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "UNIVERSITY OF DENVER",
+"client_id": 58368,
+"period": "2026 Q3",
+"posted": "2026-10-14T16:17:43-04:00",
+"registrant": "LEWIS-BURKE ASSOCIATES, LLC",
+"registrant_id": 22781,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/a0d184ce-0d53-4049-bf50-48c32ac924c9/print/"
 },
 "a0d2c8c1-06ce-45ca-91cc-670848f3e621": {
 "ai": [],
@@ -292800,6 +293783,7 @@
 "us-119-hr-8462",
 "us-119-hr-8800",
 "us-119-s-3597",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "UNIVERSITY OF ILLINOIS",
@@ -294021,6 +295005,7 @@
 "amount": 310000.0,
 "bills": [
 "us-119-hr-1",
+"us-119-s-4668",
 "us-119-s-5526"
 ],
 "client": "SERVICE EMPLOYEES INTERNATIONAL UNION CTW-CLC",
@@ -294969,6 +295954,7 @@
 "ai": [],
 "amount": 60000.0,
 "bills": [
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "KALSHI",
@@ -296571,7 +297557,8 @@
 "ai": [],
 "amount": 80000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "DARTMOUTH COLLEGE",
 "client_id": 59951,
@@ -305440,6 +306427,22 @@
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/a881419c-7780-4fbe-a8ed-967807c89cc2/print/"
 },
+"a8864493-69e7-400f-911f-b49de0226551": {
+"ai": [],
+"amount": null,
+"bills": [
+"us-119-s-4668"
+],
+"client": "CLEMSON UNIVERSITY",
+"client_id": 212857,
+"period": "2026 Q3",
+"posted": "2026-10-08T09:27:13-04:00",
+"registrant": "CDB PROJX LLC",
+"registrant_id": 401104015,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/a8864493-69e7-400f-911f-b49de0226551/print/"
+},
 "a888f8b8-f319-4885-a41b-1270a718b84b": {
 "ai": [
 "the proliferation and amplification of antisemitic content on artificial intelligence (AI) platforms, urging robust, transparent safeguards for AI, and recognizing stakeholders working to counter this"
@@ -305574,6 +306577,22 @@
 "self": false,
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/a890433c-5361-4aaf-9efd-f24845804b08/print/"
+},
+"a8927212-02c9-4163-8b57-4438432915c7": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "WEST VIRGINIA UNIVERSITY",
+"client_id": 190552,
+"period": "2026 Q3",
+"posted": "2026-10-19T13:03:05-04:00",
+"registrant": "WEST VIRGINIA UNIVERSITY",
+"registrant_id": 400423025,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/a8927212-02c9-4163-8b57-4438432915c7/print/"
 },
 "a8941007-663d-4d00-be26-18c4126f51eb": {
 "ai": [
@@ -307319,7 +308338,8 @@
 "us-119-hr-6265",
 "us-119-hr-6291",
 "us-119-hr-6484",
-"us-119-hr-7757"
+"us-119-hr-7757",
+"us-119-s-4668"
 ],
 "client": "AMERICAN ASSOCIATION FOR JUSTICE",
 "client_id": 169036,
@@ -308214,6 +309234,22 @@
 "self": true,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/aa0381dd-8a15-49f7-8f39-6378e9425078/print/"
+},
+"aa041bcd-b7f4-484e-9159-8b1e78bf6fc1": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "COLORADO STATE UNIVERSITY FOUNDATION",
+"client_id": 190660,
+"period": "2026 Q2",
+"posted": "2026-07-20T15:19:56-04:00",
+"registrant": "WOODBERRY ASSOCIATES",
+"registrant_id": 400427057,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/aa041bcd-b7f4-484e-9159-8b1e78bf6fc1/print/"
 },
 "aa042b68-597c-4bd2-8365-0aa9c7aa719d": {
 "ai": [
@@ -321531,6 +322567,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/b0f4f826-9220-4f44-8ea1-5b5d03a24670/print/"
 },
+"b0f5ba1a-c9cf-4936-be47-52912759fe39": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NIKE, INC.",
+"client_id": 155952,
+"period": "2026 Q4",
+"posted": "2026-12-28T22:33:58-05:00",
+"registrant": "OGR",
+"registrant_id": 48827,
+"self": false,
+"type": "4T",
+"url": "https://lda.gov/filings/public/filing/b0f5ba1a-c9cf-4936-be47-52912759fe39/print/"
+},
 "b0f73317-60c4-416a-b5ec-f3a0d3d6beac": {
 "ai": [
 "transformation of the U.S. Government Issues related to privacy and AI"
@@ -321585,10 +322637,12 @@
 "us-119-hr-8800",
 "us-119-hr-8845",
 "us-119-hr-9022",
+"us-119-hr-9170",
 "us-119-hr-9260",
 "us-119-hr-9495",
 "us-119-s-1296",
 "us-119-s-3597",
+"us-119-s-4668",
 "us-119-s-4784",
 "us-119-s-579"
 ],
@@ -323966,6 +325020,22 @@
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/b2547964-9039-48f7-aff3-4ec2d9008b18/print/"
 },
+"b2567ccc-8f65-4378-87f4-b5f86e314af7": {
+"ai": [],
+"amount": 90000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION",
+"client_id": 110119,
+"period": "2026 Q3",
+"posted": "2026-10-18T16:01:39-04:00",
+"registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
+"registrant_id": 7257,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/b2567ccc-8f65-4378-87f4-b5f86e314af7/print/"
+},
 "b25bc073-779a-4a2a-bf29-84ad955c2ea7": {
 "ai": [],
 "amount": 50000.0,
@@ -326208,6 +327278,22 @@
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/b3d90e96-14d3-44c1-9d81-c461dadb89eb/print/"
 },
+"b3dac4f0-29d5-4d56-9300-cd608ee72132": {
+"ai": [],
+"amount": 80000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NATIONAL ATHLETIC TRAINERS' ASSOCIATION",
+"client_id": 188898,
+"period": "2026 Q2",
+"posted": "2026-07-16T11:04:07-04:00",
+"registrant": "NATIONAL ATHLETIC TRAINERS' ASSOCIATION",
+"registrant_id": 400283359,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/b3dac4f0-29d5-4d56-9300-cd608ee72132/print/"
+},
 "b3dd5477-280b-4d8e-8830-0c11e0299f63": {
 "ai": [
 "of Infrastructure Investment and Jobs Act; Issues related to AI/datacenters and energy supply"
@@ -326517,7 +327603,9 @@
 "Issues pertaining to Geothermal Energy Issues pertaining to Artificial Intelligence research Issues pertaining to Research Security Issues pertaining to federally funded research grant funding and pro"
 ],
 "amount": 135000.0,
-"bills": [],
+"bills": [
+"us-119-s-4668"
+],
 "client": "NORTHWESTERN UNIV",
 "client_id": 180256,
 "period": "2026 Q3",
@@ -327765,6 +328853,7 @@
 "us-119-hr-8462",
 "us-119-hr-8800",
 "us-119-s-3597",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "UNIVERSITY OF ILLINOIS",
@@ -333435,6 +334524,7 @@
 "us-119-s-323",
 "us-119-s-328",
 "us-119-s-4557",
+"us-119-s-4668",
 "us-119-s-4728",
 "us-119-s-503",
 "us-119-s-713",
@@ -335769,6 +336859,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/b9661807-4703-4382-a612-d45f92a2b609/print/"
 },
+"b966e94a-205f-4c29-8713-b81edd3be446": {
+"ai": [],
+"amount": 20000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SOUTHERN METHODIST UNIVERSITY",
+"client_id": 63835,
+"period": "2026 Q3",
+"posted": "2026-10-19T16:37:54-04:00",
+"registrant": "SCHAERR JAFFE LLP",
+"registrant_id": 401105389,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/b966e94a-205f-4c29-8713-b81edd3be446/print/"
+},
 "b96fa6a9-f834-43c6-88ff-d63f1e24cdad": {
 "ai": [
 "Export controls; Artificial Intelligence.",
@@ -335878,6 +336984,22 @@
 "self": false,
 "type": "3A",
 "url": "https://lda.gov/filings/public/filing/b9808bb0-30ba-42ce-b053-dfb77a8c8e46/print/"
+},
+"b9820740-6539-447b-ba5d-0d1cbba335ad": {
+"ai": [],
+"amount": null,
+"bills": [
+"us-119-s-4668"
+],
+"client": "CORNERSTONE GOVERNMENT AFFAIRS OBO NATIONAL HOCKEY LEAGUE",
+"client_id": 54317,
+"period": "2026 Q3",
+"posted": "2026-10-20T20:51:10-04:00",
+"registrant": "JGB & ASSOCIATES, LLC",
+"registrant_id": 401017872,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/b9820740-6539-447b-ba5d-0d1cbba335ad/print/"
 },
 "b9833574-ebb9-45f9-8591-5c6a99e77185": {
 "ai": [],
@@ -337031,6 +338153,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/ba4ef3f5-cd30-426e-95ce-b7e80833d174/print/"
 },
+"ba508900-99e7-466f-9603-47c61e3b7659": {
+"ai": [],
+"amount": 201000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "DUKE UNIVERSITY",
+"client_id": 184964,
+"period": "2026 Q3",
+"posted": "2026-10-19T10:39:21-04:00",
+"registrant": "DUKE UNIVERSITY",
+"registrant_id": 314294,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/ba508900-99e7-466f-9603-47c61e3b7659/print/"
+},
 "ba5219b8-63c1-4024-9843-1a71ef26dd8d": {
 "ai": [],
 "amount": 50000.0,
@@ -337370,7 +338508,8 @@
 "ai": [],
 "amount": 80000.0,
 "bills": [
-"us-119-hr-8800"
+"us-119-hr-8800",
+"us-119-s-4668"
 ],
 "client": "DUKE UNIVERSITY",
 "client_id": 64893,
@@ -338944,6 +340083,22 @@
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/bb951cf8-6127-4852-964c-1fef97f36c18/print/"
 },
+"bb95644c-11ea-4b25-b13a-15f77c1640a1": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NATIONAL HOCKEY LEAGUE",
+"client_id": 54316,
+"period": "2026 Q3",
+"posted": "2026-10-16T23:44:04-04:00",
+"registrant": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+"registrant_id": 75557,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/bb95644c-11ea-4b25-b13a-15f77c1640a1/print/"
+},
 "bb994462-4b59-4aa1-8c96-ad1bef2527ad": {
 "ai": [],
 "amount": 1940000.0,
@@ -339088,6 +340243,7 @@
 "us-119-hr-2385",
 "us-119-hr-8495",
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "HARVARD UNIVERSITY--PRESIDENT AND FELLOWS OF HARVARD COLLEGE",
@@ -340338,6 +341494,7 @@
 "us-119-hr-8462",
 "us-119-hr-8800",
 "us-119-s-3597",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "UNIVERSITY OF ILLINOIS",
@@ -340999,6 +342156,7 @@
 "us-119-s-318",
 "us-119-s-3923",
 "us-119-s-4650",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "UNIVERSITY OF CALIFORNIA",
@@ -342687,6 +343845,22 @@
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/bdb6a6cd-2ee8-49c7-a4c8-83a5833d9ab7/print/"
 },
+"bdba2a1e-77c4-4c4a-88cc-9ebf069f3b78": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "UNIVERSITY OF NEW HAMPSHIRE",
+"client_id": 129685,
+"period": "2026 Q3",
+"posted": "2026-10-13T12:56:42-04:00",
+"registrant": "LEWIS-BURKE ASSOCIATES, LLC",
+"registrant_id": 22781,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/bdba2a1e-77c4-4c4a-88cc-9ebf069f3b78/print/"
+},
 "bdbba096-0b63-4a0b-9325-60fb35ccfcf3": {
 "ai": [
 "Appropriations Bill, 2026 - Title IV all provisions related to Artificial Intelligence Development; Title II, all provisions related to Artificial Intelligence Data Analytics.",
@@ -343026,6 +344200,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/bdea94c0-5d53-4c18-a761-667faa8cbcc2/print/"
 },
+"bdeeba39-bf89-47f1-9d28-cc2d456f319c": {
+"ai": [],
+"amount": 80000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NATIONAL ATHLETIC TRAINERS' ASSOCIATION",
+"client_id": 188898,
+"period": "2026 Q3",
+"posted": "2026-10-01T16:50:20-04:00",
+"registrant": "NATIONAL ATHLETIC TRAINERS' ASSOCIATION",
+"registrant_id": 400283359,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/bdeeba39-bf89-47f1-9d28-cc2d456f319c/print/"
+},
 "bdeefbad-1d89-49b6-b03d-1bac4310007f": {
 "ai": [],
 "amount": 30000.0,
@@ -343110,7 +344300,9 @@
 "bdfbc59f-c607-46ac-8aa2-98f14cf2d7c1": {
 "ai": [],
 "amount": 201000.0,
-"bills": [],
+"bills": [
+"us-119-s-4668"
+],
 "client": "DUKE UNIVERSITY",
 "client_id": 184964,
 "period": "2026 Q3",
@@ -347295,6 +348487,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/c0192d02-f447-4f2a-93df-d51888d4811e/print/"
 },
+"c01cbcc7-cf40-4ce2-8520-b55075042bc4": {
+"ai": [],
+"amount": 180000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "ATLANTIC COAST CONFERENCE",
+"client_id": 169515,
+"period": "2026 Q2",
+"posted": "2026-07-17T14:05:24-04:00",
+"registrant": "DLA PIPER LLP (US)",
+"registrant_id": 76855,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/c01cbcc7-cf40-4ce2-8520-b55075042bc4/print/"
+},
 "c01e3350-2c16-4f90-ab40-f03f4f0ec82f": {
 "ai": [
 "Emergency preparedness, AI Regulations, Workforce safety, medicare coverage for shared medical appointments, medicare changes to the ACO shared savings programs",
@@ -349174,6 +350382,7 @@
 "bills": [
 "us-119-hr-861",
 "us-119-s-326",
+"us-119-s-4668",
 "us-119-sconres-8"
 ],
 "client": "NATIONAL ASSOCIATION OF BROADCASTERS",
@@ -353618,6 +354827,7 @@
 ],
 "amount": 485265.0,
 "bills": [
+"us-119-hr-11244",
 "us-119-hr-8479",
 "us-119-hr-9211",
 "us-119-hr-9578",
@@ -355206,6 +356416,22 @@
 "self": false,
 "type": "4A",
 "url": "https://lda.gov/filings/public/filing/c53f7c4b-2cbd-4782-8c28-78187a53539e/print/"
+},
+"c544fcc2-3a1e-429e-9b7c-7638e99649af": {
+"ai": [],
+"amount": 70000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "UNIVERSITY OF VIRGINIA",
+"client_id": 147165,
+"period": "2026 Q2",
+"posted": "2026-07-20T15:53:59-04:00",
+"registrant": "UNIVERSITY OF VIRGINIA",
+"registrant_id": 39542,
+"self": true,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/c544fcc2-3a1e-429e-9b7c-7638e99649af/print/"
 },
 "c545199e-8f87-4775-8214-43dc31f21205": {
 "ai": [],
@@ -358481,6 +359707,22 @@
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/c7058672-76ad-4fa4-93ab-0817215e9323/print/"
 },
+"c705a992-e0e0-40df-ae67-210ac99d2c54": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "WAKE FOREST UNIVERSITY",
+"client_id": 64892,
+"period": "2026 Q2",
+"posted": "2026-07-20T09:46:58-04:00",
+"registrant": "DLA PIPER LLP (US)",
+"registrant_id": 76855,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/c705a992-e0e0-40df-ae67-210ac99d2c54/print/"
+},
 "c7069e54-07fb-4354-8c75-c1548cf94224": {
 "ai": [
 "the Legislative and Executive branches of the US Government, artificial intelligence and digital health."
@@ -360540,6 +361782,7 @@
 "amount": 125000.0,
 "bills": [
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "NATIONAL ASSN OF INDEPENDENT COLLEGES & UNIVERSITIES",
@@ -361462,6 +362705,7 @@
 "us-119-hr-8781",
 "us-119-hr-8800",
 "us-119-s-1837",
+"us-119-s-4668",
 "us-119-s-4784",
 "us-119-s-4877",
 "us-119-s-4952",
@@ -362586,6 +363830,7 @@
 "ai": [],
 "amount": 80000.0,
 "bills": [
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "KALSHI",
@@ -363294,6 +364539,22 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/c9b8495f-e84c-4202-b3ce-4d998cc3a1e3/print/"
+},
+"c9b89fa0-25dc-4c37-a749-6eb8daa74eda": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "UNIVERSITY OF KANSAS",
+"client_id": 186769,
+"period": "2026 Q3",
+"posted": "2026-10-05T14:40:24-04:00",
+"registrant": "UNIVERSITY OF KANSAS",
+"registrant_id": 321373,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/c9b89fa0-25dc-4c37-a749-6eb8daa74eda/print/"
 },
 "c9bf04ae-e443-45b4-bfb9-7ca29f432112": {
 "ai": [
@@ -364301,6 +365562,7 @@
 "us-119-hr-8495",
 "us-119-hr-8800",
 "us-119-hr-9170",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "RUTGERS THE STATE UNIVERSITY OF NEW JERSEY",
@@ -367221,6 +368483,7 @@
 "bills": [
 "us-119-hr-8800",
 "us-119-hr-9170",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "THE UNIVERSITY OF UTAH",
@@ -372097,7 +373360,8 @@
 "ai": [],
 "amount": 80000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "DARTMOUTH COLLEGE",
 "client_id": 59951,
@@ -372138,6 +373402,22 @@
 "self": true,
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/ce4029ef-bce7-4935-a68e-bb1435d2e770/print/"
+},
+"ce40471d-b172-4add-b7a1-96daf0c1d983": {
+"ai": [],
+"amount": 20000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SAVING COLLEGE SPORTS",
+"client_id": 68526,
+"period": "2026 Q2",
+"posted": "2026-07-18T10:07:16-04:00",
+"registrant": "JUDD LLC",
+"registrant_id": 401109873,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/ce40471d-b172-4add-b7a1-96daf0c1d983/print/"
 },
 "ce413cef-ffbb-427e-bf5f-fe11ee209ef6": {
 "ai": [
@@ -373469,7 +374749,8 @@
 "ai": [],
 "amount": 290000.0,
 "bills": [
-"us-119-s-1071"
+"us-119-s-1071",
+"us-119-s-4668"
 ],
 "client": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION",
 "client_id": 158169,
@@ -374149,7 +375430,8 @@
 "ai": [],
 "amount": 50000.0,
 "bills": [
-"us-119-hr-4321"
+"us-119-hr-4321",
+"us-119-s-4668"
 ],
 "client": "WEST VIRGINIA UNIVERSITY",
 "client_id": 190552,
@@ -374731,6 +376013,22 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/cf81df38-4d8f-4571-bc3d-9529156741a0/print/"
+},
+"cf861450-ee99-47dc-a936-85cba6dce749": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NATIONAL FOOTBALL LEAGUE",
+"client_id": 63964,
+"period": "2026 Q2",
+"posted": "2026-07-20T13:51:50-04:00",
+"registrant": "PHRONESISDC, LLC",
+"registrant_id": 401108637,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/cf861450-ee99-47dc-a936-85cba6dce749/print/"
 },
 "cf87c6d3-e0cb-4662-9a34-50eac9cde802": {
 "ai": [],
@@ -378198,6 +379496,22 @@
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/d128845b-5abf-4956-919e-0b4b3f9875b7/print/"
 },
+"d1293066-80af-48c5-9349-3f754182d9d7": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "NIKE, INC.",
+"client_id": 155952,
+"period": "2026 Q3",
+"posted": "2026-10-16T23:29:33-04:00",
+"registrant": "OGR",
+"registrant_id": 48827,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/d1293066-80af-48c5-9349-3f754182d9d7/print/"
+},
 "d12b726e-1496-404a-bb9f-9dc4fa0f3882": {
 "ai": [
 "related to credit card interest rates Monitored issues around artificial intelligence. Monitored issues around data privacy"
@@ -378629,7 +379943,8 @@
 ],
 "amount": 10000.0,
 "bills": [
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "MAJOR LEAGUE BASEBALL PLAYERS ASSOCIATION",
 "client_id": 209512,
@@ -382230,6 +383545,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/d357bdd9-cf01-4a31-bc95-0b9c3aec1bed/print/"
 },
+"d3597cb6-a2ef-4d00-8bd1-57a9a9157ebe": {
+"ai": [],
+"amount": 10000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "BOARD OF TRUSTEES OF EASTERN ILLINOIS UNIVERSITY",
+"client_id": 59070,
+"period": "2026 Q3",
+"posted": "2026-10-19T12:38:37-04:00",
+"registrant": "VAN SCOYOC ASSOCIATES",
+"registrant_id": 39837,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/d3597cb6-a2ef-4d00-8bd1-57a9a9157ebe/print/"
+},
 "d35ba13b-788c-4a0a-a1d8-af0e9ef48545": {
 "ai": [],
 "amount": 10000.0,
@@ -384106,6 +385437,7 @@
 "amount": 20000.0,
 "bills": [
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "NATIONAL ATHLETIC TRAINERS' ASSOCIATION",
@@ -393474,6 +394806,22 @@
 "type": "1A",
 "url": "https://lda.gov/filings/public/filing/d91b4adc-e975-4296-9f38-764524671b82/print/"
 },
+"d91c7a93-8879-49ac-98db-bd5592689ecc": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "COMMITTEE TO SUPPORT THE ANTITRUST LAWS",
+"client_id": 115774,
+"period": "2026 Q3",
+"posted": "2026-10-20T09:01:00-04:00",
+"registrant": "CUNEO GILBERT & LADUCA",
+"registrant_id": 11481,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/d91c7a93-8879-49ac-98db-bd5592689ecc/print/"
+},
 "d91cee11-b288-4610-9c13-8ab9063058e6": {
 "ai": [
 "staff. Discuss legislative proposals to regulate the use of artificial intelligence in health care delivery with Congressional staff and National Science Foundation. Discuss FEMA COVID-19 Public Assis"
@@ -401186,6 +402534,7 @@
 "amount": 70000.0,
 "bills": [
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "NATIONAL ASSN OF INDEPENDENT COLLEGES & UNIVERSITIES",
@@ -402757,6 +404106,7 @@
 "us-119-s-4199",
 "us-119-s-4349",
 "us-119-s-4407",
+"us-119-s-4668",
 "us-119-s-4855",
 "us-119-s-5238",
 "us-119-s-524",
@@ -404125,6 +405475,22 @@
 "self": true,
 "type": "2A",
 "url": "https://lda.gov/filings/public/filing/de951085-64ed-4a32-b049-a545e1362d6b/print/"
+},
+"de960460-8ec6-4d80-949a-0084c19dd696": {
+"ai": [],
+"amount": 40000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "THE WALT DISNEY COMPANY",
+"client_id": 169756,
+"period": "2026 Q3",
+"posted": "2026-10-20T17:52:43-04:00",
+"registrant": "CGCN GROUP, LLC",
+"registrant_id": 76992,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/de960460-8ec6-4d80-949a-0084c19dd696/print/"
 },
 "de98fffc-0190-4d1b-b936-d2015ac5fdad": {
 "ai": [
@@ -411397,7 +412763,8 @@
 "ai": [],
 "amount": 30000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "DAVIDSON COLLEGE",
 "client_id": 65536,
@@ -411767,6 +413134,7 @@
 "us-119-hr-2385",
 "us-119-hr-3838",
 "us-119-hr-881",
+"us-119-s-4668",
 "us-119-s-853",
 "us-119-s-854"
 ],
@@ -416919,6 +418287,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/e5cdba2a-8d25-4a0e-a4c9-7bdd013e59e0/print/"
 },
+"e5cee01c-b8f0-445c-b2e9-bed6b941ef96": {
+"ai": [],
+"amount": 180000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "KALSHI INC.",
+"client_id": 71777,
+"period": "2026 Q3",
+"posted": "2026-10-15T14:58:35-04:00",
+"registrant": "SQUIRE PATTON BOGGS",
+"registrant_id": 30906,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/e5cee01c-b8f0-445c-b2e9-bed6b941ef96/print/"
+},
 "e5d029bb-f2f8-4e9f-b199-f579d61f00f7": {
 "ai": [
 "Issues related to artificial intelligence",
@@ -417761,7 +419145,8 @@
 ],
 "amount": 90000.0,
 "bills": [
-"us-119-hr-9170"
+"us-119-hr-9170",
+"us-119-s-4668"
 ],
 "client": "VANDERBILT UNIVERSITY",
 "client_id": 65485,
@@ -419992,6 +421377,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/e750c3a4-c5b9-44b7-8c6f-77b8913bfbcc/print/"
 },
+"e75186e7-57c7-4da0-b74d-91d7ea900606": {
+"ai": [],
+"amount": 60000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "COLORADO STATE UNIVERSITY FOUNDATION",
+"client_id": 190660,
+"period": "2026 Q3",
+"posted": "2026-10-20T11:51:19-04:00",
+"registrant": "WOODBERRY ASSOCIATES",
+"registrant_id": 400427057,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/e75186e7-57c7-4da0-b74d-91d7ea900606/print/"
+},
 "e751bdc0-9c1f-413c-a944-413925d57aae": {
 "ai": [],
 "amount": 40000.0,
@@ -421163,6 +422564,22 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/e7eda1b6-0b6b-4611-a790-2810f275a4c7/print/"
+},
+"e7f31239-ee6e-492d-b5f0-c53423f9855a": {
+"ai": [],
+"amount": 105000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "FLORIDA STATE UNIVERSITY",
+"client_id": 120496,
+"period": "2026 Q3",
+"posted": "2026-11-09T11:20:49-05:00",
+"registrant": "FLORIDA STATE UNIVERSITY",
+"registrant_id": 14952,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/e7f31239-ee6e-492d-b5f0-c53423f9855a/print/"
 },
 "e7f581d0-dbc5-40c9-b3e6-85dadc1e7e70": {
 "ai": [],
@@ -423699,6 +425116,22 @@
 "type": "Q4",
 "url": "https://lda.gov/filings/public/filing/e941f0af-4394-442d-aa45-ca88c5ee2496/print/"
 },
+"e942e275-1365-467a-b8b0-ef00514dff95": {
+"ai": [],
+"amount": 80000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "UNIVERSITY OF COLORADO",
+"client_id": 69296,
+"period": "2026 Q3",
+"posted": "2026-10-20T19:40:41-04:00",
+"registrant": "MICHAEL BEST STRATEGIES LLC",
+"registrant_id": 401103565,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/e942e275-1365-467a-b8b0-ef00514dff95/print/"
+},
 "e94635b3-e9ae-43fd-8bbd-36a8600b1718": {
 "ai": [
 "Education funding (teacher training, recruitment, tutoring, AI use in education) AmeriCorps funding, specifically the AmeriCorps Segal Education Award"
@@ -424337,6 +425770,22 @@
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/e97385d7-fab0-4bb6-b8c0-73547077b0d9/print/"
 },
+"e976ea6d-d0ac-4b1d-bafc-85e6a1d8560d": {
+"ai": [],
+"amount": 30000.0,
+"bills": [
+"us-119-hr-11244"
+],
+"client": "EMD SERONO, INC.",
+"client_id": 205205,
+"period": "2026 Q4",
+"posted": "2026-12-30T19:37:53-05:00",
+"registrant": "THE D MAJOR GROUP",
+"registrant_id": 401103162,
+"self": false,
+"type": "Q4",
+"url": "https://lda.gov/filings/public/filing/e976ea6d-d0ac-4b1d-bafc-85e6a1d8560d/print/"
+},
 "e9788ec7-24b8-4a20-b262-a5764086e84e": {
 "ai": [],
 "amount": 50000.0,
@@ -424853,7 +426302,8 @@
 "ai": [],
 "amount": 50000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "UNIVERSITY OF IOWA",
 "client_id": 156117,
@@ -429915,6 +431365,7 @@
 "amount": 50000.0,
 "bills": [
 "us-119-hr-9170",
+"us-119-s-4668",
 "us-119-s-5526"
 ],
 "client": "NORTH DAKOTA STATE UNIVERSITY",
@@ -430913,7 +432364,9 @@
 "Issues pertaining to Geothermal Energy Issues pertaining to Artificial Intelligence research Issues pertaining to Research Security Issues pertaining to federally funded research grant funding and pro"
 ],
 "amount": 91000.0,
-"bills": [],
+"bills": [
+"us-119-s-4668"
+],
 "client": "NORTHWESTERN UNIV",
 "client_id": 180256,
 "period": "2026 Q3",
@@ -432682,6 +434135,22 @@
 "type": "Q1",
 "url": "https://lda.gov/filings/public/filing/ed935960-7b92-4786-a91d-cdd29419c259/print/"
 },
+"ed978166-4a6a-41a2-9bce-a008b2dc5810": {
+"ai": [],
+"amount": 90000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "BAYLOR UNIVERSITY",
+"client_id": 181612,
+"period": "2026 Q3",
+"posted": "2026-10-20T11:31:44-04:00",
+"registrant": "BAYLOR UNIVERSITY",
+"registrant_id": 305772,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/ed978166-4a6a-41a2-9bce-a008b2dc5810/print/"
+},
 "ed9c9b47-68bf-4b53-89a3-f602a250615d": {
 "ai": [
 "Artificial Intelligence literacy issues S.4414, LIFT AI Act, Entirety",
@@ -433006,6 +434475,7 @@
 "amount": 60000.0,
 "bills": [
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784"
 ],
 "client": "BOSTON UNIVERSITY",
@@ -441328,6 +442798,7 @@
 "amount": 50000.0,
 "bills": [
 "us-119-hr-8800",
+"us-119-s-4668",
 "us-119-s-4784",
 "us-119-s-5526"
 ],
@@ -446409,7 +447880,8 @@
 ],
 "amount": 90000.0,
 "bills": [
-"us-119-hr-9170"
+"us-119-hr-9170",
+"us-119-s-4668"
 ],
 "client": "VANDERBILT UNIVERSITY",
 "client_id": 65485,
@@ -448004,6 +449476,22 @@
 "self": false,
 "type": "Q3",
 "url": "https://lda.gov/filings/public/filing/f6577090-32ed-441a-84b9-1bc9851891cb/print/"
+},
+"f6578686-c2e3-4a84-bb52-d148c0e072cb": {
+"ai": [],
+"amount": 50000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SAN DIEGO STATE UNIVERSITY RESEARCH FOUNDATION",
+"client_id": 71647,
+"period": "2026 Q3",
+"posted": "2026-10-09T15:46:22-04:00",
+"registrant": "SAN DIEGO STATE UNIVERSITY RESEARCH FOUNDATION",
+"registrant_id": 401110423,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/f6578686-c2e3-4a84-bb52-d148c0e072cb/print/"
 },
 "f65a836e-59c9-4395-971a-6b117a48da30": {
 "ai": [
@@ -450325,6 +451813,22 @@
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/f79e4ece-84fb-48f7-94df-59a02771bc52/print/"
 },
+"f79e6779-6d80-4bce-bb92-a9bf7766752d": {
+"ai": [],
+"amount": null,
+"bills": [
+"us-119-s-4668"
+],
+"client": "FAMILY RESEARCH COUNCIL",
+"client_id": 119516,
+"period": "2026 Q3",
+"posted": "2026-10-15T13:59:02-04:00",
+"registrant": "FAMILY RESEARCH COUNCIL",
+"registrant_id": 14110,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/f79e6779-6d80-4bce-bb92-a9bf7766752d/print/"
+},
 "f7a12216-bb0c-4c6d-a8b6-bffd40685003": {
 "ai": [],
 "amount": 50000.0,
@@ -451391,7 +452895,8 @@
 ],
 "amount": 10000.0,
 "bills": [
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "MAJOR LEAGUE SOCCER PLAYERS ASSOCIATION",
 "client_id": 213714,
@@ -452625,7 +454130,8 @@
 "ai": [],
 "amount": 30000.0,
 "bills": [
-"us-119-hr-1"
+"us-119-hr-1",
+"us-119-s-4668"
 ],
 "client": "DAVIDSON COLLEGE",
 "client_id": 65536,
@@ -455042,7 +456548,8 @@
 ],
 "amount": 10000.0,
 "bills": [
-"us-119-s-1367"
+"us-119-s-1367",
+"us-119-s-4668"
 ],
 "client": "NATIONAL HOCKEY LEAGUE PLAYERS ASSOCIATION",
 "client_id": 213720,
@@ -457039,6 +458546,22 @@
 "type": "4A",
 "url": "https://lda.gov/filings/public/filing/fb7f793c-b09d-4e34-9eb3-3e1f55e94c93/print/"
 },
+"fb7fca0e-9838-4c54-a9dc-ef813ec8827e": {
+"ai": [],
+"amount": 15500.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "CONCERNED WOMEN FOR AMERICA LEGISLATIVE ACTION COMMITTEE",
+"client_id": 154909,
+"period": "2026 Q3",
+"posted": "2026-10-15T15:36:26-04:00",
+"registrant": "CONCERNED WOMEN FOR AMERICA LEGISLATIVE ACTION COMMITTEE",
+"registrant_id": 47985,
+"self": true,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/fb7fca0e-9838-4c54-a9dc-ef813ec8827e/print/"
+},
 "fb808415-f951-43af-a231-c87fed61fff0": {
 "ai": [],
 "amount": 230000.0,
@@ -457323,6 +458846,22 @@
 "self": false,
 "type": "Q2",
 "url": "https://lda.gov/filings/public/filing/fb9a4cf6-4aaa-42c5-b56a-d2a948534649/print/"
+},
+"fb9db96c-e69b-477e-9591-3643beba40cd": {
+"ai": [],
+"amount": 90000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SAVING COLLEGE SPORTS",
+"client_id": 74182,
+"period": "2026 Q3",
+"posted": "2026-10-20T15:59:48-04:00",
+"registrant": "RESOLUTION PUBLIC AFFAIRS, LLC",
+"registrant_id": 401105068,
+"self": false,
+"type": "Q3",
+"url": "https://lda.gov/filings/public/filing/fb9db96c-e69b-477e-9591-3643beba40cd/print/"
 },
 "fb9e3e4b-75e3-4853-be22-2bfa5df11670": {
 "ai": [],
@@ -463138,7 +464677,8 @@
 "ai": [],
 "amount": 50000.0,
 "bills": [
-"us-119-hr-9170"
+"us-119-hr-9170",
+"us-119-s-4668"
 ],
 "client": "NORTH DAKOTA STATE UNIVERSITY",
 "client_id": 53050,
@@ -463887,6 +465427,22 @@
 "self": false,
 "type": "1AY",
 "url": "https://lda.gov/filings/public/filing/ff4efab2-b410-445c-ba3d-847180792c6a/print/"
+},
+"ff516c56-a1f5-4898-80e0-a518dc0dd5a3": {
+"ai": [],
+"amount": 20000.0,
+"bills": [
+"us-119-s-4668"
+],
+"client": "SOUTHERN METHODIST UNIVERSITY",
+"client_id": 63835,
+"period": "2026 Q2",
+"posted": "2026-07-20T13:40:39-04:00",
+"registrant": "SCHAERR JAFFE LLP",
+"registrant_id": 401105389,
+"self": false,
+"type": "Q2",
+"url": "https://lda.gov/filings/public/filing/ff516c56-a1f5-4898-80e0-a518dc0dd5a3/print/"
 },
 "ff51c879-286a-4817-b946-88cc1a3f2ff0": {
 "ai": [
@@ -465839,6 +467395,11 @@
 "us-119-hr-11607",
 "us-119-s-6088",
 "us-119-hr-11568",
-"us-119-s-5991"
+"us-119-s-5991",
+"us-119-hr-11244",
+"us-119-hr-11452",
+"us-119-hr-11554",
+"us-119-s-4668",
+"us-119-s-5962"
 ]
 }
