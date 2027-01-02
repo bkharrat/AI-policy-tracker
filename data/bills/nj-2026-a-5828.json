@@ -13,8 +13,8 @@
   "source": "title_only",
   "url": null
  },
- "tier": 0,
- "inclusion_reason": "no core AI terms (weak terms only, or none)",
+ "tier": 2,
+ "inclusion_reason": "defines an AI term inside a broader bill",
  "topics": [],
  "topics_overridden": false,
  "stage": "passed_both",
@@ -116,25 +116,23 @@
   }
  ],
  "signals": {
-  "days_since_action": 15,
+  "days_since_action": 16,
   "bipartisan_share": 0.0,
   "lobbying_filings": 0,
-  "momentum": 0.767
+  "momentum": 0.764
  },
  "lobbying": [],
  "similar_bills": [],
  "headlines": [],
  "text_url": "https://pub.njleg.gov/Bills/2026/A6000/5828_U1.HTM",
  "has_text": true,
- "flags": [
-  "AI provisions removed in a later version"
- ],
+ "flags": [],
  "sources": [
   {
    "name": "LegiScan (CC BY 4.0)",
    "url": "https://legiscan.com/NJ/bill/A5828/2026",
-   "retrieved_at": "2027-01-01T16:55:05Z"
+   "retrieved_at": "2027-01-02T15:41:45Z"
   }
  ],
- "updated_at": "2027-01-01T16:55:05Z"
+ "updated_at": "2027-01-02T15:41:45Z"
 }
