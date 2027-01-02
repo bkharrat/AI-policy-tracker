@@ -526,6 +526,55 @@
    ],
    "latest": "2026 Q3"
   },
+  "BOSSIER PARISH POLICE JURY": {
+   "name": "BOSSIER PARISH POLICE JURY",
+   "names": [
+    "BOSSIER PARISH POLICE JURY"
+   ],
+   "ai_reports": 4,
+   "ai_spend": 120000,
+   "ai_spend_by_period": {
+    "2026 Q1": 30000.0,
+    "2026 Q2": 30000.0,
+    "2026 Q3": 30000.0,
+    "2026 Q4": 30000.0
+   },
+   "total_by_year": {
+    "2025": 520000,
+    "2026": 240000
+   },
+   "bills": [],
+   "firms": [
+    "GOVERNMENT SOLUTIONS LLC"
+   ],
+   "activities": [
+    {
+     "period": "2026 Q4",
+     "registrant": "GOVERNMENT SOLUTIONS LLC",
+     "text": "Cybersecurity and Artificial Intelligence (AI) related policy issues. Homeland Security appropriations and authorization issues related to cybersecurity and AI.",
+     "url": "https://lda.gov/filings/public/filing/4cd1e562-6eae-4ed6-8668-48a15da1ab99/print/"
+    },
+    {
+     "period": "2026 Q3",
+     "registrant": "GOVERNMENT SOLUTIONS LLC",
+     "text": "Cybersecurity and Artificial Intelligence (AI) related policy issues. Homeland Security appropriations and authorization issues related to cybersecurity and AI.",
+     "url": "https://lda.gov/filings/public/filing/2f52b8c2-0d18-4073-a63f-331acb242ea0/print/"
+    },
+    {
+     "period": "2026 Q2",
+     "registrant": "GOVERNMENT SOLUTIONS LLC",
+     "text": "Cybersecurity and Artificial Intelligence (AI) related policy issues. Homeland Security appropriations and authorization issues related to cybersecurity and AI.",
+     "url": "https://lda.gov/filings/public/filing/585f560e-3d2e-47a0-8aca-316c342d4f72/print/"
+    },
+    {
+     "period": "2026 Q1",
+     "registrant": "GOVERNMENT SOLUTIONS LLC",
+     "text": "Cybersecurity and Artificial Intelligence (AI) related policy issues. Homeland Security appropriations and authorization issues related to cybersecurity and AI.",
+     "url": "https://lda.gov/filings/public/filing/bc345e2f-9277-4ec8-94f6-439fea96fd83/print/"
+    }
+   ],
+   "latest": "2026 Q4"
+  },
   "CHAINALYSIS": {
    "name": "CHAINALYSIS",
    "names": [
@@ -557,7 +606,7 @@
    "latest": "2026 Q3"
   },
   "CTIA THE WIRELESS ASSOCIATION": {
-   "name": "CTIA-THE WIRELESS ASSOCIATION",
+   "name": "CTIA THE WIRELESS ASSOCIATION",
    "names": [
     "CTIA - THE WIRELESS ASSOCIATION",
     "CTIA THE WIRELESS ASSOCIATION",
@@ -8863,7 +8912,7 @@
    },
    "total_by_year": {
     "2025": 25470000,
-    "2026": 14390000
+    "2026": 14410000
    },
    "bills": [
     {
@@ -15694,48 +15743,6 @@
    ],
    "latest": "2026 Q3"
   },
-  "BOSSIER PARISH POLICE JURY": {
-   "name": "BOSSIER PARISH POLICE JURY",
-   "names": [
-    "BOSSIER PARISH POLICE JURY"
-   ],
-   "ai_reports": 3,
-   "ai_spend": 90000,
-   "ai_spend_by_period": {
-    "2026 Q1": 30000.0,
-    "2026 Q2": 30000.0,
-    "2026 Q3": 30000.0
-   },
-   "total_by_year": {
-    "2025": 520000,
-    "2026": 210000
-   },
-   "bills": [],
-   "firms": [
-    "GOVERNMENT SOLUTIONS LLC"
-   ],
-   "activities": [
-    {
-     "period": "2026 Q3",
-     "registrant": "GOVERNMENT SOLUTIONS LLC",
-     "text": "Cybersecurity and Artificial Intelligence (AI) related policy issues. Homeland Security appropriations and authorization issues related to cybersecurity and AI.",
-     "url": "https://lda.gov/filings/public/filing/2f52b8c2-0d18-4073-a63f-331acb242ea0/print/"
-    },
-    {
-     "period": "2026 Q2",
-     "registrant": "GOVERNMENT SOLUTIONS LLC",
-     "text": "Cybersecurity and Artificial Intelligence (AI) related policy issues. Homeland Security appropriations and authorization issues related to cybersecurity and AI.",
-     "url": "https://lda.gov/filings/public/filing/585f560e-3d2e-47a0-8aca-316c342d4f72/print/"
-    },
-    {
-     "period": "2026 Q1",
-     "registrant": "GOVERNMENT SOLUTIONS LLC",
-     "text": "Cybersecurity and Artificial Intelligence (AI) related policy issues. Homeland Security appropriations and authorization issues related to cybersecurity and AI.",
-     "url": "https://lda.gov/filings/public/filing/bc345e2f-9277-4ec8-94f6-439fea96fd83/print/"
-    }
-   ],
-   "latest": "2026 Q3"
-  },
   "BOSTON DYNAMICS": {
    "name": "BOSTON DYNAMICS, INC.",
    "names": [
@@ -16716,7 +16723,7 @@
    "latest": "2026 Q3"
   },
   "BSA THE SOFTWARE ALLIANCE": {
-   "name": "BSA, THE SOFTWARE ALLIANCE",
+   "name": "BUSINESS SOFTWARE ALLIANCE",
    "names": [
     "BSA BUSINESS SOFTWARE ALLIANCE, INC.",
     "BSA THE SOFTWARE ALLIANCE (FORMERLY BSA BUSINESS SOFTWARE ALLIANCE INC)",
@@ -49161,7 +49168,7 @@
    "latest": "2026 Q3"
   },
   "NCTA THE INTERNET AND TELEVISION ASSOCIATION": {
-   "name": "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
+   "name": "NCTA-THE INTERNET AND TELEVISION ASSOCIATION",
    "names": [
     "NCTA - THE INTERNET & TELEVISION ASSOCIATION",
     "NCTA-THE INTERNET AND TELEVISION ASSOCIATION"
@@ -49892,7 +49899,7 @@
    },
    "total_by_year": {
     "2025": 200000,
-    "2026": 380000
+    "2026": 390000
    },
    "bills": [
     {
@@ -50174,7 +50181,7 @@
    "latest": "2026 Q3"
   },
   "NEWS MEDIA ALLIANCE": {
-   "name": "NEWS/MEDIA ALLIANCE",
+   "name": "NEWS MEDIA ALLIANCE",
    "names": [
     "NEWS MEDIA ALLIANCE",
     "NEWS/MEDIA ALLIANCE"
@@ -75938,7 +75945,7 @@
    },
    "total_by_year": {
     "2025": 540000,
-    "2026": 250000
+    "2026": 270000
    },
    "bills": [],
    "firms": [
@@ -86622,13 +86629,13 @@
  },
  "totals_complete": true,
  "spend_note": "Quarterly reports give one amount for all issues. An organization that lobbies in-house reports its own expenses, which include what it paid outside firms, so firms' fees from that organization are not added again. Amounts under $5,000 are reported as a range and counted as zero.",
- "retrieved_at": "2027-01-01T13:55:10Z",
+ "retrieved_at": "2027-01-02T12:36:05Z",
  "source": "Lobbying Disclosure Act LD-2 reports, https://lda.gov/api/v1/filings/",
  "disclaimer": "Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
  "amount_note": "reported for the whole filing, across all issues",
  "complete": true,
  "by_bill_counts": {
-  "us-119-hr-1": 9560,
+  "us-119-hr-1": 9571,
   "us-119-hr-10024": 1,
   "us-119-hr-10025": 2,
   "us-119-hr-10044": 4,
@@ -86652,7 +86659,7 @@
   "us-119-hr-10670": 1,
   "us-119-hr-10719": 1,
   "us-119-hr-11244": 2,
-  "us-119-hr-11270": 25,
+  "us-119-hr-11270": 36,
   "us-119-hr-1569": 14,
   "us-119-hr-1608": 7,
   "us-119-hr-1734": 18,
@@ -86983,12 +86990,28 @@
  "by_bill": {
   "us-119-hr-1": [
    {
+    "client": "AGRILOGIC CONSULTING, LLC",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "3596ecc0-4edd-4c8c-9015-0c8a8b0eb758",
+    "url": "https://lda.gov/filings/public/filing/3596ecc0-4edd-4c8c-9015-0c8a8b0eb758/print/",
+    "amount": 10000.0
+   },
+   {
     "client": "AMERICAN PETROLEUM INSTITUTE",
     "registrant": "OGR",
     "period": "2026 Q4",
     "filing_uuid": "cb0b0cf9-82aa-4262-995b-65ce29af5208",
     "url": "https://lda.gov/filings/public/filing/cb0b0cf9-82aa-4262-995b-65ce29af5208/print/",
     "amount": 30000.0
+   },
+   {
+    "client": "AMERICAN SUGAR ALLIANCE",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "e613a646-cbbb-409c-8332-1759cfe262c4",
+    "url": "https://lda.gov/filings/public/filing/e613a646-cbbb-409c-8332-1759cfe262c4/print/",
+    "amount": 40000.0
    },
    {
     "client": "ASML US, LLC",
@@ -87063,6 +87086,22 @@
     "amount": 30000.0
    },
    {
+    "client": "COTTON WAREHOUSE ASSOCIATION OF AMERICA",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "988b9076-9748-463d-af48-93619380fde4",
+    "url": "https://lda.gov/filings/public/filing/988b9076-9748-463d-af48-93619380fde4/print/",
+    "amount": null
+   },
+   {
+    "client": "CROP INSURANCE PROFESSIONAL ASSOCIATION LLC (NEW NAME)",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "9523101e-2da9-474c-93a6-c27467fd9dc9",
+    "url": "https://lda.gov/filings/public/filing/9523101e-2da9-474c-93a6-c27467fd9dc9/print/",
+    "amount": 20000.0
+   },
+   {
     "client": "ECOLAB INC. ON BEHALF OF NALCO COMPANY",
     "registrant": "OGR",
     "period": "2026 Q4",
@@ -87103,12 +87142,36 @@
     "amount": 10000.0
    },
    {
+    "client": "MIDWEST DRY BEAN COALITION",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "9b731730-c537-4c4c-b21c-9d6916c84558",
+    "url": "https://lda.gov/filings/public/filing/9b731730-c537-4c4c-b21c-9d6916c84558/print/",
+    "amount": 40000.0
+   },
+   {
+    "client": "MINNESOTA CORN GROWERS",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "804b4c3c-79e0-4998-958d-486d0cc4cdd0",
+    "url": "https://lda.gov/filings/public/filing/804b4c3c-79e0-4998-958d-486d0cc4cdd0/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "MONEYGRAM INTERNATIONAL INC.",
     "registrant": "OGR",
     "period": "2026 Q4",
     "filing_uuid": "1bc9f6d8-ede7-4c59-9e0d-913fb25b91f3",
     "url": "https://lda.gov/filings/public/filing/1bc9f6d8-ede7-4c59-9e0d-913fb25b91f3/print/",
     "amount": 60000.0
+   },
+   {
+    "client": "NATIONAL SORGHUM PRODUCERS",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "4cb9fe81-6165-4cf2-8226-2ac28ca49de9",
+    "url": "https://lda.gov/filings/public/filing/4cb9fe81-6165-4cf2-8226-2ac28ca49de9/print/",
+    "amount": 40000.0
    },
    {
     "client": "PEABODY ENERGY",
@@ -87135,6 +87198,14 @@
     "amount": 9000.0
    },
    {
+    "client": "SELECT MILK PRODUCERS, INC./CONTINENTAL DAIRY PRODUCTS, INC.",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "94c20147-478d-49d3-9ade-f034db31ff8a",
+    "url": "https://lda.gov/filings/public/filing/94c20147-478d-49d3-9ade-f034db31ff8a/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "SEMPRA ENERGY",
     "registrant": "OGR",
     "period": "2026 Q4",
@@ -87149,6 +87220,22 @@
     "filing_uuid": "9220fedd-5ceb-493d-9c95-17f1bc827221",
     "url": "https://lda.gov/filings/public/filing/9220fedd-5ceb-493d-9c95-17f1bc827221/print/",
     "amount": 30000.0
+   },
+   {
+    "client": "SOUTH CAROLINA PEACH COUNCIL",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "1b71c919-b51e-4b52-9590-193e81cbc097",
+    "url": "https://lda.gov/filings/public/filing/1b71c919-b51e-4b52-9590-193e81cbc097/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "SOUTHWEST COUNCIL OF AGRIBUSINESS",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "2be41e8e-7037-48b4-a754-bc34ce7ba6ad",
+    "url": "https://lda.gov/filings/public/filing/2be41e8e-7037-48b4-a754-bc34ce7ba6ad/print/",
+    "amount": 40000.0
    },
    {
     "client": "TAPESTRY, INC.",
@@ -87189,6 +87276,14 @@
     "filing_uuid": "7835fa9c-cd93-45c3-94c9-cf1e9e08f2ed",
     "url": "https://lda.gov/filings/public/filing/7835fa9c-cd93-45c3-94c9-cf1e9e08f2ed/print/",
     "amount": 60000.0
+   },
+   {
+    "client": "WESTERN PEANUT GROWERS ASSOCIATION",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "b049b317-7148-438f-94b7-66470c7c9a2c",
+    "url": "https://lda.gov/filings/public/filing/b049b317-7148-438f-94b7-66470c7c9a2c/print/",
+    "amount": 10000.0
    },
    {
     "client": "3M COMPANY",
@@ -88093,94 +88188,6 @@
     "filing_uuid": "60ac83bb-1055-49c3-bacd-0dd207c82a0c",
     "url": "https://lda.gov/filings/public/filing/60ac83bb-1055-49c3-bacd-0dd207c82a0c/print/",
     "amount": 240000.0
-   },
-   {
-    "client": "AMERIHEALTH CARITAS",
-    "registrant": "THORN RUN PARTNERS",
-    "period": "2026 Q3",
-    "filing_uuid": "4895d8f3-9a6b-4b9e-88b6-6ec4b35d72cc",
-    "url": "https://lda.gov/filings/public/filing/4895d8f3-9a6b-4b9e-88b6-6ec4b35d72cc/print/",
-    "amount": 60000.0
-   },
-   {
-    "client": "AMERIHEALTH CARITAS SERVICES, LLC",
-    "registrant": "AMERIHEALTH CARITAS SERVICES, LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "533aa5e9-05c4-408f-9129-470bee740b03",
-    "url": "https://lda.gov/filings/public/filing/533aa5e9-05c4-408f-9129-470bee740b03/print/",
-    "amount": 670000.0
-   },
-   {
-    "client": "AMGEN",
-    "registrant": "THE NICKLES GROUP, LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "5f89be49-a6de-4fd1-964d-7d6f8c298b33",
-    "url": "https://lda.gov/filings/public/filing/5f89be49-a6de-4fd1-964d-7d6f8c298b33/print/",
-    "amount": 60000.0
-   },
-   {
-    "client": "AMGEN INC",
-    "registrant": "AMGEN, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "57575736-484a-471b-916b-2b2bf41eb4fe",
-    "url": "https://lda.gov/filings/public/filing/57575736-484a-471b-916b-2b2bf41eb4fe/print/",
-    "amount": 3150000.0
-   },
-   {
-    "client": "AMGEN INC.",
-    "registrant": "TODD STRATEGY GROUP",
-    "period": "2026 Q3",
-    "filing_uuid": "2954da79-59bf-4258-8118-4fe12189c8d8",
-    "url": "https://lda.gov/filings/public/filing/2954da79-59bf-4258-8118-4fe12189c8d8/print/",
-    "amount": 80000.0
-   },
-   {
-    "client": "AMGEN, INC.",
-    "registrant": "WILLIAMS AND JENSEN, PLLC",
-    "period": "2026 Q3",
-    "filing_uuid": "726c161d-bb2a-4460-a785-83173898a748",
-    "url": "https://lda.gov/filings/public/filing/726c161d-bb2a-4460-a785-83173898a748/print/",
-    "amount": 60000.0
-   },
-   {
-    "client": "ANDERSEN CORPORATION",
-    "registrant": "ANDERSEN CORPORATION",
-    "period": "2026 Q3",
-    "filing_uuid": "dbe2b3cc-e770-4a12-8c30-7c970b395b67",
-    "url": "https://lda.gov/filings/public/filing/dbe2b3cc-e770-4a12-8c30-7c970b395b67/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "ANGEL CAPITAL ASSOCIATION",
-    "registrant": "GRAYROBINSON PA",
-    "period": "2026 Q3",
-    "filing_uuid": "3ffc8f0e-b125-4120-9c98-5bdbe847a2b4",
-    "url": "https://lda.gov/filings/public/filing/3ffc8f0e-b125-4120-9c98-5bdbe847a2b4/print/",
-    "amount": 10000.0
-   },
-   {
-    "client": "APEX CLEAN ENERGY, INC",
-    "registrant": "APEX CLEAN ENERGY, INC",
-    "period": "2026 Q3",
-    "filing_uuid": "7123742b-5ec9-4fb9-8625-d922545aa583",
-    "url": "https://lda.gov/filings/public/filing/7123742b-5ec9-4fb9-8625-d922545aa583/print/",
-    "amount": 90000.0
-   },
-   {
-    "client": "APOLLO GLOBAL MANAGEMENT",
-    "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
-    "period": "2026 Q3",
-    "filing_uuid": "a0c4d850-bc52-4f4d-ae4e-584cb05aa943",
-    "url": "https://lda.gov/filings/public/filing/a0c4d850-bc52-4f4d-ae4e-584cb05aa943/print/",
-    "amount": 260000.0
-   },
-   {
-    "client": "APPLIED RESEARCH ASSOCIATES, INC.",
-    "registrant": "APPLIED RESEARCH ASSOCIATES, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "b857298d-a6de-4332-bb64-60ddfbb0d67e",
-    "url": "https://lda.gov/filings/public/filing/b857298d-a6de-4332-bb64-60ddfbb0d67e/print/",
-    "amount": 150000.0
    }
   ],
   "us-119-hr-10024": [
@@ -88951,12 +88958,28 @@
   ],
   "us-119-hr-11270": [
    {
+    "client": "AGRILOGIC CONSULTING, LLC",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "3596ecc0-4edd-4c8c-9015-0c8a8b0eb758",
+    "url": "https://lda.gov/filings/public/filing/3596ecc0-4edd-4c8c-9015-0c8a8b0eb758/print/",
+    "amount": 10000.0
+   },
+   {
     "client": "AMERICAN PETROLEUM INSTITUTE",
     "registrant": "OGR",
     "period": "2026 Q4",
     "filing_uuid": "cb0b0cf9-82aa-4262-995b-65ce29af5208",
     "url": "https://lda.gov/filings/public/filing/cb0b0cf9-82aa-4262-995b-65ce29af5208/print/",
     "amount": 30000.0
+   },
+   {
+    "client": "AMERICAN SUGAR ALLIANCE",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "e613a646-cbbb-409c-8332-1759cfe262c4",
+    "url": "https://lda.gov/filings/public/filing/e613a646-cbbb-409c-8332-1759cfe262c4/print/",
+    "amount": 40000.0
    },
    {
     "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
@@ -88972,6 +88995,22 @@
     "period": "2026 Q4",
     "filing_uuid": "cd1def3c-91c0-4862-b206-f3731e342702",
     "url": "https://lda.gov/filings/public/filing/cd1def3c-91c0-4862-b206-f3731e342702/print/",
+    "amount": 20000.0
+   },
+   {
+    "client": "COTTON WAREHOUSE ASSOCIATION OF AMERICA",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "988b9076-9748-463d-af48-93619380fde4",
+    "url": "https://lda.gov/filings/public/filing/988b9076-9748-463d-af48-93619380fde4/print/",
+    "amount": null
+   },
+   {
+    "client": "CROP INSURANCE PROFESSIONAL ASSOCIATION LLC (NEW NAME)",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "9523101e-2da9-474c-93a6-c27467fd9dc9",
+    "url": "https://lda.gov/filings/public/filing/9523101e-2da9-474c-93a6-c27467fd9dc9/print/",
     "amount": 20000.0
    },
    {
@@ -89071,6 +89110,30 @@
     "amount": 30000.0
    },
    {
+    "client": "MIDWEST DRY BEAN COALITION",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "9b731730-c537-4c4c-b21c-9d6916c84558",
+    "url": "https://lda.gov/filings/public/filing/9b731730-c537-4c4c-b21c-9d6916c84558/print/",
+    "amount": 40000.0
+   },
+   {
+    "client": "MINNESOTA CORN GROWERS",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "804b4c3c-79e0-4998-958d-486d0cc4cdd0",
+    "url": "https://lda.gov/filings/public/filing/804b4c3c-79e0-4998-958d-486d0cc4cdd0/print/",
+    "amount": 40000.0
+   },
+   {
+    "client": "NATIONAL SORGHUM PRODUCERS",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "4cb9fe81-6165-4cf2-8226-2ac28ca49de9",
+    "url": "https://lda.gov/filings/public/filing/4cb9fe81-6165-4cf2-8226-2ac28ca49de9/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "REPUBLICAN RIVER BASIN COALITION",
     "registrant": "WATER STRATEGIES, LLC",
     "period": "2026 Q4",
@@ -89079,12 +89142,36 @@
     "amount": 10000.0
    },
    {
+    "client": "SELECT MILK PRODUCERS, INC./CONTINENTAL DAIRY PRODUCTS, INC.",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "94c20147-478d-49d3-9ade-f034db31ff8a",
+    "url": "https://lda.gov/filings/public/filing/94c20147-478d-49d3-9ade-f034db31ff8a/print/",
+    "amount": 40000.0
+   },
+   {
     "client": "SENTINEL FERTIGATION",
     "registrant": "WATER STRATEGIES, LLC",
     "period": "2026 Q4",
     "filing_uuid": "ce45aa60-14e7-4cb0-bc67-22a8024f90da",
     "url": "https://lda.gov/filings/public/filing/ce45aa60-14e7-4cb0-bc67-22a8024f90da/print/",
     "amount": 10000.0
+   },
+   {
+    "client": "SOUTH CAROLINA PEACH COUNCIL",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "1b71c919-b51e-4b52-9590-193e81cbc097",
+    "url": "https://lda.gov/filings/public/filing/1b71c919-b51e-4b52-9590-193e81cbc097/print/",
+    "amount": 10000.0
+   },
+   {
+    "client": "SOUTHWEST COUNCIL OF AGRIBUSINESS",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "2be41e8e-7037-48b4-a754-bc34ce7ba6ad",
+    "url": "https://lda.gov/filings/public/filing/2be41e8e-7037-48b4-a754-bc34ce7ba6ad/print/",
+    "amount": 40000.0
    },
    {
     "client": "TWIN LOUPS RECLAMATION DISTRICT",
@@ -89101,6 +89188,14 @@
     "filing_uuid": "71082c83-9826-446e-82d2-59cbd6ad4f36",
     "url": "https://lda.gov/filings/public/filing/71082c83-9826-446e-82d2-59cbd6ad4f36/print/",
     "amount": 30000.0
+   },
+   {
+    "client": "WESTERN PEANUT GROWERS ASSOCIATION",
+    "registrant": "COMBEST, SELL & ASSOCIATES, LLC",
+    "period": "2026 Q4",
+    "filing_uuid": "b049b317-7148-438f-94b7-66470c7c9a2c",
+    "url": "https://lda.gov/filings/public/filing/b049b317-7148-438f-94b7-66470c7c9a2c/print/",
+    "amount": 10000.0
    },
    {
     "client": "CENTRAL PLATTE NATURAL RESOURCES DISTRICT",
@@ -146532,6 +146627,14 @@
    },
    {
     "client": "AMERICAN ASSOCIATION FOR JUSTICE",
+    "registrant": "CUNEO GILBERT & LADUCA",
+    "period": "2026 Q3",
+    "filing_uuid": "1cdaecde-2b13-409c-a292-e5e7b7a0bda4",
+    "url": "https://lda.gov/filings/public/filing/1cdaecde-2b13-409c-a292-e5e7b7a0bda4/print/",
+    "amount": 30000.0
+   },
+   {
+    "client": "AMERICAN ASSOCIATION FOR JUSTICE",
     "registrant": "AMERICAN ASSOCIATION FOR JUSTICE",
     "period": "2026 Q3",
     "filing_uuid": "3d207ca1-0d36-4dea-a158-ec7ef9193754",
@@ -146545,14 +146648,6 @@
     "filing_uuid": "913e9c08-16b2-4996-82a9-ed0925a7878d",
     "url": "https://lda.gov/filings/public/filing/913e9c08-16b2-4996-82a9-ed0925a7878d/print/",
     "amount": 90000.0
-   },
-   {
-    "client": "AMERICAN ASSOCIATION FOR JUSTICE",
-    "registrant": "CUNEO GILBERT & LADUCA",
-    "period": "2026 Q3",
-    "filing_uuid": "1cdaecde-2b13-409c-a292-e5e7b7a0bda4",
-    "url": "https://lda.gov/filings/public/filing/1cdaecde-2b13-409c-a292-e5e7b7a0bda4/print/",
-    "amount": 30000.0
    },
    {
     "client": "AMERICAN FEDERATION OF STATE COUNTY AND MUNICIPAL EMPLOYEES",
@@ -146764,19 +146859,19 @@
    },
    {
     "client": "DUKE UNIVERSITY",
-    "registrant": "DLA PIPER LLP (US)",
-    "period": "2026 Q3",
-    "filing_uuid": "ba92f406-03f5-4531-b850-066e40a032df",
-    "url": "https://lda.gov/filings/public/filing/ba92f406-03f5-4531-b850-066e40a032df/print/",
-    "amount": 80000.0
-   },
-   {
-    "client": "DUKE UNIVERSITY",
     "registrant": "DUKE UNIVERSITY",
     "period": "2026 Q3",
     "filing_uuid": "bdfbc59f-c607-46ac-8aa2-98f14cf2d7c1",
     "url": "https://lda.gov/filings/public/filing/bdfbc59f-c607-46ac-8aa2-98f14cf2d7c1/print/",
     "amount": 201000.0
+   },
+   {
+    "client": "DUKE UNIVERSITY",
+    "registrant": "DLA PIPER LLP (US)",
+    "period": "2026 Q3",
+    "filing_uuid": "ba92f406-03f5-4531-b850-066e40a032df",
+    "url": "https://lda.gov/filings/public/filing/ba92f406-03f5-4531-b850-066e40a032df/print/",
+    "amount": 80000.0
    },
    {
     "client": "EASTERN MICHIGAN UNIVERSITY",
@@ -146932,19 +147027,19 @@
    },
    {
     "client": "NATIONAL ATHLETIC TRAINERS' ASSOCIATION",
-    "registrant": "CROSSROADS STRATEGIES, LLC",
-    "period": "2026 Q3",
-    "filing_uuid": "d4429acc-20f8-43a8-9eba-b44e8bb3d116",
-    "url": "https://lda.gov/filings/public/filing/d4429acc-20f8-43a8-9eba-b44e8bb3d116/print/",
-    "amount": 20000.0
-   },
-   {
-    "client": "NATIONAL ATHLETIC TRAINERS' ASSOCIATION",
     "registrant": "NATIONAL ATHLETIC TRAINERS' ASSOCIATION",
     "period": "2026 Q3",
     "filing_uuid": "bdeeba39-bf89-47f1-9d28-cc2d456f319c",
     "url": "https://lda.gov/filings/public/filing/bdeeba39-bf89-47f1-9d28-cc2d456f319c/print/",
     "amount": 80000.0
+   },
+   {
+    "client": "NATIONAL ATHLETIC TRAINERS' ASSOCIATION",
+    "registrant": "CROSSROADS STRATEGIES, LLC",
+    "period": "2026 Q3",
+    "filing_uuid": "d4429acc-20f8-43a8-9eba-b44e8bb3d116",
+    "url": "https://lda.gov/filings/public/filing/d4429acc-20f8-43a8-9eba-b44e8bb3d116/print/",
+    "amount": 20000.0
    },
    {
     "client": "NATIONAL BASKETBALL PLAYERS ASSOCIATION",
@@ -146956,19 +147051,19 @@
    },
    {
     "client": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION",
-    "registrant": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION",
-    "period": "2026 Q3",
-    "filing_uuid": "ceeaa175-29ab-486a-b8d8-753507f9b7d4",
-    "url": "https://lda.gov/filings/public/filing/ceeaa175-29ab-486a-b8d8-753507f9b7d4/print/",
-    "amount": 290000.0
-   },
-   {
-    "client": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION",
     "registrant": "BROWNSTEIN HYATT FARBER SCHRECK, LLP",
     "period": "2026 Q3",
     "filing_uuid": "b2567ccc-8f65-4378-87f4-b5f86e314af7",
     "url": "https://lda.gov/filings/public/filing/b2567ccc-8f65-4378-87f4-b5f86e314af7/print/",
     "amount": 90000.0
+   },
+   {
+    "client": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION",
+    "registrant": "NATIONAL COLLEGIATE ATHLETIC ASSOCIATION",
+    "period": "2026 Q3",
+    "filing_uuid": "ceeaa175-29ab-486a-b8d8-753507f9b7d4",
+    "url": "https://lda.gov/filings/public/filing/ceeaa175-29ab-486a-b8d8-753507f9b7d4/print/",
+    "amount": 290000.0
    },
    {
     "client": "NATIONAL FOOTBALL LEAGUE",
@@ -146988,19 +147083,19 @@
    },
    {
     "client": "NATIONAL HOCKEY LEAGUE",
-    "registrant": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
-    "period": "2026 Q3",
-    "filing_uuid": "bb95644c-11ea-4b25-b13a-15f77c1640a1",
-    "url": "https://lda.gov/filings/public/filing/bb95644c-11ea-4b25-b13a-15f77c1640a1/print/",
-    "amount": 50000.0
-   },
-   {
-    "client": "NATIONAL HOCKEY LEAGUE",
     "registrant": "NATIONAL HOCKEY LEAGUE",
     "period": "2026 Q3",
     "filing_uuid": "8dd7c960-a130-42f1-9620-e7052e387ac2",
     "url": "https://lda.gov/filings/public/filing/8dd7c960-a130-42f1-9620-e7052e387ac2/print/",
     "amount": 150000.0
+   },
+   {
+    "client": "NATIONAL HOCKEY LEAGUE",
+    "registrant": "CORNERSTONE GOVERNMENT AFFAIRS, INC.",
+    "period": "2026 Q3",
+    "filing_uuid": "bb95644c-11ea-4b25-b13a-15f77c1640a1",
+    "url": "https://lda.gov/filings/public/filing/bb95644c-11ea-4b25-b13a-15f77c1640a1/print/",
+    "amount": 50000.0
    },
    {
     "client": "NATIONAL HOCKEY LEAGUE PLAYERS ASSOCIATION",
@@ -147180,14 +147275,6 @@
    },
    {
     "client": "STANFORD UNIVERSITY",
-    "registrant": "STANFORD UNIVERSITY",
-    "period": "2026 Q3",
-    "filing_uuid": "6aaded7d-5c7c-44f1-83fc-d75c0812179f",
-    "url": "https://lda.gov/filings/public/filing/6aaded7d-5c7c-44f1-83fc-d75c0812179f/print/",
-    "amount": 120000.0
-   },
-   {
-    "client": "STANFORD UNIVERSITY",
     "registrant": "AKIN GUMP STRAUSS HAUER & FELD",
     "period": "2026 Q3",
     "filing_uuid": "161aa96a-261a-482d-8365-d5fbdb85b29a",
@@ -147201,6 +147288,14 @@
     "filing_uuid": "37c8a4b8-d67f-434a-a9d6-ff539c3ff8c9",
     "url": "https://lda.gov/filings/public/filing/37c8a4b8-d67f-434a-a9d6-ff539c3ff8c9/print/",
     "amount": 20000.0
+   },
+   {
+    "client": "STANFORD UNIVERSITY",
+    "registrant": "STANFORD UNIVERSITY",
+    "period": "2026 Q3",
+    "filing_uuid": "6aaded7d-5c7c-44f1-83fc-d75c0812179f",
+    "url": "https://lda.gov/filings/public/filing/6aaded7d-5c7c-44f1-83fc-d75c0812179f/print/",
+    "amount": 120000.0
    },
    {
     "client": "SYRACUSE UNIVERSITY",
@@ -147428,19 +147523,19 @@
    },
    {
     "client": "WAKE FOREST UNIVERSITY",
-    "registrant": "WAKE FOREST UNIVERSITY",
-    "period": "2026 Q3",
-    "filing_uuid": "037f8875-2ee2-4bb5-a757-9fa5df013cef",
-    "url": "https://lda.gov/filings/public/filing/037f8875-2ee2-4bb5-a757-9fa5df013cef/print/",
-    "amount": 25000.0
-   },
-   {
-    "client": "WAKE FOREST UNIVERSITY",
     "registrant": "DLA PIPER LLP (US)",
     "period": "2026 Q3",
     "filing_uuid": "002c79b2-d51a-4f31-9b96-7165ca2bf9cb",
     "url": "https://lda.gov/filings/public/filing/002c79b2-d51a-4f31-9b96-7165ca2bf9cb/print/",
     "amount": 50000.0
+   },
+   {
+    "client": "WAKE FOREST UNIVERSITY",
+    "registrant": "WAKE FOREST UNIVERSITY",
+    "period": "2026 Q3",
+    "filing_uuid": "037f8875-2ee2-4bb5-a757-9fa5df013cef",
+    "url": "https://lda.gov/filings/public/filing/037f8875-2ee2-4bb5-a757-9fa5df013cef/print/",
+    "amount": 25000.0
    },
    {
     "client": "WEST VIRGINIA UNIVERSITY",
@@ -153079,6 +153174,15 @@
    "url": "https://lda.gov/filings/public/filing/ebc59c20-cf4a-4541-b040-a49208a31bdb/print/",
    "amount": 10000.0,
    "snippet": "HR 10515 AI Education and Workforce Readiness Act"
+  },
+  {
+   "client": "BOSSIER PARISH POLICE JURY",
+   "registrant": "GOVERNMENT SOLUTIONS LLC",
+   "period": "2026 Q4",
+   "filing_uuid": "4cd1e562-6eae-4ed6-8668-48a15da1ab99",
+   "url": "https://lda.gov/filings/public/filing/4cd1e562-6eae-4ed6-8668-48a15da1ab99/print/",
+   "amount": 30000.0,
+   "snippet": "Cybersecurity and Artificial Intelligence (AI) related policy issues. Homeland Security appropriations and authorization issues related to cybersecurity and AI."
   },
   {
    "client": "FIGHTING APARTHEID CONFRONTATION TRANSFORMATION SYSTEMS, INC.",
@@ -249379,8 +249483,9 @@
    ]
   },
   "AGRILOGIC CONSULTING, LLC": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -249390,6 +249495,7 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-11270",
     "us-119-s-5526"
    ]
   },
@@ -256036,8 +256142,9 @@
    ]
   },
   "AMERICAN SUGAR ALLIANCE": {
-   "filings": 12,
+   "filings": 13,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -256047,6 +256154,7 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-11270",
     "us-119-s-5526"
    ]
   },
@@ -261918,8 +262026,9 @@
    ]
   },
   "BOSSIER PARISH POLICE JURY": {
-   "filings": 3,
+   "filings": 4,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1"
@@ -270178,8 +270287,9 @@
    ]
   },
   "COTTON WAREHOUSE ASSOCIATION OF AMERICA": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -270189,6 +270299,7 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-11270",
     "us-119-s-5526"
    ]
   },
@@ -270615,8 +270726,9 @@
    ]
   },
   "CROP INSURANCE PROFESSIONAL ASSOCIATION LLC (NEW NAME)": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -270626,6 +270738,7 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-11270",
     "us-119-s-5526"
    ]
   },
@@ -290006,8 +290119,9 @@
    ]
   },
   "MIDWEST DRY BEAN COALITION": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -290017,6 +290131,7 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-11270",
     "us-119-s-5526"
    ]
   },
@@ -290200,8 +290315,9 @@
    ]
   },
   "MINNESOTA CORN GROWERS": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -290211,6 +290327,7 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-11270",
     "us-119-s-5526"
    ]
   },
@@ -294130,8 +294247,9 @@
    ]
   },
   "NATIONAL SORGHUM PRODUCERS": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -294141,6 +294259,7 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-11270",
     "us-119-s-5526"
    ]
   },
@@ -305472,8 +305591,9 @@
    ]
   },
   "SELECT MILK PRODUCERS, INC./CONTINENTAL DAIRY PRODUCTS, INC.": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -305483,6 +305603,7 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-11270",
     "us-119-s-5526"
    ]
   },
@@ -307844,8 +307965,9 @@
    ]
   },
   "SOUTH CAROLINA PEACH COUNCIL": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -307855,6 +307977,7 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-11270",
     "us-119-s-5526"
    ]
   },
@@ -308200,8 +308323,9 @@
    ]
   },
   "SOUTHWEST COUNCIL OF AGRIBUSINESS": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -308211,6 +308335,7 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-11270",
     "us-119-s-5526"
    ]
   },
@@ -318811,8 +318936,9 @@
    ]
   },
   "WESTERN PEANUT GROWERS ASSOCIATION": {
-   "filings": 6,
+   "filings": 7,
    "periods": [
+    "2026 Q4",
     "2026 Q3",
     "2026 Q2",
     "2026 Q1",
@@ -318822,6 +318948,7 @@
    ],
    "bills": [
     "us-119-hr-1",
+    "us-119-hr-11270",
     "us-119-s-5526"
    ]
   },
